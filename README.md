@@ -67,3 +67,7 @@ case and `_` ignored) → base language (`pt`) → the English msgid.
 1. Edit or add `.po` files. Keep UTF-8 and LF line endings.
 2. Run `python tools/catalog.py check`.
 3. Open a pull request.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
