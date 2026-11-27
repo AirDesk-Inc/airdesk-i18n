@@ -6,6 +6,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "Upscaling"
+msgstr "アップスケーリング"
+
+msgid "Frame interpolation"
+msgstr "フレーム補間"
+
+msgid "GPU video super resolution"
+msgstr "GPU動画超解像"
+
+msgid "On internet connections, selecting 240 FPS may automatically enable frame interpolation."
+msgstr "インターネット接続で240 FPSを選択すると、フレーム補間が自動的に有効になる場合があります。"
+
+msgid "Availability depends on the operating system, GPU, driver and video format."
+msgstr "利用できるかどうかは、OS、GPU、ドライバー、映像形式によって異なります。"
+
 msgid "On supported desktop builds, the MCP server uses agent-desktop (Apache License 2.0)."
 msgstr "対応するデスクトップビルドでは、MCPサーバーはagent-desktop（Apache License 2.0）を使用します。"
 
@@ -2000,8 +2015,8 @@ msgstr "ホストMacで許可してから状態を更新してください。"
 msgid "Permissions not updating?"
 msgstr "権限が反映されませんか？"
 
-msgid "If the app is missing in Settings, use + to add AirDesk.app. Refresh after allowing access, and restart the app if the status does not update."
-msgstr "設定にアプリが表示されない場合は、+ボタンでAirDesk.appを追加してください。許可後に状態を更新し、反映されない場合はアプリを再起動してください。"
+msgid "Open Settings shows a small AirDesk window next to System Settings. Drag its icon into the app list, then turn the switch on. Refresh after allowing access, and restart the app if the status does not update."
+msgstr "「設定を開く」を押すと、システム設定の横に AirDesk の小さなウインドウが表示されます。アイコンをアプリ一覧にドラッグし、スイッチをオンにしてください。許可後に状態を更新し、反映されない場合はアプリを再起動してください。"
 
 msgid "Permissions are changed in this Mac's System Settings."
 msgstr "権限はこのMacのシステム設定で変更します。"
@@ -4676,6 +4691,30 @@ msgstr "共有中のディスプレイでHDRがオンで、接続側のディス
 msgid "AI access from the server"
 msgstr "AI がサーバー経由でアクセス"
 
+msgid "MCP app launch restrictions"
+msgstr "MCP アプリ起動制限の設定"
+
+msgid "Use process names or bundle IDs, separated by commas or semicolons."
+msgstr "プロセス名またはバンドル ID をカンマかセミコロンで区切って入力してください。"
+
+msgid "Use process names separated by commas or semicolons."
+msgstr "プロセス名をカンマかセミコロンで区切って入力してください。"
+
+msgid "An empty allowlist permits all installed apps. The blocklist takes priority."
+msgstr "許可リストが空の場合、インストール済みのすべてのアプリが許可されます。ブロックリストが優先されます。"
+
+msgid "Launch allowlist"
+msgstr "起動許可リスト"
+
+msgid "Launch blocklist"
+msgstr "起動ブロックリスト"
+
+msgid "Check the process names in the MCP launch allowlist."
+msgstr "MCP 起動許可リストのプロセス名を確認してください。"
+
+msgid "Check the process names in the MCP launch blocklist."
+msgstr "MCP 起動ブロックリストのプロセス名を確認してください。"
+
 msgid "Enable AI access from the server"
 msgstr "AI のサーバー経由アクセスを有効にする"
 
@@ -4705,7 +4744,7 @@ msgid "Could not save the output. Refresh and select it again."
 msgstr ""
 
 msgid "Refresh devices"
-msgstr ""
+msgstr "デバイスを更新"
 
 msgid "Selected output"
 msgstr ""
@@ -5844,7 +5883,7 @@ msgid "Covers the host screen. Local keyboard and mouse remain available."
 msgstr ""
 
 msgid "Status"
-msgstr ""
+msgstr "状態"
 
 msgid "Voice is sent only while the app is visible."
 msgstr ""
@@ -8128,8 +8167,8 @@ msgstr "共有の権限を保存しました"
 msgid "Could not save sharing permissions."
 msgstr "共有の権限を保存できませんでした。"
 
-msgid "Choose what this friend can use on each of your computers. New shares allow everything."
-msgstr "コンピューターごとに、この友達が使える機能を選択します。新しい共有ではすべて許可されます。"
+msgid "Choose what this friend can use on each of your computers. New shares allow everything except remote terminal and AI MCP, which stay off until you turn them on."
+msgstr "お使いのコンピューターごとに、この友達が使える機能を選んでください。新しい共有では、リモートターミナルとAI MCPを除くすべてが許可され、この2つはオンにするまでオフのままです。"
 
 msgid "You have no computers to share yet."
 msgstr "共有できるコンピューターがまだありません。"
@@ -8373,3 +8412,524 @@ msgstr "未選択"
 
 msgid "PC"
 msgstr "PC"
+
+msgid "Zoom to 200% or restore the original size"
+msgstr "200%に拡大、または元のサイズに戻す"
+
+msgid "Three-finger tap · Zoom 200% / reset\nFour-finger tap · Keyboard"
+msgstr "3本指タップ · 200%拡大 / 元に戻す\n4本指タップ · キーボード"
+
+msgid "Drop to send to this folder"
+msgstr "ここにドロップするとこのフォルダーへ送信します"
+
+msgid "Drop to receive into this folder"
+msgstr "ここにドロップするとこのフォルダーに受信します"
+
+msgid "{} items"
+msgstr "{} 項目"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Duplicate"
+msgstr "複製"
+
+msgid "Import"
+msgstr "取り込み"
+
+msgid "Show or hide this list"
+msgstr "この一覧を表示/非表示"
+
+msgid "Rename the selected item"
+msgstr "選択した項目の名前を変更"
+
+msgid "Edit the selected file (nano keys)"
+msgstr "選択したファイルを編集 (nano キー)"
+
+msgid "Duplicate the selected item"
+msgstr "選択した項目を複製"
+
+msgid "Bring the other side's selection into this folder"
+msgstr "反対側で選択した項目をこのフォルダーに取り込む"
+
+msgid "Delete the selected items"
+msgstr "選択した項目を削除"
+
+msgid "Select all items on this page"
+msgstr "このページの全項目を選択"
+
+msgid "Add or remove an item from the selection"
+msgstr "項目を選択に追加/除外"
+
+msgid "Move by one screen"
+msgstr "1 画面ずつ移動"
+
+msgid "Previous or next page"
+msgstr "前/次のページ"
+
+msgid "Drag"
+msgstr "ドラッグ"
+
+msgid "Drag items to the other side to transfer them"
+msgstr "反対側へドラッグして転送"
+
+msgid "Delete permanently?"
+msgstr "完全に削除しますか?"
+
+msgid "{} selected items will be deleted from {}."
+msgstr "選択した {} 項目が{}から削除されます。"
+
+msgid "‘{}’ will be deleted from {}."
+msgstr "‘{}’ が{}から削除されます。"
+
+msgid "the remote computer"
+msgstr "リモートコンピューター"
+
+msgid "this computer"
+msgstr "このコンピューター"
+
+msgid "This cannot be undone. Folders are deleted with everything inside."
+msgstr "元に戻せません。フォルダーは中身ごと削除されます。"
+
+msgid "Modified"
+msgstr "変更あり"
+
+msgid "Text editor"
+msgstr "テキストエディター"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Search backward"
+msgstr "後方検索"
+
+msgid "Search (to replace)"
+msgstr "検索 (置換対象)"
+
+msgid "Replace with"
+msgstr "置換後の文字列"
+
+msgid "Enter line number, column number"
+msgstr "行番号, 列番号を入力"
+
+msgid "Save modified file?"
+msgstr "変更したファイルを保存しますか?"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "Cut line"
+msgstr "行を切り取り"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Replace"
+msgstr "置換"
+
+msgid "Go to line"
+msgstr "行へ移動"
+
+msgid "Page up"
+msgstr "前の画面"
+
+msgid "Page down"
+msgstr "次の画面"
+
+msgid "Delete line"
+msgstr "行を削除"
+
+msgid "Redo"
+msgstr "やり直し"
+
+msgid "Editor shortcuts (GNU nano compatible)"
+msgstr "エディターのショートカット (GNU nano 互換)"
+
+msgid "^ is Ctrl. M- is Alt, or press Esc and then the key."
+msgstr "^ は Ctrl、M- は Alt です。Esc の後にキーを押しても使えます。"
+
+msgid "Close (asks to save changes)"
+msgstr "閉じる (変更の保存を確認)"
+
+msgid "Search forward"
+msgstr "前方検索"
+
+msgid "Find next / previous"
+msgstr "次/前を検索"
+
+msgid "Replace all"
+msgstr "すべて置換"
+
+msgid "Go to line and column"
+msgstr "行・列へ移動"
+
+msgid "Cut the current line (repeat to add lines)"
+msgstr "現在の行を切り取り (繰り返すと追加)"
+
+msgid "Copy the current line"
+msgstr "現在の行をコピー"
+
+msgid "Paste the cut lines"
+msgstr "切り取った行を貼り付け"
+
+msgid "Cut from the cursor to the end of the line"
+msgstr "カーソルから行末まで切り取り"
+
+msgid "Delete the current line"
+msgstr "現在の行を削除"
+
+msgid "Previous / next page"
+msgstr "前/次の画面"
+
+msgid "Start / end of line"
+msgstr "行頭/行末"
+
+msgid "First / last line"
+msgstr "先頭行/最終行"
+
+msgid "Up / down / left / right"
+msgstr "上/下/左/右"
+
+msgid "Previous / next word"
+msgstr "前/次の単語"
+
+msgid "Delete character / backspace"
+msgstr "文字削除/バックスペース"
+
+msgid "Show the cursor position"
+msgstr "カーソル位置を表示"
+
+msgid "Administrator permission required"
+msgstr "管理者権限が必要"
+
+msgid "Install the AirDesk service"
+msgstr "AirDesk サービスをインストール"
+
+msgid "AirDesk works without it. With the service, this computer can accept connections after a restart, before anyone signs in to Windows."
+msgstr "サービスがなくても AirDesk は使えます。サービスをインストールすると、再起動後 Windows にサインインする前でもこのコンピューターに接続できます。"
+
+msgid "Waiting for Windows permission…"
+msgstr "Windows の許可を待っています…"
+
+msgid "Install service"
+msgstr "サービスをインストール"
+
+msgid "Waiting…"
+msgstr "待機中…"
+
+msgid "Installing or removing the service asks Windows for administrator permission."
+msgstr "サービスのインストールや削除では Windows が管理者権限を求めます。"
+
+msgid "Installs the AirDesk service. Administrator permission required."
+msgstr "AirDesk サービスをインストールします。管理者権限が必要です。"
+
+msgid "Windows asks for administrator permission to install the update."
+msgstr "アップデートのインストール時に Windows が管理者権限を求めます。"
+
+msgid "My devices"
+msgstr "マイデバイス"
+
+msgid "View devices and send a wake signal"
+msgstr "デバイスを確認して起動信号を送信"
+
+msgid "Send a wake request to an offline computer. The computer and another online AirDesk device (a computer running AirDesk or the AirDeskWOL app) must be connected to the same router. A sent signal does not confirm that the computer has started."
+msgstr "オフラインのコンピューターに起動を要求します。起動するコンピューターと、オンラインの別の AirDesk デバイス（AirDesk を実行中のコンピューターまたは AirDeskWOL アプリ）が同じルーターに接続されている必要があります。信号の送信だけでは起動を確認できません。"
+
+msgid "No devices found."
+msgstr "デバイスが見つかりません。"
+
+msgid "Enable Wake-on-LAN on this computer first"
+msgstr "まずこのコンピューターで Wake-on-LAN を有効にしてください"
+
+msgid "Remote boot is disabled for this device"
+msgstr "このデバイスのリモート起動は無効です"
+
+msgid "Remote boot enabled"
+msgstr "リモート起動が有効です"
+
+msgid "Wake PC"
+msgstr "PCを起動"
+
+msgid "The server does not provide a last signal time."
+msgstr "サーバーは最後の信号時刻を提供していません。"
+
+msgid "Wake request sent to available devices. The computer may take a moment to start."
+msgstr "利用可能なデバイスに起動要求を送信しました。コンピューターの起動には時間がかかる場合があります。"
+
+msgid "This computer is already online."
+msgstr "このコンピューターはすでにオンラインです。"
+
+msgid "Remote boot setting updated."
+msgstr "リモート起動の設定を更新しました。"
+
+msgid "Could not refresh the device list: "
+msgstr "デバイス一覧を更新できませんでした: "
+
+msgid "Request failed: "
+msgstr "リクエストに失敗しました: "
+
+msgid "Please wait…"
+msgstr "しばらくお待ちください…"
+
+msgid "Loading..."
+msgstr "読み込み中..."
+
+msgid "Last wake request (UTC):"
+msgstr "最後の起動要求 (UTC):"
+
+msgid "No wake request recorded."
+msgstr "記録された起動要求はありません。"
+
+msgid "Wake request history is unavailable."
+msgstr "起動要求の履歴を利用できません。"
+
+msgid "Wake request sent, but saving its time could not be confirmed."
+msgstr "起動要求を送信しましたが、時刻が保存されたか確認できませんでした。"
+
+msgid "Last device activity"
+msgstr "連携端末の最終アクティビティ"
+
+msgid "Remote boot"
+msgstr "リモート起動"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Sort by {}"
+msgstr "{}で並べ替え"
+
+msgid "Descending"
+msgstr "降順"
+
+msgid "Ascending"
+msgstr "昇順"
+
+msgid "Date modified"
+msgstr "更新日時"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "Upload"
+msgstr "アップロード"
+
+msgid "Queued files"
+msgstr "待機中のファイル"
+
+msgid "Failed transfers"
+msgstr "失敗した転送"
+
+msgid "Successful transfers"
+msgstr "成功した転送"
+
+msgid "Queued"
+msgstr "待機中"
+
+msgid "Transferring"
+msgstr "転送中"
+
+msgid "Completed"
+msgstr "完了"
+
+msgid "Target file already exists"
+msgstr "転送先にファイルが既に存在します"
+
+msgid "‘{}’ already exists on {}."
+msgstr "‘{}’ は {} に既に存在します。"
+
+msgid "Existing"
+msgstr "既存"
+
+msgid "New"
+msgstr "新規"
+
+msgid "This host cannot replace this item. Rename or skip it."
+msgstr "このホストではこの項目を上書きできません。名前を変更するかスキップしてください。"
+
+msgid "Apply to all remaining items in this transfer"
+msgstr "この転送の残りの項目すべてに適用"
+
+msgid "Overwrite if size differs"
+msgstr "サイズが異なる場合に上書き"
+
+msgid "Keep both"
+msgstr "両方を保持"
+
+msgid "Cancel transfer"
+msgstr "転送をキャンセル"
+
+msgid "Ask each time"
+msgstr "毎回確認"
+
+msgid "Asks whether to overwrite, keep both or skip"
+msgstr "上書き・両方を保持・スキップを毎回確認します"
+
+msgid "Open Privacy & Security"
+msgstr "プライバシーとセキュリティを開く"
+
+msgid "Interrupt sent: stops the running command (SIGINT)"
+msgstr "割り込みを送信: 実行中のコマンドを停止します (SIGINT)"
+
+msgid "End of input (EOF) sent: an empty shell prompt logs out"
+msgstr "入力終了 (EOF) を送信: 空のプロンプトではシェルが終了します"
+
+msgid "Suspend sent: pauses the command (resume with fg)"
+msgstr "一時停止を送信: コマンドを停止します (fg で再開)"
+
+msgid "Clear screen"
+msgstr "画面をクリア"
+
+msgid "Search command history"
+msgstr "コマンド履歴を検索"
+
+msgid "Move to start of line"
+msgstr "行頭へ移動"
+
+msgid "Move to end of line"
+msgstr "行末へ移動"
+
+msgid "Delete to start of line"
+msgstr "行頭まで削除"
+
+msgid "Delete to end of line"
+msgstr "行末まで削除"
+
+msgid "Delete previous word"
+msgstr "前の単語を削除"
+
+msgid "Quit signal sent (SIGQUIT)"
+msgstr "終了シグナルを送信 (SIGQUIT)"
+
+msgid "Copied the selection"
+msgstr "選択範囲をコピーしました"
+
+msgid "To stop a command press ⌃C"
+msgstr "コマンドを止めるには ⌃C"
+
+msgid "Nothing selected to copy. To stop a command press ⌃C (Control+C)"
+msgstr "コピーする選択範囲がありません。コマンドを止めるには ⌃C (Control+C) を押してください"
+
+msgid "Pasted"
+msgstr "貼り付けました"
+
+msgid "Select text first to copy it"
+msgstr "コピーするにはまずテキストを選択してください"
+
+msgid "Press Esc to clear it, then Ctrl+C stops a command"
+msgstr "Esc で選択を解除すると Ctrl+C でコマンドを停止できます"
+
+msgid "Right-click · Pasted"
+msgstr "右クリック · 貼り付けました"
+
+msgid "Copied the selection (copy on select)"
+msgstr "選択範囲をコピーしました (選択時に自動コピー)"
+
+msgid "Paste multiple lines?"
+msgstr "複数行を貼り付けますか?"
+
+msgid "The clipboard has {} lines. Each line may run as a separate command."
+msgstr "クリップボードに {} 行あります。各行が個別のコマンドとして実行される場合があります。"
+
+msgid "You can turn this off in terminal settings."
+msgstr "ターミナル設定でオフにできます。"
+
+msgid "Keyboard and clipboard"
+msgstr "キーボードとクリップボード"
+
+msgid "Ctrl+C copies selected text (otherwise stops the command)"
+msgstr "Ctrl+C で選択テキストをコピー (選択がなければコマンドを停止)"
+
+msgid "⌘C copies · ⌃C (Control+C) stops the running command"
+msgstr "⌘C はコピー · ⌃C (Control+C) は実行中のコマンドを停止"
+
+msgid "Copy text as soon as it is selected"
+msgstr "選択したらすぐにコピー"
+
+msgid "Right-click pastes"
+msgstr "右クリックで貼り付け"
+
+msgid "Ask before pasting multiple lines"
+msgstr "複数行を貼り付ける前に確認"
+
+msgid "Explain shortcuts in the status bar"
+msgstr "ショートカットの動作をステータスバーに表示"
+
+msgid "Open administrator terminal"
+msgstr "管理者ターミナルを開く"
+
+msgid "Host terminal failed."
+msgstr "ホストのターミナルを開けませんでした。"
+
+msgid "Host does not support this terminal request."
+msgstr "ホストはこのターミナル要求に対応していません。"
+
+msgid "Administrator terminal requested"
+msgstr "管理者ターミナルを要求済み"
+
+msgid "Open administrator terminal (authentication may be required)"
+msgstr "管理者ターミナルを開く（認証が必要な場合があります）"
+
+msgid "Toolbar icon opacity"
+msgstr "ツールバーアイコンの不透明度"
+
+msgid "Translation and help"
+msgstr "翻訳とヘルプ"
+
+msgid "Found a wrong or missing translation, or want to add your language? Translations are open source. Improve them on GitHub with a pull request, or open an issue to ask for help."
+msgstr "誤りや不足している翻訳を見つけた、またはご自身の言語を追加したい場合：翻訳はオープンソースです。GitHub でプルリクエストを送って改善するか、Issue を作成してサポートを依頼してください。"
+
+msgid "Contribute on GitHub"
+msgstr "GitHub で貢献する"
+
+msgid "Trackpad speed"
+msgstr "トラックパッドの速度"
+
+msgid "Reset speed"
+msgstr "速度をリセット"
+
+msgid "Scroll the remote mouse wheel at 100% zoom"
+msgstr "画面倍率が100%のときにリモートマウスのホイールでスクロール"
+
+msgid "Three-finger drag while zoomed"
+msgstr "拡大中に3本指でドラッグ"
+
+msgid "Move the enlarged screen"
+msgstr "拡大した画面を移動"
+
+msgid "Two-finger tap · Right click\nThree-finger vertical move · Remote scroll at 100%"
+msgstr "2本指でタップ · 右クリック\n3本指で上下に移動 · 100%でリモートスクロール"
+
+msgid "Three-finger drag while zoomed · Move the enlarged screen"
+msgstr "拡大中に3本指でドラッグ · 拡大した画面を移動"
+
+msgid "Scan with your phone to install AirDesk."
+msgstr "スマートフォンでスキャンしてAirDeskをインストールしてください。"
+msgid "Can't rotate the screen."
+msgstr "画面を回転できません。"
+
+msgid "Can't rotate the screen. Rotation works only in full screen."
+msgstr "画面を回転できません。回転はフルスクリーンでのみ使用できます。"
+
+msgid "This phone or tablet connects to your computers. Mobile devices do not have a host feature yet, so they cannot be added as a computer."
+msgstr "このスマートフォン・タブレットからコンピューターに接続します。モバイルにはまだホスト機能がないため、コンピューターとして追加できません。"
+
+msgid "Pro trial"
+msgstr "Pro 無料体験"
+
+msgid "Trial ends {}"
+msgstr "無料体験終了 {}"
+
+msgid "Start 14-day trial"
+msgstr "14日間無料で試す"
+
+msgid "Manage subscription"
+msgstr "サブスクリプションを管理"
+
+msgid "Continue checkout"
+msgstr "決済を続ける"
+
+msgid "Check payment status"
+msgstr "決済状況を確認"

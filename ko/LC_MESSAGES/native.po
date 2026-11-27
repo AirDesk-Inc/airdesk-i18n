@@ -97,6 +97,18 @@ msgstr "8-bit 컬러"
 msgid "10-bit color (SDR)"
 msgstr "10-bit 컬러 (SDR)"
 
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "이 화면에서 설정한 색 형식을 사용할 수 없어 8비트 4:2:0으로 전환했습니다."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "이 화면은 8비트 4:2:0으로 전송 중입니다."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "이 화면을 8비트 4:2:0으로 전환하지 못했습니다."
+
+msgid "Could not switch to this display."
+msgstr "이 화면으로 전환하지 못했습니다."
+
 msgid "Pending"
 msgstr "확인 중"
 
@@ -1652,3 +1664,169 @@ msgstr "클립보드"
 
 msgid "file transfer"
 msgstr "파일 전송"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "일부 항목을 삭제하지 못했습니다. 새로 고쳐 남은 항목을 확인하세요."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "항목을 삭제하지 못했습니다. 다른 프로그램에서 열려 있을 수 있습니다."
+
+msgid "This folder has too many items for this action."
+msgstr "이 작업을 하기에는 폴더의 항목이 너무 많습니다."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "이 기능을 쓰려면 호스트의 AirDesk를 업데이트하세요."
+
+msgid "This file is not text and cannot be edited."
+msgstr "텍스트 파일이 아니라서 편집할 수 없습니다."
+
+msgid "This file's text encoding is not supported."
+msgstr "이 파일의 문자 인코딩은 지원하지 않습니다."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB보다 큰 파일은 편집할 수 없습니다."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "일부 문자는 이 파일의 인코딩으로 저장할 수 없습니다."
+
+msgid "Choose a file."
+msgstr "파일을 선택하세요."
+
+msgid "Deleting…"
+msgstr "삭제 중…"
+
+msgid "Deleted"
+msgstr "삭제했습니다"
+
+msgid "Deleted {count} items"
+msgstr "항목 {count}개를 삭제했습니다"
+
+msgid "Duplicating…"
+msgstr "복제 중…"
+
+msgid "Duplicated as {name}"
+msgstr "{name}(으)로 복제했습니다"
+
+msgid "Opening…"
+msgstr "여는 중…"
+
+msgid "Saving…"
+msgstr "저장 중…"
+
+msgid "Saved"
+msgstr "저장했습니다"
+
+msgid "Another file operation is running."
+msgstr "다른 파일 작업이 진행 중입니다."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "줄 {line}/{lines}, 열 {column}"
+
+msgid "The cut buffer is empty"
+msgstr "잘라낸 내용이 없습니다"
+
+msgid "Nothing to undo"
+msgstr "실행 취소할 내용이 없습니다"
+
+msgid "Nothing to redo"
+msgstr "다시 실행할 내용이 없습니다"
+
+msgid "Not found"
+msgstr "찾을 수 없습니다"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count}곳을 바꿨습니다"
+
+msgid "Enter a line number"
+msgstr "줄 번호를 입력하세요"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "파일을 원격 컴퓨터 쪽에 놓으면 전송됩니다."
+
+msgid "Remote computer"
+msgstr "원격 컴퓨터"
+
+msgid "This computer"
+msgstr "이 컴퓨터"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "관리자 권한 요청을 거절해 원격 부팅 설정을 바꾸지 않았습니다."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows가 아직 원격 부팅 설정을 적용하고 있습니다. 잠시 후 다시 확인하세요."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "원격 부팅 설정을 바꾸지 못했습니다. 다시 시도하거나 장치 관리자에서 직접 켜세요."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "관리자 권한 요청을 거절해 서비스를 변경하지 않았습니다."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "권한 요청을 거절해 자동 시작 설정을 바꾸지 않았습니다."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk 서비스를 설치하지 못했습니다. 다시 시도하거나 AirDesk를 다시 설치하세요."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk 서비스를 제거하지 못했습니다. 다시 시도하세요."
+
+msgid "Could not change start on login."
+msgstr "자동 시작 설정을 바꾸지 못했습니다."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk 서비스를 설치했습니다"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk 서비스를 제거했습니다"
+
+msgid "Start on login turned on"
+msgstr "자동 시작을 켰습니다"
+
+msgid "Start on login turned off"
+msgstr "자동 시작을 껐습니다"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows 관리자 권한 요청을 거절해 업데이트를 설치하지 않았습니다. 다시 시도를 누르거나 AirDesk를 다시 시작하기 전까지는 다시 묻지 않습니다."
+
+msgid "This computer is already online."
+msgstr "이 컴퓨터는 이미 온라인 상태입니다."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "AirDesk 기기에 켜기 요청을 전달했습니다. 잠시 후 컴퓨터의 상태를 확인하세요."
+
+msgid "Last device activity"
+msgstr "연결 기기 마지막 활동"
+
+msgid "Remote boot"
+msgstr "원격 부팅"
+
+msgid "Unknown"
+msgstr "확인 불가"
+
+msgid "{ext} file"
+msgstr "{ext} 파일"
+
+msgid "{count} items"
+msgstr "{count}개 항목"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "파일 {files}개, 폴더 {folders}개. 총 크기: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "원격 컴퓨터가 이 폴더 접근을 막았습니다. Mac이라면 그 컴퓨터의 시스템 설정 → 개인정보 보호 및 보안 → 파일 및 폴더(또는 전체 디스크 접근 권한)에서 AirDesk를 허용하세요."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS가 이 폴더 접근을 막았습니다. 시스템 설정 → 개인정보 보호 및 보안 → 파일 및 폴더(또는 전체 디스크 접근 권한)에서 AirDesk를 허용한 뒤 새로고침하세요."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "이 컴퓨터에서 이 폴더에 대한 접근이 거부되었습니다."
+
+
+msgid "CCTV view"
+msgstr "CCTV 형으로 보기"
+
+msgid "Exit CCTV view"
+msgstr "CCTV 보기 끝내기"
+
+msgid "{count} computers"
+msgstr "컴퓨터 {count}대"

@@ -24,7 +24,7 @@ from pathlib import Path
 LANG = Path(__file__).resolve().parents[1]
 REGISTRY = LANG / "languages.tsv"
 REFERENCE = "ko"
-SOURCE_LANGUAGE = "en"  # msgid language: its catalogs stay empty on purpose
+SOURCE_LANGUAGE = "en"  # msgid language: sync leaves existing English copy alone
 DOMAINS = ("repc", "native")
 REQUIRED_DOMAINS = ("repc",)
 CODE_RE = re.compile(r"^[a-z]{2,3}(-[A-Za-z0-9]+)*$")
@@ -38,10 +38,10 @@ def read_registry():
         if not line or line.startswith("#"):
             continue
         fields = line.split("\t")
-        if len(fields) != 2 or not CODE_RE.match(fields[0]) or not fields[1].strip():
+        if len(fields) != 2 or not CODE_RE.fullmatch(fields[0]) or not fields[1].strip():
             raise SystemExit(f"{REGISTRY}:{number}: expected '<code><TAB><native name>': {line!r}")
         languages.append((fields[0], fields[1]))
-    codes = [code for code, _ in languages]
+    codes = [code.lower() for code, _ in languages]
     if len(set(codes)) != len(codes):
         raise SystemExit(f"{REGISTRY}: duplicate language code")
     if not languages:
@@ -157,12 +157,20 @@ def catalog_failures():
     languages = read_registry()
     if languages[0][0] != REFERENCE:
         failures.append(f"{REGISTRY}: the first language must stay '{REFERENCE}' (stored index 0)")
-    if not catalog_path(REFERENCE, "repc").exists():
-        failures.append(f"{catalog_path(REFERENCE, 'repc')}: the reference catalog is missing")
     for code, _ in languages:
         for domain in DOMAINS:
-            entries, _ = parse_po(catalog_path(code, domain))
+            path = catalog_path(code, domain)
+            entries, order = parse_po(path)
+            if code == REFERENCE and not entries:
+                failures.append(f"{path}: the reference catalog needs at least one translation")
+            seen = set()
+            for key in order:
+                if key in seen:
+                    failures.append(f"{code}/{domain}.po: duplicate entry {key!r}")
+                seen.add(key)
             for (context, msgid), text in entries.items():
+                if code == REFERENCE and not text:
+                    failures.append(f"{code}/{domain}.po: missing reference translation for {(context, msgid)!r}")
                 if text and sorted(PLACEHOLDER_RE.findall(msgid)) != sorted(PLACEHOLDER_RE.findall(text)):
                     failures.append(f"{code}/{domain}.po: placeholders differ for {msgid!r}")
     registered = {code for code, _ in languages}
@@ -178,7 +186,7 @@ def check():
     failures = catalog_failures()
     if failures:
         raise SystemExit("\n".join(failures))
-    print(f"PASS: {len(read_registry())} languages; catalogs present; placeholders match")
+    print(f"PASS: {len(read_registry())} languages; catalog entries and placeholders match")
 
 
 def write_catalog(code, domain, keys, existing):
@@ -188,20 +196,26 @@ def write_catalog(code, domain, keys, existing):
              "# empty msgstr shows English. See README.md."] + header(code, domain)
     for key in keys:
         lines += entry_lines(key, existing.get(key, ""))
-    path.write_text("\n".join(lines), encoding="utf-8")
+    with path.open("w", encoding="utf-8", newline="\n") as out:
+        out.write("\n".join(lines))
 
 
 def add(code, name):
-    if not CODE_RE.match(code):
+    if not CODE_RE.fullmatch(code):
         raise SystemExit(f"invalid language code {code!r} (use BCP 47 like 'fr' or 'pt-BR')")
-    if any(existing == code for existing, _ in read_registry()):
+    if any(not char.isprintable() for char in name) or not name.strip():
+        raise SystemExit("language name must be nonempty text on one registry line")
+    name = name.strip()
+    if any(existing.lower() == code.lower() for existing, _ in read_registry()):
         raise SystemExit(f"{code} is already registered")
     for domain in DOMAINS:
         if catalog_path(code, domain).exists():
             raise SystemExit(f"{catalog_path(code, domain)} already exists")
+    for domain in DOMAINS:
         write_catalog(code, domain, reference_keys(domain), {})
     text = REGISTRY.read_text(encoding="utf-8")
-    REGISTRY.write_text(text + ("" if text.endswith("\n") else "\n") + f"{code}\t{name}\n", encoding="utf-8")
+    with REGISTRY.open("w", encoding="utf-8", newline="\n") as out:
+        out.write(text + ("" if text.endswith("\n") else "\n") + f"{code}\t{name}\n")
     print(f"Added {code} ({name}). Translate the msgstr lines in:")
     for domain in DOMAINS:
         print(f"  {catalog_path(code, domain).relative_to(LANG)}")
@@ -221,7 +235,7 @@ def sync():
             if not path.exists():
                 write_catalog(code, domain, reference_keys(domain), {})
             else:
-                with path.open("a", encoding="utf-8") as out:
+                with path.open("a", encoding="utf-8", newline="\n") as out:
                     out.write("\n" + "\n".join(line for key in missing for line in entry_lines(key, "")))
             print(f"{code}/{domain}.po: added {len(missing)} untranslated msgids")
 

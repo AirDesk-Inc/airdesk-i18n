@@ -16,9 +16,11 @@ tools/catalog.py                 status / check / add / sync (Python 3 stdlib on
 
 - Catalogs are gettext `.po` files. **`msgid` is the English source text.**
   An empty `msgstr` (or a `#, fuzzy` entry) shows English.
-- `en` is the source language, so its `msgstr` lines stay empty.
+- `en` is the source language. The English catalogs may supply alternate
+  wording. `sync` leaves them as they are.
 - `ko` is the reference catalog: it translates every msgid in use, and new
   languages are scaffolded from its msgids.
+- Keep both Korean catalogs complete. Other languages may be partial.
 - `msgctxt` separates one English word that needs two translations
   (for example `Off` as a status value vs. an effect state).
 - Keep `{name}` style placeholders unchanged in translations. Word order may
