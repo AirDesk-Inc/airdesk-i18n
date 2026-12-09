@@ -1090,6 +1090,9 @@ msgstr "VDD 제거"
 msgid "Renderer"
 msgstr "렌더러"
 
+msgid "Renderer changes apply to the next connection. AirDesk uses Direct3D 11 if the selected renderer is unavailable."
+msgstr "렌더러 변경은 다음 연결부터 적용됩니다. 선택한 렌더러를 사용할 수 없으면 Direct3D 11을 사용합니다."
+
 msgid "Requests HDR-aware capture and color handling when supported."
 msgstr "지원되는 경우 HDR을 고려한 캡처와 색상 처리를 요청합니다."
 
@@ -8959,3 +8962,18 @@ msgstr "결제 이어서 진행"
 
 msgid "Check payment status"
 msgstr "결제 상태 확인"
+
+msgid "Select a shared USB device in the remote toolbar."
+msgstr "원격 툴바에서 공유된 USB 장치를 선택하세요."
+
+msgid "usbip-win2 receive driver is ready"
+msgstr "usbip-win2 수신 드라이버가 준비되었습니다"
+
+msgid "usbip-win2 receives USB devices on this PC. Share the device on the PC it is plugged into."
+msgstr "usbip-win2는 이 PC에서 USB 장치를 받아 연결합니다. 장치를 꽂은 PC에서 해당 장치를 공유하세요."
+
+msgid "Automatic flicker compatibility"
+msgstr "화면 떨림 자동 호환 모드"
+
+msgid "Applies to the next connection. Uses compatibility mode for 8-bit SDR and standard presentation for HDR and 10-bit video."
+msgstr "다음 연결부터 8비트 SDR은 호환 방식으로, HDR과 10비트 영상은 일반 방식으로 자동 표시합니다."
