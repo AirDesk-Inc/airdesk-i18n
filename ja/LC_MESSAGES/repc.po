@@ -439,6 +439,12 @@ msgstr "クライアントがホストのコンピューターを操作できま
 msgid "Clipboard file rate"
 msgstr "クリップボードのファイル転送速度"
 
+msgid "Clipboard file bandwidth share"
+msgstr "クリップボードのファイル転送帯域の割合"
+
+msgid "Maximum share for clipboard files while video is active. Input and video keep priority."
+msgstr "映像の配信中にファイル転送に使える帯域の上限です。入力と映像が優先されます。"
+
 msgid "Clipboard file send rate in KB/s (0 = Auto). Auto adjusts to connection quality and reduces speed when video or the network is congested."
 msgstr "クリップボードのファイル転送速度（KB/s、0 = 自動）です。自動モードは接続品質に応じて速度を調整し、映像やネットワークが混雑すると減速します。"
 
