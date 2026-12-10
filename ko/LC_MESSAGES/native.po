@@ -470,6 +470,12 @@ msgstr "화면 "
 msgid " · Connected"
 msgstr " · 연결됨"
 
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows 호스트 서비스가 이 컴퓨터를 등록하기를 기다리는 중입니다."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "이 컴퓨터의 공유 설정을 저장하지 못했습니다."
+
 msgid "Could not save debug mode."
 msgstr "디버그 모드를 저장하지 못했습니다."
 
@@ -1869,6 +1875,36 @@ msgstr "원격 PC에 공유된 USB 장치가 없습니다."
 
 msgid "Other USB devices on this PC"
 msgstr "이 PC의 기타 USB 장치"
+
+msgid "This PC"
+msgstr "이 PC"
+
+msgid "Remote PC"
+msgstr "원격 PC"
+
+msgid "Searching this PC…"
+msgstr "이 PC의 USB 장치 검색 중…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "원격 PC의 기타 USB 장치"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "원격 PC의 Windows 잠금을 해제하세요."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "원격 USB를 사용하려면 입력 및 파일 전송 권한이 필요합니다."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "원격 PC에서 USB 장치 검색을 지원하지 않습니다."
+
+msgid "Remote USB search timed out."
+msgstr "원격 PC의 USB 장치 검색 시간이 초과됐습니다."
+
+msgid "Remote USB search failed."
+msgstr "원격 PC의 USB 장치를 검색하지 못했습니다."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "연결된 장치를 보려면 원격 PC의 AirDesk를 업데이트하세요."
 
 msgid "Share a device locally to send it."
 msgstr "장치를 보내려면 이 PC에서 먼저 공유하세요."

@@ -464,6 +464,12 @@ msgstr "画面 "
 msgid " · Connected"
 msgstr " · 接続中"
 
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows ホストサービスによるこのコンピューターの登録を待っています。"
+
+msgid "Could not save this computer's sharing setting."
+msgstr "このコンピューターの共有設定を保存できませんでした。"
+
 msgid "Could not save debug mode."
 msgstr "デバッグモードを保存できませんでした。"
 
@@ -1869,6 +1875,36 @@ msgstr "リモート PC で共有されている USB デバイスはありませ
 
 msgid "Other USB devices on this PC"
 msgstr "この PC のその他の USB デバイス"
+
+msgid "This PC"
+msgstr "この PC"
+
+msgid "Remote PC"
+msgstr "リモート PC"
+
+msgid "Searching this PC…"
+msgstr "この PC を検索中…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "リモート PC のその他の USB デバイス"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "リモート PC の Windows デスクトップのロックを解除してください。"
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "リモート USB には入力とファイル転送の権限が必要です。"
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "リモート PC は USB デバイスの検索に対応していません。"
+
+msgid "Remote USB search timed out."
+msgstr "リモート PC の USB 検索がタイムアウトしました。"
+
+msgid "Remote USB search failed."
+msgstr "リモート PC の USB デバイスを検索できませんでした。"
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "接続済みのデバイスを表示するには、リモート PC の AirDesk を更新してください。"
 
 msgid "Share a device locally to send it."
 msgstr "送るには、この PC でデバイスを共有してください。"
