@@ -1956,3 +1956,123 @@ msgstr "설정 → 호스팅 → USB/IP 설치"
 
 msgid "The receiving PC needs USB/IP."
 msgstr "받는 PC에도 USB/IP가 필요합니다."
+
+msgid "Share and send"
+msgstr "공유하고 보내기"
+
+msgid "Not shared"
+msgstr "공유 안 함"
+
+msgid "Preparing USB device…"
+msgstr "USB 장치 준비 중…"
+
+msgid "Reconnect this session"
+msgstr "이번 세션 자동 재연결"
+
+msgid "Reconnecting"
+msgstr "재연결 중"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "원격 PC 소유자에게 공유를 요청하세요."
+
+msgid "USB permissions required."
+msgstr "USB 권한이 필요합니다."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "입력, 키보드, 마우스 및 파일 전송"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Share this USB device?"
+msgstr "이 USB 장치를 공유할까요?"
+
+msgid "Device"
+msgstr "장치"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "세션이 끝나도 이 장치는 계속 공유됩니다. USB/IP 서비스에 연결할 수 있는 다른 컴퓨터에서도 접근할 수 있습니다. 원격에서 사용 중일 때는 이 PC에서 사용할 수 없습니다."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "공유를 중지하려면 usbipd list로 버스 ID를 확인한 뒤 관리자 권한으로 다음 명령을 실행하세요."
+
+msgid "USB sharing was cancelled."
+msgstr "USB 공유 요청을 취소했습니다."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB 장치가 변경되었습니다. 목록을 새로 고친 후 다시 시도하세요."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB 공유에 실패했습니다. USB/IP 서비스를 확인하고 목록을 새로 고치세요."
+
+msgid "This USB device is already in use"
+msgstr "이미 사용 중인 USB 장치입니다."
+
+msgid "The host USB connection limit was reached"
+msgstr "호스트의 USB 연결 한도에 도달했습니다."
+
+msgid "This USB session is already open"
+msgstr "이미 열린 USB 세션입니다."
+
+msgid "The USB device check timed out"
+msgstr "USB 장치 확인 시간이 초과되었습니다."
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP 장치 확인을 시작할 수 없습니다."
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "받는 PC의 USB/IP를 확인하고 목록을 새로 고치세요."
+
+msgid "USB device connection stopped"
+msgstr "USB 장치 연결이 중단되었습니다."
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB 장치에 다시 연결하지 못했습니다. 목록을 새로 고친 후 다시 시도하세요."
+
+msgid "USB device connection requested"
+msgstr "USB 장치 연결을 요청했습니다."
+
+msgid "USB device disconnected"
+msgstr "USB 장치 연결이 해제되었습니다."
+
+msgid "USB device connected"
+msgstr "USB 장치가 연결되었습니다."
+
+msgid "USB device connection timed out"
+msgstr "USB 장치 연결 시간이 초과되었습니다."
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "새 장치를 연결하려면 기존 USB 장치의 연결을 해제하세요."
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "이 ID로 공유하는 장치가 없습니다. 다시 검색하세요."
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP를 사용하려면 Pro 멤버십과 키보드, 마우스, 파일 전송 권한이 필요합니다."
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP 공유에는 활성 Windows 데스크톱이 필요합니다."
+
+msgid "USB/IP export is no longer available"
+msgstr "더 이상 USB/IP 공유를 사용할 수 없습니다."
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP가 준비되지 않았습니다."
+
+msgid "This USB device is already connected or connecting"
+msgstr "이미 연결되었거나 연결 중인 USB 장치입니다."
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "이전 USB 장치의 연결 해제가 끝날 때까지 기다려 주세요."
+
+msgid "Administrator permission was declined."
+msgstr "관리자 권한 요청을 거절했습니다."
+
+msgid "Unable to identify the receiving PC."
+msgstr "받는 PC를 확인할 수 없습니다."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "공유가 유지될 수 있습니다. USB 장치 목록을 확인하세요."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "전달을 취소했습니다. USB 공유가 유지되는지 확인하세요."

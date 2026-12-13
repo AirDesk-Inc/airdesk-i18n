@@ -1956,3 +1956,123 @@ msgstr "設定 → ホスティング → USB/IP をインストール"
 
 msgid "The receiving PC needs USB/IP."
 msgstr "受信側の PC にも USB/IP が必要です。"
+
+msgid "Share and send"
+msgstr "共有して送信"
+
+msgid "Not shared"
+msgstr "未共有"
+
+msgid "Preparing USB device…"
+msgstr "USB デバイスを準備中…"
+
+msgid "Reconnect this session"
+msgstr "このセッションで再接続"
+
+msgid "Reconnecting"
+msgstr "再接続中"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "リモート PC の所有者に共有を依頼してください。"
+
+msgid "USB permissions required."
+msgstr "USB の権限が必要です。"
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "入力、キーボード、マウス、ファイル転送"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Share this USB device?"
+msgstr "この USB デバイスを共有しますか？"
+
+msgid "Device"
+msgstr "デバイス"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "セッション終了後もこのデバイスは共有されます。USB/IP サービスに接続できる他のコンピューターからもアクセスできる場合があります。リモートで使用中はこの PC では使用できません。"
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "共有を停止するには usbipd list でバス ID を確認してから、管理者として次のコマンドを実行してください。"
+
+msgid "USB sharing was cancelled."
+msgstr "USB の共有リクエストをキャンセルしました。"
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB デバイスが変わりました。一覧を更新してもう一度お試しください。"
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB の共有に失敗しました。USB/IP サービスを確認し、一覧を更新してください。"
+
+msgid "This USB device is already in use"
+msgstr "この USB デバイスは使用中です。"
+
+msgid "The host USB connection limit was reached"
+msgstr "ホストの USB 接続数が上限に達しました。"
+
+msgid "This USB session is already open"
+msgstr "この USB セッションはすでに開いています。"
+
+msgid "The USB device check timed out"
+msgstr "USB デバイスの確認がタイムアウトしました。"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP デバイスの確認を開始できませんでした。"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "受信側の PC で USB/IP を確認し、一覧を更新してください。"
+
+msgid "USB device connection stopped"
+msgstr "USB デバイスの接続が停止しました。"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB デバイスに再接続できませんでした。一覧を更新してもう一度お試しください。"
+
+msgid "USB device connection requested"
+msgstr "USB デバイスの接続を要求しました。"
+
+msgid "USB device disconnected"
+msgstr "USB デバイスの接続を解除しました。"
+
+msgid "USB device connected"
+msgstr "USB デバイスに接続しました。"
+
+msgid "USB device connection timed out"
+msgstr "USB デバイスの接続がタイムアウトしました。"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "別の USB デバイスを接続するには、接続中のデバイスを切断してください。"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "この ID の USB デバイスは共有されていません。もう一度検索してください。"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP には Pro メンバーシップとキーボード、マウス、ファイル転送の権限が必要です。"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP の共有にはアクティブな Windows デスクトップが必要です。"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP の共有が利用できなくなりました。"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP の準備ができていません。"
+
+msgid "This USB device is already connected or connecting"
+msgstr "この USB デバイスは接続済みか接続中です。"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "前の USB デバイスの切断が完了するまでお待ちください。"
+
+msgid "Administrator permission was declined."
+msgstr "管理者権限の要求が拒否されました。"
+
+msgid "Unable to identify the receiving PC."
+msgstr "受信側の PC を確認できません。"
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "共有が有効な場合があります。USB デバイス一覧を確認してください。"
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "転送をキャンセルしました。USB の共有状態を確認してください。"
