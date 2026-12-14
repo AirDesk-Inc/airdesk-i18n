@@ -7953,6 +7953,24 @@ msgstr "ファイルを送信しました。旧バージョンは保存確認に
 msgid "No file transfer started. Check that files are copied on the host."
 msgstr "ファイルの受信が始まりませんでした。ホストでファイルをコピーしたか確認してください。"
 
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ファイルが見つかりません。ホストでファイルをコピーしてから再試行してください。"
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ホストのクリップボードを読み取れませんでした。ファイルをコピーし直して再試行してください。"
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "ホストがコピーされたファイルにアクセスできませんでした。ファイルのアクセス権を確認してください。"
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "一度に選択できるファイルとフォルダーは合計256個までです。"
+
+msgid "Sign in on the host and try again."
+msgstr "ホストにログインしてから再試行してください。"
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "ホストでファイル転送を開始できませんでした。もう一度お試しください。"
+
 msgid "Requested clipboard files from the host"
 msgstr "ホストにクリップボードのファイルを要求しました"
 
