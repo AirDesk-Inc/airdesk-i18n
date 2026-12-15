@@ -3765,8 +3765,8 @@ msgstr "가상 디스플레이를 위해 AirDesk와 함께 설치됩니다."
 msgid "Virtual tablet driver"
 msgstr "가상 태블릿 드라이버"
 
-msgid "Install on this host to receive pressure-sensitive pen input from Pro clients."
-msgstr "Pro 클라이언트의 필압 입력을 받으려면 이 호스트에 설치하세요."
+msgid "Optional driver for pen pressure from Pro clients. USB/IP works without this tablet driver."
+msgstr "Pro 클라이언트의 필압을 받는 선택 설치 드라이버입니다. USB/IP를 사용하면 이 태블릿 드라이버는 필요 없습니다."
 
 msgid "Remote printer driver"
 msgstr "원격 프린터 드라이버"
@@ -9109,6 +9109,12 @@ msgstr "Windows 앱 제어가 USB/IP 설치를 차단했습니다. 관리자에�
 
 msgid "Virtual USB input"
 msgstr "가상 USB 입력"
+
+msgid "With usbip-win2 installed on this PC and one display in use, Pro clients can send pen pressure. If the USB pen is unavailable, AirDesk uses standard pen input."
+msgstr "이 PC에 usbip-win2를 설치하고 모니터 한 대만 사용할 때 Pro 클라이언트의 필압을 받을 수 있습니다. 가상 USB 펜을 사용할 수 없으면 기본 펜 입력으로 전환됩니다."
+
+msgid "Turn on Input to enable virtual USB input."
+msgstr "가상 USB 입력을 사용하려면 ‘입력’을 켜세요."
 
 msgid "Can’t reach AirDesk"
 msgstr "AirDesk에 연결할 수 없어요"

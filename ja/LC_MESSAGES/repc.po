@@ -3412,8 +3412,8 @@ msgstr "仮想ディスプレイ用にAirDeskと一緒にインストールさ�
 msgid "Virtual tablet driver"
 msgstr "仮想タブレットドライバー"
 
-msgid "Install on this host to receive pressure-sensitive pen input from Pro clients."
-msgstr "Proクライアントから筆圧入力を受信するには、このホストにインストールしてください。"
+msgid "Optional driver for pen pressure from Pro clients. USB/IP works without this tablet driver."
+msgstr "Proクライアントから筆圧を受信するためのオプションです。USB/IPを使う場合、このタブレットドライバーは不要です。"
 
 msgid "Remote printer driver"
 msgstr "リモートプリンタードライバー"
@@ -9035,6 +9035,12 @@ msgstr "Windows アプリ制御により USB/IP のインストールがブロ�
 
 msgid "Virtual USB input"
 msgstr "仮想 USB 入力"
+
+msgid "With usbip-win2 installed on this PC and one display in use, Pro clients can send pen pressure. If the USB pen is unavailable, AirDesk uses standard pen input."
+msgstr "このPCにusbip-win2をインストールし、ディスプレイを1台だけ使用すると、Proクライアントから筆圧を受信できます。仮想USBペンが使えない場合は通常のペン入力に切り替わります。"
+
+msgid "Turn on Input to enable virtual USB input."
+msgstr "仮想USB入力を使うには「入力」をオンにしてください。"
 
 msgid "Can’t reach AirDesk"
 msgstr "AirDesk に接続できません"

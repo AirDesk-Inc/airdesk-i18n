@@ -3314,8 +3314,8 @@ msgstr "Installed with AirDesk for virtual displays."
 msgid "Virtual tablet driver"
 msgstr "Virtual tablet driver"
 
-msgid "Install on this host to receive pressure-sensitive pen input from Pro clients."
-msgstr "Install on this host to receive pressure-sensitive pen input from Pro clients."
+msgid "Optional driver for pen pressure from Pro clients. USB/IP works without this tablet driver."
+msgstr "Optional driver for pen pressure from Pro clients. USB/IP works without this tablet driver."
 
 msgid "Remote printer driver"
 msgstr "Remote printer driver"
@@ -5024,6 +5024,12 @@ msgstr "Windows App Control blocked USB/IP setup. Contact your administrator to 
 
 msgid "Virtual USB input"
 msgstr "Virtual USB input"
+
+msgid "With usbip-win2 installed on this PC and one display in use, Pro clients can send pen pressure. If the USB pen is unavailable, AirDesk uses standard pen input."
+msgstr "With usbip-win2 installed on this PC and one display in use, Pro clients can send pen pressure. If the USB pen is unavailable, AirDesk uses standard pen input."
+
+msgid "Turn on Input to enable virtual USB input."
+msgstr "Turn on Input to enable virtual USB input."
 
 msgid "Can’t reach AirDesk"
 msgstr "Can’t reach AirDesk"
