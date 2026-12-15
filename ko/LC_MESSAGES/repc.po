@@ -868,6 +868,33 @@ msgstr "호환성이 떨어지거나 인코더 처리가 복잡해질 수 있습
 msgid "Microphone"
 msgstr "마이크"
 
+msgid "Host microphone unavailable"
+msgstr "호스트 마이크 수신 불가"
+
+msgid "Host microphone ready"
+msgstr "호스트 마이크 수신 준비 완료"
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "호스트의 ‘클라이언트 마이크 받기’를 확인하세요. Windows에서는 AirDesk USB/IP가 필요합니다."
+
+msgid "Receive client microphone"
+msgstr "클라이언트 마이크 받기"
+
+msgid "AirDesk connects a USB microphone while sharing. If an app uses a fixed input, select AirDesk Microphone."
+msgstr "공유 중에는 USB 마이크가 연결됩니다. 입력 장치를 직접 지정하는 앱에서는 AirDesk Microphone을 선택하세요."
+
+msgid "During sharing, AirDesk uses the virtual microphone as the default input. For apps with a fixed input, choose BlackHole 2ch when using BlackHole."
+msgstr "공유 중에는 가상 마이크를 기본 입력으로 설정합니다. 입력을 직접 지정하는 앱에서는 BlackHole 2ch를 선택하세요."
+
+msgid "Download AirDesk USB/IP"
+msgstr "AirDesk USB/IP 다운로드"
+
+msgid "Get BlackHole 2ch"
+msgstr "BlackHole 2ch 다운로드"
+
+msgid "Start hosting, then turn on microphone sharing on the client."
+msgstr "내 PC 공유를 시작한 뒤 클라이언트에서 마이크 공유를 켜세요."
+
 msgid "Min QP"
 msgstr "최소 QP"
 
@@ -2410,8 +2437,8 @@ msgstr "스테레오 Opus 오디오는 512 kbps로 전송합니다. 서라운드
 msgid "Enable microphone on both computers. Install VB-CABLE on a Windows host or BlackHole 2ch on a Mac host, then select that virtual microphone in the app receiving your voice."
 msgstr "양쪽 컴퓨터에서 마이크를 켜세요. Windows 호스트에는 VB-CABLE, Mac 호스트에는 BlackHole 2ch를 설치한 뒤, 음성을 사용할 앱에서 해당 가상 마이크를 선택하세요."
 
-msgid "This host's virtual microphone is unavailable. Check the installed audio device."
-msgstr "이 호스트의 가상 마이크를 사용할 수 없습니다. 설치된 오디오 장치를 확인하세요."
+msgid "The microphone is unavailable. Check the host's input device or USB/IP setup."
+msgstr "마이크를 사용할 수 없습니다. 호스트의 입력 장치 또는 USB/IP 설치 상태를 확인하세요."
 
 msgid "Microphone ready. Echo cancellation is not active yet."
 msgstr "마이크 준비 완료 · 에코 제거가 아직 활성화되지 않았습니다."
@@ -9007,6 +9034,48 @@ msgstr "다음 연결부터 8비트 SDR은 호환 방식으로, HDR과 10비트 
 
 msgid "Install USB/IP"
 msgstr "USB/IP 설치"
+
+msgid "Install USB/IP for microphone sharing"
+msgstr "마이크 공유를 위한 USB/IP 설치"
+
+msgid "To receive the client microphone on this PC, install the usbip-win2 driver. Run the installer and approve the Windows administrator prompt."
+msgstr "이 PC에서 클라이언트 마이크를 받으려면 usbip-win2 드라이버가 필요합니다. 설치 파일을 실행하고 Windows 관리자 권한 요청을 승인하세요."
+
+msgid "After installation, enable “Receive client microphone” in Settings → Host Network / Audio, then retry sharing in the remote toolbar."
+msgstr "설치 후 설정 → 호스트 네트워크 / 오디오에서 ‘클라이언트 마이크 받기’를 켠 다음 원격 툴바에서 마이크 공유를 다시 시도하세요."
+
+msgid "Enable “Receive client microphone” in Settings → Host Network / Audio, then share the microphone in the remote toolbar."
+msgstr "설정 → 호스트 네트워크 / 오디오에서 ‘클라이언트 마이크 받기’를 켠 다음 원격 툴바에서 마이크를 공유하세요."
+
+msgid "Install USB/IP to receive devices"
+msgstr "USB 장치를 받으려면 USB/IP를 설치하세요"
+
+msgid "This PC needs the usbip-win2 driver. Select Install USB/IP or run the installer below. Approve the Windows administrator prompt."
+msgstr "이 PC에 usbip-win2 수신 드라이버가 필요합니다. ‘USB/IP 설치’를 누르거나 아래 링크에서 설치 파일을 받아 실행한 뒤 Windows 관리자 권한 요청을 승인하세요."
+
+msgid "This PC needs the usbip-win2 driver. Download and run the installer below, then approve the Windows administrator prompt."
+msgstr "이 PC에 usbip-win2 수신 드라이버가 필요합니다. 아래 링크에서 설치 파일을 받아 실행한 뒤 Windows 관리자 권한 요청을 승인하세요."
+
+msgid "Download the AirDesk USB/IP installer"
+msgstr "AirDesk USB/IP 설치 파일 다운로드"
+
+msgid "After setup, refresh USB in the remote toolbar."
+msgstr "설치 후 원격 화면 툴바에서 USB 목록을 새로 고치세요."
+
+msgid "Refresh USB in the remote toolbar and send the device again."
+msgstr "원격 화면 툴바에서 USB 목록을 새로 고친 뒤 장치를 다시 보내세요."
+
+msgid "Enable temporary sharing"
+msgstr "임시 공유 켜기"
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "usbipd-win 5.3.0을 확인할 수 없습니다. 버전, 서명, 설치 경로를 확인하세요."
+
+msgid "Run setup on this PC to share USB devices until the remote session ends."
+msgstr "이 PC에서 설정을 마치면 원격 세션이 끝날 때까지 USB 장치를 공유할 수 있습니다."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "USB 임시 공유가 아직 꺼져 있습니다. 다른 USB/IP 연결을 종료하고 서비스와 방화벽 설정을 확인하세요."
 
 msgid "USB sharing endpoint is reachable"
 msgstr "USB 공유 엔드포인트에 연결할 수 있음"

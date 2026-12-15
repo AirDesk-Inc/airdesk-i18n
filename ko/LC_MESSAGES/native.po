@@ -1972,6 +1972,9 @@ msgstr "원격 PC에 USB/IP가 없으면 설치하세요."
 msgid "Settings → Hosting → Install USB/IP"
 msgstr "설정 → 호스팅 → USB/IP 설치"
 
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "이 PC에서 설정 → 호스팅 → USB/IP로 이동해 임시 공유를 켜세요."
+
 msgid "The receiving PC needs USB/IP."
 msgstr "받는 PC에도 USB/IP가 필요합니다."
 
@@ -2002,8 +2005,89 @@ msgstr "입력, 키보드, 마우스 및 파일 전송"
 msgid "Cancel"
 msgstr "취소"
 
-msgid "Share this USB device?"
-msgstr "이 USB 장치를 공유할까요?"
+msgid "Send as mic"
+msgstr "마이크로 보내기"
+
+msgid "The whole USB device moves."
+msgstr "USB 장치 전체가 이동합니다."
+
+msgid "Sets the remote default input."
+msgstr "원격 기본 마이크로 설정"
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB 마이크를 원격 PC의 기본 입력으로 설정했습니다."
+
+msgid "Share microphone"
+msgstr "마이크 공유"
+
+msgid "Stop sharing microphone"
+msgstr "마이크 공유 중지"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "이 마이크를 원격 PC에 공유하고 있습니다."
+
+msgid "Microphone sharing stopped."
+msgstr "마이크 공유를 중지했습니다."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "호스트의 ‘클라이언트 마이크 받기’를 확인하세요. Windows에서는 AirDesk USB/IP가 필요합니다."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "마이크를 공유하려면 호스트의 AirDesk를 업데이트하세요."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "마이크를 공유하려면 오디오 권한이 필요합니다."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "마이크 연결 상태와 마이크 사용 권한을 확인하세요."
+
+msgid "Checking the remote microphone…"
+msgstr "원격 PC의 마이크 수신 상태를 확인하는 중…"
+
+msgid "Host microphone unavailable"
+msgstr "호스트 마이크 수신 불가"
+
+msgid "Host microphone ready"
+msgstr "호스트 마이크 수신 준비 완료"
+
+msgid "USB audio"
+msgstr "USB 오디오"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP 설정 필요"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "장치를 선택하면 이 PC에서 USB/IP 설정을 시작합니다."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP를 설정하고 이 장치를 공유할까요?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "관리자 승인 후 USB/IP 설정을 마치면 이 장치를 공유합니다. 설정 중 USB 허브가 재시작되고 공유 서비스가 필요할 때만 켜지도록 바뀔 수 있습니다."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "이 장치의 마이크와 스피커가 함께 이동합니다. 자동으로 선택되지 않으면 원격 PC의 소리 → 입력에서 마이크를 선택하세요."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "원격 PC에서 사용하는 동안에는 이 PC에서 장치를 사용할 수 없습니다. 원격 연결을 끊으면 공유도 종료됩니다."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB 오디오가 연결됐습니다. 원격 PC의 소리 → 입력에서 마이크를 선택하세요."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "usbipd-win 5.3.0을 확인할 수 없습니다. 버전, 서명, 설치 경로를 확인하세요."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Windows를 다시 시작하면 USB/IP 설정이 완료됩니다."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows 앱 제어에서 USB/IP 설치를 차단했습니다. 관리자에게 문의하세요."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP 설정에 실패했습니다. 설정 → 호스팅에서 USB/IP 상태를 확인하세요."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "USB 임시 공유가 아직 꺼져 있습니다. 다른 USB/IP 연결을 종료하고 서비스와 방화벽 설정을 확인하세요."
 
 msgid "Device"
 msgstr "장치"
@@ -2052,6 +2136,18 @@ msgstr "AirDesk · USB 공유 요청"
 
 msgid "Review the request in the AirDesk main window."
 msgstr "AirDesk 메인 창에서 요청을 확인해 주세요."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · 마이크 공유 설정 필요"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "마이크 소리를 받으려면 AirDesk 메인 창에서 USB/IP 드라이버를 설치하세요."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP 수신 드라이버 설치 필요"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB 장치를 받으려면 AirDesk 메인 창을 열고 드라이버를 설치하세요."
 
 msgid "AirDesk · USB sharing"
 msgstr "AirDesk · USB 공유"
