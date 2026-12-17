@@ -550,6 +550,12 @@ msgstr "현재 설정: "
 msgid "Dark"
 msgstr "다크"
 
+msgid "System audio (PipeWire)"
+msgstr "시스템 오디오(PipeWire)"
+
+msgid "System audio (PulseAudio)"
+msgstr "시스템 오디오(PulseAudio)"
+
 msgid "Default audio output"
 msgstr "기본 오디오 출력"
 
@@ -3333,6 +3339,9 @@ msgstr "연결 관리"
 
 msgid "Manage permissions for each device connected to this PC."
 msgstr "이 PC에 연결한 기기별 권한을 관리합니다."
+
+msgid "1 connection"
+msgstr "1개 연결"
 
 msgid "{} connections"
 msgstr "{}개 연결"
@@ -9238,3 +9247,39 @@ msgstr "마이크 수신 및 에코 제거 준비 완료"
 
 msgid "Ready to receive microphone audio. Echo cancellation is not active yet."
 msgstr "마이크 수신 준비 완료 · 에코 제거가 아직 활성화되지 않았습니다."
+
+msgid "Share clipboard on Wayland"
+msgstr "Wayland에서 클립보드 공유"
+
+msgid "Starts next time you host. GNOME may ask for confirmation. Turn off to stop now."
+msgstr "다음 호스팅부터 적용되며 GNOME이 승인을 요청할 수 있습니다. 끄면 즉시 중단됩니다."
+
+msgid "Save diagnostic logs"
+msgstr "진단 로그 저장"
+
+msgid "Review recent app logs and save a UTF-8 text file in a folder you choose. AirDesk does not upload this file."
+msgstr "최근 앱 로그를 확인하고 선택한 폴더에 UTF-8 텍스트 파일로 저장하세요. 에어데스크는 이 파일을 업로드하지 않습니다."
+
+msgid "Some personal data may remain after masking. Review the preview before saving or sharing."
+msgstr "자동으로 가린 후에도 일부 개인정보가 남을 수 있습니다. 저장하거나 공유하기 전에 미리보기를 확인하세요."
+
+msgid "Log preview"
+msgstr "로그 미리보기"
+
+msgid "I agree to save the logs shown above to a file."
+msgstr "위에 표시된 로그를 파일로 저장하는 데 동의합니다."
+
+msgid "Saved in the selected folder."
+msgstr "선택한 폴더에 저장했습니다."
+
+msgid "Saved file name"
+msgstr "저장된 파일 이름"
+
+msgid "Privacy policy"
+msgstr "개인정보 처리방침"
+
+msgid "Saving logs…"
+msgstr "로그 저장 중…"
+
+msgid "Choose folder and save…"
+msgstr "폴더 선택 후 저장…"

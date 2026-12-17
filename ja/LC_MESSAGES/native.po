@@ -384,7 +384,7 @@ msgid "Clipboard file sharing"
 msgstr "クリップボード経由のファイル共有"
 
 msgid "Send clipboard files"
-msgstr "ファイルを送信（クリップボード）"
+msgstr "コピーしたファイルを送信"
 
 msgid "File transfer list"
 msgstr "ファイル転送一覧"
@@ -1206,7 +1206,7 @@ msgid "More than 10 files. Compressing them into a ZIP before sending is recomme
 msgstr "ファイルが10件を超えています。ZIPに圧縮してから送信することをお勧めします。選択数: {detail}"
 
 msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
-msgstr "ファイル/フォルダー {count}件の保存を確認しました · Downloads/AirDesk"
+msgstr "ダウンロード/AirDesk に{count}件保存しました"
 
 msgid "Sending files…"
 msgstr "ファイルを送信中…"
@@ -2365,3 +2365,182 @@ msgstr "PDF が選択されませんでした。"
 
 msgid "PDF saved on the host. Printing did not start."
 msgstr "ホストに PDF を保存しました。印刷は開始されませんでした。"
+
+msgid "Screenshot saved: {filename}"
+msgstr "スクリーンショットを保存しました（{filename}）"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "現在の画面をキャプチャできませんでした。"
+
+msgid "Could not save the screenshot."
+msgstr "スクリーンショットを保存できませんでした。"
+
+msgid "Could not verify the saved screenshot."
+msgstr "保存したスクリーンショットを確認できませんでした。"
+
+msgid "Could not save the screenshot details."
+msgstr "スクリーンショットの情報を保存できませんでした。"
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "スクリーンショットをクリップボードにコピーできませんでした。"
+
+msgid "Screenshot copied to clipboard"
+msgstr "スクリーンショットをクリップボードにコピーしました。"
+
+msgid "Could not open the captures folder."
+msgstr "キャプチャフォルダーを開けませんでした。"
+
+msgid "Captures folder opened"
+msgstr "キャプチャフォルダーを開きました。"
+
+msgid "Recording started: {folder}"
+msgstr "録画を開始しました（{folder}）"
+
+msgid "Recording stopped"
+msgstr "録画を停止しました。"
+
+msgid "Recording disabled by host policy"
+msgstr "ホストが録画を許可していません。"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "設定した保存容量の上限に達したため、録画を停止しました。"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "映像を保存できなかったため、録画を停止しました。"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "動画ファイルに書き込めなかったため、録画を停止しました。"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "リモート入力には /dev/uinput へのアクセス権が必要です。5秒ごとに再試行します。"
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "リモート入力に必要な uinput モジュールを確認してください。5秒ごとに再試行します。"
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "リモート入力には X11 画面へのアクセスが必要です。5秒ごとに再試行します。"
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "リモート入力を使用できません。5秒ごとに再試行します。"
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "このリモート入力方式を使用できません。入力設定とインストール済みのバージョンを確認してください。"
+
+#. File drops and monitor overview notifications
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "送信できません。有効なパスのファイルを256個まで選択してください。"
+
+msgid "Unable to read the dropped file path."
+msgstr "ドロップしたファイルのパスを読み取れません。"
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "モニター一覧を表示するには、Pro以上のプランでデスクトップに接続してください。"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ホストがモニター一覧に対応しているか確認できませんでした。"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "モニター一覧に必要な元の画面サイズを確認できません。"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "前のモニター一覧を閉じた後、元の画面に戻るまでお待ちください。"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "画面の切り替えが終わってからモニター一覧を開いてください。"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "画面の復元がタイムアウトしました。保存済みの設定は維持されます。"
+
+msgid "Monitor overview source request timed out"
+msgstr "モニター一覧の元の画面の取得がタイムアウトしました。"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "モニター一覧を閉じた後に画面を復元できませんでした。{detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "元の画面に戻せませんでした。保存済みの設定は維持されます。"
+
+msgid "Monitor overview window is not ready"
+msgstr "モニター一覧のウィンドウはまだ準備中です。"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "最初の映像が表示されてからモニター一覧を開いてください。"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "モニター一覧でリモート入力を開始できません。"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "モニター一覧で画面を読み込めませんでした。{detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ホストが元の画面を復元するのを待っています。"
+
+#. Linux desktop screen sharing status
+msgid "No video"
+msgstr "映像なし"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "画面共有が承認されませんでした。すべてのリモート接続を切断し、再接続してからこのコンピューターで画面共有を許可してください。"
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "画面共有が終了しました。すべてのリモート接続を切断し、再接続して画面共有をもう一度リクエストしてください。"
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "画面共有のリクエストがタイムアウトしました。すべてのリモート接続を切断し、再接続してください。"
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "ウィンドウを共有できません。デスクトップ環境が個別のウィンドウの共有に対応しているか確認してください。"
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "画面を共有できません。デスクトップの画面共有サービスを確認し、すべてのリモート接続を切断してから再接続してください。"
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "ダウンロード/AirDeskに保存（クリップボード未反映）"
+
+msgid "Client GPU display"
+msgstr "クライアント GPU 表示"
+
+msgid "Current / limit"
+msgstr "現在 / 上限"
+
+msgid "Pending data"
+msgstr "送信待ち"
+
+msgid "In flight"
+msgstr "転送中"
+
+msgid "Packet loss"
+msgstr "パケット損失"
+
+msgid "Sent / received"
+msgstr "送信 / 受信"
+
+msgid "Save logs here"
+msgstr "ここにログを保存"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ログを保存できませんでした。ご自身が所有する個人フォルダーを選択してください。"
+
+msgid "A PDF arrived from the remote computer."
+msgstr "リモートコンピューターから PDF が届きました。"
+
+msgid "Print on this computer…"
+msgstr "このコンピューターで印刷…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "ローカルの印刷ポータルに PDF を送信しました。"
+
+msgid "Local printing was cancelled."
+msgstr "ローカルでの印刷をキャンセルしました。"
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "印刷の送信を確認できません。再試行する前にローカルの印刷キューを確認してください。"
+
+msgid "USB forwarding unavailable"
+msgstr "USB 転送は非対応です"
+
+msgid "USB list unavailable"
+msgstr "USB 一覧を取得できません"
+
+msgid "No local USB devices"
+msgstr "接続中の USB 機器なし"

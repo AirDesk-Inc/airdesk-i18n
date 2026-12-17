@@ -547,6 +547,12 @@ msgstr "現在の設定: "
 msgid "Dark"
 msgstr "ダーク"
 
+msgid "System audio (PipeWire)"
+msgstr "システム音声（PipeWire）"
+
+msgid "System audio (PulseAudio)"
+msgstr "システム音声（PulseAudio）"
+
 msgid "Default audio output"
 msgstr "既定のオーディオ出力"
 
@@ -2947,6 +2953,9 @@ msgstr "接続を管理"
 
 msgid "Manage permissions for each device connected to this PC."
 msgstr "このPCに接続したデバイスごとの権限を管理します。"
+
+msgid "1 connection"
+msgstr "1件の接続"
 
 msgid "{} connections"
 msgstr "{}件の接続"
@@ -9242,3 +9251,39 @@ msgstr "マイク音声の受信とエコーキャンセルを利用できます
 
 msgid "Ready to receive microphone audio. Echo cancellation is not active yet."
 msgstr "マイク音声を受信できます。エコーキャンセルはまだ有効になっていません。"
+
+msgid "Share clipboard on Wayland"
+msgstr "Wayland でクリップボードを共有"
+
+msgid "Starts next time you host. GNOME may ask for confirmation. Turn off to stop now."
+msgstr "次回のホスト開始時に GNOME が確認を求める場合があります。オフにするとすぐに停止します。"
+
+msgid "Save diagnostic logs"
+msgstr "診断ログを保存"
+
+msgid "Review recent app logs and save a UTF-8 text file in a folder you choose. AirDesk does not upload this file."
+msgstr "最近のアプリログを確認し、選択したフォルダーに UTF-8 のテキストファイルとして保存します。AirDesk がこのファイルをアップロードすることはありません。"
+
+msgid "Some personal data may remain after masking. Review the preview before saving or sharing."
+msgstr "自動マスク後も個人情報が残る場合があります。保存や共有の前にプレビューをご確認ください。"
+
+msgid "Log preview"
+msgstr "ログのプレビュー"
+
+msgid "I agree to save the logs shown above to a file."
+msgstr "上記のログをファイルに保存することに同意します。"
+
+msgid "Saved in the selected folder."
+msgstr "選択したフォルダーに保存しました。"
+
+msgid "Saved file name"
+msgstr "保存したファイル名"
+
+msgid "Privacy policy"
+msgstr "プライバシーポリシー"
+
+msgid "Saving logs…"
+msgstr "ログを保存中…"
+
+msgid "Choose folder and save…"
+msgstr "フォルダーを選択して保存…"
