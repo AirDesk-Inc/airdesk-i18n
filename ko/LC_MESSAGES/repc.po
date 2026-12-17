@@ -550,6 +550,12 @@ msgstr "현재 설정: "
 msgid "Dark"
 msgstr "다크"
 
+msgid "System audio (PipeWire)"
+msgstr "시스템 오디오(PipeWire)"
+
+msgid "System audio (PulseAudio)"
+msgstr "시스템 오디오(PulseAudio)"
+
 msgid "Default audio output"
 msgstr "기본 오디오 출력"
 
@@ -3333,6 +3339,9 @@ msgstr "연결 관리"
 
 msgid "Manage permissions for each device connected to this PC."
 msgstr "이 PC에 연결한 기기별 권한을 관리합니다."
+
+msgid "1 connection"
+msgstr "1개 연결"
 
 msgid "{} connections"
 msgstr "{}개 연결"
@@ -9020,8 +9029,8 @@ msgstr "usbip-win2 수신 드라이버가 준비되었습니다"
 msgid "usbip-win2 receives USB devices on this PC. Share the device on the PC it is plugged into."
 msgstr "usbip-win2는 이 PC에서 USB 장치를 받아 연결합니다. 장치를 꽂은 PC에서 해당 장치를 공유하세요."
 
-msgid "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
-msgstr "다른 PC에 USB/IP가 없으면 그 PC의 설정 → USB/IP → USB/IP 설치를 선택하세요."
+msgid "On the other PC, open Settings → Hosting → Install USB/IP if needed."
+msgstr "다른 PC에 USB/IP가 없으면 그 PC의 설정 → 호스팅 → USB/IP 설치를 선택하세요."
 
 msgid "If USB/IP is missing on this PC, select Install USB/IP below."
 msgstr "이 PC에 USB/IP가 없으면 아래의 USB/IP 설치를 선택하세요."
@@ -9190,6 +9199,93 @@ msgstr "호스트가 이 연결의 소리를 음소거했습니다."
 
 msgid "The host has reached its connection limit. Close another session or try again later."
 msgstr "호스트의 동시 연결 한도에 도달했습니다. 다른 연결을 종료하거나 잠시 후 다시 시도해 주세요."
+
+msgid "USB sharing request"
+msgstr "USB 공유 요청"
+
+msgid "The remote session requested access to a USB device on this computer."
+msgstr "원격 세션에서 이 컴퓨터의 USB 장치에 대한 접근을 요청했습니다."
+
+msgid "Share {} with {} for this remote session?"
+msgstr "이 원격 세션에서 {} 장치를 {}에 공유할까요?"
+
+msgid "Waiting for Windows to finish sharing the device…"
+msgstr "Windows에서 장치를 공유하는 중입니다…"
+
+msgid "To allow, press Ctrl+Alt+Shift+U on this computer’s keyboard."
+msgstr "허용하려면 이 컴퓨터의 키보드에서 Ctrl+Alt+Shift+U를 누르세요."
+
+msgid "Choose a window when sharing starts. Remote input is off for window sharing. Audio, if enabled, includes the whole desktop."
+msgstr "공유를 시작할 때 창을 고르세요. 창 공유 중에는 원격 입력이 꺼집니다. 소리를 켜면 데스크톱 전체 소리가 전달됩니다."
+
+msgid "PDF print requests"
+msgstr "PDF 인쇄 요청"
+
+msgid "Save PDFs here. Each print needs local approval."
+msgstr "PDF는 이 컴퓨터에 저장되며, 인쇄할 때마다 여기서 승인해야 합니다."
+
+msgid "Allow PDF print requests?"
+msgstr "PDF 인쇄 요청을 허용할까요?"
+
+msgid "Approved Pro clients with viewing and file transfer permissions can send PDFs. This computer keeps the files even if printing is canceled or fails."
+msgstr "화면 보기와 파일 전송 권한을 받은 Pro 클라이언트가 PDF를 보낼 수 있습니다. 인쇄를 취소하거나 인쇄에 실패해도 파일은 이 컴퓨터에 남습니다."
+
+msgid "Each print needs local approval through the XDG Print portal on an active desktop. Close remote shells and turn off remote terminal access, AI control and USB/IP. Pause or disable remote input on this computer."
+msgstr "인쇄할 때마다 활성 데스크톱의 XDG 인쇄 포털에서 직접 승인해야 합니다. 원격 셸을 닫고 원격 터미널, AI 원격 제어, USB/IP를 끄세요. 이 컴퓨터에서 원격 입력을 일시 중지하거나 끄세요."
+
+msgid "When the client shares its microphone, select AirDesk Microphone in your app. AirDesk leaves your default input unchanged."
+msgstr "클라이언트가 마이크를 공유하는 동안 사용할 앱에서 AirDesk Microphone을 선택하세요. AirDesk는 기본 입력 장치를 변경하지 않습니다."
+
+msgid "The microphone receiver is not ready. Check that PipeWire is running on this host."
+msgstr "마이크 수신 준비가 되지 않았습니다. 이 호스트에서 PipeWire가 실행 중인지 확인하세요."
+
+msgid "Ready to receive microphone audio. Echo cancellation is off."
+msgstr "마이크 수신 준비 완료 · 에코 제거 꺼짐"
+
+msgid "The microphone receiver and echo cancellation are ready."
+msgstr "마이크 수신 및 에코 제거 준비 완료"
+
+msgid "Ready to receive microphone audio. Echo cancellation is not active yet."
+msgstr "마이크 수신 준비 완료 · 에코 제거가 아직 활성화되지 않았습니다."
+
+msgid "Share clipboard on Wayland"
+msgstr "Wayland에서 클립보드 공유"
+
+msgid "Starts next time you host. GNOME may ask for confirmation. Turn off to stop now."
+msgstr "다음 호스팅부터 적용되며 GNOME이 승인을 요청할 수 있습니다. 끄면 즉시 중단됩니다."
+
+msgid "Save diagnostic logs"
+msgstr "진단 로그 저장"
+
+msgid "Review recent app logs and save a UTF-8 text file in a folder you choose. AirDesk does not upload this file."
+msgstr "최근 앱 로그를 확인하고 선택한 폴더에 UTF-8 텍스트 파일로 저장하세요. 에어데스크는 이 파일을 업로드하지 않습니다."
+
+msgid "Some personal data may remain after masking. Review the preview before saving or sharing."
+msgstr "자동으로 가린 후에도 일부 개인정보가 남을 수 있습니다. 저장하거나 공유하기 전에 미리보기를 확인하세요."
+
+msgid "Log preview"
+msgstr "로그 미리보기"
+
+msgid "I agree to save the logs shown above to a file."
+msgstr "위에 표시된 로그를 파일로 저장하는 데 동의합니다."
+
+msgid "Saved in the selected folder."
+msgstr "선택한 폴더에 저장했습니다."
+
+msgid "Saved file name"
+msgstr "저장된 파일 이름"
+
+msgid "Privacy policy"
+msgstr "개인정보 처리방침"
+
+msgid "Saving logs…"
+msgstr "로그 저장 중…"
+
+msgid "Choose folder and save…"
+msgstr "폴더 선택 후 저장…"
+
+msgid "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
+msgstr "다른 PC에 USB/IP가 없으면 그 PC의 설정 → USB/IP → USB/IP 설치를 선택하세요."
 
 msgid "USB/IP settings"
 msgstr "USB/IP 설정"

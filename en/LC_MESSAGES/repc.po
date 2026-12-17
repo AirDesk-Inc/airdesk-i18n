@@ -544,6 +544,12 @@ msgstr "Current setting: "
 msgid "Dark"
 msgstr "Dark"
 
+msgid "System audio (PipeWire)"
+msgstr "System audio (PipeWire)"
+
+msgid "System audio (PulseAudio)"
+msgstr "System audio (PulseAudio)"
+
 msgid "Default audio output"
 msgstr "Default audio output"
 
@@ -2904,6 +2910,9 @@ msgstr "Manage connections"
 msgid "Manage permissions for each device connected to this PC."
 msgstr "Manage permissions for each device connected to this PC."
 
+msgid "1 connection"
+msgstr "1 connection"
+
 msgid "{} connections"
 msgstr "{} connections"
 
@@ -4983,8 +4992,8 @@ msgstr "usbip-win2 receive driver is ready"
 msgid "usbip-win2 receives USB devices on this PC. Share the device on the PC it is plugged into."
 msgstr "usbip-win2 receives USB devices on this PC. Share the device on the PC it is plugged into."
 
-msgid "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
-msgstr "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
+msgid "On the other PC, open Settings → Hosting → Install USB/IP if needed."
+msgstr "On the other PC, open Settings → Hosting → Install USB/IP if needed."
 
 msgid "If USB/IP is missing on this PC, select Install USB/IP below."
 msgstr "If USB/IP is missing on this PC, select Install USB/IP below."
@@ -5105,6 +5114,48 @@ msgstr "The host has muted session audio."
 
 msgid "The host has reached its connection limit. Close another session or try again later."
 msgstr "The host has reached its connection limit. Close another session or try again later."
+
+msgid "Choose a window when sharing starts. Remote input is off for window sharing. Audio, if enabled, includes the whole desktop."
+msgstr "Choose a window when sharing starts. Remote input is off for window sharing. Audio, if enabled, includes the whole desktop."
+
+msgid "PDF print requests"
+msgstr "PDF print requests"
+
+msgid "Save PDFs here. Each print needs local approval."
+msgstr "Save PDFs here. Each print needs local approval."
+
+msgid "Allow PDF print requests?"
+msgstr "Allow PDF print requests?"
+
+msgid "Approved Pro clients with viewing and file transfer permissions can send PDFs. This computer keeps the files even if printing is canceled or fails."
+msgstr "Approved Pro clients with viewing and file transfer permissions can send PDFs. This computer keeps the files even if printing is canceled or fails."
+
+msgid "Each print needs local approval through the XDG Print portal on an active desktop. Close remote shells and turn off remote terminal access, AI control and USB/IP. Pause or disable remote input on this computer."
+msgstr "Each print needs local approval through the XDG Print portal on an active desktop. Close remote shells and turn off remote terminal access, AI control and USB/IP. Pause or disable remote input on this computer."
+
+msgid "When the client shares its microphone, select AirDesk Microphone in your app. AirDesk leaves your default input unchanged."
+msgstr "When the client shares its microphone, select AirDesk Microphone in your app. AirDesk leaves your default input unchanged."
+
+msgid "The microphone receiver is not ready. Check that PipeWire is running on this host."
+msgstr "The microphone receiver is not ready. Check that PipeWire is running on this host."
+
+msgid "Ready to receive microphone audio. Echo cancellation is off."
+msgstr "Ready to receive microphone audio. Echo cancellation is off."
+
+msgid "The microphone receiver and echo cancellation are ready."
+msgstr "The microphone receiver and echo cancellation are ready."
+
+msgid "Ready to receive microphone audio. Echo cancellation is not active yet."
+msgstr "Ready to receive microphone audio. Echo cancellation is not active yet."
+
+msgid "Share clipboard on Wayland"
+msgstr "Share clipboard on Wayland"
+
+msgid "Starts next time you host. GNOME may ask for confirmation. Turn off to stop now."
+msgstr "Starts next time you host. GNOME may ask for confirmation. Turn off to stop now."
+
+msgid "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
+msgstr "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
 
 msgid "USB/IP settings"
 msgstr "USB/IP settings"

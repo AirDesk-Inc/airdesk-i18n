@@ -731,14 +731,8 @@ msgstr "If missing, install USB/IP on this PC."
 msgid "If missing, install USB/IP on the remote PC."
 msgstr "If missing, install USB/IP on the remote PC."
 
-msgid "Settings → USB/IP → Install USB/IP"
-msgstr "Settings → USB/IP → Install USB/IP"
-
-msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
-msgstr "On this PC, open Settings → USB/IP to enable temporary sharing."
-
-msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
-msgstr "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Settings → Hosting → Install USB/IP"
 
 msgid "The receiving PC needs USB/IP."
 msgstr "The receiving PC needs USB/IP."
@@ -895,6 +889,224 @@ msgstr "Scroll up"
 
 msgid "Scroll down"
 msgstr "Scroll down"
+
+msgid "Request PDF printing"
+msgstr ""
+
+msgid "Select a PDF to print on {host}"
+msgstr ""
+
+msgid "Send to remote printer"
+msgstr ""
+
+msgid "PDF documents"
+msgstr ""
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr ""
+
+msgid "A PDF print job is already in progress."
+msgstr ""
+
+msgid "Could not open the PDF chooser."
+msgstr ""
+
+msgid "PDF print request queued."
+msgstr ""
+
+msgid "PDF print request failed."
+msgstr ""
+
+msgid "Remote printing is unavailable for this session."
+msgstr ""
+
+msgid "AirDesk — Remote PDF"
+msgstr ""
+
+msgid "PDF submitted to the host print portal."
+msgstr ""
+
+msgid "Printing was cancelled on the host."
+msgstr ""
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr ""
+
+msgid "PDF handed to the host print handler."
+msgstr ""
+
+msgid "No PDF was selected."
+msgstr ""
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr ""
+
+msgid "Screenshot saved: {filename}"
+msgstr ""
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr ""
+
+msgid "Could not save the screenshot."
+msgstr ""
+
+msgid "Could not verify the saved screenshot."
+msgstr ""
+
+msgid "Could not save the screenshot details."
+msgstr ""
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr ""
+
+msgid "Screenshot copied to clipboard"
+msgstr ""
+
+msgid "Could not open the captures folder."
+msgstr ""
+
+msgid "Captures folder opened"
+msgstr ""
+
+msgid "Recording started: {folder}"
+msgstr ""
+
+msgid "Recording stopped"
+msgstr ""
+
+msgid "Recording disabled by host policy"
+msgstr ""
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr ""
+
+msgid "Recording stopped: could not save a frame"
+msgstr ""
+
+msgid "Recording stopped: could not write the video file"
+msgstr ""
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr ""
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr ""
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr ""
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr ""
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr ""
+
+#. File drops and monitor overview notifications
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr ""
+
+msgid "Unable to read the dropped file path."
+msgstr ""
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr ""
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr ""
+
+msgid "Monitor overview source size is unavailable"
+msgstr ""
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr ""
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr ""
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr ""
+
+msgid "Monitor overview source request timed out"
+msgstr ""
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr ""
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr ""
+
+msgid "Monitor overview window is not ready"
+msgstr ""
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr ""
+
+msgid "Monitor overview input could not be initialized"
+msgstr ""
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr ""
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr ""
+
+#. Linux desktop screen sharing status
+msgid "No video"
+msgstr ""
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr ""
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr ""
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr ""
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr ""
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr ""
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Saved to Downloads/AirDesk. Clipboard unchanged."
+
+msgid "Client GPU display"
+msgstr "Client GPU display"
+
+msgid "Current / limit"
+msgstr "Current / limit"
+
+msgid "Pending data"
+msgstr "Pending data"
+
+msgid "In flight"
+msgstr "In flight"
+
+msgid "Packet loss"
+msgstr "Packet loss"
+
+msgid "Sent / received"
+msgstr "Sent / received"
+
+msgid "USB forwarding unavailable"
+msgstr "USB forwarding unavailable"
+
+msgid "USB list unavailable"
+msgstr "USB list unavailable"
+
+msgid "No local USB devices"
+msgstr "No local USB devices"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Settings → USB/IP → Install USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "On this PC, open Settings → USB/IP to enable temporary sharing."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP setup failed. Check the status in Settings → USB/IP."
 
 msgid "Could not confirm delivery"
 msgstr "Could not confirm delivery"
