@@ -8994,8 +8994,8 @@ msgstr "usbip-win2 受信用ドライバーの準備ができました"
 msgid "usbip-win2 receives USB devices on this PC. Share the device on the PC it is plugged into."
 msgstr "usbip-win2 はこの PC で USB デバイスを受け取ります。デバイスを接続している PC で共有してください。"
 
-msgid "On the other PC, open Settings → Hosting → Install USB/IP if needed."
-msgstr "もう一方の PC に USB/IP がなければ、その PC で「設定 → ホスティング → USB/IP をインストール」を開いてください。"
+msgid "On the other PC, open Settings → USB/IP → Install USB/IP if needed."
+msgstr "もう一方の PC に USB/IP がなければ、その PC で「設定 → USB/IP → USB/IP をインストール」を開いてください。"
 
 msgid "If USB/IP is missing on this PC, select Install USB/IP below."
 msgstr "この PC に USB/IP がなければ、下の「USB/IP をインストール」を選択してください。"
@@ -9116,3 +9116,48 @@ msgstr "ホストがこのセッションの音声をミュートしました。
 
 msgid "The host has reached its connection limit. Close another session or try again later."
 msgstr "ホストの同時接続数が上限に達しました。他の接続を終了するか、しばらくしてからもう一度お試しください。"
+
+msgid "USB/IP settings"
+msgstr "USB/IP 設定"
+
+msgid "Physical USB forwarding"
+msgstr "物理 USB デバイスの転送"
+
+msgid "Allow this PC to send and receive USB devices. Reconnect open remote windows to apply changes."
+msgstr "この PC で USB デバイスを送受信できます。開いているリモートウィンドウには再接続後に変更が反映されます。"
+
+msgid "The connecting account needs Pro or higher."
+msgstr "接続元のアカウントには Pro 以上が必要です。"
+
+msgid "USB/IP transfer budget"
+msgstr "USB/IP 転送帯域の上限"
+
+msgid "USB devices on the same connection share this upload limit. Video and file transfers have separate budgets."
+msgstr "同じ接続で送信する USB デバイス全体の上限です。映像とファイル転送の帯域はそれぞれ別に設定されます。"
+
+msgid "Could not save USB/IP settings. Try again."
+msgstr "USB/IP 設定を保存できませんでした。もう一度お試しください。"
+
+msgid "Installed components on this PC"
+msgstr "この PC のインストール状況"
+
+msgid "Pen pressure from Pro clients"
+msgstr "Pro クライアントからの筆圧入力"
+
+msgid "Enable temporary sharing"
+msgstr "一時共有を有効にする"
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "usbipd-win 5.3.0 を確認できませんでした。バージョン、署名、インストール先を確認してください。"
+
+msgid "Run setup on this PC to share USB devices until the remote session ends."
+msgstr "リモートセッション終了まで USB デバイスを共有するには、この PC でセットアップを実行してください。"
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "USB の一時共有はまだオフです。他の USB/IP 接続を閉じ、サービスとファイアウォールの設定を確認してください。"
+
+msgid "Could not confirm delivery"
+msgstr "ファイルの保存を確認できませんでした"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "再送信する前に、リモート PC の Downloads/AirDesk フォルダーを確認してください。"

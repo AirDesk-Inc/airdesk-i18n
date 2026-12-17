@@ -1969,11 +1969,11 @@ msgstr "이 PC에 USB/IP가 없으면 설치하세요."
 msgid "If missing, install USB/IP on the remote PC."
 msgstr "원격 PC에 USB/IP가 없으면 설치하세요."
 
-msgid "Settings → Hosting → Install USB/IP"
-msgstr "설정 → 호스팅 → USB/IP 설치"
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "설정 → USB/IP → USB/IP 설치"
 
-msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
-msgstr "이 PC에서 설정 → 호스팅 → USB/IP로 이동해 임시 공유를 켜세요."
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "이 PC에서 설정 → USB/IP로 이동해 임시 공유를 켜세요."
 
 msgid "The receiving PC needs USB/IP."
 msgstr "받는 PC에도 USB/IP가 필요합니다."
@@ -2083,8 +2083,8 @@ msgstr "Windows를 다시 시작하면 USB/IP 설정이 완료됩니다."
 msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
 msgstr "Windows 앱 제어에서 USB/IP 설치를 차단했습니다. 관리자에게 문의하세요."
 
-msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
-msgstr "USB/IP 설정에 실패했습니다. 설정 → 호스팅에서 USB/IP 상태를 확인하세요."
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP 설정에 실패했습니다. 설정 → USB/IP에서 상태를 확인하세요."
 
 msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
 msgstr "USB 임시 공유가 아직 꺼져 있습니다. 다른 USB/IP 연결을 종료하고 서비스와 방화벽 설정을 확인하세요."
@@ -2217,3 +2217,9 @@ msgstr "위로 스크롤"
 
 msgid "Scroll down"
 msgstr "아래로 스크롤"
+
+msgid "Could not confirm delivery"
+msgstr "파일 저장 여부를 확인할 수 없습니다"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "다시 보내기 전에 원격 PC의 Downloads/AirDesk 폴더를 확인하세요."

@@ -1969,8 +1969,14 @@ msgstr "この PC に USB/IP がなければインストールしてください
 msgid "If missing, install USB/IP on the remote PC."
 msgstr "リモート PC に USB/IP がなければインストールしてください。"
 
-msgid "Settings → Hosting → Install USB/IP"
-msgstr "設定 → ホスティング → USB/IP をインストール"
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "設定 → USB/IP → USB/IP をインストール"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "この PC の「設定 → USB/IP」で一時共有を有効にしてください。"
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP のセットアップに失敗しました。「設定 → USB/IP」で状態を確認してください。"
 
 msgid "The receiving PC needs USB/IP."
 msgstr "受信側の PC にも USB/IP が必要です。"
@@ -2121,3 +2127,9 @@ msgstr "上にスクロール"
 
 msgid "Scroll down"
 msgstr "下にスクロール"
+
+msgid "Could not confirm delivery"
+msgstr "ファイルの保存を確認できませんでした"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "再送信する前に、リモート PC の Downloads/AirDesk フォルダーを確認してください。"
