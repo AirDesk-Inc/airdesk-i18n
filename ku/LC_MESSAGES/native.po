@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ku\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Derketin tê piştrastkirin"
+
+msgid "10-bit applied"
+msgstr "10-bit hat sepandin"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Ji bo bikaranîna 10-bit sepana mazûvan nûve bike."
+
+msgid "Checking both devices"
+msgstr "Herdu amûr tên kontrolkirin"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Pêşî HEVC · 4:2:0 · SDR hilbijêre."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Ev amûr nikare 10-bit dekod/derxe"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Mazûvan nikare 10-bit kod bike"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit li vê girêdanê ne berdest e."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit nehat sepandin · ji bo dîsa ceribandinê hilbijêre."
+
+msgid "Current output: 8-bit"
+msgstr "Derketina heyî: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Li bendê derketina vîdyoyê"
+
+msgid "Active"
+msgstr "Çalak"
+
+msgid "Waiting"
+msgstr "Li bendê ye"
+
+msgid "Experimental"
+msgstr "Ceribandinî"
+
+msgid "Upscaling"
+msgstr "Mezinkirina çareseriyê"
+
+msgid "Only when window > video size"
+msgstr "Tenê dema pencere > mezinahiya vîdyoyê"
+
+msgid "Frame interpolation"
+msgstr "Zêdekirina çarçoveyan"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Divê nûkirina dîmenderê ji FPS-a weşanê zêdetir be"
+
+msgid "Up to 2× stream FPS"
+msgstr "Heta 2× FPS-a weşanê"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Çavkaniya 30+ FPS hewce dike"
+
+msgid "Waits on a mostly static screen"
+msgstr "Li ekraneke piranî sekinî li bendê dimîne"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p an kêmtir · SDR 8-bit"
+
+msgid "May add display latency."
+msgstr "Dikare derengiya dîmenderê zêde bike."
+
+msgid "Color format"
+msgstr "Formata rengan"
+
+msgid "Unavailable"
+msgstr "Ne berdest"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 li herdu aliyan piştgiriya hişkalavê hewce dike."
+
+msgid "Color depth"
+msgstr "Kûrahiya rengan"
+
+msgid "8-bit color"
+msgstr "Rengê 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Rengê 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Ev dîmender nekarî formata rengan a tercîhkirî bi kar bîne. Derbasî 8-bit 4:2:0 bû."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Ev dîmender di 8-bit 4:2:0 de diweşîne."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Nehat derbaskirin vê dîmenderê di 8-bit 4:2:0 de."
+
+msgid "Could not switch to this display."
+msgstr "Nehat derbaskirin vê dîmenderê."
+
+msgid "Pending"
+msgstr "Li bendê ye"
+
+msgid "Applied"
+msgstr "Hat sepandin"
+
+msgid "Requested"
+msgstr "Hat xwestin"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Herdu amûr · tenê HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Berî guherandina kodek an 4:4:4 8-bit hilbijêre."
+
+msgid "Receive clipboard files"
+msgstr "Pelên panoyê werbigire"
+
+msgid "Connected team members"
+msgstr "Endamên tîmê yên girêdayî"
+
+msgid "This connection has no team context"
+msgstr "Ev girêdan konteksta tîmê tune"
+
+msgid "No other team members are connected"
+msgstr "Tu endamên din ên tîmê ne girêdayî ne"
+
+msgid " · Overview"
+msgstr " · Pêşdîtina giştî"
+
+msgid "Back"
+msgstr "Paş"
+
+msgid "Auto"
+msgstr "Otomatîk"
+
+msgid "Fit"
+msgstr "Li gorî ekranê"
+
+msgid "Fit to view"
+msgstr "Li gorî dîtinê bicih bike"
+
+msgid "Close"
+msgstr "Bigire"
+
+msgid "Close overview"
+msgstr "Pêşdîtina giştî bigire"
+
+msgid "Display"
+msgstr "Dîmender"
+
+msgid " · Waiting"
+msgstr " · Li bendê ye"
+
+msgid " · View only"
+msgstr " · Tenê dîtin"
+
+msgid " · Active"
+msgstr " · Çalak"
+
+msgid "Focus  ↗"
+msgstr "Cuda bibîne  ↗"
+
+msgid "Mute remote audio"
+msgstr "Dengê dûr bêdeng bike"
+
+msgid "Unmute remote audio"
+msgstr "Dengê dûr veke"
+
+msgid "Hide stats"
+msgstr "Statîstîkan veşêre"
+
+msgid "Native resolution"
+msgstr "Çareseriya xwemalî"
+
+msgid "Resolution"
+msgstr "Çareserî"
+
+msgid "Frame rate"
+msgstr "Rêjeya çarçoveyan"
+
+msgid "Displays"
+msgstr "Dîmender"
+
+msgid " online"
+msgstr " serhêl"
+
+msgid "Switch here · new window on the right"
+msgstr "Li vir biguherîne · pencereya nû li rastê"
+
+msgid "Select a display in this window."
+msgstr "Di vê pencereyê de dîmenderekê hilbijêre."
+
+msgid "Monitor overview"
+msgstr "Pêşdîtina dîmenderan"
+
+msgid "Add virtual display"
+msgstr "Dîmendera virtual lê zêde bike"
+
+msgid "Add only"
+msgstr "Tenê lê zêde bike"
+
+msgid "Add VDD in new window"
+msgstr "VDD-yê di pencereyeke nû de lê zêde bike"
+
+msgid "New window"
+msgstr "Pencereya nû"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Nasnameya dîmendereke virtual a ku bi vê girêdanê hatiye lêzêdekirin hilbijêre."
+
+msgid "Remove virtual display"
+msgstr "Dîmendera virtual rake"
+
+msgid "Refresh displays"
+msgstr "Dîmenderan nû bike"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Pencereyên dîmenderê yên zêde bi Pro re berdest in."
+
+msgid "Organization & contract"
+msgstr "Rêxistin û peyman"
+
+msgid "Devices & team"
+msgstr "Amûr û tîm"
+
+msgid "My account"
+msgstr "Hesabê min"
+
+msgid "Find USB devices"
+msgstr "Amûrên USB bibîne"
+
+msgid "Exported on this PC"
+msgstr "Li vê PC-yê hat derxistin"
+
+msgid "Not available yet"
+msgstr "Hîn ne berdest e"
+
+msgid "Connected"
+msgstr "Girêdayî ye"
+
+msgid "Connecting"
+msgstr "Tê girêdan"
+
+msgid "Connect"
+msgstr "Girêde"
+
+msgid "Disconnect USB device"
+msgstr "Amûra USB qut bike"
+
+msgid "Organization"
+msgstr "Rêxistin"
+
+msgid "My computers"
+msgstr "Komputerên min"
+
+msgid "Team computers · members · roles"
+msgstr "Komputerên tîmê · endam · rol"
+
+msgid "Seats · plan · billing"
+msgstr "Cih · plan · fatûre"
+
+msgid "Plan & billing"
+msgstr "Plan û fatûre"
+
+msgid "Available with Pro"
+msgstr "Bi Pro re berdest e"
+
+msgid "Multiple display windows"
+msgstr "Gelek pencereyên dîmenderê"
+
+msgid "4:4:4 color"
+msgstr "Rengê 4:4:4"
+
+msgid "Screen recording"
+msgstr "Tomarkirina ekranê"
+
+msgid "Explore Pro"
+msgstr "Pro-yê keşf bike"
+
+msgid "Available with Teams"
+msgstr "Bi Teams re berdest e"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · birêvebirina tîmê"
+
+msgid "Contract support"
+msgstr "Piştgiriya peymanê"
+
+msgid "Deployment & support"
+msgstr "Belavkirin û piştgirî"
+
+msgid "Support is subject to your contract."
+msgstr "Piştgirî li gorî peymana te ye."
+
+msgid "Send shortcut"
+msgstr "Kurterê bişîne"
+
+msgid "Task Manager"
+msgstr "Rêveberê Karan"
+
+msgid "More tools"
+msgstr "Amûrên din"
+
+msgid "Show log"
+msgstr "Tomarê nîşan bide"
+
+msgid "Open captures folder"
+msgstr "Peldanka girtinan veke"
+
+msgid "Video codec"
+msgstr "Kodeka vîdyoyê"
+
+msgid "Statistics fields"
+msgstr "Zeviyên statîstîkan"
+
+msgid "On"
+msgstr "Vekirî"
+
+msgid "Off"
+msgstr "Girtî"
+
+msgid "Quick settings"
+msgstr "Mîhengên bilez"
+
+msgid "2× interpolated"
+msgstr "2× zêdekirî"
+
+msgid "Custom"
+msgstr "Taybet"
+
+msgid "Native sends the display's original pixels."
+msgstr "Xwemalî pîkselên eslî yên dîmenderê dişîne."
+
+msgid "Bitrate limit"
+msgstr "Sînorê rêjeya bît"
+
+msgid "Clipboard transfer rate"
+msgstr "Leza veguhestina panoyê"
+
+msgid "Video quality"
+msgstr "Kalîteya vîdyoyê"
+
+msgid "Bitrate"
+msgstr "Rêjeya bît"
+
+msgid "Input & audio"
+msgstr "Têketin û deng"
+
+msgid "Mouse mode"
+msgstr "Moda mişkê"
+
+msgid "Absolute"
+msgstr "Mutleq"
+
+msgid "Relative"
+msgstr "Nisbî"
+
+msgid "Muted"
+msgstr "Bêdeng kirî"
+
+msgid "Open"
+msgstr "Veke"
+
+msgid "Privacy mode"
+msgstr "Moda nepenîtiyê"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Ekrana mazûvan veşêre · têketina herêmî destûrdar"
+
+msgid "Hide host screen · block local input"
+msgstr "Ekrana mazûvan veşêre · têketina herêmî asteng bike"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Berdana herêmî: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Parvekirina pelên panoyê"
+
+msgid "Send clipboard files"
+msgstr "Pelên panoyê bişîne"
+
+msgid "File transfer list"
+msgstr "Lîsteya veguhestina pelan"
+
+msgid "File transfer rate"
+msgstr "Leza veguhestina pelan"
+
+msgid "Capture & statistics"
+msgstr "Girtin û statîstîk"
+
+msgid "Stop recording"
+msgstr "Tomarkirinê rawestîne"
+
+msgid "Record screen"
+msgstr "Ekranê tomar bike"
+
+msgid "Copy screen"
+msgstr "Ekranê kopî bike"
+
+msgid "Capture screen"
+msgstr "Ekranê bigire"
+
+msgid "Hide statistics"
+msgstr "Statîstîkan veşêre"
+
+msgid "Show statistics"
+msgstr "Statîstîkan nîşan bide"
+
+msgid "More tools · statistics fields"
+msgstr "Amûrên din · zeviyên statîstîkan"
+
+msgid "Fullscreen"
+msgstr "Ekrana tijî"
+
+msgid "Disconnect"
+msgstr "Girêdanê qut bike"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Girtî"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Ji bo çareseriyên ji 1080p bilindtir, rêjeyên çarçoveyê yên ji 60 FPS bilindtir û 4:4:4 endametiya Pro pêwîst e"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Gerok nehat vekirin. Bişkoka kontrola ewlehiyê dîsa biceribîne."
+
+msgid "Could not open browser. URL: "
+msgstr "Gerok nehat vekirin. URL: "
+
+msgid "Connected computer"
+msgstr "Komputera girêdayî"
+
+msgid "Terminal"
+msgstr "Termînal"
+
+msgid "File explorer"
+msgstr "Gerokê pelan"
+
+msgid "Remote automation"
+msgstr "Otomatîkiya dûr"
+
+msgid "Remote tools"
+msgstr "Amûrên dûr"
+
+msgid "Default display"
+msgstr "Dîmendera standard"
+
+msgid "Display "
+msgstr "Dîmender "
+
+msgid " · Connected"
+msgstr " · Girêdayî"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Li bendê xizmeta mazûvana Windows ku vê komputerê qeyd bike."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Mîhenga parvekirina vê komputerê nehat tomarkirin."
+
+msgid "Could not save debug mode."
+msgstr "Moda debugê nehat tomarkirin."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Zimanê sepanê nehat tomarkirin. Ji kerema xwe dîsa biceribîne."
+
+msgid "Auto (account)"
+msgstr "Otomatîk (hesab)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Kurterêyên mazûvan ne berdest in. Ji bo qedandina girêdanên dûr ên hatî Parvekirinê rawestîne bi kar bîne."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Kurterêyên mazûvan ne berdest in. Tevlîheviyeke din biceribîne an destûrên pergalê kontrol bike."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Girtina kurterêyê dest pê nekir. Ji kerema xwe dîsa biceribîne."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Veguhestineke pelan jixwe didome. Piştî ku biqede dîsa biceribîne."
+
+msgid "Failed stage: "
+msgstr "Qonaxa bi ser neketî: "
+
+msgid "Reason: "
+msgstr "Sedem: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Pêvajoyê sedemeke berfireh ragihand."
+
+msgid "Next step: "
+msgstr "Gava din: "
+
+msgid "Error code: "
+msgstr "Koda çewtiyê: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Ev komputer piştî 30 rojan bêyî bikaranîna dûr a derketî di moda tenê-mazûvan de ye. Ji bo girêdana bi komputerên din li vir dîsa têkeve. Girêdanên hatî berdest dimînin."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Peldanka tomaran nehat vekirin: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Mîhengên dûr nederbasdar in"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Guhertina mîhengan nehat şandin hin pencereyên dûr"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Mîhengên pencereya dûr li hev dikin: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Mîhengên pencereya dûr hatin redkirin: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Nehat piştrastkirin ka rêjeya bîta pencereya dûr hat sepandin: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Mazûvan sînorekî rêjeya bît ê cuda sepand: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Mîhengên pencereya dûr tên piştrastkirin: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Mîhengên pencereya dûr li hev dikin: {counts} — pencereyên lihevnehatî li bendê ne, hatine redkirin an divê dîsa girêbidin. Her darika amûran nirxên xwe yên heyî nîşan dide"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Girêdanên du dîmender bi planên Pro an bilindtir berdest in"
+
+msgid "Could not read network adapters."
+msgstr "Kartên torê nehatin xwendin."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Destûra rêveber pêwîst e. Destûr bide dîsa biceribîne."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Destpêkirina dûr amade ye · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Dibe ku hewce be Wake on LAN / şiyarkirina PCIe di BIOS/UEFI de jî were çalakkirin."
+
+msgid "Install link sent to your account email."
+msgstr "Girêdana sazkirinê hat şandin e-peyama hesabê te."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Girêdana sazkirinê nehat şandin. Paşê dîsa biceribîne."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Hilbijartina te nehat tomarkirin. Ragihandin nehat çalakkirin. Ji kerema xwe dîsa biceribîne."
+
+msgid "Could not open browser: {url}"
+msgstr "Gerok nehat vekirin: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Ji bo bikaranîna kurterêyên mazûvan di Mîhengên macOS de destûra Gihîştinê bide AirDesk."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Kurterêyên mazûvan ên macOS bişkokên fonksiyonê F1 heta F20 piştgirî dikin."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Kurterêyên mazûvan nehatin qeydkirin. Destûrên pergala xebitandinê kontrol bike û dîsa biceribîne."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Ev kurterê jixwe tê bikaranîn. Tevlîheviyeke din hilbijêre."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Pergala xebitandinê vê kurterêyê veqetandiye. Tevlîheviyeke din hilbijêre."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Mîhengên kurterêyan nehatin tomarkirin. Ji kerema xwe dîsa biceribîne."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Bi bişkokê re Ctrl, Alt an Meta lê zêde bike."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Ev kurterê nehat sepandin. Tevlîheviyeke din hilbijêre."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Paqijkirina ekrana berê asê maye. Girêdanên ekranê yên nû demkî ne berdest in; danişînên têketin û termînalê berdest dimînin."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Kiryar nehat temamkirin. Girêdan û destûrên pergalê kontrol bike, paşê dîsa biceribîne."
+
+msgid "Authenticated user"
+msgstr "Bikarhênerê piştrastkirî"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Girêdana dûr"
+
+msgid "AirDesk remote access has started."
+msgstr "Gihîştina dûr a AirDesk dest pê kir."
+
+msgid "A remote connection has started."
+msgstr "Girêdaneke dûr dest pê kir."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Li vê PC-yê {shortcut} bitikîne da ku hemû girêdanên dûr bi dawî bikî."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Komputer: {computer}\nBikarhêner: {account}"
+
+msgid "Dismiss"
+msgstr "Bigire"
+
+msgid "Restart"
+msgstr "Ji nû ve dest pê bike"
+
+msgid "Start when the computer starts"
+msgstr "Dema komputer dest pê kir dest pê bike"
+
+msgid "Quit"
+msgstr "Derkeve"
+
+msgid "Turn off host service"
+msgstr "Xizmeta mazûvan vemirîne"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Mazûvan dimeşe"
+
+msgid "Choose up to 16 files per send."
+msgstr "Di her şandinê de heta 16 pelan hilbijêre."
+
+msgid "Loading…"
+msgstr "Tê barkirin…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Navekî derbasdar bêyî / \\ : * ? \" < > | bi kar bîne"
+
+msgid "Open a folder first."
+msgstr "Pêşî peldankekê veke."
+
+msgid "There is nothing to send here."
+msgstr "Li vir tiştek ji bo şandinê tune."
+
+msgid "Created"
+msgstr "Hat çêkirin"
+
+msgid "Renamed"
+msgstr "Navî hat guhertin"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Ev cih nehat barkirin. Rê û destûrên mazûvan kontrol bike."
+
+msgid "Preparing files…"
+msgstr "Pel tên amadekirin…"
+
+msgid "Preparing download…"
+msgstr "Daxistin tê amadekirin…"
+
+msgid "Downloading…"
+msgstr "Tê daxistin…"
+
+msgid "File sent"
+msgstr "Pel hat şandin"
+
+msgid "Transfer skipped"
+msgstr "Veguhestin hat derbaskirin"
+
+msgid "The source and destination are the same item."
+msgstr "Çavkanî û armanc heman tişt in."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metadata-ya peldankê ji 16 MiB derbas dibe. Komên piçûktir bişîne."
+
+msgid "There is not enough free space at the destination."
+msgstr "Li armancê cihê vala têrê nake."
+
+msgid "Available space unknown"
+msgstr "Cihê berdest nenas e"
+
+msgid "free"
+msgstr "vala"
+
+msgid "Download complete"
+msgstr "Daxistin temam bû"
+
+msgid "Cancelling…"
+msgstr "Tê betalkirin…"
+
+msgid "Transfer cancelled"
+msgstr "Veguhestin hat betalkirin"
+
+msgid "Connection ended"
+msgstr "Girêdan bi dawî bû"
+
+msgid "Folder"
+msgstr "Peldank"
+
+msgid "File"
+msgstr "Pel"
+
+msgid "Quick access"
+msgstr "Gihîştina bilez"
+
+msgid "Use a shorter file name filter."
+msgstr "Parzûneke navê pelê ya kurttir bi kar bîne."
+
+msgid "Home"
+msgstr "Destpêk"
+
+msgid "Desktop"
+msgstr "Sermase"
+
+msgid "Documents"
+msgstr "Belge"
+
+msgid "Downloads"
+msgstr "Daxistî"
+
+msgid "Pictures"
+msgstr "Wêne"
+
+msgid "Music"
+msgstr "Muzîk"
+
+msgid "Videos"
+msgstr "Vîdyo"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Pelek bi vî navî jixwe heye. Navekî din hilbijêre."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Gihîştina pelan ne berdest e. Destûrên mazûvan kontrol bike û danişînê dîsa veke."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Gihîştina vê peldankê hat redkirin. Li mazûvan destûrê bide gihîştina pelan, paşê dîsa biceribîne."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Çavkanî di dema veguhestinê de guherî. Dîsa bişîne."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Ji bo verastkirina veguhestina pelan AirDesk li herdu amûran nûve bike."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Verastkirina pelê bi ser neket. Armanc nehat guhertin; dîsa biceribîne."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Pel ji bo verastkirinê nehat xwendin. Gihîştinê kontrol bike û dîsa biceribîne."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Mazûvan gihîştina pelan piştrast nekir. Herdu komputeran nûve bike û destûrên mazûvan kontrol bike."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Girêdanên sembolîk nayên piştgirîkirin. Peldanka eslî hilbijêre."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Veguhestina pelê bi ser neket. Cih, destûr û cihê berdest kontrol bike."
+
+msgid "Original preserved at: {detail}"
+msgstr "Ya eslî li vir hat parastin: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} tê şandin"
+
+msgid "Attention"
+msgstr "Bal"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Têketin ji 16 KiB derbas dibe û nehat şandin."
+
+msgid "Closing"
+msgstr "Tê girtin"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Pencereya termînalê nehat destpêkirin."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Têketin neket rêzê. Danişînê bigire û dîsa veke."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Mezinahiya termînalê nehat şandin. Danişînê bigire û dîsa veke."
+
+msgid "Unable to send terminal response."
+msgstr "Bersiva termînalê nehat şandin."
+
+msgid "Unable to process terminal output."
+msgstr "Derketina termînalê nehat pêvajokirin."
+
+msgid "Too many terminal responses."
+msgstr "Pir bersivên termînalê hene."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Di mîhengên mazûvan de Termînala Dûr çalak bike."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Destûra vê girêdanê tune ku bigihîje Termînala Dûr."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Bikaranîna Termînala Dûr li mazûvan hat neçalakkirin. Mîhengên wê kontrol bike."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Termînala mazûvan bi dawî bû. Vê pencereyê bigire û dîsa veke."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Têketin dibe ku qismî gihîştibe. Derketinê kontrol bike û danişînê dîsa veke; fermanê kor dîsa nişîne."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Çewtiya termînalê. Danişînê bigire û dîsa veke."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Derketina termînalê winda bû. Danişînê bigire û dîsa veke."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Guhertina mezinahiya termînalê nehat piştrastkirin."
+
+msgid "Connection ended."
+msgstr "Girêdan bi dawî bû."
+
+msgid "Terminal closed."
+msgstr "Termînal hat girtin."
+
+msgid "Terminal communication error."
+msgstr "Çewtiya ragihandina termînalê."
+
+msgid "Terminal connection was lost."
+msgstr "Girêdana termînalê qut bû."
+
+msgid "Switch windows"
+msgstr "Pencereyan biguherîne"
+
+msgid "Privacy"
+msgstr "Nepenîtî"
+
+msgid "Two-way file transfer rate"
+msgstr "Leza veguhestina pelan a du-alî"
+
+msgid "Toolbar command"
+msgstr "Fermana darika amûran"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Rewşa sergirtina ekrana nepenîtiyê nehat piştrastkirin. Dîsa biceribîne ku bigirî."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Nepenîtî vekirî: ekrana mazûvan veşartî ye. Têketina herêmî destûrdar e"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Nepenîtî girtî: ekrana mazûvan hat vegerandin"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Nepenîtî vekirî: ekrana mazûvan û têketina herêmî parastî ne"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Nepenîtî girtî: ekrana mazûvan û têketin hatin vegerandin"
+
+msgid "{action} applied"
+msgstr "{action} hat sepandin"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: daxwaz hat şandin xizmeta Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Nepenîtî ji aliyê girêdaneke dûr a din ve tê bikaranîn an tê berdan"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: fermana berê hîn tê pêvajokirin. Demeke kurt paşê dîsa biceribîne"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Moda nepenîtiyê bi hesabekî Pro re berdest e"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: mazûvan di hawîrdora xwe ya heyî de vê piştgirî nake"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del bi ser neket: AirdeskService ya mazûvan û siyaseta SAS a nermalavê ya Windows ku destûrê dide Xizmetan kontrol bike"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: li mazûvan nehat sepandin (tomara mazûvan kontrol bike)"
+
+msgid "Privacy mode is on"
+msgstr "Moda nepenîtiyê vekirî ye"
+
+msgid "Privacy mode is off"
+msgstr "Moda nepenîtiyê girtî ye"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ferman nehat şandin"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: li bendê mazûvan e"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: tu bersiv ji mazûvan tune. Nûvekirin/girêdana mazûvan kontrol bike (nehat piştrastkirin ku hat sepandin)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Moda dîmenderê ya tomarkirî nehat sepandin; dîmender di moda xwe ya heyî de tê vekirin"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Guhertina moda dîmendera mazûvan bi ser neket: çareserî û rêjeyên nûkirinê yên piştgirîkirî kontrol bike"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Li rêya înternetê weşan {fps} FPS e, bi zêdekirina 2x di 240 FPS de tê nîşandan."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS tenê li girêdana tora herêmî (LAN) berdest e; bi {fps} FPS tê weşandin."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Ev dîmender bi {hz} Hz dixebite; bi {fps} FPS tê weşandin."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Guherandina dîmenderê bersiv neda, lewma guhertina çareseriyê hat betalkirin. Ji kerema xwe dîsa hilbijêre"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Berî guherandina kodek, 4:4:4 an dekoderê rengê 8-bit hilbijêre û li bendê piştrastkirinê bimîne."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Dekodera nermalavî bi vî rendererê re ne berdest e"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Guherînên renderer piştî dîsa girêdanê tên sepandin"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Guherîna renderer {renderer} piştî dîsa girêdanê tê sepandin"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Kodkirina hişkalavî ne berdest e, lewma kodkirin derbasî CPU bû."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Dîmendera virtual nehat çalakkirin. Di Mîheng > Dîmender de Dîmenderê lê zêde bike hilbijêre."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD li komputera dûr sazkirî nîne. Ekrana wê bi girtina GDI tê nîşandan."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD li komputera dûr ne berdest e. Ekrana wê bi girtina GDI tê nîşandan."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD li komputera dûr sazkirî nîne"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Komputera dûr piştgiriya dîmenderên virtual nake"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Dîmendera virtual a li komputera dûr nehat guhertin"
+
+msgid "Relative mouse mode"
+msgstr "Moda mişka nisbî"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: derbasî moda mutleq bibe"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ne berdest)"
+
+msgid "Custom {size}"
+msgstr "Taybet {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Otomatîk"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Display {index}"
+msgstr "Dîmender {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Pano tê şandin... {percent}%"
+
+msgid "No video signal"
+msgstr "Tu sînyala vîdyoyê tune"
+
+msgid "Unlimited"
+msgstr "Bêsînor"
+
+msgid "Connecting..."
+msgstr "Tê girêdan..."
+
+msgid "Host blocked this screen"
+msgstr "Mazûvan vê ekranê asteng kir"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Rêya girtinê ya heyî piştgiriya nepenîtiya herêmî nake"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Nepenîtî tê berdan. Demeke kurt paşê dîsa biceribîne"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Sepandina nepenîtiyê dema wê qediya an hat betalkirin"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Navê pelê nepiştgirîkirî: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Nasnameya veguhestinê nehat çêkirin"
+
+msgid "File transfer encryption is not supported"
+msgstr "Şîfrekirina veguhestina pelan nayê piştgirîkirin"
+
+msgid "SHA-256 initialization failed"
+msgstr "Destpêkirina SHA-256 bi ser neket"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 nayê piştgirîkirin"
+
+msgid "SHA-256 calculation failed"
+msgstr "Hesabkirina SHA-256 bi ser neket"
+
+msgid "Not a valid absolute file path"
+msgstr "Rêya pelê ya mutleq a derbasdar nîne"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Girêdanên sembolîk û peldankên girêdayî nayên veguhestin"
+
+msgid "Could not read the file"
+msgstr "Pel nehat xwendin"
+
+msgid "The file changed during the transfer"
+msgstr "Pel di dema veguhestinê de guherî"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Heman veguhestin li ser girêdaneke din didome"
+
+msgid "The file list is too large or empty"
+msgstr "Lîsteya pelan pir mezin an vala ye"
+
+msgid "Invalid file size"
+msgstr "Mezinahiya pelê nederbasdar e"
+
+msgid "The file is too large"
+msgstr "Pel pir mezin e"
+
+msgid "Invalid file information"
+msgstr "Agahiyên pelê nederbasdar in"
+
+msgid "The total file size is too large"
+msgstr "Mezinahiya tevahî ya pelan pir mezin e"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Navên pelan ên dubare, an navên ku tenê di tîpên mezin/piçûk de cuda ne"
+
+msgid "Invalid folder structure"
+msgstr "Avaniya peldankê nederbasdar e"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Girêdan hat girtin an veguhestina pelan destûrdayî nîne"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Veguhestina pelan hat betalkirin. Ji bo domandinê dîsa bişîne"
+
+msgid "Could not create a file transfer packet"
+msgstr "Pakêta veguhestina pelan nehat çêkirin"
+
+msgid "No file transfer path is available"
+msgstr "Tu rêya veguhestina pelan berdest nîne"
+
+msgid "The file transfer path is not responding"
+msgstr "Rêya veguhestina pelan bersiv nade"
+
+msgid "File reception cancelled"
+msgstr "Wergirtina pelê hat betalkirin"
+
+msgid "The other PC could not save the file"
+msgstr "PC-ya din nekarî pelê tomar bike"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Li bendê piştrastkirina wergirtinê ya PC-ya din rawestiya. Ji bo domandinê dîsa bişîne"
+
+msgid "Could not save the received file to disk"
+msgstr "Pelê wergirtî li dîskê nehat tomarkirin"
+
+msgid "The file list is nested too deeply"
+msgstr "Lîsteya pelan pir kûr hêlîn bûye"
+
+msgid "Invalid recovery identifier"
+msgstr "Nasnameya vegerandinê nederbasdar e"
+
+msgid "The saved transfer information does not match"
+msgstr "Agahiyên veguhestinê yên tomarkirî li hev nakin"
+
+msgid "Could not save the resume information"
+msgstr "Agahiyên domandinê nehatin tomarkirin"
+
+msgid "Invalid partial file"
+msgstr "Pelê netemam nederbasdar e"
+
+msgid "Invalid file index"
+msgstr "Endeksa pelê nederbasdar e"
+
+msgid "The file receive position does not match"
+msgstr "Cihê wergirtina pelê li hev nake"
+
+msgid "Could not open the partial file"
+msgstr "Pelê netemam nehat vekirin"
+
+msgid "Could not save the received file"
+msgstr "Pelê wergirtî nehat tomarkirin"
+
+msgid "Could not save an empty file"
+msgstr "Pelê vala nehat tomarkirin"
+
+msgid "The file did not arrive completely"
+msgstr "Pel bi tevahî negihîşt"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Verastkirina pelê bi ser neket. Ji bo vegerandinê dîsa bişîne"
+
+msgid "The file list has not been verified yet"
+msgstr "Lîsteya pelan hîn nehatiye verastkirin"
+
+msgid "Some files are incomplete"
+msgstr "Hin pel netemam in"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Pelek ku dibe heman nav jixwe li vê PC-yê heye"
+
+msgid "Could not create the received folder"
+msgstr "Peldanka wergirtî nehat çêkirin"
+
+msgid "Could not publish the received file"
+msgstr "Pelê wergirtî nehat weşandin"
+
+msgid "Could not deliver the received files"
+msgstr "Pelên wergirtî nehatin radestkirin"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Pelên wergirtî li panoyê nehatin danîn"
+
+msgid "Another file transfer is in progress"
+msgstr "Veguhestineke pelan a din didome"
+
+msgid "The file list size or order is invalid"
+msgstr "Mezinahî an rêza lîsteya pelan nederbasdar e"
+
+msgid "Duplicate file list"
+msgstr "Lîsteya pelan a dubare"
+
+msgid "Invalid restart request"
+msgstr "Daxwaza destpêkirina ji nû ve nederbasdar e"
+
+msgid "Could not reset the partial file"
+msgstr "Pelê netemam nehat sifirkirin"
+
+msgid "Invalid save confirmation position"
+msgstr "Cihê piştrastkirina tomarkirinê nederbasdar e"
+
+msgid "Unsupported file transfer request"
+msgstr "Daxwaza veguhestina pelan a nepiştgirîkirî"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Rêza wergirtina pelan tijî ye. Ji bo domandinê dîsa bişîne"
+
+msgid "Could not save the recovery identifier"
+msgstr "Nasnameya vegerandinê nehat tomarkirin"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Nasnameya vegerandinê ya tomarkirî nederbasdar e"
+
+msgid "A file transfer is already in progress"
+msgstr "Veguhestineke pelan jixwe didome"
+
+msgid "The file list is too large"
+msgstr "Lîsteya pelan pir mezin e"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Tenê pel û peldankên asayî dikarin werin veguhestin"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Heta 10,000 pel û peldank dikarin werin veguhestin"
+
+msgid "The source folder path changed"
+msgstr "Rêya peldanka çavkaniyê guherî"
+
+msgid "Unsupported source name"
+msgstr "Navê çavkaniyê nayê piştgirîkirin"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC-ya din cihekî domandinê yê nederbasdar ragihand"
+
+msgid "Could not open the file to send"
+msgstr "Pelê ku were şandin nehat vekirin"
+
+msgid "Invalid save confirmation response"
+msgstr "Bersiva piştrastkirina tomarkirinê nederbasdar e"
+
+msgid "File transfer cancelled"
+msgstr "Veguhestina pelê hat betalkirin"
+
+msgid "Invalid file save confirmation response"
+msgstr "Bersiva piştrastkirina tomarkirina pelê nederbasdar e"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Ji bo veguhestina peldankan sepanê li herdu PC-yan nûve bike guhertoya herî dawî"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Zêdetirî 10 pelan. Tê pêşniyarkirin ku berî şandinê wan bikî ZIP. Hilbijartî: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} pel/peldank hatin tomarkirin · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Pel tên şandin…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Pel hatin şandin. Aliyên kevn dibe ku tomarkirinê piştrast nekin · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Tu veguhestina pelan dest pê nekir. Kontrol bike ku pel li mazûvan hatine kopîkirin."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Tu pel nehatin dîtin. Pelan li mazûvan kopî bike û dîsa biceribîne."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Panoya mazûvan nehat xwendin. Pelan dîsa kopî bike û dîsa biceribîne."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Mazûvan nekarî bigihîje pelên kopîkirî. Destûrên pelan kontrol bike."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Di her veguhestinê de herî zêde 256 pel an peldankan hilbijêre."
+
+msgid "Sign in on the host and try again."
+msgstr "Li mazûvan têkeve û dîsa biceribîne."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Mazûvan nekarî veguhestina pelan dest pê bike. Dîsa biceribîne."
+
+msgid "Requested clipboard files from the host"
+msgstr "Pelên panoyê ji mazûvan hatin xwestin"
+
+msgid "Could not request clipboard files"
+msgstr "Pelên panoyê nehatin xwestin"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Pano tenê dikare were şandin PC-ya dûr a girêdayî"
+
+msgid "The file transfer connection was closed"
+msgstr "Girêdana veguhestina pelan hat girtin"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC-ya din piştgiriya veguhestina peldankan nake. Wek ZIP bişîne hilbijêre."
+
+msgid "Files received. Ready to paste"
+msgstr "Pel hatin wergirtin. Ji bo pêvekirinê amade ne"
+
+msgid "Verifying received files…"
+msgstr "Pelên wergirtî tên verastkirin…"
+
+msgid "Receiving files…"
+msgstr "Pel tên wergirtin…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Tomarkirin li PC-ya dûr tê piştrastkirin… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Peldankê veke"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Tomarkirina ekranê Pro an bilindtir hewce dike"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Dema kontrolkirina girêdana nepenîtiyê qediya"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Moda nepenîtiyê li herêmî hat girtin"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Sergirtina ekrana nepenîtiyê nehat sepandin. Çewtiya Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Nehat piştrastkirin ku sergirtina ekrana nepenîtiyê hat rakirin"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Nehat piştrastkirin ku sergirtina ekrana nepenîtiyê hat rakirin: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Moda nepenîtiyê dema bi xizmeta Windows tê parvekirin berdest e"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Ev pergala xebitandinê ya mazûvan piştgiriya nepenîtiya ekrana herêmî nake"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Girêdana nepenîtiyê qediya, lewma sergirtina ekranê hat rakirin"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Nepenîtî hat girtin ji ber ku sergirtina ekranê ji girtinê nehat derxistin"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ji bo sergirtina ekranê tu dîmender berdest nîne"
+
+msgid "Could not create the screen cover window"
+msgstr "Pencereya sergirtina ekranê nehat çêkirin"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Danişîna têketinê guherî, lewma sergirtina ekranê hat rakirin"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Sazkirina dîmenderan guherî, lewma sergirtina ekranê hat rakirin"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Moda nepenîtiyê ya AirDesk\nTenê ekran veşartî ye · têketina klavye û mişkê destûrdar e\nJi bo girtinê: di darika amûran a dûr de moda nepenîtiyê bigire"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del tenê li mazûvanên ku AirdeskService xwediyê wan e berdest e"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Siyaseta SAS a nermalavê ya Windows divê destûrê bide Xizmetan"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del tenê li mazûvanên xizmeta Windows tê piştgirîkirin"
+
+msgid "Allow remote file access"
+msgstr "Destûrê bide gihîştina pelan a dûr"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk nekarî bigihîje: {folders}. Van peldankan di System Settings → Privacy & Security → Files & Folders de destûr bide. Gihîştina termînalê çalak dimîne; gerîna pelan û ferman tenê dikarin cihên ku tu destûr didî bi kar bînin. Full Disk Access ji bo cihên din ên parastî vebijarkî ye û divê tu bi xwe di System Settings de çalak bikî."
+
+msgid "Files & Folders settings"
+msgstr "Mîhengên Files & Folders"
+
+msgid "Later"
+msgstr "Paşê"
+
+msgid "Full Disk Access settings"
+msgstr "Mîhengên Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Ji bo veguhestina pelan destûr pêwîst e"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk pelan bi peldanka te ya Downloads (Downloads/AirDesk) dişîne û werdigire. Di System Settings → Privacy & Security → Files & Folders de destûra Downloads bide AirDesk."
+
+msgid "Open settings"
+msgstr "Mîhengan veke"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Vê kodê, qonaxa bi ser neketî û sedema berfireh ragihîne."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Agahiyên têketina xwe kontrol bike û dîsa têkeve."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Mîhengên gihîştin, ast û pejirandinê yên mazûvan bi xwediyê wê re kontrol bike."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Bersiva API û girêdana bi pêşkêşkara AirDesk kontrol bike, paşê dîsa biceribîne."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Lîsteya komputeran nû bike û kontrol bike ku mazûvan serhêl be û parve bike."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Ji xwediyê mazûvan bixwaze daxwaza girêdanê kontrol bike û dîsa biceribîne."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Dema xwediyê mazûvan ji bo pejirandina daxwazê amade ye dîsa biceribîne."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Sedema bersivê binivîse û kontrol bike ku guhertoyên sepan û pêşkêşkarê lihevhatî ne."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Girêdana verastkirina e-peyamê li vê komputerê bi heman torê veke, paşê dîsa têkeve. Girêdan 15 deqîqeyan derbasdar e."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "E-peyama verastkirinê nehat şandin. Kêliyekê li bendê bimîne û dîsa têkeve."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Ji bo girêdana bi komputerên din li vê komputerê dîsa têkeve. Girêdanên hatî berdest dimînin."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Têketina te qediya. Ji kerema xwe dîsa têkeve."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Dîrok û demjimêra vê komputerê kontrol bike, demjimêra pergalê hevdem bike, paşê dîsa biceribîne."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Dîtina LAN û çavdêriyên STUN/NAT li herdu PC-yan kontrol bike. Tenê têkçûna STUN nayê wateya ku UDP asteng e."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Li herdu PC-yan mazûvan, rê û qaîdeyên dîwarê agir ên UDP yên taybetî sepanê kontrol bike."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Hewldana girêdana UDP ya rasterast piştî ceribandinên punch demê wê qediya. Dîsa biceribîne û tomarên girêdanê û mîhengên torê yên herdu amûran bide ber hev. Qedandina demê sedemê an amûra berpirsiyar diyar nake."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Tomarên destdan û nasnameyê yên herdu aliyan kontrol bike, paşê dîsa biceribîne."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Nasnameya mazûvan û destûrdayîna danişînê verast bike. Verastkirina sertîfîkayê derbas neke."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Kontrol bike ka kîjan pêvajoya herêmî xwediyê porta UDP ya xwestî ye û bi porteke berdest dîsa biceribîne."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Kontrol bike ka mazûvan rawestiyaye an yek ji toran guheriye, paşê dîsa girêde."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Destûrdayîna danişîna dûr qediya an hat betalkirin. Ji bo verastkirina gihîştinê dîsa girêde."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Di sedema berfireh de ajokerê GPU û backenda renderer a klientê kontrol bike."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Runtime-a kodeka klientê û piştgiriya GPU kontrol bike; kodek û formata pîkselê ya piştgirîkirî biceribîne."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Li mazûvan dîmendera hilbijartî, destûra girtina ekranê û backenda girtinê kontrol bike."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Runtime û ajokerê kodkerê mazûvan kontrol bike; bi çareserî, kodek û mîhengên HDR yên piştgirîkirî dîsa biceribîne."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Ajokerê VDD ya mazûvan, topolojiya dîmenderan û piştrastkirina ADD/SELECT kontrol bike."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Hejmarkerên girtin/kodkirin/şandina mazûvan bi hejmarkerên wergirtina klientê re bide ber hev."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Li klientê hejmarkerên windabûna pakêtan, komkirina çarçoveyan û çarçoveyên kevn kontrol bike."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Hejmarkerên çarçoveyên komkirî û dekodkirî bide ber hev û çewtiya dekoderê lêkolîn bike."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Hejmarkerên çarçoveyên renderkirî, pencereya klientê û çewtiyên nîşandana GPU kontrol bike."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Hilbijartina amûra dengê, destûr û çewtiya girtin/lêdanê kontrol bike."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Destûrên têketinê û alîkarê têketina înteraktîf a mazûvan kontrol bike."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Ajokerê ViGEmBus ya mazûvan û encama girêdana kontrolkera virtual kontrol bike."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Di mîhengên OS de destûra ku di sedemê de hatiye navandin bide, paşê dîsa biceribîne."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Kontrol bike ku pelê sazkirî û pelên runtime berdest in."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Tomara pêvajoya zarok û rapora têkçûnê berhev bike; qonaxa dawî tenê çavdêriyek e."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Qonaxa dawî û hejmarkerên wê lêkolîn bike; berî dîsa ceribandinê pêvajoya zarok kontrol bike."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Nirxa mîhengê, piştgiriya amûrê û piştrastkirina mazûvan kontrol bike."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Cihê depoyê û gihîştina peldanka rewşa AirDesk kontrol bike."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Tomara xizmet/pêvajoya mazûvan û pêkhateya destpêkirinê ya bi ser neketî kontrol bike."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Qonax nehat ragihandin"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Destpêkirina pencereya dûr"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Verastkirina têketinê"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Lêgerîna mazûvan"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Dîtina rêya torê"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Destûrdayîna danişînê ya pêşkêşkarê"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Pejirandina mazûvan"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Verastkirina nasnameya mazûvan"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Girêdana UDP ya rasterast / destdana ewle"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Destpêkirina pencereya dûr"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Destpêkirina dekodera vîdyoyê"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Destpêkirina dengê"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Destpêkirina têketinê"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Hilbijartina dîmendera virtual"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Pakêta vîdyoyê ya yekem"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Ji nû ve komkirina çarçoveya vîdyoyê"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Çarçoveya dekodkirî ya yekem"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Nîşandana çarçoveya yekem"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Weşan"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Şandina tomaran navnîşaneke API ya HTTPS hewce dike. Mîhengên pêşkêşkarê kontrol bike."
+
+msgid "Check your sign-in and try again."
+msgstr "Têketina xwe kontrol bike û dîsa biceribîne."
+
+msgid "Too many reports. Please try again later."
+msgstr "Pir rapor hatin şandin. Ji kerema xwe paşê dîsa biceribîne."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Barkirin pir mezin e. Vê diyalogê bigire û rapora nû amade bike."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Pêşkêşkarê nekarî vê raporê an guhertoya pejirandinê verast bike. Sepanê nûve bike û dîsa biceribîne."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Şandina tomaran li vê pêşkêşkarê ne berdest e. Paşê dîsa biceribîne."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Gihandin nehat piştrastkirin. Girêdana xwe kontrol bike û dîsa biceribîne. Dibe ku rapor jixwe gihîştibe."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Tu tomarên sepanê nehatin dîtin. Pirsgirêkê dîsa çêke û vê diyalogê dîsa veke."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Tomar nehatin amadekirin. Vê diyalogê bigire û dîsa biceribîne."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Gerok nehat vekirin. Serdana {url} bike."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Danasînê di nav 1,000 bytes ên UTF-8 de bihêle."
+
+msgid "Logs exceed the upload limit."
+msgstr "Tomar ji sînorê barkirinê derbas dibin."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Daneyên piştgiriyê nehatin tomarkirin.\n\nPelê portable bibe peldankeke asayî ya nivîsbar, wek Sermase, û dîsa bimeşîne. Heke pirsgirêk bidome, koda derketinê ya li jêr bide piştgiriyê."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Piştgiriya AirDesk jixwe ji vê peldankê dimeşe.\n\nVegere pencereya wê ya vekirî. Ji bo ji nû ve destpêkirinê, berî ku dîsa bimeşînî ji wê pencereyê bernameya heyî bigire."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Piştgiriya AirDesk rastî çewtiyeke neçaverêkirî hat.\n\nVê pencereyê bigire û Piştgiriya AirDesk dîsa bimeşîne. Heke pirsgirêk bidome, koda derketinê ya li jêr bide piştgiriyê."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Piştgiriya AirDesk nekarî dest pê bike.\n\nVê pencereyê bigire, pelê portable dîsa ji malpera fermî daxîne û bimeşîne. Heke pirsgirêk bidome, koda derketinê ya li jêr bide piştgiriyê."
+
+msgid "Exit code: {code}"
+msgstr "Koda derketinê: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Girêdana bi mazûvan bi dawî bû"
+
+msgid "Product feature approval is turned off."
+msgstr "Pejirandina taybetmendiya hilberê girtî ye."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklam · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Zêdetir fêr bibe  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklam"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Hejmara AirDesk a 9 reqemî binivîse."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Hejmar nehat dîtin an destûra te ya girêdanê tune."
+
+msgid "Computer not found."
+msgstr "Komputer nehat dîtin."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Mazûvan nikare bi vê rêjeya çarçoveyan vîdyo bişîne; rêjeya heyî tê parastin"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Mazûvan nikare bi rêjeya çarçoveyan a xwestî vîdyo bişîne; rêjeyeke nizmtir tê bikaranîn"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Ev rêjeya çarçoveyan ji bo her temaşevanî Pro hewce dike; rêjeya heyî tê parastin"
+
+msgid "Allow AirDesk"
+msgstr "Destûrê bide AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk bikişîne nav lîsteyê"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Îkonê di lîsteya sepanan a System Settings de berde, paşê veguhezkê wê veke."
+
+msgid "More options"
+msgstr "Vebijarkên din"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Otomatîk kodekekê hildibijêre ku herdu amûr bi hişkalavê piştgirî didinê: HEVC, paşê AV1, paşê H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Otomatîk"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Girtî: divê nûkirina dîmenderê herî kêm 2x FPS-a weşanê be"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Girtî: vîdyo ji 1080p mezintir e"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Girtî: vîdyoya SDR 8-bit hewce ye"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Girtî: divê FPS-a weşanê 30-120 be"
+
+msgid "Off: display clock unavailable"
+msgstr "Girtî: demjimêra dîmenderê ne berdest e"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC-ya dûr derbasî sermaseya têketî dibe. Dîsa tê girêdan..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Heta 4× FPS-a weşanê"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K an kêmtir · SDR 8-bit"
+
+msgid "Off: video is larger than 4K"
+msgstr "Girtî: vîdyo ji 4K mezintir e"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Heta ku ajoker qebûl bike LS1 bi kar tîne"
+
+msgid "Not allowed on this computer:"
+msgstr "Li vê komputerê destûr nîne:"
+
+msgid "keyboard and mouse"
+msgstr "klavye û mişk"
+
+msgid "audio"
+msgstr "deng"
+
+msgid "clipboard"
+msgstr "pano"
+
+msgid "file transfer"
+msgstr "veguhestina pelan"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Hin tişt nehatin jêbirin. Ji bo dîtina yên mayî nû bike."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Tişt nehat jêbirin. Dibe ku di bernameyeke din de vekirî be."
+
+msgid "This folder has too many items for this action."
+msgstr "Ji bo vê kiryarê di vê peldankê de pir tişt hene."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Ji bo bikaranîna vê kiryarê AirDesk li mazûvan nûve bike."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Ev pel nivîs nîne û nayê sererastkirin."
+
+msgid "This file's text encoding is not supported."
+msgstr "Kodkirina nivîsê ya vî pelî nayê piştgirîkirin."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Pelên ji 64 MiB mezintir nayên sererastkirin."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Hin karakter di kodkirina vî pelî de nayên tomarkirin."
+
+msgid "Choose a file."
+msgstr "Pelekê hilbijêre."
+
+msgid "Deleting…"
+msgstr "Tê jêbirin…"
+
+msgid "Deleted"
+msgstr "Hat jêbirin"
+
+msgid "Deleted {count} items"
+msgstr "{count} tişt hatin jêbirin"
+
+msgid "Duplicating…"
+msgstr "Tê dubarekirin…"
+
+msgid "Duplicated as {name}"
+msgstr "Wek {name} hat dubarekirin"
+
+msgid "Opening…"
+msgstr "Tê vekirin…"
+
+msgid "Saving…"
+msgstr "Tê tomarkirin…"
+
+msgid "Saved"
+msgstr "Hat tomarkirin"
+
+msgid "Another file operation is running."
+msgstr "Operasyoneke pelê ya din dimeşe."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Rêz {line}/{lines}, stûn {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Bufera jêkirinê vala ye"
+
+msgid "Nothing to undo"
+msgstr "Tiştek ji bo vegerandinê tune"
+
+msgid "Nothing to redo"
+msgstr "Tiştek ji bo dîsakirinê tune"
+
+msgid "Not found"
+msgstr "Nehat dîtin"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} cih hatin guhertin"
+
+msgid "Enter a line number"
+msgstr "Hejmara rêzê binivîse"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Ji bo şandinê pelan berde ser panela komputera dûr."
+
+msgid "Remote computer"
+msgstr "Komputera dûr"
+
+msgid "This computer"
+msgstr "Ev komputer"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Destûra rêveber hat redkirin. Mîhengên şiyarkirinê nehatin guhertin."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows hîn mîhengên şiyarkirinê disepîne. Kêliyekê paşê dîsa kontrol bike."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Mîhengên şiyarkirinê nehatin guhertin. Dîsa biceribîne an wan di Device Manager de çalak bike."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Destûra rêveber hat redkirin. Xizmet nehat guhertin."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Destûr hat redkirin. Destpêkirina di têketinê de nehat guhertin."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Xizmeta AirDesk nehat sazkirin. Dîsa biceribîne an AirDesk dîsa saz bike."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Xizmeta AirDesk nehat rakirin. Dîsa biceribîne."
+
+msgid "Could not change start on login."
+msgstr "Destpêkirina di têketinê de nehat guhertin."
+
+msgid "AirDesk service installed"
+msgstr "Xizmeta AirDesk hat sazkirin"
+
+msgid "AirDesk service removed"
+msgstr "Xizmeta AirDesk hat rakirin"
+
+msgid "Start on login turned on"
+msgstr "Destpêkirina di têketinê de hat vekirin"
+
+msgid "Start on login turned off"
+msgstr "Destpêkirina di têketinê de hat girtin"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Destûra rêveber a Windows hat redkirin, lewma nûvekirin nehat sazkirin. AirDesk heta ku tu Dîsa biceribîne hilbijêrî an AirDesk ji nû ve bidî destpêkirin dîsa napirse."
+
+msgid "This computer is already online."
+msgstr "Ev komputer jixwe serhêl e."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Daxwaza şiyarkirinê gihîşt amûreke AirDesk. Piştî ku komputer dest pê kir rewşa wê kontrol bike."
+
+msgid "Last device activity"
+msgstr "Çalakiya dawî ya amûrê"
+
+msgid "Remote boot"
+msgstr "Destpêkirina dûr"
+
+msgid "Unknown"
+msgstr "Nenas"
+
+msgid "{ext} file"
+msgstr "Pelê {ext}"
+
+msgid "{count} items"
+msgstr "{count} tişt"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} pel û {folders} peldank. Mezinahiya tevahî: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Komputera dûr gihîştina vê peldankê asteng kir. Li Mac-ê, li ser wê komputerê di System Settings → Privacy & Security → Files & Folders (an Full Disk Access) de destûrê bide AirDesk."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS gihîştina vê peldankê asteng kir. Di System Settings → Privacy & Security → Files & Folders (an Full Disk Access) de destûrê bide AirDesk, paşê nû bike."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Li vê komputerê gihîştina vê peldankê hat redkirin."
+
+msgid "CCTV view"
+msgstr "Dîtina CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Ji dîtina CCTV derkeve"
+
+msgid "{count} computers"
+msgstr "{count} komputer"
+
+msgid "USB sharing service unavailable."
+msgstr "Xizmeta parvekirina USB ne berdest e."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Derxîneyê USB/IP li vê PC-yê kontrol bike."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Li vê PC-yê tu amûrên USB nayên parvekirin."
+
+msgid "Share a device, then search again."
+msgstr "Amûrekê parve bike, paşê dîsa bigere."
+
+msgid "Shared on this PC"
+msgstr "Li vê PC-yê parvekirî"
+
+msgid "Shared on the remote PC"
+msgstr "Li PC-ya dûr parvekirî"
+
+msgid "Send to remote"
+msgstr "Bişîne aliyê dûr"
+
+msgid "Use on this PC"
+msgstr "Li vê PC-yê bi kar bîne"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Wergirtina USB ya dûr ne berdest e."
+
+msgid "Searching the remote PC…"
+msgstr "Li PC-ya dûr tê gerîn…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Parvekirina USB ya dûr ne berdest e."
+
+msgid "Search to check the remote PC."
+msgstr "Ji bo kontrolkirina PC-ya dûr bigere."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Li PC-ya dûr tu amûrên USB nayên parvekirin."
+
+msgid "Other USB devices on this PC"
+msgstr "Amûrên USB yên din ên li vê PC-yê"
+
+msgid "This PC"
+msgstr "Ev PC"
+
+msgid "Remote PC"
+msgstr "PC-ya dûr"
+
+msgid "Searching this PC…"
+msgstr "Li vê PC-yê tê gerîn…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Amûrên USB yên din ên li PC-ya dûr"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Li PC-ya dûr qefila sermaseya Windows veke."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB-ya dûr destûrên têketin û veguhestina pelan hewce dike."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC-ya dûr piştgiriya dîtina amûrên USB nake."
+
+msgid "Remote USB search timed out."
+msgstr "Dema lêgerîna USB ya dûr qediya."
+
+msgid "Remote USB search failed."
+msgstr "Lêgerîna USB ya dûr bi ser neket."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Amûrên girêdayî li PC-ya dûr AirDesk-ek nûtir hewce dikin."
+
+msgid "Share a device locally to send it."
+msgstr "Ji bo şandinê amûrekê li herêmî parve bike."
+
+msgid "{count} more USB devices"
+msgstr "{count} amûrên USB yên din"
+
+msgid "USB devices"
+msgstr "Amûrên USB"
+
+msgid "USB device"
+msgstr "Amûra USB"
+
+msgid "Refresh"
+msgstr "Nû bike"
+
+msgid "Forwarding"
+msgstr "Tê veguhestin"
+
+msgid "Release device"
+msgstr "Amûrê berde"
+
+msgid "This PC → Remote PC"
+msgstr "Ev PC → PC-ya dûr"
+
+msgid "Remote PC → This PC"
+msgstr "PC-ya dûr → Ev PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Ji bo kontrolkirina amûrên USB yên li vê PC-yê nû bike."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Ji bo kontrolkirina amûrên USB yên li PC-ya dûr nû bike."
+
+msgid "Share a device, then refresh."
+msgstr "Amûrekê parve bike, paşê nû bike."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Heke tune be, li vê PC-yê USB/IP saz bike."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Heke tune be, li PC-ya dûr USB/IP saz bike."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Mîheng → Mazûvanî → USB/IP saz bike"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Li vê PC-yê, ji bo çalakkirina parvekirina demkî di Mîheng → Mazûvanî de USB/IP kontrol bike."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC-ya wergir USB/IP hewce dike."
+
+msgid "Share and send"
+msgstr "Parve bike û bişîne"
+
+msgid "Not shared"
+msgstr "Ne parvekirî"
+
+msgid "Preparing USB device…"
+msgstr "Amûra USB tê amadekirin…"
+
+msgid "Reconnect this session"
+msgstr "Vê danişînê dîsa girêde"
+
+msgid "Reconnecting"
+msgstr "Dîsa tê girêdan"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Ji xwedî bixwaze ku li PC-ya dûr parve bike."
+
+msgid "USB permissions required."
+msgstr "Destûrên USB pêwîst in."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Têketin, klavye, mişk û veguhestina pelan"
+
+msgid "Cancel"
+msgstr "Betal bike"
+
+msgid "Send as mic"
+msgstr "Wek mîkrofon bişîne"
+
+msgid "The whole USB device moves."
+msgstr "Tevahiya amûra USB diçe."
+
+msgid "Sets the remote default input."
+msgstr "Têketina standard a aliyê dûr datîne."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Mîkrofona USB wek têketina standard a aliyê dûr hat girêdan."
+
+msgid "Share microphone"
+msgstr "Mîkrofonê parve bike"
+
+msgid "Stop sharing microphone"
+msgstr "Parvekirina mîkrofonê rawestîne"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Ev mîkrofon bi PC-ya dûr re tê parvekirin."
+
+msgid "Microphone sharing stopped."
+msgstr "Parvekirina mîkrofonê rawestiya."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Wergirtina mîkrofonê li mazûvan kontrol bike. Windows hewceyî AirDesk USB/IP ye."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Ji bo parvekirina mîkrofona xwe AirDesk li mazûvan nûve bike."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Parvekirina mîkrofonê destûra dengê hewce dike."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Mîkrofona xwe û destûrên wê yên nepenîtiyê kontrol bike."
+
+msgid "Checking the remote microphone…"
+msgstr "Mîkrofona dûr tê kontrolkirin…"
+
+msgid "Host microphone unavailable"
+msgstr "Mîkrofona mazûvan ne berdest e"
+
+msgid "Host microphone ready"
+msgstr "Mîkrofona mazûvan amade ye"
+
+msgid "USB audio"
+msgstr "Dengê USB"
+
+msgid "USB/IP setup required"
+msgstr "Sazkirina USB/IP pêwîst e"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Ji bo sazkirina USB/IP li vê PC-yê amûrekê hilbijêre."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP saz bikî û vê amûrê parve bikî?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk dê bi pejirandina rêveber sazkirina USB/IP veke, paşê vê amûrê parve bike. Sazkirin dikare hubên USB ji nû ve bide destpêkirin û xizmeta parvekirinê bike destpêkirina li gorî daxwazê."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Hemû fonksiyonên dengê bi hev re diçin. Heke mîkrofon bixweber neyê hilbijartin, li PC-ya dûr di Sound → Input de wê hilbijêre."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Parvekirina USB dema ev danişîn qut bibe bi dawî dibe. Dema amûr ji dûr ve tê bikaranîn li herêmî ne berdest e."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Dengê USB hat girêdan. Li PC-ya dûr di Sound → Input de mîkrofonê hilbijêre."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk nekarî usbipd-win 5.3.0 verast bike. Guherto, îmze û peldanka sazkirinê kontrol bike."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Ji bo temamkirina sazkirina USB/IP Windows ji nû ve bide destpêkirin."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control sazkirina USB/IP asteng kir. Bi rêveberê xwe re têkilî deyne."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Sazkirina USB/IP bi ser neket. Di Mîheng → Mazûvanî de USB/IP kontrol bike."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Parvekirina USB ya demkî hîn girtî ye. Girêdanên din ên USB/IP bigire û mîhengên xizmet û dîwarê agir kontrol bike."
+
+msgid "Device"
+msgstr "Amûr"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Ev amûr piştî dawiya danişînê jî parvekirî dimîne. Komputerên din ên ku dikarin bigihîjin xizmeta USB/IP dikarin jî bigihîjinê. Dema amûr ji dûr ve tê bikaranîn li herêmî ne berdest e."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Ji bo rawestandina parvekirinê, nasnameya bus bi usbipd list verast bike û vê fermanê wek rêveber bimeşîne:"
+
+msgid "USB sharing was cancelled."
+msgstr "Parvekirina USB hat betalkirin."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Amûra USB guherî. Lîsteyê nû bike û dîsa biceribîne."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Parvekirina USB bi ser neket. Xizmeta USB/IP kontrol bike û lîsteyê nû bike."
+
+msgid "This USB device is already in use"
+msgstr "Ev amûra USB jixwe tê bikaranîn"
+
+msgid "The host USB connection limit was reached"
+msgstr "Sînorê girêdana USB ya mazûvan tijî bû"
+
+msgid "This USB session is already open"
+msgstr "Ev danişîna USB jixwe vekirî ye"
+
+msgid "The USB device check timed out"
+msgstr "Dema kontrolkirina amûra USB qediya"
+
+msgid "USB/IP device check could not start"
+msgstr "Kontrolkirina amûra USB/IP nehat destpêkirin"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "USB/IP li PC-ya wergir kontrol bike û lîsteyê nû bike."
+
+msgid "USB device connection stopped"
+msgstr "Girêdana amûra USB rawestiya"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Amûra USB dîsa nehat girêdan. Lîsteyê nû bike û dîsa biceribîne."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Daxwaza parvekirina USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Daxwazê di pencereya sereke ya AirDesk de kontrol bike."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Sazkirina mîkrofonê pêwîst e"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Ji bo wergirtina dengê mîkrofonê ji pencereya sereke ya AirDesk ajokerê USB/IP saz bike."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Ajokerê wergirtina USB/IP tune"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Pencereya sereke ya AirDesk veke û ji bo wergirtina amûrên USB ajoker saz bike."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Parvekirina USB"
+
+msgid "The USB share request was not approved."
+msgstr "Daxwaza parvekirina USB nehat pejirandin."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Amûra USB ya dûr nehat girêdan. Menuya USB di AirDesk de kontrol bike."
+
+msgid "USB device connection requested"
+msgstr "Girêdana amûra USB hat xwestin"
+
+msgid "USB device disconnected"
+msgstr "Amûra USB qut bû"
+
+msgid "USB device connected"
+msgstr "Amûra USB girêda"
+
+msgid "USB device connection timed out"
+msgstr "Dema girêdana amûra USB qediya"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Ji bo girêdana amûreke din amûra USB ya heyî qut bike"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Dîsa bigere; ev amûra USB êdî bi wê nasnameyê nayê parvekirin"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP endametiya Pro û destûrên çalak ên klavye, mişk û veguhestina pelan hewce dike"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Derxistina USB/IP sermaseya Windows a çalak hewce dike"
+
+msgid "USB/IP export is no longer available"
+msgstr "Derxistina USB/IP êdî ne berdest e"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ne amade ye"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Ev amûra USB jixwe girêdayî ye an tê girêdan"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Li bendê bimîne ku amûra USB ya berê bi temamî qut bibe"
+
+msgid "Administrator permission was declined."
+msgstr "Destûra rêveber hat redkirin."
+
+msgid "Unable to identify the receiving PC."
+msgstr "PC-ya wergir nehat naskirin."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Parvekirin dibe ku hîn çalak be. Lîsteya amûrên USB kontrol bike."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Veguhestin hat betalkirin. Kontrol bike ka parvekirina USB hîn çalak e."
+
+msgid "Remote volume"
+msgstr "Dengê dûr"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Ber bi jor bigerîne"
+
+msgid "Scroll down"
+msgstr "Ber bi jêr bigerîne"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Show"
+msgstr "Nîşan bide"
+
+msgid "Absolute mouse mode"
+msgstr "Moda mişka mutleq"
+
+msgid "Automatic"
+msgstr "Otomatîk"
+
+msgid "Exit fullscreen"
+msgstr "Ji ekrana tijî derkeve"
+
+msgid "Hide log"
+msgstr "Tomarê veşêre"
+
+msgid "Hide toolbar"
+msgstr "Darika amûran veşêre"
+
+msgid "Keyboard and navigation"
+msgstr "Klavye û rêgerîn"
+
+msgid "Next"
+msgstr "Pêş"
+
+msgid "Previous"
+msgstr "Berê"
+
+msgid "Recent apps"
+msgstr "Sepanên dawî"
+
+msgid "Refresh Android screen"
+msgstr "Ekrana Android nû bike"
+
+msgid "Show all windows"
+msgstr "Hemû pencereyan nîşan bide"
+
+msgid "Source size"
+msgstr "Mezinahiya çavkaniyê"
+
+msgid "Stream resolution"
+msgstr "Çareseriya weşanê"
+
+msgid "Host video total"
+msgstr "Tevahiya vîdyoya mazûvan"
+
+msgid "Host capture"
+msgstr "Girtina mazûvan"
+
+msgid "Host encode"
+msgstr "Kodkirina mazûvan"
+
+msgid "Host video frame time"
+msgstr "Dema çarçoveya vîdyoya mazûvan"
+
+msgid "Client video total"
+msgstr "Tevahiya vîdyoya klientê"
+
+msgid "Client decode"
+msgstr "Dekodkirina klientê"
+
+msgid "Client video frame time"
+msgstr "Dema çarçoveya vîdyoya klientê"
+
+msgid "Network latency"
+msgstr "Derengiya torê"
+
+msgid "Host audio total"
+msgstr "Tevahiya dengê mazûvan"
+
+msgid "Host audio encode"
+msgstr "Kodkirina dengê mazûvan"
+
+msgid "Host audio frame time"
+msgstr "Dema çarçoveya dengê mazûvan"
+
+msgid "Client audio total"
+msgstr "Tevahiya dengê klientê"
+
+msgid "Client audio decode"
+msgstr "Dekodkirina dengê klientê"
+
+msgid "Client audio frame time"
+msgstr "Dema çarçoveya dengê klientê"
+
+msgid "AirDesk packet metrics"
+msgstr "Pîvanên pakêtên AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Daxwaza çapa PDF bike"
+
+msgid "Select a PDF to print on {host}"
+msgstr "PDF-ek hilbijêre ku li {host} were çapkirin"
+
+msgid "Send to remote printer"
+msgstr "Bişîne çapera dûr"
+
+msgid "PDF documents"
+msgstr "Belgeyên PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF nederbasdar an guherî. PDF-eke herêmî heta 256 MiB hilbijêre."
+
+msgid "A PDF print job is already in progress."
+msgstr "Karekî çapa PDF jixwe didome."
+
+msgid "Could not open the PDF chooser."
+msgstr "Hilbijêra PDF nehat vekirin."
+
+msgid "PDF print request queued."
+msgstr "Daxwaza çapa PDF ket rêzê."
+
+msgid "PDF print request failed."
+msgstr "Daxwaza çapa PDF bi ser neket."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Ji bo vê danişînê çapa dûr ne berdest e."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF-ya dûr"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF hat şandin portala çapê ya mazûvan."
+
+msgid "Printing was cancelled on the host."
+msgstr "Çapkirin li mazûvan hat betalkirin."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Şandina çapa PDF nehat piştrastkirin. Berî dîsa ceribandinê rêza çapê ya mazûvan kontrol bike."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF hat radestkirin birêveberê çapê yê mazûvan."
+
+msgid "No PDF was selected."
+msgstr "Tu PDF nehat hilbijartin."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF li mazûvan hat tomarkirin. Çapkirin dest pê nekir."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Wêneyê ekranê hat tomarkirin: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Wêneyê ekranê bi ser neket: çarçoveya heyî nehat girtin"
+
+msgid "Could not save the screenshot."
+msgstr "Wêneyê ekranê nehat tomarkirin."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Wêneyê ekranê yê tomarkirî nehat verastkirin."
+
+msgid "Could not save the screenshot details."
+msgstr "Hûrgiliyên wêneyê ekranê nehatin tomarkirin."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Wêneyê ekranê li panoyê nehat kopîkirin."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Wêneyê ekranê li panoyê hat kopîkirin"
+
+msgid "Could not open the captures folder."
+msgstr "Peldanka girtinan nehat vekirin."
+
+msgid "Captures folder opened"
+msgstr "Peldanka girtinan hat vekirin"
+
+msgid "Recording started: {folder}"
+msgstr "Tomarkirin dest pê kir: {folder}"
+
+msgid "Recording stopped"
+msgstr "Tomarkirin rawestiya"
+
+msgid "Recording disabled by host policy"
+msgstr "Tomarkirin ji aliyê siyaseta mazûvan ve neçalak e"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Tomarkirin rawestiya: budceya dîskê derbas bû"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Tomarkirin rawestiya: çarçoveyek nehat tomarkirin"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Tomarkirin rawestiya: pelê vîdyoyê nehat nivîsandin"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Têketina dûr ne berdest e. Gihîştina vî hesabî ya /dev/uinput kontrol bike. AirDesk her 5 çirkeyan dîsa diceribîne."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Têketina dûr ne berdest e. Kontrol bike ku modula uinput barkirî ye. AirDesk her 5 çirkeyan dîsa diceribîne."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Têketina dûr ne berdest e. Gihîştina dîmendera X11 kontrol bike. AirDesk her 5 çirkeyan dîsa diceribîne."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Têketina dûr ne berdest e. AirDesk her 5 çirkeyan dîsa diceribîne."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Ev rêbaza têketina dûr ne berdest e. Mîhengên têketinê û avakirina sazkirî kontrol bike."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Ev avêtin nehat şandin: heta 256 pelên bi rêyên derbasdar hilbijêre."
+
+msgid "Unable to read the dropped file path."
+msgstr "Rêya pelê avêtî nehat xwendin."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "ji bo pêşdîtina dîmenderan danişîneke sermaseyê ya Pro ya girêdayî pêwîst e"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "mazûvan şiyanên pêşdîtina dîmenderan piştrast nekiriye"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Mezinahiya çavkaniyê ya pêşdîtina dîmenderan ne berdest e"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Li bendê bimîne ku pêşdîtina dîmenderan a berê weşana xwe vegerîne"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Berî vekirina pêşdîtina dîmenderan li bendê bimîne ku guherandina dîmenderê ya heyî biqede"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Dema vegerandina weşana pêşdîtina dîmenderan qediya; mîhengên tomarkirî hatin parastin"
+
+msgid "Monitor overview source request timed out"
+msgstr "Dema daxwaza çavkaniyê ya pêşdîtina dîmenderan qediya"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Vegerandina weşana pêşdîtina dîmenderan bi ser neket: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Pêşdîtina dîmenderan nekarî weşanê vegerîne; mîhengên tomarkirî hatin parastin"
+
+msgid "Monitor overview window is not ready"
+msgstr "Pencereya pêşdîtina dîmenderan ne amade ye"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Berî vekirina pêşdîtina dîmenderan li bendê çarçoveya vîdyoyê ya yekem bimîne"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Têketina pêşdîtina dîmenderan nehat destpêkirin"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Weşana pêşdîtina dîmenderan bi ser neket: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Pêşdîtina dîmenderan li bendê ye ku mazûvan weşanê vegerîne"
+
+msgid "No video"
+msgstr "Vîdyo tune"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Parvekirina ekranê nehat pejirandin. Hemû danişînên dûr qut bike, paşê dîsa girêde û li vê komputerê destûrê bide parvekirinê."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Parvekirina ekranê bi dawî bû. Hemû danişînên dûr qut bike û ji bo dîsa daxwazkirina parvekirinê dîsa girêde."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Dema daxwaza parvekirina ekranê qediya. Hemû danişînên dûr qut bike û dîsa girêde."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Parvekirina pencereyê ne berdest e. Kontrol bike ku sermaseya te piştgiriya parvekirina yek pencereyê dike."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Parvekirina ekranê ne berdest e. Xizmeta parvekirina sermaseyê kontrol bike, paşê hemû danişînên dûr qut bike û dîsa girêde."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Di Downloads/AirDesk de hat tomarkirin. Pano nehat guhertin."
+
+msgid "Client GPU display"
+msgstr "Nîşandana GPU ya klientê"
+
+msgid "Current / limit"
+msgstr "Heyî / sînor"
+
+msgid "Pending data"
+msgstr "Daneyên li bendê"
+
+msgid "In flight"
+msgstr "Di rê de"
+
+msgid "Packet loss"
+msgstr "Windabûna pakêtan"
+
+msgid "Sent / received"
+msgstr "Hatin şandin / wergirtin"
+
+msgid "Save logs here"
+msgstr "Tomaran li vir tomar bike"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Tomar nehatin tomarkirin. Peldankeke taybet a ku tu xwediyê wê yî hilbijêre."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF-ek ji komputera dûr hat."
+
+msgid "Print on this computer…"
+msgstr "Li vê komputerê çap bike…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF hat şandin portala çapê ya herêmî."
+
+msgid "Local printing was cancelled."
+msgstr "Çapkirina herêmî hat betalkirin."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Şandina çapê nehat piştrastkirin. Berî dîsa ceribandinê rêza çapê ya herêmî kontrol bike."
+
+msgid "USB forwarding unavailable"
+msgstr "Veguhestina USB ne berdest e"
+
+msgid "USB list unavailable"
+msgstr "Lîsteya USB ne berdest e"
+
+msgid "No local USB devices"
+msgstr "Tu amûrên USB yên herêmî tune"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Mîheng → USB/IP → USB/IP saz bike"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Li vê PC-yê, ji bo çalakkirina parvekirina demkî Mîheng → USB/IP veke."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Sazkirina USB/IP bi ser neket. Rewşê di Mîheng → USB/IP de kontrol bike."
+
+msgid "Could not confirm delivery"
+msgstr "Gihandin nehat piştrastkirin"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Berî ku dîsa bişînî, li PC-ya dûr Downloads/AirDesk kontrol bike."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "P"
+
+msgid "Front"
+msgstr "Pêş"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Pş"
+
+msgid "Rear"
+msgstr "Paş"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Paş"
+
+msgid "Refresh video"
+msgstr "Vîdyoyê nû bike"
+
+msgid "View only"
+msgstr "Tenê dîtin"
+
+msgid "Select a text field before typing."
+msgstr "Berî nivîsandinê qadeke nivîsê hilbijêre."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Nivîs dema li Mac-a te were piştrastkirin tê şandin."
+
+msgid "Two-way transfer limit"
+msgstr "Sînorê veguhestina du-alî"
+
+msgid "File transfer limit"
+msgstr "Sînorê veguhestina pelan"
+
+msgid "Remote printing for this session"
+msgstr "Çapkirina dûr ji bo vê danişînê"
+
+msgid "Allow automatic local printing"
+msgstr "Destûrê bide çapkirina herêmî ya otomatîk"
+
+msgid "Video source"
+msgstr "Çavkaniya vîdyoyê"
+
+msgid "Front camera"
+msgstr "Kameraya pêş"
+
+msgid "Rear camera"
+msgstr "Kameraya paşiyê"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Têketina dûr rawestiyaye. Li mazûvan vegere sermaseya Windows."
+
+msgid "The Windows desktop is active again."
+msgstr "Sermaseya Windows dîsa çalak e."
+
+msgid "The stream resolution change got no response."
+msgstr "Guhertina çareseriya weşanê bersiv neda."
+
+msgid "Could not change the stream resolution."
+msgstr "Çareseriya weşanê nehat guhertin."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Moda mişkê ya gamepad vekirî ye"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Moda mişkê ya gamepad girtî ye"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Vîdyo nehat guhertin. Destûra kamerayê ya telefonê û berdestbûnê kontrol bike."
+
+msgid "Reboot PC"
+msgstr "PC-yê ji nû ve bide destpêkirin"
+
+msgid "Restart remote PC"
+msgstr "PC-ya dûr ji nû ve bide destpêkirin"
+
+msgid "Running tasks will be closed."
+msgstr "Karên dimeşin dê werin girtin."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Dema ku ji nû ve dest pê dike dema bikaranînê tê hejmartin."
+
+msgid "Restart and reconnect"
+msgstr "Ji nû ve bide destpêkirin û dîsa girêde"
+
+msgid "Re:PC remote screen"
+msgstr "Ekrana dûr a Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Ji bo vê danişînê destûrê bidî bikarhênerê dûr ku fermanên rêveber bimeşîne?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Li vê PC-yê Destûr bide bitikîne an li klavyeya wê F8 bitikîne. Windows dê pejirandina rêveber bixwaze."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Heke bi ser nekeve, dibe ku yek ji toran destûrê nede girêdanên rasterast: toreke din wek hotspot-a telefonê biceribîne, an li routerê IPv6 an UPnP veke."

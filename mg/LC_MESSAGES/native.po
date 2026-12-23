@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: mg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Manamafy ny famoahana"
+
+msgid "10-bit applied"
+msgstr "Nampiharina ny 10-bit"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Havaozy ny fampiharana mpampiantrano mba hampiasana 10-bit."
+
+msgid "Checking both devices"
+msgstr "Manamarina ny fitaovana roa"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Safidio aloha HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Tsy afaka mamaky/mamoaka 10-bit ity fitaovana ity"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Tsy afaka mandoko 10-bit ny mpampiantrano"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Tsy azo ampiasaina amin'ity fifandraisana ity ny 10-bit."
+
+msgid "10-bit not applied · select to retry."
+msgstr "Tsy nampiharina ny 10-bit · safidio mba hanandramana indray."
+
+msgid "Current output: 8-bit"
+msgstr "Famoahana ankehitriny: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Miandry ny famoahana video"
+
+msgid "Active"
+msgstr "Mavitrika"
+
+msgid "Waiting"
+msgstr "Miandry"
+
+msgid "Experimental"
+msgstr "Andrana"
+
+msgid "Upscaling"
+msgstr "Fanatsarana ny fahadiovan-tsary"
+
+msgid "Only when window > video size"
+msgstr "Rehefa varavarankely > haben'ny video ihany"
+
+msgid "Frame interpolation"
+msgstr "Famenoana sary anelanelany"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Tsy maintsy mihoatra ny FPS an'ny stream ny famelombelomana efijery"
+
+msgid "Up to 2× stream FPS"
+msgstr "Hatramin'ny 2× FPS an'ny stream"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Mila loharano 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Miandry rehefa saika tsy mihetsika ny efijery"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p na ambany · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Mety hanampy fahataran'ny fampisehoana."
+
+msgid "Color format"
+msgstr "Endriky ny loko"
+
+msgid "Unavailable"
+msgstr "Tsy azo"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "Mila fanohanan'ny hardware amin'ny andaniny roa ny 4:4:4."
+
+msgid "Color depth"
+msgstr "Halalin'ny loko"
+
+msgid "8-bit color"
+msgstr "Loko 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Loko 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Tsy afaka nampiasa ny endriky ny loko tianao ity efijery ity. Nifindra tamin'ny 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Mandefa amin'ny 8-bit 4:2:0 ity efijery ity."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Tsy afaka nifindra tamin'ity efijery ity amin'ny 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Tsy afaka nifindra tamin'ity efijery ity."
+
+msgid "Pending"
+msgstr "Miandry"
+
+msgid "Applied"
+msgstr "Nampiharina"
+
+msgid "Requested"
+msgstr "Nangatahina"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Fitaovana roa · HEVC 4:2:0 SDR ihany"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Safidio 8-bit alohan'ny hanovana codec na 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Raiso ny rakitra clipboard"
+
+msgid "Connected team members"
+msgstr "Mpikambana ao amin'ny team mifandray"
+
+msgid "This connection has no team context"
+msgstr "Tsy misy toe-javatra team ity fifandraisana ity"
+
+msgid "No other team members are connected"
+msgstr "Tsy misy mpikambana hafa ao amin'ny team mifandray"
+
+msgid " · Overview"
+msgstr " · Topimaso"
+
+msgid "Back"
+msgstr "Hiverina"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Ampifanaraho"
+
+msgid "Fit to view"
+msgstr "Ampifanaraho amin'ny fijerena"
+
+msgid "Close"
+msgstr "Hakatona"
+
+msgid "Close overview"
+msgstr "Akatony ny topimaso"
+
+msgid "Display"
+msgstr "Efijery"
+
+msgid " · Waiting"
+msgstr " · Miandry"
+
+msgid " · View only"
+msgstr " · Fijerena ihany"
+
+msgid " · Active"
+msgstr " · Mampiditra"
+
+msgid "Focus  ↗"
+msgstr "Ifantohana  ↗"
+
+msgid "Mute remote audio"
+msgstr "Ampanginina ny feo lavitra"
+
+msgid "Unmute remote audio"
+msgstr "Avelao indray ny feo lavitra"
+
+msgid "Hide stats"
+msgstr "Afeno ny antontan'isa"
+
+msgid "Native resolution"
+msgstr "Famahana voajanahary"
+
+msgid "Resolution"
+msgstr "Famahana"
+
+msgid "Frame rate"
+msgstr "Tahan'ny sary"
+
+msgid "Displays"
+msgstr "Efijery"
+
+msgid " online"
+msgstr " an-tserasera"
+
+msgid "Switch here · new window on the right"
+msgstr "Mifindra eto · varavarankely vaovao eo ankavanana"
+
+msgid "Select a display in this window."
+msgstr "Safidio efijery ao amin'ity varavarankely ity."
+
+msgid "Monitor overview"
+msgstr "Topimason'ny monitor"
+
+msgid "Add virtual display"
+msgstr "Hanampy efijery virtoaly"
+
+msgid "Add only"
+msgstr "Ampio ihany"
+
+msgid "Add VDD in new window"
+msgstr "Ampio VDD amin'ny varavarankely vaovao"
+
+msgid "New window"
+msgstr "Varavarankely vaovao"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Safidio ny ID an'ny efijery virtoaly nampian'ity fifandraisana ity."
+
+msgid "Remove virtual display"
+msgstr "Hanala efijery virtoaly"
+
+msgid "Refresh displays"
+msgstr "Havaozy ny efijery"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Azo ampiasaina amin'ny Pro ny varavarankely efijery fanampiny."
+
+msgid "Organization & contract"
+msgstr "Fikambanana sy fifanarahana"
+
+msgid "Devices & team"
+msgstr "Fitaovana sy team"
+
+msgid "My account"
+msgstr "Kaontiko"
+
+msgid "Find USB devices"
+msgstr "Tadiavo fitaovana USB"
+
+msgid "Exported on this PC"
+msgstr "Navoaka tamin'ity PC ity"
+
+msgid "Not available yet"
+msgstr "Mbola tsy misy"
+
+msgid "Connected"
+msgstr "Mifandray"
+
+msgid "Connecting"
+msgstr "Eo am-pifandraisana"
+
+msgid "Connect"
+msgstr "Hampifandray"
+
+msgid "Disconnect USB device"
+msgstr "Tapaho ny fitaovana USB"
+
+msgid "Organization"
+msgstr "Fikambanana"
+
+msgid "My computers"
+msgstr "Ny solosaiko"
+
+msgid "Team computers · members · roles"
+msgstr "Solosain'ny team · mpikambana · anjara"
+
+msgid "Seats · plan · billing"
+msgstr "Toerana · drafitra · faktiora"
+
+msgid "Plan & billing"
+msgstr "Drafitra sy faktiora"
+
+msgid "Available with Pro"
+msgstr "Azo ampiasaina amin'ny Pro"
+
+msgid "Multiple display windows"
+msgstr "Varavarankely efijery maro"
+
+msgid "4:4:4 color"
+msgstr "Loko 4:4:4"
+
+msgid "Screen recording"
+msgstr "Fandraketana efijery"
+
+msgid "Explore Pro"
+msgstr "Jereo ny Pro"
+
+msgid "Available with Teams"
+msgstr "Azo ampiasaina amin'ny Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · fitantanana team"
+
+msgid "Contract support"
+msgstr "Fanohanana araka ny fifanarahana"
+
+msgid "Deployment & support"
+msgstr "Fametrahana sy fanohanana"
+
+msgid "Support is subject to your contract."
+msgstr "Araka ny fifanarahanao ny fanohanana."
+
+msgid "Send shortcut"
+msgstr "Alefaso hitsin-dalana"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "Fitaovana hafa"
+
+msgid "Show log"
+msgstr "Asehoy ny diary"
+
+msgid "Open captures folder"
+msgstr "Sokafy ny lahatahirin'ny pikantsary"
+
+msgid "Video codec"
+msgstr "Codec video"
+
+msgid "Statistics fields"
+msgstr "Sahan'ny antontan'isa"
+
+msgid "On"
+msgstr "Mandeha"
+
+msgid "Off"
+msgstr "Maty"
+
+msgid "Quick settings"
+msgstr "Fikirana haingana"
+
+msgid "2× interpolated"
+msgstr "Famenoana 2×"
+
+msgid "Custom"
+msgstr "Manokana"
+
+msgid "Native sends the display's original pixels."
+msgstr "Mandefa ny pixel tany am-boalohan'ny efijery ny Voajanahary."
+
+msgid "Bitrate limit"
+msgstr "Fetran'ny bitrate"
+
+msgid "Clipboard transfer rate"
+msgstr "Hafainganan'ny famindrana clipboard"
+
+msgid "Video quality"
+msgstr "Kalitaon'ny video"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Input & audio"
+msgstr "Fampidirana sy feo"
+
+msgid "Mouse mode"
+msgstr "Fomba totozy"
+
+msgid "Absolute"
+msgstr "Tena izy"
+
+msgid "Relative"
+msgstr "Ankolaka"
+
+msgid "Muted"
+msgstr "Nampangininina"
+
+msgid "Open"
+msgstr "Sokafy"
+
+msgid "Privacy mode"
+msgstr "Fomba fiainana manokana"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Afeno ny efijerin'ny mpampiantrano · avela ny fampidirana eo an-toerana"
+
+msgid "Hide host screen · block local input"
+msgstr "Afeno ny efijerin'ny mpampiantrano · sakano ny fampidirana eo an-toerana"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Famoahana eo an-toerana: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Fizarana rakitra clipboard"
+
+msgid "Send clipboard files"
+msgstr "Alefaso ny rakitra clipboard"
+
+msgid "File transfer list"
+msgstr "Lisitry ny famindrana rakitra"
+
+msgid "File transfer rate"
+msgstr "Hafainganan'ny famindrana rakitra"
+
+msgid "Capture & statistics"
+msgstr "Pikantsary sy antontan'isa"
+
+msgid "Stop recording"
+msgstr "Atsaharo ny fandraketana"
+
+msgid "Record screen"
+msgstr "Raketo ny efijery"
+
+msgid "Copy screen"
+msgstr "Adikao ny efijery"
+
+msgid "Capture screen"
+msgstr "Alao sary ny efijery"
+
+msgid "Hide statistics"
+msgstr "Afeno ny antontan'isa"
+
+msgid "Show statistics"
+msgstr "Asehoy ny antontan'isa"
+
+msgid "More tools · statistics fields"
+msgstr "Fitaovana hafa · sahan'ny antontan'isa"
+
+msgid "Fullscreen"
+msgstr "Efijery feno"
+
+msgid "Disconnect"
+msgstr "Hanapaka"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Maty"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Mila maha-mpikambana Pro ny famahana mihoatra ny 1080p, tahan'ny sary mihoatra ny 60 FPS ary 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Tsy afaka nanokatra ny navigateur. Andramo indray ny bokotra fanamarinana fiarovana."
+
+msgid "Could not open browser. URL: "
+msgstr "Tsy afaka nanokatra ny navigateur. URL: "
+
+msgid "Connected computer"
+msgstr "Solosaina mifandray"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Mpikaroka rakitra"
+
+msgid "Remote automation"
+msgstr "Automation lavitra"
+
+msgid "Remote tools"
+msgstr "Fitaovana lavitra"
+
+msgid "Default display"
+msgstr "Efijery tsotra"
+
+msgid "Display "
+msgstr "Efijery "
+
+msgid " · Connected"
+msgstr " · Mifandray"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Miandry ny service mpampiantrano Windows hisoratra ity solosaina ity."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Tsy afaka nitahiry ny fikirana fizaran'ity solosaina ity."
+
+msgid "Could not save debug mode."
+msgstr "Tsy afaka nitahiry ny fomba debug."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Tsy afaka nitahiry ny fitenin'ny fampiharana. Andramo indray."
+
+msgid "Auto (account)"
+msgstr "Auto (kaonty)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Tsy azo ny hitsin-dalan'ny mpampiantrano. Ampiasao ny Atsaharo ny fizarana mba hamaranana ny fifandraisana lavitra miditra."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Tsy azo ny hitsin-dalan'ny mpampiantrano. Andramo fitambaran'ny bokotra hafa na hamarino ny alalan'ny rafitra."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Tsy afaka nanomboka ny fakana hitsin-dalana. Andramo indray."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Efa misy famindrana rakitra mandeha. Andramo indray rehefa vita."
+
+msgid "Failed stage: "
+msgstr "Dingana tsy nahomby: "
+
+msgid "Reason: "
+msgstr "Antony: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Tsy nanome antony amin'ny antsipiriany ny process."
+
+msgid "Next step: "
+msgstr "Dingana manaraka: "
+
+msgid "Error code: "
+msgstr "Kaody hadisoana: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Ao amin'ny fomba mpampiantrano ihany ity solosaina ity rehefa 30 andro tsy nampiasaina hifandraisana lavitra. Midira indray eto mba hifandraisana amin'ny solosaina hafa. Mbola azo raisina ny fifandraisana miditra."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Tsy afaka nanokatra ny lahatahirin'ny rakitsary: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Tsy manan-kery ny fikirana lavitra"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Tsy afaka nandefa ny fanovana fikirana tany amin'ny varavarankely lavitra sasany"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Mifanaraka ny fikiran'ny varavarankely lavitra: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Nolavina ny fikiran'ny varavarankely lavitra: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Tsy azo nohamafisina raha nampiharina ny bitrate an'ny varavarankely lavitra: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Nampihatra fetran'ny bitrate hafa ny mpampiantrano: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Manamafy ny fikiran'ny varavarankely lavitra: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Mifanaraka ny fikiran'ny varavarankely lavitra: {counts} — miandry, nolavina na mila mifandray indray ny varavarankely tsy mifanaraka. Aseho ao amin'ny tsipika fitaovana tsirairay ny sandany ankehitriny"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Azo ampiasaina amin'ny drafitra Pro na ambony kokoa ny fifandraisana efijery roa"
+
+msgid "Could not read network adapters."
+msgstr "Tsy afaka namaky ny adaptatera tambajotra."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Takiana ny alalan'ny mpitantana. Andramo indray ny Avela."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Vonona ny fandefasana lavitra · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Mety mila alefa ao amin'ny BIOS/UEFI ihany koa ny Wake on LAN / famohazana PCIe."
+
+msgid "Install link sent to your account email."
+msgstr "Nalefa tany amin'ny mailakao ny rohy fametrahana."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Tsy afaka nandefa ny rohy fametrahana. Andramo indray rehefa afaka kelikely."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Tsy afaka nitahiry ny safidinao. Tsy nalefa ny tatitra. Andramo indray."
+
+msgid "Could not open browser: {url}"
+msgstr "Tsy afaka nanokatra navigateur: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Avelao ao amin'ny fikirana macOS ny fidirana Accessibility an'ny AirDesk mba hampiasana hitsin-dalan'ny mpampiantrano."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Manohana bokotra function F1 hatramin'ny F20 ny hitsin-dalan'ny mpampiantrano macOS."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Tsy afaka nisoratra hitsin-dalan'ny mpampiantrano. Hamarino ny alalan'ny rafitra fampandehanana ary andramo indray."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Efa ampiasaina io hitsin-dalana io. Misafidiana fitambaran'ny bokotra hafa."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Natokan'ny rafitra fampandehanana io hitsin-dalana io. Misafidiana fitambaran'ny bokotra hafa."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Tsy afaka nitahiry ny fikirana hitsin-dalana. Andramo indray."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Ampio Ctrl, Alt na Meta ny bokotra."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Tsy afaka nampihatra io hitsin-dalana io. Misafidiana fitambaran'ny bokotra hafa."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Nihitsoka ny fanadiovana efijery teo aloha. Tsy azo vonjimaika ny fifandraisana efijery vaovao; mbola azo ampiasaina ny fampidirana sy fotoam-piasana terminal."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Tsy vita ny hetsika. Hamarino ny fifandraisana sy alalan'ny rafitra, avy eo andramo indray."
+
+msgid "Authenticated user"
+msgstr "Mpampiasa voamarina"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Fifandraisana lavitra"
+
+msgid "AirDesk remote access has started."
+msgstr "Nanomboka ny fidirana lavitra AirDesk."
+
+msgid "A remote connection has started."
+msgstr "Nanomboka fifandraisana lavitra."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Tsindrio {shortcut} amin'ity PC ity mba hamaranana ny fifandraisana lavitra rehetra."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Solosaina: {computer}\nMpampiasa: {account}"
+
+msgid "Dismiss"
+msgstr "Hakatona"
+
+msgid "Restart"
+msgstr "Avereno alefa"
+
+msgid "Start when the computer starts"
+msgstr "Alefaso rehefa mirehitra ny solosaina"
+
+msgid "Quit"
+msgstr "Hiala"
+
+msgid "Turn off host service"
+msgstr "Vonoy ny service mpampiantrano"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Mandeha ny mpampiantrano"
+
+msgid "Choose up to 16 files per send."
+msgstr "Misafidiana rakitra 16 farafahabetsany isaky ny fandefasana."
+
+msgid "Loading…"
+msgstr "Mampiditra…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Mampiasà anarana manan-kery tsy misy / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Sokafy aloha ny lahatahiry iray."
+
+msgid "There is nothing to send here."
+msgstr "Tsy misy halefa eto."
+
+msgid "Created"
+msgstr "Noforonina"
+
+msgid "Renamed"
+msgstr "Voaova anarana"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Tsy afaka nampiditra ity toerana ity. Hamarino ny lalana sy alalan'ny mpampiantrano."
+
+msgid "Preparing files…"
+msgstr "Manomana rakitra…"
+
+msgid "Preparing download…"
+msgstr "Manomana ny fampidinana…"
+
+msgid "Downloading…"
+msgstr "Mampidina…"
+
+msgid "File sent"
+msgstr "Nalefa ny rakitra"
+
+msgid "Transfer skipped"
+msgstr "Nodinganina ny famindrana"
+
+msgid "The source and destination are the same item."
+msgstr "Singa iray ihany ny loharano sy tanjona."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Mihoatra ny 16 MiB ny metadata an'ny lahatahiry. Alefaso vondrona kely kokoa."
+
+msgid "There is not enough free space at the destination."
+msgstr "Tsy ampy ny toerana malalaka amin'ny tanjona."
+
+msgid "Available space unknown"
+msgstr "Tsy fantatra ny toerana malalaka"
+
+msgid "free"
+msgstr "malalaka"
+
+msgid "Download complete"
+msgstr "Vita ny fampidinana"
+
+msgid "Cancelling…"
+msgstr "Manafoana…"
+
+msgid "Transfer cancelled"
+msgstr "Nofoanana ny famindrana"
+
+msgid "Connection ended"
+msgstr "Tapitra ny fifandraisana"
+
+msgid "Folder"
+msgstr "Lahatahiry"
+
+msgid "File"
+msgstr "Rakitra"
+
+msgid "Quick access"
+msgstr "Fidirana haingana"
+
+msgid "Use a shorter file name filter."
+msgstr "Mampiasà sivana anaran-drakitra fohy kokoa."
+
+msgid "Home"
+msgstr "Fandraisana"
+
+msgid "Desktop"
+msgstr "Birao"
+
+msgid "Documents"
+msgstr "Tahirin-kevitra"
+
+msgid "Downloads"
+msgstr "Fampidinana"
+
+msgid "Pictures"
+msgstr "Sary"
+
+msgid "Music"
+msgstr "Mozika"
+
+msgid "Videos"
+msgstr "Video"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Efa misy rakitra mitovy anarana. Misafidiana anarana hafa."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Tsy azo ny fidirana rakitra. Hamarino ny alalan'ny mpampiantrano ary sokafy indray ny fotoam-piasana."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Nolavina ny fidirana amin'ity lahatahiry ity. Avelao ny fidirana rakitra amin'ny mpampiantrano, avy eo andramo indray."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Niova nandritra ny famindrana ny loharano. Alefaso indray."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Havaozy amin'ny fitaovana roa ny AirDesk mba hanamarinana ny famindrana rakitra."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Tsy nahomby ny fanamarinana rakitra. Tsy nosoloina ny tanjona; andramo indray."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Tsy afaka namaky ny rakitra ho fanamarinana. Hamarino ny fidirana ary andramo indray."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Tsy nanamafy ny fidirana rakitra ny mpampiantrano. Havaozy ny solosaina roa ary hamarino ny alalan'ny mpampiantrano."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Tsy tohanana ny rohy ara-tandindona. Safidio ny lahatahiry tany am-boalohany."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Tsy nahomby ny famindrana rakitra. Hamarino ny toerana, alalana ary toerana malalaka."
+
+msgid "Original preserved at: {detail}"
+msgstr "Voatahiry ao amin'ny: {detail}"
+
+msgid "Sending {name}"
+msgstr "Mandefa {name}"
+
+msgid "Attention"
+msgstr "Mila jerena"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Mihoatra ny 16 KiB ny fampidirana ka tsy nalefa."
+
+msgid "Closing"
+msgstr "Mikatona"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Tsy afaka nanomana ny varavarankely terminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Tsy tafiditra tao amin'ny filaharana ny fampidirana. Akatony ary sokafy indray ny fotoam-piasana."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Tsy afaka nandefa ny haben'ny terminal. Akatony ary sokafy indray ny fotoam-piasana."
+
+msgid "Unable to send terminal response."
+msgstr "Tsy afaka nandefa valin'ny terminal."
+
+msgid "Unable to process terminal output."
+msgstr "Tsy afaka nikarakara ny valiny terminal."
+
+msgid "Too many terminal responses."
+msgstr "Be loatra ny valin'ny terminal."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Alefaso ao amin'ny fikiran'ny mpampiantrano ny Terminal lavitra."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Tsy nahazo alalana hiditra amin'ny terminal lavitra ity fifandraisana ity."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Novonoina tamin'ny mpampiantrano ny fampiasana terminal lavitra. Hamarino ny fikirany."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Tapitra ny terminal an'ny mpampiantrano. Akatony ary sokafy indray ity varavarankely ity."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Mety ampahany ihany no tonga tamin'ny fampidirana. Hamarino ny valiny ary sokafy indray ny fotoam-piasana; aza alefa indray an-jambany ny baiko."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Hadisoan'ny terminal. Akatony ary sokafy indray ny fotoam-piasana."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Very ny valiny terminal. Akatony ary sokafy indray ny fotoam-piasana."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Tsy azo nohamafisina ny fanovana habe terminal."
+
+msgid "Connection ended."
+msgstr "Tapitra ny fifandraisana."
+
+msgid "Terminal closed."
+msgstr "Nakatona ny terminal."
+
+msgid "Terminal communication error."
+msgstr "Hadisoam-pifandraisana terminal."
+
+msgid "Terminal connection was lost."
+msgstr "Very ny fifandraisana terminal."
+
+msgid "Switch windows"
+msgstr "Mifindra varavarankely"
+
+msgid "Privacy"
+msgstr "Fiainana manokana"
+
+msgid "Two-way file transfer rate"
+msgstr "Hafainganan'ny famindrana rakitra lalana roa"
+
+msgid "Toolbar command"
+msgstr "Baikon'ny tsipika fitaovana"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Tsy azo nohamafisina ny satan'ny fandrakofana efijery. Andramo vonoina indray."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Mandeha ny fiainana manokana: voafina ny efijerin'ny mpampiantrano. Avela ny fampidirana eo an-toerana"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Maty ny fiainana manokana: naverina ny efijerin'ny mpampiantrano"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Mandeha ny fiainana manokana: voaaro ny efijerin'ny mpampiantrano sy fampidirana eo an-toerana"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Maty ny fiainana manokana: naverina ny efijerin'ny mpampiantrano sy fampidirana"
+
+msgid "{action} applied"
+msgstr "Nampiharina ny {action}"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: nalefa tany amin'ny service Windows ny fangatahana"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Ampiasain'ny fifandraisana lavitra hafa na eo am-pamoahana ny fiainana manokana"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: mbola karakaraina ny baiko teo aloha. Andramo indray rehefa afaka kelikely"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Azo ampiasaina amin'ny kaonty Pro ny fomba fiainana manokana"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: tsy tohanan'ny mpampiantrano amin'ny tontolony ankehitriny"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Tsy nahomby ny Ctrl+Alt+Del: hamarino ny AirdeskService an'ny mpampiantrano sy ny politika software SAS an'ny Windows mamela ny Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: tsy nahomby ny fampiharana amin'ny mpampiantrano (hamarino ny diarin'ny mpampiantrano)"
+
+msgid "Privacy mode is on"
+msgstr "Mandeha ny fomba fiainana manokana"
+
+msgid "Privacy mode is off"
+msgstr "Maty ny fomba fiainana manokana"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: tsy nahomby ny fandefasana ny baiko"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: miandry ny mpampiantrano"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: tsy nisy valiny avy amin'ny mpampiantrano. Hamarino ny fanavaozana/fifandraisan'ny mpampiantrano (tsy voamarina fa nampiharina)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Tsy afaka nampihatra ny fomba efijery voatahiry; sokafana amin'ny fomba ankehitriny ny efijery"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Tsy nahomby ny fanovana fomba efijery an'ny mpampiantrano: hamarino ny famahana sy tahan'ny famelombelomana tohanana"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Amin'ny lalana internet dia {fps} FPS ny stream, aseho amin'ny 240 FPS miaraka amin'ny famenoana 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "Amin'ny fifandraisana tambajotra eo an-toerana (LAN) ihany no azo ny 240 FPS; mandefa amin'ny {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Mandeha amin'ny {hz} Hz ity efijery ity; mandefa amin'ny {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Tsy namaly ny fifindran'ny efijery, ka nofoanana ny fanovana famahana. Safidio indray azafady"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Safidio loko 8-bit ary andraso ny fanamafisana alohan'ny hanovana codec, 4:4:4, na decoder."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Tsy azo ampiasaina amin'ity renderer ity ny decoder rindrambaiko"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Mihatra rehefa mifandray indray ny fanovana renderer"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Mihatra rehefa mifandray indray ny fanovana renderer {renderer}"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Tsy azo ny fandokoana hardware, ka nifindra tamin'ny CPU ny fandokoana."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Tsy afaka nampandeha ny efijery virtoaly. Safidio ny Hanampy efijery ao amin'ny Fikirana > Efijery."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Tsy voapetraka amin'ny solosaina lavitra ny AirDeskVDD. Aseho amin'ny fakana GDI ny efijeriny."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Tsy azo ampiasaina ny AirDeskVDD amin'ny solosaina lavitra. Aseho amin'ny fakana GDI ny efijeriny."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Tsy voapetraka amin'ny solosaina lavitra ny AirDeskVDD"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Tsy manohana efijery virtoaly ny solosaina lavitra"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Tsy afaka nanova ny efijery virtoaly amin'ny solosaina lavitra"
+
+msgid "Relative mouse mode"
+msgstr "Fomba totozy ankolaka"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: mifindra amin'ny fomba tena izy"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (tsy azo)"
+
+msgid "Custom {size}"
+msgstr "Manokana {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Tsotra"
+
+msgid "Display {index}"
+msgstr "Efijery {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Mandefa clipboard... {percent}%"
+
+msgid "No video signal"
+msgstr "Tsy misy signal video"
+
+msgid "Unlimited"
+msgstr "Tsy voafetra"
+
+msgid "Connecting..."
+msgstr "Mifandray..."
+
+msgid "Host blocked this screen"
+msgstr "Nosakanan'ny mpampiantrano ity efijery ity"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Tsy manohana fiainana manokana eo an-toerana ny lalan'ny fakana ankehitriny"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Eo am-pamoahana ny fiainana manokana. Andramo indray rehefa afaka kelikely"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Lany fotoana na nofoanana ny fampiharana fiainana manokana"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Anaran-drakitra tsy tohanana: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Tsy afaka namorona famantarana famindrana"
+
+msgid "File transfer encryption is not supported"
+msgstr "Tsy tohanana ny fanafenana famindrana rakitra"
+
+msgid "SHA-256 initialization failed"
+msgstr "Tsy nahomby ny fanombohana SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "Tsy tohanana ny SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "Tsy nahomby ny kajy SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "Tsy lalan-drakitra feno manan-kery"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Tsy azo afindra ny rohy ara-tandindona sy lahatahiry mifandray"
+
+msgid "Could not read the file"
+msgstr "Tsy afaka namaky ny rakitra"
+
+msgid "The file changed during the transfer"
+msgstr "Niova ny rakitra nandritra ny famindrana"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Efa mandeha amin'ny fifandraisana hafa ny famindrana mitovy"
+
+msgid "The file list is too large or empty"
+msgstr "Lehibe loatra na foana ny lisitry ny rakitra"
+
+msgid "Invalid file size"
+msgstr "Habe rakitra tsy manan-kery"
+
+msgid "The file is too large"
+msgstr "Lehibe loatra ny rakitra"
+
+msgid "Invalid file information"
+msgstr "Fampahalalana rakitra tsy manan-kery"
+
+msgid "The total file size is too large"
+msgstr "Lehibe loatra ny habe fitambaran'ny rakitra"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Anaran-drakitra miverina, na anarana tsy mitovy amin'ny litera lehibe/kely ihany"
+
+msgid "Invalid folder structure"
+msgstr "Firafitry ny lahatahiry tsy manan-kery"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Nakatona ny fifandraisana na tsy avela ny famindrana rakitra"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Nofoanana ny famindrana rakitra. Alefaso indray mba hanohizana"
+
+msgid "Could not create a file transfer packet"
+msgstr "Tsy afaka namorona packet famindrana rakitra"
+
+msgid "No file transfer path is available"
+msgstr "Tsy misy lalana famindrana rakitra"
+
+msgid "The file transfer path is not responding"
+msgstr "Tsy mamaly ny lalana famindrana rakitra"
+
+msgid "File reception cancelled"
+msgstr "Nofoanana ny fandraisana rakitra"
+
+msgid "The other PC could not save the file"
+msgstr "Tsy afaka nitahiry ny rakitra ny PC iray hafa"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Najanona ny fiandrasana ny fanamafisan'ny PC iray hafa ny fandraisana. Alefaso indray mba hanohizana"
+
+msgid "Could not save the received file to disk"
+msgstr "Tsy afaka nitahiry ny rakitra voaray ao amin'ny disk"
+
+msgid "The file list is nested too deeply"
+msgstr "Lalina loatra ny fifanaingoan'ny lisitry ny rakitra"
+
+msgid "Invalid recovery identifier"
+msgstr "Famantarana famerenana tsy manan-kery"
+
+msgid "The saved transfer information does not match"
+msgstr "Tsy mifanaraka ny fampahalalana famindrana voatahiry"
+
+msgid "Could not save the resume information"
+msgstr "Tsy afaka nitahiry ny fampahalalana fanohizana"
+
+msgid "Invalid partial file"
+msgstr "Rakitra ampahany tsy manan-kery"
+
+msgid "Invalid file index"
+msgstr "Laharana rakitra tsy manan-kery"
+
+msgid "The file receive position does not match"
+msgstr "Tsy mifanaraka ny toerana fandraisana rakitra"
+
+msgid "Could not open the partial file"
+msgstr "Tsy afaka nanokatra ny rakitra ampahany"
+
+msgid "Could not save the received file"
+msgstr "Tsy afaka nitahiry ny rakitra voaray"
+
+msgid "Could not save an empty file"
+msgstr "Tsy afaka nitahiry rakitra foana"
+
+msgid "The file did not arrive completely"
+msgstr "Tsy tonga feno ny rakitra"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Tsy nahomby ny fanamarinana rakitra. Alefaso indray mba hamerenana"
+
+msgid "The file list has not been verified yet"
+msgstr "Mbola tsy voamarina ny lisitry ny rakitra"
+
+msgid "Some files are incomplete"
+msgstr "Misy rakitra sasany tsy feno"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Efa misy amin'ity PC ity ny rakitra mitovy anarana"
+
+msgid "Could not create the received folder"
+msgstr "Tsy afaka namorona ny lahatahiry voaray"
+
+msgid "Could not publish the received file"
+msgstr "Tsy afaka namoaka ny rakitra voaray"
+
+msgid "Could not deliver the received files"
+msgstr "Tsy afaka nanolotra ny rakitra voaray"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Tsy afaka nametraka ny rakitra voaray ao amin'ny clipboard"
+
+msgid "Another file transfer is in progress"
+msgstr "Misy famindrana rakitra hafa mandeha"
+
+msgid "The file list size or order is invalid"
+msgstr "Tsy manan-kery ny habe na filaharan'ny lisitry ny rakitra"
+
+msgid "Duplicate file list"
+msgstr "Lisitry ny rakitra miverina"
+
+msgid "Invalid restart request"
+msgstr "Fangatahana famerenana tsy manan-kery"
+
+msgid "Could not reset the partial file"
+msgstr "Tsy afaka namerina ny rakitra ampahany"
+
+msgid "Invalid save confirmation position"
+msgstr "Toerana fanamafisana fitahirizana tsy manan-kery"
+
+msgid "Unsupported file transfer request"
+msgstr "Fangatahana famindrana rakitra tsy tohanana"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Feno ny filaharan'ny fandraisana rakitra. Alefaso indray mba hanohizana"
+
+msgid "Could not save the recovery identifier"
+msgstr "Tsy afaka nitahiry ny famantarana famerenana"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Tsy manan-kery ny famantarana famerenana voatahiry"
+
+msgid "A file transfer is already in progress"
+msgstr "Efa misy famindrana rakitra mandeha"
+
+msgid "The file list is too large"
+msgstr "Lehibe loatra ny lisitry ny rakitra"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Rakitra sy lahatahiry mahazatra ihany no azo afindra"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Hatramin'ny rakitra sy lahatahiry 10,000 no azo afindra"
+
+msgid "The source folder path changed"
+msgstr "Niova ny lalan'ny lahatahiry loharano"
+
+msgid "Unsupported source name"
+msgstr "Anaran-doharano tsy tohanana"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Nitatitra toerana fanohizana tsy manan-kery ny PC iray hafa"
+
+msgid "Could not open the file to send"
+msgstr "Tsy afaka nanokatra ny rakitra halefa"
+
+msgid "Invalid save confirmation response"
+msgstr "Valin'ny fanamafisana fitahirizana tsy manan-kery"
+
+msgid "File transfer cancelled"
+msgstr "Nofoanana ny famindrana rakitra"
+
+msgid "Invalid file save confirmation response"
+msgstr "Valin'ny fanamafisana fitahirizana rakitra tsy manan-kery"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Havaozy amin'ny dikan-teny farany ny fampiharana amin'ny PC roa mba hamindrana lahatahiry"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Rakitra mihoatra ny 10. Atolotra ny manery azy ho ZIP alohan'ny handefasana. Voafidy: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Voatahiry rakitra/lahatahiry {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Mandefa rakitra…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Nalefa ny rakitra. Mety tsy hanamafy ny fitahirizana ny dikan-teny tranainy · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Tsy nisy famindrana rakitra nanomboka. Hamarino raha voadika amin'ny mpampiantrano ny rakitra."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Tsy nahitana rakitra. Adikao amin'ny mpampiantrano ny rakitra ary andramo indray."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Tsy afaka namaky ny clipboard an'ny mpampiantrano. Adikao indray ny rakitra ary andramo indray."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Tsy afaka nahazo ny rakitra voadika ny mpampiantrano. Hamarino ny alalan'ny rakitra."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Misafidiana rakitra na lahatahiry 256 farafahabetsany isaky ny famindrana."
+
+msgid "Sign in on the host and try again."
+msgstr "Midira amin'ny mpampiantrano ary andramo indray."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Tsy afaka nanomboka ny famindrana rakitra ny mpampiantrano. Andramo indray."
+
+msgid "Requested clipboard files from the host"
+msgstr "Nangatahina tamin'ny mpampiantrano ny rakitra clipboard"
+
+msgid "Could not request clipboard files"
+msgstr "Tsy afaka nangataka rakitra clipboard"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Any amin'ny PC lavitra mifandray ihany no azo andefasana ny clipboard"
+
+msgid "The file transfer connection was closed"
+msgstr "Nakatona ny fifandraisana famindrana rakitra"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Tsy manohana famindrana lahatahiry ny PC iray hafa. Safidio ny Alefaso ho ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Voaray ny rakitra. Vonona hapetaka"
+
+msgid "Verifying received files…"
+msgstr "Manamarina ny rakitra voaray…"
+
+msgid "Receiving files…"
+msgstr "Mandray rakitra…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Manamafy ny fitahirizana amin'ny PC lavitra… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Sokafy ny lahatahiry"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Mila Pro na ambony kokoa ny fandraketana efijery"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Lany fotoana ny fanamarinana ny fifandraisana fiainana manokana"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Novonoina teo an-toerana ny fomba fiainana manokana"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Tsy afaka nampihatra ny fandrakofana efijery. Hadisoan'ny Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Tsy azo nohamafisina fa voaesotra ny fandrakofana efijery"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Tsy azo nohamafisina fa voaesotra ny fandrakofana efijery: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Azo ampiasaina rehefa mizara amin'ny alalan'ny service Windows ny fomba fiainana manokana"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Tsy manohana fiainana manokana efijery eo an-toerana ity rafitra fampandehanan'ny mpampiantrano ity"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Lany daty ny fifandraisana fiainana manokana, ka voaesotra ny fandrakofana"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Novonoina ny fiainana manokana satria tsy azo nesorina tamin'ny fakana ny fandrakofana efijery"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Tsy misy monitor azo ho an'ny fandrakofana efijery"
+
+msgid "Could not create the screen cover window"
+msgstr "Tsy afaka namorona ny varavarankely fandrakofana efijery"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Niova ny fotoam-piasana fidirana, ka voaesotra ny fandrakofana efijery"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Niova ny firafitry ny monitor, ka voaesotra ny fandrakofana efijery"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Fomba fiainana manokana AirDesk\nNy efijery ihany no voafina · avela ny fampidirana fitendry sy totozy\nMba hamonoana: vonoy ny fomba fiainana manokana ao amin'ny tsipika fitaovana lavitra"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Amin'ny mpampiantrano an'ny AirdeskService ihany no azo ny Ctrl+Alt+Del"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: tsy maintsy mamela ny Services ny politika software SAS an'ny Windows"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Amin'ny mpampiantrano service Windows ihany no tohanana ny Ctrl+Alt+Del"
+
+msgid "Allow remote file access"
+msgstr "Avelao ny fidirana rakitra lavitra"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "Tsy afaka niditra ny AirDesk amin'ny: {folders}. Avelao ireo lahatahiry ireo ao amin'ny System Settings → Privacy & Security → Files & Folders. Mbola mandeha ny fidirana terminal; ny toerana avelanao ihany no azon'ny fijerena rakitra sy baiko ampiasaina. Tsy voatery ny Full Disk Access ho an'ny toerana voaaro hafa ary ianao no tsy maintsy mamelona azy ao amin'ny System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Fikirana Files & Folders"
+
+msgid "Later"
+msgstr "Any aoriana"
+
+msgid "Full Disk Access settings"
+msgstr "Fikirana Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Mila alalana ho an'ny famindrana rakitra"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "Mandefa sy mandray rakitra amin'ny alalan'ny lahatahiry Downloads-nao (Downloads/AirDesk) ny AirDesk. Avelao ny Downloads ho an'ny AirDesk ao amin'ny System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Sokafy ny fikirana"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Tatero ity kaody ity, ny dingana tsy nahomby ary ny antony amin'ny antsipiriany."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Hamarino ny antsipirian'ny fidiranao ary midira indray."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Hamarino amin'ny tompony ny fikirana fidirana, ambaratonga ary fankatoavan'ny mpampiantrano."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Hamarino ny valin'ny API sy ny fifandraisana amin'ny mpizara AirDesk, avy eo andramo indray."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Havaozy ny lisitry ny solosaina ary hamarino raha an-tserasera sy mizara ny mpampiantrano."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Angataho ny tompon'ny mpampiantrano hijery ny fangatahana fifandraisana ary andramo indray."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Andramo indray rehefa afaka mankatoa ny fangatahana ny tompon'ny mpampiantrano."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Raketo ny antony valiny ary hamarino fa mifanaraka ny dikan-teny fampiharana sy mpizara."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Sokafy amin'ity solosaina ity, amin'ny tambajotra mitovy, ny rohy fanamarinana ao amin'ny mailaka, avy eo midira indray. Manan-kery 15 minitra ny rohy."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Tsy afaka nalefa ny mailaka fanamarinana. Miandrasa kely ary midira indray."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Midira indray amin'ity solosaina ity mba hifandraisana amin'ny solosaina hafa. Mbola azo raisina ny fifandraisana miditra."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Lany daty ny fidiranao. Midira indray."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Hamarino ny daty sy ora amin'ity solosaina ity, ampifanaraho ny famantaranandron'ny rafitra, avy eo andramo indray."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Hamarino ny fahitana LAN sy ny fandinihana STUN/NAT amin'ny PC roa. Tsy porofo irery fa voasakana ny UDP ny tsy fahombiazan'ny STUN."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Hamarino ny fitsipika firewall UDP an'ny mpampiantrano, lalana ary fampiharana amin'ny PC roa."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Lany fotoana ny andrana fifandraisana UDP mivantana taorian'ny probe punch. Andramo indray ary ampitahao ny diarin'ny fifandraisana sy fikirana tambajotran'ny fitaovana roa. Tsy milaza ny antony na fitaovana tompon'andraikitra ny fahalaniam-potoana."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Hamarino ny diary handshake sy maha-izy azy an'ny andaniny roa, avy eo andramo indray."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Hamarino ny maha-izy azy ny mpampiantrano sy ny alalan'ny fotoam-piasana. Aza dinganina ny fanamarinana certificate."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Hamarino izay process eo an-toerana mampiasa ny port UDP nangatahina ary andramo indray amin'ny port malalaka."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Hamarino raha nijanona ny mpampiantrano na niova ny tambajotra, avy eo mifandraisa indray."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Lany daty na nofoanana ny alalan'ny fotoam-piasana lavitra. Mifandraisa indray mba hanamarinana ny fidirana."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Hamarino ao amin'ny antony amin'ny antsipiriany ny driver GPU sy backend renderer an'ny kliena."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Hamarino ny runtime codec sy fanohanan'ny GPU an'ny kliena; andramo codec sy endrika pixel tohanana."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Eo amin'ny mpampiantrano, hamarino ny efijery voafidy, ny alalana fakana efijery ary backend fakana."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Hamarino ny runtime encoder sy driver an'ny mpampiantrano; andramo indray amin'ny famahana, codec ary fikirana HDR tohanana."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Hamarino ny driver VDD, firafitry ny efijery ary fanamafisana ADD/SELECT an'ny mpampiantrano."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Ampitahao ny mpanisa fakana/fandokoana/fandefasana an'ny mpampiantrano sy ny mpanisa fandraisan'ny kliena."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Hamarino amin'ny kliena ny fahaverezan'ny packet, fanangonana sary ary mpanisa sary tara."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Ampitahao ny mpanisa sary voaangona sy voavaky ary jereo ny hadisoan'ny decoder."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Hamarino ny mpanisa sary voarafitra, ny varavarankelin'ny kliena ary hadisoana fampisehoana GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Hamarino ny fisafidianana fitaovana feo, alalana ary hadisoana fakana/famakiana."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Hamarino ny alalana fampidirana sy ny mpanampy fampidirana mifampiresaka an'ny mpampiantrano."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Hamarino ny driver ViGEmBus an'ny mpampiantrano sy ny vokatry ny fifandraisan'ny controller virtoaly."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Omeo ao amin'ny fikirana OS ny alalana voalaza ao amin'ny antony, avy eo andramo indray."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Hamarino raha misy ny executable voapetraka sy rakitra runtime."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Angony ny diarin'ny process zanaka sy tatitra crash; fandinihana fotsiny ny dingana farany."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Jereo ny dingana farany sy ny mpanisany; hamarino ny process zanaka alohan'ny hanandramana indray."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Hamarino ny sandan'ny fikirana, ny fanohanan'ny fitaovana ary fanamafisan'ny mpampiantrano."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Hamarino ny toerana fitahirizana sy ny fidirana amin'ny lahatahiry sata AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Hamarino ny diarin'ny service/process an'ny mpampiantrano sy ny singa tsy nahomby tamin'ny fanombohana."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Tsy voalaza ny dingana"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Fandefasana varavarankely lavitra"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Fanamarinana fidirana"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Fitadiavana mpampiantrano"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Fitadiavana lalana tambajotra"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Alalan'ny fotoam-piasana avy amin'ny mpizara"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Fankatoavan'ny mpampiantrano"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Fanamarinana ny maha-izy azy ny mpampiantrano"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Fifandraisana UDP mivantana / handshake azo antoka"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Fanombohana varavarankely lavitra"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Fanombohana decoder video"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Fanombohana feo"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Fanombohana fampidirana"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Fisafidianana efijery virtoaly"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Packet video voalohany"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Fanangonana indray sary video"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Sary voalohany voavaky"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Fampisehoana sary voalohany"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Streaming"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Mila adiresy API HTTPS ny fandefasana diary. Hamarino ny fikiran'ny mpizara."
+
+msgid "Check your sign-in and try again."
+msgstr "Hamarino ny fidiranao ary andramo indray."
+
+msgid "Too many reports. Please try again later."
+msgstr "Be loatra ny tatitra. Andramo indray rehefa afaka kelikely."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Lehibe loatra ny fampiakarana. Akatony ity varavarankely ity ary manomana tatitra vaovao."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Tsy afaka nanamarina ity tatitra na dikan-teny fanekena ity ny mpizara. Havaozy ny fampiharana ary andramo indray."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Tsy azo ampiasaina amin'ity mpizara ity ny fandefasana diary. Andramo indray rehefa afaka kelikely."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Tsy azo nohamafisina ny fandefasana. Hamarino ny fifandraisanao ary andramo indray. Mety efa tonga ny tatitra."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Tsy nahitana diary fampiharana. Avereno ny olana ary sokafy indray ity varavarankely ity."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Tsy afaka nanomana diary. Akatony ity varavarankely ity ary andramo indray."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Tsy afaka nanokatra ny navigateur. Tsidiho ny {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Aza avela hihoatra ny 1,000 byte UTF-8 ny famaritana."
+
+msgid "Logs exceed the upload limit."
+msgstr "Mihoatra ny fetran'ny fampiakarana ny diary."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Tsy afaka voatahiry ny data fanohanana.\n\nAfindrao any amin'ny lahatahiry mahazatra azo soratana, toy ny Birao, ny rakitra portable ary alefaso indray. Raha mitohy ny olana, omeo ny fanohanana ny kaody fivoahana etsy ambany."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Efa mandeha avy amin'ity lahatahiry ity ny AirDesk Support.\n\nMiverena amin'ny varavarankeliny misokatra. Mba hamerenana azy, ialao amin'io varavarankely io ny programa efa mandeha alohan'ny handefasana azy indray."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Nisy hadisoana tsy nampoizina ny AirDesk Support.\n\nAkatony ity varavarankely ity ary alefaso indray ny AirDesk Support. Raha mitohy ny olana, omeo ny fanohanana ny kaody fivoahana etsy ambany."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Tsy afaka nanomboka ny AirDesk Support.\n\nAkatony ity varavarankely ity, sintomy indray avy amin'ny tranokala ofisialy ny rakitra portable, ary alefaso. Raha mitohy ny olana, omeo ny fanohanana ny kaody fivoahana etsy ambany."
+
+msgid "Exit code: {code}"
+msgstr "Kaody fivoahana: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Tapitra ny fifandraisana amin'ny mpampiantrano"
+
+msgid "Product feature approval is turned off."
+msgstr "Vonoina ny fankatoavana fiasan'ny vokatra."
+
+msgid "Ad · {sponsor}"
+msgstr "Doka · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Hamantatra bebe kokoa  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Doka"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Ampidiro ny laharana AirDesk 9 isa."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Tsy hita ny laharana na tsy manana alalana hifandray ianao."
+
+msgid "Computer not found."
+msgstr "Tsy hita ny solosaina."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Tsy afaka mandefa video amin'ity tahan'ny sary ity ny mpampiantrano; tazonina ny tahan'ny sary ankehitriny"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Tsy afaka mandefa video amin'ny tahan'ny sary nangatahina ny mpampiantrano; mampiasa tahan'ny sary ambany kokoa"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Mila Pro ho an'ny mpijery rehetra ity tahan'ny sary ity; tazonina ny tahan'ny sary ankehitriny"
+
+msgid "Allow AirDesk"
+msgstr "Avelao ny AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Tariho any amin'ny lisitra ny AirDesk"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Atsoroy amin'ny lisitry ny fampiharana ao amin'ny System Settings ny kisary, avy eo alefaso ny bokotra."
+
+msgid "More options"
+msgstr "Safidy hafa"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Ny Auto dia misafidy codec tohanan'ny fitaovana roa amin'ny hardware: HEVC, avy eo AV1, avy eo H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Maty: tsy maintsy 2x ny FPS an'ny stream farafahakeliny ny famelombelomana efijery"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Maty: lehibe noho ny 1080p ny video"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Maty: mila video SDR 8-bit"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Maty: tsy maintsy 30-120 ny FPS an'ny stream"
+
+msgid "Off: display clock unavailable"
+msgstr "Maty: tsy azo ny famantaranandron'ny efijery"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Mifindra amin'ny birao niditra ny PC lavitra. Mifandray indray..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Hatramin'ny 4× FPS an'ny stream"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K na ambany · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Maty: lehibe noho ny 4K ny video"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Mampiasa LS1 mandra-panekan'ny driver azy"
+
+msgid "Not allowed on this computer:"
+msgstr "Tsy avela amin'ity solosaina ity:"
+
+msgid "keyboard and mouse"
+msgstr "fitendry sy totozy"
+
+msgid "audio"
+msgstr "feo"
+
+msgid "clipboard"
+msgstr "clipboard"
+
+msgid "file transfer"
+msgstr "famindrana rakitra"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Tsy afaka nofafana ny singa sasany. Havaozy mba hahitana izay sisa."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Tsy afaka nofafana ilay singa. Mety misokatra amin'ny programa hafa izy."
+
+msgid "This folder has too many items for this action."
+msgstr "Be loatra ny singa ao amin'ity lahatahiry ity ho an'ity hetsika ity."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Havaozy amin'ny mpampiantrano ny AirDesk mba hampiasana ity hetsika ity."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Tsy soratra ity rakitra ity ary tsy azo ovaina."
+
+msgid "This file's text encoding is not supported."
+msgstr "Tsy tohanana ny encoding soratr'ity rakitra ity."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Tsy azo ovaina ny rakitra lehibe noho ny 64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Tsy azo tahirizina amin'ny encoding an'ity rakitra ity ny tarehintsoratra sasany."
+
+msgid "Choose a file."
+msgstr "Misafidiana rakitra."
+
+msgid "Deleting…"
+msgstr "Mamafa…"
+
+msgid "Deleted"
+msgstr "Voafafa"
+
+msgid "Deleted {count} items"
+msgstr "Voafafa singa {count}"
+
+msgid "Duplicating…"
+msgstr "Mandika…"
+
+msgid "Duplicated as {name}"
+msgstr "Voadika ho {name}"
+
+msgid "Opening…"
+msgstr "Manokatra…"
+
+msgid "Saving…"
+msgstr "Mitahiry…"
+
+msgid "Saved"
+msgstr "Voatahiry"
+
+msgid "Another file operation is running."
+msgstr "Misy asa rakitra hafa mandeha."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Andalana {line}/{lines}, tsanganana {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Foana ny buffer fanapahana"
+
+msgid "Nothing to undo"
+msgstr "Tsy misy foanana"
+
+msgid "Nothing to redo"
+msgstr "Tsy misy averina atao"
+
+msgid "Not found"
+msgstr "Tsy hita"
+
+msgid "Replaced {count} occurrences"
+msgstr "Voasolo ny fisehoana {count}"
+
+msgid "Enter a line number"
+msgstr "Ampidiro laharan'ny andalana"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Atsoroy amin'ny pane an'ny solosaina lavitra ny rakitra mba handefasana azy."
+
+msgid "Remote computer"
+msgstr "Solosaina lavitra"
+
+msgid "This computer"
+msgstr "Ity solosaina ity"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Nolavina ny alalan'ny mpitantana. Tsy niova ny fikirana famohazana."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Mbola mampihatra ny fikirana famohazana ny Windows. Jereo indray rehefa afaka kelikely."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Tsy afaka nanova ny fikirana famohazana. Andramo indray na alefaso ao amin'ny Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Nolavina ny alalan'ny mpitantana. Tsy niova ny service."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Nolavina ny alalana. Tsy niova ny fanombohana rehefa miditra."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Tsy afaka nametraka ny service AirDesk. Andramo indray na avereno apetraka ny AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Tsy afaka nanala ny service AirDesk. Andramo indray."
+
+msgid "Could not change start on login."
+msgstr "Tsy afaka nanova ny fanombohana rehefa miditra."
+
+msgid "AirDesk service installed"
+msgstr "Voapetraka ny service AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "Voaesotra ny service AirDesk"
+
+msgid "Start on login turned on"
+msgstr "Nalefa ny fanombohana rehefa miditra"
+
+msgid "Start on login turned off"
+msgstr "Novonoina ny fanombohana rehefa miditra"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Nolavina ny alalan'ny mpitantana Windows, ka tsy napetraka ny fanavaozana. Tsy hanontany intsony ny AirDesk mandra-pisafidianao ny Andramo indray na famerenana ny AirDesk."
+
+msgid "This computer is already online."
+msgstr "Efa an-tserasera ity solosaina ity."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Tonga tany amin'ny fitaovana AirDesk ny fangatahana famohazana. Jereo ny satan'ny solosaina rehefa mirehitra izy."
+
+msgid "Last device activity"
+msgstr "Hetsika farany an'ny fitaovana"
+
+msgid "Remote boot"
+msgstr "Fandefasana lavitra"
+
+msgid "Unknown"
+msgstr "Tsy fantatra"
+
+msgid "{ext} file"
+msgstr "Rakitra {ext}"
+
+msgid "{count} items"
+msgstr "Singa {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Rakitra {files} sy lahatahiry {folders}. Habe fitambarany: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Nosakanan'ny solosaina lavitra ny fidirana amin'ity lahatahiry ity. Raha Mac, avelao ao amin'ny System Settings → Privacy & Security → Files & Folders (na Full Disk Access) amin'io solosaina io ny AirDesk."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "Nosakanan'ny macOS ny fidirana amin'ity lahatahiry ity. Avelao ao amin'ny System Settings → Privacy & Security → Files & Folders (na Full Disk Access) ny AirDesk, avy eo havaozy."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Nolavina ny fidirana amin'ity lahatahiry ity amin'ity solosaina ity."
+
+msgid "CCTV view"
+msgstr "Fijery CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Hiala amin'ny fijery CCTV"
+
+msgid "{count} computers"
+msgstr "Solosaina {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Tsy azo ny service fizarana USB."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Hamarino ny exporter USB/IP amin'ity PC ity."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Tsy misy fitaovana USB zaraina amin'ity PC ity."
+
+msgid "Share a device, then search again."
+msgstr "Zarao fitaovana iray, avy eo karohy indray."
+
+msgid "Shared on this PC"
+msgstr "Zaraina amin'ity PC ity"
+
+msgid "Shared on the remote PC"
+msgstr "Zaraina amin'ny PC lavitra"
+
+msgid "Send to remote"
+msgstr "Alefaso any amin'ny lavitra"
+
+msgid "Use on this PC"
+msgstr "Ampiasao amin'ity PC ity"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Tsy azo ny fandraisana USB lavitra."
+
+msgid "Searching the remote PC…"
+msgstr "Mikaroka amin'ny PC lavitra…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Tsy azo ny fizarana USB lavitra."
+
+msgid "Search to check the remote PC."
+msgstr "Karohy mba hijerena ny PC lavitra."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Tsy misy fitaovana USB zaraina amin'ny PC lavitra."
+
+msgid "Other USB devices on this PC"
+msgstr "Fitaovana USB hafa amin'ity PC ity"
+
+msgid "This PC"
+msgstr "Ity PC ity"
+
+msgid "Remote PC"
+msgstr "PC lavitra"
+
+msgid "Searching this PC…"
+msgstr "Mikaroka amin'ity PC ity…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Fitaovana USB hafa amin'ny PC lavitra"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Sokafy ny hidin'ny birao Windows amin'ny PC lavitra."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Mila alalana fampidirana sy famindrana rakitra ny USB lavitra."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Tsy manohana fitadiavana fitaovana USB ny PC lavitra."
+
+msgid "Remote USB search timed out."
+msgstr "Lany fotoana ny fikarohana USB lavitra."
+
+msgid "Remote USB search failed."
+msgstr "Tsy nahomby ny fikarohana USB lavitra."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Mila AirDesk vaovao kokoa amin'ny PC lavitra ny fitaovana mifandray."
+
+msgid "Share a device locally to send it."
+msgstr "Zarao eo an-toerana fitaovana iray mba handefasana azy."
+
+msgid "{count} more USB devices"
+msgstr "Fitaovana USB {count} hafa"
+
+msgid "USB devices"
+msgstr "Fitaovana USB"
+
+msgid "USB device"
+msgstr "Fitaovana USB"
+
+msgid "Refresh"
+msgstr "Havaozy"
+
+msgid "Forwarding"
+msgstr "Mampita"
+
+msgid "Release device"
+msgstr "Avoahy ny fitaovana"
+
+msgid "This PC → Remote PC"
+msgstr "Ity PC ity → PC lavitra"
+
+msgid "Remote PC → This PC"
+msgstr "PC lavitra → Ity PC ity"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Havaozy mba hijerena ny fitaovana USB amin'ity PC ity."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Havaozy mba hijerena ny fitaovana USB amin'ny PC lavitra."
+
+msgid "Share a device, then refresh."
+msgstr "Zarao fitaovana iray, avy eo havaozy."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Raha tsy ao, apetraho amin'ity PC ity ny USB/IP."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Raha tsy ao, apetraho amin'ny PC lavitra ny USB/IP."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Fikirana → Fampiantranoana → Apetraho ny USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Amin'ity PC ity, hamarino ny USB/IP ao amin'ny Fikirana → Fampiantranoana mba handefasana ny fizarana vonjimaika."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Mila USB/IP ny PC mpandray."
+
+msgid "Share and send"
+msgstr "Zarao ary alefaso"
+
+msgid "Not shared"
+msgstr "Tsy zaraina"
+
+msgid "Preparing USB device…"
+msgstr "Manomana fitaovana USB…"
+
+msgid "Reconnect this session"
+msgstr "Ampifandraiso indray ity fotoam-piasana ity"
+
+msgid "Reconnecting"
+msgstr "Mifandray indray"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Angataho ny tompony mba hizara amin'ny PC lavitra."
+
+msgid "USB permissions required."
+msgstr "Takiana ny alalana USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Fampidirana, fitendry, totozy ary famindrana rakitra"
+
+msgid "Cancel"
+msgstr "Hanafoana"
+
+msgid "Send as mic"
+msgstr "Alefaso ho mikrô"
+
+msgid "The whole USB device moves."
+msgstr "Mifindra manontolo ny fitaovana USB."
+
+msgid "Sets the remote default input."
+msgstr "Mametraka ny fampidirana tsotra lavitra."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Nifandray ho fampidirana tsotra lavitra ny mikrô USB."
+
+msgid "Share microphone"
+msgstr "Zarao ny mikrô"
+
+msgid "Stop sharing microphone"
+msgstr "Atsaharo ny fizarana mikrô"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Zaraina amin'ny PC lavitra ity mikrô ity."
+
+msgid "Microphone sharing stopped."
+msgstr "Najanona ny fizarana mikrô."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Hamarino ny fandraisana mikrô amin'ny mpampiantrano. Mila AirDesk USB/IP ny Windows."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Havaozy amin'ny mpampiantrano ny AirDesk mba hizarana ny mikrônao."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mila alalana feo ny fizarana mikrô."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Hamarino ny mikrônao sy ny alalana fiainana manokana momba azy."
+
+msgid "Checking the remote microphone…"
+msgstr "Manamarina ny mikrô lavitra…"
+
+msgid "Host microphone unavailable"
+msgstr "Tsy azo ampiasaina ny mikrô an'ny mpampiantrano"
+
+msgid "Host microphone ready"
+msgstr "Vonona ny mikrô an'ny mpampiantrano"
+
+msgid "USB audio"
+msgstr "Feo USB"
+
+msgid "USB/IP setup required"
+msgstr "Mila fametrahana USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Safidio fitaovana iray mba hametrahana USB/IP amin'ity PC ity."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Apetraka ve ny USB/IP ary zaraina ity fitaovana ity?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "Hanokatra ny fametrahana USB/IP miaraka amin'ny fankatoavan'ny mpitantana ny AirDesk, avy eo hizara ity fitaovana ity. Mety hamerina ny hub USB ny fametrahana ary hamadika ny service fizarana ho manomboka rehefa ilaina."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Miara-mifindra ny fiasan'ny feo rehetra. Raha tsy voafidy ho azy ny mikrô, safidio ao amin'ny Sound → Input amin'ny PC lavitra."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Mitsahatra ny fizarana USB rehefa tapaka ity fotoam-piasana ity. Tsy azo ampiasaina eo an-toerana ny fitaovana rehefa ampiasaina lavitra."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Mifandray ny feo USB. Safidio ao amin'ny Sound → Input amin'ny PC lavitra ny mikrô."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "Tsy afaka nanamarina ny usbipd-win 5.3.0 ny AirDesk. Hamarino ny dikan-teniny, sonia ary lahatahiry fametrahana."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Avereno alefa ny Windows mba hamitana ny fametrahana USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Nosakanan'ny Windows App Control ny fametrahana USB/IP. Mifandraisa amin'ny mpitantana anao."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Tsy nahomby ny fametrahana USB/IP. Hamarino ny USB/IP ao amin'ny Fikirana → Fampiantranoana."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Mbola maty ny fizarana USB vonjimaika. Akatony ny fifandraisana USB/IP hafa ary hamarino ny service sy fikirana firewall."
+
+msgid "Device"
+msgstr "Fitaovana"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Mbola ho zaraina ity fitaovana ity aorian'ny fahataperan'ny fotoam-piasana. Ny solosaina hafa mahatratra ny service USB/IP dia mety hiditra aminy ihany koa. Tsy azo ampiasaina eo an-toerana ny fitaovana rehefa ampiasaina lavitra."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Mba hampitsaharana ny fizarana, hamarino amin'ny usbipd list ny bus ID ary alefaso ho mpitantana ity baiko ity:"
+
+msgid "USB sharing was cancelled."
+msgstr "Nofoanana ny fizarana USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Niova ny fitaovana USB. Havaozy ny lisitra ary andramo indray."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Tsy nahomby ny fizarana USB. Hamarino ny service USB/IP ary havaozy ny lisitra."
+
+msgid "This USB device is already in use"
+msgstr "Efa ampiasaina ity fitaovana USB ity"
+
+msgid "The host USB connection limit was reached"
+msgstr "Tratra ny fetran'ny fifandraisana USB an'ny mpampiantrano"
+
+msgid "This USB session is already open"
+msgstr "Efa misokatra ity fotoam-piasana USB ity"
+
+msgid "The USB device check timed out"
+msgstr "Lany fotoana ny fanamarinana fitaovana USB"
+
+msgid "USB/IP device check could not start"
+msgstr "Tsy afaka nanomboka ny fanamarinana fitaovana USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Hamarino ny USB/IP amin'ny PC mpandray ary havaozy ny lisitra."
+
+msgid "USB device connection stopped"
+msgstr "Nijanona ny fifandraisana fitaovana USB"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Tsy afaka nampifandray indray ny fitaovana USB. Havaozy ny lisitra ary andramo indray."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Fangatahana fizarana USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Jereo ao amin'ny varavarankely lehiben'ny AirDesk ny fangatahana."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mila fametrahana mikrô"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Apetraho avy amin'ny varavarankely lehiben'ny AirDesk ny driver USB/IP mba handraisana feo mikrô."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Tsy ao ny driver fandraisana USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Sokafy ny varavarankely lehiben'ny AirDesk ary apetraho ny driver mba handraisana fitaovana USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Fizarana USB"
+
+msgid "The USB share request was not approved."
+msgstr "Tsy nankatoavina ny fangatahana fizarana USB."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Tsy afaka nampifandray ny fitaovana USB lavitra. Jereo ny menio USB ao amin'ny AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Nangatahina ny fifandraisana fitaovana USB"
+
+msgid "USB device disconnected"
+msgstr "Tapaka ny fitaovana USB"
+
+msgid "USB device connected"
+msgstr "Mifandray ny fitaovana USB"
+
+msgid "USB device connection timed out"
+msgstr "Lany fotoana ny fifandraisana fitaovana USB"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Tapaho fitaovana USB efa misy mba hampifandraisana hafa"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Karohy indray; tsy zaraina amin'io ID io intsony ity fitaovana USB ity"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Mila maha-mpikambana Pro sy alalana fitendry, totozy ary famindrana rakitra voaaraka ny USB/IP"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Mila birao Windows mavitrika ny famoahana USB/IP"
+
+msgid "USB/IP export is no longer available"
+msgstr "Tsy azo intsony ny famoahana USB/IP"
+
+msgid "USB/IP is not ready"
+msgstr "Tsy vonona ny USB/IP"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Efa mifandray na eo am-pifandraisana ity fitaovana USB ity"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Andraso ho tapaka tanteraka ny fitaovana USB teo aloha"
+
+msgid "Administrator permission was declined."
+msgstr "Nolavina ny alalan'ny mpitantana."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Tsy afaka namantatra ny PC mpandray."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Mety mbola mandeha ny fizarana. Jereo ny lisitry ny fitaovana USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Nofoanana ny fampitana. Hamarino raha mbola mandeha ny fizarana USB."
+
+msgid "Remote volume"
+msgstr "Haavon'ny feo lavitra"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Ahorony miakatra"
+
+msgid "Scroll down"
+msgstr "Ahorony midina"
+
+msgid "Menu"
+msgstr "Menio"
+
+msgid "Show"
+msgstr "Asehoy"
+
+msgid "Absolute mouse mode"
+msgstr "Fomba totozy tena izy"
+
+msgid "Automatic"
+msgstr "Mandeha ho azy"
+
+msgid "Exit fullscreen"
+msgstr "Hiala amin'ny efijery feno"
+
+msgid "Hide log"
+msgstr "Afeno ny diary"
+
+msgid "Hide toolbar"
+msgstr "Afeno ny tsipika fitaovana"
+
+msgid "Keyboard and navigation"
+msgstr "Fitendry sy fitetezana"
+
+msgid "Next"
+msgstr "Manaraka"
+
+msgid "Previous"
+msgstr "Teo aloha"
+
+msgid "Recent apps"
+msgstr "Fampiharana vao haingana"
+
+msgid "Refresh Android screen"
+msgstr "Havaozy ny efijery Android"
+
+msgid "Show all windows"
+msgstr "Asehoy ny varavarankely rehetra"
+
+msgid "Source size"
+msgstr "Haben'ny loharano"
+
+msgid "Stream resolution"
+msgstr "Famahan'ny stream"
+
+msgid "Host video total"
+msgstr "Totalin'ny video mpampiantrano"
+
+msgid "Host capture"
+msgstr "Fakana eo amin'ny mpampiantrano"
+
+msgid "Host encode"
+msgstr "Fandokoana eo amin'ny mpampiantrano"
+
+msgid "Host video frame time"
+msgstr "Fotoanan'ny sary video mpampiantrano"
+
+msgid "Client video total"
+msgstr "Totalin'ny video kliena"
+
+msgid "Client decode"
+msgstr "Famakiana eo amin'ny kliena"
+
+msgid "Client video frame time"
+msgstr "Fotoanan'ny sary video kliena"
+
+msgid "Network latency"
+msgstr "Fahataran'ny tambajotra"
+
+msgid "Host audio total"
+msgstr "Totalin'ny feo mpampiantrano"
+
+msgid "Host audio encode"
+msgstr "Fandokoana feo eo amin'ny mpampiantrano"
+
+msgid "Host audio frame time"
+msgstr "Fotoanan'ny frame feon'ny mpampiantrano"
+
+msgid "Client audio total"
+msgstr "Totalin'ny feo kliena"
+
+msgid "Client audio decode"
+msgstr "Famakiana feo kliena"
+
+msgid "Client audio frame time"
+msgstr "Fotoanan'ny frame feon'ny kliena"
+
+msgid "AirDesk packet metrics"
+msgstr "Tarehimarika packet AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Mangataha pirinty PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Safidio PDF hatao pirinty amin'ny {host}"
+
+msgid "Send to remote printer"
+msgstr "Alefaso any amin'ny mpanonta lavitra"
+
+msgid "PDF documents"
+msgstr "Tahirin-kevitra PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF tsy manan-kery na niova. Safidio PDF eo an-toerana hatramin'ny 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Efa misy asa pirinty PDF mandeha."
+
+msgid "Could not open the PDF chooser."
+msgstr "Tsy afaka nanokatra ny mpisafidy PDF."
+
+msgid "PDF print request queued."
+msgstr "Ao amin'ny filaharana ny fangatahana pirinty PDF."
+
+msgid "PDF print request failed."
+msgstr "Tsy nahomby ny fangatahana pirinty PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Tsy azo ampiasaina amin'ity fotoam-piasana ity ny pirinty lavitra."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF lavitra"
+
+msgid "PDF submitted to the host print portal."
+msgstr "Nalefa tany amin'ny portal pirinty an'ny mpampiantrano ny PDF."
+
+msgid "Printing was cancelled on the host."
+msgstr "Nofoanana teo amin'ny mpampiantrano ny pirinty."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Tsy voamarina ny fandefasana pirinty PDF. Hamarino ny filaharan'ny pirinty an'ny mpampiantrano alohan'ny hanandramana indray."
+
+msgid "PDF handed to the host print handler."
+msgstr "Natolotra tamin'ny mpikarakara pirinty an'ny mpampiantrano ny PDF."
+
+msgid "No PDF was selected."
+msgstr "Tsy nisy PDF voafidy."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "Voatahiry amin'ny mpampiantrano ny PDF. Tsy nanomboka ny pirinty."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Voatahiry ny pikantsary: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Tsy nahomby ny pikantsary: tsy afaka naka ny sary ankehitriny"
+
+msgid "Could not save the screenshot."
+msgstr "Tsy afaka nitahiry ny pikantsary."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Tsy afaka nanamarina ny pikantsary voatahiry."
+
+msgid "Could not save the screenshot details."
+msgstr "Tsy afaka nitahiry ny antsipirian'ny pikantsary."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Tsy afaka nandika ny pikantsary ao amin'ny clipboard."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Voadika ao amin'ny clipboard ny pikantsary"
+
+msgid "Could not open the captures folder."
+msgstr "Tsy afaka nanokatra ny lahatahirin'ny pikantsary."
+
+msgid "Captures folder opened"
+msgstr "Nosokafana ny lahatahirin'ny pikantsary"
+
+msgid "Recording started: {folder}"
+msgstr "Nanomboka ny fandraketana: {folder}"
+
+msgid "Recording stopped"
+msgstr "Najanona ny fandraketana"
+
+msgid "Recording disabled by host policy"
+msgstr "Vonoin'ny politikan'ny mpampiantrano ny fandraketana"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Najanona ny fandraketana: nihoatra ny tetibola disk"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Najanona ny fandraketana: tsy afaka nitahiry sary"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Najanona ny fandraketana: tsy afaka nanoratra ny rakitra video"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Tsy azo ny fampidirana lavitra. Hamarino ny fidiran'ity kaonty ity amin'ny /dev/uinput. Manandrana indray isaky ny 5 segondra ny AirDesk."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Tsy azo ny fampidirana lavitra. Hamarino fa voaload ny module uinput. Manandrana indray isaky ny 5 segondra ny AirDesk."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Tsy azo ny fampidirana lavitra. Hamarino ny fidirana amin'ny efijery X11. Manandrana indray isaky ny 5 segondra ny AirDesk."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Tsy azo ny fampidirana lavitra. Manandrana indray isaky ny 5 segondra ny AirDesk."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Tsy azo ity fomba fampidirana lavitra ity. Hamarino ny fikirana fampidirana sy ny dikan-teny voapetraka."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Tsy afaka mandefa ity natsoraka ity: misafidiana rakitra hatramin'ny 256 manana lalana manan-kery."
+
+msgid "Unable to read the dropped file path."
+msgstr "Tsy afaka mamaky ny lalan'ny rakitra natsoraka."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "mila fotoam-piasana birao Pro mifandray ny topimason'ny monitor"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "mbola tsy nanamafy ny fahafahan'ny topimason'ny monitor ny mpampiantrano"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Tsy azo ny haben'ny loharanon'ny topimason'ny monitor"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Andraso ny topimason'ny monitor teo aloha hamerina ny streamany"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Andraso ny fanovana efijery ankehitriny alohan'ny hanokafana ny topimason'ny monitor"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Lany fotoana ny famerenana ny streaman'ny topimason'ny monitor; voatazona ny fikirana voatahiry"
+
+msgid "Monitor overview source request timed out"
+msgstr "Lany fotoana ny fangatahana loharanon'ny topimason'ny monitor"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Tsy nahomby ny famerenana ny streaman'ny topimason'ny monitor: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Tsy afaka namerina ny stream ny topimason'ny monitor; voatazona ny fikirana voatahiry"
+
+msgid "Monitor overview window is not ready"
+msgstr "Tsy vonona ny varavarankelin'ny topimason'ny monitor"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Andraso ny sary video voalohany alohan'ny hanokafana ny topimason'ny monitor"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Tsy afaka nanomana ny fampidirana topimason'ny monitor"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Tsy nahomby ny streaman'ny topimason'ny monitor: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Miandry ny mpampiantrano hamerina ny stream ny topimason'ny monitor"
+
+msgid "No video"
+msgstr "Tsy misy video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Tsy nankatoavina ny fizarana efijery. Tapaho ny fotoam-piasana lavitra rehetra, avy eo mifandraisa indray ary avelao ny fizarana amin'ity solosaina ity."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Tapitra ny fizarana efijery. Tapaho ny fotoam-piasana lavitra rehetra ary mifandraisa indray mba hangatahana fizarana indray."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Lany fotoana ny fangatahana fizarana efijery. Tapaho ny fotoam-piasana lavitra rehetra ary mifandraisa indray mba hanandramana indray."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Tsy azo ny fizarana varavarankely. Hamarino fa manohana fizarana varavarankely tokana ny biraonao."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Tsy azo ny fizarana efijery. Hamarino ny service fizarana birao, avy eo tapaho ny fotoam-piasana lavitra rehetra ary mifandraisa indray."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Voatahiry ao amin'ny Downloads/AirDesk. Tsy niova ny clipboard."
+
+msgid "Client GPU display"
+msgstr "Fampisehoana GPU an'ny kliena"
+
+msgid "Current / limit"
+msgstr "Ankehitriny / fetra"
+
+msgid "Pending data"
+msgstr "Data miandry"
+
+msgid "In flight"
+msgstr "Eo an-dalana"
+
+msgid "Packet loss"
+msgstr "Fahaverezan'ny packet"
+
+msgid "Sent / received"
+msgstr "Nalefa / voaray"
+
+msgid "Save logs here"
+msgstr "Tahirizo eto ny diary"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Tsy afaka nitahiry diary. Misafidiana lahatahiry manokana anao."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Nisy PDF tonga avy amin'ny solosaina lavitra."
+
+msgid "Print on this computer…"
+msgstr "Atao pirinty amin'ity solosaina ity…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "Nalefa tany amin'ny portal pirinty eo an-toerana ny PDF."
+
+msgid "Local printing was cancelled."
+msgstr "Nofoanana ny pirinty eo an-toerana."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Tsy voamarina ny fandefasana pirinty. Hamarino ny filaharan'ny pirinty eo an-toerana alohan'ny hanandramana indray."
+
+msgid "USB forwarding unavailable"
+msgstr "Tsy azo ny fampitana USB"
+
+msgid "USB list unavailable"
+msgstr "Tsy azo ny lisitry ny USB"
+
+msgid "No local USB devices"
+msgstr "Tsy misy fitaovana USB eo an-toerana"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Fikirana → USB/IP → Apetraho ny USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Amin'ity PC ity, sokafy ny Fikirana → USB/IP mba handefasana ny fizarana vonjimaika."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Tsy nahomby ny fametrahana USB/IP. Jereo ny sata ao amin'ny Fikirana → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Tsy afaka nanamafy ny fandefasana"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Hamarino ny Downloads/AirDesk amin'ny PC lavitra alohan'ny handefasana indray."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Efij"
+
+msgid "Screen"
+msgstr "Efijery"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Al"
+
+msgid "Front"
+msgstr "Aloha"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Ao"
+
+msgid "Rear"
+msgstr "Aoriana"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Hiverina"
+
+msgid "Refresh video"
+msgstr "Havaozy ny video"
+
+msgid "View only"
+msgstr "Fijerena ihany"
+
+msgid "Select a text field before typing."
+msgstr "Misafidiana saha soratra alohan'ny hanoratana."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Alefa ny soratra rehefa ekena amin'ny Mac-nao."
+
+msgid "Two-way transfer limit"
+msgstr "Fetran'ny famindrana roa tonta"
+
+msgid "File transfer limit"
+msgstr "Fetran'ny famindrana rakitra"
+
+msgid "Remote printing for this session"
+msgstr "Pirinty lavitra ho an'ity fotoam-piasana ity"
+
+msgid "Allow automatic local printing"
+msgstr "Avelao ny pirinty ho azy eo an-toerana"
+
+msgid "Video source"
+msgstr "Loharanon'ny video"
+
+msgid "Front camera"
+msgstr "Fakan-tsary aloha"
+
+msgid "Rear camera"
+msgstr "Fakan-tsary aoriana"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Naato ny fampidirana lavitra. Miverena amin'ny birao Windows amin'ny mpampiantrano."
+
+msgid "The Windows desktop is active again."
+msgstr "Mavitrika indray ny birao Windows."
+
+msgid "The stream resolution change got no response."
+msgstr "Tsy nisy valiny ny fanovana famahana stream."
+
+msgid "Could not change the stream resolution."
+msgstr "Tsy afaka nanova ny famahana stream."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Mandeha ny fomba totozy gamepad"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Maty ny fomba totozy gamepad"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Tsy afaka namadika video. Hamarino ny alalana fakantsary sy ny fahafahan'ny finday."
+
+msgid "Reboot PC"
+msgstr "Avereno ny PC"
+
+msgid "Restart remote PC"
+msgstr "Avereno ny PC lavitra"
+
+msgid "Running tasks will be closed."
+msgstr "Hakatona ny asa mandeha."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Mitohy isaina ny fotoana fampiasana mandritra ny famerenana."
+
+msgid "Restart and reconnect"
+msgstr "Avereno ary mifandraisa indray"
+
+msgid "Re:PC remote screen"
+msgstr "Efijery lavitra Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Avela hampandeha baikon'ny mpitantana ve ny mpampiasa lavitra ho an'ity fotoam-piasana ity?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Tsindrio ny Avela amin'ity PC ity na tsindrio ny F8 amin'ny fitendriny. Hangataka fankatoavan'ny mpitantana ny Windows."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Raha tsy mahomby foana, mety tsy mamela fifandraisana mivantana ny iray amin'ny tambajotra: andramo tambajotra hafa toy ny hotspot finday, na alefaso ny IPv6 na UPnP amin'ny router."

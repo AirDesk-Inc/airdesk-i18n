@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Колдонулушу ырасталууда"
+
+msgid "10-bit applied"
+msgstr "10-бит колдонулду"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-бит колдонуу үчүн хост колдонмосун жаңыртыңыз."
+
+msgid "Checking both devices"
+msgstr "Эки түзмөк тең текшерилүүдө"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Адегенде HEVC · 4:2:0 · SDR тандаңыз."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Бул түзмөк 10-битти декоддой/чыгара албайт"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Хост 10-битти коддой албайт"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Бул туташууда 10-бит жеткиликсиз."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-бит колдонулган жок · кайра аракет кылуу үчүн тандаңыз."
+
+msgid "Current output: 8-bit"
+msgstr "Учурдагы чыгаруу: 8-бит"
+
+msgid "Waiting for video output"
+msgstr "Видео чыгаруу күтүлүүдө"
+
+msgid "Active"
+msgstr "Активдүү"
+
+msgid "Waiting"
+msgstr "Күтүүдө"
+
+msgid "Experimental"
+msgstr "Эксперименталдык"
+
+msgid "Upscaling"
+msgstr "Масштабды чоңойтуу"
+
+msgid "Only when window > video size"
+msgstr "Терезе видео өлчөмүнөн чоң болгондо гана"
+
+msgid "Frame interpolation"
+msgstr "Кадрларды интерполяциялоо"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Дисплейдин жаңылануу жыштыгы агымдын FPSинен жогору болушу керек"
+
+msgid "Up to 2× stream FPS"
+msgstr "Агым FPSинен 2 эсеге чейин"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS булагы керек"
+
+msgid "Waits on a mostly static screen"
+msgstr "Негизинен кыймылсыз экранда күтөт"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p же андан төмөн · 8-бит SDR"
+
+msgid "May add display latency."
+msgstr "Дисплей кечигүүсүн кошушу мүмкүн."
+
+msgid "Color format"
+msgstr "Түс форматы"
+
+msgid "Unavailable"
+msgstr "Жеткиликсиз"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 эки тараптын тең аппараттык колдоосун талап кылат."
+
+msgid "Color depth"
+msgstr "Түс тереңдиги"
+
+msgid "8-bit color"
+msgstr "8-бит түс"
+
+msgid "10-bit color (SDR)"
+msgstr "10-бит түс (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Бул дисплей тандаган түс форматыңызды колдоно алган жок. 8-бит 4:2:0ге өттү."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Бул дисплей 8-бит 4:2:0де агым берип жатат."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Бул дисплейге 8-бит 4:2:0де өтүү мүмкүн болгон жок."
+
+msgid "Could not switch to this display."
+msgstr "Бул дисплейге өтүү мүмкүн болгон жок."
+
+msgid "Pending"
+msgstr "Ырасталууда"
+
+msgid "Applied"
+msgstr "Колдонулду"
+
+msgid "Requested"
+msgstr "Суралды"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Эки түзмөк · HEVC 4:2:0 SDR гана"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Кодекти же 4:4:4тү өзгөртүүдөн мурун 8-битти тандаңыз."
+
+msgid "Receive clipboard files"
+msgstr "Алмашуу буфериндеги файлдарды алуу"
+
+msgid "Connected team members"
+msgstr "Туташкан команда мүчөлөрү"
+
+msgid "This connection has no team context"
+msgstr "Бул туташууда команда контексти жок"
+
+msgid "No other team members are connected"
+msgstr "Башка команда мүчөлөрү туташкан эмес"
+
+msgid " · Overview"
+msgstr " · Жалпы көрүнүш"
+
+msgid "Back"
+msgstr "Артка"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Fit"
+msgstr "Сыйдыруу"
+
+msgid "Fit to view"
+msgstr "Көрүнүшкө сыйдыруу"
+
+msgid "Close"
+msgstr "Жабуу"
+
+msgid "Close overview"
+msgstr "Жалпы көрүнүштү жабуу"
+
+msgid "Display"
+msgstr "Дисплей"
+
+msgid " · Waiting"
+msgstr " · Күтүүдө"
+
+msgid " · View only"
+msgstr " · Көрүү гана"
+
+msgid " · Active"
+msgstr " · Активдүү"
+
+msgid "Focus  ↗"
+msgstr "Жеке көрүү  ↗"
+
+msgid "Mute remote audio"
+msgstr "Алыскы үндү өчүрүү"
+
+msgid "Unmute remote audio"
+msgstr "Алыскы үндү күйгүзүү"
+
+msgid "Hide stats"
+msgstr "Статистиканы жашыруу"
+
+msgid "Native resolution"
+msgstr "Табигый ажыратымдуулук"
+
+msgid "Resolution"
+msgstr "Ажыратымдуулук"
+
+msgid "Frame rate"
+msgstr "Кадр жыштыгы"
+
+msgid "Displays"
+msgstr "Дисплейлер"
+
+msgid " online"
+msgstr " онлайн"
+
+msgid "Switch here · new window on the right"
+msgstr "Бул жерде которулуу · жаңы терезе оңдо"
+
+msgid "Select a display in this window."
+msgstr "Бул терезеде дисплей тандаңыз."
+
+msgid "Monitor overview"
+msgstr "Мониторлорго жалпы көрүнүш"
+
+msgid "Add virtual display"
+msgstr "Виртуалдык дисплей кошуу"
+
+msgid "Add only"
+msgstr "Кошуу гана"
+
+msgid "Add VDD in new window"
+msgstr "VDD'ни жаңы терезеде кошуу"
+
+msgid "New window"
+msgstr "Жаңы терезе"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Бул туташуу кошкон виртуалдык дисплейдин ID'син тандаңыз."
+
+msgid "Remove virtual display"
+msgstr "Виртуалдык дисплейди алып салуу"
+
+msgid "Refresh displays"
+msgstr "Дисплейлерди жаңылоо"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Кошумча дисплей терезелери Pro тарифинде жеткиликтүү."
+
+msgid "Organization & contract"
+msgstr "Уюм жана келишим"
+
+msgid "Devices & team"
+msgstr "Түзмөктөр жана команда"
+
+msgid "My account"
+msgstr "Менин аккаунтум"
+
+msgid "Find USB devices"
+msgstr "USB түзмөктөрүн табуу"
+
+msgid "Exported on this PC"
+msgstr "Бул компьютерде экспорттолгон"
+
+msgid "Not available yet"
+msgstr "Азырынча жеткиликсиз"
+
+msgid "Connected"
+msgstr "Туташты"
+
+msgid "Connecting"
+msgstr "Туташууда"
+
+msgid "Connect"
+msgstr "Туташуу"
+
+msgid "Disconnect USB device"
+msgstr "USB түзмөгүн ажыратуу"
+
+msgid "Organization"
+msgstr "Уюм"
+
+msgid "My computers"
+msgstr "Менин компьютерлерим"
+
+msgid "Team computers · members · roles"
+msgstr "Команданын компьютерлери · мүчөлөр · ролдор"
+
+msgid "Seats · plan · billing"
+msgstr "Орундар · тариф · төлөм"
+
+msgid "Plan & billing"
+msgstr "Тариф жана төлөм"
+
+msgid "Available with Pro"
+msgstr "Pro тарифинде жеткиликтүү"
+
+msgid "Multiple display windows"
+msgstr "Бир нече дисплей терезеси"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 түс"
+
+msgid "Screen recording"
+msgstr "Экранды жаздыруу"
+
+msgid "Explore Pro"
+msgstr "Pro менен таанышуу"
+
+msgid "Available with Teams"
+msgstr "Teams тарифинде жеткиликтүү"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · команданы башкаруу"
+
+msgid "Contract support"
+msgstr "Келишим боюнча колдоо"
+
+msgid "Deployment & support"
+msgstr "Жайылтуу жана колдоо"
+
+msgid "Support is subject to your contract."
+msgstr "Колдоо келишимиңизге жараша болот."
+
+msgid "Send shortcut"
+msgstr "Айкалыш жөнөтүү"
+
+msgid "Task Manager"
+msgstr "Тапшырмалар диспетчери"
+
+msgid "More tools"
+msgstr "Дагы куралдар"
+
+msgid "Show log"
+msgstr "Журналды көрсөтүү"
+
+msgid "Open captures folder"
+msgstr "Жаздыруулар папкасын ачуу"
+
+msgid "Video codec"
+msgstr "Видео кодеги"
+
+msgid "Statistics fields"
+msgstr "Статистика талаалары"
+
+msgid "On"
+msgstr "Күйүк"
+
+msgid "Off"
+msgstr "Өчүк"
+
+msgid "Quick settings"
+msgstr "Тез жөндөөлөр"
+
+msgid "2× interpolated"
+msgstr "2× интерполяцияланган"
+
+msgid "Custom"
+msgstr "Ыңгайлаштырылган"
+
+msgid "Native sends the display's original pixels."
+msgstr "«Табигый» дисплейдин баштапкы пикселдерин жөнөтөт."
+
+msgid "Bitrate limit"
+msgstr "Битрейт чеги"
+
+msgid "Clipboard transfer rate"
+msgstr "Алмашуу буферин өткөрүү ылдамдыгы"
+
+msgid "Video quality"
+msgstr "Видео сапаты"
+
+msgid "Bitrate"
+msgstr "Битрейт"
+
+msgid "Input & audio"
+msgstr "Киргизүү жана үн"
+
+msgid "Mouse mode"
+msgstr "Чычкан режими"
+
+msgid "Absolute"
+msgstr "Абсолюттук"
+
+msgid "Relative"
+msgstr "Салыштырмалуу"
+
+msgid "Muted"
+msgstr "Үнсүз"
+
+msgid "Open"
+msgstr "Ачуу"
+
+msgid "Privacy mode"
+msgstr "Купуялык режими"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Хост экранын жашыруу · жергиликтүү киргизүүгө уруксат"
+
+msgid "Hide host screen · block local input"
+msgstr "Хост экранын жашыруу · жергиликтүү киргизүүнү бөгөттөө"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Жергиликтүү бошотуу: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Алмашуу буфериндеги файлдарды бөлүшүү"
+
+msgid "Send clipboard files"
+msgstr "Алмашуу буфериндеги файлдарды жөнөтүү"
+
+msgid "File transfer list"
+msgstr "Файл өткөрүү тизмеси"
+
+msgid "File transfer rate"
+msgstr "Файл өткөрүү ылдамдыгы"
+
+msgid "Capture & statistics"
+msgstr "Жаздыруу жана статистика"
+
+msgid "Stop recording"
+msgstr "Жаздырууну токтотуу"
+
+msgid "Record screen"
+msgstr "Экранды жаздыруу"
+
+msgid "Copy screen"
+msgstr "Экранды көчүрүү"
+
+msgid "Capture screen"
+msgstr "Экранды тартуу"
+
+msgid "Hide statistics"
+msgstr "Статистиканы жашыруу"
+
+msgid "Show statistics"
+msgstr "Статистиканы көрсөтүү"
+
+msgid "More tools · statistics fields"
+msgstr "Дагы куралдар · статистика талаалары"
+
+msgid "Fullscreen"
+msgstr "Толук экран"
+
+msgid "Disconnect"
+msgstr "Ажыратуу"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Өчүк"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p'ден жогорку ажыратымдуулук, 60 FPSтен жогорку кадр жыштыгы жана 4:4:4 үчүн Pro мүчөлүгү талап кылынат"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Браузерди ачуу мүмкүн болгон жок. Коопсуздук текшерүү баскычын кайра басып көрүңүз."
+
+msgid "Could not open browser. URL: "
+msgstr "Браузерди ачуу мүмкүн болгон жок. URL: "
+
+msgid "Connected computer"
+msgstr "Туташкан компьютер"
+
+msgid "Terminal"
+msgstr "Терминал"
+
+msgid "File explorer"
+msgstr "Файл чалгындагыч"
+
+msgid "Remote automation"
+msgstr "Алыстан автоматташтыруу"
+
+msgid "Remote tools"
+msgstr "Алыскы куралдар"
+
+msgid "Default display"
+msgstr "Демейки дисплей"
+
+msgid "Display "
+msgstr "Дисплей "
+
+msgid " · Connected"
+msgstr " · Туташты"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows хост кызматы бул компьютерди каттоосу күтүлүүдө."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Бул компьютердин бөлүшүү жөндөөсүн сактоо мүмкүн болгон жок."
+
+msgid "Could not save debug mode."
+msgstr "Мүчүлүштүктөрдү оңдоо режимин сактоо мүмкүн болгон жок."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Колдонмонун тилин сактоо мүмкүн болгон жок. Кайра аракет кылыңыз."
+
+msgid "Auto (account)"
+msgstr "Авто (аккаунт)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Хост айкалыштары жеткиликсиз. Кирүүчү алыскы туташууларды аяктоо үчүн «Бөлүшүүнү токтотуу» баскычын колдонуңуз."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Хост айкалыштары жеткиликсиз. Башка баскыч айкалышын байкап көрүңүз же системанын уруксаттарын текшериңиз."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Айкалышты тартып алууну баштоо мүмкүн болгон жок. Кайра аракет кылыңыз."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Файл өткөрүү мурунтан эле жүрүп жатат. Ал бүткөндө кайра аракет кылыңыз."
+
+msgid "Failed stage: "
+msgstr "Ишке ашпаган кадам: "
+
+msgid "Reason: "
+msgstr "Себеби: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Процесс толук себебин билдирген жок."
+
+msgid "Next step: "
+msgstr "Кийинки кадам: "
+
+msgid "Error code: "
+msgstr "Ката коду: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 күн бою чыгуучу алыскы туташуу колдонулбагандыктан, бул компьютер хост режиминде гана иштеп жатат. Башка компьютерлерге туташуу үчүн бул жерден кайра кириңиз. Кирүүчү туташуулар жеткиликтүү бойдон калат."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Жаздыруулар папкасын ачуу мүмкүн болгон жок: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Алыскы жөндөөлөр жараксыз"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Жөндөө өзгөртүүсүн кээ бир алыскы терезелерге жөнөтүү мүмкүн болгон жок"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Алыскы терезе жөндөөлөрү дал келет: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Алыскы терезе жөндөөлөрү четке кагылды: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Алыскы терезе битрейти колдонулганын ырастоо мүмкүн болгон жок: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Хост башка битрейт чегин колдонду: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Алыскы терезе жөндөөлөрү ырасталууда: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Алыскы терезе жөндөөлөрү дал келет: {counts} — дал келбеген терезелер күтүүдө, четке кагылган же кайра туташышы керек. Ар бир аспаптар тилкеси өзүнүн учурдагы маанилерин көрсөтөт"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Эки мониторлуу туташуу Pro же андан жогорку тарифтерде жеткиликтүү"
+
+msgid "Could not read network adapters."
+msgstr "Тармак адаптерлерин окуу мүмкүн болгон жок."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Администратор уруксаты талап кылынат. «Уруксат берүү» баскычын кайра басып көрүңүз."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Алыстан жүктөө даяр · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI'де Wake on LAN / PCIe wake параметрин да күйгүзүү керек болушу мүмкүн."
+
+msgid "Install link sent to your account email."
+msgstr "Орнотуу шилтемеси аккаунтуңуздун email дарегине жөнөтүлдү."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Орнотуу шилтемесин жөнөтүү мүмкүн болгон жок. Кийинчерээк кайра аракет кылыңыз."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Тандооңузду сактоо мүмкүн болгон жок. Билдирүү күйгүзүлгөн жок. Кайра аракет кылыңыз."
+
+msgid "Could not open browser: {url}"
+msgstr "Браузерди ачуу мүмкүн болгон жок: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Хост айкалыштарын колдонуу үчүн macOS Жөндөөлөрүнөн AirDesk'ке Атайын мүмкүнчүлүктөр уруксатын бериңиз."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS хост айкалыштары F1–F20 функционалдык баскычтарын колдойт."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Хост айкалыштарын каттоо мүмкүн болгон жок. Операциялык системанын уруксаттарын текшерип, кайра аракет кылыңыз."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Бул айкалыш колдонулуп жатат. Башка баскыч айкалышын тандаңыз."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Операциялык система бул айкалышты ээлеген. Башка баскыч айкалышын тандаңыз."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Айкалыш жөндөөлөрүн сактоо мүмкүн болгон жок. Кайра аракет кылыңыз."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Баскыч менен кошо Ctrl, Alt же Meta колдонуңуз."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Бул айкалышты колдонуу мүмкүн болгон жок. Башка баскыч айкалышын тандаңыз."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Мурунку экранды тазалоо тыгылып калды. Жаңы экран туташуулары убактылуу жеткиликсиз; киргизүү жана терминал сеанстары жеткиликтүү бойдон калат."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Аракетти аяктоо мүмкүн болгон жок. Туташууну жана системанын уруксаттарын текшерип, кайра аракет кылыңыз."
+
+msgid "Authenticated user"
+msgstr "Аутентификацияланган колдонуучу"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Алыскы туташуу"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk алыстан кирүү башталды."
+
+msgid "A remote connection has started."
+msgstr "Алыскы туташуу башталды."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Бардык алыскы туташууларды аяктоо үчүн бул компьютерде {shortcut} басыңыз."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Компьютер: {computer}\nКолдонуучу: {account}"
+
+msgid "Dismiss"
+msgstr "Жабуу"
+
+msgid "Restart"
+msgstr "Кайра иштетүү"
+
+msgid "Start when the computer starts"
+msgstr "Компьютер иштегенде баштоо"
+
+msgid "Quit"
+msgstr "Чыгуу"
+
+msgid "Turn off host service"
+msgstr "Хост кызматын өчүрүү"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Хост иштеп жатат"
+
+msgid "Choose up to 16 files per send."
+msgstr "Бир жөнөтүүдө 16га чейин файл тандаңыз."
+
+msgid "Loading…"
+msgstr "Жүктөлүүдө…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | белгилерисиз жарактуу ат колдонуңуз"
+
+msgid "Open a folder first."
+msgstr "Адегенде папканы ачыңыз."
+
+msgid "There is nothing to send here."
+msgstr "Бул жерде жөнөтө турган эч нерсе жок."
+
+msgid "Created"
+msgstr "Түзүлдү"
+
+msgid "Renamed"
+msgstr "Аты өзгөртүлдү"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Бул жерди жүктөө мүмкүн болгон жок. Жолду жана хост уруксаттарын текшериңиз."
+
+msgid "Preparing files…"
+msgstr "Файлдар даярдалууда…"
+
+msgid "Preparing download…"
+msgstr "Жүктөп алуу даярдалууда…"
+
+msgid "Downloading…"
+msgstr "Жүктөлүп алынууда…"
+
+msgid "File sent"
+msgstr "Файл жөнөтүлдү"
+
+msgid "Transfer skipped"
+msgstr "Өткөрүү өткөрүп жиберилди"
+
+msgid "The source and destination are the same item."
+msgstr "Булак жана максаттуу жер бир эле нерсе."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Папканын метамаалыматы 16 MiB'тен ашты. Кичирээк топторго бөлүп жөнөтүңүз."
+
+msgid "There is not enough free space at the destination."
+msgstr "Максаттуу жерде бош орун жетишсиз."
+
+msgid "Available space unknown"
+msgstr "Бош орун белгисиз"
+
+msgid "free"
+msgstr "бош"
+
+msgid "Download complete"
+msgstr "Жүктөп алуу аяктады"
+
+msgid "Cancelling…"
+msgstr "Жокко чыгарылууда…"
+
+msgid "Transfer cancelled"
+msgstr "Өткөрүү жокко чыгарылды"
+
+msgid "Connection ended"
+msgstr "Туташуу аяктады"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Quick access"
+msgstr "Тез кирүү"
+
+msgid "Use a shorter file name filter."
+msgstr "Кыскараак файл аты чыпкасын колдонуңуз."
+
+msgid "Home"
+msgstr "Башкы бет"
+
+msgid "Desktop"
+msgstr "Иш тактасы"
+
+msgid "Documents"
+msgstr "Документтер"
+
+msgid "Downloads"
+msgstr "Жүктөлүп алынгандар"
+
+msgid "Pictures"
+msgstr "Сүрөттөр"
+
+msgid "Music"
+msgstr "Музыка"
+
+msgid "Videos"
+msgstr "Видеолор"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Мындай аттагы файл мурунтан эле бар. Башка ат тандаңыз."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Файлга кирүү жеткиликсиз. Хост уруксаттарын текшерип, сеансты кайра ачыңыз."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Бул папкага кирүүгө тыюу салынды. Хостто файлга кирүүгө уруксат берип, кайра аракет кылыңыз."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Өткөрүү учурунда булак өзгөрдү. Кайра жөнөтүңүз."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Файл өткөрүүнү текшерүү үчүн эки түзмөктө тең AirDesk'ти жаңыртыңыз."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Файлды текшерүү ишке ашкан жок. Максаттуу файл алмаштырылган жок; кайра аракет кылыңыз."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Текшерүү үчүн файлды окуу мүмкүн болгон жок. Кирүү уруксатын текшерип, кайра аракет кылыңыз."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Хост файлга кирүүнү ырастаган жок. Эки компьютерди тең жаңыртып, хост уруксаттарын текшериңиз."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Символдук шилтемелер колдоого алынбайт. Баштапкы папканы тандаңыз."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Файл өткөрүү ишке ашкан жок. Жайгашууну, уруксаттарды жана бош орунду текшериңиз."
+
+msgid "Original preserved at: {detail}"
+msgstr "Баштапкысы мында сакталды: {detail}"
+
+msgid "Sending {name}"
+msgstr "Жөнөтүлүүдө: {name}"
+
+msgid "Attention"
+msgstr "Көңүл буруңуз"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Киргизүү 16 KiB'тен ашты жана жөнөтүлгөн жок."
+
+msgid "Closing"
+msgstr "Жабылууда"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Терминал терезесин инициализациялоо мүмкүн болгон жок."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Киргизүү кезекке коюлган жок. Сеансты жаап, кайра ачыңыз."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Терминал өлчөмүн жөнөтүү мүмкүн болгон жок. Сеансты жаап, кайра ачыңыз."
+
+msgid "Unable to send terminal response."
+msgstr "Терминал жообун жөнөтүү мүмкүн болгон жок."
+
+msgid "Unable to process terminal output."
+msgstr "Терминал чыгаруусун иштетүү мүмкүн болгон жок."
+
+msgid "Too many terminal responses."
+msgstr "Терминал жооптору өтө көп."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Хост жөндөөлөрүнөн Алыскы терминалды күйгүзүңүз."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Бул туташууга алыскы терминалга кирүүгө уруксат жок."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Хостто алыскы терминалды колдонуу өчүрүлгөн. Анын жөндөөлөрүн текшериңиз."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Хост терминалы аяктады. Бул терезени жаап, кайра ачыңыз."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Киргизүү жарым-жартылай жеткирилген болушу мүмкүн. Чыгарууну текшерип, сеансты кайра ачыңыз; буйрукту ойлонбой кайра жөнөтпөңүз."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Терминал катасы. Сеансты жаап, кайра ачыңыз."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Терминал чыгаруусу жоголду. Сеансты жаап, кайра ачыңыз."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Терминал өлчөмүнүн өзгөрүшүн ырастоо мүмкүн болгон жок."
+
+msgid "Connection ended."
+msgstr "Туташуу аяктады."
+
+msgid "Terminal closed."
+msgstr "Терминал жабылды."
+
+msgid "Terminal communication error."
+msgstr "Терминал байланыш катасы."
+
+msgid "Terminal connection was lost."
+msgstr "Терминал туташуусу үзүлдү."
+
+msgid "Switch windows"
+msgstr "Терезелерди алмаштыруу"
+
+msgid "Privacy"
+msgstr "Купуялык"
+
+msgid "Two-way file transfer rate"
+msgstr "Эки тараптуу файл өткөрүү ылдамдыгы"
+
+msgid "Toolbar command"
+msgstr "Аспаптар тилкесинин буйругу"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Купуялык экран жабуусунун абалын ырастоо мүмкүн болгон жок. Аны кайра өчүрүп көрүңүз."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Купуялык күйүк: хост экраны жашырылды. Жергиликтүү киргизүүгө уруксат"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Купуялык өчүк: хост экраны калыбына келтирилди"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Купуялык күйүк: хост экраны жана жергиликтүү киргизүү корголду"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Купуялык өчүк: хост экраны жана киргизүү калыбына келтирилди"
+
+msgid "{action} applied"
+msgstr "{action} колдонулду"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: өтүнүч Windows кызматына жөнөтүлдү"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Купуялык башка алыскы туташуу тарабынан колдонулууда же бошотулууда"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: мурунку буйрук дагы эле иштетилүүдө. Бир аздан кийин кайра аракет кылыңыз"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Купуялык режими Pro аккаунтунда жеткиликтүү"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: хост учурдагы чөйрөсүндө муну колдобойт"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ишке ашкан жок: хосттогу AirdeskService'ти жана кызматтарга уруксат берген Windows программалык SAS саясатын текшериңиз"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: хостто колдонуу ишке ашкан жок (хост журналын текшериңиз)"
+
+msgid "Privacy mode is on"
+msgstr "Купуялык режими күйүк"
+
+msgid "Privacy mode is off"
+msgstr "Купуялык режими өчүк"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: буйрукту жөнөтүү ишке ашкан жок"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: хост күтүлүүдө"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: хосттон жооп жок. Хосттун жаңыртуусун/туташуусун текшериңиз (колдонулганы ырасталган жок)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Сакталган дисплей режимин колдонуу мүмкүн болгон жок; дисплей учурдагы режиминде ачылууда"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Хост дисплей режимин өзгөртүү ишке ашкан жок: колдоого алынган ажыратымдуулуктарды жана жаңылануу жыштыктарын текшериңиз"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Интернет маршрутунда агым {fps} FPS, 2x интерполяция менен 240 FPSте көрсөтүлөт."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS жергиликтүү тармак (LAN) туташуусунда гана жеткиликтүү; {fps} FPSте агым берилүүдө."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Бул дисплей {hz} Гц менен иштейт; {fps} FPSте агым берилүүдө."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Дисплейди алмаштырууга жооп болгон жок, ошондуктан ажыратымдуулукту өзгөртүү жокко чыгарылды. Аны кайра тандаңыз"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Кодекти, 4:4:4тү же декоддогучту өзгөртүүдөн мурун 8-бит түстү тандап, ырастоону күтүңүз."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Программалык декоддогуч бул рендерер менен жеткиликсиз"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Рендерер өзгөртүүлөрү кайра туташкандан кийин колдонулат"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "{renderer} рендерерине өзгөртүү кайра туташкандан кийин колдонулат"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Аппараттык коддоо жеткиликсиз, ошондуктан коддоо CPUга өттү."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Виртуалдык дисплейди иштетүү мүмкүн болгон жок. Жөндөөлөр > Дисплейлер бөлүмүнөн «Дисплей кошуу» параметрин тандаңыз."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Алыскы компьютерде AirDeskVDD орнотулган эмес. Анын экраны GDI жазуусу менен көрсөтүлүүдө."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Алыскы компьютердеги AirDeskVDD жеткиликсиз. Анын экраны GDI жазуусу менен көрсөтүлүүдө."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Алыскы компьютерде AirDeskVDD орнотулган эмес"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Алыскы компьютер виртуалдык дисплейлерди колдобойт"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Алыскы компьютердеги виртуалдык дисплейди өзгөртүү мүмкүн болгон жок"
+
+msgid "Relative mouse mode"
+msgstr "Салыштырмалуу чычкан режими"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: абсолюттук режимге өтүү"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (жеткиликсиз)"
+
+msgid "Custom {size}"
+msgstr "Ыңгайлаштырылган {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Default"
+msgstr "Демейки"
+
+msgid "Display {index}"
+msgstr "Дисплей {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Алмашуу буфери жөнөтүлүүдө... {percent}%"
+
+msgid "No video signal"
+msgstr "Видео сигнал жок"
+
+msgid "Unlimited"
+msgstr "Чексиз"
+
+msgid "Connecting..."
+msgstr "Туташууда..."
+
+msgid "Host blocked this screen"
+msgstr "Хост бул экранды бөгөттөдү"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Учурдагы жазуу жолу жергиликтүү купуялыкты колдобойт"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Купуялык бошотулууда. Бир аздан кийин кайра аракет кылыңыз"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Купуялыкты колдонуу убактысы бүттү же жокко чыгарылды"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Колдоого алынбаган файл аты: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Өткөрүү идентификаторун түзүү мүмкүн болгон жок"
+
+msgid "File transfer encryption is not supported"
+msgstr "Файл өткөрүүнү шифрлөө колдоого алынбайт"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 инициализациясы ишке ашкан жок"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 колдоого алынбайт"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 эсептөө ишке ашкан жок"
+
+msgid "Not a valid absolute file path"
+msgstr "Жарактуу абсолюттук файл жолу эмес"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Символдук шилтемелерди жана шилтемеленген папкаларды өткөрүүгө болбойт"
+
+msgid "Could not read the file"
+msgstr "Файлды окуу мүмкүн болгон жок"
+
+msgid "The file changed during the transfer"
+msgstr "Өткөрүү учурунда файл өзгөрдү"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Ошол эле өткөрүү башка туташууда жүрүп жатат"
+
+msgid "The file list is too large or empty"
+msgstr "Файл тизмеси өтө чоң же бош"
+
+msgid "Invalid file size"
+msgstr "Файлдын өлчөмү жараксыз"
+
+msgid "The file is too large"
+msgstr "Файл өтө чоң"
+
+msgid "Invalid file information"
+msgstr "Файл маалыматы жараксыз"
+
+msgid "The total file size is too large"
+msgstr "Файлдардын жалпы өлчөмү өтө чоң"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Кайталанган файл аттары же регистри менен гана айырмаланган аттар"
+
+msgid "Invalid folder structure"
+msgstr "Папка түзүмү жараксыз"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Туташуу жабылды же файл өткөрүүгө уруксат жок"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Файл өткөрүү жокко чыгарылды. Улантуу үчүн кайра жөнөтүңүз"
+
+msgid "Could not create a file transfer packet"
+msgstr "Файл өткөрүү пакетин түзүү мүмкүн болгон жок"
+
+msgid "No file transfer path is available"
+msgstr "Файл өткөрүү жолу жеткиликсиз"
+
+msgid "The file transfer path is not responding"
+msgstr "Файл өткөрүү жолу жооп бербей жатат"
+
+msgid "File reception cancelled"
+msgstr "Файлды кабыл алуу жокко чыгарылды"
+
+msgid "The other PC could not save the file"
+msgstr "Нариги компьютер файлды сактай алган жок"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Нариги компьютердин кабыл алуу ырастоосун күтүү токтотулду. Улантуу үчүн кайра жөнөтүңүз"
+
+msgid "Could not save the received file to disk"
+msgstr "Алынган файлды дискке сактоо мүмкүн болгон жок"
+
+msgid "The file list is nested too deeply"
+msgstr "Файл тизмеси өтө терең камтылган"
+
+msgid "Invalid recovery identifier"
+msgstr "Калыбына келтирүү идентификатору жараксыз"
+
+msgid "The saved transfer information does not match"
+msgstr "Сакталган өткөрүү маалыматы дал келбейт"
+
+msgid "Could not save the resume information"
+msgstr "Улантуу маалыматын сактоо мүмкүн болгон жок"
+
+msgid "Invalid partial file"
+msgstr "Жарым-жартылай файл жараксыз"
+
+msgid "Invalid file index"
+msgstr "Файл индекси жараксыз"
+
+msgid "The file receive position does not match"
+msgstr "Файлды кабыл алуу позициясы дал келбейт"
+
+msgid "Could not open the partial file"
+msgstr "Жарым-жартылай файлды ачуу мүмкүн болгон жок"
+
+msgid "Could not save the received file"
+msgstr "Алынган файлды сактоо мүмкүн болгон жок"
+
+msgid "Could not save an empty file"
+msgstr "Бош файлды сактоо мүмкүн болгон жок"
+
+msgid "The file did not arrive completely"
+msgstr "Файл толук келген жок"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Файлды текшерүү ишке ашкан жок. Калыбына келтирүү үчүн кайра жөнөтүңүз"
+
+msgid "The file list has not been verified yet"
+msgstr "Файл тизмеси али текшериле элек"
+
+msgid "Some files are incomplete"
+msgstr "Кээ бир файлдар толук эмес"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Ошол эле атка туура келген файл бул компьютерде мурунтан эле бар"
+
+msgid "Could not create the received folder"
+msgstr "Алынган файлдар папкасын түзүү мүмкүн болгон жок"
+
+msgid "Could not publish the received file"
+msgstr "Алынган файлды жарыялоо мүмкүн болгон жок"
+
+msgid "Could not deliver the received files"
+msgstr "Алынган файлдарды жеткирүү мүмкүн болгон жок"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Алынган файлдарды алмашуу буферине жайгаштыруу мүмкүн болгон жок"
+
+msgid "Another file transfer is in progress"
+msgstr "Башка файл өткөрүү жүрүп жатат"
+
+msgid "The file list size or order is invalid"
+msgstr "Файл тизмесинин өлчөмү же тартиби жараксыз"
+
+msgid "Duplicate file list"
+msgstr "Кайталанган файл тизмеси"
+
+msgid "Invalid restart request"
+msgstr "Жараксыз кайра баштоо өтүнүчү"
+
+msgid "Could not reset the partial file"
+msgstr "Жарым-жартылай файлды баштапкыга келтирүү мүмкүн болгон жок"
+
+msgid "Invalid save confirmation position"
+msgstr "Сактоону ырастоо позициясы жараксыз"
+
+msgid "Unsupported file transfer request"
+msgstr "Колдоого алынбаган файл өткөрүү өтүнүчү"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Файл кабыл алуу кезеги толду. Улантуу үчүн кайра жөнөтүңүз"
+
+msgid "Could not save the recovery identifier"
+msgstr "Калыбына келтирүү идентификаторун сактоо мүмкүн болгон жок"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Сакталган калыбына келтирүү идентификатору жараксыз"
+
+msgid "A file transfer is already in progress"
+msgstr "Файл өткөрүү мурунтан эле жүрүп жатат"
+
+msgid "The file list is too large"
+msgstr "Файл тизмеси өтө чоң"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Кадимки файлдар жана папкалар гана өткөрүлөт"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "10 000ге чейин файл жана папка өткөрүүгө болот"
+
+msgid "The source folder path changed"
+msgstr "Булак папканын жолу өзгөрдү"
+
+msgid "Unsupported source name"
+msgstr "Колдоого алынбаган булак аты"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Нариги компьютер жараксыз улантуу позициясын билдирди"
+
+msgid "Could not open the file to send"
+msgstr "Жөнөтүлүүчү файлды ачуу мүмкүн болгон жок"
+
+msgid "Invalid save confirmation response"
+msgstr "Сактоону ырастоо жообу жараксыз"
+
+msgid "File transfer cancelled"
+msgstr "Файл өткөрүү жокко чыгарылды"
+
+msgid "Invalid file save confirmation response"
+msgstr "Файлды сактоону ырастоо жообу жараксыз"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Папкаларды өткөрүү үчүн эки компьютерде тең колдонмону акыркы версияга жаңыртыңыз"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10дон ашык файл. Жөнөтүүдөн мурун ZIP кылып кысуу сунушталат. Тандалды: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} файл/папка сакталды · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Файлдар жөнөтүлүүдө…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Файлдар жөнөтүлдү. Эски түзмөктөр сактоону ырастабашы мүмкүн · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Файл өткөрүү башталган жок. Хостто файлдар көчүрүлгөнүн текшериңиз."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Файл табылган жок. Хостто файлдарды көчүрүп, кайра аракет кылыңыз."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Хосттун алмашуу буферин окуу мүмкүн болгон жок. Файлдарды кайра көчүрүп, кайра аракет кылыңыз."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Хост көчүрүлгөн файлдарга кире алган жок. Файл уруксаттарын текшериңиз."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Бир өткөрүүдө 256дан ашык эмес файл же папка тандаңыз."
+
+msgid "Sign in on the host and try again."
+msgstr "Хостто кирип, кайра аракет кылыңыз."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Хост файл өткөрүүнү баштай алган жок. Кайра аракет кылыңыз."
+
+msgid "Requested clipboard files from the host"
+msgstr "Хосттон алмашуу буфериндеги файлдар суралды"
+
+msgid "Could not request clipboard files"
+msgstr "Алмашуу буфериндеги файлдарды суроо мүмкүн болгон жок"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Алмашуу буфери туташкан алыскы компьютерге гана жөнөтүлөт"
+
+msgid "The file transfer connection was closed"
+msgstr "Файл өткөрүү туташуусу жабылды"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Нариги компьютер папка өткөрүүнү колдобойт. «ZIP катары жөнөтүү» параметрин тандаңыз."
+
+msgid "Files received. Ready to paste"
+msgstr "Файлдар алынды. Чаптоого даяр"
+
+msgid "Verifying received files…"
+msgstr "Алынган файлдар текшерилүүдө…"
+
+msgid "Receiving files…"
+msgstr "Файлдар алынууда…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Алыскы компьютерде сактоо ырасталууда… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Папканы ачуу"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Экранды жаздыруу Pro же андан жогорку тарифти талап кылат"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Купуялык туташуусун текшерүү убактысы бүттү"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Купуялык режими жергиликтүү өчүрүлдү"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Купуялык экран жабуусун колдонуу мүмкүн болгон жок. Windows катасы: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Купуялык экран жабуусу алынып салынганын ырастоо мүмкүн болгон жок"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Купуялык экран жабуусу алынып салынганын ырастоо мүмкүн болгон жок: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Купуялык режими Windows кызматы аркылуу бөлүшкөндө жеткиликтүү"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Бул хосттун операциялык системасы жергиликтүү экран купуялыгын колдобойт"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Купуялык туташуусунун мөөнөтү бүттү, ошондуктан экран жабуусу алынып салынды"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Экран жабуусун жазуудан чыгаруу мүмкүн болбогондуктан купуялык өчүрүлдү"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Экран жабуусу үчүн монитор жок"
+
+msgid "Could not create the screen cover window"
+msgstr "Экран жабуу терезесин түзүү мүмкүн болгон жок"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Кирүү сеансы өзгөрдү, ошондуктан экран жабуусу алынып салынды"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Мониторлордун конфигурациясы өзгөрдү, ошондуктан экран жабуусу алынып салынды"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk купуялык режими\nЭкран гана жашырылды · клавиатура жана чычкан киргизүүсүнө уруксат\nӨчүрүү үчүн: алыскы аспаптар тилкесинен купуялык режимин өчүрүңүз"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del AirdeskService башкарган хостторда гана жеткиликтүү"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows программалык SAS саясаты кызматтарга уруксат бериши керек"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del Windows кызмат хостторунда гана колдоого алынат"
+
+msgid "Allow remote file access"
+msgstr "Алыстан файлга кирүүгө уруксат берүү"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk булардын уруксатын ала алган жок: {folders}. Бул папкаларга System Settings → Privacy & Security → Files & Folders бөлүмүнөн уруксат бериңиз. Терминалга кирүү күйүк бойдон калат; файлдарды карап чыгуу жана буйруктар сиз уруксат берген жерлерди гана колдоно алат. Башка корголгон жерлер үчүн Full Disk Access милдеттүү эмес жана аны System Settings'тен өзүңүз күйгүзүшүңүз керек."
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders жөндөөлөрү"
+
+msgid "Later"
+msgstr "Кийинчерээк"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access жөндөөлөрү"
+
+msgid "Permission needed for file transfer"
+msgstr "Файл өткөрүү үчүн уруксат керек"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk файлдарды Downloads папкаңыз аркылуу (Downloads/AirDesk) жөнөтүп, кабыл алат. System Settings → Privacy & Security → Files & Folders бөлүмүнөн AirDesk'ке Downloads'ко уруксат бериңиз."
+
+msgid "Open settings"
+msgstr "Жөндөөлөрдү ачуу"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Бул кодду, ишке ашпаган кадамды жана толук себебин билдириңиз."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Кирүү маалыматыңызды текшерип, кайра кириңиз."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Хосттун кирүү, деңгээл жана бекитүү жөндөөлөрүн анын ээси менен текшериңиз."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API жообун жана AirDesk серверине туташууну текшерип, кайра аракет кылыңыз."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Компьютерлер тизмесин жаңылап, хост онлайн жана бөлүшүп жатканын текшериңиз."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Хост ээсинен туташуу өтүнүчүн текшерүүнү сурап, кайра аракет кылыңыз."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Хост ээси өтүнүчтү бекитүүгө жеткиликтүү кезде кайра аракет кылыңыз."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Жооптун себебин жазып алып, колдонмо менен сервердин версиялары шайкеш экенин текшериңиз."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Ошол эле тармакта бул компьютерден email'деги ырастоо шилтемесин ачып, анан кайра кириңиз. Шилтеме 15 мүнөт жарактуу."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Ырастоо катын жөнөтүү мүмкүн болгон жок. Бир аз күтүп, кайра кириңиз."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Башка компьютерлерге туташуу үчүн бул компьютерде кайра кириңиз. Кирүүчү туташуулар жеткиликтүү бойдон калат."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Кирүүңүздүн мөөнөтү бүттү. Кайра кириңиз."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Бул компьютердин датасы менен убактысын текшерип, системалык саатты синхрондоп, кайра аракет кылыңыз."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Эки компьютерде тең LAN аркылуу табууну жана STUN/NAT байкоолорун текшериңиз. STUN катасы гана UDP бөгөттөлгөнүн далилдебейт."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Эки компьютерде тең хостту, маршрутту жана колдонмого тиешелүү UDP брандмауэр эрежелерин текшериңиз."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Punch сыноолорунан кийин түз UDP туташуу аракетинин убактысы бүттү. Кайра аракет кылып, эки түзмөктүн туташуу журналдарын жана тармак жөндөөлөрүн салыштырыңыз. Убакыттын бүтүшү анын себебин же жоопкер түзмөктү аныктабайт."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Эки тараптын тең handshake жана аныктык журналдарын текшерип, кайра аракет кылыңыз."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Хосттун аныктыгын жана сеанс уруксатын текшериңиз. Сертификатты текшерүүнү айланып өтпөңүз."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Суралган UDP порту кайсы жергиликтүү процесске таандык экенин текшерип, бош порт менен кайра аракет кылыңыз."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Хост токтогонун же тармактардын бири өзгөргөнүн текшерип, анан кайра туташыңыз."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Алыскы сеанстын уруксатынын мөөнөтү бүттү же ал жокко чыгарылды. Кирүүнү кайра текшерүү үчүн кайра туташыңыз."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Толук себептеги клиенттин GPU драйверин жана рендерер бэкендин текшериңиз."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Клиенттин кодек чөйрөсүн жана GPU колдоосун текшериңиз; колдоого алынган кодек жана пиксел форматын байкап көрүңүз."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Хостто тандалган дисплейди, экранды жаздыруу уруксатын жана жазуу бэкендин текшериңиз."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Хосттун коддогуч чөйрөсүн жана драйверин текшериңиз; колдоого алынган ажыратымдуулук, кодек жана HDR жөндөөлөрү менен кайра аракет кылыңыз."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Хосттун VDD драйверин, дисплей топологиясын жана ADD/SELECT ырастоосун текшериңиз."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Хосттун жазуу/коддоо/жөнөтүү эсептегичтерин клиенттин кабыл алуу эсептегичтери менен салыштырыңыз."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Клиентте пакет жоготуусун, кадр чогултуу жана эскирген кадр эсептегичтерин текшериңиз."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Чогултулган жана декоддолгон кадр эсептегичтерин салыштырып, декоддогуч катасын карап чыгыңыз."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Рендерленген кадр эсептегичтерин, клиент терезесин жана GPU чыгаруу каталарын текшериңиз."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Үн түзмөгүнүн тандалышын, уруксаттарды жана жазуу/ойнотуу катасын текшериңиз."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Киргизүү уруксаттарын жана хосттун интерактивдүү киргизүү жардамчысын текшериңиз."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Хосттун ViGEmBus драйверин жана виртуалдык контроллердин туташуу жыйынтыгын текшериңиз."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Себепте аталган уруксатты OS жөндөөлөрүнөн берип, анан кайра аракет кылыңыз."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Орнотулган аткарылуучу файл менен аткаруу чөйрөсүнүн файлдары жеткиликтүү экенин текшериңиз."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Бала процесстин журналын жана кыйроо отчётун чогултуңуз; акыркы кадам байкоо гана."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Акыркы кадамды жана анын эсептегичтерин карап чыгыңыз; кайра аракет кылуудан мурун бала процессти текшериңиз."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Жөндөө маанисин, түзмөктүн колдоосун жана хосттун ырастоосун текшериңиз."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Сактоо орунун жана AirDesk абал папкасына кирүүнү текшериңиз."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Хост кызматынын/процессинин журналын жана ишке кирбей калган компонентти текшериңиз."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Кадам билдирилген эмес"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Алыскы терезени ачуу"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Кирүүнү текшерүү"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Хостту издөө"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Тармак маршрутун табуу"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Сервердеги сеанс уруксаты"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Хосттун бекитүүсү"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Хосттун аныктыгын текшерүү"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Түз UDP туташуусу / коопсуз handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Алыскы терезени инициализациялоо"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Видео декоддогучту инициализациялоо"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Үндү инициализациялоо"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Киргизүүнү инициализациялоо"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Виртуалдык дисплейди тандоо"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Биринчи видео пакет"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Видео кадрды кайра чогултуу"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Биринчи декоддолгон кадр"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Биринчи кадрды көрсөтүү"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Агым берүү"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Журналдарды жөнөтүү HTTPS API дарегин талап кылат. Сервер конфигурациясын текшериңиз."
+
+msgid "Check your sign-in and try again."
+msgstr "Кирүүңүздү текшерип, кайра аракет кылыңыз."
+
+msgid "Too many reports. Please try again later."
+msgstr "Отчёттор өтө көп. Кийинчерээк кайра аракет кылыңыз."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Жүктөлүүчү маалымат өтө чоң. Бул терезени жаап, жаңы отчёт даярдаңыз."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Сервер бул отчётту же макулдук версиясын текшере алган жок. Колдонмону жаңыртып, кайра аракет кылыңыз."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Бул серверде журнал жөнөтүү жеткиликсиз. Кийинчерээк кайра аракет кылыңыз."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Жеткирүүнү ырастоо мүмкүн болгон жок. Туташууңузду текшерип, кайра аракет кылыңыз. Отчёт мурунтан эле жеткен болушу мүмкүн."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Колдонмо журналдары табылган жок. Көйгөйдү кайталап, бул терезени кайра ачыңыз."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Журналдарды даярдоо мүмкүн болгон жок. Бул терезени жаап, кайра аракет кылыңыз."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Браузерди ачуу мүмкүн болгон жок. {url} дарегине өтүңүз."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Сүрөттөмө 1,000 UTF-8 байттан ашпасын."
+
+msgid "Logs exceed the upload limit."
+msgstr "Журналдар жүктөө чегинен ашат."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Колдоо маалыматын сактоо мүмкүн болгон жок.\n\nКөчмө файлды Desktop сыяктуу жазууга боло турган кадимки папкага жылдырып, кайра иштетиңиз. Көйгөй улана берсе, колдоо кызматына төмөндөгү чыгуу кодун бериңиз."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support бул папкадан мурунтан эле иштеп жатат.\n\nАнын ачык терезесине кайтыңыз. Кайра баштоо үчүн адегенде ошол терезеден иштеп жаткан программадан чыгып, анан кайра иштетиңиз."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support күтүлбөгөн катага учурады.\n\nБул терезени жаап, AirDesk Support'ту кайра иштетиңиз. Көйгөй улана берсе, колдоо кызматына төмөндөгү чыгуу кодун бериңиз."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ишке кирген жок.\n\nБул терезени жаап, расмий сайттан көчмө файлды кайра жүктөп алып иштетиңиз. Көйгөй улана берсе, колдоо кызматына төмөндөгү чыгуу кодун бериңиз."
+
+msgid "Exit code: {code}"
+msgstr "Чыгуу коду: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Хост менен туташуу аяктады"
+
+msgid "Product feature approval is turned off."
+msgstr "Продукт функцияларын бекитүү өчүрүлгөн."
+
+msgid "Ad · {sponsor}"
+msgstr "Жарнама · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Кененирээк  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Жарнама"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9 орундуу AirDesk номерин киргизиңиз."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Номер табылган жок же туташууга уруксатыңыз жок."
+
+msgid "Computer not found."
+msgstr "Компьютер табылган жок."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Хост бул кадр жыштыгында видео жөнөтө албайт; учурдагы кадр жыштыгы сакталууда"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Хост суралган кадр жыштыгында видео жөнөтө албайт; төмөнүрөөк кадр жыштыгы колдонулууда"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Бул кадр жыштыгы ар бир көрүүчүдөн Pro талап кылат; учурдагы кадр жыштыгы сакталууда"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk'ке уруксат берүү"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk'ти тизмеге сүйрөңүз"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Белгини System Settings'теги колдонмолор тизмесине таштап, анан которгучун күйгүзүңүз."
+
+msgid "More options"
+msgstr "Дагы параметрлер"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Авто режими эки түзмөк тең аппараттык колдогон кодекти HEVC → AV1 → H.264 тартибинде тандайт."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Өчүк: дисплейдин жаңылануу жыштыгы агым FPSинен кеминде 2 эсе болушу керек"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Өчүк: видео 1080p'ден чоң"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Өчүк: 8-бит SDR видео керек"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Өчүк: агым FPSи 30-120 болушу керек"
+
+msgid "Off: display clock unavailable"
+msgstr "Өчүк: дисплей сааты жеткиликсиз"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Алыскы компьютер кирилген иш тактасына өтүп жатат. Кайра туташууда..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Агым FPSинен 4 эсеге чейин"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K же андан төмөн · 8-бит SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Өчүк: видео 4K'дан чоң"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Драйвер кабыл алганга чейин LS1 колдонот"
+
+msgid "Not allowed on this computer:"
+msgstr "Бул компьютерде уруксат жок:"
+
+msgid "keyboard and mouse"
+msgstr "клавиатура жана чычкан"
+
+msgid "audio"
+msgstr "үн"
+
+msgid "clipboard"
+msgstr "алмашуу буфери"
+
+msgid "file transfer"
+msgstr "файл өткөрүү"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Кээ бир нерселерди өчүрүү мүмкүн болгон жок. Эмне калганын көрүү үчүн жаңылаңыз."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Нерсени өчүрүү мүмкүн болгон жок. Ал башка программада ачык болушу мүмкүн."
+
+msgid "This folder has too many items for this action."
+msgstr "Бул папкада бул аракет үчүн нерселер өтө көп."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Бул аракетти колдонуу үчүн хостто AirDesk'ти жаңыртыңыз."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Бул файл текст эмес, аны түзөтүүгө болбойт."
+
+msgid "This file's text encoding is not supported."
+msgstr "Бул файлдын текст коддоосу колдоого алынбайт."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB'тен чоң файлдарды түзөтүүгө болбойт."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Кээ бир белгилерди бул файлдын коддоосунда сактоого болбойт."
+
+msgid "Choose a file."
+msgstr "Файл тандаңыз."
+
+msgid "Deleting…"
+msgstr "Өчүрүлүүдө…"
+
+msgid "Deleted"
+msgstr "Өчүрүлдү"
+
+msgid "Deleted {count} items"
+msgstr "{count} нерсе өчүрүлдү"
+
+msgid "Duplicating…"
+msgstr "Көчүрмө жасалууда…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} аты менен көчүрмө жасалды"
+
+msgid "Opening…"
+msgstr "Ачылууда…"
+
+msgid "Saving…"
+msgstr "Сакталууда…"
+
+msgid "Saved"
+msgstr "Сакталды"
+
+msgid "Another file operation is running."
+msgstr "Башка файл операциясы жүрүп жатат."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Сап {line}/{lines}, мамыча {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Кесүү буфери бош"
+
+msgid "Nothing to undo"
+msgstr "Артка кайтарууга эч нерсе жок"
+
+msgid "Nothing to redo"
+msgstr "Кайра кылууга эч нерсе жок"
+
+msgid "Not found"
+msgstr "Табылган жок"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} жолу алмаштырылды"
+
+msgid "Enter a line number"
+msgstr "Сап номерин киргизиңиз"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Жөнөтүү үчүн файлдарды алыскы компьютердин панелине таштаңыз."
+
+msgid "Remote computer"
+msgstr "Алыскы компьютер"
+
+msgid "This computer"
+msgstr "Бул компьютер"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Администратор уруксаты четке кагылды. Ойготуу жөндөөлөрү өзгөргөн жок."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows дагы эле ойготуу жөндөөлөрүн колдонууда. Бир аздан кийин кайра текшериңиз."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Ойготуу жөндөөлөрүн өзгөртүү мүмкүн болгон жок. Кайра аракет кылыңыз же аларды Device Manager'ден күйгүзүңүз."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Администратор уруксаты четке кагылды. Кызмат өзгөргөн жок."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Уруксат четке кагылды. Киргенде иштетүү өзгөргөн жок."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk кызматын орнотуу мүмкүн болгон жок. Кайра аракет кылыңыз же AirDesk'ти кайра орнотуңуз."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk кызматын алып салуу мүмкүн болгон жок. Кайра аракет кылыңыз."
+
+msgid "Could not change start on login."
+msgstr "Киргенде иштетүүнү өзгөртүү мүмкүн болгон жок."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk кызматы орнотулду"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk кызматы алынып салынды"
+
+msgid "Start on login turned on"
+msgstr "Киргенде иштетүү күйгүзүлдү"
+
+msgid "Start on login turned off"
+msgstr "Киргенде иштетүү өчүрүлдү"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows администратор уруксаты четке кагылгандыктан жаңыртуу орнотулган жок. «Кайра аракет кылуу» тандалмайынча же AirDesk кайра иштетилмейинче AirDesk кайра сурабайт."
+
+msgid "This computer is already online."
+msgstr "Бул компьютер мурунтан эле онлайн."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Ойготуу өтүнүчү AirDesk түзмөгүнө жеткирилди. Компьютер иштегенден кийин анын абалын текшериңиз."
+
+msgid "Last device activity"
+msgstr "Түзмөктүн акыркы активдүүлүгү"
+
+msgid "Remote boot"
+msgstr "Алыстан жүктөө"
+
+msgid "Unknown"
+msgstr "Белгисиз"
+
+msgid "{ext} file"
+msgstr "{ext} файлы"
+
+msgid "{count} items"
+msgstr "{count} нерсе"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} файл жана {folders} папка. Жалпы өлчөм: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Алыскы компьютер бул папкага кирүүнү бөгөттөдү. Mac'та ошол компьютерде System Settings → Privacy & Security → Files & Folders (же Full Disk Access) бөлүмүнөн AirDesk'ке уруксат бериңиз."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS бул папкага кирүүнү бөгөттөдү. System Settings → Privacy & Security → Files & Folders (же Full Disk Access) бөлүмүнөн AirDesk'ке уруксат берип, анан жаңылаңыз."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Бул компьютерде бул папкага кирүүгө тыюу салынды."
+
+msgid "CCTV view"
+msgstr "CCTV көрүнүшү"
+
+msgid "Exit CCTV view"
+msgstr "CCTV көрүнүшүнөн чыгуу"
+
+msgid "{count} computers"
+msgstr "{count} компьютер"
+
+msgid "USB sharing service unavailable."
+msgstr "USB бөлүшүү кызматы жеткиликсиз."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Бул компьютердеги USB/IP экспорттогучту текшериңиз."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Бул компьютерде бөлүшүлгөн USB түзмөгү жок."
+
+msgid "Share a device, then search again."
+msgstr "Түзмөктү бөлүшүп, кайра издеңиз."
+
+msgid "Shared on this PC"
+msgstr "Бул компьютерде бөлүшүлгөн"
+
+msgid "Shared on the remote PC"
+msgstr "Алыскы компьютерде бөлүшүлгөн"
+
+msgid "Send to remote"
+msgstr "Алыска жөнөтүү"
+
+msgid "Use on this PC"
+msgstr "Бул компьютерде колдонуу"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Алыскы USB кабыл алуу жеткиликсиз."
+
+msgid "Searching the remote PC…"
+msgstr "Алыскы компьютерден издөөдө…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Алыскы USB бөлүшүү жеткиликсиз."
+
+msgid "Search to check the remote PC."
+msgstr "Алыскы компьютерди текшерүү үчүн издеңиз."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Алыскы компьютерде бөлүшүлгөн USB түзмөгү жок."
+
+msgid "Other USB devices on this PC"
+msgstr "Бул компьютердеги башка USB түзмөктөрү"
+
+msgid "This PC"
+msgstr "Бул компьютер"
+
+msgid "Remote PC"
+msgstr "Алыскы компьютер"
+
+msgid "Searching this PC…"
+msgstr "Бул компьютерден издөөдө…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Алыскы компьютердеги башка USB түзмөктөрү"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Алыскы компьютерде Windows иш тактасынын кулпусун ачыңыз."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Алыскы USB киргизүү жана файл өткөрүү уруксаттарын талап кылат."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Алыскы компьютер USB түзмөктөрүн табууну колдобойт."
+
+msgid "Remote USB search timed out."
+msgstr "Алыскы USB издөө убактысы бүттү."
+
+msgid "Remote USB search failed."
+msgstr "Алыскы USB издөө ишке ашкан жок."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Туташкан түзмөктөр алыскы компьютерде жаңыраак AirDesk талап кылат."
+
+msgid "Share a device locally to send it."
+msgstr "Жөнөтүү үчүн түзмөктү жергиликтүү бөлүшүңүз."
+
+msgid "{count} more USB devices"
+msgstr "Дагы {count} USB түзмөгү"
+
+msgid "USB devices"
+msgstr "USB түзмөктөрү"
+
+msgid "USB device"
+msgstr "USB түзмөгү"
+
+msgid "Refresh"
+msgstr "Жаңылоо"
+
+msgid "Forwarding"
+msgstr "Багытталууда"
+
+msgid "Release device"
+msgstr "Түзмөктү бошотуу"
+
+msgid "This PC → Remote PC"
+msgstr "Бул компьютер → Алыскы компьютер"
+
+msgid "Remote PC → This PC"
+msgstr "Алыскы компьютер → Бул компьютер"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Бул компьютердеги USB түзмөктөрүн текшерүү үчүн жаңылаңыз."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Алыскы компьютердеги USB түзмөктөрүн текшерүү үчүн жаңылаңыз."
+
+msgid "Share a device, then refresh."
+msgstr "Түзмөктү бөлүшүп, анан жаңылаңыз."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Жок болсо, бул компьютерге USB/IP орнотуңуз."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Жок болсо, алыскы компьютерге USB/IP орнотуңуз."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Жөндөөлөр → Хостинг → USB/IP орнотуу"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Убактылуу бөлүшүүнү күйгүзүү үчүн бул компьютерде Жөндөөлөр → Хостинг бөлүмүнөн USB/IP'ни текшериңиз."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Кабыл алуучу компьютерге USB/IP керек."
+
+msgid "Share and send"
+msgstr "Бөлүшүп жөнөтүү"
+
+msgid "Not shared"
+msgstr "Бөлүшүлгөн эмес"
+
+msgid "Preparing USB device…"
+msgstr "USB түзмөгү даярдалууда…"
+
+msgid "Reconnect this session"
+msgstr "Бул сеансты кайра туташтыруу"
+
+msgid "Reconnecting"
+msgstr "Кайра туташууда"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Ээсинен алыскы компьютерде бөлүшүүнү сураңыз."
+
+msgid "USB permissions required."
+msgstr "USB уруксаттары талап кылынат."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Киргизүү, клавиатура, чычкан жана файл өткөрүү"
+
+msgid "Cancel"
+msgstr "Жокко чыгаруу"
+
+msgid "Send as mic"
+msgstr "Микрофон катары жөнөтүү"
+
+msgid "The whole USB device moves."
+msgstr "Бүт USB түзмөгү көчөт."
+
+msgid "Sets the remote default input."
+msgstr "Алыскы демейки киргизүүнү орнотот."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB микрофону алыскы демейки киргизүү катары туташты."
+
+msgid "Share microphone"
+msgstr "Микрофонду бөлүшүү"
+
+msgid "Stop sharing microphone"
+msgstr "Микрофонду бөлүшүүнү токтотуу"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Бул микрофон алыскы компьютер менен бөлүшүлүүдө."
+
+msgid "Microphone sharing stopped."
+msgstr "Микрофонду бөлүшүү токтоду."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Хостто микрофон сигналын кабыл алууну текшериңиз. Windows'ко AirDesk USB/IP керек."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Микрофонуңузду бөлүшүү үчүн хостто AirDesk'ти жаңыртыңыз."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Микрофон бөлүшүү үн уруксатын талап кылат."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Микрофонуңузду жана анын купуялык уруксаттарын текшериңиз."
+
+msgid "Checking the remote microphone…"
+msgstr "Алыскы микрофон текшерилүүдө…"
+
+msgid "Host microphone unavailable"
+msgstr "Хост микрофону жеткиликсиз"
+
+msgid "Host microphone ready"
+msgstr "Хост микрофону даяр"
+
+msgid "USB audio"
+msgstr "USB үнү"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP орнотуу талап кылынат"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Бул компьютерде USB/IP орнотуу үчүн түзмөк тандаңыз."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP орнотуп, бул түзмөктү бөлүшөсүзбү?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk администратор уруксаты менен USB/IP орнотуусун ачып, андан кийин бул түзмөктү бөлүшөт. Орнотуу USB хабдарын кайра иштетип, бөлүшүү кызматын талап боюнча баштоого которушу мүмкүн."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Бардык үн функциялары чогуу көчөт. Микрофон автоматтык тандалбаса, алыскы компьютерде Sound → Input бөлүмүнөн тандаңыз."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Бул сеанс ажыраганда USB бөлүшүү аяктайт. Алыстан колдонулуп турганда түзмөк жергиликтүү жеткиликсиз."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB үнү туташты. Алыскы компьютерде Sound → Input бөлүмүнөн микрофонду тандаңыз."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0'ду текшере алган жок. Анын версиясын, колтамгасын жана орнотуу папкасын текшериңиз."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP орнотуусун аяктоо үчүн Windows'ту кайра иштетиңиз."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control USB/IP орнотуусун бөгөттөдү. Администраторуңузга кайрылыңыз."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP орнотуусу ишке ашкан жок. Жөндөөлөр → Хостинг бөлүмүнөн USB/IP'ни текшериңиз."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Убактылуу USB бөлүшүү дагы эле өчүк. Башка USB/IP туташууларын жаап, кызмат менен брандмауэр жөндөөлөрүн текшериңиз."
+
+msgid "Device"
+msgstr "Түзмөк"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Бул түзмөк сеанс аяктагандан кийин да бөлүшүлгөн бойдон калат. USB/IP кызматына жете алган башка компьютерлер да ага кире алышы мүмкүн. Алыстан колдонулуп турганда түзмөк жергиликтүү жеткиликсиз."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Бөлүшүүнү токтотуу үчүн usbipd list менен шина ID'син текшерип, бул буйрукту администратор катары аткарыңыз:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB бөлүшүү жокко чыгарылды."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB түзмөгү өзгөрдү. Тизмени жаңылап, кайра аракет кылыңыз."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB бөлүшүү ишке ашкан жок. USB/IP кызматын текшерип, тизмени жаңылаңыз."
+
+msgid "This USB device is already in use"
+msgstr "Бул USB түзмөгү колдонулуп жатат"
+
+msgid "The host USB connection limit was reached"
+msgstr "Хосттун USB туташуу чегине жетти"
+
+msgid "This USB session is already open"
+msgstr "Бул USB сеансы мурунтан эле ачык"
+
+msgid "The USB device check timed out"
+msgstr "USB түзмөгүн текшерүү убактысы бүттү"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP түзмөк текшерүүсүн баштоо мүмкүн болгон жок"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Кабыл алуучу компьютерде USB/IP'ни текшерип, тизмени жаңылаңыз."
+
+msgid "USB device connection stopped"
+msgstr "USB түзмөгүнүн туташуусу токтоду"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB түзмөгүн кайра туташтыруу мүмкүн болгон жок. Тизмени жаңылап, кайра аракет кылыңыз."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB бөлүшүү өтүнүчү"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Өтүнүчтү AirDesk башкы терезесинде карап чыгыңыз."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Микрофонду орнотуу талап кылынат"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Микрофон үнүн алуу үчүн AirDesk башкы терезесинен USB/IP драйверин орнотуңуз."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP кабыл алуу драйвери жок"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB түзмөктөрүн кабыл алуу үчүн AirDesk башкы терезесин ачып, драйверди орнотуңуз."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB бөлүшүү"
+
+msgid "The USB share request was not approved."
+msgstr "USB бөлүшүү өтүнүчү бекитилген жок."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Алыскы USB түзмөгүн туташтыруу мүмкүн болгон жок. AirDesk'теги USB менюсун текшериңиз."
+
+msgid "USB device connection requested"
+msgstr "USB түзмөгүн туташтыруу суралды"
+
+msgid "USB device disconnected"
+msgstr "USB түзмөгү ажыратылды"
+
+msgid "USB device connected"
+msgstr "USB түзмөгү туташты"
+
+msgid "USB device connection timed out"
+msgstr "USB түзмөгүн туташтыруу убактысы бүттү"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Башка USB түзмөгүн туташтыруу үчүн бирөөнү ажыратыңыз"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Кайра издеңиз; бул USB түзмөгү мындан ары ошол ID менен бөлүшүлбөйт"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP Pro мүчөлүгүн жана клавиатура, чычкан, файл өткөрүү уруксаттарынын күйүк болушун талап кылат"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP экспорту активдүү Windows иш тактасын талап кылат"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP экспорту мындан ары жеткиликсиз"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP даяр эмес"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Бул USB түзмөгү туташкан же туташып жатат"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Мурунку USB түзмөгү ажырап бүтүшүн күтүңүз"
+
+msgid "Administrator permission was declined."
+msgstr "Администратор уруксаты четке кагылды."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Кабыл алуучу компьютерди аныктоо мүмкүн болгон жок."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Бөлүшүү дагы эле күйүк болушу мүмкүн. USB түзмөктөр тизмесин текшериңиз."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Багыттоо жокко чыгарылды. USB бөлүшүү дагы эле күйүкпү, текшериңиз."
+
+msgid "Remote volume"
+msgstr "Алыскы үн деңгээли"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Жогору жылдыруу"
+
+msgid "Scroll down"
+msgstr "Ылдый жылдыруу"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Show"
+msgstr "Көрсөтүү"
+
+msgid "Absolute mouse mode"
+msgstr "Абсолюттук чычкан режими"
+
+msgid "Automatic"
+msgstr "Автоматтык"
+
+msgid "Exit fullscreen"
+msgstr "Толук экрандан чыгуу"
+
+msgid "Hide log"
+msgstr "Журналды жашыруу"
+
+msgid "Hide toolbar"
+msgstr "Аспаптар тилкесин жашыруу"
+
+msgid "Keyboard and navigation"
+msgstr "Клавиатура жана навигация"
+
+msgid "Next"
+msgstr "Кийинки"
+
+msgid "Previous"
+msgstr "Мурунку"
+
+msgid "Recent apps"
+msgstr "Акыркы колдонмолор"
+
+msgid "Refresh Android screen"
+msgstr "Android экранын жаңылоо"
+
+msgid "Show all windows"
+msgstr "Бардык терезелерди көрсөтүү"
+
+msgid "Source size"
+msgstr "Булактын өлчөмү"
+
+msgid "Stream resolution"
+msgstr "Агым ажыратымдуулугу"
+
+msgid "Host video total"
+msgstr "Хост видеосу жалпы"
+
+msgid "Host capture"
+msgstr "Хостту жазуу"
+
+msgid "Host encode"
+msgstr "Хост коддоо"
+
+msgid "Host video frame time"
+msgstr "Хосттун видео кадр убактысы"
+
+msgid "Client video total"
+msgstr "Клиент видеосу жалпы"
+
+msgid "Client decode"
+msgstr "Клиент декоддоо"
+
+msgid "Client video frame time"
+msgstr "Клиенттин видео кадр убактысы"
+
+msgid "Network latency"
+msgstr "Тармак кечигүүсү"
+
+msgid "Host audio total"
+msgstr "Хост үнү жалпы"
+
+msgid "Host audio encode"
+msgstr "Хосттун үн коддоосу"
+
+msgid "Host audio frame time"
+msgstr "Хосттун үн кадр убактысы"
+
+msgid "Client audio total"
+msgstr "Клиент үнү жалпы"
+
+msgid "Client audio decode"
+msgstr "Клиенттин үн декоддоосу"
+
+msgid "Client audio frame time"
+msgstr "Клиенттин үн кадр убактысы"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk пакет көрсөткүчтөрү"
+
+msgid "Request PDF printing"
+msgstr "PDF басып чыгарууну суроо"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} компьютеринде басып чыгаруу үчүн PDF тандаңыз"
+
+msgid "Send to remote printer"
+msgstr "Алыскы принтерге жөнөтүү"
+
+msgid "PDF documents"
+msgstr "PDF документтери"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF жараксыз же өзгөргөн. 256 MiB'ке чейинки жергиликтүү PDF тандаңыз."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF басып чыгаруу тапшырмасы мурунтан эле жүрүп жатат."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF тандагычты ачуу мүмкүн болгон жок."
+
+msgid "PDF print request queued."
+msgstr "PDF басып чыгаруу өтүнүчү кезекке коюлду."
+
+msgid "PDF print request failed."
+msgstr "PDF басып чыгаруу өтүнүчү ишке ашкан жок."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Бул сеансте алыстан басып чыгаруу жеткиликсиз."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Алыскы PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF хосттун басып чыгаруу порталына жөнөтүлдү."
+
+msgid "Printing was cancelled on the host."
+msgstr "Хостто басып чыгаруу жокко чыгарылды."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF басып чыгарууга жөнөтүлгөнү ырасталган жок. Кайра аракет кылуудан мурун хосттун басып чыгаруу кезегин текшериңиз."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF хосттун басып чыгаруу иштеткичине берилди."
+
+msgid "No PDF was selected."
+msgstr "PDF тандалган жок."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF хостто сакталды. Басып чыгаруу башталган жок."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Скриншот сакталды: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Скриншот ишке ашкан жок: учурдагы кадрды тартуу мүмкүн болгон жок"
+
+msgid "Could not save the screenshot."
+msgstr "Скриншотту сактоо мүмкүн болгон жок."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Сакталган скриншотту текшерүү мүмкүн болгон жок."
+
+msgid "Could not save the screenshot details."
+msgstr "Скриншот маалыматын сактоо мүмкүн болгон жок."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Скриншотту алмашуу буферине көчүрүү мүмкүн болгон жок."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Скриншот алмашуу буферине көчүрүлдү"
+
+msgid "Could not open the captures folder."
+msgstr "Жаздыруулар папкасын ачуу мүмкүн болгон жок."
+
+msgid "Captures folder opened"
+msgstr "Жаздыруулар папкасы ачылды"
+
+msgid "Recording started: {folder}"
+msgstr "Жаздыруу башталды: {folder}"
+
+msgid "Recording stopped"
+msgstr "Жаздыруу токтотулду"
+
+msgid "Recording disabled by host policy"
+msgstr "Жаздыруу хост саясаты боюнча өчүрүлгөн"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Жаздыруу токтотулду: диск бюджетинен ашты"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Жаздыруу токтотулду: кадрды сактоо мүмкүн болгон жок"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Жаздыруу токтотулду: видео файлды жазуу мүмкүн болгон жок"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Алыскы киргизүү жеткиликсиз. Бул аккаунттун /dev/uinput'ка кирүүсүн текшериңиз. AirDesk ар 5 секундда кайра аракет кылат."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Алыскы киргизүү жеткиликсиз. uinput модулу жүктөлгөнүн текшериңиз. AirDesk ар 5 секундда кайра аракет кылат."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Алыскы киргизүү жеткиликсиз. X11 дисплейине кирүүнү текшериңиз. AirDesk ар 5 секундда кайра аракет кылат."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Алыскы киргизүү жеткиликсиз. AirDesk ар 5 секундда кайра аракет кылат."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Бул алыскы киргизүү ыкмасы жеткиликсиз. Киргизүү жөндөөлөрүн жана орнотулган жыйнакты текшериңиз."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Бул таштоону жөнөтүү мүмкүн эмес: жарактуу жолу бар 256га чейин файл тандаңыз."
+
+msgid "Unable to read the dropped file path."
+msgstr "Ташталган файлдын жолун окуу мүмкүн болгон жок."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "мониторлорго жалпы көрүнүш үчүн туташкан Pro компьютердик сеанс талап кылынат"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "хост мониторлорго жалпы көрүнүш мүмкүнчүлүктөрүн ырастаган жок"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Мониторлорго жалпы көрүнүштүн булак өлчөмү жеткиликсиз"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Мурунку жалпы көрүнүш агымын калыбына келтиргенин күтүңүз"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Мониторлорго жалпы көрүнүштү ачуудан мурун учурдагы дисплей өзгөртүүсүн күтүңүз"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Жалпы көрүнүш агымын калыбына келтирүү убактысы бүттү; сакталган жөндөөлөр калды"
+
+msgid "Monitor overview source request timed out"
+msgstr "Жалпы көрүнүш булагын суроо убактысы бүттү"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Жалпы көрүнүш агымын калыбына келтирүү ишке ашкан жок: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Жалпы көрүнүш агымды калыбына келтире алган жок; сакталган жөндөөлөр калды"
+
+msgid "Monitor overview window is not ready"
+msgstr "Жалпы көрүнүш терезеси даяр эмес"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Мониторлорго жалпы көрүнүштү ачуудан мурун биринчи видео кадрды күтүңүз"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Жалпы көрүнүш киргизүүсүн инициализациялоо мүмкүн болгон жок"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Жалпы көрүнүш агымы ишке ашкан жок: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Жалпы көрүнүш хост агымды калыбына келтиришин күтүп жатат"
+
+msgid "No video"
+msgstr "Видео жок"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Экранды бөлүшүү бекитилген жок. Бардык алыскы сеанстарды ажыратып, анан кайра туташып, бул компьютерде бөлүшүүгө уруксат бериңиз."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Экранды бөлүшүү аяктады. Бөлүшүүнү кайра суроо үчүн бардык алыскы сеанстарды ажыратып, кайра туташыңыз."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Экранды бөлүшүү өтүнүчүнүн убактысы бүттү. Кайра аракет кылуу үчүн бардык алыскы сеанстарды ажыратып, кайра туташыңыз."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Терезе бөлүшүү жеткиликсиз. Иш тактаңыз бир терезени бөлүшүүнү колдоорун текшериңиз."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Экранды бөлүшүү жеткиликсиз. Иш тактасын бөлүшүү кызматын текшерип, анан бардык алыскы сеанстарды ажыратып, кайра туташыңыз."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk папкасына сакталды. Алмашуу буфери өзгөргөн жок."
+
+msgid "Client GPU display"
+msgstr "Клиенттин GPU дисплейи"
+
+msgid "Current / limit"
+msgstr "Учурдагы / чек"
+
+msgid "Pending data"
+msgstr "Күтүүдөгү маалымат"
+
+msgid "In flight"
+msgstr "Жолдо"
+
+msgid "Packet loss"
+msgstr "Пакет жоготуусу"
+
+msgid "Sent / received"
+msgstr "Жөнөтүлгөн / алынган"
+
+msgid "Save logs here"
+msgstr "Журналдарды бул жерге сактоо"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Журналдарды сактоо мүмкүн болгон жок. Өзүңүзгө таандык жеке папканы тандаңыз."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Алыскы компьютерден PDF келди."
+
+msgid "Print on this computer…"
+msgstr "Бул компьютерде басып чыгаруу…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF жергиликтүү басып чыгаруу порталына жөнөтүлдү."
+
+msgid "Local printing was cancelled."
+msgstr "Жергиликтүү басып чыгаруу жокко чыгарылды."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Басып чыгарууга жөнөтүү ырасталган жок. Кайра аракет кылуудан мурун жергиликтүү басып чыгаруу кезегин текшериңиз."
+
+msgid "USB forwarding unavailable"
+msgstr "USB багыттоо жеткиликсиз"
+
+msgid "USB list unavailable"
+msgstr "USB тизмеси жеткиликсиз"
+
+msgid "No local USB devices"
+msgstr "Жергиликтүү USB түзмөгү жок"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Жөндөөлөр → USB/IP → USB/IP орнотуу"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Убактылуу бөлүшүүнү күйгүзүү үчүн бул компьютерде Жөндөөлөр → USB/IP бөлүмүн ачыңыз."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP орнотуусу ишке ашкан жок. Жөндөөлөр → USB/IP бөлүмүнөн абалын текшериңиз."
+
+msgid "Could not confirm delivery"
+msgstr "Жеткирүүнү ырастоо мүмкүн болгон жок"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Кайра жөнөтүүдөн мурун алыскы компьютердеги Downloads/AirDesk папкасын текшериңиз."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Экр"
+
+msgid "Screen"
+msgstr "Экран"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "А"
+
+msgid "Front"
+msgstr "Алдыңкы"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Арт"
+
+msgid "Rear"
+msgstr "Арткы"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Артка"
+
+msgid "Refresh video"
+msgstr "Видеону жаңылоо"
+
+msgid "View only"
+msgstr "Көрүү гана"
+
+msgid "Select a text field before typing."
+msgstr "Терүүдөн мурун текст талаасын тандаңыз."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Текст Mac'ыңызда бекитилгенде жөнөтүлөт."
+
+msgid "Two-way transfer limit"
+msgstr "Эки тараптуу өткөрүү чеги"
+
+msgid "File transfer limit"
+msgstr "Файл өткөрүү чеги"
+
+msgid "Remote printing for this session"
+msgstr "Бул сеанс үчүн алыстан басып чыгаруу"
+
+msgid "Allow automatic local printing"
+msgstr "Автоматтык жергиликтүү басып чыгарууга уруксат берүү"
+
+msgid "Video source"
+msgstr "Видео булагы"
+
+msgid "Front camera"
+msgstr "Алдыңкы камера"
+
+msgid "Rear camera"
+msgstr "Арткы камера"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Алыстан киргизүү тындырылды. Хостто Windows иш тактасына кайтыңыз."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows иш тактасы кайра активдүү."
+
+msgid "The stream resolution change got no response."
+msgstr "Агымдын ажыратымдуулугун өзгөртүүгө жооп келген жок."
+
+msgid "Could not change the stream resolution."
+msgstr "Агымдын ажыратымдуулугун өзгөртүү мүмкүн болгон жок."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Геймпаддын чычкан режими күйүк"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Геймпаддын чычкан режими өчүк"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Видеону которуу мүмкүн болгон жок. Телефондун камера уруксатын жана жеткиликтүүлүгүн текшериңиз."
+
+msgid "Reboot PC"
+msgstr "Компьютерди кайра жүктөө"
+
+msgid "Restart remote PC"
+msgstr "Алыскы компьютерди кайра иштетүү"
+
+msgid "Running tasks will be closed."
+msgstr "Иштеп жаткан тапшырмалар жабылат."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Кайра иштеп жатканда да колдонуу убактысы эсептеле берет."
+
+msgid "Restart and reconnect"
+msgstr "Кайра иштетип, кайра туташуу"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC алыскы экраны"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Алыскы колдонуучуга бул сеанста администратор буйруктарын аткарууга уруксат берилсинби?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Бул компьютерде «Уруксат берүү» дегенди басыңыз же анын клавиатурасында F8 басыңыз. Windows администратор бекитүүсүн сурайт."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Ишке ашпай берсе, тармактардын бири түз туташууга жол бербеши мүмкүн: телефондун хотспоту сыяктуу башка тармакты байкап көрүңүз же роутерде IPv6 же UPnP'ни күйгүзүңүз."

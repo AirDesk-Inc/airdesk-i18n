@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "ಔಟ್‌ಪುಟ್ ದೃಢೀಕರಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "10-bit applied"
+msgstr "10-ಬಿಟ್ ಅನ್ವಯಿಸಲಾಗಿದೆ"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-ಬಿಟ್ ಬಳಸಲು ಹೋಸ್ಟ್ ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ."
+
+msgid "Checking both devices"
+msgstr "ಎರಡೂ ಸಾಧನಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ಮೊದಲು HEVC · 4:2:0 · SDR ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "ಈ ಸಾಧನ 10-ಬಿಟ್ ಡಿಕೋಡ್/ಔಟ್‌ಪುಟ್ ಮಾಡಲಾಗದು"
+
+msgid "Host cannot encode 10-bit"
+msgstr "ಹೋಸ್ಟ್ 10-ಬಿಟ್ ಎನ್‌ಕೋಡ್ ಮಾಡಲಾಗದು"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "ಈ ಸಂಪರ್ಕದಲ್ಲಿ 10-ಬಿಟ್ ಲಭ್ಯವಿಲ್ಲ."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-ಬಿಟ್ ಅನ್ವಯಿಸಿಲ್ಲ · ಮರುಪ್ರಯತ್ನಿಸಲು ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Current output: 8-bit"
+msgstr "ಪ್ರಸ್ತುತ ಔಟ್‌ಪುಟ್: 8-ಬಿಟ್"
+
+msgid "Waiting for video output"
+msgstr "ವೀಡಿಯೊ ಔಟ್‌ಪುಟ್‌ಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ"
+
+msgid "Active"
+msgstr "ಸಕ್ರಿಯ"
+
+msgid "Waiting"
+msgstr "ಕಾಯಲಾಗುತ್ತಿದೆ"
+
+msgid "Experimental"
+msgstr "ಪ್ರಾಯೋಗಿಕ"
+
+msgid "Upscaling"
+msgstr "ಅಪ್‌ಸ್ಕೇಲಿಂಗ್"
+
+msgid "Only when window > video size"
+msgstr "ವಿಂಡೋ > ವೀಡಿಯೊ ಗಾತ್ರ ಆದಾಗ ಮಾತ್ರ"
+
+msgid "Frame interpolation"
+msgstr "ಫ್ರೇಮ್ ಇಂಟರ್‌ಪೊಲೇಶನ್"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "ಡಿಸ್‌ಪ್ಲೇ ರಿಫ್ರೆಶ್ ಸ್ಟ್ರೀಮ್ FPS ಮೀರಬೇಕು"
+
+msgid "Up to 2× stream FPS"
+msgstr "ಸ್ಟ್ರೀಮ್ FPS ನ 2× ವರೆಗೆ"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS ಮೂಲ ಅಗತ್ಯ"
+
+msgid "Waits on a mostly static screen"
+msgstr "ಹೆಚ್ಚಾಗಿ ಸ್ಥಿರ ಪರದೆಯಲ್ಲಿ ಕಾಯುತ್ತದೆ"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ಅಥವಾ ಕಡಿಮೆ · 8-ಬಿಟ್ SDR"
+
+msgid "May add display latency."
+msgstr "ಪ್ರದರ್ಶನ ಲೇಟೆನ್ಸಿ ಸೇರಿಸಬಹುದು."
+
+msgid "Color format"
+msgstr "ಬಣ್ಣ ಫಾರ್ಮ್ಯಾಟ್"
+
+msgid "Unavailable"
+msgstr "ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 ಗೆ ಎರಡೂ ಕಡೆ ಹಾರ್ಡ್‌ವೇರ್ ಬೆಂಬಲ ಅಗತ್ಯ."
+
+msgid "Color depth"
+msgstr "ಬಣ್ಣ ಆಳ"
+
+msgid "8-bit color"
+msgstr "8-ಬಿಟ್ ಬಣ್ಣ"
+
+msgid "10-bit color (SDR)"
+msgstr "10-ಬಿಟ್ ಬಣ್ಣ (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "ಈ ಡಿಸ್‌ಪ್ಲೇ ನಿಮ್ಮ ಆದ್ಯತೆಯ ಬಣ್ಣ ಫಾರ್ಮ್ಯಾಟ್ ಬಳಸಲಾಗಲಿಲ್ಲ. 8-ಬಿಟ್ 4:2:0 ಗೆ ಬದಲಿಸಲಾಗಿದೆ."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "ಈ ಡಿಸ್‌ಪ್ಲೇ 8-ಬಿಟ್ 4:2:0 ನಲ್ಲಿ ಸ್ಟ್ರೀಮ್ ಆಗುತ್ತಿದೆ."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "ಈ ಡಿಸ್‌ಪ್ಲೇಗೆ 8-ಬಿಟ್ 4:2:0 ನಲ್ಲಿ ಬದಲಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Could not switch to this display."
+msgstr "ಈ ಡಿಸ್‌ಪ್ಲೇಗೆ ಬದಲಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Pending"
+msgstr "ಬಾಕಿ"
+
+msgid "Applied"
+msgstr "ಅನ್ವಯಿಸಲಾಗಿದೆ"
+
+msgid "Requested"
+msgstr "ಕೋರಲಾಗಿದೆ"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "ಎರಡೂ ಸಾಧನಗಳು · HEVC 4:2:0 SDR ಮಾತ್ರ"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "ಕೊಡೆಕ್ ಅಥವಾ 4:4:4 ಬದಲಾಯಿಸುವ ಮೊದಲು 8-ಬಿಟ್ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Receive clipboard files"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಫೈಲ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸಿ"
+
+msgid "Connected team members"
+msgstr "ಸಂಪರ್ಕಿತ ತಂಡದ ಸದಸ್ಯರು"
+
+msgid "This connection has no team context"
+msgstr "ಈ ಸಂಪರ್ಕಕ್ಕೆ ತಂಡದ ಸಂದರ್ಭವಿಲ್ಲ"
+
+msgid "No other team members are connected"
+msgstr "ಬೇರೆ ತಂಡದ ಸದಸ್ಯರು ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ"
+
+msgid " · Overview"
+msgstr " · ಅವಲೋಕನ"
+
+msgid "Back"
+msgstr "ಹಿಂದೆ"
+
+msgid "Auto"
+msgstr "ಸ್ವಯಂ"
+
+msgid "Fit"
+msgstr "ಹೊಂದಿಸಿ"
+
+msgid "Fit to view"
+msgstr "ವೀಕ್ಷಣೆಗೆ ಹೊಂದಿಸಿ"
+
+msgid "Close"
+msgstr "ಮುಚ್ಚಿ"
+
+msgid "Close overview"
+msgstr "ಅವಲೋಕನ ಮುಚ್ಚಿ"
+
+msgid "Display"
+msgstr "ಡಿಸ್‌ಪ್ಲೇ"
+
+msgid " · Waiting"
+msgstr " · ಕಾಯಲಾಗುತ್ತಿದೆ"
+
+msgid " · View only"
+msgstr " · ವೀಕ್ಷಣೆ ಮಾತ್ರ"
+
+msgid " · Active"
+msgstr " · ಸಕ್ರಿಯ"
+
+msgid "Focus  ↗"
+msgstr "ಫೋಕಸ್  ↗"
+
+msgid "Mute remote audio"
+msgstr "ರಿಮೋಟ್ ಆಡಿಯೊ ಮ್ಯೂಟ್ ಮಾಡಿ"
+
+msgid "Unmute remote audio"
+msgstr "ರಿಮೋಟ್ ಆಡಿಯೊ ಅನ್‌ಮ್ಯೂಟ್ ಮಾಡಿ"
+
+msgid "Hide stats"
+msgstr "ಅಂಕಿಅಂಶ ಮರೆಮಾಡಿ"
+
+msgid "Native resolution"
+msgstr "ನೇಟಿವ್ ರೆಸಲ್ಯೂಶನ್"
+
+msgid "Resolution"
+msgstr "ರೆಸಲ್ಯೂಶನ್"
+
+msgid "Frame rate"
+msgstr "ಫ್ರೇಮ್ ದರ"
+
+msgid "Displays"
+msgstr "ಡಿಸ್‌ಪ್ಲೇಗಳು"
+
+msgid " online"
+msgstr " ಆನ್‌ಲೈನ್"
+
+msgid "Switch here · new window on the right"
+msgstr "ಇಲ್ಲಿ ಬದಲಿಸಿ · ಬಲದಲ್ಲಿ ಹೊಸ ವಿಂಡೋ"
+
+msgid "Select a display in this window."
+msgstr "ಈ ವಿಂಡೋದಲ್ಲಿ ಡಿಸ್‌ಪ್ಲೇ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Monitor overview"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ"
+
+msgid "Add virtual display"
+msgstr "ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇ ಸೇರಿಸಿ"
+
+msgid "Add only"
+msgstr "ಸೇರಿಸುವುದು ಮಾತ್ರ"
+
+msgid "Add VDD in new window"
+msgstr "ಹೊಸ ವಿಂಡೋದಲ್ಲಿ VDD ಸೇರಿಸಿ"
+
+msgid "New window"
+msgstr "ಹೊಸ ವಿಂಡೋ"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "ಈ ಸಂಪರ್ಕ ಸೇರಿಸಿದ ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇಯ ID ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Remove virtual display"
+msgstr "ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇ ತೆಗೆದುಹಾಕಿ"
+
+msgid "Refresh displays"
+msgstr "ಡಿಸ್‌ಪ್ಲೇಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+
+msgid "Extra display windows are available with Pro."
+msgstr "ಹೆಚ್ಚುವರಿ ಡಿಸ್‌ಪ್ಲೇ ವಿಂಡೋಗಳು Pro ನಲ್ಲಿ ಲಭ್ಯ."
+
+msgid "Organization & contract"
+msgstr "ಸಂಸ್ಥೆ ಮತ್ತು ಒಪ್ಪಂದ"
+
+msgid "Devices & team"
+msgstr "ಸಾಧನಗಳು ಮತ್ತು ತಂಡ"
+
+msgid "My account"
+msgstr "ನನ್ನ ಖಾತೆ"
+
+msgid "Find USB devices"
+msgstr "USB ಸಾಧನಗಳನ್ನು ಹುಡುಕಿ"
+
+msgid "Exported on this PC"
+msgstr "ಈ PC ಯಲ್ಲಿ ರಫ್ತು ಮಾಡಲಾಗಿದೆ"
+
+msgid "Not available yet"
+msgstr "ಇನ್ನೂ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "Connected"
+msgstr "ಸಂಪರ್ಕಗೊಂಡಿದೆ"
+
+msgid "Connecting"
+msgstr "ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "Connect"
+msgstr "ಸಂಪರ್ಕಿಸಿ"
+
+msgid "Disconnect USB device"
+msgstr "USB ಸಾಧನ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ"
+
+msgid "Organization"
+msgstr "ಸಂಸ್ಥೆ"
+
+msgid "My computers"
+msgstr "ನನ್ನ ಕಂಪ್ಯೂಟರ್‌ಗಳು"
+
+msgid "Team computers · members · roles"
+msgstr "ತಂಡದ ಕಂಪ್ಯೂಟರ್‌ಗಳು · ಸದಸ್ಯರು · ಪಾತ್ರಗಳು"
+
+msgid "Seats · plan · billing"
+msgstr "ಸೀಟ್‌ಗಳು · ಪ್ಲಾನ್ · ಬಿಲ್ಲಿಂಗ್"
+
+msgid "Plan & billing"
+msgstr "ಪ್ಲಾನ್ ಮತ್ತು ಬಿಲ್ಲಿಂಗ್"
+
+msgid "Available with Pro"
+msgstr "Pro ನಲ್ಲಿ ಲಭ್ಯ"
+
+msgid "Multiple display windows"
+msgstr "ಬಹು ಡಿಸ್‌ಪ್ಲೇ ವಿಂಡೋಗಳು"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 ಬಣ್ಣ"
+
+msgid "Screen recording"
+msgstr "ಪರದೆ ರೆಕಾರ್ಡಿಂಗ್"
+
+msgid "Explore Pro"
+msgstr "Pro ಅನ್ವೇಷಿಸಿ"
+
+msgid "Available with Teams"
+msgstr "Teams ನಲ್ಲಿ ಲಭ್ಯ"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ತಂಡ ನಿರ್ವಹಣೆ"
+
+msgid "Contract support"
+msgstr "ಒಪ್ಪಂದ ಬೆಂಬಲ"
+
+msgid "Deployment & support"
+msgstr "ನಿಯೋಜನೆ ಮತ್ತು ಬೆಂಬಲ"
+
+msgid "Support is subject to your contract."
+msgstr "ಬೆಂಬಲವು ನಿಮ್ಮ ಒಪ್ಪಂದಕ್ಕೆ ಒಳಪಟ್ಟಿದೆ."
+
+msgid "Send shortcut"
+msgstr "ಶಾರ್ಟ್‌ಕಟ್ ಕಳುಹಿಸಿ"
+
+msgid "Task Manager"
+msgstr "ಟಾಸ್ಕ್ ಮ್ಯಾನೇಜರ್"
+
+msgid "More tools"
+msgstr "ಇನ್ನಷ್ಟು ಪರಿಕರಗಳು"
+
+msgid "Show log"
+msgstr "ಲಾಗ್ ತೋರಿಸಿ"
+
+msgid "Open captures folder"
+msgstr "ಸೆರೆಹಿಡಿಯುವಿಕೆ ಫೋಲ್ಡರ್ ತೆರೆಯಿರಿ"
+
+msgid "Video codec"
+msgstr "ವೀಡಿಯೊ ಕೊಡೆಕ್"
+
+msgid "Statistics fields"
+msgstr "ಅಂಕಿಅಂಶ ಕ್ಷೇತ್ರಗಳು"
+
+msgid "On"
+msgstr "ಆನ್"
+
+msgid "Off"
+msgstr "ಆಫ್"
+
+msgid "Quick settings"
+msgstr "ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+msgid "2× interpolated"
+msgstr "2× ಇಂಟರ್‌ಪೊಲೇಟ್"
+
+msgid "Custom"
+msgstr "ಕಸ್ಟಮ್"
+
+msgid "Native sends the display's original pixels."
+msgstr "ನೇಟಿವ್ ಡಿಸ್‌ಪ್ಲೇಯ ಮೂಲ ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು ಕಳುಹಿಸುತ್ತದೆ."
+
+msgid "Bitrate limit"
+msgstr "ಬಿಟ್‌ರೇಟ್ ಮಿತಿ"
+
+msgid "Clipboard transfer rate"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ವರ್ಗಾವಣೆ ವೇಗ"
+
+msgid "Video quality"
+msgstr "ವೀಡಿಯೊ ಗುಣಮಟ್ಟ"
+
+msgid "Bitrate"
+msgstr "ಬಿಟ್‌ರೇಟ್"
+
+msgid "Input & audio"
+msgstr "ಇನ್‌ಪುಟ್ ಮತ್ತು ಆಡಿಯೊ"
+
+msgid "Mouse mode"
+msgstr "ಮೌಸ್ ಮೋಡ್"
+
+msgid "Absolute"
+msgstr "ನಿರಪೇಕ್ಷ"
+
+msgid "Relative"
+msgstr "ಸಾಪೇಕ್ಷ"
+
+msgid "Muted"
+msgstr "ಮ್ಯೂಟ್ ಆಗಿದೆ"
+
+msgid "Open"
+msgstr "ತೆರೆಯಿರಿ"
+
+msgid "Privacy mode"
+msgstr "ಗೌಪ್ಯತೆ ಮೋಡ್"
+
+msgid "Hide host screen · local input allowed"
+msgstr "ಹೋಸ್ಟ್ ಪರದೆ ಮರೆಮಾಡಿ · ಸ್ಥಳೀಯ ಇನ್‌ಪುಟ್ ಅನುಮತಿ"
+
+msgid "Hide host screen · block local input"
+msgstr "ಹೋಸ್ಟ್ ಪರದೆ ಮರೆಮಾಡಿ · ಸ್ಥಳೀಯ ಇನ್‌ಪುಟ್ ನಿರ್ಬಂಧಿಸಿ"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ಸ್ಥಳೀಯ ಬಿಡುಗಡೆ: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಫೈಲ್ ಹಂಚಿಕೆ"
+
+msgid "Send clipboard files"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಫೈಲ್‌ಗಳನ್ನು ಕಳುಹಿಸಿ"
+
+msgid "File transfer list"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಪಟ್ಟಿ"
+
+msgid "File transfer rate"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ವೇಗ"
+
+msgid "Capture & statistics"
+msgstr "ಸೆರೆಹಿಡಿಯುವಿಕೆ ಮತ್ತು ಅಂಕಿಅಂಶ"
+
+msgid "Stop recording"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ"
+
+msgid "Record screen"
+msgstr "ಪರದೆ ರೆಕಾರ್ಡ್ ಮಾಡಿ"
+
+msgid "Copy screen"
+msgstr "ಪರದೆ ನಕಲಿಸಿ"
+
+msgid "Capture screen"
+msgstr "ಪರದೆ ಸೆರೆಹಿಡಿಯಿರಿ"
+
+msgid "Hide statistics"
+msgstr "ಅಂಕಿಅಂಶ ಮರೆಮಾಡಿ"
+
+msgid "Show statistics"
+msgstr "ಅಂಕಿಅಂಶ ತೋರಿಸಿ"
+
+msgid "More tools · statistics fields"
+msgstr "ಇನ್ನಷ್ಟು ಪರಿಕರಗಳು · ಅಂಕಿಅಂಶ ಕ್ಷೇತ್ರಗಳು"
+
+msgid "Fullscreen"
+msgstr "ಪೂರ್ಣಪರದೆ"
+
+msgid "Disconnect"
+msgstr "ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "ಆಫ್"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p ಮೇಲ್ಪಟ್ಟ ರೆಸಲ್ಯೂಶನ್, 60 FPS ಮೇಲ್ಪಟ್ಟ ಫ್ರೇಮ್ ದರ ಮತ್ತು 4:4:4 ಗೆ Pro ಸದಸ್ಯತ್ವ ಅಗತ್ಯ"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "ಬ್ರೌಸರ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಭದ್ರತಾ ಪರಿಶೀಲನೆ ಬಟನ್ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not open browser. URL: "
+msgstr "ಬ್ರೌಸರ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ. URL: "
+
+msgid "Connected computer"
+msgstr "ಸಂಪರ್ಕಿತ ಕಂಪ್ಯೂಟರ್"
+
+msgid "Terminal"
+msgstr "ಟರ್ಮಿನಲ್"
+
+msgid "File explorer"
+msgstr "ಫೈಲ್ ಎಕ್ಸ್‌ಪ್ಲೋರರ್"
+
+msgid "Remote automation"
+msgstr "ರಿಮೋಟ್ ಆಟೊಮೇಶನ್"
+
+msgid "Remote tools"
+msgstr "ರಿಮೋಟ್ ಪರಿಕರಗಳು"
+
+msgid "Default display"
+msgstr "ಡೀಫಾಲ್ಟ್ ಡಿಸ್‌ಪ್ಲೇ"
+
+msgid "Display "
+msgstr "ಡಿಸ್‌ಪ್ಲೇ "
+
+msgid " · Connected"
+msgstr " · ಸಂಪರ್ಕಿತ"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್ ನೋಂದಾಯಿಸಲು Windows ಹೋಸ್ಟ್ ಸೇವೆಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್‌ನ ಹಂಚಿಕೆ ಸೆಟ್ಟಿಂಗ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Could not save debug mode."
+msgstr "ಡೀಬಗ್ ಮೋಡ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Could not save the app language. Please try again."
+msgstr "ಆ್ಯಪ್ ಭಾಷೆ ಉಳಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Auto (account)"
+msgstr "ಸ್ವಯಂ (ಖಾತೆ)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "ಹೋಸ್ಟ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು ಲಭ್ಯವಿಲ್ಲ. ಒಳಬರುವ ರಿಮೋಟ್ ಸಂಪರ್ಕಗಳನ್ನು ಕೊನೆಗೊಳಿಸಲು \"ಹಂಚಿಕೆ ನಿಲ್ಲಿಸಿ\" ಬಳಸಿ."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "ಹೋಸ್ಟ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು ಲಭ್ಯವಿಲ್ಲ. ಬೇರೆ ಕೀ ಸಂಯೋಜನೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಸಿಸ್ಟಮ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "ಶಾರ್ಟ್‌ಕಟ್ ಸೆರೆಹಿಡಿಯುವಿಕೆ ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ. ಅದು ಮುಗಿದಾಗ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Failed stage: "
+msgstr "ವಿಫಲ ಹಂತ: "
+
+msgid "Reason: "
+msgstr "ಕಾರಣ: "
+
+msgid "The process did not report a detailed reason."
+msgstr "ಪ್ರಕ್ರಿಯೆ ವಿವರವಾದ ಕಾರಣ ವರದಿ ಮಾಡಲಿಲ್ಲ."
+
+msgid "Next step: "
+msgstr "ಮುಂದಿನ ಹಂತ: "
+
+msgid "Error code: "
+msgstr "ದೋಷ ಕೋಡ್: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 ದಿನಗಳವರೆಗೆ ಹೊರಹೋಗುವ ರಿಮೋಟ್ ಬಳಕೆ ಇಲ್ಲದ ಕಾರಣ ಈ ಕಂಪ್ಯೂಟರ್ ಹೋಸ್ಟ್-ಮಾತ್ರ ಮೋಡ್‌ನಲ್ಲಿದೆ. ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಸಂಪರ್ಕಿಸಲು ಇಲ್ಲಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಒಳಬರುವ ಸಂಪರ್ಕಗಳು ಲಭ್ಯವಾಗಿಯೇ ಇರುತ್ತವೆ."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ಫೋಲ್ಡರ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "ರಿಮೋಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅಮಾನ್ಯ"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "ಕೆಲವು ರಿಮೋಟ್ ವಿಂಡೋಗಳಿಗೆ ಸೆಟ್ಟಿಂಗ್ ಬದಲಾವಣೆ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Remote window settings match: {counts}"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಹೊಂದುತ್ತವೆ: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತಿರಸ್ಕರಿಸಲಾಗಿದೆ: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಬಿಟ್‌ರೇಟ್ ಅನ್ವಯಿಸಿದೆಯೇ ಎಂದು ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "ಹೋಸ್ಟ್ ಬೇರೆ ಬಿಟ್‌ರೇಟ್ ಮಿತಿ ಅನ್ವಯಿಸಿದೆ: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ದೃಢೀಕರಿಸಲಾಗುತ್ತಿದೆ: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಹೊಂದುತ್ತವೆ: {counts} — ಹೊಂದದ ವಿಂಡೋಗಳು ಕಾಯುತ್ತಿವೆ, ತಿರಸ್ಕರಿಸಲ್ಪಟ್ಟಿವೆ ಅಥವಾ ಮರುಸಂಪರ್ಕ ಅಗತ್ಯ. ಪ್ರತಿ ಟೂಲ್‌ಬಾರ್ ತನ್ನ ಪ್ರಸ್ತುತ ಮೌಲ್ಯಗಳನ್ನು ತೋರಿಸುತ್ತದೆ"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "ಡ್ಯುಯಲ್ ಮಾನಿಟರ್ ಸಂಪರ್ಕಗಳು Pro ಅಥವಾ ಉನ್ನತ ಪ್ಲಾನ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ"
+
+msgid "Could not read network adapters."
+msgstr "ನೆಟ್‌ವರ್ಕ್ ಅಡಾಪ್ಟರ್‌ಗಳನ್ನು ಓದಲಾಗಲಿಲ್ಲ."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "ನಿರ್ವಾಹಕ ಅನುಮತಿ ಅಗತ್ಯ. ಮತ್ತೆ \"ಅನುಮತಿಸಿ\" ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "ರಿಮೋಟ್ ಬೂಟ್ ಸಿದ್ಧ · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe ವೇಕ್ ಅನ್ನು BIOS/UEFI ನಲ್ಲಿಯೂ ಸಕ್ರಿಯಗೊಳಿಸಬೇಕಾಗಬಹುದು."
+
+msgid "Install link sent to your account email."
+msgstr "ಸ್ಥಾಪನಾ ಲಿಂಕ್ ನಿಮ್ಮ ಖಾತೆಯ ಇಮೇಲ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ."
+
+msgid "Could not send the install link. Try again later."
+msgstr "ಸ್ಥಾಪನಾ ಲಿಂಕ್ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "ನಿಮ್ಮ ಆಯ್ಕೆ ಉಳಿಸಲಾಗಲಿಲ್ಲ. ವರದಿ ಮಾಡುವಿಕೆ ಸಕ್ರಿಯವಾಗಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not open browser: {url}"
+msgstr "ಬ್ರೌಸರ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "ಹೋಸ್ಟ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಬಳಸಲು macOS ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ AirDesk ಗೆ ಪ್ರವೇಶಿಸುವಿಕೆ ಅನುಮತಿಸಿ."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS ಹೋಸ್ಟ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು F1 ರಿಂದ F20 ಫಂಕ್ಷನ್ ಕೀಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತವೆ."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "ಹೋಸ್ಟ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ನೋಂದಾಯಿಸಲಾಗಲಿಲ್ಲ. ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ಈ ಶಾರ್ಟ್‌ಕಟ್ ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿದೆ. ಬೇರೆ ಕೀ ಸಂಯೋಜನೆ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಈ ಶಾರ್ಟ್‌ಕಟ್ ಕಾಯ್ದಿರಿಸಿದೆ. ಬೇರೆ ಕೀ ಸಂಯೋಜನೆ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "ಶಾರ್ಟ್‌ಕಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "ಕೀಯೊಂದಿಗೆ Ctrl, Alt ಅಥವಾ Meta ಸೇರಿಸಿ."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ಈ ಶಾರ್ಟ್‌ಕಟ್ ಅನ್ವಯಿಸಲಾಗಲಿಲ್ಲ. ಬೇರೆ ಕೀ ಸಂಯೋಜನೆ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "ಹಿಂದಿನ ಪರದೆ ಸ್ವಚ್ಛಗೊಳಿಸುವಿಕೆ ಸ್ಥಗಿತಗೊಂಡಿದೆ. ಹೊಸ ಪರದೆ ಸಂಪರ್ಕಗಳು ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ; ಇನ್‌ಪುಟ್ ಮತ್ತು ಟರ್ಮಿನಲ್ ಸೆಷನ್‌ಗಳು ಲಭ್ಯವಿರುತ್ತವೆ."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "ಕ್ರಿಯೆ ಪೂರ್ಣಗೊಳಿಸಲಾಗಲಿಲ್ಲ. ಸಂಪರ್ಕ ಮತ್ತು ಸಿಸ್ಟಮ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Authenticated user"
+msgstr "ದೃಢೀಕೃತ ಬಳಕೆದಾರ"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · ರಿಮೋಟ್ ಸಂಪರ್ಕ"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk ರಿಮೋಟ್ ಪ್ರವೇಶ ಪ್ರಾರಂಭವಾಗಿದೆ."
+
+msgid "A remote connection has started."
+msgstr "ರಿಮೋಟ್ ಸಂಪರ್ಕ ಪ್ರಾರಂಭವಾಗಿದೆ."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "ಎಲ್ಲಾ ರಿಮೋಟ್ ಸಂಪರ್ಕಗಳನ್ನು ಕೊನೆಗೊಳಿಸಲು ಈ PC ಯಲ್ಲಿ {shortcut} ಒತ್ತಿರಿ."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "ಕಂಪ್ಯೂಟರ್: {computer}\nಬಳಕೆದಾರ: {account}"
+
+msgid "Dismiss"
+msgstr "ವಜಾಗೊಳಿಸಿ"
+
+msgid "Restart"
+msgstr "ಮರುಪ್ರಾರಂಭಿಸಿ"
+
+msgid "Start when the computer starts"
+msgstr "ಕಂಪ್ಯೂಟರ್ ಪ್ರಾರಂಭವಾದಾಗ ಪ್ರಾರಂಭಿಸಿ"
+
+msgid "Quit"
+msgstr "ಮುಚ್ಚಿ ನಿರ್ಗಮಿಸಿ"
+
+msgid "Turn off host service"
+msgstr "ಹೋಸ್ಟ್ ಸೇವೆ ಆಫ್ ಮಾಡಿ"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — ಹೋಸ್ಟ್ ಚಲಿಸುತ್ತಿದೆ"
+
+msgid "Choose up to 16 files per send."
+msgstr "ಪ್ರತಿ ಬಾರಿ 16 ಫೈಲ್‌ಗಳವರೆಗೆ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Loading…"
+msgstr "ಲೋಡ್ ಆಗುತ್ತಿದೆ…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | ಇಲ್ಲದ ಮಾನ್ಯ ಹೆಸರು ಬಳಸಿ"
+
+msgid "Open a folder first."
+msgstr "ಮೊದಲು ಫೋಲ್ಡರ್ ತೆರೆಯಿರಿ."
+
+msgid "There is nothing to send here."
+msgstr "ಇಲ್ಲಿ ಕಳುಹಿಸಲು ಏನೂ ಇಲ್ಲ."
+
+msgid "Created"
+msgstr "ರಚಿಸಲಾಗಿದೆ"
+
+msgid "Renamed"
+msgstr "ಮರುಹೆಸರಿಸಲಾಗಿದೆ"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ಈ ಸ್ಥಳ ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ಮಾರ್ಗ ಮತ್ತು ಹೋಸ್ಟ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Preparing files…"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Preparing download…"
+msgstr "ಡೌನ್‌ಲೋಡ್ ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Downloading…"
+msgstr "ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…"
+
+msgid "File sent"
+msgstr "ಫೈಲ್ ಕಳುಹಿಸಲಾಗಿದೆ"
+
+msgid "Transfer skipped"
+msgstr "ವರ್ಗಾವಣೆ ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ"
+
+msgid "The source and destination are the same item."
+msgstr "ಮೂಲ ಮತ್ತು ಗಮ್ಯಸ್ಥಾನ ಒಂದೇ ಐಟಂ."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "ಫೋಲ್ಡರ್ ಮೆಟಾಡೇಟಾ 16 MiB ಮೀರಿದೆ. ಸಣ್ಣ ಗುಂಪುಗಳಲ್ಲಿ ಕಳುಹಿಸಿ."
+
+msgid "There is not enough free space at the destination."
+msgstr "ಗಮ್ಯಸ್ಥಾನದಲ್ಲಿ ಸಾಕಷ್ಟು ಖಾಲಿ ಸ್ಥಳವಿಲ್ಲ."
+
+msgid "Available space unknown"
+msgstr "ಲಭ್ಯ ಸ್ಥಳ ತಿಳಿದಿಲ್ಲ"
+
+msgid "free"
+msgstr "ಖಾಲಿ"
+
+msgid "Download complete"
+msgstr "ಡೌನ್‌ಲೋಡ್ ಪೂರ್ಣಗೊಂಡಿದೆ"
+
+msgid "Cancelling…"
+msgstr "ರದ್ದುಮಾಡಲಾಗುತ್ತಿದೆ…"
+
+msgid "Transfer cancelled"
+msgstr "ವರ್ಗಾವಣೆ ರದ್ದುಗೊಂಡಿದೆ"
+
+msgid "Connection ended"
+msgstr "ಸಂಪರ್ಕ ಕೊನೆಗೊಂಡಿದೆ"
+
+msgid "Folder"
+msgstr "ಫೋಲ್ಡರ್"
+
+msgid "File"
+msgstr "ಫೈಲ್"
+
+msgid "Quick access"
+msgstr "ತ್ವರಿತ ಪ್ರವೇಶ"
+
+msgid "Use a shorter file name filter."
+msgstr "ಚಿಕ್ಕ ಫೈಲ್ ಹೆಸರು ಫಿಲ್ಟರ್ ಬಳಸಿ."
+
+msgid "Home"
+msgstr "ಮುಖಪುಟ"
+
+msgid "Desktop"
+msgstr "ಡೆಸ್ಕ್‌ಟಾಪ್"
+
+msgid "Documents"
+msgstr "ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳು"
+
+msgid "Downloads"
+msgstr "ಡೌನ್‌ಲೋಡ್‌ಗಳು"
+
+msgid "Pictures"
+msgstr "ಚಿತ್ರಗಳು"
+
+msgid "Music"
+msgstr "ಸಂಗೀತ"
+
+msgid "Videos"
+msgstr "ವೀಡಿಯೊಗಳು"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "ಈ ಹೆಸರಿನ ಫೈಲ್ ಈಗಾಗಲೇ ಇದೆ. ಬೇರೆ ಹೆಸರು ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "ಫೈಲ್ ಪ್ರವೇಶ ಲಭ್ಯವಿಲ್ಲ. ಹೋಸ್ಟ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಸೆಷನ್ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ಈ ಫೋಲ್ಡರ್ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಫೈಲ್ ಪ್ರವೇಶ ಅನುಮತಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "ವರ್ಗಾವಣೆ ವೇಳೆ ಮೂಲ ಬದಲಾಯಿತು. ಮತ್ತೆ ಕಳುಹಿಸಿ."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಎರಡೂ ಸಾಧನಗಳಲ್ಲಿ AirDesk ಅಪ್‌ಡೇಟ್ ಮಾಡಿ."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "ಫೈಲ್ ಪರಿಶೀಲನೆ ವಿಫಲವಾಗಿದೆ. ಗಮ್ಯಸ್ಥಾನವನ್ನು ಬದಲಿಸಿಲ್ಲ; ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "ಪರಿಶೀಲನೆಗಾಗಿ ಫೈಲ್ ಓದಲಾಗಲಿಲ್ಲ. ಪ್ರವೇಶ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "ಹೋಸ್ಟ್ ಫೈಲ್ ಪ್ರವೇಶ ದೃಢೀಕರಿಸಲಿಲ್ಲ. ಎರಡೂ ಕಂಪ್ಯೂಟರ್‌ಗಳನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿ ಹೋಸ್ಟ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "ಸಾಂಕೇತಿಕ ಲಿಂಕ್‌ಗಳಿಗೆ ಬೆಂಬಲವಿಲ್ಲ. ಮೂಲ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ವಿಫಲವಾಗಿದೆ. ಸ್ಥಳ, ಅನುಮತಿಗಳು ಮತ್ತು ಲಭ್ಯ ಸ್ಥಳಾವಕಾಶ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Original preserved at: {detail}"
+msgstr "ಮೂಲವನ್ನು ಇಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "Attention"
+msgstr "ಗಮನಿಸಿ"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ಇನ್‌ಪುಟ್ 16 KiB ಮೀರಿದೆ, ಆದ್ದರಿಂದ ಕಳುಹಿಸಿಲ್ಲ."
+
+msgid "Closing"
+msgstr "ಮುಚ್ಚಲಾಗುತ್ತಿದೆ"
+
+msgid "Unable to initialize the terminal window."
+msgstr "ಟರ್ಮಿನಲ್ ವಿಂಡೋ ಪ್ರಾರಂಭಿಸಲಾಗುತ್ತಿಲ್ಲ."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ಇನ್‌ಪುಟ್ ಸರತಿಗೆ ಸೇರಿಲ್ಲ. ಸೆಷನ್ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "ಟರ್ಮಿನಲ್ ಗಾತ್ರ ಕಳುಹಿಸಲಾಗುತ್ತಿಲ್ಲ. ಸೆಷನ್ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Unable to send terminal response."
+msgstr "ಟರ್ಮಿನಲ್ ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಲಾಗುತ್ತಿಲ್ಲ."
+
+msgid "Unable to process terminal output."
+msgstr "ಟರ್ಮಿನಲ್ ಔಟ್‌ಪುಟ್ ಸಂಸ್ಕರಿಸಲಾಗುತ್ತಿಲ್ಲ."
+
+msgid "Too many terminal responses."
+msgstr "ತುಂಬಾ ಟರ್ಮಿನಲ್ ಪ್ರತಿಕ್ರಿಯೆಗಳು."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "ಹೋಸ್ಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ರಿಮೋಟ್ ಟರ್ಮಿನಲ್ ಸಕ್ರಿಯಗೊಳಿಸಿ."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "ಈ ಸಂಪರ್ಕಕ್ಕೆ ರಿಮೋಟ್ ಟರ್ಮಿನಲ್ ಪ್ರವೇಶ ಅನುಮತಿಯಿಲ್ಲ."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "ಹೋಸ್ಟ್‌ನಲ್ಲಿ ರಿಮೋಟ್ ಟರ್ಮಿನಲ್ ಬಳಕೆ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ. ಅದರ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "ಹೋಸ್ಟ್ ಟರ್ಮಿನಲ್ ಕೊನೆಗೊಂಡಿದೆ. ಈ ವಿಂಡೋ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ಇನ್‌ಪುಟ್ ಭಾಗಶಃ ತಲುಪಿರಬಹುದು. ಔಟ್‌ಪುಟ್ ಪರಿಶೀಲಿಸಿ ಸೆಷನ್ ಮತ್ತೆ ತೆರೆಯಿರಿ; ಪರಿಶೀಲಿಸದೆ ಕಮಾಂಡ್ ಮತ್ತೆ ಕಳುಹಿಸಬೇಡಿ."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "ಟರ್ಮಿನಲ್ ದೋಷ. ಸೆಷನ್ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "ಟರ್ಮಿನಲ್ ಔಟ್‌ಪುಟ್ ಕಳೆದುಹೋಗಿದೆ. ಸೆಷನ್ ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "ಟರ್ಮಿನಲ್ ಗಾತ್ರ ಬದಲಾವಣೆ ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Connection ended."
+msgstr "ಸಂಪರ್ಕ ಕೊನೆಗೊಂಡಿದೆ."
+
+msgid "Terminal closed."
+msgstr "ಟರ್ಮಿನಲ್ ಮುಚ್ಚಿದೆ."
+
+msgid "Terminal communication error."
+msgstr "ಟರ್ಮಿನಲ್ ಸಂವಹನ ದೋಷ."
+
+msgid "Terminal connection was lost."
+msgstr "ಟರ್ಮಿನಲ್ ಸಂಪರ್ಕ ಕಳೆದುಹೋಗಿದೆ."
+
+msgid "Switch windows"
+msgstr "ವಿಂಡೋ ಬದಲಿಸಿ"
+
+msgid "Privacy"
+msgstr "ಗೌಪ್ಯತೆ"
+
+msgid "Two-way file transfer rate"
+msgstr "ದ್ವಿಮುಖ ಫೈಲ್ ವರ್ಗಾವಣೆ ವೇಗ"
+
+msgid "Toolbar command"
+msgstr "ಟೂಲ್‌ಬಾರ್ ಕಮಾಂಡ್"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "ಗೌಪ್ಯತಾ ಪರದೆ ಹೊದಿಕೆ ಸ್ಥಿತಿ ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಆಫ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "ಗೌಪ್ಯತೆ ಆನ್: ಹೋಸ್ಟ್ ಪರದೆ ಮರೆಮಾಡಲಾಗಿದೆ. ಸ್ಥಳೀಯ ಇನ್‌ಪುಟ್ ಅನುಮತಿಸಲಾಗಿದೆ"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "ಗೌಪ್ಯತೆ ಆಫ್: ಹೋಸ್ಟ್ ಪರದೆ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "ಗೌಪ್ಯತೆ ಆನ್: ಹೋಸ್ಟ್ ಪರದೆ ಮತ್ತು ಸ್ಥಳೀಯ ಇನ್‌ಪುಟ್ ರಕ್ಷಿಸಲಾಗಿದೆ"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "ಗೌಪ್ಯತೆ ಆಫ್: ಹೋಸ್ಟ್ ಪರದೆ ಮತ್ತು ಇನ್‌ಪುಟ್ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ"
+
+msgid "{action} applied"
+msgstr "{action} ಅನ್ವಯಿಸಲಾಗಿದೆ"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: Windows ಸೇವೆಗೆ ವಿನಂತಿ ಕಳುಹಿಸಲಾಗಿದೆ"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "ಗೌಪ್ಯತೆ ಮತ್ತೊಂದು ರಿಮೋಟ್ ಸಂಪರ್ಕದ ಬಳಕೆಯಲ್ಲಿದೆ ಅಥವಾ ಬಿಡುಗಡೆಯಾಗುತ್ತಿದೆ"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: ಹಿಂದಿನ ಕಮಾಂಡ್ ಇನ್ನೂ ಸಂಸ್ಕರಣೆಯಲ್ಲಿದೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "ಗೌಪ್ಯತೆ ಮೋಡ್ Pro ಖಾತೆಯೊಂದಿಗೆ ಲಭ್ಯ"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ಹೋಸ್ಟ್ ತನ್ನ ಪ್ರಸ್ತುತ ಪರಿಸರದಲ್ಲಿ ಇದನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ವಿಫಲ: ಹೋಸ್ಟ್‌ನ AirdeskService ಮತ್ತು Services ಅನುಮತಿಸುವ Windows software SAS ನೀತಿ ಪರಿಶೀಲಿಸಿ"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಅನ್ವಯಿಸಲು ವಿಫಲ (ಹೋಸ್ಟ್ ಲಾಗ್ ಪರಿಶೀಲಿಸಿ)"
+
+msgid "Privacy mode is on"
+msgstr "ಗೌಪ್ಯತೆ ಮೋಡ್ ಆನ್ ಆಗಿದೆ"
+
+msgid "Privacy mode is off"
+msgstr "ಗೌಪ್ಯತೆ ಮೋಡ್ ಆಫ್ ಆಗಿದೆ"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ಕಮಾಂಡ್ ಕಳುಹಿಸಲು ವಿಫಲ"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ಹೋಸ್ಟ್‌ಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ಹೋಸ್ಟ್‌ನಿಂದ ಪ್ರತಿಕ್ರಿಯೆಯಿಲ್ಲ. ಹೋಸ್ಟ್ ಅಪ್‌ಡೇಟ್/ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ (ಅನ್ವಯಿಕೆ ದೃಢೀಕರಿಸಿಲ್ಲ)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "ಉಳಿಸಿದ ಡಿಸ್‌ಪ್ಲೇ ಮೋಡ್ ಅನ್ವಯಿಸಲಾಗಲಿಲ್ಲ; ಡಿಸ್‌ಪ್ಲೇ ಅನ್ನು ಅದರ ಪ್ರಸ್ತುತ ಮೋಡ್‌ನಲ್ಲಿ ತೆರೆಯಲಾಗುತ್ತಿದೆ"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "ಹೋಸ್ಟ್ ಡಿಸ್‌ಪ್ಲೇ ಮೋಡ್ ಬದಲಾವಣೆ ವಿಫಲ: ಬೆಂಬಲಿತ ರೆಸಲ್ಯೂಶನ್ ಮತ್ತು ರಿಫ್ರೆಶ್ ದರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "ಇಂಟರ್ನೆಟ್ ಮಾರ್ಗದಲ್ಲಿ ಸ್ಟ್ರೀಮ್ {fps} FPS, 2x ಇಂಟರ್‌ಪೊಲೇಶನ್‌ನೊಂದಿಗೆ 240 FPS ನಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್ (LAN) ಸಂಪರ್ಕದಲ್ಲಿ ಮಾತ್ರ ಲಭ್ಯ; {fps} FPS ನಲ್ಲಿ ಸ್ಟ್ರೀಮ್ ಆಗುತ್ತಿದೆ."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "ಈ ಡಿಸ್‌ಪ್ಲೇ {hz} Hz ನಲ್ಲಿ ಚಲಿಸುತ್ತದೆ; {fps} FPS ನಲ್ಲಿ ಸ್ಟ್ರೀಮ್ ಆಗುತ್ತಿದೆ."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "ಡಿಸ್‌ಪ್ಲೇ ಬದಲಾವಣೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ ಬರಲಿಲ್ಲ, ಆದ್ದರಿಂದ ರೆಸಲ್ಯೂಶನ್ ಬದಲಾವಣೆ ರದ್ದುಗೊಂಡಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಆಯ್ಕೆಮಾಡಿ"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "ಕೊಡೆಕ್, 4:4:4 ಅಥವಾ ಡಿಕೋಡರ್ ಬದಲಾಯಿಸುವ ಮೊದಲು 8-ಬಿಟ್ ಬಣ್ಣ ಆಯ್ಕೆಮಾಡಿ ದೃಢೀಕರಣಕ್ಕಾಗಿ ಕಾಯಿರಿ."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "ಈ ರೆಂಡರರ್‌ನೊಂದಿಗೆ ಸಾಫ್ಟ್‌ವೇರ್ ಡಿಕೋಡರ್ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "ರೆಂಡರರ್ ಬದಲಾವಣೆಗಳು ಮರುಸಂಪರ್ಕದ ನಂತರ ಅನ್ವಯಿಸುತ್ತವೆ"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "ರೆಂಡರರ್ {renderer} ಬದಲಾವಣೆ ಮರುಸಂಪರ್ಕದ ನಂತರ ಅನ್ವಯಿಸುತ್ತದೆ"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "ಹಾರ್ಡ್‌ವೇರ್ ಎನ್‌ಕೋಡಿಂಗ್ ಲಭ್ಯವಿಲ್ಲ, ಆದ್ದರಿಂದ ಎನ್‌ಕೋಡಿಂಗ್ CPU ಗೆ ಬದಲಾಯಿತು."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಲಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು > ಡಿಸ್‌ಪ್ಲೇಗಳ ಅಡಿಯಲ್ಲಿ \"ಡಿಸ್‌ಪ್ಲೇ ಸೇರಿಸಿ\" ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ AirDeskVDD ಸ್ಥಾಪಿಸಿಲ್ಲ. GDI ಸೆರೆಹಿಡಿಯುವಿಕೆಯಿಂದ ಅದರ ಪರದೆ ತೋರಿಸಲಾಗುತ್ತಿದೆ."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್‌ನ AirDeskVDD ಲಭ್ಯವಿಲ್ಲ. GDI ಸೆರೆಹಿಡಿಯುವಿಕೆಯಿಂದ ಅದರ ಪರದೆ ತೋರಿಸಲಾಗುತ್ತಿದೆ."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ AirDeskVDD ಸ್ಥಾಪಿಸಿಲ್ಲ"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್ ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇಗಳನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇ ಬದಲಾಯಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Relative mouse mode"
+msgstr "ಸಾಪೇಕ್ಷ ಮೌಸ್ ಮೋಡ್"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: ನಿರಪೇಕ್ಷ ಮೋಡ್‌ಗೆ ಬದಲಿಸಿ"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ಲಭ್ಯವಿಲ್ಲ)"
+
+msgid "Custom {size}"
+msgstr "ಕಸ್ಟಮ್ {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "ಸ್ವಯಂ"
+
+msgid "Default"
+msgstr "ಡೀಫಾಲ್ಟ್"
+
+msgid "Display {index}"
+msgstr "ಡಿಸ್‌ಪ್ಲೇ {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ... {percent}%"
+
+msgid "No video signal"
+msgstr "ವೀಡಿಯೊ ಸಿಗ್ನಲ್ ಇಲ್ಲ"
+
+msgid "Unlimited"
+msgstr "ಅನಿಯಮಿತ"
+
+msgid "Connecting..."
+msgstr "ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ..."
+
+msgid "Host blocked this screen"
+msgstr "ಹೋಸ್ಟ್ ಈ ಪರದೆ ನಿರ್ಬಂಧಿಸಿದೆ"
+
+msgid "The current capture path does not support local privacy"
+msgstr "ಪ್ರಸ್ತುತ ಸೆರೆಹಿಡಿಯುವ ಮಾರ್ಗ ಸ್ಥಳೀಯ ಗೌಪ್ಯತೆ ಬೆಂಬಲಿಸುವುದಿಲ್ಲ"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "ಗೌಪ್ಯತೆ ಬಿಡುಗಡೆಯಾಗುತ್ತಿದೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "ಗೌಪ್ಯತೆ ಅನ್ವಯಿಕೆ ಸಮಯ ಮೀರಿದೆ ಅಥವಾ ರದ್ದುಗೊಂಡಿದೆ"
+
+msgid "Unsupported file name: {detail}"
+msgstr "ಬೆಂಬಲವಿಲ್ಲದ ಫೈಲ್ ಹೆಸರು: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "ವರ್ಗಾವಣೆ ಗುರುತು ರಚಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "File transfer encryption is not supported"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಬೆಂಬಲಿತವಲ್ಲ"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 ಪ್ರಾರಂಭ ವಿಫಲ"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 ಬೆಂಬಲಿತವಲ್ಲ"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 ಲೆಕ್ಕಾಚಾರ ವಿಫಲ"
+
+msgid "Not a valid absolute file path"
+msgstr "ಮಾನ್ಯ ಸಂಪೂರ್ಣ ಫೈಲ್ ಮಾರ್ಗವಲ್ಲ"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "ಸಾಂಕೇತಿಕ ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಲಿಂಕ್ ಮಾಡಿದ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ವರ್ಗಾಯಿಸಲಾಗುವುದಿಲ್ಲ"
+
+msgid "Could not read the file"
+msgstr "ಫೈಲ್ ಓದಲಾಗಲಿಲ್ಲ"
+
+msgid "The file changed during the transfer"
+msgstr "ವರ್ಗಾವಣೆ ವೇಳೆ ಫೈಲ್ ಬದಲಾಯಿತು"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "ಇದೇ ವರ್ಗಾವಣೆ ಮತ್ತೊಂದು ಸಂಪರ್ಕದಲ್ಲಿ ನಡೆಯುತ್ತಿದೆ"
+
+msgid "The file list is too large or empty"
+msgstr "ಫೈಲ್ ಪಟ್ಟಿ ತುಂಬಾ ದೊಡ್ಡದು ಅಥವಾ ಖಾಲಿಯಿದೆ"
+
+msgid "Invalid file size"
+msgstr "ಅಮಾನ್ಯ ಫೈಲ್ ಗಾತ್ರ"
+
+msgid "The file is too large"
+msgstr "ಫೈಲ್ ತುಂಬಾ ದೊಡ್ಡದು"
+
+msgid "Invalid file information"
+msgstr "ಅಮಾನ್ಯ ಫೈಲ್ ಮಾಹಿತಿ"
+
+msgid "The total file size is too large"
+msgstr "ಒಟ್ಟು ಫೈಲ್ ಗಾತ್ರ ತುಂಬಾ ದೊಡ್ಡದು"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "ನಕಲಿ ಫೈಲ್ ಹೆಸರುಗಳು, ಅಥವಾ ಅಕ್ಷರ ಕೇಸ್‌ನಲ್ಲಿ ಮಾತ್ರ ಭಿನ್ನವಾದ ಹೆಸರುಗಳು"
+
+msgid "Invalid folder structure"
+msgstr "ಅಮಾನ್ಯ ಫೋಲ್ಡರ್ ರಚನೆ"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "ಸಂಪರ್ಕ ಮುಚ್ಚಿದೆ ಅಥವಾ ಫೈಲ್ ವರ್ಗಾವಣೆಗೆ ಅನುಮತಿಯಿಲ್ಲ"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ರದ್ದುಗೊಂಡಿದೆ. ಮುಂದುವರಿಸಲು ಮತ್ತೆ ಕಳುಹಿಸಿ"
+
+msgid "Could not create a file transfer packet"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಪ್ಯಾಕೆಟ್ ರಚಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "No file transfer path is available"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಮಾರ್ಗ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "The file transfer path is not responding"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಮಾರ್ಗ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತಿಲ್ಲ"
+
+msgid "File reception cancelled"
+msgstr "ಫೈಲ್ ಸ್ವೀಕಾರ ರದ್ದುಗೊಂಡಿದೆ"
+
+msgid "The other PC could not save the file"
+msgstr "ಇನ್ನೊಂದು PC ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "ಇನ್ನೊಂದು PC ಸ್ವೀಕೃತಿ ದೃಢೀಕರಿಸಲು ಕಾಯುವುದನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಮುಂದುವರಿಸಲು ಮತ್ತೆ ಕಳುಹಿಸಿ"
+
+msgid "Could not save the received file to disk"
+msgstr "ಸ್ವೀಕರಿಸಿದ ಫೈಲ್ ಅನ್ನು ಡಿಸ್ಕ್‌ಗೆ ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "The file list is nested too deeply"
+msgstr "ಫೈಲ್ ಪಟ್ಟಿ ತುಂಬಾ ಆಳವಾಗಿ ನೆಸ್ಟ್ ಆಗಿದೆ"
+
+msgid "Invalid recovery identifier"
+msgstr "ಅಮಾನ್ಯ ಮರುಪಡೆಯುವಿಕೆ ಗುರುತು"
+
+msgid "The saved transfer information does not match"
+msgstr "ಉಳಿಸಿದ ವರ್ಗಾವಣೆ ಮಾಹಿತಿ ಹೊಂದುವುದಿಲ್ಲ"
+
+msgid "Could not save the resume information"
+msgstr "ಮುಂದುವರಿಕೆ ಮಾಹಿತಿ ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Invalid partial file"
+msgstr "ಅಮಾನ್ಯ ಭಾಗಶಃ ಫೈಲ್"
+
+msgid "Invalid file index"
+msgstr "ಅಮಾನ್ಯ ಫೈಲ್ ಸೂಚ್ಯಂಕ"
+
+msgid "The file receive position does not match"
+msgstr "ಫೈಲ್ ಸ್ವೀಕಾರ ಸ್ಥಾನ ಹೊಂದುವುದಿಲ್ಲ"
+
+msgid "Could not open the partial file"
+msgstr "ಭಾಗಶಃ ಫೈಲ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not save the received file"
+msgstr "ಸ್ವೀಕರಿಸಿದ ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not save an empty file"
+msgstr "ಖಾಲಿ ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "The file did not arrive completely"
+msgstr "ಫೈಲ್ ಪೂರ್ಣವಾಗಿ ತಲುಪಿಲ್ಲ"
+
+msgid "File verification failed. Send again to recover"
+msgstr "ಫೈಲ್ ಪರಿಶೀಲನೆ ವಿಫಲ. ಚೇತರಿಸಲು ಮತ್ತೆ ಕಳುಹಿಸಿ"
+
+msgid "The file list has not been verified yet"
+msgstr "ಫೈಲ್ ಪಟ್ಟಿ ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ"
+
+msgid "Some files are incomplete"
+msgstr "ಕೆಲವು ಫೈಲ್‌ಗಳು ಅಪೂರ್ಣವಾಗಿವೆ"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "ಅದೇ ಹೆಸರಾಗುವ ಫೈಲ್ ಈ PC ಯಲ್ಲಿ ಈಗಾಗಲೇ ಇದೆ"
+
+msgid "Could not create the received folder"
+msgstr "ಸ್ವೀಕೃತ ಫೋಲ್ಡರ್ ರಚಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not publish the received file"
+msgstr "ಸ್ವೀಕರಿಸಿದ ಫೈಲ್ ಪ್ರಕಟಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not deliver the received files"
+msgstr "ಸ್ವೀಕರಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ತಲುಪಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "ಸ್ವೀಕರಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ ಇಡಲಾಗಲಿಲ್ಲ"
+
+msgid "Another file transfer is in progress"
+msgstr "ಮತ್ತೊಂದು ಫೈಲ್ ವರ್ಗಾವಣೆ ನಡೆಯುತ್ತಿದೆ"
+
+msgid "The file list size or order is invalid"
+msgstr "ಫೈಲ್ ಪಟ್ಟಿ ಗಾತ್ರ ಅಥವಾ ಕ್ರಮ ಅಮಾನ್ಯ"
+
+msgid "Duplicate file list"
+msgstr "ನಕಲಿ ಫೈಲ್ ಪಟ್ಟಿ"
+
+msgid "Invalid restart request"
+msgstr "ಅಮಾನ್ಯ ಮರುಪ್ರಾರಂಭ ವಿನಂತಿ"
+
+msgid "Could not reset the partial file"
+msgstr "ಭಾಗಶಃ ಫೈಲ್ ಮರುಹೊಂದಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Invalid save confirmation position"
+msgstr "ಅಮಾನ್ಯ ಉಳಿಕೆ ದೃಢೀಕರಣ ಸ್ಥಾನ"
+
+msgid "Unsupported file transfer request"
+msgstr "ಬೆಂಬಲವಿಲ್ಲದ ಫೈಲ್ ವರ್ಗಾವಣೆ ವಿನಂತಿ"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "ಫೈಲ್ ಸ್ವೀಕಾರ ಸರತಿ ತುಂಬಿದೆ. ಮುಂದುವರಿಸಲು ಮತ್ತೆ ಕಳುಹಿಸಿ"
+
+msgid "Could not save the recovery identifier"
+msgstr "ಮರುಪಡೆಯುವಿಕೆ ಗುರುತು ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "ಉಳಿಸಿದ ಮರುಪಡೆಯುವಿಕೆ ಗುರುತು ಅಮಾನ್ಯ"
+
+msgid "A file transfer is already in progress"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ"
+
+msgid "The file list is too large"
+msgstr "ಫೈಲ್ ಪಟ್ಟಿ ತುಂಬಾ ದೊಡ್ಡದು"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "ಸಾಮಾನ್ಯ ಫೈಲ್‌ಗಳು ಮತ್ತು ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಮಾತ್ರ ವರ್ಗಾಯಿಸಬಹುದು"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "10,000 ವರೆಗೆ ಫೈಲ್‌ಗಳು ಮತ್ತು ಫೋಲ್ಡರ್‌ಗಳನ್ನು ವರ್ಗಾಯಿಸಬಹುದು"
+
+msgid "The source folder path changed"
+msgstr "ಮೂಲ ಫೋಲ್ಡರ್ ಮಾರ್ಗ ಬದಲಾಯಿತು"
+
+msgid "Unsupported source name"
+msgstr "ಬೆಂಬಲವಿಲ್ಲದ ಮೂಲ ಹೆಸರು"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "ಇನ್ನೊಂದು PC ಅಮಾನ್ಯ ಮುಂದುವರಿಕೆ ಸ್ಥಾನ ವರದಿ ಮಾಡಿದೆ"
+
+msgid "Could not open the file to send"
+msgstr "ಕಳುಹಿಸುವ ಫೈಲ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ"
+
+msgid "Invalid save confirmation response"
+msgstr "ಅಮಾನ್ಯ ಉಳಿಕೆ ದೃಢೀಕರಣ ಪ್ರತಿಕ್ರಿಯೆ"
+
+msgid "File transfer cancelled"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ರದ್ದುಗೊಂಡಿದೆ"
+
+msgid "Invalid file save confirmation response"
+msgstr "ಅಮಾನ್ಯ ಫೈಲ್ ಉಳಿಕೆ ದೃಢೀಕರಣ ಪ್ರತಿಕ್ರಿಯೆ"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "ಫೋಲ್ಡರ್‌ಗಳನ್ನು ವರ್ಗಾಯಿಸಲು ಎರಡೂ PC ಗಳಲ್ಲಿ ಆ್ಯಪ್ ಅನ್ನು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಗೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಫೈಲ್‌ಗಳು. ಕಳುಹಿಸುವ ಮೊದಲು ZIP ಆಗಿ ಕಂಪ್ರೆಸ್ ಮಾಡಲು ಶಿಫಾರಸು. ಆಯ್ಕೆಮಾಡಿದವು: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} ಫೈಲ್/ಫೋಲ್ಡರ್ ಉಳಿಸಲಾಗಿದೆ · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಕಳುಹಿಸಲಾಗಿದೆ. ಹಳೆಯ ಸಾಧನಗಳು ಉಳಿಕೆ ದೃಢೀಕರಿಸದಿರಬಹುದು · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ಯಾವುದೇ ಫೈಲ್ ವರ್ಗಾವಣೆ ಪ್ರಾರಂಭವಾಗಿಲ್ಲ. ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಫೈಲ್‌ಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆಯೇ ಪರಿಶೀಲಿಸಿ."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ಫೈಲ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಫೈಲ್‌ಗಳನ್ನು ನಕಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ಹೋಸ್ಟ್ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಓದಲಾಗಲಿಲ್ಲ. ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೆ ನಕಲಿಸಿ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "ನಕಲಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ಹೋಸ್ಟ್ ಪ್ರವೇಶಿಸಲಾಗಲಿಲ್ಲ. ಫೈಲ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "ಪ್ರತಿ ವರ್ಗಾವಣೆಗೆ ಗರಿಷ್ಠ 256 ಫೈಲ್‌ಗಳು ಅಥವಾ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Sign in on the host and try again."
+msgstr "ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "ಹೋಸ್ಟ್ ಫೈಲ್ ವರ್ಗಾವಣೆ ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Requested clipboard files from the host"
+msgstr "ಹೋಸ್ಟ್‌ನಿಂದ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಫೈಲ್‌ಗಳನ್ನು ಕೋರಲಾಗಿದೆ"
+
+msgid "Could not request clipboard files"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಫೈಲ್‌ಗಳನ್ನು ಕೋರಲಾಗಲಿಲ್ಲ"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "ಸಂಪರ್ಕಿತ ರಿಮೋಟ್ PC ಗೆ ಮಾತ್ರ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಕಳುಹಿಸಬಹುದು"
+
+msgid "The file transfer connection was closed"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಸಂಪರ್ಕ ಮುಚ್ಚಿದೆ"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "ಇನ್ನೊಂದು PC ಫೋಲ್ಡರ್ ವರ್ಗಾವಣೆ ಬೆಂಬಲಿಸುವುದಿಲ್ಲ. \"ZIP ಆಗಿ ಕಳುಹಿಸಿ\" ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Files received. Ready to paste"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸಲಾಗಿದೆ. ಅಂಟಿಸಲು ಸಿದ್ಧ"
+
+msgid "Verifying received files…"
+msgstr "ಸ್ವೀಕರಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Receiving files…"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "ರಿಮೋಟ್ PC ಯಲ್ಲಿ ಉಳಿಕೆ ದೃಢೀಕರಿಸಲಾಗುತ್ತಿದೆ… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "ಫೋಲ್ಡರ್ ತೆರೆಯಿರಿ"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "ಪರದೆ ರೆಕಾರ್ಡಿಂಗ್‌ಗೆ Pro ಅಥವಾ ಅದಕ್ಕಿಂತ ಮೇಲಿನದು ಅಗತ್ಯ"
+
+msgid "Timed out checking the privacy connection"
+msgstr "ಗೌಪ್ಯತೆ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸುವಾಗ ಸಮಯ ಮೀರಿದೆ"
+
+msgid "Privacy mode was turned off locally"
+msgstr "ಗೌಪ್ಯತೆ ಮೋಡ್ ಅನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಆಫ್ ಮಾಡಲಾಗಿದೆ"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "ಗೌಪ್ಯತಾ ಪರದೆ ಹೊದಿಕೆ ಅನ್ವಯಿಸಲಾಗಲಿಲ್ಲ. Windows ದೋಷ: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "ಗೌಪ್ಯತಾ ಪರದೆ ಹೊದಿಕೆ ತೆಗೆದಿರುವುದನ್ನು ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "ಗೌಪ್ಯತಾ ಪರದೆ ಹೊದಿಕೆ ತೆಗೆದಿರುವುದನ್ನು ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Windows ಸೇವೆಯ ಮೂಲಕ ಹಂಚುವಾಗ ಗೌಪ್ಯತೆ ಮೋಡ್ ಲಭ್ಯ"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ಈ ಹೋಸ್ಟ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಸ್ಥಳೀಯ ಪರದೆ ಗೌಪ್ಯತೆ ಬೆಂಬಲಿಸುವುದಿಲ್ಲ"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "ಗೌಪ್ಯತೆ ಸಂಪರ್ಕ ಅವಧಿ ಮುಗಿದಿದೆ, ಆದ್ದರಿಂದ ಪರದೆ ಹೊದಿಕೆ ತೆಗೆಯಲಾಗಿದೆ"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "ಪರದೆ ಹೊದಿಕೆಯನ್ನು ಸೆರೆಹಿಡಿಯುವಿಕೆಯಿಂದ ಹೊರಗಿಡಲಾಗದ ಕಾರಣ ಗೌಪ್ಯತೆ ಆಫ್ ಮಾಡಲಾಗಿದೆ"
+
+msgid "No monitor is available for the screen cover"
+msgstr "ಪರದೆ ಹೊದಿಕೆಗೆ ಮಾನಿಟರ್ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "Could not create the screen cover window"
+msgstr "ಪರದೆ ಹೊದಿಕೆ ವಿಂಡೋ ರಚಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "ಲಾಗಿನ್ ಸೆಷನ್ ಬದಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಪರದೆ ಹೊದಿಕೆ ತೆಗೆಯಲಾಗಿದೆ"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "ಮಾನಿಟರ್ ಕಾನ್ಫಿಗರೇಶನ್ ಬದಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಪರದೆ ಹೊದಿಕೆ ತೆಗೆಯಲಾಗಿದೆ"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk ಗೌಪ್ಯತೆ ಮೋಡ್\nಪರದೆ ಮಾತ್ರ ಮರೆಮಾಡಲಾಗಿದೆ · ಕೀಬೋರ್ಡ್ ಮತ್ತು ಮೌಸ್ ಇನ್‌ಪುಟ್ ಅನುಮತಿ\nಆಫ್ ಮಾಡಲು: ರಿಮೋಟ್ ಟೂಲ್‌ಬಾರ್‌ನಲ್ಲಿ ಗೌಪ್ಯತೆ ಮೋಡ್ ಸ್ವಿಚ್ ಆಫ್ ಮಾಡಿ"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del AirdeskService ಒಡೆತನದ ಹೋಸ್ಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ಲಭ್ಯ"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows software SAS ನೀತಿ Services ಅನುಮತಿಸಬೇಕು"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del Windows ಸೇವಾ ಹೋಸ್ಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ಬೆಂಬಲಿತ"
+
+msgid "Allow remote file access"
+msgstr "ರಿಮೋಟ್ ಫೈಲ್ ಪ್ರವೇಶ ಅನುಮತಿಸಿ"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ಇವನ್ನು ಪ್ರವೇಶಿಸಲಾಗಲಿಲ್ಲ: {folders}. System Settings → Privacy & Security → Files & Folders ನಲ್ಲಿ ಈ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ. ಟರ್ಮಿನಲ್ ಪ್ರವೇಶ ಸಕ್ರಿಯವಾಗಿರುತ್ತದೆ; ಫೈಲ್ ಬ್ರೌಸಿಂಗ್ ಮತ್ತು ಕಮಾಂಡ್‌ಗಳು ನೀವು ಅನುಮತಿಸಿದ ಸ್ಥಳಗಳನ್ನು ಮಾತ್ರ ಬಳಸಬಹುದು. ಇತರ ರಕ್ಷಿತ ಸ್ಥಳಗಳಿಗೆ Full Disk Access ಐಚ್ಛಿಕ; ಅದನ್ನು System Settings ನಲ್ಲಿ ನೀವೇ ಸಕ್ರಿಯಗೊಳಿಸಬೇಕು."
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+msgid "Later"
+msgstr "ನಂತರ"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+msgid "Permission needed for file transfer"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆಗೆ ಅನುಮತಿ ಅಗತ್ಯ"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk ನಿಮ್ಮ Downloads ಫೋಲ್ಡರ್ (Downloads/AirDesk) ಮೂಲಕ ಫೈಲ್ ಕಳುಹಿಸುತ್ತದೆ ಮತ್ತು ಸ್ವೀಕರಿಸುತ್ತದೆ. System Settings → Privacy & Security → Files & Folders ನಲ್ಲಿ AirDesk ಗೆ Downloads ಅನುಮತಿಸಿ."
+
+msgid "Open settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "ಈ ಕೋಡ್, ವಿಫಲ ಹಂತ ಮತ್ತು ವಿವರವಾದ ಕಾರಣವನ್ನು ವರದಿ ಮಾಡಿ."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "ನಿಮ್ಮ ಸೈನ್ ಇನ್ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "ಹೋಸ್ಟ್‌ನ ಪ್ರವೇಶ, ಶ್ರೇಣಿ ಮತ್ತು ಅನುಮೋದನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅದರ ಮಾಲೀಕರೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು AirDesk ಸರ್ವರ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "ಕಂಪ್ಯೂಟರ್ ಪಟ್ಟಿ ರಿಫ್ರೆಶ್ ಮಾಡಿ ಹೋಸ್ಟ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದು ಹಂಚುತ್ತಿದೆಯೇ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "ಸಂಪರ್ಕ ವಿನಂತಿ ಪರಿಶೀಲಿಸಲು ಹೋಸ್ಟ್ ಮಾಲೀಕರನ್ನು ಕೇಳಿ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "ವಿನಂತಿ ಅನುಮೋದಿಸಲು ಹೋಸ್ಟ್ ಮಾಲೀಕರು ಲಭ್ಯರಿರುವಾಗ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "ಪ್ರತಿಕ್ರಿಯೆಯ ಕಾರಣ ದಾಖಲಿಸಿ ಮತ್ತು ಆ್ಯಪ್ ಹಾಗೂ ಸರ್ವರ್ ಆವೃತ್ತಿಗಳು ಹೊಂದುತ್ತವೆಯೇ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "ಇದೇ ನೆಟ್‌ವರ್ಕ್ ಬಳಸಿ ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಇಮೇಲ್ ಪರಿಶೀಲನೆ ಲಿಂಕ್ ತೆರೆಯಿರಿ, ನಂತರ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಲಿಂಕ್ 15 ನಿಮಿಷಗಳವರೆಗೆ ಮಾನ್ಯ."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "ಪರಿಶೀಲನೆ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಕಾಯ್ದು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಸಂಪರ್ಕಿಸಲು ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಒಳಬರುವ ಸಂಪರ್ಕಗಳು ಲಭ್ಯವಾಗಿಯೇ ಇರುತ್ತವೆ."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "ನಿಮ್ಮ ಲಾಗಿನ್ ಅವಧಿ ಮುಗಿದಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್‌ನ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ ಪರಿಶೀಲಿಸಿ, ಸಿಸ್ಟಮ್ ಗಡಿಯಾರ ಸಿಂಕ್ ಮಾಡಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "ಎರಡೂ PC ಗಳಲ್ಲಿ LAN ಅನ್ವೇಷಣೆ ಮತ್ತು STUN/NAT ವೀಕ್ಷಣೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. STUN ವೈಫಲ್ಯ ಮಾತ್ರದಿಂದ UDP ನಿರ್ಬಂಧಿತ ಎಂದು ಸಾಬೀತಾಗುವುದಿಲ್ಲ."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "ಎರಡೂ PC ಗಳಲ್ಲಿ ಹೋಸ್ಟ್, ರೂಟ್ ಮತ್ತು ಆ್ಯಪ್-ನಿರ್ದಿಷ್ಟ UDP ಫೈರ್‌ವಾಲ್ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "ಪಂಚ್ ಪ್ರೋಬ್‌ಗಳ ನಂತರ ನೇರ UDP ಸಂಪರ್ಕ ಪ್ರಯತ್ನದ ಸಮಯ ಮೀರಿದೆ. ಮರುಪ್ರಯತ್ನಿಸಿ ಎರಡೂ ಸಾಧನಗಳ ಸಂಪರ್ಕ ಲಾಗ್‌ಗಳು ಮತ್ತು ನೆಟ್‌ವರ್ಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹೋಲಿಸಿ. ಸಮಯ ಮೀರುವಿಕೆ ಅದರ ಕಾರಣ ಅಥವಾ ಹೊಣೆಯಾದ ಸಾಧನವನ್ನು ಗುರುತಿಸುವುದಿಲ್ಲ."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "ಎರಡೂ ಕಡೆಯ ಹ್ಯಾಂಡ್‌ಶೇಕ್ ಮತ್ತು ಗುರುತು ಲಾಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "ಹೋಸ್ಟ್ ಗುರುತು ಮತ್ತು ಸೆಷನ್ ದೃಢೀಕರಣ ಪರಿಶೀಲಿಸಿ. ಪ್ರಮಾಣಪತ್ರ ಪರಿಶೀಲನೆ ಬೈಪಾಸ್ ಮಾಡಬೇಡಿ."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "ಕೋರಿದ UDP ಪೋರ್ಟ್ ಯಾವ ಸ್ಥಳೀಯ ಪ್ರಕ್ರಿಯೆಯ ಬಳಿ ಇದೆ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಲಭ್ಯ ಪೋರ್ಟ್‌ನೊಂದಿಗೆ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "ಹೋಸ್ಟ್ ನಿಂತಿದೆಯೇ ಅಥವಾ ಯಾವುದಾದರೂ ನೆಟ್‌ವರ್ಕ್ ಬದಲಾಗಿದೆಯೇ ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮರುಸಂಪರ್ಕಿಸಿ."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "ರಿಮೋಟ್ ಸೆಷನ್ ಅಧಿಕಾರ ಅವಧಿ ಮುಗಿದಿದೆ ಅಥವಾ ಹಿಂಪಡೆಯಲಾಗಿದೆ. ಪ್ರವೇಶವನ್ನು ಮತ್ತೆ ಪರಿಶೀಲಿಸಲು ಮರುಸಂಪರ್ಕಿಸಿ."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "ವಿವರವಾದ ಕಾರಣದಲ್ಲಿ ಕ್ಲೈಂಟ್ GPU ಡ್ರೈವರ್ ಮತ್ತು ರೆಂಡರರ್ ಬ್ಯಾಕೆಂಡ್ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "ಕ್ಲೈಂಟ್ ಕೊಡೆಕ್ ರನ್‌ಟೈಮ್ ಮತ್ತು GPU ಬೆಂಬಲ ಪರಿಶೀಲಿಸಿ; ಬೆಂಬಲಿತ ಕೊಡೆಕ್ ಮತ್ತು ಪಿಕ್ಸೆಲ್ ಫಾರ್ಮ್ಯಾಟ್ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಡಿಸ್‌ಪ್ಲೇ, ಪರದೆ ಸೆರೆಹಿಡಿಯುವ ಅನುಮತಿ ಮತ್ತು ಸೆರೆಹಿಡಿಯುವ ಬ್ಯಾಕೆಂಡ್ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "ಹೋಸ್ಟ್ ಎನ್‌ಕೋಡರ್ ರನ್‌ಟೈಮ್ ಮತ್ತು ಡ್ರೈವರ್ ಪರಿಶೀಲಿಸಿ; ಬೆಂಬಲಿತ ರೆಸಲ್ಯೂಶನ್, ಕೊಡೆಕ್ ಮತ್ತು HDR ಸೆಟ್ಟಿಂಗ್‌ಗಳೊಂದಿಗೆ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "ಹೋಸ್ಟ್ VDD ಡ್ರೈವರ್, ಡಿಸ್‌ಪ್ಲೇ ಟೊಪಾಲಜಿ ಮತ್ತು ADD/SELECT ಸ್ವೀಕೃತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "ಹೋಸ್ಟ್ ಸೆರೆಹಿಡಿಯುವಿಕೆ/ಎನ್‌ಕೋಡ್/ಕಳುಹಿಸುವ ಕೌಂಟರ್‌ಗಳನ್ನು ಕ್ಲೈಂಟ್ ಸ್ವೀಕಾರ ಕೌಂಟರ್‌ಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "ಕ್ಲೈಂಟ್‌ನಲ್ಲಿ ಪ್ಯಾಕೆಟ್ ನಷ್ಟ, ಫ್ರೇಮ್ ಜೋಡಣೆ ಮತ್ತು ಹಳೆಯ-ಫ್ರೇಮ್ ಕೌಂಟರ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "ಜೋಡಿಸಿದ ಮತ್ತು ಡಿಕೋಡ್ ಮಾಡಿದ ಫ್ರೇಮ್ ಕೌಂಟರ್‌ಗಳನ್ನು ಹೋಲಿಸಿ ಡಿಕೋಡರ್ ದೋಷ ಪರೀಕ್ಷಿಸಿ."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "ರೆಂಡರ್ ಮಾಡಿದ ಫ್ರೇಮ್ ಕೌಂಟರ್‌ಗಳು, ಕ್ಲೈಂಟ್ ವಿಂಡೋ ಮತ್ತು GPU ಪ್ರದರ್ಶನ ದೋಷಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "ಆಡಿಯೊ ಸಾಧನ ಆಯ್ಕೆ, ಅನುಮತಿಗಳು ಮತ್ತು ಸೆರೆಹಿಡಿಯುವಿಕೆ/ಪ್ಲೇಬ್ಯಾಕ್ ದೋಷ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "ಇನ್‌ಪುಟ್ ಅನುಮತಿಗಳು ಮತ್ತು ಹೋಸ್ಟ್ ಇಂಟರಾಕ್ಟಿವ್ ಇನ್‌ಪುಟ್ ಸಹಾಯಕವನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "ಹೋಸ್ಟ್ ViGEmBus ಡ್ರೈವರ್ ಮತ್ತು ವರ್ಚುವಲ್ ಕಂಟ್ರೋಲರ್ ಸಂಪರ್ಕ ಫಲಿತಾಂಶ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "OS ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಕಾರಣದಲ್ಲಿ ಹೆಸರಿಸಿದ ಅನುಮತಿ ನೀಡಿ, ನಂತರ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "ಸ್ಥಾಪಿತ ಕಾರ್ಯಗತಗೊಳಿಸಬಹುದಾದ ಫೈಲ್ ಮತ್ತು ರನ್‌ಟೈಮ್ ಫೈಲ್‌ಗಳು ಲಭ್ಯವಿವೆಯೇ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "ಚೈಲ್ಡ್ ಪ್ರಕ್ರಿಯೆ ಲಾಗ್ ಮತ್ತು ಕ್ರ್ಯಾಶ್ ವರದಿ ಸಂಗ್ರಹಿಸಿ; ಕೊನೆಯ ಹಂತ ಕೇವಲ ಅವಲೋಕನ."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "ಕೊನೆಯ ಹಂತ ಮತ್ತು ಅದರ ಕೌಂಟರ್‌ಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ; ಮರುಪ್ರಯತ್ನಿಸುವ ಮೊದಲು ಚೈಲ್ಡ್ ಪ್ರಕ್ರಿಯೆ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "ಸೆಟ್ಟಿಂಗ್ ಮೌಲ್ಯ, ಸಾಧನ ಬೆಂಬಲ ಮತ್ತು ಹೋಸ್ಟ್ ಸ್ವೀಕೃತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "ಸಂಗ್ರಹ ಸ್ಥಳ ಮತ್ತು AirDesk ಸ್ಥಿತಿ ಡೈರೆಕ್ಟರಿ ಪ್ರವೇಶ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "ಹೋಸ್ಟ್ ಸೇವೆ/ಪ್ರಕ್ರಿಯೆ ಲಾಗ್ ಮತ್ತು ವಿಫಲವಾದ ಪ್ರಾರಂಭಿಕ ಘಟಕ ಪರಿಶೀಲಿಸಿ."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "ಹಂತ ವರದಿಯಾಗಿಲ್ಲ"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಪ್ರಾರಂಭ"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "ಸೈನ್ ಇನ್ ಪರಿಶೀಲನೆ"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "ಹೋಸ್ಟ್ ಹುಡುಕಾಟ"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "ನೆಟ್‌ವರ್ಕ್ ಮಾರ್ಗ ಅನ್ವೇಷಣೆ"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "ಸರ್ವರ್ ಸೆಷನ್ ದೃಢೀಕರಣ"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "ಹೋಸ್ಟ್ ಅನುಮೋದನೆ"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "ಹೋಸ್ಟ್ ಗುರುತು ಪರಿಶೀಲನೆ"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "ನೇರ UDP ಸಂಪರ್ಕ / ಸುರಕ್ಷಿತ ಹ್ಯಾಂಡ್‌ಶೇಕ್"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "ರಿಮೋಟ್ ವಿಂಡೋ ಆರಂಭೀಕರಣ"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "ವೀಡಿಯೊ ಡಿಕೋಡರ್ ಆರಂಭೀಕರಣ"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "ಆಡಿಯೊ ಆರಂಭೀಕರಣ"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "ಇನ್‌ಪುಟ್ ಆರಂಭೀಕರಣ"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "ವರ್ಚುವಲ್ ಡಿಸ್‌ಪ್ಲೇ ಆಯ್ಕೆ"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "ಮೊದಲ ವೀಡಿಯೊ ಪ್ಯಾಕೆಟ್"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "ವೀಡಿಯೊ ಫ್ರೇಮ್ ಮರುಜೋಡಣೆ"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "ಮೊದಲ ಡಿಕೋಡ್ ಮಾಡಿದ ಫ್ರೇಮ್"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "ಮೊದಲ ಫ್ರೇಮ್ ಪ್ರದರ್ಶನ"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "ಸ್ಟ್ರೀಮಿಂಗ್"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "ಲಾಗ್‌ಗಳನ್ನು ಕಳುಹಿಸಲು HTTPS API ವಿಳಾಸ ಅಗತ್ಯ. ಸರ್ವರ್ ಕಾನ್ಫಿಗರೇಶನ್ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Check your sign-in and try again."
+msgstr "ನಿಮ್ಮ ಸೈನ್ ಇನ್ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Too many reports. Please try again later."
+msgstr "ತುಂಬಾ ವರದಿಗಳು. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "ಅಪ್‌ಲೋಡ್ ತುಂಬಾ ದೊಡ್ಡದು. ಈ ಸಂವಾದ ಮುಚ್ಚಿ ಹೊಸ ವರದಿ ಸಿದ್ಧಪಡಿಸಿ."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "ಸರ್ವರ್ ಈ ವರದಿ ಅಥವಾ ಸಮ್ಮತಿ ಆವೃತ್ತಿಯನ್ನು ಮಾನ್ಯಗೊಳಿಸಲಾಗಲಿಲ್ಲ. ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ ಮರುಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ಲಾಗ್ ಸಲ್ಲಿಕೆ ಲಭ್ಯವಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "ತಲುಪಿಕೆ ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮರುಪ್ರಯತ್ನಿಸಿ. ವರದಿ ಈಗಾಗಲೇ ತಲುಪಿರಬಹುದು."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "ಆ್ಯಪ್ ಲಾಗ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಸಮಸ್ಯೆ ಮರುಸೃಷ್ಟಿಸಿ ಈ ಸಂವಾದ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "ಲಾಗ್‌ಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗಲಿಲ್ಲ. ಈ ಸಂವಾದ ಮುಚ್ಚಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "ಬ್ರೌಸರ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ. {url} ಗೆ ಭೇಟಿ ನೀಡಿ."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "ವಿವರಣೆಯನ್ನು 1,000 UTF-8 ಬೈಟ್‌ಗಳ ಒಳಗೆ ಇರಿಸಿ."
+
+msgid "Logs exceed the upload limit."
+msgstr "ಲಾಗ್‌ಗಳು ಅಪ್‌ಲೋಡ್ ಮಿತಿ ಮೀರಿವೆ."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "ಬೆಂಬಲ ಡೇಟಾ ಉಳಿಸಲಾಗಲಿಲ್ಲ.\n\nಪೋರ್ಟಬಲ್ ಫೈಲ್ ಅನ್ನು ಡೆಸ್ಕ್‌ಟಾಪ್‌ನಂತಹ ಬರೆಯಬಹುದಾದ ಸಾಮಾನ್ಯ ಫೋಲ್ಡರ್‌ಗೆ ಸರಿಸಿ ಮತ್ತೆ ಚಲಾಯಿಸಿ. ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ, ಕೆಳಗಿನ ನಿರ್ಗಮನ ಕೋಡ್ ಅನ್ನು ಬೆಂಬಲ ತಂಡಕ್ಕೆ ನೀಡಿ."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support ಈ ಫೋಲ್ಡರ್‌ನಿಂದ ಈಗಾಗಲೇ ಚಲಿಸುತ್ತಿದೆ.\n\nಅದರ ತೆರೆದಿರುವ ವಿಂಡೋಗೆ ಹಿಂತಿರುಗಿ. ಮರುಪ್ರಾರಂಭಿಸಲು, ಮತ್ತೆ ಚಲಾಯಿಸುವ ಮೊದಲು ಆ ವಿಂಡೋದಿಂದ ಈಗಿರುವ ಪ್ರೋಗ್ರಾಂನಿಂದ ನಿರ್ಗಮಿಸಿ."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ಅನಿರೀಕ್ಷಿತ ದೋಷ ಎದುರಿಸಿತು.\n\nಈ ವಿಂಡೋ ಮುಚ್ಚಿ AirDesk Support ಮತ್ತೆ ಚಲಾಯಿಸಿ. ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ, ಕೆಳಗಿನ ನಿರ್ಗಮನ ಕೋಡ್ ಅನ್ನು ಬೆಂಬಲ ತಂಡಕ್ಕೆ ನೀಡಿ."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ.\n\nಈ ವಿಂಡೋ ಮುಚ್ಚಿ, ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಿಂದ ಪೋರ್ಟಬಲ್ ಫೈಲ್ ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಚಲಾಯಿಸಿ. ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ, ಕೆಳಗಿನ ನಿರ್ಗಮನ ಕೋಡ್ ಅನ್ನು ಬೆಂಬಲ ತಂಡಕ್ಕೆ ನೀಡಿ."
+
+msgid "Exit code: {code}"
+msgstr "ನಿರ್ಗಮನ ಕೋಡ್: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "ಹೋಸ್ಟ್‌ನೊಂದಿಗಿನ ಸಂಪರ್ಕ ಕೊನೆಗೊಂಡಿದೆ"
+
+msgid "Product feature approval is turned off."
+msgstr "ಉತ್ಪನ್ನ ವೈಶಿಷ್ಟ್ಯ ಅನುಮೋದನೆ ಆಫ್ ಆಗಿದೆ."
+
+msgid "Ad · {sponsor}"
+msgstr "ಜಾಹೀರಾತು · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · ಜಾಹೀರಾತು"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9-ಅಂಕಿಯ AirDesk ಸಂಖ್ಯೆ ನಮೂದಿಸಿ."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "ಸಂಖ್ಯೆ ಕಂಡುಬಂದಿಲ್ಲ ಅಥವಾ ನಿಮಗೆ ಸಂಪರ್ಕಿಸುವ ಅನುಮತಿಯಿಲ್ಲ."
+
+msgid "Computer not found."
+msgstr "ಕಂಪ್ಯೂಟರ್ ಕಂಡುಬಂದಿಲ್ಲ."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "ಹೋಸ್ಟ್ ಈ ಫ್ರೇಮ್ ದರದಲ್ಲಿ ವೀಡಿಯೊ ಕಳುಹಿಸಲಾಗದು; ಪ್ರಸ್ತುತ ಫ್ರೇಮ್ ದರ ಉಳಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "ಹೋಸ್ಟ್ ಕೋರಿದ ಫ್ರೇಮ್ ದರದಲ್ಲಿ ವೀಡಿಯೊ ಕಳುಹಿಸಲಾಗದು; ಕಡಿಮೆ ಫ್ರೇಮ್ ದರ ಬಳಸಲಾಗುತ್ತಿದೆ"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "ಈ ಫ್ರೇಮ್ ದರಕ್ಕೆ ಪ್ರತಿ ವೀಕ್ಷಕರಿಗೂ Pro ಅಗತ್ಯ; ಪ್ರಸ್ತುತ ಫ್ರೇಮ್ ದರ ಉಳಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk ಅನುಮತಿಸಿ"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk ಅನ್ನು ಪಟ್ಟಿಗೆ ಎಳೆಯಿರಿ"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "ಐಕಾನ್ ಅನ್ನು System Settings ನ ಆ್ಯಪ್ ಪಟ್ಟಿಯಲ್ಲಿ ಬಿಡಿ, ನಂತರ ಅದರ ಸ್ವಿಚ್ ಆನ್ ಮಾಡಿ."
+
+msgid "More options"
+msgstr "ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "ಸ್ವಯಂ ಮೋಡ್ ಎರಡೂ ಸಾಧನಗಳು ಹಾರ್ಡ್‌ವೇರ್‌ನಲ್ಲಿ ಬೆಂಬಲಿಸುವ ಕೊಡೆಕ್ ಆಯ್ಕೆಮಾಡುತ್ತದೆ: HEVC, ನಂತರ AV1, ನಂತರ H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "ಸ್ವಯಂ"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "ಆಫ್: ಡಿಸ್‌ಪ್ಲೇ ರಿಫ್ರೆಶ್ ಸ್ಟ್ರೀಮ್ FPS ನ ಕನಿಷ್ಠ 2x ಇರಬೇಕು"
+
+msgid "Off: video is larger than 1080p"
+msgstr "ಆಫ್: ವೀಡಿಯೊ 1080p ಗಿಂತ ದೊಡ್ಡದು"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "ಆಫ್: 8-ಬಿಟ್ SDR ವೀಡಿಯೊ ಅಗತ್ಯ"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "ಆಫ್: ಸ್ಟ್ರೀಮ್ FPS 30-120 ಇರಬೇಕು"
+
+msgid "Off: display clock unavailable"
+msgstr "ಆಫ್: ಡಿಸ್‌ಪ್ಲೇ ಗಡಿಯಾರ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "ರಿಮೋಟ್ PC ಸೈನ್ ಇನ್ ಆಗಿರುವ ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗೆ ಬದಲಾಗುತ್ತಿದೆ. ಮರುಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ..."
+
+msgid "Up to 4× stream FPS"
+msgstr "ಸ್ಟ್ರೀಮ್ FPS ನ 4× ವರೆಗೆ"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ಅಥವಾ ಕಡಿಮೆ · 8-ಬಿಟ್ SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "ಆಫ್: ವೀಡಿಯೊ 4K ಗಿಂತ ದೊಡ್ಡದು"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "ಡ್ರೈವರ್ ಸ್ವೀಕರಿಸುವವರೆಗೆ LS1 ಬಳಸುತ್ತದೆ"
+
+msgid "Not allowed on this computer:"
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಅನುಮತಿಯಿಲ್ಲ:"
+
+msgid "keyboard and mouse"
+msgstr "ಕೀಬೋರ್ಡ್ ಮತ್ತು ಮೌಸ್"
+
+msgid "audio"
+msgstr "ಆಡಿಯೊ"
+
+msgid "clipboard"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್"
+
+msgid "file transfer"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ಕೆಲವು ಐಟಂಗಳನ್ನು ಅಳಿಸಲಾಗಲಿಲ್ಲ. ಉಳಿದಿರುವುದನ್ನು ನೋಡಲು ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "ಐಟಂ ಅಳಿಸಲಾಗಲಿಲ್ಲ. ಅದು ಮತ್ತೊಂದು ಪ್ರೋಗ್ರಾಂನಲ್ಲಿ ತೆರೆದಿರಬಹುದು."
+
+msgid "This folder has too many items for this action."
+msgstr "ಈ ಕ್ರಿಯೆಗೆ ಈ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ತುಂಬಾ ಐಟಂಗಳಿವೆ."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "ಈ ಕ್ರಿಯೆ ಬಳಸಲು ಹೋಸ್ಟ್‌ನಲ್ಲಿ AirDesk ಅಪ್‌ಡೇಟ್ ಮಾಡಿ."
+
+msgid "This file is not text and cannot be edited."
+msgstr "ಈ ಫೈಲ್ ಪಠ್ಯವಲ್ಲ; ಸಂಪಾದಿಸಲಾಗದು."
+
+msgid "This file's text encoding is not supported."
+msgstr "ಈ ಫೈಲ್‌ನ ಪಠ್ಯ ಎನ್‌ಕೋಡಿಂಗ್ ಬೆಂಬಲಿತವಲ್ಲ."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB ಗಿಂತ ದೊಡ್ಡ ಫೈಲ್‌ಗಳನ್ನು ಸಂಪಾದಿಸಲಾಗದು."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "ಕೆಲವು ಅಕ್ಷರಗಳನ್ನು ಈ ಫೈಲ್‌ನ ಎನ್‌ಕೋಡಿಂಗ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗದು."
+
+msgid "Choose a file."
+msgstr "ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Deleting…"
+msgstr "ಅಳಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Deleted"
+msgstr "ಅಳಿಸಲಾಗಿದೆ"
+
+msgid "Deleted {count} items"
+msgstr "{count} ಐಟಂಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ"
+
+msgid "Duplicating…"
+msgstr "ನಕಲು ಮಾಡಲಾಗುತ್ತಿದೆ…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} ಎಂದು ನಕಲು ಮಾಡಲಾಗಿದೆ"
+
+msgid "Opening…"
+msgstr "ತೆರೆಯಲಾಗುತ್ತಿದೆ…"
+
+msgid "Saving…"
+msgstr "ಉಳಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Saved"
+msgstr "ಉಳಿಸಲಾಗಿದೆ"
+
+msgid "Another file operation is running."
+msgstr "ಮತ್ತೊಂದು ಫೈಲ್ ಕಾರ್ಯಾಚರಣೆ ನಡೆಯುತ್ತಿದೆ."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "ಸಾಲು {line}/{lines}, ಕಾಲಮ್ {column}"
+
+msgid "The cut buffer is empty"
+msgstr "ಕತ್ತರಿಸುವ ಬಫರ್ ಖಾಲಿ ಇದೆ"
+
+msgid "Nothing to undo"
+msgstr "ರದ್ದುಗೊಳಿಸಲು ಏನೂ ಇಲ್ಲ"
+
+msgid "Nothing to redo"
+msgstr "ಮತ್ತೆ ಮಾಡಲು ಏನೂ ಇಲ್ಲ"
+
+msgid "Not found"
+msgstr "ಕಂಡುಬಂದಿಲ್ಲ"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} ಕಡೆ ಬದಲಿಸಲಾಗಿದೆ"
+
+msgid "Enter a line number"
+msgstr "ಸಾಲು ಸಂಖ್ಯೆ ನಮೂದಿಸಿ"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "ಕಳುಹಿಸಲು ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್ ಫಲಕದಲ್ಲಿ ಫೈಲ್‌ಗಳನ್ನು ಬಿಡಿ."
+
+msgid "Remote computer"
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್"
+
+msgid "This computer"
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "ನಿರ್ವಾಹಕ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ವೇಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಬದಲಾಗಿಲ್ಲ."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ಇನ್ನೂ ವೇಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನ್ವಯಿಸುತ್ತಿದೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "ವೇಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ Device Manager ನಲ್ಲಿ ಸಕ್ರಿಯಗೊಳಿಸಿ."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "ನಿರ್ವಾಹಕ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಸೇವೆ ಬದಲಾಗಿಲ್ಲ."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಲಾಗಿನ್‌ನಲ್ಲಿ ಪ್ರಾರಂಭ ಸೆಟ್ಟಿಂಗ್ ಬದಲಾಗಿಲ್ಲ."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk ಸೇವೆ ಸ್ಥಾಪಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ AirDesk ಮರುಸ್ಥಾಪಿಸಿ."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk ಸೇವೆ ತೆಗೆದುಹಾಕಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "Could not change start on login."
+msgstr "ಲಾಗಿನ್‌ನಲ್ಲಿ ಪ್ರಾರಂಭ ಸೆಟ್ಟಿಂಗ್ ಬದಲಾಯಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk ಸೇವೆ ಸ್ಥಾಪಿಸಲಾಗಿದೆ"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk ಸೇವೆ ತೆಗೆದುಹಾಕಲಾಗಿದೆ"
+
+msgid "Start on login turned on"
+msgstr "ಲಾಗಿನ್‌ನಲ್ಲಿ ಪ್ರಾರಂಭ ಆನ್ ಮಾಡಲಾಗಿದೆ"
+
+msgid "Start on login turned off"
+msgstr "ಲಾಗಿನ್‌ನಲ್ಲಿ ಪ್ರಾರಂಭ ಆಫ್ ಮಾಡಲಾಗಿದೆ"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows ನಿರ್ವಾಹಕ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಅಪ್‌ಡೇಟ್ ಸ್ಥಾಪಿಸಿಲ್ಲ. ನೀವು \"ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ\" ಆಯ್ಕೆಮಾಡುವವರೆಗೆ ಅಥವಾ AirDesk ಮರುಪ್ರಾರಂಭಿಸುವವರೆಗೆ AirDesk ಮತ್ತೆ ಕೇಳುವುದಿಲ್ಲ."
+
+msgid "This computer is already online."
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್ ಈಗಾಗಲೇ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿದೆ."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "ವೇಕ್ ವಿನಂತಿ AirDesk ಸಾಧನಕ್ಕೆ ತಲುಪಿದೆ. ಕಂಪ್ಯೂಟರ್ ಪ್ರಾರಂಭವಾದ ನಂತರ ಅದರ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Last device activity"
+msgstr "ಕೊನೆಯ ಸಾಧನ ಚಟುವಟಿಕೆ"
+
+msgid "Remote boot"
+msgstr "ರಿಮೋಟ್ ಬೂಟ್"
+
+msgid "Unknown"
+msgstr "ತಿಳಿದಿಲ್ಲ"
+
+msgid "{ext} file"
+msgstr "{ext} ಫೈಲ್"
+
+msgid "{count} items"
+msgstr "{count} ಐಟಂಗಳು"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ಫೈಲ್‌ಗಳು ಮತ್ತು {folders} ಫೋಲ್ಡರ್‌ಗಳು. ಒಟ್ಟು ಗಾತ್ರ: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್ ಈ ಫೋಲ್ಡರ್ ಪ್ರವೇಶ ನಿರ್ಬಂಧಿಸಿದೆ. Mac ನಲ್ಲಿ, ಆ ಕಂಪ್ಯೂಟರ್‌ನ System Settings → Privacy & Security → Files & Folders (ಅಥವಾ Full Disk Access) ನಲ್ಲಿ AirDesk ಅನುಮತಿಸಿ."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS ಈ ಫೋಲ್ಡರ್ ಪ್ರವೇಶ ನಿರ್ಬಂಧಿಸಿದೆ. System Settings → Privacy & Security → Files & Folders (ಅಥವಾ Full Disk Access) ನಲ್ಲಿ AirDesk ಅನುಮತಿಸಿ, ನಂತರ ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಈ ಫೋಲ್ಡರ್ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಗಿದೆ."
+
+msgid "CCTV view"
+msgstr "CCTV ವೀಕ್ಷಣೆ"
+
+msgid "Exit CCTV view"
+msgstr "CCTV ವೀಕ್ಷಣೆಯಿಂದ ನಿರ್ಗಮಿಸಿ"
+
+msgid "{count} computers"
+msgstr "{count} ಕಂಪ್ಯೂಟರ್‌ಗಳು"
+
+msgid "USB sharing service unavailable."
+msgstr "USB ಹಂಚಿಕೆ ಸೇವೆ ಲಭ್ಯವಿಲ್ಲ."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "ಈ PC ಯಲ್ಲಿ USB/IP ರಫ್ತುದಾರ ಪರಿಶೀಲಿಸಿ."
+
+msgid "No USB devices are shared on this PC."
+msgstr "ಈ PC ಯಲ್ಲಿ ಯಾವುದೇ USB ಸಾಧನ ಹಂಚಿಲ್ಲ."
+
+msgid "Share a device, then search again."
+msgstr "ಸಾಧನ ಹಂಚಿ, ನಂತರ ಮತ್ತೆ ಹುಡುಕಿ."
+
+msgid "Shared on this PC"
+msgstr "ಈ PC ಯಲ್ಲಿ ಹಂಚಲಾಗಿದೆ"
+
+msgid "Shared on the remote PC"
+msgstr "ರಿಮೋಟ್ PC ಯಲ್ಲಿ ಹಂಚಲಾಗಿದೆ"
+
+msgid "Send to remote"
+msgstr "ರಿಮೋಟ್‌ಗೆ ಕಳುಹಿಸಿ"
+
+msgid "Use on this PC"
+msgstr "ಈ PC ಯಲ್ಲಿ ಬಳಸಿ"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "ರಿಮೋಟ್ USB ಸ್ವೀಕಾರ ಲಭ್ಯವಿಲ್ಲ."
+
+msgid "Searching the remote PC…"
+msgstr "ರಿಮೋಟ್ PC ಹುಡುಕಲಾಗುತ್ತಿದೆ…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "ರಿಮೋಟ್ USB ಹಂಚಿಕೆ ಲಭ್ಯವಿಲ್ಲ."
+
+msgid "Search to check the remote PC."
+msgstr "ರಿಮೋಟ್ PC ಪರಿಶೀಲಿಸಲು ಹುಡುಕಿ."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "ರಿಮೋಟ್ PC ಯಲ್ಲಿ ಯಾವುದೇ USB ಸಾಧನ ಹಂಚಿಲ್ಲ."
+
+msgid "Other USB devices on this PC"
+msgstr "ಈ PC ಯ ಇತರ USB ಸಾಧನಗಳು"
+
+msgid "This PC"
+msgstr "ಈ PC"
+
+msgid "Remote PC"
+msgstr "ರಿಮೋಟ್ PC"
+
+msgid "Searching this PC…"
+msgstr "ಈ PC ಹುಡುಕಲಾಗುತ್ತಿದೆ…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "ರಿಮೋಟ್ PC ಯ ಇತರ USB ಸಾಧನಗಳು"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "ರಿಮೋಟ್ PC ಯಲ್ಲಿ Windows ಡೆಸ್ಕ್‌ಟಾಪ್ ಅನ್‌ಲಾಕ್ ಮಾಡಿ."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "ರಿಮೋಟ್ USB ಗೆ ಇನ್‌ಪುಟ್ ಮತ್ತು ಫೈಲ್ ವರ್ಗಾವಣೆ ಅನುಮತಿ ಅಗತ್ಯ."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "ರಿಮೋಟ್ PC USB ಸಾಧನ ಅನ್ವೇಷಣೆ ಬೆಂಬಲಿಸುವುದಿಲ್ಲ."
+
+msgid "Remote USB search timed out."
+msgstr "ರಿಮೋಟ್ USB ಹುಡುಕಾಟ ಸಮಯ ಮೀರಿದೆ."
+
+msgid "Remote USB search failed."
+msgstr "ರಿಮೋಟ್ USB ಹುಡುಕಾಟ ವಿಫಲವಾಗಿದೆ."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "ಸಂಪರ್ಕಿತ ಸಾಧನಗಳಿಗೆ ರಿಮೋಟ್ PC ಯಲ್ಲಿ ಹೊಸ AirDesk ಅಗತ್ಯ."
+
+msgid "Share a device locally to send it."
+msgstr "ಸಾಧನ ಕಳುಹಿಸಲು ಅದನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಹಂಚಿ."
+
+msgid "{count} more USB devices"
+msgstr "ಇನ್ನೂ {count} USB ಸಾಧನಗಳು"
+
+msgid "USB devices"
+msgstr "USB ಸಾಧನಗಳು"
+
+msgid "USB device"
+msgstr "USB ಸಾಧನ"
+
+msgid "Refresh"
+msgstr "ರಿಫ್ರೆಶ್"
+
+msgid "Forwarding"
+msgstr "ಫಾರ್ವರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ"
+
+msgid "Release device"
+msgstr "ಸಾಧನ ಬಿಡುಗಡೆ ಮಾಡಿ"
+
+msgid "This PC → Remote PC"
+msgstr "ಈ PC → ರಿಮೋಟ್ PC"
+
+msgid "Remote PC → This PC"
+msgstr "ರಿಮೋಟ್ PC → ಈ PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "ಈ PC ಯ USB ಸಾಧನಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "ರಿಮೋಟ್ PC ಯ USB ಸಾಧನಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "Share a device, then refresh."
+msgstr "ಸಾಧನ ಹಂಚಿ, ನಂತರ ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "ಇಲ್ಲದಿದ್ದರೆ, ಈ PC ಯಲ್ಲಿ USB/IP ಸ್ಥಾಪಿಸಿ."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "ಇಲ್ಲದಿದ್ದರೆ, ರಿಮೋಟ್ PC ಯಲ್ಲಿ USB/IP ಸ್ಥಾಪಿಸಿ."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಹೋಸ್ಟಿಂಗ್ → USB/IP ಸ್ಥಾಪಿಸಿ"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "ತಾತ್ಕಾಲಿಕ ಹಂಚಿಕೆ ಸಕ್ರಿಯಗೊಳಿಸಲು, ಈ PC ಯಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಹೋಸ್ಟಿಂಗ್‌ನಲ್ಲಿ USB/IP ಪರಿಶೀಲಿಸಿ."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "ಸ್ವೀಕರಿಸುವ PC ಗೆ USB/IP ಅಗತ್ಯ."
+
+msgid "Share and send"
+msgstr "ಹಂಚಿ ಕಳುಹಿಸಿ"
+
+msgid "Not shared"
+msgstr "ಹಂಚಿಲ್ಲ"
+
+msgid "Preparing USB device…"
+msgstr "USB ಸಾಧನ ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Reconnect this session"
+msgstr "ಈ ಸೆಷನ್ ಮರುಸಂಪರ್ಕಿಸಿ"
+
+msgid "Reconnecting"
+msgstr "ಮರುಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "ರಿಮೋಟ್ PC ಯಲ್ಲಿ ಹಂಚಲು ಮಾಲೀಕರನ್ನು ಕೇಳಿ."
+
+msgid "USB permissions required."
+msgstr "USB ಅನುಮತಿಗಳು ಅಗತ್ಯ."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ಇನ್‌ಪುಟ್, ಕೀಬೋರ್ಡ್, ಮೌಸ್ ಮತ್ತು ಫೈಲ್ ವರ್ಗಾವಣೆ"
+
+msgid "Cancel"
+msgstr "ರದ್ದುಮಾಡಿ"
+
+msgid "Send as mic"
+msgstr "ಮೈಕ್ ಆಗಿ ಕಳುಹಿಸಿ"
+
+msgid "The whole USB device moves."
+msgstr "ಸಂಪೂರ್ಣ USB ಸಾಧನ ಸ್ಥಳಾಂತರವಾಗುತ್ತದೆ."
+
+msgid "Sets the remote default input."
+msgstr "ರಿಮೋಟ್ ಡೀಫಾಲ್ಟ್ ಇನ್‌ಪುಟ್ ಹೊಂದಿಸುತ್ತದೆ."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB ಮೈಕ್ರೊಫೋನ್ ರಿಮೋಟ್ ಡೀಫಾಲ್ಟ್ ಇನ್‌ಪುಟ್ ಆಗಿ ಸಂಪರ್ಕಗೊಂಡಿದೆ."
+
+msgid "Share microphone"
+msgstr "ಮೈಕ್ರೊಫೋನ್ ಹಂಚಿ"
+
+msgid "Stop sharing microphone"
+msgstr "ಮೈಕ್ರೊಫೋನ್ ಹಂಚಿಕೆ ನಿಲ್ಲಿಸಿ"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "ಈ ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ರಿಮೋಟ್ PC ಜೊತೆ ಹಂಚಲಾಗುತ್ತಿದೆ."
+
+msgid "Microphone sharing stopped."
+msgstr "ಮೈಕ್ರೊಫೋನ್ ಹಂಚಿಕೆ ನಿಂತಿದೆ."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಸ್ವೀಕಾರ ಪರಿಶೀಲಿಸಿ. Windows ಗೆ AirDesk USB/IP ಅಗತ್ಯ."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "ನಿಮ್ಮ ಮೈಕ್ರೊಫೋನ್ ಹಂಚಲು ಹೋಸ್ಟ್‌ನಲ್ಲಿ AirDesk ಅಪ್‌ಡೇಟ್ ಮಾಡಿ."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "ಮೈಕ್ರೊಫೋನ್ ಹಂಚಿಕೆಗೆ ಆಡಿಯೊ ಅನುಮತಿ ಅಗತ್ಯ."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "ನಿಮ್ಮ ಮೈಕ್ರೊಫೋನ್ ಮತ್ತು ಅದರ ಗೌಪ್ಯತಾ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Checking the remote microphone…"
+msgstr "ರಿಮೋಟ್ ಮೈಕ್ರೊಫೋನ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…"
+
+msgid "Host microphone unavailable"
+msgstr "ಹೋಸ್ಟ್ ಮೈಕ್ರೊಫೋನ್ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "Host microphone ready"
+msgstr "ಹೋಸ್ಟ್ ಮೈಕ್ರೊಫೋನ್ ಸಿದ್ಧವಾಗಿದೆ"
+
+msgid "USB audio"
+msgstr "USB ಆಡಿಯೊ"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP ಸೆಟಪ್ ಅಗತ್ಯ"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "ಈ PC ಯಲ್ಲಿ USB/IP ಹೊಂದಿಸಲು ಸಾಧನ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP ಹೊಂದಿಸಿ ಈ ಸಾಧನ ಹಂಚಬೇಕೇ?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk ನಿರ್ವಾಹಕ ಅನುಮೋದನೆಯೊಂದಿಗೆ USB/IP ಸೆಟಪ್ ತೆರೆದು, ನಂತರ ಈ ಸಾಧನ ಹಂಚುತ್ತದೆ. ಸೆಟಪ್ USB ಹಬ್‌ಗಳನ್ನು ಮರುಪ್ರಾರಂಭಿಸಬಹುದು ಮತ್ತು ಹಂಚಿಕೆ ಸೇವೆಯನ್ನು ಬೇಡಿಕೆಯ ಮೇರೆಗೆ ಪ್ರಾರಂಭವಾಗುವಂತೆ ಬದಲಿಸಬಹುದು."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "ಎಲ್ಲಾ ಆಡಿಯೊ ಕಾರ್ಯಗಳು ಒಟ್ಟಿಗೆ ಸ್ಥಳಾಂತರವಾಗುತ್ತವೆ. ಮೈಕ್ರೊಫೋನ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಯ್ಕೆಯಾಗದಿದ್ದರೆ, ರಿಮೋಟ್ PC ಯ Sound → Input ನಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "ಈ ಸೆಷನ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಾಗ USB ಹಂಚಿಕೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ. ರಿಮೋಟ್‌ನಲ್ಲಿ ಬಳಕೆಯಲ್ಲಿರುವಾಗ ಸಾಧನ ಸ್ಥಳೀಯವಾಗಿ ಲಭ್ಯವಿರುವುದಿಲ್ಲ."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB ಆಡಿಯೊ ಸಂಪರ್ಕಗೊಂಡಿದೆ. ರಿಮೋಟ್ PC ಯ Sound → Input ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0 ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಅದರ ಆವೃತ್ತಿ, ಸಹಿ ಮತ್ತು ಸ್ಥಾಪನಾ ಫೋಲ್ಡರ್ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP ಸೆಟಪ್ ಪೂರ್ಣಗೊಳಿಸಲು Windows ಮರುಪ್ರಾರಂಭಿಸಿ."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control USB/IP ಸೆಟಪ್ ನಿರ್ಬಂಧಿಸಿದೆ. ನಿಮ್ಮ ನಿರ್ವಾಹಕರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP ಸೆಟಪ್ ವಿಫಲವಾಗಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಹೋಸ್ಟಿಂಗ್‌ನಲ್ಲಿ USB/IP ಪರಿಶೀಲಿಸಿ."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "ತಾತ್ಕಾಲಿಕ USB ಹಂಚಿಕೆ ಇನ್ನೂ ಆಫ್ ಆಗಿದೆ. ಇತರ USB/IP ಸಂಪರ್ಕಗಳನ್ನು ಮುಚ್ಚಿ ಸೇವೆ ಮತ್ತು ಫೈರ್‌ವಾಲ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "Device"
+msgstr "ಸಾಧನ"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "ಸೆಷನ್ ಮುಗಿದ ನಂತರವೂ ಈ ಸಾಧನ ಹಂಚಲ್ಪಟ್ಟಿರುತ್ತದೆ. USB/IP ಸೇವೆ ತಲುಪಬಲ್ಲ ಇತರ ಕಂಪ್ಯೂಟರ್‌ಗಳೂ ಅದನ್ನು ಪ್ರವೇಶಿಸಬಹುದು. ರಿಮೋಟ್‌ನಲ್ಲಿ ಬಳಕೆಯಲ್ಲಿರುವಾಗ ಸಾಧನ ಸ್ಥಳೀಯವಾಗಿ ಲಭ್ಯವಿರುವುದಿಲ್ಲ."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "ಹಂಚಿಕೆ ನಿಲ್ಲಿಸಲು, usbipd list ಮೂಲಕ ಬಸ್ ID ಪರಿಶೀಲಿಸಿ ಈ ಕಮಾಂಡ್ ಅನ್ನು ನಿರ್ವಾಹಕರಾಗಿ ಚಲಾಯಿಸಿ:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB ಹಂಚಿಕೆ ರದ್ದುಗೊಂಡಿದೆ."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB ಸಾಧನ ಬದಲಾಗಿದೆ. ಪಟ್ಟಿ ರಿಫ್ರೆಶ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB ಹಂಚಿಕೆ ವಿಫಲವಾಗಿದೆ. USB/IP ಸೇವೆ ಪರಿಶೀಲಿಸಿ ಪಟ್ಟಿ ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "This USB device is already in use"
+msgstr "ಈ USB ಸಾಧನ ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿದೆ"
+
+msgid "The host USB connection limit was reached"
+msgstr "ಹೋಸ್ಟ್ USB ಸಂಪರ್ಕ ಮಿತಿ ತಲುಪಿದೆ"
+
+msgid "This USB session is already open"
+msgstr "ಈ USB ಸೆಷನ್ ಈಗಾಗಲೇ ತೆರೆದಿದೆ"
+
+msgid "The USB device check timed out"
+msgstr "USB ಸಾಧನ ಪರಿಶೀಲನೆ ಸಮಯ ಮೀರಿದೆ"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP ಸಾಧನ ಪರಿಶೀಲನೆ ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "ಸ್ವೀಕರಿಸುವ PC ಯಲ್ಲಿ USB/IP ಪರಿಶೀಲಿಸಿ ಪಟ್ಟಿ ರಿಫ್ರೆಶ್ ಮಾಡಿ."
+
+msgid "USB device connection stopped"
+msgstr "USB ಸಾಧನ ಸಂಪರ್ಕ ನಿಂತಿದೆ"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB ಸಾಧನ ಮರುಸಂಪರ್ಕಿಸಲಾಗಲಿಲ್ಲ. ಪಟ್ಟಿ ರಿಫ್ರೆಶ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB ಹಂಚಿಕೆ ವಿನಂತಿ"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "AirDesk ಮುಖ್ಯ ವಿಂಡೋದಲ್ಲಿ ವಿನಂತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · ಮೈಕ್ರೊಫೋನ್ ಸೆಟಪ್ ಅಗತ್ಯ"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "ಮೈಕ್ರೊಫೋನ್ ಆಡಿಯೊ ಸ್ವೀಕರಿಸಲು AirDesk ಮುಖ್ಯ ವಿಂಡೋದಿಂದ USB/IP ಡ್ರೈವರ್ ಸ್ಥಾಪಿಸಿ."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP ಸ್ವೀಕಾರ ಡ್ರೈವರ್ ಇಲ್ಲ"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB ಸಾಧನಗಳನ್ನು ಸ್ವೀಕರಿಸಲು AirDesk ಮುಖ್ಯ ವಿಂಡೋ ತೆರೆದು ಡ್ರೈವರ್ ಸ್ಥಾಪಿಸಿ."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB ಹಂಚಿಕೆ"
+
+msgid "The USB share request was not approved."
+msgstr "USB ಹಂಚಿಕೆ ವಿನಂತಿ ಅನುಮೋದನೆಯಾಗಿಲ್ಲ."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "ರಿಮೋಟ್ USB ಸಾಧನ ಸಂಪರ್ಕಿಸಲಾಗಲಿಲ್ಲ. AirDesk ನ USB ಮೆನು ಪರಿಶೀಲಿಸಿ."
+
+msgid "USB device connection requested"
+msgstr "USB ಸಾಧನ ಸಂಪರ್ಕ ಕೋರಲಾಗಿದೆ"
+
+msgid "USB device disconnected"
+msgstr "USB ಸಾಧನ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ"
+
+msgid "USB device connected"
+msgstr "USB ಸಾಧನ ಸಂಪರ್ಕಗೊಂಡಿದೆ"
+
+msgid "USB device connection timed out"
+msgstr "USB ಸಾಧನ ಸಂಪರ್ಕ ಸಮಯ ಮೀರಿದೆ"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "ಮತ್ತೊಂದನ್ನು ಸಂಪರ್ಕಿಸಲು ಈಗಿರುವ USB ಸಾಧನದ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ಮತ್ತೆ ಹುಡುಕಿ; ಈ USB ಸಾಧನ ಇನ್ನು ಆ ID ಅಡಿಯಲ್ಲಿ ಹಂಚಲ್ಪಟ್ಟಿಲ್ಲ"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP ಗೆ Pro ಸದಸ್ಯತ್ವ ಮತ್ತು ಸಕ್ರಿಯ ಕೀಬೋರ್ಡ್, ಮೌಸ್ ಮತ್ತು ಫೈಲ್ ವರ್ಗಾವಣೆ ಅನುಮತಿಗಳು ಅಗತ್ಯ"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP ರಫ್ತಿಗೆ ಸಕ್ರಿಯ Windows ಡೆಸ್ಕ್‌ಟಾಪ್ ಅಗತ್ಯ"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP ರಫ್ತು ಇನ್ನು ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ಸಿದ್ಧವಾಗಿಲ್ಲ"
+
+msgid "This USB device is already connected or connecting"
+msgstr "ಈ USB ಸಾಧನ ಈಗಾಗಲೇ ಸಂಪರ್ಕಗೊಂಡಿದೆ ಅಥವಾ ಸಂಪರ್ಕಗೊಳ್ಳುತ್ತಿದೆ"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "ಹಿಂದಿನ USB ಸಾಧನದ ಸಂಪರ್ಕ ಕಡಿತ ಮುಗಿಯಲು ಕಾಯಿರಿ"
+
+msgid "Administrator permission was declined."
+msgstr "ನಿರ್ವಾಹಕ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ."
+
+msgid "Unable to identify the receiving PC."
+msgstr "ಸ್ವೀಕರಿಸುವ PC ಗುರುತಿಸಲಾಗುತ್ತಿಲ್ಲ."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "ಹಂಚಿಕೆ ಇನ್ನೂ ಸಕ್ರಿಯವಾಗಿರಬಹುದು. USB ಸಾಧನ ಪಟ್ಟಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ಫಾರ್ವರ್ಡಿಂಗ್ ರದ್ದುಗೊಂಡಿದೆ. USB ಹಂಚಿಕೆ ಇನ್ನೂ ಸಕ್ರಿಯವಾಗಿದೆಯೇ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Remote volume"
+msgstr "ರಿಮೋಟ್ ವಾಲ್ಯೂಮ್"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "ಮೇಲಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ"
+
+msgid "Scroll down"
+msgstr "ಕೆಳಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ"
+
+msgid "Menu"
+msgstr "ಮೆನು"
+
+msgid "Show"
+msgstr "ತೋರಿಸಿ"
+
+msgid "Absolute mouse mode"
+msgstr "ನಿರಪೇಕ್ಷ ಮೌಸ್ ಮೋಡ್"
+
+msgid "Automatic"
+msgstr "ಸ್ವಯಂಚಾಲಿತ"
+
+msgid "Exit fullscreen"
+msgstr "ಪೂರ್ಣಪರದೆಯಿಂದ ನಿರ್ಗಮಿಸಿ"
+
+msgid "Hide log"
+msgstr "ಲಾಗ್ ಮರೆಮಾಡಿ"
+
+msgid "Hide toolbar"
+msgstr "ಟೂಲ್‌ಬಾರ್ ಮರೆಮಾಡಿ"
+
+msgid "Keyboard and navigation"
+msgstr "ಕೀಬೋರ್ಡ್ ಮತ್ತು ನ್ಯಾವಿಗೇಶನ್"
+
+msgid "Next"
+msgstr "ಮುಂದಿನದು"
+
+msgid "Previous"
+msgstr "ಹಿಂದಿನದು"
+
+msgid "Recent apps"
+msgstr "ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳು"
+
+msgid "Refresh Android screen"
+msgstr "Android ಪರದೆ ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+
+msgid "Show all windows"
+msgstr "ಎಲ್ಲಾ ವಿಂಡೋಗಳನ್ನು ತೋರಿಸಿ"
+
+msgid "Source size"
+msgstr "ಮೂಲ ಗಾತ್ರ"
+
+msgid "Stream resolution"
+msgstr "ಸ್ಟ್ರೀಮ್ ರೆಸಲ್ಯೂಶನ್"
+
+msgid "Host video total"
+msgstr "ಹೋಸ್ಟ್ ವೀಡಿಯೊ ಒಟ್ಟು"
+
+msgid "Host capture"
+msgstr "ಹೋಸ್ಟ್ ಸೆರೆಹಿಡಿಯುವಿಕೆ"
+
+msgid "Host encode"
+msgstr "ಹೋಸ್ಟ್ ಎನ್‌ಕೋಡ್"
+
+msgid "Host video frame time"
+msgstr "ಹೋಸ್ಟ್ ವೀಡಿಯೊ ಫ್ರೇಮ್ ಸಮಯ"
+
+msgid "Client video total"
+msgstr "ಕ್ಲೈಂಟ್ ವೀಡಿಯೊ ಒಟ್ಟು"
+
+msgid "Client decode"
+msgstr "ಕ್ಲೈಂಟ್ ಡಿಕೋಡ್"
+
+msgid "Client video frame time"
+msgstr "ಕ್ಲೈಂಟ್ ವೀಡಿಯೊ ಫ್ರೇಮ್ ಸಮಯ"
+
+msgid "Network latency"
+msgstr "ನೆಟ್‌ವರ್ಕ್ ಲೇಟೆನ್ಸಿ"
+
+msgid "Host audio total"
+msgstr "ಹೋಸ್ಟ್ ಆಡಿಯೊ ಒಟ್ಟು"
+
+msgid "Host audio encode"
+msgstr "ಹೋಸ್ಟ್ ಆಡಿಯೊ ಎನ್‌ಕೋಡ್"
+
+msgid "Host audio frame time"
+msgstr "ಹೋಸ್ಟ್ ಆಡಿಯೊ ಫ್ರೇಮ್ ಸಮಯ"
+
+msgid "Client audio total"
+msgstr "ಕ್ಲೈಂಟ್ ಆಡಿಯೊ ಒಟ್ಟು"
+
+msgid "Client audio decode"
+msgstr "ಕ್ಲೈಂಟ್ ಆಡಿಯೊ ಡಿಕೋಡ್"
+
+msgid "Client audio frame time"
+msgstr "ಕ್ಲೈಂಟ್ ಆಡಿಯೊ ಫ್ರೇಮ್ ಸಮಯ"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk ಪ್ಯಾಕೆಟ್ ಮೆಟ್ರಿಕ್ಸ್"
+
+msgid "Request PDF printing"
+msgstr "PDF ಮುದ್ರಣ ಕೋರಿ"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} ನಲ್ಲಿ ಮುದ್ರಿಸಲು PDF ಆಯ್ಕೆಮಾಡಿ"
+
+msgid "Send to remote printer"
+msgstr "ರಿಮೋಟ್ ಪ್ರಿಂಟರ್‌ಗೆ ಕಳುಹಿಸಿ"
+
+msgid "PDF documents"
+msgstr "PDF ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳು"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "ಅಮಾನ್ಯ ಅಥವಾ ಬದಲಾದ PDF. 256 MiB ವರೆಗಿನ ಸ್ಥಳೀಯ PDF ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF ಮುದ್ರಣ ಕೆಲಸ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF ಆಯ್ಕೆಗಾರ ತೆರೆಯಲಾಗಲಿಲ್ಲ."
+
+msgid "PDF print request queued."
+msgstr "PDF ಮುದ್ರಣ ವಿನಂತಿ ಸರತಿಗೆ ಸೇರಿಸಲಾಗಿದೆ."
+
+msgid "PDF print request failed."
+msgstr "PDF ಮುದ್ರಣ ವಿನಂತಿ ವಿಫಲವಾಗಿದೆ."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "ಈ ಸೆಷನ್‌ಗೆ ರಿಮೋಟ್ ಮುದ್ರಣ ಲಭ್ಯವಿಲ್ಲ."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — ರಿಮೋಟ್ PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF ಅನ್ನು ಹೋಸ್ಟ್ ಪ್ರಿಂಟ್ ಪೋರ್ಟಲ್‌ಗೆ ಸಲ್ಲಿಸಲಾಗಿದೆ."
+
+msgid "Printing was cancelled on the host."
+msgstr "ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಮುದ್ರಣ ರದ್ದುಗೊಂಡಿದೆ."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF ಮುದ್ರಣ ಸಲ್ಲಿಕೆ ದೃಢೀಕೃತವಾಗಿಲ್ಲ. ಮರುಪ್ರಯತ್ನಿಸುವ ಮೊದಲು ಹೋಸ್ಟ್ ಮುದ್ರಣ ಸರತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF ಅನ್ನು ಹೋಸ್ಟ್ ಮುದ್ರಣ ನಿರ್ವಾಹಕಕ್ಕೆ ನೀಡಲಾಗಿದೆ."
+
+msgid "No PDF was selected."
+msgstr "ಯಾವುದೇ PDF ಆಯ್ಕೆಯಾಗಿಲ್ಲ."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF ಹೋಸ್ಟ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ. ಮುದ್ರಣ ಪ್ರಾರಂಭವಾಗಿಲ್ಲ."
+
+msgid "Screenshot saved: {filename}"
+msgstr "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸಲಾಗಿದೆ: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ವಿಫಲ: ಪ್ರಸ್ತುತ ಫ್ರೇಮ್ ಸೆರೆಹಿಡಿಯಲಾಗಲಿಲ್ಲ"
+
+msgid "Could not save the screenshot."
+msgstr "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Could not verify the saved screenshot."
+msgstr "ಉಳಿಸಿದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Could not save the screenshot details."
+msgstr "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ವಿವರಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Screenshot copied to clipboard"
+msgstr "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ"
+
+msgid "Could not open the captures folder."
+msgstr "ಸೆರೆಹಿಡಿಯುವಿಕೆ ಫೋಲ್ಡರ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ."
+
+msgid "Captures folder opened"
+msgstr "ಸೆರೆಹಿಡಿಯುವಿಕೆ ಫೋಲ್ಡರ್ ತೆರೆಯಲಾಗಿದೆ"
+
+msgid "Recording started: {folder}"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭವಾಗಿದೆ: {folder}"
+
+msgid "Recording stopped"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ನಿಂತಿದೆ"
+
+msgid "Recording disabled by host policy"
+msgstr "ಹೋಸ್ಟ್ ನೀತಿಯಿಂದ ರೆಕಾರ್ಡಿಂಗ್ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿದೆ"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ನಿಂತಿದೆ: ಡಿಸ್ಕ್ ಬಜೆಟ್ ಮೀರಿದೆ"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ನಿಂತಿದೆ: ಫ್ರೇಮ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ರೆಕಾರ್ಡಿಂಗ್ ನಿಂತಿದೆ: ವೀಡಿಯೊ ಫೈಲ್ ಬರೆಯಲಾಗಲಿಲ್ಲ"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "ರಿಮೋಟ್ ಇನ್‌ಪುಟ್ ಲಭ್ಯವಿಲ್ಲ. /dev/uinput ಗೆ ಈ ಖಾತೆಯ ಪ್ರವೇಶ ಪರಿಶೀಲಿಸಿ. AirDesk ಪ್ರತಿ 5 ಸೆಕೆಂಡಿಗೆ ಮರುಪ್ರಯತ್ನಿಸುತ್ತದೆ."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "ರಿಮೋಟ್ ಇನ್‌ಪುಟ್ ಲಭ್ಯವಿಲ್ಲ. uinput ಮಾಡ್ಯೂಲ್ ಲೋಡ್ ಆಗಿದೆಯೇ ಪರಿಶೀಲಿಸಿ. AirDesk ಪ್ರತಿ 5 ಸೆಕೆಂಡಿಗೆ ಮರುಪ್ರಯತ್ನಿಸುತ್ತದೆ."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "ರಿಮೋಟ್ ಇನ್‌ಪುಟ್ ಲಭ್ಯವಿಲ್ಲ. X11 ಡಿಸ್‌ಪ್ಲೇ ಪ್ರವೇಶ ಪರಿಶೀಲಿಸಿ. AirDesk ಪ್ರತಿ 5 ಸೆಕೆಂಡಿಗೆ ಮರುಪ್ರಯತ್ನಿಸುತ್ತದೆ."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "ರಿಮೋಟ್ ಇನ್‌ಪುಟ್ ಲಭ್ಯವಿಲ್ಲ. AirDesk ಪ್ರತಿ 5 ಸೆಕೆಂಡಿಗೆ ಮರುಪ್ರಯತ್ನಿಸುತ್ತದೆ."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "ಈ ರಿಮೋಟ್ ಇನ್‌ಪುಟ್ ವಿಧಾನ ಲಭ್ಯವಿಲ್ಲ. ಇನ್‌ಪುಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಸ್ಥಾಪಿತ ಬಿಲ್ಡ್ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ಈ ಡ್ರಾಪ್ ಕಳುಹಿಸಲಾಗುತ್ತಿಲ್ಲ: ಮಾನ್ಯ ಮಾರ್ಗಗಳಿರುವ ಗರಿಷ್ಠ 256 ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Unable to read the dropped file path."
+msgstr "ಬಿಟ್ಟ ಫೈಲ್ ಮಾರ್ಗ ಓದಲಾಗುತ್ತಿಲ್ಲ."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನಕ್ಕೆ ಸಂಪರ್ಕಿತ Pro ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೆಷನ್ ಅಗತ್ಯ"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ಹೋಸ್ಟ್ ಮಾನಿಟರ್ ಅವಲೋಕನ ಸಾಮರ್ಥ್ಯಗಳನ್ನು ದೃಢೀಕರಿಸಿಲ್ಲ"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಮೂಲ ಗಾತ್ರ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "ಹಿಂದಿನ ಮಾನಿಟರ್ ಅವಲೋಕನ ತನ್ನ ಸ್ಟ್ರೀಮ್ ಮರುಸ್ಥಾಪಿಸಲು ಕಾಯಿರಿ"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ತೆರೆಯುವ ಮೊದಲು ಪ್ರಸ್ತುತ ಡಿಸ್‌ಪ್ಲೇ ಬದಲಾವಣೆಗಾಗಿ ಕಾಯಿರಿ"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಸ್ಟ್ರೀಮ್ ಮರುಸ್ಥಾಪನೆ ಸಮಯ ಮೀರಿದೆ; ಉಳಿಸಿದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸಂರಕ್ಷಿಸಲಾಗಿದೆ"
+
+msgid "Monitor overview source request timed out"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಮೂಲ ವಿನಂತಿ ಸಮಯ ಮೀರಿದೆ"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಸ್ಟ್ರೀಮ್ ಮರುಸ್ಥಾಪನೆ ವಿಫಲ: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಸ್ಟ್ರೀಮ್ ಮರುಸ್ಥಾಪಿಸಲಾಗಲಿಲ್ಲ; ಉಳಿಸಿದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸಂರಕ್ಷಿಸಲಾಗಿದೆ"
+
+msgid "Monitor overview window is not ready"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ವಿಂಡೋ ಸಿದ್ಧವಾಗಿಲ್ಲ"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ತೆರೆಯುವ ಮೊದಲು ಮೊದಲ ವೀಡಿಯೊ ಫ್ರೇಮ್‌ಗಾಗಿ ಕಾಯಿರಿ"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಇನ್‌ಪುಟ್ ಆರಂಭಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನ ಸ್ಟ್ರೀಮ್ ವಿಫಲ: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ಮಾನಿಟರ್ ಅವಲೋಕನವು ಹೋಸ್ಟ್ ಸ್ಟ್ರೀಮ್ ಮರುಸ್ಥಾಪಿಸಲು ಕಾಯುತ್ತಿದೆ"
+
+msgid "No video"
+msgstr "ವೀಡಿಯೊ ಇಲ್ಲ"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "ಪರದೆ ಹಂಚಿಕೆ ಅನುಮೋದನೆಯಾಗಿಲ್ಲ. ಎಲ್ಲಾ ರಿಮೋಟ್ ಸೆಷನ್‌ಗಳ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ, ನಂತರ ಮರುಸಂಪರ್ಕಿಸಿ ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಹಂಚಿಕೆ ಅನುಮತಿಸಿ."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "ಪರದೆ ಹಂಚಿಕೆ ಕೊನೆಗೊಂಡಿದೆ. ಎಲ್ಲಾ ರಿಮೋಟ್ ಸೆಷನ್‌ಗಳ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ ಮತ್ತೆ ಹಂಚಿಕೆ ಕೋರಲು ಮರುಸಂಪರ್ಕಿಸಿ."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "ಪರದೆ ಹಂಚಿಕೆ ವಿನಂತಿ ಸಮಯ ಮೀರಿದೆ. ಎಲ್ಲಾ ರಿಮೋಟ್ ಸೆಷನ್‌ಗಳ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು ಮರುಸಂಪರ್ಕಿಸಿ."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "ವಿಂಡೋ ಹಂಚಿಕೆ ಲಭ್ಯವಿಲ್ಲ. ನಿಮ್ಮ ಡೆಸ್ಕ್‌ಟಾಪ್ ಒಂದೇ ವಿಂಡೋ ಹಂಚಿಕೆ ಬೆಂಬಲಿಸುತ್ತದೆಯೇ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "ಪರದೆ ಹಂಚಿಕೆ ಲಭ್ಯವಿಲ್ಲ. ಡೆಸ್ಕ್‌ಟಾಪ್ ಹಂಚಿಕೆ ಸೇವೆ ಪರಿಶೀಲಿಸಿ, ನಂತರ ಎಲ್ಲಾ ರಿಮೋಟ್ ಸೆಷನ್‌ಗಳ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ ಮರುಸಂಪರ್ಕಿಸಿ."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk ಗೆ ಉಳಿಸಲಾಗಿದೆ. ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಬದಲಾಗಿಲ್ಲ."
+
+msgid "Client GPU display"
+msgstr "ಕ್ಲೈಂಟ್ GPU ಪ್ರದರ್ಶನ"
+
+msgid "Current / limit"
+msgstr "ಪ್ರಸ್ತುತ / ಮಿತಿ"
+
+msgid "Pending data"
+msgstr "ಬಾಕಿ ಡೇಟಾ"
+
+msgid "In flight"
+msgstr "ರವಾನೆಯಲ್ಲಿ"
+
+msgid "Packet loss"
+msgstr "ಪ್ಯಾಕೆಟ್ ನಷ್ಟ"
+
+msgid "Sent / received"
+msgstr "ಕಳುಹಿಸಿದ / ಸ್ವೀಕರಿಸಿದ"
+
+msgid "Save logs here"
+msgstr "ಲಾಗ್‌ಗಳನ್ನು ಇಲ್ಲಿ ಉಳಿಸಿ"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ಲಾಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸ್ವಂತ ಖಾಸಗಿ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "ರಿಮೋಟ್ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ PDF ಬಂದಿದೆ."
+
+msgid "Print on this computer…"
+msgstr "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮುದ್ರಿಸಿ…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF ಅನ್ನು ಸ್ಥಳೀಯ ಪ್ರಿಂಟ್ ಪೋರ್ಟಲ್‌ಗೆ ಸಲ್ಲಿಸಲಾಗಿದೆ."
+
+msgid "Local printing was cancelled."
+msgstr "ಸ್ಥಳೀಯ ಮುದ್ರಣ ರದ್ದುಗೊಂಡಿದೆ."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ಮುದ್ರಣ ಸಲ್ಲಿಕೆ ದೃಢೀಕೃತವಾಗಿಲ್ಲ. ಮರುಪ್ರಯತ್ನಿಸುವ ಮೊದಲು ಸ್ಥಳೀಯ ಮುದ್ರಣ ಸರತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "USB forwarding unavailable"
+msgstr "USB ಫಾರ್ವರ್ಡಿಂಗ್ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "USB list unavailable"
+msgstr "USB ಪಟ್ಟಿ ಲಭ್ಯವಿಲ್ಲ"
+
+msgid "No local USB devices"
+msgstr "ಸ್ಥಳೀಯ USB ಸಾಧನಗಳಿಲ್ಲ"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು → USB/IP → USB/IP ಸ್ಥಾಪಿಸಿ"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "ತಾತ್ಕಾಲಿಕ ಹಂಚಿಕೆ ಸಕ್ರಿಯಗೊಳಿಸಲು, ಈ PC ಯಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು → USB/IP ತೆರೆಯಿರಿ."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP ಸೆಟಪ್ ವಿಫಲವಾಗಿದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು → USB/IP ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Could not confirm delivery"
+msgstr "ತಲುಪಿಕೆ ದೃಢೀಕರಿಸಲಾಗಲಿಲ್ಲ"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "ಮತ್ತೆ ಕಳುಹಿಸುವ ಮೊದಲು ರಿಮೋಟ್ PC ಯ Downloads/AirDesk ಪರಿಶೀಲಿಸಿ."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "ಪರದೆ"
+
+msgid "Screen"
+msgstr "ಪರದೆ"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "ಮುಂ"
+
+msgid "Front"
+msgstr "ಮುಂಭಾಗ"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "ಹಿಂ"
+
+msgid "Rear"
+msgstr "ಹಿಂಭಾಗ"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "ಹಿಂದೆ"
+
+msgid "Refresh video"
+msgstr "ವೀಡಿಯೊ ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+
+msgid "View only"
+msgstr "ವೀಕ್ಷಣೆ ಮಾತ್ರ"
+
+msgid "Select a text field before typing."
+msgstr "ಟೈಪ್ ಮಾಡುವ ಮೊದಲು ಪಠ್ಯ ಕ್ಷೇತ್ರ ಆಯ್ಕೆಮಾಡಿ."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "ನಿಮ್ಮ Mac ನಲ್ಲಿ ದೃಢಪಡಿಸಿದಾಗ ಪಠ್ಯ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+
+msgid "Two-way transfer limit"
+msgstr "ದ್ವಿಮುಖ ವರ್ಗಾವಣೆ ಮಿತಿ"
+
+msgid "File transfer limit"
+msgstr "ಫೈಲ್ ವರ್ಗಾವಣೆ ಮಿತಿ"
+
+msgid "Remote printing for this session"
+msgstr "ಈ ಸೆಷನ್‌ಗೆ ರಿಮೋಟ್ ಮುದ್ರಣ"
+
+msgid "Allow automatic local printing"
+msgstr "ಸ್ವಯಂಚಾಲಿತ ಸ್ಥಳೀಯ ಮುದ್ರಣ ಅನುಮತಿಸಿ"
+
+msgid "Video source"
+msgstr "ವೀಡಿಯೊ ಮೂಲ"
+
+msgid "Front camera"
+msgstr "ಮುಂದಿನ ಕ್ಯಾಮೆರಾ"
+
+msgid "Rear camera"
+msgstr "ಹಿಂದಿನ ಕ್ಯಾಮೆರಾ"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "ರಿಮೋಟ್ ಇನ್‌ಪುಟ್ ವಿರಾಮಗೊಂಡಿದೆ. ಹೋಸ್ಟ್‌ನಲ್ಲಿ Windows ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗೆ ಹಿಂತಿರುಗಿ."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತೆ ಸಕ್ರಿಯವಾಗಿದೆ."
+
+msgid "The stream resolution change got no response."
+msgstr "ಸ್ಟ್ರೀಮ್ ರೆಸಲ್ಯೂಶನ್ ಬದಲಾವಣೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ ಬರಲಿಲ್ಲ."
+
+msgid "Could not change the stream resolution."
+msgstr "ಸ್ಟ್ರೀಮ್ ರೆಸಲ್ಯೂಶನ್ ಬದಲಿಸಲಾಗಲಿಲ್ಲ."
+
+msgid "Gamepad mouse mode is on"
+msgstr "ಗೇಮ್‌ಪ್ಯಾಡ್ ಮೌಸ್ ಮೋಡ್ ಆನ್ ಇದೆ"
+
+msgid "Gamepad mouse mode is off"
+msgstr "ಗೇಮ್‌ಪ್ಯಾಡ್ ಮೌಸ್ ಮೋಡ್ ಆಫ್ ಇದೆ"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ವೀಡಿಯೊ ಬದಲಿಸಲಾಗಲಿಲ್ಲ. ಫೋನ್‌ನ ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ಮತ್ತು ಲಭ್ಯತೆ ಪರಿಶೀಲಿಸಿ."
+
+msgid "Reboot PC"
+msgstr "PC ರೀಬೂಟ್ ಮಾಡಿ"
+
+msgid "Restart remote PC"
+msgstr "ರಿಮೋಟ್ PC ಮರುಪ್ರಾರಂಭಿಸಿ"
+
+msgid "Running tasks will be closed."
+msgstr "ಚಲಿಸುತ್ತಿರುವ ಕಾರ್ಯಗಳು ಮುಚ್ಚಲ್ಪಡುತ್ತವೆ."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "ಮರುಪ್ರಾರಂಭವಾಗುವಾಗಲೂ ಬಳಕೆ ಸಮಯ ಎಣಿಕೆಯಾಗುತ್ತಲೇ ಇರುತ್ತದೆ."
+
+msgid "Restart and reconnect"
+msgstr "ಮರುಪ್ರಾರಂಭಿಸಿ ಮರುಸಂಪರ್ಕಿಸಿ"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC ರಿಮೋಟ್ ಪರದೆ"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "ಈ ಸೆಷನ್‌ಗೆ ರಿಮೋಟ್ ಬಳಕೆದಾರರಿಗೆ ನಿರ್ವಾಹಕ ಕಮಾಂಡ್‌ಗಳನ್ನು ಚಲಾಯಿಸಲು ಅನುಮತಿಸಬೇಕೇ?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "ಈ PC ಯಲ್ಲಿ \"ಅನುಮತಿಸಿ\" ಕ್ಲಿಕ್ ಮಾಡಿ ಅಥವಾ ಅದರ ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ F8 ಒತ್ತಿ. Windows ನಿರ್ವಾಹಕ ಅನುಮೋದನೆ ಕೇಳುತ್ತದೆ."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "ವಿಫಲವಾಗುತ್ತಲೇ ಇದ್ದರೆ, ಒಂದು ನೆಟ್‌ವರ್ಕ್ ನೇರ ಸಂಪರ್ಕಗಳನ್ನು ಅನುಮತಿಸದಿರಬಹುದು: ಫೋನ್ ಹಾಟ್‌ಸ್ಪಾಟ್‌ನಂತಹ ಬೇರೆ ನೆಟ್‌ವರ್ಕ್ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ರೂಟರ್‌ನಲ್ಲಿ IPv6 ಅಥವಾ UPnP ಆನ್ ಮಾಡಿ."

@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: om\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Baatii mirkaneessaa jira"
+
+msgid "10-bit applied"
+msgstr "10-bit hojiirra ooleera"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-bit fayyadamuuf appii keessummeessaa haaromsi."
+
+msgid "Checking both devices"
+msgstr "Meeshaalee lamaanuu mirkaneessaa jira"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Dura HEVC · 4:2:0 · SDR filadhu."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Meeshaan kun 10-bit diikoodii gochuu/baasuu hin danda'u"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Keessummeessaan 10-bit enkoodii gochuu hin danda'u"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Walqunnamtii kana irratti 10-bit hin jiru."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit hojiirra hin oolle · irra deebi'ii yaaluuf filadhu."
+
+msgid "Current output: 8-bit"
+msgstr "Baatii ammaa: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Baatii viidiyoo eegaa jira"
+
+msgid "Active"
+msgstr "Hojjechaa jira"
+
+msgid "Waiting"
+msgstr "Eegaa jira"
+
+msgid "Experimental"
+msgstr "Yaalii"
+
+msgid "Upscaling"
+msgstr "Ol-guddisa"
+
+msgid "Only when window > video size"
+msgstr "Yeroo foddaan > hamma viidiyoo ta'u qofa"
+
+msgid "Frame interpolation"
+msgstr "Fireemii gidduu uumuu"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Haaromsi agarsiisaa FPS dabarsaa caaluu qaba"
+
+msgid "Up to 2× stream FPS"
+msgstr "Hanga 2× FPS dabarsaa"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Madda FPS 30+ barbaada"
+
+msgid "Waits on a mostly static screen"
+msgstr "Iskiriinii baay'inaan dhaabbataa irratti eega"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p yookaan gadi · SDR 8-bit"
+
+msgid "May add display latency."
+msgstr "Turii agarsiisaa dabaluu danda'a."
+
+msgid "Color format"
+msgstr "Bifa halluu"
+
+msgid "Unavailable"
+msgstr "Hin jiru"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 deeggarsa haardiweerii gama lamaanii barbaada."
+
+msgid "Color depth"
+msgstr "Gadi fageenya halluu"
+
+msgid "8-bit color"
+msgstr "Halluu 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Halluu 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Agarsiistuun kun bifa halluu filattee fayyadamuu hin dandeenye. Gara 8-bit 4:2:0 tti jijjiirameera."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Agarsiistuun kun 8-bit 4:2:0 tiin dabarsaa jira."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Gara agarsiistuu kanaatti 8-bit 4:2:0 tiin ce'uu hin dandeenye."
+
+msgid "Could not switch to this display."
+msgstr "Gara agarsiistuu kanaatti ce'uu hin dandeenye."
+
+msgid "Pending"
+msgstr "Eegaa jira"
+
+msgid "Applied"
+msgstr "Hojiirra ooleera"
+
+msgid "Requested"
+msgstr "Gaafatameera"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Meeshaalee lamaanuu · HEVC 4:2:0 SDR qofa"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Koodeekii yookaan 4:4:4 jijjiiruu dura 8-bit filadhu."
+
+msgid "Receive clipboard files"
+msgstr "Faayiloota gabatee waraabbii fudhadhu"
+
+msgid "Connected team members"
+msgstr "Miseensota garee walqunnaman"
+
+msgid "This connection has no team context"
+msgstr "Walqunnamtiin kun haala garee hin qabu"
+
+msgid "No other team members are connected"
+msgstr "Miseensonni garee biroo hin walqunnamne"
+
+msgid " · Overview"
+msgstr " · Waliigala"
+
+msgid "Back"
+msgstr "Deebi'i"
+
+msgid "Auto"
+msgstr "Ofumaa"
+
+msgid "Fit"
+msgstr "Walsimsiisi"
+
+msgid "Fit to view"
+msgstr "Ilaalchatti walsimsiisi"
+
+msgid "Close"
+msgstr "Cufi"
+
+msgid "Close overview"
+msgstr "Waliigala cufi"
+
+msgid "Display"
+msgstr "Agarsiistuu"
+
+msgid " · Waiting"
+msgstr " · Eegaa jira"
+
+msgid " · View only"
+msgstr " · Ilaalcha qofa"
+
+msgid " · Active"
+msgstr " · Hojjechaa jira"
+
+msgid "Focus  ↗"
+msgstr "Xiyyeeffadhu  ↗"
+
+msgid "Mute remote audio"
+msgstr "Sagalee fagoo dhaamsi"
+
+msgid "Unmute remote audio"
+msgstr "Sagalee fagoo bani"
+
+msgid "Hide stats"
+msgstr "Istaatistiksii dhoksi"
+
+msgid "Native resolution"
+msgstr "Furmaata uumamaa"
+
+msgid "Resolution"
+msgstr "Furmaata"
+
+msgid "Frame rate"
+msgstr "Saffisa fireemii"
+
+msgid "Displays"
+msgstr "Agarsiistuuwwan"
+
+msgid " online"
+msgstr " toora irra"
+
+msgid "Switch here · new window on the right"
+msgstr "Asitti jijjiiri · foddaa haaraa mirgatti"
+
+msgid "Select a display in this window."
+msgstr "Foddaa kana keessatti agarsiistuu filadhu."
+
+msgid "Monitor overview"
+msgstr "Waliigala monitaraa"
+
+msgid "Add virtual display"
+msgstr "Agarsiistuu dhugaa hin taane dabali"
+
+msgid "Add only"
+msgstr "Dabali qofa"
+
+msgid "Add VDD in new window"
+msgstr "Foddaa haaraa keessatti VDD dabali"
+
+msgid "New window"
+msgstr "Foddaa haaraa"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "ID agarsiistuu dhugaa hin taane walqunnamtii kanaan dabalame filadhu."
+
+msgid "Remove virtual display"
+msgstr "Agarsiistuu dhugaa hin taane haqi"
+
+msgid "Refresh displays"
+msgstr "Agarsiistuuwwan haaromsi"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Foddaawwan agarsiistuu dabalataa Pro wajjin argamu."
+
+msgid "Organization & contract"
+msgstr "Dhaabbata fi walii galtee"
+
+msgid "Devices & team"
+msgstr "Meeshaalee fi garee"
+
+msgid "My account"
+msgstr "Herrega koo"
+
+msgid "Find USB devices"
+msgstr "Meeshaalee USB barbaadi"
+
+msgid "Exported on this PC"
+msgstr "PC kana irratti alergameera"
+
+msgid "Not available yet"
+msgstr "Ammatti hin jiru"
+
+msgid "Connected"
+msgstr "Walqunnameera"
+
+msgid "Connecting"
+msgstr "Walqunnamaa jira"
+
+msgid "Connect"
+msgstr "Walqunnami"
+
+msgid "Disconnect USB device"
+msgstr "Meeshaa USB addaan kuti"
+
+msgid "Organization"
+msgstr "Dhaabbata"
+
+msgid "My computers"
+msgstr "Kompiitaroota koo"
+
+msgid "Team computers · members · roles"
+msgstr "Kompiitaroota garee · miseensota · gahee"
+
+msgid "Seats · plan · billing"
+msgstr "Teessumoota · karoora · kaffaltii"
+
+msgid "Plan & billing"
+msgstr "Karoora fi kaffaltii"
+
+msgid "Available with Pro"
+msgstr "Pro wajjin argama"
+
+msgid "Multiple display windows"
+msgstr "Foddaawwan agarsiistuu baay'ee"
+
+msgid "4:4:4 color"
+msgstr "Halluu 4:4:4"
+
+msgid "Screen recording"
+msgstr "Waraabbii iskiriinii"
+
+msgid "Explore Pro"
+msgstr "Pro qoradhu"
+
+msgid "Available with Teams"
+msgstr "Teams wajjin argama"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · bulchiinsa garee"
+
+msgid "Contract support"
+msgstr "Deeggarsa walii galtee"
+
+msgid "Deployment & support"
+msgstr "Bobbaasuu fi deeggarsa"
+
+msgid "Support is subject to your contract."
+msgstr "Deeggarsi walii galtee keetii jala jira."
+
+msgid "Send shortcut"
+msgstr "Qaxxaamura ergi"
+
+msgid "Task Manager"
+msgstr "Bulchaa hojii"
+
+msgid "More tools"
+msgstr "Meeshaalee dabalataa"
+
+msgid "Show log"
+msgstr "Galmee agarsiisi"
+
+msgid "Open captures folder"
+msgstr "Fooldara qabannoo bani"
+
+msgid "Video codec"
+msgstr "Koodeekii viidiyoo"
+
+msgid "Statistics fields"
+msgstr "Dirreewwan istaatistiksii"
+
+msgid "On"
+msgstr "Banaa"
+
+msgid "Off"
+msgstr "Cufaa"
+
+msgid "Quick settings"
+msgstr "Qindaa'inoota saffisaa"
+
+msgid "2× interpolated"
+msgstr "Fireemii gidduu 2×"
+
+msgid "Custom"
+msgstr "Dhuunfaa"
+
+msgid "Native sends the display's original pixels."
+msgstr "Uumamaan piikselota jalqabaa agarsiistuu erga."
+
+msgid "Bitrate limit"
+msgstr "Daangaa saffisa biitii"
+
+msgid "Clipboard transfer rate"
+msgstr "Saffisa dabarsa gabatee waraabbii"
+
+msgid "Video quality"
+msgstr "Qulqullina viidiyoo"
+
+msgid "Bitrate"
+msgstr "Saffisa biitii"
+
+msgid "Input & audio"
+msgstr "Galtee fi sagalee"
+
+msgid "Mouse mode"
+msgstr "Haala maawsii"
+
+msgid "Absolute"
+msgstr "Qixxee"
+
+msgid "Relative"
+msgstr "Relative"
+
+msgid "Muted"
+msgstr "Sagaleen dhaameera"
+
+msgid "Open"
+msgstr "Bani"
+
+msgid "Privacy mode"
+msgstr "Haala dhuunfaa"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Iskiriinii keessummeessaa dhoksi · galteen naannoo ni hayyamama"
+
+msgid "Hide host screen · block local input"
+msgstr "Iskiriinii keessummeessaa dhoksi · galtee naannoo dhorki"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Gadhiisuu naannoo: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Qooddii faayilii gabatee waraabbii"
+
+msgid "Send clipboard files"
+msgstr "Faayiloota gabatee waraabbii ergi"
+
+msgid "File transfer list"
+msgstr "Tarree dabarsa faayilii"
+
+msgid "File transfer rate"
+msgstr "Saffisa dabarsa faayilii"
+
+msgid "Capture & statistics"
+msgstr "Qabannoo fi istaatistiksii"
+
+msgid "Stop recording"
+msgstr "Waraabbii dhaabi"
+
+msgid "Record screen"
+msgstr "Iskiriinii waraabi"
+
+msgid "Copy screen"
+msgstr "Iskiriinii koppii godhi"
+
+msgid "Capture screen"
+msgstr "Iskiriinii qabi"
+
+msgid "Hide statistics"
+msgstr "Istaatistiksii dhoksi"
+
+msgid "Show statistics"
+msgstr "Istaatistiksii agarsiisi"
+
+msgid "More tools · statistics fields"
+msgstr "Meeshaalee dabalataa · dirreewwan istaatistiksii"
+
+msgid "Fullscreen"
+msgstr "Iskiriinii guutuu"
+
+msgid "Disconnect"
+msgstr "Addaan kuti"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Cufaa"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Furmaata 1080p ol, saffisa fireemii FPS 60 ol fi 4:4:4 tiif miseensummaan Pro barbaachisa"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Biraawzarii banuu hin dandeenye. Qabduu sakatta'iinsa nageenyaa irra deebi'ii yaali."
+
+msgid "Could not open browser. URL: "
+msgstr "Biraawzarii banuu hin dandeenye. URL: "
+
+msgid "Connected computer"
+msgstr "Kompiitara walqunname"
+
+msgid "Terminal"
+msgstr "Tarminaala"
+
+msgid "File explorer"
+msgstr "Qorataa faayilii"
+
+msgid "Remote automation"
+msgstr "Ofumaayummaa fagoo"
+
+msgid "Remote tools"
+msgstr "Meeshaalee fagoo"
+
+msgid "Default display"
+msgstr "Agarsiistuu durtii"
+
+msgid "Display "
+msgstr "Agarsiistuu "
+
+msgid " · Connected"
+msgstr " · Walqunnameera"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Tajaajilli keessummeessaa Windows kompiitara kana akka galmeessu eegaa jira."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Qindaa'ina qooduu kompiitara kanaa olkaa'uu hin dandeenye."
+
+msgid "Could not save debug mode."
+msgstr "Haala debug olkaa'uu hin dandeenye."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Afaan appii olkaa'uu hin dandeenye. Maaloo irra deebi'ii yaali."
+
+msgid "Auto (account)"
+msgstr "Ofumaa (herrega)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Qaxxaamurri keessummeessaa hin jiru. Walqunnamtiiwwan fagoo dhufan xumuruuf Qooduu dhaabi fayyadami."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Qaxxaamurri keessummeessaa hin jiru. Walitti makama furtuu biraa yaali yookaan hayyamoota sirnaa ilaali."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Qabiinsa qaxxaamuraa jalqabuu hin dandeenye. Maaloo irra deebi'ii yaali."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Dabarsi faayilii duraan hojjechaa jira. Yeroo xumuramu irra deebi'ii yaali."
+
+msgid "Failed stage: "
+msgstr "Sadarkaa kufe: "
+
+msgid "Reason: "
+msgstr "Sababa: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Adeemsi sun sababa bal'aa hin gabaafne."
+
+msgid "Next step: "
+msgstr "Tarkaanfii itti aanu: "
+
+msgid "Error code: "
+msgstr "Koodii dogoggoraa: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Guyyaa 30 booda itti fayyadama fagoo gara alaa malee kompiitarri kun haala keessummeessaa qofaa irra jira. Kompiitaroota biroo walqunnamuuf asitti irra deebiin seeni. Walqunnamtiiwwan dhufan akkuma jiranitti hojjetu."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Fooldara waraabbii banuu hin dandeenye: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Qindaa'inoonni fagoo sirrii miti"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Jijjiirama qindaa'inaa foddaawwan fagoo tokko tokkotti erguu hin dandeenye"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Qindaa'inoonni foddaa fagoo walsimu: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Qindaa'inoonni foddaa fagoo didamaniiru: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Saffisi biitii foddaa fagoo hojiirra ooluu isaa mirkaneessuu hin dandeenye: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Keessummeessaan daangaa saffisa biitii adda ta'e hojiirra oolche: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Qindaa'inoota foddaa fagoo mirkaneessaa jira: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Qindaa'inoonni foddaa fagoo walsimu: {counts} — foddaawwan hin walsimne eegaa jiru, didamaniiru yookaan irra deebiin walqunnamuu qabu. Tokkoon tokkoon kabala meeshaalee gatii ammaa isaa agarsiisa"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Walqunnamtiin monitara lamaa karoora Pro yookaan isaa ol wajjin argama"
+
+msgid "Could not read network adapters."
+msgstr "Adaptaroota neetwoorkii dubbisuu hin dandeenye."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Hayyamni bulchaa barbaachisa. Irra deebi'ii Hayyami yaali."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Ka'iinsi fagoo qophaa'eera · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe wake BIOS/UEFI keessattis dandeessifamuu barbaachisuu danda'a."
+
+msgid "Install link sent to your account email."
+msgstr "Liinkiin fe'iinsaa iimeelii herrega keetiitti ergameera."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Liinkii fe'iinsaa erguu hin dandeenye. Booda irra deebi'ii yaali."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Filannoo kee olkaa'uu hin dandeenye. Gabaasni hin dandeessifamne. Maaloo irra deebi'ii yaali."
+
+msgid "Could not open browser: {url}"
+msgstr "Biraawzarii banuu hin dandeenye: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Qaxxaamura keessummeessaa fayyadamuuf Qindaa'inoota macOS keessatti dhaqqabummaa Accessibility AirDesk hayyami."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Qaxxaamurri keessummeessaa macOS furtuuwwan dalagaa F1 hanga F20 deeggara."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Qaxxaamura keessummeessaa galmeessuu hin dandeenye. Hayyamoota sirna hojii ilaaliitii irra deebi'ii yaali."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Qaxxaamurri kun duraan itti fayyadamaa jira. Walitti makama furtuu biraa filadhu."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Sirni hojii qaxxaamura kana qabateera. Walitti makama furtuu biraa filadhu."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Qindaa'inoota qaxxaamuraa olkaa'uu hin dandeenye. Maaloo irra deebi'ii yaali."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Furtuu wajjin Ctrl, Alt yookaan Meta dabali."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Qaxxaamura kana hojiirra oolchuu hin dandeenye. Walitti makama furtuu biraa filadhu."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Qulqulleessi iskiriinii duraa hafeera. Walqunnamtiiwwan iskiriinii haaraan yeroodhaaf hin jiran; seeshiniiwwan galtee fi tarminaalaa ni argamu."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Gochi kun xumuramuu hin dandeenye. Walqunnamtii fi hayyamoota sirnaa ilaali, achiis irra deebi'ii yaali."
+
+msgid "Authenticated user"
+msgstr "Fayyadamaa mirkanaa'e"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Walqunnamtii fagoo"
+
+msgid "AirDesk remote access has started."
+msgstr "Dhaqqabni fagoo AirDesk eegaleera."
+
+msgid "A remote connection has started."
+msgstr "Walqunnamtiin fagoo eegaleera."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Walqunnamtiiwwan fagoo hunda xumuruuf PC kana irratti {shortcut} tuqi."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kompiitara: {computer}\nFayyadamaa: {account}"
+
+msgid "Dismiss"
+msgstr "Cufi"
+
+msgid "Restart"
+msgstr "Irra deebiin jalqabi"
+
+msgid "Start when the computer starts"
+msgstr "Yeroo kompiitarri ka'u jalqabi"
+
+msgid "Quit"
+msgstr "Ba'i"
+
+msgid "Turn off host service"
+msgstr "Tajaajila keessummeessaa cufi"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Keessummeessaan hojjechaa jira"
+
+msgid "Choose up to 16 files per send."
+msgstr "Erguu tokkotti hanga faayiloota 16 filadhu."
+
+msgid "Loading…"
+msgstr "Fe'aa jira…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Maqaa sirrii ta'e kan / \\ : * ? \" < > | hin qabne fayyadami"
+
+msgid "Open a folder first."
+msgstr "Dura fooldara bani."
+
+msgid "There is nothing to send here."
+msgstr "Asitti wanti ergamu hin jiru."
+
+msgid "Created"
+msgstr "Uumameera"
+
+msgid "Renamed"
+msgstr "Maqaan jijjiirameera"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Bakka kana fe'uu hin dandeenye. Karaa fi hayyamoota keessummeessaa ilaali."
+
+msgid "Preparing files…"
+msgstr "Faayiloota qopheessaa jira…"
+
+msgid "Preparing download…"
+msgstr "Buufannaa qopheessaa jira…"
+
+msgid "Downloading…"
+msgstr "Buufachaa jira…"
+
+msgid "File sent"
+msgstr "Faayiliin ergameera"
+
+msgid "Transfer skipped"
+msgstr "Dabarsi irra darbameera"
+
+msgid "The source and destination are the same item."
+msgstr "Maddii fi galmi wanta tokkoodha."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Meetaadaataan fooldaraa 16 MiB caala. Garee xixiqqoo ergi."
+
+msgid "There is not enough free space at the destination."
+msgstr "Galma irratti bakka ga'aan hin jiru."
+
+msgid "Available space unknown"
+msgstr "Bakki jiru hin beekamu"
+
+msgid "free"
+msgstr "bilisa"
+
+msgid "Download complete"
+msgstr "Buufannaan xumurameera"
+
+msgid "Cancelling…"
+msgstr "Dhiisaa jira…"
+
+msgid "Transfer cancelled"
+msgstr "Dabarsi dhiifameera"
+
+msgid "Connection ended"
+msgstr "Walqunnamtiin xumurameera"
+
+msgid "Folder"
+msgstr "Fooldara"
+
+msgid "File"
+msgstr "Faayilii"
+
+msgid "Quick access"
+msgstr "Dhaqqabummaa saffisaa"
+
+msgid "Use a shorter file name filter."
+msgstr "Gingilchituu maqaa faayilii gabaabaa fayyadami."
+
+msgid "Home"
+msgstr "Mana"
+
+msgid "Desktop"
+msgstr "Deeskitooppii"
+
+msgid "Documents"
+msgstr "Galmeewwan"
+
+msgid "Downloads"
+msgstr "Buufannaawwan"
+
+msgid "Pictures"
+msgstr "Suuraawwan"
+
+msgid "Music"
+msgstr "Muuziqaa"
+
+msgid "Videos"
+msgstr "Viidiyoowwan"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Faayiliin maqaa kanaan duraan jira. Maqaa biraa filadhu."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Dhaqqabummaan faayilii hin jiru. Hayyamoota keessummeessaa ilaaliitii seeshinii irra deebiin bani."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Dhaqqabummaan fooldara kanaa dhorkameera. Keessummeessaa irratti dhaqqabummaa faayilii hayyamiitii irra deebi'ii yaali."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Maddi yeroo dabarsaa jijjiirameera. Irra deebiin ergi."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Dabarsa faayilii mirkaneessuuf AirDesk meeshaalee lamaan irratti haaromsi."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Mirkaneessi faayilii hin milkoofne. Galmi hin bakka buufamne; irra deebi'ii yaali."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Mirkaneessaaf faayilii dubbisuu hin dandeenye. Dhaqqabummaa ilaaliitii irra deebi'ii yaali."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Keessummeessaan dhaqqabummaa faayilii hin mirkaneessine. Kompiitaroota lamaanuu haaromsiitii hayyamoota keessummeessaa ilaali."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Liinkiiwwan mallattoo hin deeggaraman. Fooldara jalqabaa filadhu."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Dabarsi faayilii hin milkoofne. Bakka, hayyamootaa fi bakka jiru ilaali."
+
+msgid "Original preserved at: {detail}"
+msgstr "Jalqabaan asitti eegameera: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} ergaa jira"
+
+msgid "Attention"
+msgstr "Haala ilaali"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Galteen 16 KiB caala, hin ergamne."
+
+msgid "Closing"
+msgstr "Cufaa jira"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Foddaa tarminaalaa jalqabsiisuu hin dandeenye."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Galteen hin hiriirfamne. Seeshinii cufiitii irra deebiin bani."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Hamma tarminaalaa erguu hin dandeenye. Seeshinii cufiitii irra deebiin bani."
+
+msgid "Unable to send terminal response."
+msgstr "Deebii tarminaalaa erguu hin dandeenye."
+
+msgid "Unable to process terminal output."
+msgstr "Baatii tarminaalaa qabuu hin dandeenye."
+
+msgid "Too many terminal responses."
+msgstr "Deebiiwwan tarminaalaa baay'atan."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Qindaa'inoota keessummeessaa keessatti Tarminaala fagoo dandeessisi."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Walqunnamtiin kun tarminaala fagoo dhaqqabuuf hayyama hin qabu."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Fayyadamni tarminaala fagoo keessummeessaa irratti dhaamfameera. Qindaa'inoota isaa ilaali."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Tarminaalli keessummeessaa xumurameera. Foddaa kana cufiitii irra deebiin bani."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Galteen gartokkeen geessameera ta'a. Baatii ilaaliitii seeshinii irra deebiin bani; ajaja sana osoo hin ilaalin irra deebiin hin ergin."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Dogoggora tarminaalaa. Seeshinii cufiitii irra deebiin bani."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Baatiin tarminaalaa badeera. Seeshinii cufiitii irra deebiin bani."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Jijjiirama hamma tarminaalaa mirkaneessuu hin dandeenye."
+
+msgid "Connection ended."
+msgstr "Walqunnamtiin xumurameera."
+
+msgid "Terminal closed."
+msgstr "Tarminaalli cufameera."
+
+msgid "Terminal communication error."
+msgstr "Dogoggora walqunnamtii tarminaalaa."
+
+msgid "Terminal connection was lost."
+msgstr "Walqunnamtiin tarminaalaa badeera."
+
+msgid "Switch windows"
+msgstr "Foddaawwan jijjiiri"
+
+msgid "Privacy"
+msgstr "Dhuunfaa"
+
+msgid "Two-way file transfer rate"
+msgstr "Saffisa dabarsa faayilii karaa lamaanii"
+
+msgid "Toolbar command"
+msgstr "Ajaja kabala meeshaalee"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Haala haguuggii iskiriinii dhuunfaa mirkaneessuu hin dandeenye. Irra deebi'ii dhaamsuu yaali."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Dhuunfaan banaa: iskiriiniin keessummeessaa dhokfameera. Galteen naannoo ni hayyamama"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Dhuunfaan cufaa: iskiriiniin keessummeessaa deebi'eera"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Dhuunfaan banaa: iskiriiniin keessummeessaa fi galteen naannoo eegamaniiru"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Dhuunfaan cufaa: iskiriiniin keessummeessaa fi galteen deebi'aniiru"
+
+msgid "{action} applied"
+msgstr "{action} hojiirra ooleera"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: gaaffiin tajaajila Windows tti ergameera"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Dhuunfaan walqunnamtii fagoo biraatiin itti fayyadamaa jira yookaan gadhiifamaa jira"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: ajajni duraa ammas adeemsifamaa jira. Xiqqoo booda irra deebi'ii yaali"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Haalli dhuunfaa herrega Pro wajjin argama"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: keessummeessaan naannoo ammaa keessatti kana hin deeggaru"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del hin milkoofne: AirdeskService keessummeessaa fi imaammata software SAS Windows Services hayyamu ilaali"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: keessummeessaa irratti hojiirra oolchuun hin milkoofne (galmee keessummeessaa ilaali)"
+
+msgid "Privacy mode is on"
+msgstr "Haalli dhuunfaa banaa dha"
+
+msgid "Privacy mode is off"
+msgstr "Haalli dhuunfaa cufaa dha"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ajaja erguun hin milkoofne"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: keessummeessaa eegaa jira"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: keessummeessaa irraa deebiin hin jiru. Haaromsa/walqunnamtii keessummeessaa ilaali (hojiirra ooluun isaa hin mirkanoofne)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Haala agarsiistuu olkaa'ame hojiirra oolchuu hin dandeenye; agarsiistuun haala ammaa isaatiin banamaa jira"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Jijjiiramni haala agarsiistuu keessummeessaa hin milkoofne: furmaataa fi saffisa haaromsaa deeggaraman ilaali"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Karaa intarneetii irratti dabarsi FPS {fps} yoo ta'u, fireemii gidduu 2x wajjin FPS 240 tiin agarsiifama."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS walqunnamtii neetwoorkii naannoo (LAN) irratti qofa argama; FPS {fps} tiin dabarsaa jira."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Agarsiistuun kun {hz} Hz tiin hojjeta; FPS {fps} tiin dabarsaa jira."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Jijjiiramni agarsiistuu deebii hin arganne, kanaaf jijjiiramni furmaataa dhiifameera. Maaloo irra deebiin filadhu"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Koodeekii, 4:4:4 yookaan diikoodarii jijjiiruu dura halluu 8-bit filadhuutii mirkaneessa eegi."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Diikoodariin sooftiweerii kaayyituu suuraa kana wajjin hin jiru"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Jijjiiramni kaayyituu suuraa irra deebiin walqunnamuu booda hojiirra oola"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Jijjiiramni kaayyituu suuraa {renderer} irra deebiin walqunnamuu booda hojiirra oola"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Enkoodiin haardiweerii waan hin jirreef, enkoodiin gara CPU tti jijjiirameera."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Agarsiistuu dhugaa hin taane hojjechiisuu hin dandeenye. Qindaa'inoota > Agarsiistuuwwan jalatti Agarsiistuu dabali filadhu."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD kompiitara fagoo irratti hin fe'amne. Iskiriinii isaa qabiinsa GDI tiin agarsiisaa jira."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD kompiitara fagoo irra jiru hin jiru. Iskiriinii isaa qabiinsa GDI tiin agarsiisaa jira."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD kompiitara fagoo irratti hin fe'amne"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Kompiitarri fagoo agarsiistuu dhugaa hin taane hin deeggaru"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Kompiitara fagoo irratti agarsiistuu dhugaa hin taane jijjiiruu hin dandeenye"
+
+msgid "Relative mouse mode"
+msgstr "Haala maawsii relative"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: gara haala qixxeetti jijjiiri"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (hin jiru)"
+
+msgid "Custom {size}"
+msgstr "{size} dhuunfaa"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Ofumaan"
+
+msgid "Default"
+msgstr "Durtii"
+
+msgid "Display {index}"
+msgstr "Agarsiistuu {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Gabatee waraabbii ergaa jira... {percent}%"
+
+msgid "No video signal"
+msgstr "Mallattoon viidiyoo hin jiru"
+
+msgid "Unlimited"
+msgstr "Daangaa malee"
+
+msgid "Connecting..."
+msgstr "Walqunnamaa jira..."
+
+msgid "Host blocked this screen"
+msgstr "Keessummeessaan iskiriinii kana dhorkeera"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Karaan qabiinsaa ammaa dhuunfaa naannoo hin deeggaru"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Dhuunfaan gadhiifamaa jira. Xiqqoo booda irra deebi'ii yaali"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Hojiirra oolchi dhuunfaa yeroon isaa darbeera yookaan dhiifameera"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Maqaa faayilii hin deeggaramne: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Eenyummeessaa dabarsaa uumuu hin dandeenye"
+
+msgid "File transfer encryption is not supported"
+msgstr "Iccitii dabarsa faayilii hin deeggaramu"
+
+msgid "SHA-256 initialization failed"
+msgstr "Jalqabbiin SHA-256 hin milkoofne"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 hin deeggaramu"
+
+msgid "SHA-256 calculation failed"
+msgstr "Herreegni SHA-256 hin milkoofne"
+
+msgid "Not a valid absolute file path"
+msgstr "Karaa faayilii guutuu sirrii miti"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Liinkiiwwan mallattoo fi fooldaroonni walqabatan dabarfamuu hin danda'an"
+
+msgid "Could not read the file"
+msgstr "Faayilii dubbisuu hin dandeenye"
+
+msgid "The file changed during the transfer"
+msgstr "Faayiliin yeroo dabarsaa jijjiirameera"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Dabarsi walfakkaataa walqunnamtii biraa irratti hojjechaa jira"
+
+msgid "The file list is too large or empty"
+msgstr "Tarreen faayilii baay'ee guddaa dha yookaan duwwaa dha"
+
+msgid "Invalid file size"
+msgstr "Hammi faayilii sirrii miti"
+
+msgid "The file is too large"
+msgstr "Faayiliin baay'ee guddaa dha"
+
+msgid "Invalid file information"
+msgstr "Odeeffannoon faayilii sirrii miti"
+
+msgid "The total file size is too large"
+msgstr "Waliigala hammi faayilii baay'ee guddaa dha"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Maqaalee faayilii irra deddeebi'an, yookaan maqaalee qubee guddaa fi xiqqaa qofaan adda ta'an"
+
+msgid "Invalid folder structure"
+msgstr "Caasaa fooldaraa sirrii miti"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Walqunnamtiin cufameera yookaan dabarsi faayilii hin hayyamamu"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Dabarsi faayilii dhiifameera. Itti fufuuf irra deebiin ergi"
+
+msgid "Could not create a file transfer packet"
+msgstr "Paakeetii dabarsa faayilii uumuu hin dandeenye"
+
+msgid "No file transfer path is available"
+msgstr "Karaan dabarsa faayilii hin jiru"
+
+msgid "The file transfer path is not responding"
+msgstr "Karaan dabarsa faayilii deebii hin kennu"
+
+msgid "File reception cancelled"
+msgstr "Fudhannaan faayilii dhiifameera"
+
+msgid "The other PC could not save the file"
+msgstr "PC inni kaan faayilii olkaa'uu hin dandeenye"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "PC inni kaan fudhannaa akka mirkaneessu eeguun dhaabbateera. Itti fufuuf irra deebiin ergi"
+
+msgid "Could not save the received file to disk"
+msgstr "Faayilii fudhatame diskiitti olkaa'uu hin dandeenye"
+
+msgid "The file list is nested too deeply"
+msgstr "Tarreen faayilii baay'ee walkeessa jira"
+
+msgid "Invalid recovery identifier"
+msgstr "Eenyummeessaa deebisaa sirrii miti"
+
+msgid "The saved transfer information does not match"
+msgstr "Odeeffannoon dabarsaa olkaa'ame hin walsimu"
+
+msgid "Could not save the resume information"
+msgstr "Odeeffannoo itti fufuu olkaa'uu hin dandeenye"
+
+msgid "Invalid partial file"
+msgstr "Faayiliin gartokkee sirrii miti"
+
+msgid "Invalid file index"
+msgstr "Indeeksiin faayilii sirrii miti"
+
+msgid "The file receive position does not match"
+msgstr "Iddoon fudhannaa faayilii hin walsimu"
+
+msgid "Could not open the partial file"
+msgstr "Faayilii gartokkee banuu hin dandeenye"
+
+msgid "Could not save the received file"
+msgstr "Faayilii fudhatame olkaa'uu hin dandeenye"
+
+msgid "Could not save an empty file"
+msgstr "Faayilii duwwaa olkaa'uu hin dandeenye"
+
+msgid "The file did not arrive completely"
+msgstr "Faayiliin guutummaatti hin geenye"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Mirkaneessi faayilii hin milkoofne. Deebisuuf irra deebiin ergi"
+
+msgid "The file list has not been verified yet"
+msgstr "Tarreen faayilii ammatti hin mirkanoofne"
+
+msgid "Some files are incomplete"
+msgstr "Faayiloonni tokko tokko hin guutamne"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Faayiliin maqaa walfakkaatutti hiikamu PC kana irratti duraan jira"
+
+msgid "Could not create the received folder"
+msgstr "Fooldara fudhatame uumuu hin dandeenye"
+
+msgid "Could not publish the received file"
+msgstr "Faayilii fudhatame maxxansuu hin dandeenye"
+
+msgid "Could not deliver the received files"
+msgstr "Faayiloota fudhataman geessuu hin dandeenye"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Faayiloota fudhataman gabatee waraabbii irra kaa'uu hin dandeenye"
+
+msgid "Another file transfer is in progress"
+msgstr "Dabarsi faayilii biraa hojjechaa jira"
+
+msgid "The file list size or order is invalid"
+msgstr "Hammi yookaan tartiibni tarree faayilii sirrii miti"
+
+msgid "Duplicate file list"
+msgstr "Tarree faayilii irra deddeebi'e"
+
+msgid "Invalid restart request"
+msgstr "Gaaffii irra deebiin jalqabuu sirrii miti"
+
+msgid "Could not reset the partial file"
+msgstr "Faayilii gartokkee deebisuu hin dandeenye"
+
+msgid "Invalid save confirmation position"
+msgstr "Iddoon mirkaneessa olkaa'uu sirrii miti"
+
+msgid "Unsupported file transfer request"
+msgstr "Gaaffii dabarsa faayilii hin deeggaramne"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Hiriirri fudhannaa faayilii guuteera. Itti fufuuf irra deebiin ergi"
+
+msgid "Could not save the recovery identifier"
+msgstr "Eenyummeessaa deebisaa olkaa'uu hin dandeenye"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Eenyummeessaan deebisaa olkaa'ame sirrii miti"
+
+msgid "A file transfer is already in progress"
+msgstr "Dabarsi faayilii duraan hojjechaa jira"
+
+msgid "The file list is too large"
+msgstr "Tarreen faayilii baay'ee guddaa dha"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Faayiloota fi fooldaroota idilee qofatu dabarfamuu danda'a"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Hanga faayiloota fi fooldaroota 10,000 dabarfamuu danda'a"
+
+msgid "The source folder path changed"
+msgstr "Karaan fooldara maddaa jijjiirameera"
+
+msgid "Unsupported source name"
+msgstr "Maqaa madda hin deeggaramne"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC inni kaan iddoo itti fufiinsaa sirrii hin taane gabaaseera"
+
+msgid "Could not open the file to send"
+msgstr "Faayilii ergamu banuu hin dandeenye"
+
+msgid "Invalid save confirmation response"
+msgstr "Deebiin mirkaneessa olkaa'uu sirrii miti"
+
+msgid "File transfer cancelled"
+msgstr "Dabarsi faayilii dhiifameera"
+
+msgid "Invalid file save confirmation response"
+msgstr "Deebiin mirkaneessa olkaa'uu faayilii sirrii miti"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Fooldaroota dabarsuuf appii PC lamaan irratti gara gosa haaraatti haaromsi"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Faayiloota 10 ol. Erguu dura ZIP tti dhiphisuun ni gorfama. Filataman: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Faayiilii/fooldara {count} olkaa'ame · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Faayiloota ergaa jira…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Faayiloonni ergamaniiru. Hiriyoonni dulloomoon olkaa'uu mirkaneessuu dhiisuu danda'u · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Dabarsi faayilii hin jalqabne. Faayiloonni keessummeessaa irratti waraabamuu isaanii ilaali."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Faayiliin hin argamne. Keessummeessaa irratti faayiloota waraabiitii irra deebi'ii yaali."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Gabatee waraabbii keessummeessaa dubbisuu hin dandeenye. Faayiloota irra deebiin waraabiitii yaali."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Keessummeessaan faayiloota waraabaman dhaqqabuu hin dandeenye. Hayyama faayilii ilaali."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Dabarsa tokkotti faayiloota yookaan fooldaroota baay'eedhaan 256 filadhu."
+
+msgid "Sign in on the host and try again."
+msgstr "Keessummeessaa irratti seeniitii irra deebi'ii yaali."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Keessummeessaan dabarsa faayilii jalqabuu hin dandeenye. Irra deebi'ii yaali."
+
+msgid "Requested clipboard files from the host"
+msgstr "Faayiloonni gabatee waraabbii keessummeessaa irraa gaafatamaniiru"
+
+msgid "Could not request clipboard files"
+msgstr "Faayiloota gabatee waraabbii gaafachuu hin dandeenye"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Gabateen waraabbii PC fagoo walqunnametti qofa ergamuu danda'a"
+
+msgid "The file transfer connection was closed"
+msgstr "Walqunnamtiin dabarsa faayilii cufameera"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC inni kaan dabarsa fooldaraa hin deeggaru. Akka ZIP tti ergi filadhu."
+
+msgid "Files received. Ready to paste"
+msgstr "Faayiloonni fudhatamaniiru. Maxxansuuf qophaa'eera"
+
+msgid "Verifying received files…"
+msgstr "Faayiloota fudhataman mirkaneessaa jira…"
+
+msgid "Receiving files…"
+msgstr "Faayiloota fudhachaa jira…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "PC fagoo irratti olkaa'uu mirkaneessaa jira… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Fooldara bani"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Waraabbiin iskiriinii Pro yookaan isaa ol barbaada"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Walqunnamtii dhuunfaa mirkaneessuun yeroon isaa darbeera"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Haalli dhuunfaa naannoodhaan cufameera"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Haguuggii iskiriinii dhuunfaa hojiirra oolchuu hin dandeenye. Dogoggora Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Haguuggiin iskiriinii dhuunfaa haqamuu isaa mirkaneessuu hin dandeenye"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Haguuggiin iskiriinii dhuunfaa haqamuu isaa mirkaneessuu hin dandeenye: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Haalli dhuunfaa yeroo karaa tajaajila Windows qooddattu argama"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Sirni hojii keessummeessaa kun dhuunfaa iskiriinii naannoo hin deeggaru"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Walqunnamtiin dhuunfaa yeroon isaa darbee, haguuggiin iskiriinii haqameera"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Haguuggiin iskiriinii qabiinsa keessaa waan hin hambifamneef dhuunfaan cufameera"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Haguuggii iskiriiniitiif monitarri hin jiru"
+
+msgid "Could not create the screen cover window"
+msgstr "Foddaa haguuggii iskiriinii uumuu hin dandeenye"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Seeshiniin seensaa jijjiiramee haguuggiin iskiriinii haqameera"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Qindoominni monitaraa jijjiiramee haguuggiin iskiriinii haqameera"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Haala dhuunfaa AirDesk\nIskiriinii qofatu dhokfame · galteen kiiboordii fi maawsii ni hayyamama\nCufuuf: kabala meeshaalee fagoo irraa haala dhuunfaa dhaamsi"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del keessummeessaa AirdeskService qabu qofa irratti argama"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Imaammanni software SAS Windows Services hayyamuu qaba"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del keessummeessitoota tajaajila Windows qofa irratti deeggarama"
+
+msgid "Allow remote file access"
+msgstr "Dhaqqabummaa faayilii fagoo hayyami"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk dhaqqabuu hin dandeenye: {folders}. Qindaa'inoota Sirnaa → Privacy & Security → Files & Folders keessatti fooldaroota kana hayyami. Dhaqqabni tarminaalaa banaa ta'ee hafa; faayilii qorachuu fi ajajoonni bakka ati hayyamte qofa fayyadamuu danda'u. Full Disk Access bakkeewwan eegaman biroof filannoodha, atis Qindaa'inoota Sirnaa keessatti banuu qabda."
+
+msgid "Files & Folders settings"
+msgstr "Qindaa'inoota Files & Folders"
+
+msgid "Later"
+msgstr "Booda"
+
+msgid "Full Disk Access settings"
+msgstr "Qindaa'inoota Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Dabarsa faayiliitiif hayyamni barbaachisa"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk karaa fooldara Downloads keetii (Downloads/AirDesk) faayiloota erga, fudhatas. Qindaa'inoota Sirnaa → Privacy & Security → Files & Folders keessatti AirDesk tiif Downloads hayyami."
+
+msgid "Open settings"
+msgstr "Qindaa'inoota bani"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Koodii kana, sadarkaa kufe fi sababa bal'aa gabaasi."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Odeeffannoo seensaa kee ilaaliitii irra deebiin seeni."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Qindaa'inoota dhaqqabummaa, sadarkaa fi mirkaneessa keessummeessaa abbaa isaa wajjin ilaali."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Deebii API fi walqunnamtii sarvarii AirDesk ilaali, achiis irra deebi'ii yaali."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Tarree kompiitaraa haaromsiitii keessummeessaan toora irra jiraachuu fi qooduu isaa ilaali."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Abbaan keessummeessaa gaaffii walqunnamtii ilaalee irra deebi'ee akka yaalu gaafadhu."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Yeroo abbaan keessummeessaa gaaffii mirkaneessuuf jiru irra deebi'ii yaali."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Sababa deebii galmeessiitii gosti appii fi sarvarii walsimuu isaa ilaali."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Liinkii mirkaneessaa iimeelii kompiitara kana irratti neetwoorkii tokkoon banitii, irra deebiin seeni. Liinkiin daqiiqaa 15f hojjeta."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Iimeeliin mirkaneessaa ergamuu hin dandeenye. Xiqqoo eegiitii irra deebiin seeni."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Kompiitaroota biroo walqunnamuuf kompiitara kana irratti irra deebiin seeni. Walqunnamtiiwwan dhufan akkuma jiranitti hojjetu."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Seensi kee yeroon isaa darbeera. Maaloo irra deebiin seeni."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Guyyaa fi sa'aatii kompiitara kanaa ilaali, sa'aatii sirnaa walsimsiisi, achiis irra deebi'ii yaali."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "PC lamaanuu irratti barbaacha LAN fi mul'ata STUN/NAT ilaali. Kufaatiin STUN qofti UDP dhorkamuu isaa hin mirkaneessu."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "PC lamaanuu irratti keessummeessaa, karaa fi seera faayarwoolii UDP appii murtaa'e ilaali."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Yaaliin walqunnamtii UDP kallattii erga punch probe'n booda yeroon isaa darbeera. Irra deebi'ii yaaliitii galmee walqunnamtii fi qindaa'inoota neetwoorkii meeshaalee lamaanii wal bira qabi. Yeroon darbuun sababa isaa yookaan meeshaa itti gaafatamu hin ibsu."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Galmee handshake fi eenyummaa gama lamaanii ilaali, achiis irra deebi'ii yaali."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Eenyummaa keessummeessaa fi hayyama seeshinii mirkaneessi. Mirkaneessa waraqaa ragaa irra hin darbin."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Adeemsi naannoo kamtu poortii UDP gaafatame akka qabate ilaali, poortii jiru wajjinis irra deebi'ii yaali."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Keessummeessaan dhaabbachuu yookaan neetwoorkiin tokko jijjiiramuu isaa ilaali, achiis irra deebiin walqunnami."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Hayyamni seeshinii fagoo yeroon isaa darbeera yookaan haqameera. Dhaqqabummaa irra deebiin mirkaneessuuf irra deebiin walqunnami."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Sababa bal'aa keessatti draayivarii GPU maamilaa fi backend kaayyituu suuraa ilaali."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Koodeekii maamilaa fi deeggarsa GPU ilaali; koodeekii fi bifa piikselii deeggaraman yaali."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Keessummeessaa irratti agarsiistuu filatame, hayyama qabiinsa iskiriinii fi backend qabiinsaa ilaali."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Enkoodarii fi draayivarii keessummeessaa ilaali; furmaata, koodeekii fi qindaa'ina HDR deeggaraman wajjin irra deebi'ii yaali."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Draayivarii VDD keessummeessaa, qindoomina agarsiistuu fi mirkaneessa ADD/SELECT ilaali."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Lakkooftuuwwan qabiinsa/enkoodii/ergaa keessummeessaa lakkooftuuwwan fudhannaa maamilaa wajjin wal bira qabi."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Maamila irratti badiisa paakeettii, walitti qabama fireemii fi lakkooftuu fireemii dulloomaa ilaali."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Lakkooftuuwwan fireemii walitti qabamanii fi diikoodii ta'an wal bira qabi, dogoggora diikoodaraas sakatta'i."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Lakkooftuu fireemii suuraa'e, foddaa maamilaa fi dogoggora agarsiisa GPU ilaali."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Filannoo meeshaa sagalee, hayyamootaa fi dogoggora qabiinsa/taphachiisaa ilaali."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Hayyama galteetii fi gargaaraa galtee wal-nyaatinsaa keessummeessaa ilaali."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Draayivarii ViGEmBus keessummeessaa fi bu'aa walqunnamtii to'ataa dhugaa hin taane ilaali."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Qindaa'inoota OS keessatti hayyama sababa keessatti maqaan isaa dhahame kenni, achiis irra deebi'ii yaali."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Faayiliin fe'ame hojjetuu fi faayiloonni yeroo hojii jiraachuu isaanii ilaali."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Galmee adeemsa mucaa fi gabaasa kufaatii walitti qabi; sadarkaan dhumaa mul'ata qofa."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Sadarkaa dhumaa fi lakkooftuuwwan isaa sakatta'i; irra deebiin yaaluu dura adeemsa mucaa ilaali."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Gatii qindaa'inaa, deeggarsa meeshaa fi mirkaneessa keessummeessaa ilaali."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Bakka kuusaa fi dhaqqabummaa galmee haalaa AirDesk ilaali."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Galmee tajaajila/adeemsa keessummeessaa fi qaama jalqabbii kufe ilaali."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Sadarkaan hin gabaafamne"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Banuu foddaa fagoo"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Mirkaneessa seensaa"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Barbaacha keessummeessaa"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Argannoo karaa neetwoorkii"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Hayyama seeshinii sarvarii"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Mirkaneessa keessummeessaa"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Mirkaneessa eenyummaa keessummeessaa"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Walqunnamtii UDP kallattii / handshake nageenya qabu"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Jalqabbii foddaa fagoo"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Jalqabbii diikoodarii viidiyoo"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Jalqabbii sagalee"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Jalqabbii galtee"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Filannoo agarsiistuu dhugaa hin taane"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Paakeettii viidiyoo jalqabaa"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Irra deebiin walitti qabuu fireemii viidiyoo"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Fireemii diikoodii jalqabaa"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Agarsiisa fireemii jalqabaa"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Dabarsa"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Galmee erguun teessoo API HTTPS barbaada. Qindoomina sarvarii ilaali."
+
+msgid "Check your sign-in and try again."
+msgstr "Seensa kee ilaaliitii irra deebi'ii yaali."
+
+msgid "Too many reports. Please try again later."
+msgstr "Gabaasni baay'ate. Maaloo booda irra deebi'ii yaali."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Olfe'iinsi baay'ee guddaa dha. Sanduuqa kana cufiitii gabaasa haaraa qopheessi."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Sarvariin gabaasa kana yookaan gosa walii galtee mirkaneessuu hin dandeenye. Appii haaromsiitii irra deebi'ii yaali."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Sarvarii kana irratti galmee erguun hin jiru. Booda irra deebi'ii yaali."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Geessuu mirkaneessuu hin dandeenye. Walqunnamtii kee ilaaliitii irra deebi'ii yaali. Gabaasni sun duraan ga'ee ta'uu danda'a."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Galmeen appii hin argamne. Rakkoo sana irra deebiin uumiitii sanduuqa kana irra deebiin bani."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Galmee qopheessuu hin dandeenye. Sanduuqa kana cufiitii irra deebi'ii yaali."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Biraawzarii banuu hin dandeenye. {url} daawwadhu."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Ibsa baayitii UTF-8 1,000 keessatti eegi."
+
+msgid "Logs exceed the upload limit."
+msgstr "Galmeen daangaa olfe'iinsaa caala."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Daataan deeggarsaa olkaa'amuu hin dandeenye.\n\nFaayilii deddeebifamu gara fooldara barreeffamuu danda'u idilee, akka Desktop, sochoosiitii irra deebiin hojjechiisi. Rakkoon yoo itti fufe, koodii ba'insaa armaan gadii deeggarsaaf kenni."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support duraan fooldara kana irraa hojjechaa jira.\n\nFoddaa isaa banaa ta'etti deebi'i. Irra deebiin jalqabuuf, irra deebiin hojjechiisuu dura sagantaa jiru foddaa sanaan cufi."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support dogoggora hin eegamne isa mudateera.\n\nFoddaa kana cufiitii AirDesk Support irra deebiin hojjechiisi. Rakkoon yoo itti fufe, koodii ba'insaa armaan gadii deeggarsaaf kenni."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support jalqabuu hin dandeenye.\n\nFoddaa kana cufi, weebsaayitii seera qabeessa irraa faayilii deddeebifamu irra deebiin buufadhuutii hojjechiisi. Rakkoon yoo itti fufe, koodii ba'insaa armaan gadii deeggarsaaf kenni."
+
+msgid "Exit code: {code}"
+msgstr "Koodii ba'insaa: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Walqunnamtiin keessummeessaatti godhame xumurameera"
+
+msgid "Product feature approval is turned off."
+msgstr "Mirkaneessi amala oomishaa cufaa dha."
+
+msgid "Ad · {sponsor}"
+msgstr "Beeksisa · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Caalaatti baradhu  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Beeksisa"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Lakkoofsa AirDesk lakkoofsa 9 galchi."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Lakkoofsi sun hin argamne yookaan walqunnamuuf hayyama hin qabdu."
+
+msgid "Computer not found."
+msgstr "Kompiitarri hin argamne."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Keessummeessaan saffisa fireemii kanaan viidiyoo erguu hin danda'u; saffisa fireemii ammaa eeguutti jira"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Keessummeessaan saffisa fireemii gaafatameen viidiyoo erguu hin danda'u; saffisa fireemii gadi aanaa fayyadamaa jira"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Saffisi fireemii kun daawwataa hundaaf Pro barbaada; saffisa fireemii ammaa eeguutti jira"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk hayyami"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk gara tarree sanaatti harkisi"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Aaykoonii sana tarree appii Qindaa'inoota Sirnaa irratti gadhiisi, achiis switch isaa bani."
+
+msgid "More options"
+msgstr "Filannoowwan dabalataa"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Ofumaan koodeekii meeshaaleen lamaan haardiweeriidhaan deeggaran filata: HEVC → AV1 → H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Ofumaan"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Cufaa: haaromsi agarsiisaa yoo xiqqaate FPS dabarsaa dachaa 2 ta'uu qaba"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Cufaa: viidiyoon 1080p caala"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Cufaa: viidiyoo SDR 8-bit barbaada"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Cufaa: FPS dabarsaa 30-120 ta'uu qaba"
+
+msgid "Off: display clock unavailable"
+msgstr "Cufaa: sa'aatiin agarsiisaa hin jiru"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC fagoo gara deeskitooppii seeneetti jijjiiramaa jira. Irra deebiin walqunnamaa jira..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Hanga 4× FPS dabarsaa"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K yookaan gadi · SDR 8-bit"
+
+msgid "Off: video is larger than 4K"
+msgstr "Cufaa: viidiyoon 4K caala"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Hanga draayivariin fudhatutti LS1 fayyadama"
+
+msgid "Not allowed on this computer:"
+msgstr "Kompiitara kana irratti hin hayyamamu:"
+
+msgid "keyboard and mouse"
+msgstr "kiiboordii fi maawsii"
+
+msgid "audio"
+msgstr "sagalee"
+
+msgid "clipboard"
+msgstr "gabatee waraabbii"
+
+msgid "file transfer"
+msgstr "dabarsa faayilii"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Wantoonni tokko tokko haqamuu hin dandeenye. Waan hafe arguuf haaromsi."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Wanti sun haqamuu hin dandeenye. Sagantaa biraa keessatti banamee ta'uu danda'a."
+
+msgid "This folder has too many items for this action."
+msgstr "Fooldarri kun gocha kanaaf wantoota baay'ee qaba."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Gocha kana fayyadamuuf keessummeessaa irratti AirDesk haaromsi."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Faayiliin kun barreeffama miti, gulaalamuus hin danda'u."
+
+msgid "This file's text encoding is not supported."
+msgstr "Koodiin barreeffama faayilii kanaa hin deeggaramu."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Faayiloonni 64 MiB ol gulaalamuu hin danda'an."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Qubeewwan tokko tokko koodii faayilii kanaatiin olkaa'uu hin danda'aman."
+
+msgid "Choose a file."
+msgstr "Faayilii filadhu."
+
+msgid "Deleting…"
+msgstr "Haqaa jira…"
+
+msgid "Deleted"
+msgstr "Haqameera"
+
+msgid "Deleted {count} items"
+msgstr "Wantoota {count} haqaman"
+
+msgid "Duplicating…"
+msgstr "Baay'isaa jira…"
+
+msgid "Duplicated as {name}"
+msgstr "Akka {name} tti baay'ifameera"
+
+msgid "Opening…"
+msgstr "Banaa jira…"
+
+msgid "Saving…"
+msgstr "Olkaa'aa jira…"
+
+msgid "Saved"
+msgstr "Olkaa'ameera"
+
+msgid "Another file operation is running."
+msgstr "Gochi faayilii biraa hojjechaa jira."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Sarara {line}/{lines}, tarjaa {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Bufferiin murame duwwaa dha"
+
+msgid "Nothing to undo"
+msgstr "Wanti deebifamu hin jiru"
+
+msgid "Nothing to redo"
+msgstr "Wanti irra deebi'amu hin jiru"
+
+msgid "Not found"
+msgstr "Hin argamne"
+
+msgid "Replaced {count} occurrences"
+msgstr "Yeroo {count} bakka buufameera"
+
+msgid "Enter a line number"
+msgstr "Lakkoofsa sararaa galchi"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Faayiloota erguuf qaama kompiitara fagoo irratti gadhiisi."
+
+msgid "Remote computer"
+msgstr "Kompiitara fagoo"
+
+msgid "This computer"
+msgstr "Kompiitara kana"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Hayyamni bulchaa didameera. Qindaa'inoonni kaasuu hin jijjiiramne."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ammas qindaa'inoota kaasuu hojiirra oolchaa jira. Xiqqoo booda irra deebiin ilaali."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Qindaa'inoota kaasuu jijjiiruu hin dandeenye. Irra deebi'ii yaali yookaan Device Manager keessatti dandeessisi."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Hayyamni bulchaa didameera. Tajaajilli hin jijjiiramne."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Hayyamni didameera. Jalqabni seensaa hin jijjiiramne."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Tajaajila AirDesk fe'uu hin dandeenye. Irra deebi'ii yaali yookaan AirDesk irra deebiin fe'i."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Tajaajila AirDesk haquu hin dandeenye. Irra deebi'ii yaali."
+
+msgid "Could not change start on login."
+msgstr "Jalqaba seensaa jijjiiruu hin dandeenye."
+
+msgid "AirDesk service installed"
+msgstr "Tajaajilli AirDesk fe'ameera"
+
+msgid "AirDesk service removed"
+msgstr "Tajaajilli AirDesk haqameera"
+
+msgid "Start on login turned on"
+msgstr "Jalqabni seensaa baname"
+
+msgid "Start on login turned off"
+msgstr "Jalqabni seensaa cufame"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Hayyamni bulchaa Windows waan didameef haaromsi hin fe'amne. AirDesk hanga Irra deebi'ii yaali filattutti yookaan AirDesk irra deebiin jalqabdutti irra deebi'ee hin gaafatu."
+
+msgid "This computer is already online."
+msgstr "Kompiitarri kun duraan toora irra jira."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Gaaffiin kaasuu meeshaa AirDesk ga'eera. Erga ka'ee booda haala kompiitaraa ilaali."
+
+msgid "Last device activity"
+msgstr "Sochii meeshaa dhumaa"
+
+msgid "Remote boot"
+msgstr "Ka'iinsa fagoo"
+
+msgid "Unknown"
+msgstr "Hin beekamu"
+
+msgid "{ext} file"
+msgstr "Faayilii {ext}"
+
+msgid "{count} items"
+msgstr "Wantoota {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Faayiloota {files} fi fooldaroota {folders}. Hamma waliigalaa: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Kompiitarri fagoo dhaqqabummaa fooldara kanaa dhorkeera. Mac irratti, kompiitara sana irratti Qindaa'inoota Sirnaa → Privacy & Security → Files & Folders (yookaan Full Disk Access) keessatti AirDesk hayyami."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS dhaqqabummaa fooldara kanaa dhorkeera. Qindaa'inoota Sirnaa → Privacy & Security → Files & Folders (yookaan Full Disk Access) keessatti AirDesk hayyami, achiis haaromsi."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Dhaqqabummaan fooldara kanaa kompiitara kana irratti dhorkameera."
+
+msgid "CCTV view"
+msgstr "Ilaalcha CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Ilaalcha CCTV keessaa ba'i"
+
+msgid "{count} computers"
+msgstr "Kompiitaroota {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Tajaajilli qooddii USB hin jiru."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Alergaa USB/IP PC kana irra jiru ilaali."
+
+msgid "No USB devices are shared on this PC."
+msgstr "PC kana irratti meeshaaleen USB qoodaman hin jiran."
+
+msgid "Share a device, then search again."
+msgstr "Meeshaa qoodiitii irra deebi'ii barbaadi."
+
+msgid "Shared on this PC"
+msgstr "PC kana irratti qoodameera"
+
+msgid "Shared on the remote PC"
+msgstr "PC fagoo irratti qoodameera"
+
+msgid "Send to remote"
+msgstr "Gara fagootti ergi"
+
+msgid "Use on this PC"
+msgstr "PC kana irratti fayyadami"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Fudhannaan USB fagoo hin jiru."
+
+msgid "Searching the remote PC…"
+msgstr "PC fagoo barbaadaa jira…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Qooddiin USB fagoo hin jiru."
+
+msgid "Search to check the remote PC."
+msgstr "PC fagoo ilaaluuf barbaadi."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "PC fagoo irratti meeshaaleen USB qoodaman hin jiran."
+
+msgid "Other USB devices on this PC"
+msgstr "Meeshaalee USB biroo PC kana irra jiran"
+
+msgid "This PC"
+msgstr "PC kana"
+
+msgid "Remote PC"
+msgstr "PC fagoo"
+
+msgid "Searching this PC…"
+msgstr "PC kana barbaadaa jira…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Meeshaalee USB biroo PC fagoo irra jiran"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "PC fagoo irratti deeskitooppii Windows bani."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB fagoon hayyama galtee fi dabarsa faayilii barbaada."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC fagoo argannoo meeshaa USB hin deeggaru."
+
+msgid "Remote USB search timed out."
+msgstr "Barbaachi USB fagoo yeroon isaa darbeera."
+
+msgid "Remote USB search failed."
+msgstr "Barbaachi USB fagoo hin milkoofne."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Meeshaaleen walqunnaman PC fagoo irratti AirDesk haaraa barbaadu."
+
+msgid "Share a device locally to send it."
+msgstr "Meeshaa sana erguuf naannoodhaan qoodi."
+
+msgid "{count} more USB devices"
+msgstr "Meeshaalee USB dabalataa {count}"
+
+msgid "USB devices"
+msgstr "Meeshaalee USB"
+
+msgid "USB device"
+msgstr "Meeshaa USB"
+
+msgid "Refresh"
+msgstr "Haaromsi"
+
+msgid "Forwarding"
+msgstr "Dabarsaa jira"
+
+msgid "Release device"
+msgstr "Meeshaa gadhiisi"
+
+msgid "This PC → Remote PC"
+msgstr "PC kana → PC fagoo"
+
+msgid "Remote PC → This PC"
+msgstr "PC fagoo → PC kana"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Meeshaalee USB PC kana irra jiran ilaaluuf haaromsi."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Meeshaalee USB PC fagoo irra jiran ilaaluuf haaromsi."
+
+msgid "Share a device, then refresh."
+msgstr "Meeshaa qoodiitii haaromsi."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Yoo hanqate, PC kana irratti USB/IP fe'i."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Yoo hanqate, PC fagoo irratti USB/IP fe'i."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Qindaa'inoota → Keessummeessuu → USB/IP fe'i"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "PC kana irratti, qooduu yeroodhaa dandeessisuuf Qindaa'inoota → Keessummeessuu keessatti USB/IP ilaali."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC fudhatu USB/IP barbaada."
+
+msgid "Share and send"
+msgstr "Qoodiitii ergi"
+
+msgid "Not shared"
+msgstr "Hin qoodamne"
+
+msgid "Preparing USB device…"
+msgstr "Meeshaa USB qopheessaa jira…"
+
+msgid "Reconnect this session"
+msgstr "Seeshinii kana irra deebiin walqunnamsiisi"
+
+msgid "Reconnecting"
+msgstr "Irra deebiin walqunnamaa jira"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Abbaan PC fagoo irratti akka qoodu gaafadhu."
+
+msgid "USB permissions required."
+msgstr "Hayyamoonni USB barbaachisoo dha."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Galtee, kiiboordii, maawsii fi dabarsa faayilii"
+
+msgid "Cancel"
+msgstr "Dhiisi"
+
+msgid "Send as mic"
+msgstr "Akka maayikiitti ergi"
+
+msgid "The whole USB device moves."
+msgstr "Meeshaan USB guutuun ni ce'a."
+
+msgid "Sets the remote default input."
+msgstr "Galtee durtii fagoo qindeessa."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Maayikiroofooniin USB akka galtee durtii fagootti walqunnameera."
+
+msgid "Share microphone"
+msgstr "Maayikiroofoonii qoodi"
+
+msgid "Stop sharing microphone"
+msgstr "Maayikiroofoonii qooduu dhaabi"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Maayikiroofoonii kana PC fagoo wajjin qooddachaa jira."
+
+msgid "Microphone sharing stopped."
+msgstr "Qooddiin maayikiroofoonii dhaabbateera."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Keessummeessaa irratti fudhannaa maayikiroofoonii mirkaneessi. Windows AirDesk USB/IP barbaada."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Maayikiroofoonii kee qooduuf keessummeessaa irratti AirDesk haaromsi."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Qooddiin maayikiroofoonii hayyama sagalee barbaada."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Maayikiroofoonii kee fi hayyamoota dhuunfaa isaa ilaali."
+
+msgid "Checking the remote microphone…"
+msgstr "Maayikiroofoonii fagoo mirkaneessaa jira…"
+
+msgid "Host microphone unavailable"
+msgstr "Maayikiroofooniin keessummeessaa hin jiru"
+
+msgid "Host microphone ready"
+msgstr "Maayikiroofooniin keessummeessaa qophaa'eera"
+
+msgid "USB audio"
+msgstr "Sagalee USB"
+
+msgid "USB/IP setup required"
+msgstr "Qindaa'ina USB/IP barbaachisa"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "PC kana irratti USB/IP qindeessuuf meeshaa filadhu."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP qindeessiitii meeshaa kana qooduu?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk hayyama bulchaatiin qindaa'ina USB/IP bana, achiis meeshaa kana qooda. Qindaa'inni sun hub USB irra deebiin jalqabsiisee tajaajila qooddii gara yeroo gaafatamu jalqabuutti jijjiiruu danda'a."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Dalagaan sagalee hundi waliin ce'u. Maayikiroofooniin ofumaan yoo hin filatamne, PC fagoo irratti Sound → Input keessatti filadhu."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Qooddiin USB yeroo seeshiniin kun addaan citu ni xumurama. Yeroo fagootti itti fayyadamaa jiru meeshaan sun naannootti hin argamu."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Sagaleen USB walqunnameera. PC fagoo irratti Sound → Input keessatti maayikiroofoonii filadhu."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0 mirkaneessuu hin dandeenye. Gosa, mallattoo fi fooldara fe'iinsaa isaa ilaali."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Qindaa'ina USB/IP xumuruuf Windows irra deebiin jalqabi."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control qindaa'ina USB/IP dhorkeera. Bulchaa kee quunnami."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Qindaa'inni USB/IP hin milkoofne. Qindaa'inoota → Keessummeessuu keessatti USB/IP ilaali."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Qooduun USB yeroodhaa ammas cufaa dha. Walqunnamtiiwwan USB/IP biroo cufiitii, qindaa'inoota tajaajilaa fi faayarwoolii ilaali."
+
+msgid "Device"
+msgstr "Meeshaa"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Meeshaan kun erga seeshiniin dhumee boodas qoodamee hafa. Kompiitaroonni biroo tajaajila USB/IP qaqqaban dhaqqabuu danda'u. Yeroo fagootti itti fayyadamaa jiru meeshaan sun naannootti hin argamu."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Qooduu dhaabuuf, ID bus usbipd list'n mirkaneessiitii ajaja kana akka bulchaatti hojjechiisi:"
+
+msgid "USB sharing was cancelled."
+msgstr "Qooddiin USB dhiifameera."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Meeshaan USB jijjiirameera. Tarree haaromsiitii irra deebi'ii yaali."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Qooddiin USB hin milkoofne. Tajaajila USB/IP ilaaliitii tarree haaromsi."
+
+msgid "This USB device is already in use"
+msgstr "Meeshaan USB kun duraan itti fayyadamaa jira"
+
+msgid "The host USB connection limit was reached"
+msgstr "Daangaan walqunnamtii USB keessummeessaa gaheera"
+
+msgid "This USB session is already open"
+msgstr "Seeshiniin USB kun duraan banameera"
+
+msgid "The USB device check timed out"
+msgstr "Sakatta'iinsi meeshaa USB yeroon isaa darbeera"
+
+msgid "USB/IP device check could not start"
+msgstr "Sakatta'iinsi meeshaa USB/IP jalqabuu hin dandeenye"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "PC fudhatu irratti USB/IP ilaaliitii tarree haaromsi."
+
+msgid "USB device connection stopped"
+msgstr "Walqunnamtiin meeshaa USB dhaabbateera"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Meeshaa USB irra deebiin walqunnamsiisuu hin dandeenye. Tarree haaromsiitii irra deebi'ii yaali."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Gaaffii qooduu USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Foddaa ijoo AirDesk keessatti gaaffii sana ilaali."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Qindaa'ina maayikiroofoonii barbaachisa"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Sagalee maayikiroofoonii fudhachuuf foddaa ijoo AirDesk irraa draayivarii USB/IP fe'i."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Draayivariin fudhannaa USB/IP hin jiru"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Meeshaalee USB fudhachuuf foddaa ijoo AirDesk baniitii draayivarii sana fe'i."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Qooddii USB"
+
+msgid "The USB share request was not approved."
+msgstr "Gaaffiin qooddii USB hin mirkanoofne."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Meeshaa USB fagoo walqunnamsiisuu hin dandeenye. Baafata USB AirDesk keessatti ilaali."
+
+msgid "USB device connection requested"
+msgstr "Walqunnamtiin meeshaa USB gaafatameera"
+
+msgid "USB device disconnected"
+msgstr "Meeshaan USB addaan citeera"
+
+msgid "USB device connected"
+msgstr "Meeshaan USB walqunnameera"
+
+msgid "USB device connection timed out"
+msgstr "Walqunnamtiin meeshaa USB yeroon isaa darbeera"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Meeshaa biraa walqunnamsiisuuf meeshaa USB jiru addaan kuti"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Irra deebi'ii barbaadi; meeshaan USB kun ID sanaan sana booda hin qoodamu"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP miseensummaa Pro fi hayyamoota kiiboordii, maawsii fi dabarsa faayilii dandeessifaman barbaada"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Alerguun USB/IP deeskitooppii Windows hojjetaa barbaada"
+
+msgid "USB/IP export is no longer available"
+msgstr "Alerguun USB/IP sana booda hin jiru"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP hin qophoofne"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Meeshaan USB kun duraan walqunnameera yookaan walqunnamaa jira"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Meeshaan USB duraa addaan cituu hanga xumurutti eegi"
+
+msgid "Administrator permission was declined."
+msgstr "Hayyamni bulchaa didameera."
+
+msgid "Unable to identify the receiving PC."
+msgstr "PC fudhatu adda baasuu hin dandeenye."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Qooddiin ammas banaa ta'uu danda'a. Tarree meeshaa USB ilaali."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Dabarsi dhiifameera. Qooddiin USB ammas banaa ta'uu isaa ilaali."
+
+msgid "Remote volume"
+msgstr "Sagalee hamma fagoo"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Ol siqsi"
+
+msgid "Scroll down"
+msgstr "Gadi siqsi"
+
+msgid "Menu"
+msgstr "Baafata"
+
+msgid "Show"
+msgstr "Agarsiisi"
+
+msgid "Absolute mouse mode"
+msgstr "Haala maawsii qixxee"
+
+msgid "Automatic"
+msgstr "Ofumaa"
+
+msgid "Exit fullscreen"
+msgstr "Iskiriinii guutuu keessaa ba'i"
+
+msgid "Hide log"
+msgstr "Galmee dhoksi"
+
+msgid "Hide toolbar"
+msgstr "Kabala meeshaalee dhoksi"
+
+msgid "Keyboard and navigation"
+msgstr "Kiiboordii fi deemsa"
+
+msgid "Next"
+msgstr "Itti aanu"
+
+msgid "Previous"
+msgstr "Kan duraa"
+
+msgid "Recent apps"
+msgstr "Appiiwwan dhiyoo"
+
+msgid "Refresh Android screen"
+msgstr "Iskiriinii Android haaromsi"
+
+msgid "Show all windows"
+msgstr "Foddaawwan hunda agarsiisi"
+
+msgid "Source size"
+msgstr "Hamma maddaa"
+
+msgid "Stream resolution"
+msgstr "Furmaata dabarsaa"
+
+msgid "Host video total"
+msgstr "Waliigala viidiyoo keessummeessaa"
+
+msgid "Host capture"
+msgstr "Qabiinsa keessummeessaa"
+
+msgid "Host encode"
+msgstr "Enkoodii keessummeessaa"
+
+msgid "Host video frame time"
+msgstr "Yeroo fireemii viidiyoo keessummeessaa"
+
+msgid "Client video total"
+msgstr "Waliigala viidiyoo maamilaa"
+
+msgid "Client decode"
+msgstr "Diikoodii maamilaa"
+
+msgid "Client video frame time"
+msgstr "Yeroo fireemii viidiyoo maamilaa"
+
+msgid "Network latency"
+msgstr "Turii neetwoorkii"
+
+msgid "Host audio total"
+msgstr "Waliigala sagalee keessummeessaa"
+
+msgid "Host audio encode"
+msgstr "Enkoodii sagalee keessummeessaa"
+
+msgid "Host audio frame time"
+msgstr "Yeroo fireemii sagalee keessummeessaa"
+
+msgid "Client audio total"
+msgstr "Waliigala sagalee maamilaa"
+
+msgid "Client audio decode"
+msgstr "Diikoodii sagalee maamilaa"
+
+msgid "Client audio frame time"
+msgstr "Yeroo fireemii sagalee maamilaa"
+
+msgid "AirDesk packet metrics"
+msgstr "Safartuuwwan paakeettii AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Maxxansa PDF gaafadhu"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} irratti maxxansuuf PDF filadhu"
+
+msgid "Send to remote printer"
+msgstr "Gara maxxansituu fagootti ergi"
+
+msgid "PDF documents"
+msgstr "Galmeewwan PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF dogoggoraa yookaan jijjiirame. PDF naannoo hanga 256 MiB filadhu."
+
+msgid "A PDF print job is already in progress."
+msgstr "Hojiin maxxansa PDF duraan hojjechaa jira."
+
+msgid "Could not open the PDF chooser."
+msgstr "Filattuu PDF banuu hin dandeenye."
+
+msgid "PDF print request queued."
+msgstr "Gaaffiin maxxansa PDF hiriireera."
+
+msgid "PDF print request failed."
+msgstr "Gaaffiin maxxansa PDF hin milkoofne."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Seeshinii kanaaf maxxansi fagoo hin jiru."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF fagoo"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF gara portal maxxansa keessummeessaatti galfameera."
+
+msgid "Printing was cancelled on the host."
+msgstr "Maxxansi keessummeessaa irratti dhiifameera."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Galfanni maxxansa PDF hin mirkanoofne. Irra deebiin yaaluu dura hiriira maxxansa keessummeessaa ilaali."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF qabduu maxxansa keessummeessaatti kennameera."
+
+msgid "No PDF was selected."
+msgstr "PDF hin filatamne."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF keessummeessaa irratti olkaa'ameera. Maxxansi hin jalqabne."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Suuraan iskiriinii olkaa'ameera: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Suuraan iskiriinii hin milkoofne: fireemii ammaa qabuu hin dandeenye"
+
+msgid "Could not save the screenshot."
+msgstr "Suuraa iskiriinii olkaa'uu hin dandeenye."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Suuraa iskiriinii olkaa'ame mirkaneessuu hin dandeenye."
+
+msgid "Could not save the screenshot details."
+msgstr "Bal'ina suuraa iskiriinii olkaa'uu hin dandeenye."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Suuraa iskiriinii gabatee waraabbiitti waraabuu hin dandeenye."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Suuraan iskiriinii gabatee waraabbiitti waraabameera"
+
+msgid "Could not open the captures folder."
+msgstr "Fooldara qabannoo banuu hin dandeenye."
+
+msgid "Captures folder opened"
+msgstr "Fooldarri qabannoo banameera"
+
+msgid "Recording started: {folder}"
+msgstr "Waraabbiin eegaleera: {folder}"
+
+msgid "Recording stopped"
+msgstr "Waraabbiin dhaabbateera"
+
+msgid "Recording disabled by host policy"
+msgstr "Waraabbiin imaammata keessummeessaatiin dhaamfameera"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Waraabbiin dhaabbateera: baajanni diskii darbeera"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Waraabbiin dhaabbateera: fireemii olkaa'uu hin dandeenye"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Waraabbiin dhaabbateera: faayilii viidiyoo barreessuu hin dandeenye"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Galteen fagoo hin jiru. Dhaqqabummaa herrega kanaa /dev/uinput irratti ilaali. AirDesk sekondii 5tti irra deebi'ee yaala."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Galteen fagoo hin jiru. Moojulli uinput fe'amuu isaa ilaali. AirDesk sekondii 5tti irra deebi'ee yaala."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Galteen fagoo hin jiru. Dhaqqabummaa agarsiistuu X11 ilaali. AirDesk sekondii 5tti irra deebi'ee yaala."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Galteen fagoo hin jiru. AirDesk sekondii 5tti irra deebi'ee yaala."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Malli galtee fagoo kun hin jiru. Qindaa'inoota galteetii fi gosa fe'ame ilaali."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Gadhiisa kana erguu hin dandeenye: faayiloota hanga 256 karaa sirrii qaban filadhu."
+
+msgid "Unable to read the dropped file path."
+msgstr "Karaa faayilii gadhifamee dubbisuu hin dandeenye."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "waliigala monitaraatiif seeshinii deeskitooppii Pro walqunname barbaachisa"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "keessummeessaan dandeettii waliigala monitaraa hin mirkaneessine"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Hammi madda waliigala monitaraa hin jiru"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Waliigalli monitaraa duraa dabarsa isaa hanga deebisutti eegi"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Waliigala monitaraa banuu dura jijjiirama agarsiistuu ammaa eegi"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Deebisuun dabarsa waliigala monitaraa yeroon isaa darbeera; qindaa'inoonni olkaa'aman eegamaniiru"
+
+msgid "Monitor overview source request timed out"
+msgstr "Gaaffiin madda waliigala monitaraa yeroon isaa darbeera"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Deebisuun dabarsa waliigala monitaraa hin milkoofne: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Waliigalli monitaraa dabarsa sana deebisuu hin dandeenye; qindaa'inoonni olkaa'aman eegamaniiru"
+
+msgid "Monitor overview window is not ready"
+msgstr "Foddaan waliigala monitaraa hin qophoofne"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Waliigala monitaraa banuu dura fireemii viidiyoo jalqabaa eegi"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Galteen waliigala monitaraa jalqabsiifamuu hin dandeenye"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Dabarsi waliigala monitaraa hin milkoofne: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Waliigalli monitaraa keessummeessaan dabarsa sana akka deebisu eegaa jira"
+
+msgid "No video"
+msgstr "Viidiyoo hin jiru"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Qooddiin iskiriinii hin mirkanoofne. Seeshiniiwwan fagoo hunda addaan kuti, achiis irra deebiin walqunnamiitii kompiitara kana irratti qooduu hayyami."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Qooddiin iskiriinii xumurameera. Qooduu irra deebiin gaafachuuf seeshiniiwwan fagoo hunda addaan kutiitii irra deebiin walqunnami."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Gaaffiin qooddii iskiriinii yeroon isaa darbeera. Irra deebiin yaaluuf seeshiniiwwan fagoo hunda addaan kutiitii irra deebiin walqunnami."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Qooddiin foddaa hin jiru. Deeskitooppiin kee foddaa tokko qooduu deeggaruu isaa ilaali."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Qooddiin iskiriinii hin jiru. Tajaajila qooddii deeskitooppii ilaali, achiis seeshiniiwwan fagoo hunda addaan kutiitii irra deebiin walqunnami."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk keessatti olkaa'ameera. Gabateen waraabbii hin jijjiiramne."
+
+msgid "Client GPU display"
+msgstr "Agarsiisa GPU maamilaa"
+
+msgid "Current / limit"
+msgstr "Ammaa / daangaa"
+
+msgid "Pending data"
+msgstr "Daataa eegaa jiru"
+
+msgid "In flight"
+msgstr "Karaa irra"
+
+msgid "Packet loss"
+msgstr "Badiisa paakeettii"
+
+msgid "Sent / received"
+msgstr "Ergame / fudhatame"
+
+msgid "Save logs here"
+msgstr "Galmee asitti olkaa'i"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Galmee olkaa'uu hin dandeenye. Fooldara dhuunfaa kan ati abbaa taate filadhu."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF kompiitara fagoo irraa dhufeera."
+
+msgid "Print on this computer…"
+msgstr "Kompiitara kana irratti maxxansi…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF gara portal maxxansa naannootti galfameera."
+
+msgid "Local printing was cancelled."
+msgstr "Maxxansi naannoo dhiifameera."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Galfanni maxxansaa hin mirkanoofne. Irra deebiin yaaluu dura hiriira maxxansa naannoo ilaali."
+
+msgid "USB forwarding unavailable"
+msgstr "Dabarsi USB hin jiru"
+
+msgid "USB list unavailable"
+msgstr "Tarreen USB hin jiru"
+
+msgid "No local USB devices"
+msgstr "Meeshaan USB naannoo hin jiru"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Qindaa'inoota → USB/IP → USB/IP fe'i"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "PC kana irratti, qooduu yeroodhaa dandeessisuuf Qindaa'inoota → USB/IP bani."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Qindaa'inni USB/IP hin milkoofne. Qindaa'inoota → USB/IP keessatti haala ilaali."
+
+msgid "Could not confirm delivery"
+msgstr "Geessuu mirkaneessuu hin dandeenye"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Irra deebiin erguu dura PC fagoo irratti Downloads/AirDesk ilaali."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Iski"
+
+msgid "Screen"
+msgstr "Iskiriinii"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "F"
+
+msgid "Front"
+msgstr "Fuuldura"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "D"
+
+msgid "Rear"
+msgstr "Duuba"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Duubatti"
+
+msgid "Refresh video"
+msgstr "Viidiyoo haaromsi"
+
+msgid "View only"
+msgstr "Ilaaluu qofa"
+
+msgid "Select a text field before typing."
+msgstr "Barreessuu dura dirree barreeffamaa filadhu."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Barreeffamni yeroo Mac kee irratti mirkanaa'u ergama."
+
+msgid "Two-way transfer limit"
+msgstr "Daangaa dabarsa karaa lamaanii"
+
+msgid "File transfer limit"
+msgstr "Daangaa dabarsa faayilii"
+
+msgid "Remote printing for this session"
+msgstr "Maxxansa fagoo seeshinii kanaaf"
+
+msgid "Allow automatic local printing"
+msgstr "Maxxansa naannoo ofumaa hayyami"
+
+msgid "Video source"
+msgstr "Madda viidiyoo"
+
+msgid "Front camera"
+msgstr "Kaameraa fuulduraa"
+
+msgid "Rear camera"
+msgstr "Kaameraa duubaa"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Galteen fagoo yeroodhaaf dhaabbateera. Keessummeessaa irratti gara deeskitooppii Windows deebi'i."
+
+msgid "The Windows desktop is active again."
+msgstr "Deeskitooppiin Windows irra deebiin hojjechaa jira."
+
+msgid "The stream resolution change got no response."
+msgstr "Jijjiiramni furmaata dabarsaa deebii hin arganne."
+
+msgid "Could not change the stream resolution."
+msgstr "Furmaata dabarsaa jijjiiruu hin dandeenye."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Haalli maawsii geempaadii banaa dha"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Haalli maawsii geempaadii cufaa dha"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Viidiyoo jijjiiruu hin dandeenye. Hayyama kaameraa bilbilaa fi argama isaa ilaali."
+
+msgid "Reboot PC"
+msgstr "PC irra deebiin jalqabsiisi"
+
+msgid "Restart remote PC"
+msgstr "PC fagoo irra deebiin jalqabsiisi"
+
+msgid "Running tasks will be closed."
+msgstr "Hojiiwwan hojjechaa jiran ni cufamu."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Yeroo irra deebiin jalqabu yeroon itti fayyadamaa lakkaa'amuu itti fufa."
+
+msgid "Restart and reconnect"
+msgstr "Irra deebiin jalqabsiisiitii walqunnami"
+
+msgid "Re:PC remote screen"
+msgstr "Iskiriinii fagoo Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Fayyadamaan fagoo seeshinii kanaaf ajaja bulchaa akka raawwatu ni hayyamtaa?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "PC kana irratti Hayyami cuqaasi yookaan kiiboordii isaa irratti F8 tuqi. Windows mirkaneessa bulchaa ni gaafata."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Irra deddeebiin yoo kufe, neetwoorkiiwwan keessaa tokko walqunnamtii kallattii hin hayyamu ta'a: neetwoorkii biraa kan akka hotspot bilbilaa yaali, yookaan raawutara irratti IPv6 yookaan UPnP bani."

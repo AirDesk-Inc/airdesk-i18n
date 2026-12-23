@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Çykyş tassyklanýar"
+
+msgid "10-bit applied"
+msgstr "10 bit ulanyldy"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10 bit ulanmak üçin host programmasyny täzeläň."
+
+msgid "Checking both devices"
+msgstr "Iki enjam hem barlanýar"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Ilki HEVC · 4:2:0 · SDR saýlaň."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Bu enjam 10 bit dekodlap/çykaryp bilmeýär"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Host 10 bit kodlap bilmeýär"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Bu birikmede 10 bit elýeterli däl."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bit ulanylmady · gaýtalamak üçin saýlaň."
+
+msgid "Current output: 8-bit"
+msgstr "Häzirki çykyş: 8 bit"
+
+msgid "Waiting for video output"
+msgstr "Wideo çykyşyna garaşylýar"
+
+msgid "Active"
+msgstr "Işjeň"
+
+msgid "Waiting"
+msgstr "Garaşylýar"
+
+msgid "Experimental"
+msgstr "Synag"
+
+msgid "Upscaling"
+msgstr "Masştab ulaltmak"
+
+msgid "Only when window > video size"
+msgstr "Diňe penjire > wideo ölçegi bolanda"
+
+msgid "Frame interpolation"
+msgstr "Kadr interpolýasiýasy"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Displeý ýygylygy ýaýlym FPS-inden ýokary bolmaly"
+
+msgid "Up to 2× stream FPS"
+msgstr "2× ýaýlym FPS-ine çenli"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS çeşme gerek"
+
+msgid "Waits on a mostly static screen"
+msgstr "Esasan statiki ekranda garaşýar"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ýa-da pes · 8 bit SDR"
+
+msgid "May add display latency."
+msgstr "Displeý gijikmesini artdyryp biler."
+
+msgid "Color format"
+msgstr "Reňk formaty"
+
+msgid "Unavailable"
+msgstr "Elýeterli däl"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 iki tarapda hem enjam goldawyny talap edýär."
+
+msgid "Color depth"
+msgstr "Reňk çuňlugy"
+
+msgid "8-bit color"
+msgstr "8 bit reňk"
+
+msgid "10-bit color (SDR)"
+msgstr "10 bit reňk (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Bu displeý islän reňk formatyňyzy ulanyp bilmedi. 8 bit 4:2:0-a geçildi."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Bu displeý 8 bit 4:2:0 bilen ýaýlym edýär."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Bu displeýe 8 bit 4:2:0 bilen geçip bolmady."
+
+msgid "Could not switch to this display."
+msgstr "Bu displeýe geçip bolmady."
+
+msgid "Pending"
+msgstr "Garaşylýar"
+
+msgid "Applied"
+msgstr "Ulanyldy"
+
+msgid "Requested"
+msgstr "Soraldy"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Iki enjam · diňe HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Kodegi ýa-da 4:4:4-i üýtgetmezden öň 8 bit saýlaň."
+
+msgid "Receive clipboard files"
+msgstr "Bufer faýllaryny kabul et"
+
+msgid "Connected team members"
+msgstr "Birikdirilen topar agzalary"
+
+msgid "This connection has no team context"
+msgstr "Bu birikmede topar konteksti ýok"
+
+msgid "No other team members are connected"
+msgstr "Başga topar agzasy birikdirilmedik"
+
+msgid " · Overview"
+msgstr " · Umumy görnüş"
+
+msgid "Back"
+msgstr "Yza"
+
+msgid "Auto"
+msgstr "Awto"
+
+msgid "Fit"
+msgstr "Sygdyr"
+
+msgid "Fit to view"
+msgstr "Görnüşe sygdyr"
+
+msgid "Close"
+msgstr "Ýap"
+
+msgid "Close overview"
+msgstr "Umumy görnüşi ýap"
+
+msgid "Display"
+msgstr "Displeý"
+
+msgid " · Waiting"
+msgstr " · Garaşylýar"
+
+msgid " · View only"
+msgstr " · Diňe görmek"
+
+msgid " · Active"
+msgstr " · Işjeň"
+
+msgid "Focus  ↗"
+msgstr "Diňe muny gör  ↗"
+
+msgid "Mute remote audio"
+msgstr "Uzakdaky sesi öçür"
+
+msgid "Unmute remote audio"
+msgstr "Uzakdaky sesi aç"
+
+msgid "Hide stats"
+msgstr "Statistikany gizle"
+
+msgid "Native resolution"
+msgstr "Tebigy çözgüt"
+
+msgid "Resolution"
+msgstr "Çözgüt"
+
+msgid "Frame rate"
+msgstr "Kadr ýygylygy"
+
+msgid "Displays"
+msgstr "Displeýler"
+
+msgid " online"
+msgstr " onlaýn"
+
+msgid "Switch here · new window on the right"
+msgstr "Şu ýerde geç · täze penjire sagda"
+
+msgid "Select a display in this window."
+msgstr "Bu penjirede displeý saýlaň."
+
+msgid "Monitor overview"
+msgstr "Monitorlaryň umumy görnüşi"
+
+msgid "Add virtual display"
+msgstr "Wirtual displeý goş"
+
+msgid "Add only"
+msgstr "Diňe goş"
+
+msgid "Add VDD in new window"
+msgstr "Täze penjirede VDD goş"
+
+msgid "New window"
+msgstr "Täze penjire"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Bu birikme tarapyndan goşulan wirtual displeýiň ID-sini saýlaň."
+
+msgid "Remove virtual display"
+msgstr "Wirtual displeýi aýyr"
+
+msgid "Refresh displays"
+msgstr "Displeýleri täzele"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Goşmaça displeý penjireleri Pro bilen elýeterli."
+
+msgid "Organization & contract"
+msgstr "Gurama we şertnama"
+
+msgid "Devices & team"
+msgstr "Enjamlar we topar"
+
+msgid "My account"
+msgstr "Meniň hasabym"
+
+msgid "Find USB devices"
+msgstr "USB enjamlaryny tap"
+
+msgid "Exported on this PC"
+msgstr "Bu PC-de eksport edildi"
+
+msgid "Not available yet"
+msgstr "Entek elýeterli däl"
+
+msgid "Connected"
+msgstr "Birikdirildi"
+
+msgid "Connecting"
+msgstr "Birikdirilýär"
+
+msgid "Connect"
+msgstr "Birik"
+
+msgid "Disconnect USB device"
+msgstr "USB enjamyny aýyr"
+
+msgid "Organization"
+msgstr "Gurama"
+
+msgid "My computers"
+msgstr "Meniň kompýuterlerim"
+
+msgid "Team computers · members · roles"
+msgstr "Topar kompýuterleri · agzalar · rollar"
+
+msgid "Seats · plan · billing"
+msgstr "Orunlar · tarif · töleg"
+
+msgid "Plan & billing"
+msgstr "Tarif we töleg"
+
+msgid "Available with Pro"
+msgstr "Pro bilen elýeterli"
+
+msgid "Multiple display windows"
+msgstr "Birnäçe displeý penjiresi"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 reňk"
+
+msgid "Screen recording"
+msgstr "Ekran ýazgysy"
+
+msgid "Explore Pro"
+msgstr "Pro bilen tanyş"
+
+msgid "Available with Teams"
+msgstr "Teams bilen elýeterli"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · topar dolandyryşy"
+
+msgid "Contract support"
+msgstr "Şertnama goldawy"
+
+msgid "Deployment & support"
+msgstr "Ornaşdyrmak we goldaw"
+
+msgid "Support is subject to your contract."
+msgstr "Goldaw şertnamaňyza tabyn."
+
+msgid "Send shortcut"
+msgstr "Gysga düwme iber"
+
+msgid "Task Manager"
+msgstr "Iş dolandyryjysy"
+
+msgid "More tools"
+msgstr "Goşmaça gurallar"
+
+msgid "Show log"
+msgstr "Žurnaly görkez"
+
+msgid "Open captures folder"
+msgstr "Ýazgylar bukjasyny aç"
+
+msgid "Video codec"
+msgstr "Wideo kodegi"
+
+msgid "Statistics fields"
+msgstr "Statistika meýdanlary"
+
+msgid "On"
+msgstr "Açyk"
+
+msgid "Off"
+msgstr "Öçük"
+
+msgid "Quick settings"
+msgstr "Çalt sazlamalar"
+
+msgid "2× interpolated"
+msgstr "2× interpolirlenen"
+
+msgid "Custom"
+msgstr "Ýörite"
+
+msgid "Native sends the display's original pixels."
+msgstr "Tebigy režim displeýiň asyl piksellerini iberýär."
+
+msgid "Bitrate limit"
+msgstr "Bitreýt çägi"
+
+msgid "Clipboard transfer rate"
+msgstr "Bufer geçiriş tizligi"
+
+msgid "Video quality"
+msgstr "Wideo hili"
+
+msgid "Bitrate"
+msgstr "Bitreýt"
+
+msgid "Input & audio"
+msgstr "Girizme we ses"
+
+msgid "Mouse mode"
+msgstr "Syçanjyk režimi"
+
+msgid "Absolute"
+msgstr "Absolýut"
+
+msgid "Relative"
+msgstr "Otnositel"
+
+msgid "Muted"
+msgstr "Sessiz"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Privacy mode"
+msgstr "Gizlinlik režimi"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Host ekranyny gizle · ýerli girizme rugsat"
+
+msgid "Hide host screen · block local input"
+msgstr "Host ekranyny gizle · ýerli girizmäni blokla"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Ýerli boşatmak: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Bufer faýllaryny paýlaşmak"
+
+msgid "Send clipboard files"
+msgstr "Buferdäki faýllary iber"
+
+msgid "File transfer list"
+msgstr "Faýl geçiriş sanawy"
+
+msgid "File transfer rate"
+msgstr "Faýl geçiriş tizligi"
+
+msgid "Capture & statistics"
+msgstr "Ýazgy we statistika"
+
+msgid "Stop recording"
+msgstr "Ýazgyny togtat"
+
+msgid "Record screen"
+msgstr "Ekrany ýazga al"
+
+msgid "Copy screen"
+msgstr "Ekrany göçür"
+
+msgid "Capture screen"
+msgstr "Ekrany surata al"
+
+msgid "Hide statistics"
+msgstr "Statistikany gizle"
+
+msgid "Show statistics"
+msgstr "Statistikany görkez"
+
+msgid "More tools · statistics fields"
+msgstr "Goşmaça gurallar · statistika meýdanlary"
+
+msgid "Fullscreen"
+msgstr "Doly ekran"
+
+msgid "Disconnect"
+msgstr "Birikmäni kes"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Öçük"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p-den ýokary çözgüt, 60 FPS-den ýokary kadr ýygylygy we 4:4:4 üçin Pro agzalygy gerek"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Brauzeri açyp bolmady. Howpsuzlyk barlagy düwmesine ýene basyň."
+
+msgid "Could not open browser. URL: "
+msgstr "Brauzeri açyp bolmady. URL: "
+
+msgid "Connected computer"
+msgstr "Birikdirilen kompýuter"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Faýl gözleýji"
+
+msgid "Remote automation"
+msgstr "Uzakdan awtomatlaşdyrma"
+
+msgid "Remote tools"
+msgstr "Uzakdaky gurallar"
+
+msgid "Default display"
+msgstr "Adaty displeý"
+
+msgid "Display "
+msgstr "Displeý "
+
+msgid " · Connected"
+msgstr " · Birikdirildi"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows host hyzmatynyň bu kompýuteri hasaba almagyna garaşylýar."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Bu kompýuteriň paýlaşmak sazlamasyny saklap bolmady."
+
+msgid "Could not save debug mode."
+msgstr "Näsazlyk düzediş režimini saklap bolmady."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Programma dilini saklap bolmady. Gaýtadan synanyşyň."
+
+msgid "Auto (account)"
+msgstr "Awto (hasap)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Host gysga düwmeleri elýeterli däl. Gelýän uzakdan birikmeleri tamamlamak üçin Paýlaşmagy togtat düwmesini ulanyň."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Host gysga düwmeleri elýeterli däl. Başga düwme utgaşmasyny synap görüň ýa-da ulgam rugsatlaryny barlaň."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Gysga düwmäni ele almagy başlap bolmady. Gaýtadan synanyşyň."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Faýl geçirişi eýýäm dowam edýär. Ol tamamlananda gaýtadan synanyşyň."
+
+msgid "Failed stage: "
+msgstr "Şowsuz tapgyr: "
+
+msgid "Reason: "
+msgstr "Sebäbi: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Proses jikme-jik sebäp habar bermedi."
+
+msgid "Next step: "
+msgstr "Indiki ädim: "
+
+msgid "Error code: "
+msgstr "Ýalňyşlyk kody: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 günläp çykýan uzakdan ulanyş bolmansoň, bu kompýuter diňe host režiminde. Beýleki kompýuterlere birikmek üçin şu ýerde täzeden giriň. Gelýän birikmeler elýeterli bolmagynda galýar."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Ýazgylar bukjasyny açyp bolmady: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Uzakdaky sazlamalar nädogry"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Sazlama üýtgeşmesini käbir uzakdaky penjirelere iberip bolmady"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Uzakdaky penjire sazlamalary gabat gelýär: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Uzakdaky penjire sazlamalary ret edildi: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Uzakdaky penjire bitreýtiniň ulanylandygyny tassyklap bolmady: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Host başga bitreýt çägini ulandy: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Uzakdaky penjire sazlamalary tassyklanýar: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Uzakdaky penjire sazlamalary gabat gelýär: {counts} — gabat gelmedik penjireler garaşýar, ret edildi ýa-da täzeden birikmeli. Her gurallar paneli häzirki bahalaryny görkezýär"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Goşa monitor birikmeleri Pro ýa-da ýokary tariflerde elýeterli"
+
+msgid "Could not read network adapters."
+msgstr "Tor adapterlerini okap bolmady."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Administrator rugsady gerek. Rugsat ber düwmesine ýene basyň."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Uzakdan açmak taýýar · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI-de Wake on LAN / PCIe wake hem açylmagy gerek bolup biler."
+
+msgid "Install link sent to your account email."
+msgstr "Gurnama baglanyşygy hasabyňyzyň e-poçtasyna iberildi."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Gurnama baglanyşygyny iberip bolmady. Soňrak gaýtadan synanyşyň."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Saýlawyňyzy saklap bolmady. Hasabat açylmady. Gaýtadan synanyşyň."
+
+msgid "Could not open browser: {url}"
+msgstr "Brauzeri açyp bolmady: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Host gysga düwmelerini ulanmak üçin macOS sazlamalarynda AirDesk-e Elýeterlilik girişine rugsat beriň."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS host gysga düwmeleri F1-den F20-ä çenli funksiýa düwmelerini goldaýar."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Host gysga düwmelerini hasaba alyp bolmady. Operasion ulgam rugsatlaryny barlap, gaýtadan synanyşyň."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Bu gysga düwme eýýäm ulanylýar. Başga düwme utgaşmasyny saýlaň."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Operasion ulgam bu gysga düwmäni gorap saklaýar. Başga düwme utgaşmasyny saýlaň."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Gysga düwme sazlamalaryny saklap bolmady. Gaýtadan synanyşyň."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Düwme bilen Ctrl, Alt ýa-da Meta goşuň."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Bu gysga düwmäni ulanyp bolmady. Başga düwme utgaşmasyny saýlaň."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Öňki ekran arassalaýyşy saklandy. Täze ekran birikmeleri wagtlaýyn elýeterli däl; girizme we terminal sessiýalary elýeterli bolmagynda galýar."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Hereketi tamamlap bolmady. Birikmäni we ulgam rugsatlaryny barlap, gaýtadan synanyşyň."
+
+msgid "Authenticated user"
+msgstr "Tassyklanan ulanyjy"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Uzakdan birikme"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk uzakdan girişi başlady."
+
+msgid "A remote connection has started."
+msgstr "Uzakdan birikme başlady."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Ähli uzakdan birikmeleri tamamlamak üçin bu PC-de {shortcut} basyň."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kompýuter: {computer}\nUlanyjy: {account}"
+
+msgid "Dismiss"
+msgstr "Ýap"
+
+msgid "Restart"
+msgstr "Täzeden başlat"
+
+msgid "Start when the computer starts"
+msgstr "Kompýuter açylanda başlat"
+
+msgid "Quit"
+msgstr "Çyk"
+
+msgid "Turn off host service"
+msgstr "Host hyzmatyny öçür"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Host işleýär"
+
+msgid "Choose up to 16 files per send."
+msgstr "Her iberişde 16 faýla çenli saýlaň."
+
+msgid "Loading…"
+msgstr "Ýüklenýär…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | nyşanlaryny ulanmaýan dogry at ulanyň"
+
+msgid "Open a folder first."
+msgstr "Ilki bukja açyň."
+
+msgid "There is nothing to send here."
+msgstr "Bu ýerde iberere zat ýok."
+
+msgid "Created"
+msgstr "Döredildi"
+
+msgid "Renamed"
+msgstr "Ady üýtgedildi"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Bu ýeri ýükläp bolmady. Ýoly we host rugsatlaryny barlaň."
+
+msgid "Preparing files…"
+msgstr "Faýllar taýýarlanýar…"
+
+msgid "Preparing download…"
+msgstr "Ýükleme taýýarlanýar…"
+
+msgid "Downloading…"
+msgstr "Ýüklenip alynýar…"
+
+msgid "File sent"
+msgstr "Faýl iberildi"
+
+msgid "Transfer skipped"
+msgstr "Geçiriş geçirildi"
+
+msgid "The source and destination are the same item."
+msgstr "Çeşme we maksat bir element."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Bukja metamaglumaty 16 MiB-den geçýär. Kiçiräk toparlar iberiň."
+
+msgid "There is not enough free space at the destination."
+msgstr "Maksat ýerde ýeterlik boş ýer ýok."
+
+msgid "Available space unknown"
+msgstr "Boş ýer näbelli"
+
+msgid "free"
+msgstr "boş"
+
+msgid "Download complete"
+msgstr "Ýükleme tamamlandy"
+
+msgid "Cancelling…"
+msgstr "Ýatyrylýar…"
+
+msgid "Transfer cancelled"
+msgstr "Geçiriş ýatyryldy"
+
+msgid "Connection ended"
+msgstr "Birikme gutardy"
+
+msgid "Folder"
+msgstr "Bukja"
+
+msgid "File"
+msgstr "Faýl"
+
+msgid "Quick access"
+msgstr "Çalt giriş"
+
+msgid "Use a shorter file name filter."
+msgstr "Gysgarak faýl ady süzgüjini ulanyň."
+
+msgid "Home"
+msgstr "Baş sahypa"
+
+msgid "Desktop"
+msgstr "Iş stoly"
+
+msgid "Documents"
+msgstr "Resminamalar"
+
+msgid "Downloads"
+msgstr "Ýüklemeler"
+
+msgid "Pictures"
+msgstr "Suratlar"
+
+msgid "Music"
+msgstr "Aýdym-saz"
+
+msgid "Videos"
+msgstr "Wideolar"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Şu atly faýl eýýäm bar. Başga at saýlaň."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Faýl girişi elýeterli däl. Host rugsatlaryny barlap, sessiýany täzeden açyň."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Bu bukja giriş ret edildi. Hostda faýl girişine rugsat berip, gaýtadan synanyşyň."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Geçiriş wagtynda çeşme üýtgedi. Ony ýene iberiň."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Faýl geçirişlerini barlamak üçin iki enjamda hem AirDesk-i täzeläň."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Faýl barlagy şowsuz boldy. Maksat faýl çalşylmady; gaýtadan synanyşyň."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Barlamak üçin faýly okap bolmady. Girişi barlap, gaýtadan synanyşyň."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Host faýl girişini tassyklamady. Iki kompýuteri hem täzeläp, host rugsatlaryny barlaň."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Simwoliki baglanyşyklar goldanylmaýar. Asyl bukjany saýlaň."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Faýl geçirişi şowsuz boldy. Ýeri, rugsatlary we boş ýeri barlaň."
+
+msgid "Original preserved at: {detail}"
+msgstr "Asyl şu ýerde saklandy: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} iberilýär"
+
+msgid "Attention"
+msgstr "Üns beriň"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Girizme 16 KiB-den geçýär we iberilmedi."
+
+msgid "Closing"
+msgstr "Ýapylýar"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Terminal penjiresini işe girizip bolmady."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Girizme nobata goýulmady. Sessiýany ýapyp, täzeden açyň."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Terminal ölçegini iberip bolmady. Sessiýany ýapyp, täzeden açyň."
+
+msgid "Unable to send terminal response."
+msgstr "Terminal jogabyny iberip bolmady."
+
+msgid "Unable to process terminal output."
+msgstr "Terminal çykyşyny işläp bolmady."
+
+msgid "Too many terminal responses."
+msgstr "Terminal jogaplary gaty köp."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Host sazlamalarynda Uzakdaky terminaly açyň."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Bu birikmä uzakdaky terminala girmäge rugsat berilmeýär."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Uzakdaky terminal ulanyşy hostda öçürilen. Onuň sazlamalaryny barlaň."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Host terminaly gutardy. Bu penjiräni ýapyp, täzeden açyň."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Girizme bölekleýin ýetirilen bolup biler. Çykyşy barlap, sessiýany täzeden açyň; buýrugy gözlerindirmän gaýtadan ibermäň."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminal ýalňyşlygy. Sessiýany ýapyp, täzeden açyň."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminal çykyşy ýitdi. Sessiýany ýapyp, täzeden açyň."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Terminal ölçeginiň üýtgemegini tassyklap bolmady."
+
+msgid "Connection ended."
+msgstr "Birikme gutardy."
+
+msgid "Terminal closed."
+msgstr "Terminal ýapyldy."
+
+msgid "Terminal communication error."
+msgstr "Terminal aragatnaşyk ýalňyşlygy."
+
+msgid "Terminal connection was lost."
+msgstr "Terminal birikmesi ýitdi."
+
+msgid "Switch windows"
+msgstr "Penjire çalyş"
+
+msgid "Privacy"
+msgstr "Gizlinlik"
+
+msgid "Two-way file transfer rate"
+msgstr "Iki taraplaýyn faýl geçiriş tizligi"
+
+msgid "Toolbar command"
+msgstr "Gurallar paneli buýrugy"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Gizlinlik ekran örtüginiň ýagdaýyny tassyklap bolmady. Ony ýene öçürmäge synanyşyň."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Gizlinlik açyk: host ekrany gizlenen. Ýerli girizme rugsat berlen"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Gizlinlik öçük: host ekrany dikeldildi"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Gizlinlik açyk: host ekrany we ýerli girizme goralýar"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Gizlinlik öçük: host ekrany we girizme dikeldildi"
+
+msgid "{action} applied"
+msgstr "{action} ulanyldy"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: haýyş Windows hyzmatyna iberildi"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Gizlinlik başga uzakdan birikme tarapyndan ulanylýar ýa-da boşadylýar"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: öňki buýruk henizem işlenýär. Biraz soň gaýtadan synanyşyň"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Gizlinlik režimi Pro hasaby bilen elýeterli"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: host häzirki gurşawynda muny goldamaýar"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del şowsuz: host AirdeskService-ni we Services-e rugsat berýän Windows software SAS syýasatyny barlaň"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: hostda ulanyp bolmady (host žurnalyny barlaň)"
+
+msgid "Privacy mode is on"
+msgstr "Gizlinlik režimi açyk"
+
+msgid "Privacy mode is off"
+msgstr "Gizlinlik režimi öçük"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: buýrugy iberip bolmady"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: hosta garaşylýar"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: hostdan jogap ýok. Host täzelenmesini/birikmesini barlaň (ulanylandygy tassyklanmadyk)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Saklanan displeý režimini ulanyp bolmady; displeý häzirki režiminde açylýar"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Host displeý režimini üýtgetmek şowsuz: goldanylýan çözgütleri we täzeleniş ýygylyklaryny barlaň"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Internet marşrutynda ýaýlym {fps} FPS, 2x interpolýasiýa bilen 240 FPS görkezilýär."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS diňe ýerli tor (LAN) birikmesinde elýeterli; {fps} FPS ýaýlym edilýär."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Bu displeý {hz} Hz işleýär; {fps} FPS ýaýlym edilýär."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Displeý geçişi jogap almady, şonuň üçin çözgüt üýtgeşmesi ýatyryldy. Ony ýene saýlaň"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Kodegi, 4:4:4-i ýa-da dekoderi üýtgetmezden öň 8 bit reňk saýlap, tassyklamagyna garaşyň."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Programma dekoderi bu renderer bilen elýeterli däl"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Renderer üýtgeşmeleri täzeden birikenden soň ulanylýar"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "{renderer} rendererine üýtgeşme täzeden birikenden soň ulanylýar"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Enjam kodlamasy elýeterli däl, şonuň üçin kodlama CPU-a geçdi."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Wirtual displeýi işjeňleşdirip bolmady. Sazlamalar > Displeýler bölüminde Displeý goş saýlaň."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD uzakdaky kompýuterde gurnalmadyk. Onuň ekrany GDI ýazyp alyşy bilen görkezilýär."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Uzakdaky kompýuterde AirDeskVDD elýeterli däl. Onuň ekrany GDI ýazyp alyşy bilen görkezilýär."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD uzakdaky kompýuterde gurnalmadyk"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Uzakdaky kompýuter wirtual displeýleri goldamaýar"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Uzakdaky kompýuterde wirtual displeýi üýtgedip bolmady"
+
+msgid "Relative mouse mode"
+msgstr "Otnositel syçanjyk režimi"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: absolýut režime geç"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (elýeterli däl)"
+
+msgid "Custom {size}"
+msgstr "Ýörite {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Awto"
+
+msgid "Default"
+msgstr "Adaty"
+
+msgid "Display {index}"
+msgstr "Displeý {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Alyş-çalyş buferi iberilýär... {percent}%"
+
+msgid "No video signal"
+msgstr "Wideo signaly ýok"
+
+msgid "Unlimited"
+msgstr "Çäksiz"
+
+msgid "Connecting..."
+msgstr "Birikdirilýär..."
+
+msgid "Host blocked this screen"
+msgstr "Host bu ekrany bloklady"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Häzirki ýazyp alyş ýoly ýerli gizlinligi goldamaýar"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Gizlinlik boşadylýar. Biraz soň gaýtadan synanyşyň"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Gizlinlik ulanylyşynyň wagty gutardy ýa-da ýatyryldy"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Goldanylmaýan faýl ady: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Geçiriş kesgitleýjisini döredip bolmady"
+
+msgid "File transfer encryption is not supported"
+msgstr "Faýl geçirişiniň şifrlenmegi goldanylmaýar"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 işe girizilmesi şowsuz boldy"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 goldanylmaýar"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 hasaplanmasy şowsuz boldy"
+
+msgid "Not a valid absolute file path"
+msgstr "Dogry absolýut faýl ýoly däl"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Simwoliki baglanyşyklary we baglanan bukjalary geçirip bolmaýar"
+
+msgid "Could not read the file"
+msgstr "Faýly okap bolmady"
+
+msgid "The file changed during the transfer"
+msgstr "Faýl geçiriş wagtynda üýtgedi"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Şol geçiriş başga birikmede dowam edýär"
+
+msgid "The file list is too large or empty"
+msgstr "Faýl sanawy gaty uly ýa-da boş"
+
+msgid "Invalid file size"
+msgstr "Nädogry faýl ölçegi"
+
+msgid "The file is too large"
+msgstr "Faýl gaty uly"
+
+msgid "Invalid file information"
+msgstr "Nädogry faýl maglumaty"
+
+msgid "The total file size is too large"
+msgstr "Faýllaryň umumy ölçegi gaty uly"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Gaýtalanýan ýa-da diňe harp registri bilen tapawutlanýan faýl atlary"
+
+msgid "Invalid folder structure"
+msgstr "Nädogry bukja gurluşy"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Birikme ýapyldy ýa-da faýl geçirişine rugsat ýok"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Faýl geçirişi ýatyryldy. Dowam etmek üçin ýene iberiň"
+
+msgid "Could not create a file transfer packet"
+msgstr "Faýl geçiriş paketini döredip bolmady"
+
+msgid "No file transfer path is available"
+msgstr "Faýl geçiriş ýoly elýeterli däl"
+
+msgid "The file transfer path is not responding"
+msgstr "Faýl geçiriş ýoly jogap bermeýär"
+
+msgid "File reception cancelled"
+msgstr "Faýl kabul edişi ýatyryldy"
+
+msgid "The other PC could not save the file"
+msgstr "Beýleki PC faýly saklap bilmedi"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Beýleki PC-niň kabul edişi tassyklamagyna garaşmak togtadyldy. Dowam etmek üçin ýene iberiň"
+
+msgid "Could not save the received file to disk"
+msgstr "Kabul edilen faýly diske saklap bolmady"
+
+msgid "The file list is nested too deeply"
+msgstr "Faýl sanawy gaty çuň"
+
+msgid "Invalid recovery identifier"
+msgstr "Nädogry dikeldiş kesgitleýjisi"
+
+msgid "The saved transfer information does not match"
+msgstr "Ýatda saklanan geçiriş maglumaty gabat gelmeýär"
+
+msgid "Could not save the resume information"
+msgstr "Dowam etdiriş maglumatyny saklap bolmady"
+
+msgid "Invalid partial file"
+msgstr "Nädogry bölekleýin faýl"
+
+msgid "Invalid file index"
+msgstr "Nädogry faýl indeksi"
+
+msgid "The file receive position does not match"
+msgstr "Faýl kabul ediş ýeri gabat gelmeýär"
+
+msgid "Could not open the partial file"
+msgstr "Bölekleýin faýly açyp bolmady"
+
+msgid "Could not save the received file"
+msgstr "Kabul edilen faýly saklap bolmady"
+
+msgid "Could not save an empty file"
+msgstr "Boş faýly saklap bolmady"
+
+msgid "The file did not arrive completely"
+msgstr "Faýl doly gelmedi"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Faýl barlagy şowsuz boldy. Dikeltmek üçin ýene iberiň"
+
+msgid "The file list has not been verified yet"
+msgstr "Faýl sanawy entek barlanmady"
+
+msgid "Some files are incomplete"
+msgstr "Käbir faýllar doly däl"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Şol at bilen tapawutlanmaýan faýl bu PC-de eýýäm bar"
+
+msgid "Could not create the received folder"
+msgstr "Kabul edilen bukjany döredip bolmady"
+
+msgid "Could not publish the received file"
+msgstr "Kabul edilen faýly ýerleşdirip bolmady"
+
+msgid "Could not deliver the received files"
+msgstr "Kabul edilen faýllary gowşuryp bolmady"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Kabul edilen faýllary alyş-çalyş buferine goýup bolmady"
+
+msgid "Another file transfer is in progress"
+msgstr "Başga faýl geçirişi dowam edýär"
+
+msgid "The file list size or order is invalid"
+msgstr "Faýl sanawynyň ölçegi ýa-da tertibi nädogry"
+
+msgid "Duplicate file list"
+msgstr "Gaýtalanýan faýl sanawy"
+
+msgid "Invalid restart request"
+msgstr "Nädogry täzeden başlamak haýyşy"
+
+msgid "Could not reset the partial file"
+msgstr "Bölekleýin faýly düzüp bolmady"
+
+msgid "Invalid save confirmation position"
+msgstr "Nädogry ýatda saklamak tassyklama ýeri"
+
+msgid "Unsupported file transfer request"
+msgstr "Goldanylmaýan faýl geçiriş haýyşy"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Faýl kabul ediş nobaty doly. Dowam etmek üçin ýene iberiň"
+
+msgid "Could not save the recovery identifier"
+msgstr "Dikeldiş kesgitleýjisini saklap bolmady"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Ýatda saklanan dikeldiş kesgitleýjisi nädogry"
+
+msgid "A file transfer is already in progress"
+msgstr "Faýl geçirişi eýýäm dowam edýär"
+
+msgid "The file list is too large"
+msgstr "Faýl sanawy gaty uly"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Diňe adaty faýllary we bukjalary geçirip bolýar"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "10,000 faýla we bukja çenli geçirip bolýar"
+
+msgid "The source folder path changed"
+msgstr "Çeşme bukjasynyň ýoly üýtgedi"
+
+msgid "Unsupported source name"
+msgstr "Goldanylmaýan çeşme ady"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Beýleki PC nädogry dowam etdiriş ýerini habar berdi"
+
+msgid "Could not open the file to send"
+msgstr "Iberiljek faýly açyp bolmady"
+
+msgid "Invalid save confirmation response"
+msgstr "Nädogry ýatda saklamak tassyklama jogaby"
+
+msgid "File transfer cancelled"
+msgstr "Faýl geçirişi ýatyryldy"
+
+msgid "Invalid file save confirmation response"
+msgstr "Nädogry faýly saklamak tassyklama jogaby"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Bukjalary geçirmek üçin iki PC-de hem programmany iň soňky wersiýa täzeläň"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10-dan köp faýl. Ibermezden öň olary ZIP-e gysmak maslahat berilýär. Saýlanan: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} faýl/bukja saklandy · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Faýllar iberilýär…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Faýllar iberildi. Köne taraplar saklanandygyny tassyklaman biler · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Faýl geçirişi başlamady. Faýllaryň hostda göçürilendigini barlaň."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Faýl tapylmady. Faýllary hostda göçüriň we gaýtadan synanyşyň."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Host buferini okap bolmady. Faýllary ýene göçürip, gaýtalaň."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Host göçürilen faýllara girip bilmedi. Faýl rugsatlaryny barlaň."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Her geçirişde köpünden 256 faýl ýa-da bukja saýlaň."
+
+msgid "Sign in on the host and try again."
+msgstr "Hostda giriň we gaýtadan synanyşyň."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Host faýl geçirişini başlap bilmedi. Gaýtadan synanyşyň."
+
+msgid "Requested clipboard files from the host"
+msgstr "Hostdan bufer faýllary soraldy"
+
+msgid "Could not request clipboard files"
+msgstr "Bufer faýllaryny sorap bolmady"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Alyş-çalyş buferini diňe birikdirilen uzakdaky PC-ä iberip bolýar"
+
+msgid "The file transfer connection was closed"
+msgstr "Faýl geçiriş birikmesi ýapyldy"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Beýleki PC bukja geçirişini goldamaýar. ZIP hökmünde iber saýlaň."
+
+msgid "Files received. Ready to paste"
+msgstr "Faýllar kabul edildi. Goýmaga taýýar"
+
+msgid "Verifying received files…"
+msgstr "Kabul edilen faýllar barlanýar…"
+
+msgid "Receiving files…"
+msgstr "Faýllar kabul edilýär…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Uzakdaky PC-de saklanandygy tassyklanýar… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Bukjany aç"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ekran ýazgysy Pro ýa-da ýokary tarifi talap edýär"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Gizlinlik birikmesini barlamagyň wagty gutardy"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Gizlinlik režimi ýerli öçürildi"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Gizlinlik ekran örtügini ulanyp bolmady. Windows ýalňyşlygy: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Gizlinlik ekran örtüginiň aýrylandygyny tassyklap bolmady"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Gizlinlik ekran örtüginiň aýrylandygyny tassyklap bolmady: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Gizlinlik režimi Windows hyzmaty arkaly paýlaşylanda elýeterli"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Bu host operasion ulgamy ýerli ekran gizlinligini goldamaýar"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Gizlinlik birikmesiniň möhleti gutardy, şonuň üçin ekran örtügi aýryldy"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Ekran örtügini ýazyp alyşdan aýryp bolmansoň, gizlinlik öçürildi"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ekran örtügi üçin monitor elýeterli däl"
+
+msgid "Could not create the screen cover window"
+msgstr "Ekran örtük penjiresini döredip bolmady"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Giriş sessiýasy üýtgedi, şonuň üçin ekran örtügi aýryldy"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Monitor sazlamasy üýtgedi, şonuň üçin ekran örtügi aýryldy"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk gizlinlik režimi\nDiňe ekran gizlenen · klawiatura we syçanjyk girizmesine rugsat\nÖçürmek üçin: uzakdaky gurallar panelinde gizlinlik režimini öçüriň"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del diňe AirdeskService eýeçiligindäki hostlarda elýeterli"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows software SAS syýasaty Services-e rugsat bermeli"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del diňe Windows hyzmat hostlarynda goldanylýar"
+
+msgid "Allow remote file access"
+msgstr "Uzakdan faýl girişine rugsat ber"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk girip bilmedi: {folders}. System Settings → Privacy & Security → Files & Folders bölüminde şu bukjalara rugsat beriň. Terminal girişi açyk galýar; faýl gözden geçirişi we buýruklar diňe siziň rugsat beren ýerleriňizi ulanyp bilýär. Full Disk Access beýleki goralýan ýerler üçin goşmaça bolup, ony System Settings-de özüňiz açmaly."
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders sazlamalary"
+
+msgid "Later"
+msgstr "Soňra"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access sazlamalary"
+
+msgid "Permission needed for file transfer"
+msgstr "Faýl geçirişi üçin rugsat gerek"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk faýllary Ýüklemeler bukjaňyz (Downloads/AirDesk) arkaly iberýär we kabul edýär. System Settings → Privacy & Security → Files & Folders bölüminde AirDesk üçin Downloads-a rugsat beriň."
+
+msgid "Open settings"
+msgstr "Sazlamalary aç"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Bu kody, şowsuz tapgyry we jikme-jik sebäbi habar beriň."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Giriş maglumatlaryňyzy barlap, täzeden giriň."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Hostuň giriş, dereje we tassyklama sazlamalaryny eýesi bilen barlaň."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API jogabyny we AirDesk serweri bilen baglanyşygy barlap, gaýtalaň."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Kompýuter sanawyny täzeläp, hostuň onlaýndygyny we paýlaşylýandygyny barlaň."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Host eýesinden birikme haýyşyny barlamagy sorap, gaýtalaň."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Host eýesi haýyşy tassyklamak üçin elýeterli wagty gaýtalaň."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Jogap sebäbini ýazyp alyň we programma we serwer wersiýalarynyň utgaşyklygyny barlaň."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Şu kompýuterde, şol tory ulanyp, e-poçtadaky tassyklama baglanyşygyny açyň, soň täzeden giriň. Baglanyşyk 15 minut güýçde."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Tassyklama e-poçtasyny iberip bolmady. Biraz garaşyp, täzeden giriň."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Beýleki kompýuterlere birikmek üçin şu kompýuterde täzeden giriň. Gelýän birikmeler elýeterli bolmagynda galýar."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Girişiňiziň möhleti gutardy. Täzeden giriň."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Bu kompýuteriň senesini we wagtyny barlaň, ulgam sagadyny sinhronlaşdyryp, gaýtadan synanyşyň."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Iki PC-de hem LAN açyşyny we STUN/NAT synlaryny barlaň. Diňe STUN şowsuzlygy UDP-niň bloklanandygyny subut etmeýär."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Iki PC-de hem host, marşrut we programma mahsus UDP brandmauer düzgünlerini barlaň."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Göni UDP birikme synanyşygy punch barlaglaryndan soň wagty gutardy. Gaýtalap, iki enjamyň birikme žurnallaryny we tor sazlamalaryny deňeşdiriň. Wagt gutarmagy onuň sebäbini ýa-da jogapkär enjamy kesgitlemeýär."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Iki tarapyň hem el gysyşma we şahsyýet žurnallaryny barlap, gaýtalaň."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Hostuň şahsyýetini we sessiýa ygtyýarnamasyny barlaň. Sertifikat barlagyny aýlanyp geçmäň."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Soralan UDP portuny haýsy ýerli prosesiň eýeleýändigini barlap, elýeterli port bilen gaýtalaň."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Hostuň togtandygyny ýa-da iki toruň biriniň üýtgändigini barlap, täzeden birigiň."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Uzakdaky sessiýa ygtyýarnamasynyň möhleti gutardy ýa-da yzyna alyndy. Girişi täzeden barlamak üçin täzeden birigiň."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Jikme-jik sebäpde müşderi GPU draýwerini we renderer backendini barlaň."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Müşderi kodek gurşawyny we GPU goldawyny barlaň; goldanylýan kodek we piksel formatyny synap görüň."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Hostda saýlanan displeýi, ekran ýazyp alyş rugsadyny we ýazyp alyş backendini barlaň."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Host kodlaýjy gurşawyny we draýwerini barlaň; goldanylýan çözgüt, kodek we HDR sazlamalary bilen gaýtalaň."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Host VDD draýwerini, displeý topologiýasyny we ADD/SELECT tassyklamasyny barlaň."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Host ýazyp alyş/kodlaýyş/iberiş hasaplaýjylaryny müşderiniň kabul ediş hasaplaýjylary bilen deňeşdiriň."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Müşderide paket ýitgisini, kadr ýygnamagy we köne kadr hasaplaýjylaryny barlaň."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Ýygnalan we dekodlanan kadr hasaplaýjylaryny deňeşdirip, dekoder ýalňyşlygyny barlaň."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Çyzylan kadr hasaplaýjylaryny, müşderi penjiresini we GPU görkezme ýalňyşlyklaryny barlaň."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Ses enjamynyň saýlawyny, rugsatlary we ýazyp alyş/çalmak ýalňyşlygyny barlaň."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Girizme rugsatlaryny we hostuň interaktiw girizme kömekçisini barlaň."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Hostuň ViGEmBus draýwerini we wirtual kontroller birikme netijesini barlaň."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "OS sazlamalarynda sebäpde atlandyrylan rugsady beriň, soň gaýtalaň."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Gurnalan ýerine ýetiriji faýlyň we iş gurşawy faýllarynyň elýeterlidigini barlaň."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Kiçi prosesiň žurnalyny we näsazlyk hasabatyny ýygnaň; soňky tapgyr diňe synlamadyr."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Soňky tapgyry we onuň hasaplaýjylaryny barlaň; gaýtalamazdan öň kiçi prosesi barlaň."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Sazlama bahasyny, enjam goldawyny we host tassyklamasyny barlaň."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Ammardaky boş ýeri we AirDesk ýagdaý bukjasyna girişi barlaň."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Host hyzmaty/proses žurnalyny we şowsuz bolan başladyş komponentini barlaň."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Tapgyr habar berilmedik"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Uzakdaky penjiräniň açylmagy"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Girişi barlamak"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Hosty gözlemek"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Tor marşrutyny açyş"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Serwer sessiýa ygtyýarnamasy"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Host tassyklamasy"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Hostuň şahsyýetini barlamak"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Göni UDP birikme / howpsuz el gysyşma"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Uzakdaky penjiräniň işe girizilmegi"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Wideo dekoderiň işe girizilmegi"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Sesiň işe girizilmegi"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Girizmäniň işe girizilmegi"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Wirtual displeý saýlawy"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Ilkinji wideo paketi"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Wideo kadrynyň täzeden ýygnalmagy"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Ilkinji dekodlanan kadr"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Ilkinji kadryň görkezilmegi"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Ýaýlym"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Žurnallary ibermek HTTPS API salgysyny talap edýär. Serwer sazlamasyny barlaň."
+
+msgid "Check your sign-in and try again."
+msgstr "Girişiňizi barlap, gaýtadan synanyşyň."
+
+msgid "Too many reports. Please try again later."
+msgstr "Hasabat gaty köp. Soňrak gaýtadan synanyşyň."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Ýükleme gaty uly. Bu penjiräni ýapyp, täze hasabat taýýarlaň."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Serwer bu hasabaty ýa-da razylyk wersiýasyny barlap bilmedi. Programmany täzeläp, gaýtalaň."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Bu serwerde žurnal ibermek elýeterli däl. Soňrak gaýtadan synanyşyň."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Gowşurylyşy tassyklap bolmady. Birikmäňizi barlap, gaýtalaň. Hasabat eýýäm baran bolup biler."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Programma žurnaly tapylmady. Meseläni gaýtalap, bu penjiräni ýene açyň."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Žurnallary taýýarlap bolmady. Bu penjiräni ýapyp, gaýtadan synanyşyň."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Brauzeri açyp bolmady. {url} salgysyna giriň."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Düşündirişi 1,000 UTF-8 baýtdan geçirmäň."
+
+msgid "Logs exceed the upload limit."
+msgstr "Žurnallar ýüklemek çäginden geçýär."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Goldaw maglumatyny saklap bolmady.\n\nGöçme faýly adaty, ýazyp bolýan bukja (meselem, Iş stoly) geçirip, ýene işlediň. Mesele dowam etse, goldawa aşakdaky çykyş koduny beriň."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support bu bukjadan eýýäm işleýär.\n\nOnuň açyk penjiresine dolanyň. Täzeden başlatmak üçin, ýene işletmezden öň bar bolan programmadan şol penjireden çykyň."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support garaşylmadyk ýalňyşlyga duçar boldy.\n\nBu penjiräni ýapyp, AirDesk Support-y ýene işlediň. Mesele dowam etse, goldawa aşakdaky çykyş koduny beriň."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support başlap bilmedi.\n\nBu penjiräni ýapyp, göçme faýly resmi web sahypadan ýene ýükläp alyň we işlediň. Mesele dowam etse, goldawa aşakdaky çykyş koduny beriň."
+
+msgid "Exit code: {code}"
+msgstr "Çykyş kody: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Host bilen birikme gutardy"
+
+msgid "Product feature approval is turned off."
+msgstr "Önüm funksiýasynyň tassyklamasy öçürilen."
+
+msgid "Ad · {sponsor}"
+msgstr "Mahabat · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Giňişleýin  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Mahabat"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9 belgili AirDesk belgisini giriziň."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Belgi tapylmady ýa-da birikmäge rugsadyňyz ýok."
+
+msgid "Computer not found."
+msgstr "Kompýuter tapylmady."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Host bu kadr ýygylygynda wideo iberip bilmeýär; häzirki kadr ýygylygy saklanýar"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Host soralan kadr ýygylygynda wideo iberip bilmeýär; pes kadr ýygylygy ulanylýar"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Bu kadr ýygylygy her tomaşaçy üçin Pro talap edýär; häzirki kadr ýygylygy saklanýar"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk-e rugsat ber"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk-i sanawa süýräň"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Nyşany System Settings-däki programma sanawyna goýberiň, soň onuň wyklýuçatelini açyň."
+
+msgid "More options"
+msgstr "Goşmaça saýlawlar"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Awto iki enjamyň hem enjam derejesinde goldaýan kodegini HEVC, soň AV1, soň H.264 tertibinde saýlaýar."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Awto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Öçük: displeý ýygylygy ýaýlym FPS-iniň azyndan 2 essesi bolmaly"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Öçük: wideo 1080p-den uly"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Öçük: 8 bit SDR wideo gerek"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Öçük: ýaýlym FPS-i 30-120 bolmaly"
+
+msgid "Off: display clock unavailable"
+msgstr "Öçük: displeý sagady elýeterli däl"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Uzakdaky PC girilen iş stoluna geçýär. Täzeden birikdirilýär..."
+
+msgid "Up to 4× stream FPS"
+msgstr "4× ýaýlym FPS-ine çenli"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ýa-da pes · 8 bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Öçük: wideo 4K-dan uly"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Draýwer kabul edýänçä LS1 ulanýar"
+
+msgid "Not allowed on this computer:"
+msgstr "Bu kompýuterde rugsat berilmedik:"
+
+msgid "keyboard and mouse"
+msgstr "klawiatura we syçanjyk"
+
+msgid "audio"
+msgstr "ses"
+
+msgid "clipboard"
+msgstr "alyş-çalyş buferi"
+
+msgid "file transfer"
+msgstr "faýl geçirişi"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Käbir elementleri pozup bolmady. Galanlaryny görmek üçin täzeläň."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Elementi pozup bolmady. Ol başga programmada açyk bolup biler."
+
+msgid "This folder has too many items for this action."
+msgstr "Bu bukjada şu hereket üçin gaty köp element bar."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Bu hereketi ulanmak üçin hostdaky AirDesk-i täzeläň."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Bu faýl tekst däl we redaktirläp bolmaýar."
+
+msgid "This file's text encoding is not supported."
+msgstr "Bu faýlyň tekst kodlamasy goldanylmaýar."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB-den uly faýllary redaktirläp bolmaýar."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Käbir nyşanlary bu faýlyň kodlamasynda saklap bolmaýar."
+
+msgid "Choose a file."
+msgstr "Faýl saýlaň."
+
+msgid "Deleting…"
+msgstr "Pozulýar…"
+
+msgid "Deleted"
+msgstr "Pozuldy"
+
+msgid "Deleted {count} items"
+msgstr "{count} element pozuldy"
+
+msgid "Duplicating…"
+msgstr "Nusgalanýar…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} hökmünde nusgalandy"
+
+msgid "Opening…"
+msgstr "Açylýar…"
+
+msgid "Saving…"
+msgstr "Ýatda saklanýar…"
+
+msgid "Saved"
+msgstr "Saklandy"
+
+msgid "Another file operation is running."
+msgstr "Başga faýl amaly işleýär."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "{line}/{lines} setir, {column} sütün"
+
+msgid "The cut buffer is empty"
+msgstr "Kesme buferi boş"
+
+msgid "Nothing to undo"
+msgstr "Yza alara zat ýok"
+
+msgid "Nothing to redo"
+msgstr "Gaýtadan edere zat ýok"
+
+msgid "Not found"
+msgstr "Tapylmady"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} gabat gelme çalşyldy"
+
+msgid "Enter a line number"
+msgstr "Setir belgisini giriziň"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Iberiş üçin faýllary uzakdaky kompýuter paneline goýberiň."
+
+msgid "Remote computer"
+msgstr "Uzakdaky kompýuter"
+
+msgid "This computer"
+msgstr "Bu kompýuter"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administrator rugsady ret edildi. Oýarmak sazlamalary üýtgedilmedi."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows oýarmak sazlamalaryny henizem ulanýar. Biraz soň ýene barlaň."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Oýarmak sazlamalaryny üýtgedip bolmady. Gaýtadan synanyşyň ýa-da olary Device Manager-de açyň."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administrator rugsady ret edildi. Hyzmat üýtgedilmedi."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Rugsat ret edildi. Girilende başlatmak üýtgedilmedi."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk hyzmatyny gurnap bolmady. Gaýtadan synanyşyň ýa-da AirDesk-i täzeden gurnaň."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk hyzmatyny aýryp bolmady. Gaýtadan synanyşyň."
+
+msgid "Could not change start on login."
+msgstr "Girilende başlatmagy üýtgedip bolmady."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk hyzmaty gurnaldy"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk hyzmaty aýryldy"
+
+msgid "Start on login turned on"
+msgstr "Girilende başlatmak açyldy"
+
+msgid "Start on login turned off"
+msgstr "Girilende başlatmak öçürildi"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administrator rugsady ret edildi, şonuň üçin täzelenme gurnalmady. Gaýtadan synanyş saýlaýançaňyz ýa-da AirDesk-i täzeden başladýançaňyz, AirDesk ýene soramaz."
+
+msgid "This computer is already online."
+msgstr "Bu kompýuter eýýäm onlaýn."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Oýarmak haýyşy AirDesk enjamyna ýetirildi. Kompýuter açylandan soň onuň ýagdaýyny barlaň."
+
+msgid "Last device activity"
+msgstr "Enjamyň soňky işjeňligi"
+
+msgid "Remote boot"
+msgstr "Uzakdan açmak"
+
+msgid "Unknown"
+msgstr "Näbelli"
+
+msgid "{ext} file"
+msgstr "{ext} faýly"
+
+msgid "{count} items"
+msgstr "{count} element"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} faýl we {folders} bukja. Umumy ölçeg: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Uzakdaky kompýuter bu bukja girişi bloklady. Mac-da şol kompýuteriň System Settings → Privacy & Security → Files & Folders (ýa-da Full Disk Access) bölüminde AirDesk-e rugsat beriň."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS bu bukja girişi bloklady. System Settings → Privacy & Security → Files & Folders (ýa-da Full Disk Access) bölüminde AirDesk-e rugsat berip, täzeläň."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Bu kompýuterde bu bukja giriş ret edildi."
+
+msgid "CCTV view"
+msgstr "CCTV görnüşi"
+
+msgid "Exit CCTV view"
+msgstr "CCTV görnüşinden çyk"
+
+msgid "{count} computers"
+msgstr "{count} kompýuter"
+
+msgid "USB sharing service unavailable."
+msgstr "USB paýlaşmak hyzmaty elýeterli däl."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Bu PC-däki USB/IP eksport ediji programmany barlaň."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Bu PC-de paýlaşylan USB enjamy ýok."
+
+msgid "Share a device, then search again."
+msgstr "Enjam paýlaşyp, ýene gözläň."
+
+msgid "Shared on this PC"
+msgstr "Bu PC-de paýlaşylan"
+
+msgid "Shared on the remote PC"
+msgstr "Uzakdaky PC-de paýlaşylan"
+
+msgid "Send to remote"
+msgstr "Uzakdaka iber"
+
+msgid "Use on this PC"
+msgstr "Bu PC-de ulan"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Uzakdan USB kabul etmek elýeterli däl."
+
+msgid "Searching the remote PC…"
+msgstr "Uzakdaky PC gözlenýär…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Uzakdan USB paýlaşmak elýeterli däl."
+
+msgid "Search to check the remote PC."
+msgstr "Uzakdaky PC-ni barlamak üçin gözläň."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Uzakdaky PC-de paýlaşylan USB enjamy ýok."
+
+msgid "Other USB devices on this PC"
+msgstr "Bu PC-däki beýleki USB enjamlary"
+
+msgid "This PC"
+msgstr "Bu PC"
+
+msgid "Remote PC"
+msgstr "Uzakdaky PC"
+
+msgid "Searching this PC…"
+msgstr "Bu PC gözlenýär…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Uzakdaky PC-däki beýleki USB enjamlary"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Uzakdaky PC-de Windows iş stolunyň gulpuny açyň."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Uzakdan USB girizme we faýl geçirişi rugsatlaryny talap edýär."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Uzakdaky PC USB enjam açyşyny goldamaýar."
+
+msgid "Remote USB search timed out."
+msgstr "Uzakdaky USB gözleginiň wagty gutardy."
+
+msgid "Remote USB search failed."
+msgstr "Uzakdaky USB gözlegi şowsuz boldy."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Birikdirilen enjamlar uzakdaky PC-de täzeräk AirDesk talap edýär."
+
+msgid "Share a device locally to send it."
+msgstr "Ibermek üçin enjamy ýerli paýlaşyň."
+
+msgid "{count} more USB devices"
+msgstr "Ýene {count} USB enjamy"
+
+msgid "USB devices"
+msgstr "USB enjamlary"
+
+msgid "USB device"
+msgstr "USB enjamy"
+
+msgid "Refresh"
+msgstr "Täzele"
+
+msgid "Forwarding"
+msgstr "Ugradylýar"
+
+msgid "Release device"
+msgstr "Enjamy boşat"
+
+msgid "This PC → Remote PC"
+msgstr "Bu PC → Uzakdaky PC"
+
+msgid "Remote PC → This PC"
+msgstr "Uzakdaky PC → Bu PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Bu PC-däki USB enjamlaryny barlamak üçin täzeläň."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Uzakdaky PC-däki USB enjamlaryny barlamak üçin täzeläň."
+
+msgid "Share a device, then refresh."
+msgstr "Enjam paýlaşyp, täzeläň."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Ýok bolsa, bu PC-de USB/IP gurnaň."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Ýok bolsa, uzakdaky PC-de USB/IP gurnaň."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Sazlamalar → Host hyzmaty → USB/IP gurna"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Wagtlaýyn paýlaşmagy açmak üçin bu PC-de Sazlamalar → Host hyzmaty bölüminde USB/IP-ni barlaň."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Kabul edýän PC-ä USB/IP gerek."
+
+msgid "Share and send"
+msgstr "Paýlaş we iber"
+
+msgid "Not shared"
+msgstr "Paýlaşylmadyk"
+
+msgid "Preparing USB device…"
+msgstr "USB enjamy taýýarlanýar…"
+
+msgid "Reconnect this session"
+msgstr "Bu sessiýany täzeden birikdiriň"
+
+msgid "Reconnecting"
+msgstr "Täzeden birikdirilýär"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Eýesinden uzakdaky PC-de paýlaşmagy soraň."
+
+msgid "USB permissions required."
+msgstr "USB rugsatlary gerek."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Girizme, klawiatura, syçanjyk we faýl geçirişi"
+
+msgid "Cancel"
+msgstr "Ýatyr"
+
+msgid "Send as mic"
+msgstr "Mikrofon hökmünde iber"
+
+msgid "The whole USB device moves."
+msgstr "Tutuş USB enjamy geçirilýär."
+
+msgid "Sets the remote default input."
+msgstr "Uzakdaky adaty girişi belleýär."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofony uzakdaky adaty giriş hökmünde birikdirildi."
+
+msgid "Share microphone"
+msgstr "Mikrofon paýlaş"
+
+msgid "Stop sharing microphone"
+msgstr "Mikrofon paýlaşmagy togtat"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Bu mikrofon uzakdaky PC bilen paýlaşylýar."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofon paýlaşmak togtadyldy."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Hostda mikrofonyň kabul edilişini barlaň. Windows-da AirDesk USB/IP gerek."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Mikrofonyňyzy paýlaşmak üçin hostdaky AirDesk-i täzeläň."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofon paýlaşmak ses rugsadyny talap edýär."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Mikrofonyňyzy we onuň gizlinlik rugsatlaryny barlaň."
+
+msgid "Checking the remote microphone…"
+msgstr "Uzakdaky mikrofon barlanýar…"
+
+msgid "Host microphone unavailable"
+msgstr "Host mikrofony elýeterli däl"
+
+msgid "Host microphone ready"
+msgstr "Host mikrofony taýýar"
+
+msgid "USB audio"
+msgstr "USB ses"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP sazlamasy gerek"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Bu PC-de USB/IP sazlamak üçin enjam saýlaň."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP sazlap, bu enjamy paýlaşmalymy?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk administrator tassyklamasy bilen USB/IP sazlamasyny açyp, soň bu enjamy paýlaşar. Sazlama USB hablaryny täzeden başladyp we paýlaşmak hyzmatyny soragda başlamaga geçirip biler."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Ähli ses funksiýalary bile geçýär. Mikrofon awtomatik saýlanmasa, uzakdaky PC-de Sound → Input bölüminde saýlaň."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB paýlaşmak bu sessiýa kesilende gutarýar. Uzakdan ulanylýan wagty enjam ýerli elýeterli däl."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB ses birikdirildi. Uzakdaky PC-de Sound → Input bölüminde mikrofony saýlaň."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0-y barlap bilmedi. Onuň wersiýasyny, golyny we gurnama bukjasyny barlaň."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP sazlamasyny tamamlamak üçin Windows-y täzeden başladyň."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control USB/IP sazlamasyny bloklady. Administratoryňyz bilen habarlaşyň."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP sazlamasy şowsuz boldy. Sazlamalar → Host hyzmaty bölüminde USB/IP-ni barlaň."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Wagtlaýyn USB paýlaşmak henizem öçük. Beýleki USB/IP birikmelerini ýapyp, hyzmat we brandmauer sazlamalaryny barlaň."
+
+msgid "Device"
+msgstr "Enjam"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Sessiýa gutarandan soň bu enjam paýlaşylmagynda galar. USB/IP hyzmatyna ýetip bilýän beýleki kompýuterler hem oňa girip biler. Uzakdan ulanylýan wagty enjam ýerli elýeterli däl."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Paýlaşmagy togtatmak üçin usbipd list bilen bus ID-ni barlap, bu buýrugy administrator hökmünde işlediň:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB paýlaşmak ýatyryldy."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB enjamy üýtgedi. Sanawy täzeläp, gaýtadan synanyşyň."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB paýlaşmak şowsuz boldy. USB/IP hyzmatyny barlap, sanawy täzeläň."
+
+msgid "This USB device is already in use"
+msgstr "Bu USB enjamy eýýäm ulanylýar"
+
+msgid "The host USB connection limit was reached"
+msgstr "Host USB birikme çägine ýetildi"
+
+msgid "This USB session is already open"
+msgstr "Bu USB sessiýasy eýýäm açyk"
+
+msgid "The USB device check timed out"
+msgstr "USB enjam barlagynyň wagty gutardy"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP enjam barlagyny başlap bolmady"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Kabul edýän PC-de USB/IP-ni barlap, sanawy täzeläň."
+
+msgid "USB device connection stopped"
+msgstr "USB enjam birikmesi togtady"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB enjamyny täzeden birikdirip bolmady. Sanawy täzeläp, gaýtadan synanyşyň."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB paýlaşmak haýyşy"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Haýyşy AirDesk esasy penjiresinde gözden geçiriň."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofon sazlamasy gerek"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Mikrofon sesini kabul etmek üçin AirDesk esasy penjiresinden USB/IP draýwerini gurnaň."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP kabul ediş draýweri ýok"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB enjamlaryny kabul etmek üçin AirDesk esasy penjiresini açyp, draýweri gurnaň."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB paýlaşmak"
+
+msgid "The USB share request was not approved."
+msgstr "USB paýlaşmak haýyşy tassyklanmady."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Uzakdaky USB enjamyny birikdirip bolmady. AirDesk-de USB menýusyny barlaň."
+
+msgid "USB device connection requested"
+msgstr "USB enjam birikmesi soraldy"
+
+msgid "USB device disconnected"
+msgstr "USB enjamy aýryldy"
+
+msgid "USB device connected"
+msgstr "USB enjamy birikdirildi"
+
+msgid "USB device connection timed out"
+msgstr "USB enjam birikmesiniň wagty gutardy"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Başgasyny birikdirmek üçin bar bolan USB enjamyny aýyryň"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Ýene gözläň; bu USB enjamy indi şol ID bilen paýlaşylmaýar"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP Pro agzalygyny we açyk klawiatura, syçanjyk we faýl geçirişi rugsatlaryny talap edýär"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP eksporty işjeň Windows iş stoluny talap edýär"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP eksporty indi elýeterli däl"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP taýýar däl"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Bu USB enjamy eýýäm birikdirilen ýa-da birikdirilýär"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Öňki USB enjamynyň aýrylmagy tamamlanýança garaşyň"
+
+msgid "Administrator permission was declined."
+msgstr "Administrator rugsady ret edildi."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Kabul edýän PC-ni kesgitläp bolmady."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Paýlaşmak henizem açyk bolup biler. USB enjam sanawyny barlaň."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Ugratma ýatyryldy. USB paýlaşmagyň henizem açykdygyny barlaň."
+
+msgid "Remote volume"
+msgstr "Uzakdaky ses derejesi"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Ýokary aýla"
+
+msgid "Scroll down"
+msgstr "Aşak aýla"
+
+msgid "Menu"
+msgstr "Menýu"
+
+msgid "Show"
+msgstr "Görkez"
+
+msgid "Absolute mouse mode"
+msgstr "Absolýut syçanjyk režimi"
+
+msgid "Automatic"
+msgstr "Awtomatik"
+
+msgid "Exit fullscreen"
+msgstr "Doly ekrandan çyk"
+
+msgid "Hide log"
+msgstr "Žurnaly gizle"
+
+msgid "Hide toolbar"
+msgstr "Gurallar panelini gizle"
+
+msgid "Keyboard and navigation"
+msgstr "Klawiatura we nawigasiýa"
+
+msgid "Next"
+msgstr "Indiki"
+
+msgid "Previous"
+msgstr "Öňki"
+
+msgid "Recent apps"
+msgstr "Soňky programmalar"
+
+msgid "Refresh Android screen"
+msgstr "Android ekranyny täzele"
+
+msgid "Show all windows"
+msgstr "Ähli penjireleri görkez"
+
+msgid "Source size"
+msgstr "Çeşme ölçegi"
+
+msgid "Stream resolution"
+msgstr "Ýaýlym çözgüdi"
+
+msgid "Host video total"
+msgstr "Host wideo jemi"
+
+msgid "Host capture"
+msgstr "Host ýazyp alyşy"
+
+msgid "Host encode"
+msgstr "Host kodlamasy"
+
+msgid "Host video frame time"
+msgstr "Host wideo kadr wagty"
+
+msgid "Client video total"
+msgstr "Müşderi wideo jemi"
+
+msgid "Client decode"
+msgstr "Müşderi dekodlamasy"
+
+msgid "Client video frame time"
+msgstr "Müşderi wideo kadr wagty"
+
+msgid "Network latency"
+msgstr "Tor gijikmesi"
+
+msgid "Host audio total"
+msgstr "Host ses jemi"
+
+msgid "Host audio encode"
+msgstr "Host ses kodlamasy"
+
+msgid "Host audio frame time"
+msgstr "Host ses kadr wagty"
+
+msgid "Client audio total"
+msgstr "Müşderi ses jemi"
+
+msgid "Client audio decode"
+msgstr "Müşderi ses dekodlamasy"
+
+msgid "Client audio frame time"
+msgstr "Müşderi ses kadr wagty"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk paket görkezijileri"
+
+msgid "Request PDF printing"
+msgstr "PDF çap etmegi sora"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} üstünde çap etmek üçin PDF saýlaň"
+
+msgid "Send to remote printer"
+msgstr "Uzakdaky printere iber"
+
+msgid "PDF documents"
+msgstr "PDF resminamalary"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Nädogry ýa-da üýtgedilen PDF. 256 MiB çenli ýerli PDF saýlaň."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF çap işi eýýäm dowam edýär."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF saýlaýjyny açyp bolmady."
+
+msgid "PDF print request queued."
+msgstr "PDF çap haýyşy nobata goýuldy."
+
+msgid "PDF print request failed."
+msgstr "PDF çap haýyşy şowsuz boldy."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Uzakdan çap etmek bu sessiýada elýeterli däl."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Uzakdaky PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF host çap portalyna iberildi."
+
+msgid "Printing was cancelled on the host."
+msgstr "Çap etmek hostda ýatyryldy."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF çap iberilişi tassyklanmady. Gaýtalamazdan öň host çap nobatyny barlaň."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF host çap işleýjisine berildi."
+
+msgid "No PDF was selected."
+msgstr "PDF saýlanmady."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF hostda saklandy. Çap etmek başlamady."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Ekran suraty saklandy: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Ekran suraty şowsuz: häzirki kadry ýazyp alyp bolmady"
+
+msgid "Could not save the screenshot."
+msgstr "Ekran suratyny saklap bolmady."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Saklanan ekran suratyny barlap bolmady."
+
+msgid "Could not save the screenshot details."
+msgstr "Ekran suratynyň jikme-jikliklerini saklap bolmady."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Ekran suratyny alyş-çalyş buferine göçürip bolmady."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Ekran suraty alyş-çalyş buferine göçürildi"
+
+msgid "Could not open the captures folder."
+msgstr "Ýazgylar bukjasyny açyp bolmady."
+
+msgid "Captures folder opened"
+msgstr "Ýazgylar bukjasy açyldy"
+
+msgid "Recording started: {folder}"
+msgstr "Ýazgy başlady: {folder}"
+
+msgid "Recording stopped"
+msgstr "Ýazgy togtadyldy"
+
+msgid "Recording disabled by host policy"
+msgstr "Ýazga almak host syýasaty bilen öçürilen"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Ýazgy togtady: disk býujeti aşyldy"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Ýazgy togtady: kadry saklap bolmady"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Ýazgy togtady: wideo faýly ýazyp bolmady"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Uzakdaky girizme elýeterli däl. Bu hasabyň /dev/uinput girişini barlaň. AirDesk her 5 sekuntda gaýtalaýar."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Uzakdaky girizme elýeterli däl. uinput modulynyň ýüklenendigini barlaň. AirDesk her 5 sekuntda gaýtalaýar."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Uzakdaky girizme elýeterli däl. X11 displeýine girişi barlaň. AirDesk her 5 sekuntda gaýtalaýar."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Uzakdaky girizme elýeterli däl. AirDesk her 5 sekuntda gaýtalaýar."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Bu uzakdan girizme usuly elýeterli däl. Girizme sazlamalaryny we gurnalan ýygnamany barlaň."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Bu goýbermäni iberip bolmady: dogry ýolly 256 faýla çenli saýlaň."
+
+msgid "Unable to read the dropped file path."
+msgstr "Goýberilen faýlyň ýoluny okap bolmady."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitorlaryň umumy görnüşi üçin birikdirilen Pro desktop sessiýasy gerek"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "host monitorlaryň umumy görnüşi mümkinçiliklerini tassyklamady"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitorlaryň umumy görnüşiniň çeşme ölçegi elýeterli däl"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Monitorlaryň öňki umumy görnüşiniň ýaýlymy dikeltmegine garaşyň"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Monitorlaryň umumy görnüşini açmazdan öň häzirki displeý üýtgeşmesine garaşyň"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Monitorlaryň umumy görnüşi ýaýlymyny dikeltmegiň wagty gutardy; saklanan sazlamalar goraldy"
+
+msgid "Monitor overview source request timed out"
+msgstr "Monitorlaryň umumy görnüşi çeşme haýyşynyň wagty gutardy"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Monitorlaryň umumy görnüşi ýaýlymyny dikeldip bolmady: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitorlaryň umumy görnüşi ýaýlymy dikeldip bilmedi; saklanan sazlamalar goraldy"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitorlaryň umumy görnüşi penjiresi taýýar däl"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Monitorlaryň umumy görnüşini açmazdan öň ilkinji wideo kadryna garaşyň"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Monitorlaryň umumy görnüşi girizmesini işe girizip bolmady"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitorlaryň umumy görnüşi ýaýlymy şowsuz: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitorlaryň umumy görnüşi hostuň ýaýlymy dikeltmegine garaşýar"
+
+msgid "No video"
+msgstr "Wideo ýok"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ekran paýlaşmak tassyklanmady. Ähli uzakdaky sessiýalary kesip, täzeden birikdiriň we bu kompýuterde paýlaşmaga rugsat beriň."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ekran paýlaşmak gutardy. Paýlaşmagy ýene soramak üçin ähli uzakdaky sessiýalary kesip, täzeden birigiň."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Ekran paýlaşmak haýyşynyň wagty gutardy. Gaýtalamak üçin ähli uzakdaky sessiýalary kesip, täzeden birigiň."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Penjire paýlaşmak elýeterli däl. Iş stoluňyzyň bir penjiräni paýlaşmagy goldaýandygyny barlaň."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ekran paýlaşmak elýeterli däl. Iş stoly paýlaşmak hyzmatyny barlap, ähli uzakdaky sessiýalary kesip, täzeden birigiň."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk bukjasyna saklandy. Alyş-çalyş buferi üýtgemedi."
+
+msgid "Client GPU display"
+msgstr "Müşderi GPU displeýi"
+
+msgid "Current / limit"
+msgstr "Häzirki / çäk"
+
+msgid "Pending data"
+msgstr "Garaşýan maglumat"
+
+msgid "In flight"
+msgstr "Ýolda"
+
+msgid "Packet loss"
+msgstr "Paket ýitgisi"
+
+msgid "Sent / received"
+msgstr "Iberilen / kabul edilen"
+
+msgid "Save logs here"
+msgstr "Žurnallary şu ýere sakla"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Žurnallary saklap bolmady. Özüňize degişli şahsy bukja saýlaň."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Uzakdaky kompýuterden PDF geldi."
+
+msgid "Print on this computer…"
+msgstr "Bu kompýuterde çap et…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF ýerli çap portalyna iberildi."
+
+msgid "Local printing was cancelled."
+msgstr "Ýerli çap etmek ýatyryldy."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Çap iberilişi tassyklanmady. Gaýtalamazdan öň ýerli çap nobatyny barlaň."
+
+msgid "USB forwarding unavailable"
+msgstr "USB ugratmak elýeterli däl"
+
+msgid "USB list unavailable"
+msgstr "USB sanawy elýeterli däl"
+
+msgid "No local USB devices"
+msgstr "Ýerli USB enjamy ýok"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Sazlamalar → USB/IP → USB/IP gurna"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Wagtlaýyn paýlaşmagy açmak üçin bu PC-de Sazlamalar → USB/IP açyň."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP sazlamasy şowsuz boldy. Sazlamalar → USB/IP bölüminde ýagdaýy barlaň."
+
+msgid "Could not confirm delivery"
+msgstr "Gowşurylyşy tassyklap bolmady"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Ýene ibermezden öň uzakdaky PC-de Downloads/AirDesk bukjasyny barlaň."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Ö"
+
+msgid "Front"
+msgstr "Öňki"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "A"
+
+msgid "Rear"
+msgstr "Arky"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Yza"
+
+msgid "Refresh video"
+msgstr "Wideony täzele"
+
+msgid "View only"
+msgstr "Diňe görmek"
+
+msgid "Select a text field before typing."
+msgstr "Ýazmazdan öň tekst meýdanyny saýlaň."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Tekst Mac-da tassyklananda iberilýär."
+
+msgid "Two-way transfer limit"
+msgstr "Iki taraplaýyn geçiriş çägi"
+
+msgid "File transfer limit"
+msgstr "Faýl geçiriş çägi"
+
+msgid "Remote printing for this session"
+msgstr "Bu sessiýa üçin uzakdan çap etmek"
+
+msgid "Allow automatic local printing"
+msgstr "Awtomatik ýerli çapa rugsat ber"
+
+msgid "Video source"
+msgstr "Wideo çeşmesi"
+
+msgid "Front camera"
+msgstr "Öň kamera"
+
+msgid "Rear camera"
+msgstr "Arka kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Uzakdaky girizme togtadyldy. Hostda Windows iş stoluna dolanyň."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows iş stoly ýene işjeň."
+
+msgid "The stream resolution change got no response."
+msgstr "Ýaýlym çözgüdini üýtgetmäge jogap gelmedi."
+
+msgid "Could not change the stream resolution."
+msgstr "Ýaýlym çözgüdini üýtgedip bolmady."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Geýmpad syçanjyk režimi açyk"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Geýmpad syçanjyk režimi öçük"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Wideony çalşyp bolmady. Telefonyň kamera rugsadyny we elýeterliligini barlaň."
+
+msgid "Reboot PC"
+msgstr "PC-ni täzeden başlat"
+
+msgid "Restart remote PC"
+msgstr "Uzakdaky PC-ni täzeden başlat"
+
+msgid "Running tasks will be closed."
+msgstr "Işläp duran ýumuşlar ýapylar."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Täzeden başlaýarka ulanyş wagty hasaplanmagyny dowam edýär."
+
+msgid "Restart and reconnect"
+msgstr "Täzeden başladyp birik"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC uzakdaky ekran"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Uzakdaky ulanyja bu sessiýada administrator buýruklaryny işletmäge rugsat bermelimi?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Bu PC-de Rugsat ber basyň ýa-da klawiaturasynda F8 basyň. Windows administrator tassyklamasyny sorar."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Şowsuzlyk dowam etse, torlaryň biri göni birikmelere rugsat bermeýän bolmagy mümkin: telefon hotspot ýaly başga tor synap görüň ýa-da marşrutizatorda IPv6 ýa-da UPnP açyň."

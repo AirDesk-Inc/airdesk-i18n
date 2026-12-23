@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: sn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Kusimbisa zvinobuda"
+
+msgid "10-bit applied"
+msgstr "10-bit yashandiswa"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Apudheta app yehost kuti ushandise 10-bit."
+
+msgid "Checking both devices"
+msgstr "Kutarisa midziyo miviri"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Tanga wasarudza HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Mudziyo uyu haukwanisi kudhikodha/kubuditsa 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Host haikwanisi kuenkodha 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit haiwanikwi pakubatana uku."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit haina kushandiswa · sarudza kuti uedze zvakare."
+
+msgid "Current output: 8-bit"
+msgstr "Zvinobuda iko zvino: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Kumirira zvinobuda zvevhidhiyo"
+
+msgid "Active"
+msgstr "Iri kushanda"
+
+msgid "Waiting"
+msgstr "Kumirira"
+
+msgid "Experimental"
+msgstr "Yekuedza"
+
+msgid "Upscaling"
+msgstr "Kukwidziridza mufananidzo"
+
+msgid "Only when window > video size"
+msgstr "Chete kana hwindo > saizi yevhidhiyo"
+
+msgid "Frame interpolation"
+msgstr "Kuwedzera mafuremu epakati"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Refresh yesikirini inofanira kudarika FPS yestream"
+
+msgid "Up to 2× stream FPS"
+msgstr "Kusvika 2× FPS yestream"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Inoda chinyuko che30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Inomirira pasikirini isinganyanyi kufamba"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p kana pasi · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Inogona kuwedzera kunonoka kwekuratidza."
+
+msgid "Color format"
+msgstr "Fomati yeruvara"
+
+msgid "Unavailable"
+msgstr "Haiwanikwi"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 inoda rutsigiro rwehardware kumativi ese."
+
+msgid "Color depth"
+msgstr "Udzamu hweruvara"
+
+msgid "8-bit color"
+msgstr "Ruvara rwe8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Ruvara rwe10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Sikirini iyi haina kukwanisa kushandisa fomati yeruvara yaunoda. Yachinjira ku8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Sikirini iyi iri kutepfenyura mu8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Hazvina kukwanisika kuchinjira kusikirini iyi mu8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Hazvina kukwanisika kuchinjira kusikirini iyi."
+
+msgid "Pending"
+msgstr "Yakamirira"
+
+msgid "Applied"
+msgstr "Yashandiswa"
+
+msgid "Requested"
+msgstr "Yakumbirwa"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Midziyo miviri · HEVC 4:2:0 SDR chete"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Sarudza 8-bit usati wachinja codec kana 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Gamuchira mafaira epakiribhodhi"
+
+msgid "Connected team members"
+msgstr "Nhengo dzeteam dzakabatana"
+
+msgid "This connection has no team context"
+msgstr "Kubatana uku hakuna team"
+
+msgid "No other team members are connected"
+msgstr "Hapana dzimwe nhengo dzeteam dzakabatana"
+
+msgid " · Overview"
+msgstr " · Pfupiso"
+
+msgid "Back"
+msgstr "Shure"
+
+msgid "Auto"
+msgstr "Otomatiki"
+
+msgid "Fit"
+msgstr "Enzanisa"
+
+msgid "Fit to view"
+msgstr "Enzanisa nepanoonekwa"
+
+msgid "Close"
+msgstr "Vhara"
+
+msgid "Close overview"
+msgstr "Vhara pfupiso"
+
+msgid "Display"
+msgstr "Sikirini"
+
+msgid " · Waiting"
+msgstr " · Kumirira"
+
+msgid " · View only"
+msgstr " · Kuona chete"
+
+msgid " · Active"
+msgstr " · Iri kushanda"
+
+msgid "Focus  ↗"
+msgstr "Tarisa yoga  ↗"
+
+msgid "Mute remote audio"
+msgstr "Nyaradza ruzha rwekure"
+
+msgid "Unmute remote audio"
+msgstr "Dzorera ruzha rwekure"
+
+msgid "Hide stats"
+msgstr "Viga nhamba"
+
+msgid "Native resolution"
+msgstr "Resolution yekuzvarwa nayo"
+
+msgid "Resolution"
+msgstr "Resolution"
+
+msgid "Frame rate"
+msgstr "Frame rate"
+
+msgid "Displays"
+msgstr "Masikirini"
+
+msgid " online"
+msgstr " dziri paindaneti"
+
+msgid "Switch here · new window on the right"
+msgstr "Chinja pano · hwindo idzva kurudyi"
+
+msgid "Select a display in this window."
+msgstr "Sarudza sikirini muhwindo rino."
+
+msgid "Monitor overview"
+msgstr "Pfupiso yemamonita"
+
+msgid "Add virtual display"
+msgstr "Wedzera sikirini yevirtual"
+
+msgid "Add only"
+msgstr "Wedzera chete"
+
+msgid "Add VDD in new window"
+msgstr "Wedzera VDD muhwindo idzva"
+
+msgid "New window"
+msgstr "Hwindo idzva"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Sarudza ID yesikirini yevirtual yakawedzerwa nekubatana uku."
+
+msgid "Remove virtual display"
+msgstr "Bvisa sikirini yevirtual"
+
+msgid "Refresh displays"
+msgstr "Vandudza masikirini"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Mamwe mahwindo emasikirini anowanikwa nePro."
+
+msgid "Organization & contract"
+msgstr "Sangano nekontirakiti"
+
+msgid "Devices & team"
+msgstr "Midziyo neteam"
+
+msgid "My account"
+msgstr "Akaundi yangu"
+
+msgid "Find USB devices"
+msgstr "Tsvaga midziyo yeUSB"
+
+msgid "Exported on this PC"
+msgstr "Yabudiswa paPC ino"
+
+msgid "Not available yet"
+msgstr "Haisati yavapo"
+
+msgid "Connected"
+msgstr "Yabatana"
+
+msgid "Connecting"
+msgstr "Kubatanidza"
+
+msgid "Connect"
+msgstr "Batanidza"
+
+msgid "Disconnect USB device"
+msgstr "Dimbura mudziyo weUSB"
+
+msgid "Organization"
+msgstr "Sangano"
+
+msgid "My computers"
+msgstr "Makombiyuta angu"
+
+msgid "Team computers · members · roles"
+msgstr "Makombiyuta eteam · nhengo · mabasa"
+
+msgid "Seats · plan · billing"
+msgstr "Zvigaro · purani · kubhadhara"
+
+msgid "Plan & billing"
+msgstr "Purani nekubhadhara"
+
+msgid "Available with Pro"
+msgstr "Inowanikwa nePro"
+
+msgid "Multiple display windows"
+msgstr "Mahwindo emasikirini akawanda"
+
+msgid "4:4:4 color"
+msgstr "Ruvara rwe4:4:4"
+
+msgid "Screen recording"
+msgstr "Kurekodha sikirini"
+
+msgid "Explore Pro"
+msgstr "Ona zvePro"
+
+msgid "Available with Teams"
+msgstr "Inowanikwa neTeams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · kugadzirisa team"
+
+msgid "Contract support"
+msgstr "Rutsigiro rwekontirakiti"
+
+msgid "Deployment & support"
+msgstr "Kuiswa nerutsigiro"
+
+msgid "Support is subject to your contract."
+msgstr "Rutsigiro runoenderana nekontirakiti yako."
+
+msgid "Send shortcut"
+msgstr "Tumira shotikati"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "Mamwe maturusi"
+
+msgid "Show log"
+msgstr "Ratidza logi"
+
+msgid "Open captures folder"
+msgstr "Vhura fodha yezvatorwa"
+
+msgid "Video codec"
+msgstr "Codec yevhidhiyo"
+
+msgid "Statistics fields"
+msgstr "Minda yenhamba"
+
+msgid "On"
+msgstr "Yakabatidzwa"
+
+msgid "Off"
+msgstr "Yakadzimwa"
+
+msgid "Quick settings"
+msgstr "Masetingi ekukurumidza"
+
+msgid "2× interpolated"
+msgstr "2× yakawedzerwa mafuremu"
+
+msgid "Custom"
+msgstr "Zvaunoda"
+
+msgid "Native sends the display's original pixels."
+msgstr "Yepakutanga inotumira mapikisero ekutanga esikirini."
+
+msgid "Bitrate limit"
+msgstr "Muganhu webitrate"
+
+msgid "Clipboard transfer rate"
+msgstr "Kumhanya kwekutumira kiribhodhi"
+
+msgid "Video quality"
+msgstr "Kunaka kwevhidhiyo"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Input & audio"
+msgstr "Zviiso neruzha"
+
+msgid "Mouse mode"
+msgstr "Modhi yemausi"
+
+msgid "Absolute"
+msgstr "Nzvimbo chaidzo"
+
+msgid "Relative"
+msgstr "Inoenderana"
+
+msgid "Muted"
+msgstr "Yakanyaradzwa"
+
+msgid "Open"
+msgstr "Vhura"
+
+msgid "Privacy mode"
+msgstr "Modhi yekuvanzika"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Viga sikirini yehost · zviiso zvemuno zvinobvumirwa"
+
+msgid "Hide host screen · block local input"
+msgstr "Viga sikirini yehost · dzivirira zviiso zvemuno"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Kuregedza kwemuno: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Kugoverana mafaira epakiribhodhi"
+
+msgid "Send clipboard files"
+msgstr "Tumira mafaira epakiribhodhi"
+
+msgid "File transfer list"
+msgstr "Rondedzero yekutumirwa kwemafaira"
+
+msgid "File transfer rate"
+msgstr "Kumhanya kwekutumira mafaira"
+
+msgid "Capture & statistics"
+msgstr "Kutora nenhamba"
+
+msgid "Stop recording"
+msgstr "Misa kurekodha"
+
+msgid "Record screen"
+msgstr "Rekodha sikirini"
+
+msgid "Copy screen"
+msgstr "Kopa sikirini"
+
+msgid "Capture screen"
+msgstr "Tora sikirini"
+
+msgid "Hide statistics"
+msgstr "Viga nhamba"
+
+msgid "Show statistics"
+msgstr "Ratidza nhamba"
+
+msgid "More tools · statistics fields"
+msgstr "Mamwe maturusi · minda yenhamba"
+
+msgid "Fullscreen"
+msgstr "Sikirini yakazara"
+
+msgid "Disconnect"
+msgstr "Dimbura"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Yakadzimwa"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Unhengo hwePro hunodiwa paresolution dziri pamusoro pe1080p, frame rate dziri pamusoro pe60 FPS ne4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Hazvina kukwanisika kuvhura bhurawuza. Edza bhatani rekutarisa kwekuchengetedzeka zvakare."
+
+msgid "Could not open browser. URL: "
+msgstr "Hazvina kukwanisika kuvhura bhurawuza. URL: "
+
+msgid "Connected computer"
+msgstr "Kombiyuta yakabatana"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Muoni wemafaira"
+
+msgid "Remote automation"
+msgstr "Otomesheni yekure"
+
+msgid "Remote tools"
+msgstr "Maturusi ekure"
+
+msgid "Default display"
+msgstr "Sikirini yenguva dzose"
+
+msgid "Display "
+msgstr "Sikirini "
+
+msgid " · Connected"
+msgstr " · Yabatana"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Kumirira sevhisi yehost yeWindows kuti inyorese kombiyuta ino."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Hazvina kukwanisika kuchengetedza seting yekugoverana yekombiyuta ino."
+
+msgid "Could not save debug mode."
+msgstr "Hazvina kukwanisika kuchengetedza modhi yekugadzirisa zvikanganiso."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Hazvina kukwanisika kuchengetedza mutauro weapp. Edza zvakare."
+
+msgid "Auto (account)"
+msgstr "Auto (akaundi)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Mashotikati ehost haawanikwi. Shandisa Mira kugoverana kuti upedze kubatana kwekure kunopinda."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Mashotikati ehost haawanikwi. Edza mumwe musanganiswa wekiyi kana kutarisa mvumo dzesisitimu."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Hazvina kukwanisika kutanga kutora shotikati. Edza zvakare."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Kutumirwa kwefaira kuri kutoitwa. Edza zvakare kana kwapera."
+
+msgid "Failed stage: "
+msgstr "Danho rakundikana: "
+
+msgid "Reason: "
+msgstr "Chikonzero: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Process haina kupa chikonzero chakadzama."
+
+msgid "Next step: "
+msgstr "Danho rinotevera: "
+
+msgid "Error code: "
+msgstr "Kodhi yekukanganisa: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Kombiyuta ino iri mumodhi yehost chete mushure memazuva 30 pasina kushandisa kwekure kunobuda. Pinda zvakare pano kuti ubatane nemamwe makombiyuta. Kubatana kunopinda kunoramba kuripo."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Hazvina kukwanisika kuvhura fodha yezvakarekodhwa: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Masetingi ekure haasiriwo"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Hazvina kukwanisika kutumira shanduko yeseting kumamwe mahwindo ekure"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Masetingi ehwindo rekure anoenderana: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Masetingi ehwindo rekure arambwa: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Hazvina kukwanisika kusimbisa kana bitrate yehwindo rekure yashandiswa: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Host yashandisa muganhu webitrate wakasiyana: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Kusimbisa masetingi ehwindo rekure: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Masetingi ehwindo rekure anoenderana: {counts} — mahwindo asingaenderani akamirira, akarambwa kana anoda kubatanidza zvakare. Bhawa yematurusi imwe neimwe inoratidza manhamba ayo aripo"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Kubatana kwemasikirini maviri kunowanikwa nemapurani ePro kana epamusoro"
+
+msgid "Could not read network adapters."
+msgstr "Hazvina kukwanisika kuverenga maadapter enetiweki."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Mvumo yemutungamiriri inodiwa. Edza Bvumira zvakare."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Kutanga uri kure kwagadzirira · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Kumutsa neWake on LAN / PCIe kungangodawo kubatidzwa muBIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Rinki rekuisa ratumirwa kuemail yeakaundi yako."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Hazvina kukwanisika kutumira rinki rekuisa. Edza zvakare gare gare."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Hazvina kukwanisika kuchengetedza sarudzo yako. Kuzivisa hakuna kubatidzwa. Edza zvakare."
+
+msgid "Could not open browser: {url}"
+msgstr "Hazvina kukwanisika kuvhura bhurawuza: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Bvumira AirDesk kuwanikwa nyore muMasetingi emacOS kuti ushandise mashotikati ehost."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Mashotikati ehost emacOS anotsigira kiyi dzefunction F1 kusvika F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Hazvina kukwanisika kunyoresa mashotikati ehost. Tarisa mvumo dzesisitimu yekushandisa woedza zvakare."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Shotikati iyi yatoshandiswa. Sarudza mumwe musanganiswa wekiyi."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Sisitimu yekushandisa yakachengeta shotikati iyi. Sarudza mumwe musanganiswa wekiyi."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Hazvina kukwanisika kuchengetedza masetingi eshotikati. Edza zvakare."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Sanganisira Ctrl, Alt kana Meta pamwe nekiyi."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Hazvina kukwanisika kushandisa shotikati iyi. Sarudza mumwe musanganiswa wekiyi."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Kuchenesa sikirini yapfuura kwamira. Kubatana kwesikirini kutsva hakuwanikwi kwechinguva; masesheni ezviiso neterminal anoramba achiwanikwa."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Chiito hachina kukwanisa kupedzwa. Tarisa kubatana nemvumo dzesisitimu, wobva waedza zvakare."
+
+msgid "Authenticated user"
+msgstr "Mushandisi akasimbiswa"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Kubatana kwekure"
+
+msgid "AirDesk remote access has started."
+msgstr "Kupinda kure kweAirDesk kwatanga."
+
+msgid "A remote connection has started."
+msgstr "Kubatana kwekure kwatanga."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Dzvanya {shortcut} paPC ino kuti upedze kubatana kwese kwekure."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kombiyuta: {computer}\nMushandisi: {account}"
+
+msgid "Dismiss"
+msgstr "Vhara"
+
+msgid "Restart"
+msgstr "Tanga patsva"
+
+msgid "Start when the computer starts"
+msgstr "Tanga panotanga kombiyuta"
+
+msgid "Quit"
+msgstr "Buda"
+
+msgid "Turn off host service"
+msgstr "Dzima sevhisi yehost"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Host iri kushanda"
+
+msgid "Choose up to 16 files per send."
+msgstr "Sarudza mafaira anosvika 16 pakutumira kumwe."
+
+msgid "Loading…"
+msgstr "Kurodha…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Shandisa zita rakakodzera risina / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Tanga wavhura fodha."
+
+msgid "There is nothing to send here."
+msgstr "Hapana chekutumira pano."
+
+msgid "Created"
+msgstr "Yagadzirwa"
+
+msgid "Renamed"
+msgstr "Yatumidzwa zita idzva"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Hazvina kukwanisika kurodha nzvimbo iyi. Tarisa nzira nemvumo dzehost."
+
+msgid "Preparing files…"
+msgstr "Kugadzirira mafaira…"
+
+msgid "Preparing download…"
+msgstr "Kugadzirira kudhaunirodha…"
+
+msgid "Downloading…"
+msgstr "Kudhaunirodha…"
+
+msgid "File sent"
+msgstr "Faira ratumirwa"
+
+msgid "Transfer skipped"
+msgstr "Kutumira kwasvetukwa"
+
+msgid "The source and destination are the same item."
+msgstr "Chinyuko nekwazviri kuenda chinhu chimwe chete."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metadata yefodha yakadarika 16 MiB. Tumira mapoka madiki."
+
+msgid "There is not enough free space at the destination."
+msgstr "Kwazvinoenda hakuna nzvimbo yakakwana."
+
+msgid "Available space unknown"
+msgstr "Nzvimbo iripo haizivikanwi"
+
+msgid "free"
+msgstr "yakasununguka"
+
+msgid "Download complete"
+msgstr "Kudhaunirodha kwapera"
+
+msgid "Cancelling…"
+msgstr "Kukanzura…"
+
+msgid "Transfer cancelled"
+msgstr "Kutumira kwakanzurwa"
+
+msgid "Connection ended"
+msgstr "Kubatana kwapera"
+
+msgid "Folder"
+msgstr "Fodha"
+
+msgid "File"
+msgstr "Faira"
+
+msgid "Quick access"
+msgstr "Kupinda nekukurumidza"
+
+msgid "Use a shorter file name filter."
+msgstr "Shandisa sefa yezita refaira pfupi."
+
+msgid "Home"
+msgstr "Kumba"
+
+msgid "Desktop"
+msgstr "Dhesikitopu"
+
+msgid "Documents"
+msgstr "Magwaro"
+
+msgid "Downloads"
+msgstr "Zvakadhaunirodhwa"
+
+msgid "Pictures"
+msgstr "Mifananidzo"
+
+msgid "Music"
+msgstr "Mimhanzi"
+
+msgid "Videos"
+msgstr "Mavhidhiyo"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Faira rine zita iri ratovapo. Sarudza rimwe zita."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Kupinda mumafaira hakuwanikwi. Tarisa mvumo dzehost wovhura sesheni zvakare."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Kupinda mufodha iyi kwarambwa. Bvumira kupinda mumafaira pahost, wobva waedza zvakare."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Chinyuko chachinja panguva yekutumira. Chitumire zvakare."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Apudheta AirDesk pamidziyo miviri kuti usimbise kutumirwa kwemafaira."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Kusimbisa faira kwakundikana. Kwairi kuenda hakuna kutsiviwa; edza zvakare."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Hazvina kukwanisika kuverenga faira kuti risimbiswe. Tarisa mvumo woedza zvakare."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Host haina kusimbisa kupinda mumafaira. Apudheta makombiyuta ese uye tarisa mvumo dzehost."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Malink ekumiririra haatsigirwi. Sarudza fodha yekutanga."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Kutumirwa kwefaira kwakundikana. Tarisa nzvimbo, mvumo nenzvimbo iripo."
+
+msgid "Original preserved at: {detail}"
+msgstr "Chekutanga chakachengetwa pa: {detail}"
+
+msgid "Sending {name}"
+msgstr "Kutumira {name}"
+
+msgid "Attention"
+msgstr "Kutarisisa"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Zviiso zvakadarika 16 KiB uye hazvina kutumirwa."
+
+msgid "Closing"
+msgstr "Kuvhara"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Hazvina kukwanisika kutanga hwindo reterminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Zviiso hazvina kuiswa pamutsetse. Vhara wovhura sesheni zvakare."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Hazvina kukwanisika kutumira saizi yeterminal. Vhara wovhura sesheni zvakare."
+
+msgid "Unable to send terminal response."
+msgstr "Hazvina kukwanisika kutumira mhinduro yeterminal."
+
+msgid "Unable to process terminal output."
+msgstr "Hazvina kukwanisika kugadzirisa zvinobuda muterminal."
+
+msgid "Too many terminal responses."
+msgstr "Mhinduro dzeterminal dzakawandisa."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Batidza Terminal yekure mumasetingi ehost."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Kubatana uku hakubvumirwi kupinda muterminal yekure."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Kushandiswa kweterminal yekure kwakadzimwa pahost. Tarisa masetingi ayo."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminal yehost yapera. Vhara wovhura hwindo rino zvakare."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Zviiso zvingangodaro zvasvika zvisina kukwana. Tarisa zvinobuda wovhura sesheni zvakare; usangotumira murairo zvakare usina kutarisa."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Kukanganisa kweterminal. Vhara wovhura sesheni zvakare."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Zvinobuda muterminal zvarasika. Vhara wovhura sesheni zvakare."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Kuchinja saizi yeterminal hakuna kukwanisa kusimbiswa."
+
+msgid "Connection ended."
+msgstr "Kubatana kwapera."
+
+msgid "Terminal closed."
+msgstr "Terminal yavharwa."
+
+msgid "Terminal communication error."
+msgstr "Kukanganisa kwekukurukura neterminal."
+
+msgid "Terminal connection was lost."
+msgstr "Kubatana kweterminal kwarasika."
+
+msgid "Switch windows"
+msgstr "Chinja mahwindo"
+
+msgid "Privacy"
+msgstr "Kuvanzika"
+
+msgid "Two-way file transfer rate"
+msgstr "Kumhanya kwekutumira mafaira kumativi maviri"
+
+msgid "Toolbar command"
+msgstr "Murayiro webhawa yematurusi"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Hazvina kukwanisika kusimbisa mamiriro echifukidzo chesikirini yekuvanzika. Edza kuidzima zvakare."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Kuvanzika kwakabatidzwa: sikirini yehost yakavanzwa. Zviiso zvemuno zvinobvumirwa"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Kuvanzika kwakadzimwa: sikirini yehost yadzorerwa"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Kuvanzika kwakabatidzwa: sikirini yehost nezviiso zvemuno zvakadzivirirwa"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Kuvanzika kwakadzimwa: sikirini yehost nezviiso zvadzorerwa"
+
+msgid "{action} applied"
+msgstr "{action} yashandiswa"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: chikumbiro chatumirwa kusevhisi yeWindows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Kuvanzika kuri kushandiswa nekumwe kubatana kwekure kana kuti kuri kuregedzwa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: murairo wekare uchiri kugadziriswa. Edza zvakare munguva pfupi"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Modhi yekuvanzika inowanikwa neakaundi yePro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: host haitsigiri izvi munharaunda yayo yazvino"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del yakundikana: tarisa AirdeskService yehost nemutemo weWindows software SAS unobvumira Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: yakundikana kushandiswa pahost (tarisa logi yehost)"
+
+msgid "Privacy mode is on"
+msgstr "Modhi yekuvanzika yakabatidzwa"
+
+msgid "Privacy mode is off"
+msgstr "Modhi yekuvanzika yakadzimwa"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: yakundikana kutumira murairo"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: kumirira host"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: hapana mhinduro kubva kuhost. Tarisa apudheti/kubatana kwehost (hazvina kusimbiswa kuti yashandiswa)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Hazvina kukwanisika kushandisa modhi yesikirini yakachengetedzwa; kuvhura sikirini mumodhi yayo iripo"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Kuchinja modhi yesikirini yehost kwakundikana: tarisa maresolution nema refresh rate anotsigirwa"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Panzira yeindaneti stream ndeye {fps} FPS, inoratidzwa pa240 FPS ine 2x interpolation."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS inowanikwa chete pakubatana kwenetiweki yemuno (LAN); kutepfenyura pa{fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Sikirini iyi inoshanda pa{hz} Hz; kutepfenyura pa{fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Kuchinja sikirini hakuna kuwana mhinduro, saka kuchinja resolution kwakanzurwa. Isarudze zvakare"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Sarudza ruvara rwe8-bit wobva wamirira simbiso usati wachinja codec, 4:4:4, kana decoder."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Decoder yesoftware haiwanikwi nerenderer iyi"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Shanduko dzerenderer dzinoshanda mushure mekubatanidza zvakare"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Shanduko yerenderer {renderer} inoshanda mushure mekubatanidza zvakare"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Kuenkodha nehardware hakuwanikwi, saka kuenkodha kwachinjira kuCPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Hazvina kukwanisika kubatidza sikirini yevirtual. Sarudza Wedzera sikirini pasi peMasetingi > Sikirini."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD haina kuiswa pakombiyuta yekure. Kuratidza sikirini yayo nekutora kweGDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD pakombiyuta yekure haiwanikwi. Kuratidza sikirini yayo nekutora kweGDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD haina kuiswa pakombiyuta yekure"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Kombiyuta yekure haitsigiri masikirini evirtual"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Hazvina kukwanisika kuchinja sikirini yevirtual pakombiyuta yekure"
+
+msgid "Relative mouse mode"
+msgstr "Modhi yemausi anoenderana"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: chinjira kumodhi yenzvimbo chaidzo"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (haiwanikwi)"
+
+msgid "Custom {size}"
+msgstr "Zvaunoda {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Chekutanga"
+
+msgid "Display {index}"
+msgstr "Sikirini {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Kutumira kiribhodhi... {percent}%"
+
+msgid "No video signal"
+msgstr "Hapana chiratidzo chevhidhiyo"
+
+msgid "Unlimited"
+msgstr "Hapana muganhu"
+
+msgid "Connecting..."
+msgstr "Kubatanidza..."
+
+msgid "Host blocked this screen"
+msgstr "Host yadzivirira sikirini iyi"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Nzira yekutora iripo haitsigiri kuvanzika kwemuno"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Kuvanzika kuri kuregedzwa. Edza zvakare munguva pfupi"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Kushandisa kuvanzika kwapera nguva kana kwakanzurwa"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Zita refaira risingatsigirwi: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Hazvina kukwanisika kugadzira chiziviso chekutumira"
+
+msgid "File transfer encryption is not supported"
+msgstr "Kuvharidzirwa kwekutumira mafaira hakutsigirwi"
+
+msgid "SHA-256 initialization failed"
+msgstr "Kutanga kweSHA-256 kwakundikana"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 haitsigirwi"
+
+msgid "SHA-256 calculation failed"
+msgstr "Kuverengwa kweSHA-256 kwakundikana"
+
+msgid "Not a valid absolute file path"
+msgstr "Hakusi nzira yefaira yakazara yakakodzera"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Malink ekumiririra nemafodha akabatanidzwa haagoni kutumirwa"
+
+msgid "Could not read the file"
+msgstr "Hazvina kukwanisika kuverenga faira"
+
+msgid "The file changed during the transfer"
+msgstr "Faira rachinja panguva yekutumira"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Kutumira kumwe chete kuri kuitwa pane kumwe kubatana"
+
+msgid "The file list is too large or empty"
+msgstr "Rondedzero yemafaira yakakurisa kana haina chinhu"
+
+msgid "Invalid file size"
+msgstr "Saizi yefaira isiriyo"
+
+msgid "The file is too large"
+msgstr "Faira rakakurisa"
+
+msgid "Invalid file information"
+msgstr "Ruzivo rwefaira rusiriro"
+
+msgid "The total file size is too large"
+msgstr "Saizi yese yemafaira yakakurisa"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Mazita emafaira akadzokororwa, kana mazita anongosiyana nemabhii makuru nemadiki"
+
+msgid "Invalid folder structure"
+msgstr "Marongerwo efodha asiriwo"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Kubatana kwavharwa kana kutumira mafaira hakubvumirwi"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Kutumira faira kwakanzurwa. Tumira zvakare kuti uenderere mberi"
+
+msgid "Could not create a file transfer packet"
+msgstr "Hazvina kukwanisika kugadzira paketi yekutumira faira"
+
+msgid "No file transfer path is available"
+msgstr "Hapana nzira yekutumira mafaira iripo"
+
+msgid "The file transfer path is not responding"
+msgstr "Nzira yekutumira mafaira haisi kupindura"
+
+msgid "File reception cancelled"
+msgstr "Kugamuchirwa kwefaira kwakanzurwa"
+
+msgid "The other PC could not save the file"
+msgstr "PC imwe haina kukwanisa kuchengetedza faira"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Yakarega kumirira kuti PC imwe isimbise kugamuchira. Tumira zvakare kuti uenderere mberi"
+
+msgid "Could not save the received file to disk"
+msgstr "Hazvina kukwanisika kuchengetedza faira ragamuchirwa padhisiki"
+
+msgid "The file list is nested too deeply"
+msgstr "Rondedzero yemafaira yakadzika zvakanyanya"
+
+msgid "Invalid recovery identifier"
+msgstr "Chiziviso chekudzorera chisiricho"
+
+msgid "The saved transfer information does not match"
+msgstr "Ruzivo rwekutumira rwakachengetedzwa haruenderani"
+
+msgid "Could not save the resume information"
+msgstr "Hazvina kukwanisika kuchengetedza ruzivo rwekuenderera mberi"
+
+msgid "Invalid partial file"
+msgstr "Faira rechikamu risiriro"
+
+msgid "Invalid file index"
+msgstr "Nhamba yefaira isiriyo"
+
+msgid "The file receive position does not match"
+msgstr "Nzvimbo yekugamuchira faira haienderani"
+
+msgid "Could not open the partial file"
+msgstr "Hazvina kukwanisika kuvhura faira rechikamu"
+
+msgid "Could not save the received file"
+msgstr "Hazvina kukwanisika kuchengetedza faira ragamuchirwa"
+
+msgid "Could not save an empty file"
+msgstr "Hazvina kukwanisika kuchengetedza faira risina chinhu"
+
+msgid "The file did not arrive completely"
+msgstr "Faira harina kusvika rakazara"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Kusimbisa faira kwakundikana. Tumira zvakare kuti udzorere"
+
+msgid "The file list has not been verified yet"
+msgstr "Rondedzero yemafaira haisati yasimbiswa"
+
+msgid "Some files are incomplete"
+msgstr "Mamwe mafaira haana kupera"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Faira rinozopiwa zita rimwe chete ratovapo paPC ino"
+
+msgid "Could not create the received folder"
+msgstr "Hazvina kukwanisika kugadzira fodha yezvagamuchirwa"
+
+msgid "Could not publish the received file"
+msgstr "Hazvina kukwanisika kuburitsa faira ragamuchirwa"
+
+msgid "Could not deliver the received files"
+msgstr "Hazvina kukwanisika kusvitsa mafaira agamuchirwa"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Hazvina kukwanisika kuisa mafaira agamuchirwa pakiribhodhi"
+
+msgid "Another file transfer is in progress"
+msgstr "Kumwe kutumirwa kwemafaira kuri kuitwa"
+
+msgid "The file list size or order is invalid"
+msgstr "Saizi kana kurongeka kwerondedzero yemafaira kusiriko"
+
+msgid "Duplicate file list"
+msgstr "Rondedzero yemafaira yakadzokororwa"
+
+msgid "Invalid restart request"
+msgstr "Chikumbiro chekutanga patsva chisiricho"
+
+msgid "Could not reset the partial file"
+msgstr "Hazvina kukwanisika kudzorera faira rechikamu"
+
+msgid "Invalid save confirmation position"
+msgstr "Nzvimbo yesimbiso yekuchengetedza isiriyo"
+
+msgid "Unsupported file transfer request"
+msgstr "Chikumbiro chekutumira faira chisingatsigirwi"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Mutsetse wekugamuchira mafaira wazara. Tumira zvakare kuti uenderere mberi"
+
+msgid "Could not save the recovery identifier"
+msgstr "Hazvina kukwanisika kuchengetedza chiziviso chekudzorera"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Chiziviso chekudzorera chakachengetedzwa chisiricho"
+
+msgid "A file transfer is already in progress"
+msgstr "Kutumirwa kwefaira kuri kutoitwa"
+
+msgid "The file list is too large"
+msgstr "Rondedzero yemafaira yakakurisa"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Mafaira nemafodha enguva dzose chete ndiwo anogona kutumirwa"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Mafaira nemafodha anosvika 10,000 anogona kutumirwa"
+
+msgid "The source folder path changed"
+msgstr "Nzira yefodha yechinyuko yachinja"
+
+msgid "Unsupported source name"
+msgstr "Zita rechinyuko risingatsigirwi"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC imwe yazivisa nzvimbo yekuenderera mberi isiriyo"
+
+msgid "Could not open the file to send"
+msgstr "Hazvina kukwanisika kuvhura faira rekutumira"
+
+msgid "Invalid save confirmation response"
+msgstr "Mhinduro yesimbiso yekuchengetedza isiriyo"
+
+msgid "File transfer cancelled"
+msgstr "Kutumirwa kwefaira kwakanzurwa"
+
+msgid "Invalid file save confirmation response"
+msgstr "Mhinduro yesimbiso yekuchengetedza faira isiriyo"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Apudheta app pamaPC ese kuvhezheni itsva kuti utumire mafodha"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Mafaira anopfuura 10. Zvinokurudzirwa kuaisa muZIP usati watumira. Asarudzwa: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Zvachengetedzwa mafaira/mafodha {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Kutumira mafaira…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Mafaira atumirwa. Midziyo yekare inogona kusasimbisa kuchengetedza · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Hapana kutumirwa kwefaira kwatanga. Tarisa kuti mafaira akakopwa pahost."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Hapana mafaira awanikwa. Kopa mafaira pahost woedza zvakare."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Hazvina kukwanisika kuverenga kiribhodhi yehost. Kopa mafaira zvakare woedza."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Host haina kukwanisa kuwana mafaira akakopwa. Tarisa mvumo dzemafaira."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Sarudza mafaira kana mafodha asingadariki 256 pakutumira kumwe."
+
+msgid "Sign in on the host and try again."
+msgstr "Pinda pahost woedza zvakare."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Host haina kukwanisa kutanga kutumira mafaira. Edza zvakare."
+
+msgid "Requested clipboard files from the host"
+msgstr "Mafaira epakiribhodhi akumbirwa kubva kuhost"
+
+msgid "Could not request clipboard files"
+msgstr "Hazvina kukwanisika kukumbira mafaira epakiribhodhi"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Kiribhodhi inogona kutumirwa chete kuPC yekure yakabatana"
+
+msgid "The file transfer connection was closed"
+msgstr "Kubatana kwekutumira mafaira kwavharwa"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC imwe haitsigiri kutumirwa kwemafodha. Sarudza Tumira seZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Mafaira agamuchirwa. Agadzirira kunamatidzwa"
+
+msgid "Verifying received files…"
+msgstr "Kusimbisa mafaira agamuchirwa…"
+
+msgid "Receiving files…"
+msgstr "Kugamuchira mafaira…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Kusimbisa kuchengetedza paPC yekure… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Vhura fodha"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Kurekodha sikirini kunoda Pro kana kupfuura"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Nguva yapera yekutarisa kubatana kwekuvanzika"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Modhi yekuvanzika yadzimwa pakombiyuta yemuno"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Hazvina kukwanisika kushandisa chifukidzo chesikirini yekuvanzika. Kukanganisa kweWindows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Hazvina kukwanisika kusimbisa kuti chifukidzo chesikirini yekuvanzika chabviswa"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Hazvina kukwanisika kusimbisa kuti chifukidzo chesikirini yekuvanzika chabviswa: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Modhi yekuvanzika inowanikwa pakugoverana kuburikidza nesevhisi yeWindows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Sisitimu yekushandisa yehost iyi haitsigiri kuvanzika kwesikirini yemuno"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Kubatana kwekuvanzika kwapera nguva, saka chifukidzo chesikirini chabviswa"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Kuvanzika kwadzimwa nekuti chifukidzo chesikirini chakatadza kubviswa pakutorwa"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Hapana monita iripo yechifukidzo chesikirini"
+
+msgid "Could not create the screen cover window"
+msgstr "Hazvina kukwanisika kugadzira hwindo rechifukidzo chesikirini"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Sesheni yekupinda yachinja, saka chifukidzo chesikirini chabviswa"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Marongerwo emamonita achinja, saka chifukidzo chesikirini chabviswa"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Modhi yekuvanzika yeAirDesk\nSikirini chete yakavanzwa · zviiso zvekiibhodhi nemausi zvinobvumirwa\nKuti udzime: dzima modhi yekuvanzika pabhawa yematurusi yekure"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del inowanikwa chete pamahost ane AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Mutemo weWindows software SAS unofanira kubvumira Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del inotsigirwa chete pamahost esevhisi yeWindows"
+
+msgid "Allow remote file access"
+msgstr "Bvumira kupinda mumafaira uri kure"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk haina kukwanisa kupinda: {folders}. Bvumira mafodha aya muSystem Settings → Privacy & Security → Files & Folders. Kupinda muterminal kunoramba kwakabatidzwa; kutsvaga mafaira nemirairo kunogona kushandisa chete nzvimbo dzaunobvumira. Full Disk Access ndeyekusarudza kune dzimwe nzvimbo dzakachengetedzwa uye unofanira kuibatidza wega muSystem Settings."
+
+msgid "Files & Folders settings"
+msgstr "Masetingi eFiles & Folders"
+
+msgid "Later"
+msgstr "Gare gare"
+
+msgid "Full Disk Access settings"
+msgstr "Masetingi eFull Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Mvumo inodiwa pakutumira mafaira"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk inotumira nekugamuchira mafaira kuburikidza nefodha yako yeDownloads (Downloads/AirDesk). Bvumira Downloads kuAirDesk muSystem Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Vhura masetingi"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Zivisa kodhi iyi, danho rakundikana nechikonzero chakadzama."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Tarisa ruzivo rwako rwekupinda wopinda zvakare."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Tarisa masetingi ekupinda, chikamu nemvumo zvehost nemuridzi wayo."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Tarisa mhinduro yeAPI nekubatana nesevha yeAirDesk, wobva waedza zvakare."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Vandudza rondedzero yemakombiyuta utarise kuti host iri paindaneti uye iri kugovera."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Kumbira muridzi wehost atarise chikumbiro chekubatana woedza zvakare."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Edza zvakare apo muridzi wehost aripo kuti abvumire chikumbiro."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Nyora chikonzero chemhinduro utarise kuti vhezheni dzeapp nesevha dzinoenderana."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Vhura rinki rekusimbisa reemail pakombiyuta ino uchishandisa netiweki imwe chete, wobva wapinda zvakare. Rinki rinoshanda kwemaminitsi 15."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Email yekusimbisa haina kukwanisa kutumirwa. Mirira zvishoma wobva wapinda zvakare."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Pinda zvakare pakombiyuta ino kuti ubatane nemamwe makombiyuta. Kubatana kunopinda kunoramba kuripo."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Kupinda kwako kwapera. Pinda zvakare."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Tarisa zuva nenguva yekombiyuta ino, enzanisa wachi yesisitimu, wobva waedza zvakare."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Tarisa kutsvaga paLAN nezvakaonekwa neSTUN/NAT pamaPC ese. Kukundikana kweSTUN kwega hakuratidzi kuti UDP yakadzivirirwa."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Tarisa mitemo yefirewall yeUDP yehost, yenzira neyeapp pamaPC ese."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Kuedza kubatana neUDP yakananga kwapera nguva mushure mekuedza kwepunch. Edza zvakare uenzanise malogi ekubatana nemasetingi enetiweki emidziyo miviri. Kupera kwenguva hakuratidzi chikonzero kana mudziyo une mhosva."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Tarisa malogi ehandshake neekuzivikanwa kwemativi maviri, wobva waedza zvakare."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Simbisa kuti host ndiyani uye kuti sesheni yakabvumirwa. Usadarika kusimbiswa kwesetifiketi."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Tarisa kuti ndeipi process yemuno ine port yeUDP yakumbirwa, wobva waedza zvakare neport iripo."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Tarisa kana host yamira kana kuti netiweki yechero divi yachinja, wobva wabatanidza zvakare."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Mvumo yesesheni yekure yapera nguva kana kudzoswa. Batana zvakare kuti usimbise kupinda."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Tarisa draivha yeGPU yeclient nerenderer backend muchikonzero chakadzama."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Tarisa codec runtime yeclient nerutsigiro rweGPU; edza codec nepixel format zvinotsigirwa."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Pahost, tarisa sikirini yasarudzwa, mvumo yekutora sikirini nebackend yekutora."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Tarisa runtime yeencoder nedraivha zvehost; edza zvakare neresolution, codec nemasetingi eHDR anotsigirwa."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Tarisa draivha yeVDD yehost, marongerwo emasikirini nesimbiso yeADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Enzanisa zviverengo zvekutora/kuenkodha/kutumira zvehost nezviverengo zvekugamuchira zveclient."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Tarisa kurasika kwemapaketi, kuunganidzwa kwemafuremu nezviverengo zvemafuremu asakara paclient."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Enzanisa zviverengo zvemafuremu akaunganidzwa neakadhikodhwa uye ongorora kukanganisa kwedecoder."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Tarisa zviverengo zvemafuremu akaratidzwa, hwindo reclient nezvikanganiso zvekuratidza zveGPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Tarisa mudziyo weruzha wasarudzwa, mvumo nekukanganisa kwekutora/kuridza."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Tarisa mvumo dzezviiso nemubatsiri wezviiso wekudyidzana wehost."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Tarisa draivha yeViGEmBus yehost nezvabuda mukubatana kwecontroller yevirtual."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Ipa mvumo yakatumidzwa muchikonzero mumasetingi eOS, wobva waedza zvakare."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Tarisa kuti faira repurogiramu rakaiswa nemafaira eruntime aripo."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Unganidza logi yeprocess diki nemushumo wekuparara; danho rekupedzisira chingori chakaonekwa."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Ongorora danho rekupedzisira nezviverengo zvaro; tarisa process diki usati waedza zvakare."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Tarisa nhamba yeseting, rutsigiro rwemudziyo nesimbiso yehost."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Tarisa nzvimbo yekuchengetera nekupinda mufodha yemamiriro yeAirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Tarisa logi yesevhisi/process yehost nechikamu chakundikana kutanga."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Danho harina kuziviswa"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Kuvhurwa kwehwindo rekure"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Kusimbiswa kwekupinda"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Kutsvagwa kwehost"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Kutsvagwa kwenzira yenetiweki"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Mvumo yesesheni yesevha"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Mvumo yehost"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Kusimbiswa kwekuti host ndiyani"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Kubatana kweUDP yakananga / handshake yakachengetedzeka"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Kugadzirira hwindo rekure"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Kugadzirira decoder yevhidhiyo"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Kugadzirira ruzha"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Kugadzirira zviiso"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Kusarudza sikirini yevirtual"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Paketi yekutanga yevhidhiyo"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Kuunganidzwa zvakare kwefuremu yevhidhiyo"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Furemu yekutanga yadhikodhwa"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Kuratidzwa kwefuremu yekutanga"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Kutepfenyura"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Kutumira malogi kunoda kero yeAPI yeHTTPS. Tarisa marongerwo esevha."
+
+msgid "Check your sign-in and try again."
+msgstr "Tarisa kupinda kwako woedza zvakare."
+
+msgid "Too many reports. Please try again later."
+msgstr "Mishumo yakawandisa. Edza zvakare gare gare."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Zvekuapurodha zvakakurisa. Vhara hwindo iri ugadzirire mushumo mutsva."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Sevha haina kukwanisa kusimbisa mushumo uyu kana vhezheni yechibvumirano. Apudheta app woedza zvakare."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Kutumira malogi hakuwanikwi pasevha iyi. Edza zvakare gare gare."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Hazvina kukwanisika kusimbisa kusvika. Tarisa kubatana kwako woedza zvakare. Mushumo ungangodaro watosvika."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Hapana malogi eapp awanikwa. Ita kuti dambudziko riitike zvakare wovhura hwindo iri."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Hazvina kukwanisika kugadzirira malogi. Vhara hwindo iri woedza zvakare."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Hazvina kukwanisika kuvhura bhurawuza. Shanyira {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Tsananguro ngaisadarika mabhaiti eUTF-8 1,000."
+
+msgid "Logs exceed the upload limit."
+msgstr "Malogi anodarika muganhu wekuapurodha."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Data rerubatsiro harina kukwanisa kuchengetedzwa.\n\nEndesa faira rinotakurika kufodha yenguva dzose inonyorwa, seDesktop, uimhanyise zvakare. Kana dambudziko rikaramba riripo, ipa vatsigiri kodhi yekubuda iri pazasi."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support yatoshanda kubva mufodha iyi.\n\nDzokera kuhwindo rayo rakavhurwa. Kuti utange patsva, buda mupurogiramu iripo kubva muhwindo iroro usati waimhanyisa zvakare."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support yasangana nekukanganisa kusingatarisirwi.\n\nVhara hwindo iri wobva wamhanyisa AirDesk Support zvakare. Kana dambudziko rikaramba riripo, ipa vatsigiri kodhi yekubuda iri pazasi."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support haina kukwanisa kutanga.\n\nVhara hwindo iri, dhaunirodha faira rinotakurika zvakare pawebhusaiti yepamutemo, wobva waimhanyisa. Kana dambudziko rikaramba riripo, ipa vatsigiri kodhi yekubuda iri pazasi."
+
+msgid "Exit code: {code}"
+msgstr "Kodhi yekubuda: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Kubatana nehost kwapera"
+
+msgid "Product feature approval is turned off."
+msgstr "Mvumo yezvinhu zvechigadzirwa yakadzimwa."
+
+msgid "Ad · {sponsor}"
+msgstr "Chiziviso · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Dzidza zvakawanda  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Chiziviso"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Isa nhamba yeAirDesk yemanhamba 9."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Nhamba haina kuwanikwa kana kuti hauna mvumo yekubatana."
+
+msgid "Computer not found."
+msgstr "Kombiyuta haina kuwanikwa."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Host haikwanisi kutumira vhidhiyo pa frame rate iyi; frame rate iripo ichachengetwa"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Host haikwanisi kutumira vhidhiyo pa frame rate yakumbirwa; kushandisa frame rate diki"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Frame rate iyi inoda Pro kumuoni wese; frame rate iripo ichachengetwa"
+
+msgid "Allow AirDesk"
+msgstr "Bvumira AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Kwevera AirDesk murondedzero"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Donhedza chiratidzo pardondedzero yemaapp muSystem Settings, wobva wabatidza swichi yayo."
+
+msgid "More options"
+msgstr "Zvimwe zvingasarudzwa"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto inosarudza codec inotsigirwa nehardware pamidziyo miviri: HEVC, yozoti AV1, yozoti H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Yakadzimwa: refresh yesikirini inofanira kuva kanenge 2x FPS yestream"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Yakadzimwa: vhidhiyo yakakura kupfuura 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Yakadzimwa: inoda vhidhiyo ye8-bit SDR"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Yakadzimwa: FPS yestream inofanira kuva 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Yakadzimwa: wachi yesikirini haiwanikwi"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC yekure iri kuchinjira kudhesikitopu yakapindwa. Kubatanidza zvakare..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Kusvika 4× FPS yestream"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K kana pasi · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Yakadzimwa: vhidhiyo yakakura kupfuura 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Inoshandisa LS1 kusvikira draivha yaibvuma"
+
+msgid "Not allowed on this computer:"
+msgstr "Hazvibvumirwi pakombiyuta ino:"
+
+msgid "keyboard and mouse"
+msgstr "kiibhodhi nemausi"
+
+msgid "audio"
+msgstr "ruzha"
+
+msgid "clipboard"
+msgstr "kiribhodhi"
+
+msgid "file transfer"
+msgstr "kutumirwa kwemafaira"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Zvimwe zvinhu hazvina kukwanisa kudhiritwa. Vandudza uone zvasara."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Chinhu hachina kukwanisa kudhiritwa. Chingangodaro chakavhurwa mune imwe purogiramu."
+
+msgid "This folder has too many items for this action."
+msgstr "Fodha iyi ine zvinhu zvakawandisa pachiito ichi."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Apudheta AirDesk pahost kuti ushandise chiito ichi."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Faira iri harisi remavara uye harigoni kugadziridzwa."
+
+msgid "This file's text encoding is not supported."
+msgstr "Kunyorwa kwemavara efaira iri hakutsigirwi."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Mafaira makuru kupfuura 64 MiB haagoni kugadziridzwa."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Mamwe mavara haagoni kuchengetedzwa mukunyorwa kwefaira iri."
+
+msgid "Choose a file."
+msgstr "Sarudza faira."
+
+msgid "Deleting…"
+msgstr "Kudhirita…"
+
+msgid "Deleted"
+msgstr "Zvadhiritwa"
+
+msgid "Deleted {count} items"
+msgstr "Zvinhu {count} zvadhiritwa"
+
+msgid "Duplicating…"
+msgstr "Kudzokorora…"
+
+msgid "Duplicated as {name}"
+msgstr "Yadzokororwa se{name}"
+
+msgid "Opening…"
+msgstr "Kuvhura…"
+
+msgid "Saving…"
+msgstr "Kuchengetedza…"
+
+msgid "Saved"
+msgstr "Zvachengetedzwa"
+
+msgid "Another file operation is running."
+msgstr "Kumwe kushanda nemafaira kuri kuitwa."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Mutsara {line}/{lines}, koramu {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Zvachekwa hazvina chinhu"
+
+msgid "Nothing to undo"
+msgstr "Hapana chekudzosera"
+
+msgid "Nothing to redo"
+msgstr "Hapana chekudzokorora"
+
+msgid "Not found"
+msgstr "Hazvina kuwanikwa"
+
+msgid "Replaced {count} occurrences"
+msgstr "Zvatsiviwa {count}"
+
+msgid "Enter a line number"
+msgstr "Isa nhamba yemutsara"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Donhedzera mafaira papani yekombiyuta yekure kuti uatumire."
+
+msgid "Remote computer"
+msgstr "Kombiyuta yekure"
+
+msgid "This computer"
+msgstr "Kombiyuta ino"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Mvumo yemutungamiriri yarambwa. Masetingi ekumutsa haana kuchinjwa."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ichiri kushandisa masetingi ekumutsa. Tarisa zvakare munguva pfupi."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Hazvina kukwanisika kuchinja masetingi ekumutsa. Edza zvakare kana kuabatidza muDevice Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Mvumo yemutungamiriri yarambwa. Sevhisi haina kuchinjwa."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Mvumo yarambwa. Kutanga paunopinda hakuna kuchinjwa."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Hazvina kukwanisika kuisa sevhisi yeAirDesk. Edza zvakare kana kuisa AirDesk patsva."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Hazvina kukwanisika kubvisa sevhisi yeAirDesk. Edza zvakare."
+
+msgid "Could not change start on login."
+msgstr "Hazvina kukwanisika kuchinja kutanga paunopinda."
+
+msgid "AirDesk service installed"
+msgstr "Sevhisi yeAirDesk yaiswa"
+
+msgid "AirDesk service removed"
+msgstr "Sevhisi yeAirDesk yabviswa"
+
+msgid "Start on login turned on"
+msgstr "Kutanga paunopinda kwabatidzwa"
+
+msgid "Start on login turned off"
+msgstr "Kutanga paunopinda kwadzimwa"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Mvumo yemutungamiriri yeWindows yarambwa, saka apudheti haina kuiswa. AirDesk haizobvunzi zvakare kusvikira wasarudza Edza zvakare kana kutanga AirDesk patsva."
+
+msgid "This computer is already online."
+msgstr "Kombiyuta ino yatova paindaneti."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Chikumbiro chekumutsa chasvitswa kumudziyo weAirDesk. Tarisa mamiriro ekombiyuta kana yatanga."
+
+msgid "Last device activity"
+msgstr "Chiitiko chekupedzisira chemudziyo"
+
+msgid "Remote boot"
+msgstr "Kutanga uri kure"
+
+msgid "Unknown"
+msgstr "Haizivikanwi"
+
+msgid "{ext} file"
+msgstr "Faira re{ext}"
+
+msgid "{count} items"
+msgstr "Zvinhu {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Mafaira {files} nemafodha {folders}. Saizi yese: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Kombiyuta yekure yadzivirira kupinda mufodha iyi. PaMac, bvumira AirDesk muSystem Settings → Privacy & Security → Files & Folders (kana Full Disk Access) pakombiyuta iyoyo."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS yadzivirira kupinda mufodha iyi. Bvumira AirDesk muSystem Settings → Privacy & Security → Files & Folders (kana Full Disk Access), wobva wavandudza."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Kupinda mufodha iyi kwarambwa pakombiyuta ino."
+
+msgid "CCTV view"
+msgstr "Kuona kwemhando yeCCTV"
+
+msgid "Exit CCTV view"
+msgstr "Buda muCCTV"
+
+msgid "{count} computers"
+msgstr "Makombiyuta {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Sevhisi yekugoverana USB haiwanikwi."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Tarisa chibudisi cheUSB/IP paPC ino."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Hapana midziyo yeUSB yakagoveranwa paPC ino."
+
+msgid "Share a device, then search again."
+msgstr "Goverana mudziyo, wobva watsvaga zvakare."
+
+msgid "Shared on this PC"
+msgstr "Zvagoveranwa paPC ino"
+
+msgid "Shared on the remote PC"
+msgstr "Zvagoveranwa paPC yekure"
+
+msgid "Send to remote"
+msgstr "Tumira kure"
+
+msgid "Use on this PC"
+msgstr "Shandisa paPC ino"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Kugamuchirwa kweUSB yekure hakuwanikwi."
+
+msgid "Searching the remote PC…"
+msgstr "Kutsvaga paPC yekure…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Kugoverana kweUSB yekure hakuwanikwi."
+
+msgid "Search to check the remote PC."
+msgstr "Tsvaga kuti utarise PC yekure."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Hapana midziyo yeUSB yakagoveranwa paPC yekure."
+
+msgid "Other USB devices on this PC"
+msgstr "Mimwe midziyo yeUSB paPC ino"
+
+msgid "This PC"
+msgstr "PC ino"
+
+msgid "Remote PC"
+msgstr "PC yekure"
+
+msgid "Searching this PC…"
+msgstr "Kutsvaga paPC ino…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Mimwe midziyo yeUSB paPC yekure"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Kiinura dhesikitopu yeWindows paPC yekure."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB yekure inoda mvumo dzezviiso nekutumira mafaira."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC yekure haitsigiri kutsvaga midziyo yeUSB."
+
+msgid "Remote USB search timed out."
+msgstr "Kutsvaga USB yekure kwapera nguva."
+
+msgid "Remote USB search failed."
+msgstr "Kutsvaga USB yekure kwakundikana."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Midziyo yakabatanidzwa inoda AirDesk itsva paPC yekure."
+
+msgid "Share a device locally to send it."
+msgstr "Goverana mudziyo pano kuti uutumire."
+
+msgid "{count} more USB devices"
+msgstr "Mimwe midziyo yeUSB {count}"
+
+msgid "USB devices"
+msgstr "Midziyo yeUSB"
+
+msgid "USB device"
+msgstr "Mudziyo weUSB"
+
+msgid "Refresh"
+msgstr "Vandudza"
+
+msgid "Forwarding"
+msgstr "Kuendesa"
+
+msgid "Release device"
+msgstr "Regedza mudziyo"
+
+msgid "This PC → Remote PC"
+msgstr "PC ino → PC yekure"
+
+msgid "Remote PC → This PC"
+msgstr "PC yekure → PC ino"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Vandudza utarise midziyo yeUSB paPC ino."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Vandudza utarise midziyo yeUSB paPC yekure."
+
+msgid "Share a device, then refresh."
+msgstr "Goverana mudziyo, wobva wavandudza."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Kana isipo, isa USB/IP paPC ino."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Kana isipo, isa USB/IP paPC yekure."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Masetingi → Kuhosta → Isa USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "PaPC ino, tarisa USB/IP muMasetingi → Kuhosta kuti ubatidze kugoverana kwenguva pfupi."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC inogamuchira inoda USB/IP."
+
+msgid "Share and send"
+msgstr "Goverana wotumira"
+
+msgid "Not shared"
+msgstr "Haina kugoveranwa"
+
+msgid "Preparing USB device…"
+msgstr "Kugadzirira mudziyo weUSB…"
+
+msgid "Reconnect this session"
+msgstr "Batanidza sesheni iyi zvakare"
+
+msgid "Reconnecting"
+msgstr "Kubatanidza zvakare"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Kumbira muridzi kuti agovere paPC yekure."
+
+msgid "USB permissions required."
+msgstr "Mvumo dzeUSB dzinodiwa."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Zviiso, kiibhodhi, mausi nekutumira mafaira"
+
+msgid "Cancel"
+msgstr "Kanzura"
+
+msgid "Send as mic"
+msgstr "Tumira semaikorofoni"
+
+msgid "The whole USB device moves."
+msgstr "Mudziyo weUSB wose unofambiswa."
+
+msgid "Sets the remote default input."
+msgstr "Inoseta chiiso chenguva dzose chekure."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Maikorofoni yeUSB yabatana sechiiso chenguva dzose chekure."
+
+msgid "Share microphone"
+msgstr "Goverana maikorofoni"
+
+msgid "Stop sharing microphone"
+msgstr "Mira kugoverana maikorofoni"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Kugoverana maikorofoni iyi nePC yekure."
+
+msgid "Microphone sharing stopped."
+msgstr "Kugoverana maikorofoni kwamira."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Tarisa kugamuchirwa kwemaikorofoni pahost. Windows inoda AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Apudheta AirDesk pahost kuti ugovere maikorofoni yako."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Kugoverana maikorofoni kunoda mvumo yeruzha."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Tarisa maikorofoni yako nemvumo dzayo dzekuvanzika."
+
+msgid "Checking the remote microphone…"
+msgstr "Kutarisa maikorofoni yekure…"
+
+msgid "Host microphone unavailable"
+msgstr "Maikorofoni yehost haiwanikwi"
+
+msgid "Host microphone ready"
+msgstr "Maikorofoni yehost yagadzirira"
+
+msgid "USB audio"
+msgstr "Ruzha rweUSB"
+
+msgid "USB/IP setup required"
+msgstr "Kuseta USB/IP kunodiwa"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Sarudza mudziyo kuti usete USB/IP paPC ino."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Seta USB/IP ugovere mudziyo uyu?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk ichavhura kuseta kweUSB/IP nemvumo yemutungamiriri, yobva yagovera mudziyo uyu. Kuseta kunogona kutanga patsva maUSB hub nekuchinjira sevhisi yekugoverana kuti itange pakudiwa."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Mabasa ese eruzha anofamba pamwe chete. Kana maikorofoni ikasasarudzwa otomatiki, isarudze muSound → Input paPC yekure."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Kugoverana kweUSB kunopera kana sesheni iyi yadimbuka. Mudziyo haushandisiki pano apo uri kushandiswa uri kure."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Ruzha rweUSB rwabatana. Sarudza maikorofoni muSound → Input paPC yekure."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk haina kukwanisa kusimbisa usbipd-win 5.3.0. Tarisa vhezheni yayo, siginecha nefodha yaakaiswa."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Tanga Windows patsva kuti upedze kuseta USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control yadzivirira kuseta kweUSB/IP. Bata mutungamiriri wako."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Kuseta kweUSB/IP kwakundikana. Tarisa USB/IP muMasetingi → Kuhosta."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Kugoverana kweUSB kwenguva pfupi kuchiri kwakadzimwa. Vhara kumwe kubatana kweUSB/IP wotarisa masetingi esevhisi nefirewall."
+
+msgid "Device"
+msgstr "Mudziyo"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Mudziyo uyu unoramba wakagoveranwa mushure mekunge sesheni yapera. Mamwe makombiyuta anogona kusvika kusevhisi yeUSB/IP anogonawo kuupinda. Mudziyo haushandisiki pano apo uri kushandiswa uri kure."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Kuti umise kugoverana, simbisa bus ID neusbipd list wobva wamhanyisa murairo uyu semutungamiriri:"
+
+msgid "USB sharing was cancelled."
+msgstr "Kugoverana kweUSB kwakanzurwa."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Mudziyo weUSB wachinja. Vandudza rondedzero woedza zvakare."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Kugoverana kweUSB kwakundikana. Tarisa sevhisi yeUSB/IP uvandudze rondedzero."
+
+msgid "This USB device is already in use"
+msgstr "Mudziyo weUSB uyu wakatoshandiswa"
+
+msgid "The host USB connection limit was reached"
+msgstr "Muganhu wekubatana kweUSB wehost wasvikwa"
+
+msgid "This USB session is already open"
+msgstr "Sesheni yeUSB iyi yatovhurwa"
+
+msgid "The USB device check timed out"
+msgstr "Kutarisa mudziyo weUSB kwapera nguva"
+
+msgid "USB/IP device check could not start"
+msgstr "Kutarisa mudziyo weUSB/IP hakuna kukwanisa kutanga"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Tarisa USB/IP paPC inogamuchira uvandudze rondedzero."
+
+msgid "USB device connection stopped"
+msgstr "Kubatana kwemudziyo weUSB kwamira"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Hazvina kukwanisika kubatanidza mudziyo weUSB zvakare. Vandudza rondedzero woedza zvakare."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Chikumbiro chekugoverana USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Ongorora chikumbiro muhwindo guru reAirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Kuseta maikorofoni kunodiwa"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Isa draivha yeUSB/IP kubva muhwindo guru reAirDesk kuti ugamuchire ruzha rwemaikorofoni."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Draivha yekugamuchira yeUSB/IP haipo"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Vhura hwindo guru reAirDesk uise draivha kuti ugamuchire midziyo yeUSB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Kugoverana USB"
+
+msgid "The USB share request was not approved."
+msgstr "Chikumbiro chekugoverana USB hachina kubvumirwa."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Hazvina kukwanisika kubatanidza mudziyo weUSB wekure. Tarisa menyu yeUSB muAirDesk."
+
+msgid "USB device connection requested"
+msgstr "Kubatana kwemudziyo weUSB kwakumbirwa"
+
+msgid "USB device disconnected"
+msgstr "Mudziyo weUSB wadimbuka"
+
+msgid "USB device connected"
+msgstr "Mudziyo weUSB wabatana"
+
+msgid "USB device connection timed out"
+msgstr "Kubatana kwemudziyo weUSB kwapera nguva"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Dimbura mudziyo weUSB uripo kuti ubatanidze mumwe"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Tsvaga zvakare; mudziyo weUSB uyu hauchagoveranwi pasi peID iyoyo"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP inoda unhengo hwePro nemvumo dzekiibhodhi, mausi nekutumira mafaira dzakabatidzwa"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Kubudisa kweUSB/IP kunoda dhesikitopu yeWindows iri kushanda"
+
+msgid "USB/IP export is no longer available"
+msgstr "Kubudisa kweUSB/IP hakuchawanikwi"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP haisati yagadzirira"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Mudziyo weUSB uyu wakatobatana kana kuti uri kubatana"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Mirira mudziyo weUSB wekare upedze kudimbuka"
+
+msgid "Administrator permission was declined."
+msgstr "Mvumo yemutungamiriri yarambwa."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Hazvina kukwanisika kuziva PC inogamuchira."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Kugoverana kungangodaro kuchiri kwakabatidzwa. Tarisa rondedzero yemidziyo yeUSB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Kuendesa kwakanzurwa. Tarisa kana kugoverana kweUSB kuchiri kwakabatidzwa."
+
+msgid "Remote volume"
+msgstr "Ruzha rwekure"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Puruzira kumusoro"
+
+msgid "Scroll down"
+msgstr "Puruzira pasi"
+
+msgid "Menu"
+msgstr "Menyu"
+
+msgid "Show"
+msgstr "Ratidza"
+
+msgid "Absolute mouse mode"
+msgstr "Modhi yemausi enzvimbo chaidzo"
+
+msgid "Automatic"
+msgstr "Otomatiki"
+
+msgid "Exit fullscreen"
+msgstr "Buda musikirini yakazara"
+
+msgid "Hide log"
+msgstr "Viga logi"
+
+msgid "Hide toolbar"
+msgstr "Viga bhawa yematurusi"
+
+msgid "Keyboard and navigation"
+msgstr "Kiibhodhi nekufamba"
+
+msgid "Next"
+msgstr "Zvinotevera"
+
+msgid "Previous"
+msgstr "Zvapfuura"
+
+msgid "Recent apps"
+msgstr "Maapp achangoshandiswa"
+
+msgid "Refresh Android screen"
+msgstr "Vandudza sikirini yeAndroid"
+
+msgid "Show all windows"
+msgstr "Ratidza mahwindo ese"
+
+msgid "Source size"
+msgstr "Saizi yechinyuko"
+
+msgid "Stream resolution"
+msgstr "Resolution yestream"
+
+msgid "Host video total"
+msgstr "Vhidhiyo yehost yese"
+
+msgid "Host capture"
+msgstr "Kutora kwehost"
+
+msgid "Host encode"
+msgstr "Kuenkodha kwehost"
+
+msgid "Host video frame time"
+msgstr "Nguva yefuremu yevhidhiyo yehost"
+
+msgid "Client video total"
+msgstr "Vhidhiyo yeclient yese"
+
+msgid "Client decode"
+msgstr "Kudhikodha kweclient"
+
+msgid "Client video frame time"
+msgstr "Nguva yefuremu yevhidhiyo yeclient"
+
+msgid "Network latency"
+msgstr "Kunonoka kwenetiweki"
+
+msgid "Host audio total"
+msgstr "Ruzha rwehost rwese"
+
+msgid "Host audio encode"
+msgstr "Kuenkodha ruzha kwehost"
+
+msgid "Host audio frame time"
+msgstr "Nguva yefuremu yeruzha yehost"
+
+msgid "Client audio total"
+msgstr "Ruzha rweclient rwese"
+
+msgid "Client audio decode"
+msgstr "Kudhikodha ruzha kweclient"
+
+msgid "Client audio frame time"
+msgstr "Nguva yefuremu yeruzha yeclient"
+
+msgid "AirDesk packet metrics"
+msgstr "Zviyero zvemapaketi eAirDesk"
+
+msgid "Request PDF printing"
+msgstr "Kumbira kudhinda PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Sarudza PDF yekudhinda pa{host}"
+
+msgid "Send to remote printer"
+msgstr "Tumira kupurinda yekure"
+
+msgid "PDF documents"
+msgstr "Magwaro ePDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF isiriyo kana yachinja. Sarudza PDF yemuno inosvika 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Basa rekudhinda PDF riri kutoitwa."
+
+msgid "Could not open the PDF chooser."
+msgstr "Hazvina kukwanisika kuvhura musarudzi wePDF."
+
+msgid "PDF print request queued."
+msgstr "Chikumbiro chekudhinda PDF chaiswa pamutsetse."
+
+msgid "PDF print request failed."
+msgstr "Chikumbiro chekudhinda PDF chakundikana."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Kudhinda kure hakuwanikwi pasesheni iyi."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF yekure"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF yatumirwa kuprint portal yehost."
+
+msgid "Printing was cancelled on the host."
+msgstr "Kudhinda kwakanzurwa pahost."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Kutumirwa kwePDF kunodhindwa hakuna kusimbiswa. Tarisa mutsetse wekudhinda wehost usati waedza zvakare."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF yapiwa kubati rekudhinda rehost."
+
+msgid "No PDF was selected."
+msgstr "Hapana PDF yasarudzwa."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF yachengetedzwa pahost. Kudhinda hakuna kutanga."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Mufananidzo wesikirini wachengetedzwa: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Kutora sikirini kwakundikana: hazvina kukwanisika kutora furemu iripo"
+
+msgid "Could not save the screenshot."
+msgstr "Hazvina kukwanisika kuchengetedza mufananidzo wesikirini."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Hazvina kukwanisika kusimbisa mufananidzo wesikirini wachengetedzwa."
+
+msgid "Could not save the screenshot details."
+msgstr "Hazvina kukwanisika kuchengetedza ruzivo rwemufananidzo wesikirini."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Hazvina kukwanisika kukopa mufananidzo wesikirini pakiribhodhi."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Mufananidzo wesikirini wakopwa pakiribhodhi"
+
+msgid "Could not open the captures folder."
+msgstr "Hazvina kukwanisika kuvhura fodha yezvatorwa."
+
+msgid "Captures folder opened"
+msgstr "Fodha yezvatorwa yavhurwa"
+
+msgid "Recording started: {folder}"
+msgstr "Kurekodha kwatanga: {folder}"
+
+msgid "Recording stopped"
+msgstr "Kurekodha kwamira."
+
+msgid "Recording disabled by host policy"
+msgstr "Kurekodha kwakadzimwa nemutemo wehost"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Kurekodha kwamira: muganhu wedhisiki wapfuurwa"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Kurekodha kwamira: hazvina kukwanisika kuchengetedza furemu"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Kurekodha kwamira: hazvina kukwanisika kunyora faira revhidhiyo"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Zviiso zvekure hazviwanikwi. Tarisa mvumo yeakaundi iyi yekupinda pa/dev/uinput. AirDesk inoedza zvakare masekondi 5 ega ega."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Zviiso zvekure hazviwanikwi. Tarisa kuti module yeuinput yakarodhwa. AirDesk inoedza zvakare masekondi 5 ega ega."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Zviiso zvekure hazviwanikwi. Tarisa mvumo yekupinda pasikirini yeX11. AirDesk inoedza zvakare masekondi 5 ega ega."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Zviiso zvekure hazviwanikwi. AirDesk inoedza zvakare masekondi 5 ega ega."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Nzira iyi yezviiso zvekure haiwanikwi. Tarisa masetingi ezviiso nevhezheni yakaiswa."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Hazvina kukwanisika kutumira zvadonhedzwa: sarudza mafaira anosvika 256 ane nzira dzakakodzera."
+
+msgid "Unable to read the dropped file path."
+msgstr "Hazvina kukwanisika kuverenga nzira yefaira radonhedzwa."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "sesheni yedhesikitopu yePro yakabatana inodiwa papfupiso yemamonita"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "host haisati yasimbisa zvainokwanisa papfupiso yemamonita"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Saizi yechinyuko yepfupiso yemamonita haiwanikwi"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Mirira pfupiso yemamonita yekare idzorere stream yayo"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Mirira kuchinja kwesikirini kuripo usati wavhura pfupiso yemamonita"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Kudzorera stream yepfupiso yemamonita kwapera nguva; masetingi akachengetedzwa achengetwa"
+
+msgid "Monitor overview source request timed out"
+msgstr "Chikumbiro chechinyuko chepfupiso yemamonita chapera nguva"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Kudzorera stream yepfupiso yemamonita kwakundikana: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Pfupiso yemamonita haina kukwanisa kudzorera stream; masetingi akachengetedzwa achengetwa"
+
+msgid "Monitor overview window is not ready"
+msgstr "Hwindo repfupiso yemamonita harisati ragadzirira"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Mirira furemu yekutanga yevhidhiyo usati wavhura pfupiso yemamonita"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Zviiso zvepfupiso yemamonita hazvina kukwanisa kugadzirirwa"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Stream yepfupiso yemamonita yakundikana: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Pfupiso yemamonita iri kumirira host idzorere stream"
+
+msgid "No video"
+msgstr "Hapana vhidhiyo"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Kugoverana sikirini hakuna kubvumirwa. Dimbura masesheni ese ekure, wobva wabatanidza zvakare wobvumira kugoverana pakombiyuta ino."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Kugoverana sikirini kwapera. Dimbura masesheni ese ekure wobatanidza zvakare kuti ukumbire kugoverana zvakare."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Chikumbiro chekugoverana sikirini chapera nguva. Dimbura masesheni ese ekure wobatanidza zvakare kuti uedze zvakare."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Kugoverana hwindo hakuwanikwi. Tarisa kuti dhesikitopu yako inotsigira kugoverana hwindo rimwe."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Kugoverana sikirini hakuwanikwi. Tarisa sevhisi yekugoverana yedhesikitopu, wobva wadimbura masesheni ese ekure wobatanidza zvakare."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Zvachengetedzwa muDownloads/AirDesk. Kiribhodhi haina kuchinjwa."
+
+msgid "Client GPU display"
+msgstr "Kuratidza kweGPU yeclient"
+
+msgid "Current / limit"
+msgstr "Iripo / muganhu"
+
+msgid "Pending data"
+msgstr "Data rakamirira"
+
+msgid "In flight"
+msgstr "Riri munzira"
+
+msgid "Packet loss"
+msgstr "Kurasika kwemapaketi"
+
+msgid "Sent / received"
+msgstr "Zvatumirwa / zvagamuchirwa"
+
+msgid "Save logs here"
+msgstr "Chengetedza malogi pano"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Hazvina kukwanisika kuchengetedza malogi. Sarudza fodha yakavanzika yako pachako."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF yasvika kubva kukombiyuta yekure."
+
+msgid "Print on this computer…"
+msgstr "Dhinda pakombiyuta ino…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF yatumirwa kuprint portal yemuno."
+
+msgid "Local printing was cancelled."
+msgstr "Kudhinda kwemuno kwakanzurwa."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Kutumirwa kwekudhinda hakuna kusimbiswa. Tarisa mutsetse wekudhinda wemuno usati waedza zvakare."
+
+msgid "USB forwarding unavailable"
+msgstr "Kuendeswa kweUSB hakuwanikwi"
+
+msgid "USB list unavailable"
+msgstr "Rondedzero yeUSB haiwanikwi"
+
+msgid "No local USB devices"
+msgstr "Hapana midziyo yeUSB yemuno"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Masetingi → USB/IP → Isa USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "PaPC ino, vhura Masetingi → USB/IP kuti ubatidze kugoverana kwenguva pfupi."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Kuseta kweUSB/IP kwakundikana. Tarisa mamiriro muMasetingi → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Hazvina kukwanisika kusimbisa kusvika"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Tarisa Downloads/AirDesk paPC yekure usati watumira zvakare."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Skr"
+
+msgid "Screen"
+msgstr "Sikirini"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Mb"
+
+msgid "Front"
+msgstr "Kumberi"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Ms"
+
+msgid "Rear"
+msgstr "Kumashure"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Shure"
+
+msgid "Refresh video"
+msgstr "Vandudza vhidhiyo"
+
+msgid "View only"
+msgstr "Kuona chete"
+
+msgid "Select a text field before typing."
+msgstr "Sarudza nzvimbo yemavara usati wanyora."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Mavara anotumirwa kana asimbiswa paMac yako."
+
+msgid "Two-way transfer limit"
+msgstr "Muganhu wekutumira kumativi maviri"
+
+msgid "File transfer limit"
+msgstr "Muganhu wekutumira mafaira"
+
+msgid "Remote printing for this session"
+msgstr "Kudhinda uri kure pasesheni ino"
+
+msgid "Allow automatic local printing"
+msgstr "Bvumira kudhinda kwemuno otomatiki"
+
+msgid "Video source"
+msgstr "Chinyuko chevhidhiyo"
+
+msgid "Front camera"
+msgstr "Kamera yemberi"
+
+msgid "Rear camera"
+msgstr "Kamera yekumashure"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Zviiso zvekure zvamiswa. Dzokera kudhesikitopu yeWindows pahost."
+
+msgid "The Windows desktop is active again."
+msgstr "Dhesikitopu yeWindows yava kushanda zvakare."
+
+msgid "The stream resolution change got no response."
+msgstr "Kuchinja resolution yekutepfenyura hakuna kuwana mhinduro."
+
+msgid "Could not change the stream resolution."
+msgstr "Hazvina kukwanisika kuchinja resolution yekutepfenyura."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Modhi yemausi yegamepad yakabatidzwa"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Modhi yemausi yegamepad yakadzimwa"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Hazvina kukwanisika kuchinja vhidhiyo. Tarisa mvumo yekamera yefoni nekuwanikwa kwayo."
+
+msgid "Reboot PC"
+msgstr "Tanga PC patsva"
+
+msgid "Restart remote PC"
+msgstr "Tanga PC yekure patsva"
+
+msgid "Running tasks will be closed."
+msgstr "Mabasa ari kushanda achavharwa."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Nguva yekushandisa inoramba ichiverengwa ichitanga patsva."
+
+msgid "Restart and reconnect"
+msgstr "Tanga patsva wobatana zvakare"
+
+msgid "Re:PC remote screen"
+msgstr "Sikirini yekure yeRe:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Bvumira mushandisi wekure kumhanyisa mirairo yemutungamiriri pasesheni ino?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Dzvanya Bvumira paPC ino kana kudzvanya F8 pakiibhodhi yayo. Windows ichakumbira mvumo yemutungamiriri."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Kana zvikaramba zvichikundikana, imwe yenetiweki inogona kunge isingabvumiri kubatana kwakananga: edza imwe netiweki sehotspot yefoni, kana kubatidza IPv6 kana UPnP parouter."

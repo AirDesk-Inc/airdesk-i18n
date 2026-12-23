@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: zu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Iqinisekisa okukhiphayo"
+
+msgid "10-bit applied"
+msgstr "I-10-bit isetshenzisiwe"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Buyekeza i-app yomsingathi ukuze usebenzise i-10-bit."
+
+msgid "Checking both devices"
+msgstr "Ihlola womabili amadivayisi"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Khetha i-HEVC · 4:2:0 · SDR kuqala."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Le divayisi ayikwazi ukuqaqa/ukukhipha i-10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Umsingathi akakwazi ukubhala ngekhodi i-10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "I-10-bit ayitholakali kulolu xhumano."
+
+msgid "10-bit not applied · select to retry."
+msgstr "I-10-bit ayisetshenzisiwe · khetha ukuze uzame futhi."
+
+msgid "Current output: 8-bit"
+msgstr "Okukhiphayo kwamanje: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Ilinde okukhiphayo kwevidiyo"
+
+msgid "Active"
+msgstr "Iyasebenza"
+
+msgid "Waiting"
+msgstr "Ilindile"
+
+msgid "Experimental"
+msgstr "Kusahlolwa"
+
+msgid "Upscaling"
+msgstr "Ukukhulisa isithombe"
+
+msgid "Only when window > video size"
+msgstr "Kuphela lapho iwindi > usayizi wevidiyo"
+
+msgid "Frame interpolation"
+msgstr "Ukwengeza amafreyimu phakathi"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Ukuvuselelwa kwesibonisi kufanele kweqe i-FPS yokusakaza"
+
+msgid "Up to 2× stream FPS"
+msgstr "Kufika ku-2× we-FPS yokusakaza"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Idinga umthombo we-30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Ilinda esikrinini esimile kakhulu"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p noma ngaphansi · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Kungengeza ukubambezeleka kwesibonisi."
+
+msgid "Color format"
+msgstr "Ifomethi yombala"
+
+msgid "Unavailable"
+msgstr "Ayitholakali"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "I-4:4:4 idinga ukusekelwa yihadiwe kuzo zombili izinhlangothi."
+
+msgid "Color depth"
+msgstr "Ukujula kombala"
+
+msgid "8-bit color"
+msgstr "Umbala we-8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Umbala we-10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Lesi sibonisi asikwazanga ukusebenzisa ifomethi yombala oyincamelayo. Kushintshelwe ku-8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Lesi sibonisi sisakaza nge-8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Ayikwazanga ukushintshela kulesi sibonisi nge-8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Ayikwazanga ukushintshela kulesi sibonisi."
+
+msgid "Pending"
+msgstr "Ilindile"
+
+msgid "Applied"
+msgstr "Kusetshenzisiwe"
+
+msgid "Requested"
+msgstr "Kuceliwe"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Womabili amadivayisi · HEVC 4:2:0 SDR kuphela"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Khetha i-8-bit ngaphambi kokushintsha i-codec noma i-4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Yamukela amafayela ebhodi lokunamathisela"
+
+msgid "Connected team members"
+msgstr "Amalungu ethimba axhunyiwe"
+
+msgid "This connection has no team context"
+msgstr "Lolu xhumano alunawo umongo wethimba"
+
+msgid "No other team members are connected"
+msgstr "Awekho amanye amalungu ethimba axhunyiwe"
+
+msgid " · Overview"
+msgstr " · Ukubuka konke"
+
+msgid "Back"
+msgstr "Emuva"
+
+msgid "Auto"
+msgstr "Okuzenzakalelayo"
+
+msgid "Fit"
+msgstr "Lingana"
+
+msgid "Fit to view"
+msgstr "Lingana nokubuka"
+
+msgid "Close"
+msgstr "Vala"
+
+msgid "Close overview"
+msgstr "Vala ukubuka konke"
+
+msgid "Display"
+msgstr "Isibonisi"
+
+msgid " · Waiting"
+msgstr " · Ilindile"
+
+msgid " · View only"
+msgstr " · Ukubuka kuphela"
+
+msgid " · Active"
+msgstr " · Iyasebenza"
+
+msgid "Focus  ↗"
+msgstr "Gxila  ↗"
+
+msgid "Mute remote audio"
+msgstr "Thulisa umsindo okude"
+
+msgid "Unmute remote audio"
+msgstr "Vula umsindo okude"
+
+msgid "Hide stats"
+msgstr "Fihla izibalo"
+
+msgid "Native resolution"
+msgstr "Ukucaca kwemvelo"
+
+msgid "Resolution"
+msgstr "Ukucaca"
+
+msgid "Frame rate"
+msgstr "Izinga lamafreyimu"
+
+msgid "Displays"
+msgstr "Izibonisi"
+
+msgid " online"
+msgstr " ku-inthanethi"
+
+msgid "Switch here · new window on the right"
+msgstr "Shintsha lapha · iwindi elisha kwesokudla"
+
+msgid "Select a display in this window."
+msgstr "Khetha isibonisi kuleli windi."
+
+msgid "Monitor overview"
+msgstr "Ukubuka konke kwamamonitha"
+
+msgid "Add virtual display"
+msgstr "Engeza isibonisi esibonakalayo"
+
+msgid "Add only"
+msgstr "Engeza kuphela"
+
+msgid "Add VDD in new window"
+msgstr "Engeza i-VDD ewindini elisha"
+
+msgid "New window"
+msgstr "Iwindi elisha"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Khetha i-ID yesibonisi esibonakalayo esengezwe yilolu xhumano."
+
+msgid "Remove virtual display"
+msgstr "Susa isibonisi esibonakalayo"
+
+msgid "Refresh displays"
+msgstr "Vuselela izibonisi"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Amawindi ezibonisi engeziwe atholakala nge-Pro."
+
+msgid "Organization & contract"
+msgstr "Inhlangano nenkontileka"
+
+msgid "Devices & team"
+msgstr "Amadivayisi nethimba"
+
+msgid "My account"
+msgstr "I-akhawunti yami"
+
+msgid "Find USB devices"
+msgstr "Thola amadivayisi e-USB"
+
+msgid "Exported on this PC"
+msgstr "Kukhishiwe kule PC"
+
+msgid "Not available yet"
+msgstr "Akukatholakali"
+
+msgid "Connected"
+msgstr "Kuxhunyiwe"
+
+msgid "Connecting"
+msgstr "Iyaxhuma"
+
+msgid "Connect"
+msgstr "Xhuma"
+
+msgid "Disconnect USB device"
+msgstr "Nqamula idivayisi ye-USB"
+
+msgid "Organization"
+msgstr "Inhlangano"
+
+msgid "My computers"
+msgstr "Amakhompyutha ami"
+
+msgid "Team computers · members · roles"
+msgstr "Amakhompyutha ethimba · amalungu · izindima"
+
+msgid "Seats · plan · billing"
+msgstr "Izihlalo · uhlelo · inkokhelo"
+
+msgid "Plan & billing"
+msgstr "Uhlelo nenkokhelo"
+
+msgid "Available with Pro"
+msgstr "Kutholakala nge-Pro"
+
+msgid "Multiple display windows"
+msgstr "Amawindi ezibonisi amaningi"
+
+msgid "4:4:4 color"
+msgstr "Umbala we-4:4:4"
+
+msgid "Screen recording"
+msgstr "Ukuqopha isikrini"
+
+msgid "Explore Pro"
+msgstr "Hlola i-Pro"
+
+msgid "Available with Teams"
+msgstr "Kutholakala nge-Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ukuphathwa kwethimba"
+
+msgid "Contract support"
+msgstr "Ukwesekwa kwenkontileka"
+
+msgid "Deployment & support"
+msgstr "Ukufakwa nokwesekwa"
+
+msgid "Support is subject to your contract."
+msgstr "Ukwesekwa kuncike enkontilekeni yakho."
+
+msgid "Send shortcut"
+msgstr "Thumela isinqamuleli"
+
+msgid "Task Manager"
+msgstr "Isiphathi Somsebenzi"
+
+msgid "More tools"
+msgstr "Amathuluzi engeziwe"
+
+msgid "Show log"
+msgstr "Bonisa ilogi"
+
+msgid "Open captures folder"
+msgstr "Vula ifolda yokuthwetshuliwe"
+
+msgid "Video codec"
+msgstr "I-codec yevidiyo"
+
+msgid "Statistics fields"
+msgstr "Izinkambu zezibalo"
+
+msgid "On"
+msgstr "Kuvuliwe"
+
+msgid "Off"
+msgstr "Kuvaliwe"
+
+msgid "Quick settings"
+msgstr "Amasethingi asheshayo"
+
+msgid "2× interpolated"
+msgstr "2× engeziwe"
+
+msgid "Custom"
+msgstr "Ngokwezifiso"
+
+msgid "Native sends the display's original pixels."
+msgstr "Okwemvelo kuthumela amaphikseli okuqala esibonisi."
+
+msgid "Bitrate limit"
+msgstr "Umkhawulo we-bitrate"
+
+msgid "Clipboard transfer rate"
+msgstr "Isivinini sokudlulisa ibhodi lokunamathisela"
+
+msgid "Video quality"
+msgstr "Ikhwalithi yevidiyo"
+
+msgid "Bitrate"
+msgstr "I-bitrate"
+
+msgid "Input & audio"
+msgstr "Okokufaka nomsindo"
+
+msgid "Mouse mode"
+msgstr "Imodi yemawusi"
+
+msgid "Absolute"
+msgstr "Eqondile"
+
+msgid "Relative"
+msgstr "Ehlobene"
+
+msgid "Muted"
+msgstr "Kuthulisiwe"
+
+msgid "Open"
+msgstr "Vula"
+
+msgid "Privacy mode"
+msgstr "Imodi yobumfihlo"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Fihla isikrini somsingathi · okokufaka kwendawo kuvunyelwe"
+
+msgid "Hide host screen · block local input"
+msgstr "Fihla isikrini somsingathi · vimba okokufaka kwendawo"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Ukukhulula kwendawo: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Ukwabelana ngamafayela ebhodi lokunamathisela"
+
+msgid "Send clipboard files"
+msgstr "Thumela amafayela ebhodi lokunamathisela"
+
+msgid "File transfer list"
+msgstr "Uhlu lokudluliswa kwamafayela"
+
+msgid "File transfer rate"
+msgstr "Isivinini sokudlulisa amafayela"
+
+msgid "Capture & statistics"
+msgstr "Ukuthwebula nezibalo"
+
+msgid "Stop recording"
+msgstr "Misa ukuqopha"
+
+msgid "Record screen"
+msgstr "Qopha isikrini"
+
+msgid "Copy screen"
+msgstr "Kopisha isikrini"
+
+msgid "Capture screen"
+msgstr "Thwebula isikrini"
+
+msgid "Hide statistics"
+msgstr "Fihla izibalo"
+
+msgid "Show statistics"
+msgstr "Bonisa izibalo"
+
+msgid "More tools · statistics fields"
+msgstr "Amathuluzi engeziwe · izinkambu zezibalo"
+
+msgid "Fullscreen"
+msgstr "Isikrini esigcwele"
+
+msgid "Disconnect"
+msgstr "Nqamula"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Kuvaliwe"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Ubulungu be-Pro buyadingeka ekucaceni okungaphezu kuka-1080p, amazinga amafreyimu angaphezu kuka-60 FPS ne-4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Ayikwazanga ukuvula isiphequluli. Zama inkinobho yokuhlolwa kokuphepha futhi."
+
+msgid "Could not open browser. URL: "
+msgstr "Ayikwazanga ukuvula isiphequluli. URL: "
+
+msgid "Connected computer"
+msgstr "Ikhompyutha exhunyiwe"
+
+msgid "Terminal"
+msgstr "Itheminali"
+
+msgid "File explorer"
+msgstr "Isihloli samafayela"
+
+msgid "Remote automation"
+msgstr "I-automation ekude"
+
+msgid "Remote tools"
+msgstr "Amathuluzi akude"
+
+msgid "Default display"
+msgstr "Isibonisi esizenzakalelayo"
+
+msgid "Display "
+msgstr "Isibonisi "
+
+msgid " · Connected"
+msgstr " · Kuxhunyiwe"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Ilinde isevisi yomsingathi we-Windows ibhalise le khompyutha."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Ayikwazanga ukulondoloza isethingi yokwabelana yale khompyutha."
+
+msgid "Could not save debug mode."
+msgstr "Ayikwazanga ukulondoloza imodi yokulungisa amaphutha."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Ayikwazanga ukulondoloza ulimi lwe-app. Sicela uzame futhi."
+
+msgid "Auto (account)"
+msgstr "Okuzenzakalelayo (i-akhawunti)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Izinqamuleli zomsingathi azitholakali. Sebenzisa u-Misa ukwabelana ukuze uqede uxhumano olukude olungenayo."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Izinqamuleli zomsingathi azitholakali. Zama enye inhlanganisela yokhiye noma uhlole izimvume zesistimu."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Ayikwazanga ukuqala ukuthwebula isinqamuleli. Sicela uzame futhi."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Ukudluliswa kwefayela sekuvele kuyaqhubeka. Zama futhi lapho kuqeda."
+
+msgid "Failed stage: "
+msgstr "Isigaba esehlulekile: "
+
+msgid "Reason: "
+msgstr "Isizathu: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Inqubo ayibikanga isizathu esinemininingwane."
+
+msgid "Next step: "
+msgstr "Isinyathelo esilandelayo: "
+
+msgid "Error code: "
+msgstr "Ikhodi yephutha: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Le khompyutha isemodini yokusingatha kuphela ngemva kwezinsuku ezingu-30 ngaphandle kokusebenzisa uxhumano olukude oluphumayo. Ngena ngemvume futhi lapha ukuze uxhume kwamanye amakhompyutha. Uxhumano olungenayo luhlala lutholakala."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Ayikwazanga ukuvula ifolda yokuqoshiwe: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Amasethingi akude awavumelekile"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Ayikwazanga ukuthumela ushintsho lwamasethingi kwamanye amawindi akude"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Amasethingi ewindi elikude ayafana: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Amasethingi ewindi elikude enqatshiwe: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Ayikwazanga ukuqinisekisa ukuthi i-bitrate yewindi elikude isetshenziswe yini: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Umsingathi usebenzise umkhawulo ohlukile we-bitrate: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Iqinisekisa amasethingi ewindi elikude: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Amasethingi ewindi elikude ayafana: {counts} — amawindi angafani alindile, enqatshiwe noma adinga ukuxhuma kabusha. Ibha yamathuluzi ngayinye ibonisa amanani ayo amanje"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Uxhumano lwamamonitha amabili lutholakala ezinhlelweni ze-Pro noma ngaphezulu"
+
+msgid "Could not read network adapters."
+msgstr "Ayikwazanga ukufunda ama-adaptha enethiwekhi."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Kudingeka imvume yomlawuli. Zama u-Vumela futhi."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Ukuqalisa ukude kulungile · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "I-Wake on LAN / PCIe ingase idinge nokuvulwa ku-BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Isixhumanisi sokufaka sithunyelwe ku-imeyili ye-akhawunti yakho."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Ayikwazanga ukuthumela isixhumanisi sokufaka. Zama futhi kamuva."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Ayikwazanga ukulondoloza ukukhetha kwakho. Ukubika akuvulwanga. Sicela uzame futhi."
+
+msgid "Could not open browser: {url}"
+msgstr "Ayikwazanga ukuvula isiphequluli: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Vumela ukufinyelela kwe-AirDesk kwe-Accessibility kumasethingi e-macOS ukuze usebenzise izinqamuleli zomsingathi."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Izinqamuleli zomsingathi we-macOS zisekela okhiye bomsebenzi u-F1 kuya ku-F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Ayikwazanga ukubhalisa izinqamuleli zomsingathi. Hlola izimvume zohlelo lokusebenza bese uzama futhi."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Lesi sinqamuleli sesivele siyasetshenziswa. Khetha enye inhlanganisela yokhiye."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Uhlelo lokusebenza lugodle lesi sinqamuleli. Khetha enye inhlanganisela yokhiye."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Ayikwazanga ukulondoloza amasethingi esinqamuleli. Sicela uzame futhi."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Faka u-Ctrl, Alt noma Meta nokhiye."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Ayikwazanga ukusebenzisa lesi sinqamuleli. Khetha enye inhlanganisela yokhiye."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Ukuhlanzwa kwesikrini sangaphambilini kumile. Uxhumano olusha lwesikrini alutholakali okwesikhashana; amaseshini okokufaka nawetheminali ahlala etholakala."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Isenzo asikwazanga ukuqedwa. Hlola uxhumano nezimvume zesistimu, bese uzama futhi."
+
+msgid "Authenticated user"
+msgstr "Umsebenzisi oqinisekisiwe"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Uxhumano olukude"
+
+msgid "AirDesk remote access has started."
+msgstr "Ukufinyelela ukude kwe-AirDesk sekuqalile."
+
+msgid "A remote connection has started."
+msgstr "Uxhumano olukude luqalile."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Cindezela u-{shortcut} kule PC ukuze uqede lonke uxhumano olukude."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Ikhompyutha: {computer}\nUmsebenzisi: {account}"
+
+msgid "Dismiss"
+msgstr "Kulungile"
+
+msgid "Restart"
+msgstr "Qala kabusha"
+
+msgid "Start when the computer starts"
+msgstr "Qala lapho ikhompyutha iqala"
+
+msgid "Quit"
+msgstr "Phuma"
+
+msgid "Turn off host service"
+msgstr "Vala isevisi yomsingathi"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Umsingathi uyasebenza"
+
+msgid "Choose up to 16 files per send."
+msgstr "Khetha amafayela afika ku-16 ngokuthumela ngakunye."
+
+msgid "Loading…"
+msgstr "Iyalayisha…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Sebenzisa igama elivumelekile ngaphandle kuka-/ \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Vula ifolda kuqala."
+
+msgid "There is nothing to send here."
+msgstr "Akukho lutho lokuthumela lapha."
+
+msgid "Created"
+msgstr "Kudaliwe"
+
+msgid "Renamed"
+msgstr "Kuqanjwe kabusha"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Ayikwazanga ukulayisha le ndawo. Hlola indlela nezimvume zomsingathi."
+
+msgid "Preparing files…"
+msgstr "Ilungiselela amafayela…"
+
+msgid "Preparing download…"
+msgstr "Ilungiselela ukulanda…"
+
+msgid "Downloading…"
+msgstr "Iyalanda…"
+
+msgid "File sent"
+msgstr "Ifayela lithunyelwe"
+
+msgid "Transfer skipped"
+msgstr "Ukudlulisa kweqiwe"
+
+msgid "The source and destination are the same item."
+msgstr "Umthombo nendawo okuyiwa kuyo kuyinto efanayo."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Imethadatha yefolda yeqa i-16 MiB. Thumela amaqembu amancane."
+
+msgid "There is not enough free space at the destination."
+msgstr "Asikho isikhala esanele endaweni okuyiwa kuyo."
+
+msgid "Available space unknown"
+msgstr "Isikhala esitholakalayo asaziwa"
+
+msgid "free"
+msgstr "esikhululekile"
+
+msgid "Download complete"
+msgstr "Ukulanda kuqediwe"
+
+msgid "Cancelling…"
+msgstr "Iyakhansela…"
+
+msgid "Transfer cancelled"
+msgstr "Ukudlulisa kukhanseliwe"
+
+msgid "Connection ended"
+msgstr "Uxhumano luphelile"
+
+msgid "Folder"
+msgstr "Ifolda"
+
+msgid "File"
+msgstr "Ifayela"
+
+msgid "Quick access"
+msgstr "Ukufinyelela okusheshayo"
+
+msgid "Use a shorter file name filter."
+msgstr "Sebenzisa isihlungi segama lefayela esifushane."
+
+msgid "Home"
+msgstr "Ekhaya"
+
+msgid "Desktop"
+msgstr "Ideskithophu"
+
+msgid "Documents"
+msgstr "Amadokhumenti"
+
+msgid "Downloads"
+msgstr "Okulandiwe"
+
+msgid "Pictures"
+msgstr "Izithombe"
+
+msgid "Music"
+msgstr "Umculo"
+
+msgid "Videos"
+msgstr "Amavidiyo"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Ifayela elinaleli gama selivele likhona. Khetha elinye igama."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Ukufinyelela kwamafayela akutholakali. Hlola izimvume zomsingathi futhi uvule kabusha iseshini."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Ukufinyelela kule folda kwenqatshiwe. Vumela ukufinyelela kwamafayela kumsingathi, bese uzama futhi."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Umthombo ushintshile ngesikhathi sokudlulisa. Wuthumele futhi."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Buyekeza i-AirDesk kuwo womabili amadivayisi ukuze uqinisekise ukudluliswa kwamafayela."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Ukuqinisekiswa kwefayela kwehlulekile. Indawo okuyiwa kuyo ayithathelwanga indawo; zama futhi."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Ayikwazanga ukufunda ifayela ukuze iliqinisekise. Hlola ukufinyelela bese uzama futhi."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Umsingathi akakuqinisekisanga ukufinyelela kwamafayela. Buyekeza womabili amakhompyutha futhi uhlole izimvume zomsingathi."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Izixhumanisi ezingokomfanekiso azisekelwa. Khetha ifolda yokuqala."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Ukudluliswa kwefayela kwehlulekile. Hlola indawo, izimvume nesikhala esitholakalayo."
+
+msgid "Original preserved at: {detail}"
+msgstr "Elangempela ligcinwe ku: {detail}"
+
+msgid "Sending {name}"
+msgstr "Ithumela u-{name}"
+
+msgid "Attention"
+msgstr "Ukunakwa"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Okokufaka kweqa i-16 KiB futhi akuthunyelwanga."
+
+msgid "Closing"
+msgstr "Iyavala"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Ayikwazi ukuqalisa iwindi letheminali."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Okokufaka akuzange kubekwe emgqeni. Vala bese uvula kabusha iseshini."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Ayikwazi ukuthumela usayizi wetheminali. Vala bese uvula kabusha iseshini."
+
+msgid "Unable to send terminal response."
+msgstr "Ayikwazi ukuthumela impendulo yetheminali."
+
+msgid "Unable to process terminal output."
+msgstr "Ayikwazi ukucubungula okukhiphayo kwetheminali."
+
+msgid "Too many terminal responses."
+msgstr "Izimpendulo zetheminali eziningi kakhulu."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Vula itheminali ekude kumasethingi omsingathi."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Lolu xhumano aluvunyelwe ukufinyelela itheminali ekude."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Ukusetshenziswa kwetheminali ekude kukhutshazwe kumsingathi. Hlola amasethingi ayo."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Itheminali yomsingathi iphelile. Vala bese uvula kabusha leli windi."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Okokufaka kungenzeka kulethwe ngokwengxenye. Hlola okukhiphayo uvule kabusha iseshini; ungawuthumeli kabusha umyalo ungabonanga."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Iphutha letheminali. Vala bese uvula kabusha iseshini."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Okukhiphayo kwetheminali kulahlekile. Vala bese uvula kabusha iseshini."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Ukushintshwa kosayizi wetheminali akukwazanga ukuqinisekiswa."
+
+msgid "Connection ended."
+msgstr "Uxhumano luphelile."
+
+msgid "Terminal closed."
+msgstr "Itheminali ivaliwe."
+
+msgid "Terminal communication error."
+msgstr "Iphutha lokuxhumana letheminali."
+
+msgid "Terminal connection was lost."
+msgstr "Uxhumano lwetheminali lulahlekile."
+
+msgid "Switch windows"
+msgstr "Shintsha amawindi"
+
+msgid "Privacy"
+msgstr "Ubumfihlo"
+
+msgid "Two-way file transfer rate"
+msgstr "Isivinini sokudlulisa amafayela izindlela zombili"
+
+msgid "Toolbar command"
+msgstr "Umyalo webha yamathuluzi"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Ayikwazanga ukuqinisekisa isimo sokumboza isikrini sobumfihlo. Zama ukusivala futhi."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Ubumfihlo buvuliwe: isikrini somsingathi sifihliwe. Okokufaka kwendawo kuvunyelwe"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Ubumfihlo buvaliwe: isikrini somsingathi sibuyiselwe"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Ubumfihlo buvuliwe: isikrini somsingathi nokokufaka kwendawo kuvikelwe"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Ubumfihlo buvaliwe: isikrini somsingathi nokokufaka kubuyiselwe"
+
+msgid "{action} applied"
+msgstr "I-{action} isetshenzisiwe"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: isicelo sithunyelwe kusevisi ye-Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Ubumfihlo busetshenziswa olunye uxhumano olukude noma buyakhululwa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: umyalo odlule usacutshungulwa. Zama futhi maduze"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Imodi yobumfihlo itholakala nge-akhawunti ye-Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: umsingathi akakusekeli lokhu endaweni yakhe yamanje"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "U-Ctrl+Alt+Del wehlulekile: hlola i-AirdeskService yomsingathi nenqubomgomo ye-software SAS ye-Windows evumela ama-Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: kwehlulekile ukusebenza kumsingathi (hlola ilogi yomsingathi)"
+
+msgid "Privacy mode is on"
+msgstr "Imodi yobumfihlo ivuliwe"
+
+msgid "Privacy mode is off"
+msgstr "Imodi yobumfihlo ivaliwe"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: kwehlulekile ukuthumela umyalo"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ilinde umsingathi"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ayikho impendulo evela kumsingathi. Hlola isibuyekezo/uxhumano lomsingathi (akuqinisekisiwe ukuthi kusebenzile)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Ayikwazanga ukusebenzisa imodi yesibonisi elondoloziwe; ivula isibonisi kumodi yaso yamanje"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Ukushintsha imodi yesibonisi somsingathi kwehlulekile: hlola ukucaca namazinga okuvuselela asekelwayo"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Endleleni ye-inthanethi ukusakaza kungu-{fps} FPS, kuboniswa ngo-240 FPS ngokwengeza amafreyimu okungu-2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "I-240 FPS itholakala kuphela kuxhumano lwenethiwekhi yendawo (LAN); isakaza ngo-{fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Lesi sibonisi sisebenza ku-{hz} Hz; isakaza ngo-{fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ukushintsha isibonisi akutholanga mpendulo, ngakho ushintsho lokucaca lukhanseliwe. Sicela ulukhethe futhi"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Khetha umbala we-8-bit futhi ulinde ukuqinisekiswa ngaphambi kokushintsha i-codec, i-4:4:4, noma i-decoder."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "I-decoder yesofthiwe ayitholakali nalesi siboniseli"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Izinguquko zesiboniseli zisebenza ngemva kokuxhuma kabusha"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Ushintsho lwesiboniseli {renderer} lusebenza ngemva kokuxhuma kabusha"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Ukubhalwa ngekhodi kwehadiwe akutholakali, ngakho ukubhala ngekhodi kushintshele ku-CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Ayikwazanga ukuvula isibonisi esibonakalayo. Khetha u-Engeza isibonisi ngaphansi kwe-Amasethingi > Izibonisi."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "I-AirDeskVDD ayifakiwe kukhompyutha ekude. Ibonisa isikrini sayo ngokuthwebula kwe-GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "I-AirDeskVDD kukhompyutha ekude ayitholakali. Ibonisa isikrini sayo ngokuthwebula kwe-GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "I-AirDeskVDD ayifakiwe kukhompyutha ekude"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Ikhompyutha ekude ayizisekeli izibonisi ezibonakalayo"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Ayikwazanga ukushintsha isibonisi esibonakalayo kukhompyutha ekude"
+
+msgid "Relative mouse mode"
+msgstr "Imodi yemawusi ehlobene"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: shintshela kumodi eqondile"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ayitholakali)"
+
+msgid "Custom {size}"
+msgstr "Ngokwezifiso {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Okuzenzakalelayo"
+
+msgid "Default"
+msgstr "Okuzenzakalelayo"
+
+msgid "Display {index}"
+msgstr "Isibonisi {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Ithumela ibhodi lokunamathisela... {percent}%"
+
+msgid "No video signal"
+msgstr "Ayikho isignali yevidiyo"
+
+msgid "Unlimited"
+msgstr "Akunamkhawulo"
+
+msgid "Connecting..."
+msgstr "Iyaxhuma..."
+
+msgid "Host blocked this screen"
+msgstr "Umsingathi uvimbele lesi sikrini"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Indlela yamanje yokuthwebula ayibusekeli ubumfihlo bendawo"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Ubumfihlo buyakhululwa. Zama futhi maduze"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Ukusebenzisa ubumfihlo kuphelelwe isikhathi noma kukhanseliwe"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Igama lefayela elingasekelwa: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Ayikwazanga ukudala isihlonzi sokudlulisa"
+
+msgid "File transfer encryption is not supported"
+msgstr "Ukubethelwa kokudluliswa kwamafayela akusekelwa"
+
+msgid "SHA-256 initialization failed"
+msgstr "Ukuqaliswa kwe-SHA-256 kwehlulekile"
+
+msgid "SHA-256 is not supported"
+msgstr "I-SHA-256 ayisekelwa"
+
+msgid "SHA-256 calculation failed"
+msgstr "Ukubalwa kwe-SHA-256 kwehlulekile"
+
+msgid "Not a valid absolute file path"
+msgstr "Akuyona indlela yefayela eqondile evumelekile"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Izixhumanisi ezingokomfanekiso namafolda axhunyanisiwe awakwazi ukudluliswa"
+
+msgid "Could not read the file"
+msgstr "Ayikwazanga ukufunda ifayela"
+
+msgid "The file changed during the transfer"
+msgstr "Ifayela lishintshile ngesikhathi sokudlulisa"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Ukudlulisa okufanayo kuyaqhubeka kolunye uxhumano"
+
+msgid "The file list is too large or empty"
+msgstr "Uhlu lwamafayela lukhulu kakhulu noma alunalutho"
+
+msgid "Invalid file size"
+msgstr "Usayizi wefayela ongavumelekile"
+
+msgid "The file is too large"
+msgstr "Ifayela likhulu kakhulu"
+
+msgid "Invalid file information"
+msgstr "Ulwazi lwefayela olungavumelekile"
+
+msgid "The total file size is too large"
+msgstr "Usayizi wamafayela esewonke mkhulu kakhulu"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Amagama amafayela aphindiwe, noma amagama ahluke ngosonhlamvukazi kuphela"
+
+msgid "Invalid folder structure"
+msgstr "Ukwakheka kwefolda okungavumelekile"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Uxhumano luvaliwe noma ukudluliswa kwefayela akuvunyelwe"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Ukudluliswa kwefayela kukhanseliwe. Thumela futhi ukuze uqhubekise"
+
+msgid "Could not create a file transfer packet"
+msgstr "Ayikwazanga ukudala iphakethe lokudluliswa kwefayela"
+
+msgid "No file transfer path is available"
+msgstr "Ayikho indlela yokudlulisa amafayela etholakalayo"
+
+msgid "The file transfer path is not responding"
+msgstr "Indlela yokudlulisa amafayela ayiphenduli"
+
+msgid "File reception cancelled"
+msgstr "Ukwamukela amafayela kukhanseliwe"
+
+msgid "The other PC could not save the file"
+msgstr "Enye i-PC ayikwazanga ukulondoloza ifayela"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Kuyekwe ukulinda enye i-PC iqinisekise ukwamukela. Thumela futhi ukuze uqhubekise"
+
+msgid "Could not save the received file to disk"
+msgstr "Ayikwazanga ukulondoloza ifayela elitholiwe kudiski"
+
+msgid "The file list is nested too deeply"
+msgstr "Uhlu lwamafayela lufakwe ngaphakathi ngokujulile kakhulu"
+
+msgid "Invalid recovery identifier"
+msgstr "Isihlonzi sokubuyisela esingavumelekile"
+
+msgid "The saved transfer information does not match"
+msgstr "Ulwazi lokudlulisa olulondoloziwe alufani"
+
+msgid "Could not save the resume information"
+msgstr "Ayikwazanga ukulondoloza ulwazi lokuqhubekisa"
+
+msgid "Invalid partial file"
+msgstr "Ifayela eliyingxenye elingavumelekile"
+
+msgid "Invalid file index"
+msgstr "Inkomba yefayela engavumelekile"
+
+msgid "The file receive position does not match"
+msgstr "Indawo yokwamukela ifayela ayifani"
+
+msgid "Could not open the partial file"
+msgstr "Ayikwazanga ukuvula ifayela eliyingxenye"
+
+msgid "Could not save the received file"
+msgstr "Ayikwazanga ukulondoloza ifayela elitholiwe"
+
+msgid "Could not save an empty file"
+msgstr "Ayikwazanga ukulondoloza ifayela elingenalutho"
+
+msgid "The file did not arrive completely"
+msgstr "Ifayela alifikanga ngokuphelele"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Ukuqinisekiswa kwefayela kwehlulekile. Thumela futhi ukuze ulibuyise"
+
+msgid "The file list has not been verified yet"
+msgstr "Uhlu lwamafayela alukaqinisekiswa"
+
+msgid "Some files are incomplete"
+msgstr "Amanye amafayela awaphelele"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Ifayela elixazululeka egameni elifanayo selivele likhona kule PC"
+
+msgid "Could not create the received folder"
+msgstr "Ayikwazanga ukudala ifolda etholiwe"
+
+msgid "Could not publish the received file"
+msgstr "Ayikwazanga ukushicilela ifayela elitholiwe"
+
+msgid "Could not deliver the received files"
+msgstr "Ayikwazanga ukuletha amafayela atholiwe"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Ayikwazanga ukubeka amafayela atholiwe ebhodini lokunamathisela"
+
+msgid "Another file transfer is in progress"
+msgstr "Kukhona okunye ukudluliswa kwefayela okuqhubekayo"
+
+msgid "The file list size or order is invalid"
+msgstr "Usayizi noma ukuhleleka kohlu lwamafayela akuvumelekile"
+
+msgid "Duplicate file list"
+msgstr "Uhlu lwamafayela oluphindiwe"
+
+msgid "Invalid restart request"
+msgstr "Isicelo sokuqala kabusha esingavumelekile"
+
+msgid "Could not reset the partial file"
+msgstr "Ayikwazanga ukusetha kabusha ifayela eliyingxenye"
+
+msgid "Invalid save confirmation position"
+msgstr "Indawo yokuqinisekisa ukulondoloza engavumelekile"
+
+msgid "Unsupported file transfer request"
+msgstr "Isicelo sokudluliswa kwefayela esingasekelwa"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Umugqa wokwamukela amafayela ugcwele. Thumela futhi ukuze uqhubekise"
+
+msgid "Could not save the recovery identifier"
+msgstr "Ayikwazanga ukulondoloza isihlonzi sokubuyisela"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Isihlonzi sokubuyisela esilondoloziwe asivumelekile"
+
+msgid "A file transfer is already in progress"
+msgstr "Ukudluliswa kwefayela sekuvele kuyaqhubeka"
+
+msgid "The file list is too large"
+msgstr "Uhlu lwamafayela lukhulu kakhulu"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Amafayela namafolda ajwayelekile kuphela angadluliselwa"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Kungadluliswa amafayela namafolda afika ku-10,000"
+
+msgid "The source folder path changed"
+msgstr "Indlela yefolda yomthombo ishintshile"
+
+msgid "Unsupported source name"
+msgstr "Igama lomthombo elingasekelwa"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Enye i-PC ibike indawo yokuqhubekisa engavumelekile"
+
+msgid "Could not open the file to send"
+msgstr "Ayikwazanga ukuvula ifayela lokuthumela"
+
+msgid "Invalid save confirmation response"
+msgstr "Impendulo yokuqinisekisa ukulondoloza engavumelekile"
+
+msgid "File transfer cancelled"
+msgstr "Ukudluliswa kwefayela kukhanseliwe"
+
+msgid "Invalid file save confirmation response"
+msgstr "Impendulo yokuqinisekisa ukulondolozwa kwefayela engavumelekile"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Buyekeza i-app kuwo womabili ama-PC ibe yinguqulo yakamuva ukuze udlulise amafolda"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Amafayela angaphezu kwayi-10. Kunconywa ukuwacindezela abe yi-ZIP ngaphambi kokuwathumela. Akhethiwe: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Kulondolozwe amafayela/amafolda angu-{count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Ithumela amafayela…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Amafayela athunyelwe. Amadivayisi amadala angase angakuqinisekisi ukulondolozwa · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Akukho ukudluliswa kwefayela okuqalile. Hlola ukuthi amafayela akopishiwe kumsingathi."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Awekho amafayela atholakele. Kopisha amafayela kumsingathi bese uzama futhi."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Ayikwazanga ukufunda ibhodi lokunamathisela lomsingathi. Kopisha amafayela futhi bese uzama futhi."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Umsingathi akakwazanga ukufinyelela amafayela akopishiwe. Hlola izimvume zamafayela."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Khetha amafayela noma amafolda angeqile ku-256 ngokudlulisa ngakunye."
+
+msgid "Sign in on the host and try again."
+msgstr "Ngena ngemvume kumsingathi bese uzama futhi."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Umsingathi akakwazanga ukuqala ukudluliswa kwefayela. Zama futhi."
+
+msgid "Requested clipboard files from the host"
+msgstr "Kucelwe amafayela ebhodi lokunamathisela kumsingathi"
+
+msgid "Could not request clipboard files"
+msgstr "Ayikwazanga ukucela amafayela ebhodi lokunamathisela"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Ibhodi lokunamathisela lingathunyelwa kuphela ku-PC ekude exhunyiwe"
+
+msgid "The file transfer connection was closed"
+msgstr "Uxhumano lokudluliswa kwamafayela luvaliwe"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Enye i-PC ayikusekeli ukudluliswa kwamafolda. Khetha u-Thumela njenge-ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Amafayela atholiwe. Alungele ukunanyathiselwa"
+
+msgid "Verifying received files…"
+msgstr "Iqinisekisa amafayela atholiwe…"
+
+msgid "Receiving files…"
+msgstr "Yamukela amafayela…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Iqinisekisa ukulondoloza ku-PC ekude… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Vula ifolda"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ukuqopha isikrini kudinga i-Pro noma ngaphezulu"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Isikhathi siphelile ngenkathi kuhlolwa uxhumano lobumfihlo"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Imodi yobumfihlo ivalwe endaweni"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Ayikwazanga ukusebenzisa ukumboza isikrini kobumfihlo. Iphutha le-Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Ayikwazanga ukuqinisekisa ukuthi ukumboza isikrini kobumfihlo kususiwe"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Ayikwazanga ukuqinisekisa ukuthi ukumboza isikrini kobumfihlo kususiwe: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Imodi yobumfihlo itholakala lapho kwabelwana ngesevisi ye-Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Lolu hlelo lokusebenza lomsingathi alubusekeli ubumfihlo besikrini bendawo"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Uxhumano lobumfihlo luphelelwe isikhathi, ngakho ukumboza isikrini kususiwe"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Ubumfihlo buvaliwe ngoba ukumboza isikrini akukwazanga ukukhishwa ekuthwebuleni"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ayikho imonitha etholakalayo yokumboza isikrini"
+
+msgid "Could not create the screen cover window"
+msgstr "Ayikwazanga ukudala iwindi lokumboza isikrini"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Iseshini yokungena ishintshile, ngakho ukumboza isikrini kususiwe"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Ukusethwa kwemonitha kushintshile, ngakho ukumboza isikrini kususiwe"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Imodi yobumfihlo ye-AirDesk\nIsikrini sifihliwe kuphela · okokufaka kwekhibhodi nemawusi kuvunyelwe\nUkuze uyivale: vala imodi yobumfihlo ebheni yamathuluzi ekude"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "U-Ctrl+Alt+Del utholakala kuphela kubasingathi abaphethwe yi-AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Inqubomgomo ye-software SAS ye-Windows kufanele ivumele ama-Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "U-Ctrl+Alt+Del usekelwa kuphela kubasingathi besevisi ye-Windows"
+
+msgid "Allow remote file access"
+msgstr "Vumela ukufinyelela kwamafayela ukude"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "I-AirDesk ayikwazanga ukufinyelela: {folders}. Vumela lawa mafolda ku-System Settings → Privacy & Security → Files & Folders. Ukufinyelela kwetheminali kuhlala kuvuliwe; ukuphequlula amafayela nemiyalo kungasebenzisa izindawo ozivumelayo kuphela. I-Full Disk Access ayiphoqelekile kwezinye izindawo ezivikelwe futhi kufanele uyivule wena ku-System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Amasethingi e-Files & Folders"
+
+msgid "Later"
+msgstr "Kamuva"
+
+msgid "Full Disk Access settings"
+msgstr "Amasethingi e-Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Kudingeka imvume yokudlulisa amafayela"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "I-AirDesk ithumela futhi yamukele amafayela ngefolda yakho ye-Downloads (Downloads/AirDesk). Vumela i-Downloads ye-AirDesk ku-System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Vula amasethingi"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Bika le khodi, isigaba esehlulekile nesizathu esinemininingwane."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Hlola imininingwane yakho yokungena ngemvume bese ungena futhi."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Hlola amasethingi okufinyelela, ezinga nawokugunyaza omsingathi nomnikazi wawo."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Hlola impendulo ye-API nokuxhumeka kuseva ye-AirDesk, bese uzama futhi."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Vuselela uhlu lwamakhompyutha futhi uhlole ukuthi umsingathi uku-inthanethi futhi uyabelana."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Cela umnikazi womsingathi ahlole isicelo soxhumano bese uzama futhi."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Zama futhi lapho umnikazi womsingathi etholakala ukuze agunyaze isicelo."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Qopha isizathu sempendulo futhi uhlole ukuthi izinguqulo ze-app nezeseva ziyahambisana."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Vula isixhumanisi sokuqinisekisa se-imeyili kule khompyutha usebenzisa inethiwekhi efanayo, bese ungena ngemvume futhi. Isixhumanisi sisebenza imizuzu eyi-15."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "I-imeyili yokuqinisekisa ayikwazanga ukuthunyelwa. Linda isikhashana bese ungena ngemvume futhi."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Ngena ngemvume futhi kule khompyutha ukuze uxhume kwamanye amakhompyutha. Uxhumano olungenayo luhlala lutholakala."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Ukungena kwakho ngemvume kuphelelwe isikhathi. Sicela ungene futhi."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Hlola usuku nesikhathi sale khompyutha, vumelanisa iwashi lesistimu, bese uzama futhi."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Hlola ukutholwa kwe-LAN nokubonwa kwe-STUN/NAT kuwo womabili ama-PC. Ukwehluleka kwe-STUN kukodwa akufakazeli ukuthi i-UDP ivinjiwe."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Hlola umsingathi, indlela nemithetho ye-firewall ye-UDP eqondene ne-app kuwo womabili ama-PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Umzamo wokuxhumana okuqondile nge-UDP uphelelwe isikhathi ngemva kwama-punch probe. Zama futhi uqhathanise amalogi oxhumano namasethingi enethiwekhi awo womabili amadivayisi. Ukuphelelwa isikhathi akuyihloli imbangela noma idivayisi enecala."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Hlola amalogi e-handshake nawobunikazi ezinhlangothi zombili, bese uzama futhi."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Qinisekisa ubunikazi bomsingathi nokugunyazwa kweseshini. Ungakweqi ukuqinisekiswa kwesitifiketi."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Hlola ukuthi iyiphi inqubo yendawo ephethe imbobo ye-UDP eceliwe futhi uzame ngembobo etholakalayo."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Hlola ukuthi umsingathi umile noma kukhona inethiwekhi eshintshile, bese uxhuma futhi."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Ukugunyazwa kweseshini ekude kuphelelwe isikhathi noma kuhoxisiwe. Xhuma kabusha ukuze uqinisekise ukufinyelela futhi."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Hlola umshayeli we-GPU yeklayenti ne-backend yesiboniseli esizathwini esinemininingwane."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Hlola i-runtime ye-codec yeklayenti nokusekelwa kwe-GPU; zama i-codec nefomethi yamaphikseli esekelwayo."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Kumsingathi, hlola isibonisi esikhethiwe, imvume yokuthwebula isikrini ne-backend yokuthwebula."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Hlola i-runtime ye-encoder yomsingathi nomshayeli; zama futhi ngokucaca, i-codec namasethingi e-HDR asekelwayo."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Hlola umshayeli we-VDD womsingathi, ukuhleleka kwezibonisi nokuqinisekiswa kwe-ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Qhathanisa izibali zokuthwebula/zokubhala ngekhodi/zokuthumela zomsingathi nezibali zokwamukela zeklayenti."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Hlola ukulahleka kwamaphakethe, ukuhlanganiswa kwamafreyimu nezibali zamafreyimu aphelelwe isikhathi kuklayenti."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Qhathanisa izibali zamafreyimu ahlanganisiwe naqaqiwe futhi uhlole iphutha le-decoder."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Hlola izibali zamafreyimu aboniswe, iwindi leklayenti namaphutha okwethulwa kwe-GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Hlola ukukhethwa kwedivayisi yomsindo, izimvume nephutha lokuthwebula/lokudlala."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Hlola izimvume zokokufaka nomsizi wokokufaka osebenzisanayo womsingathi."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Hlola umshayeli we-ViGEmBus womsingathi nomphumela woxhumano lwesilawuli esibonakalayo."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Nikeza imvume ebalulwe esizathwini kumasethingi e-OS, bese uzama futhi."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Hlola ukuthi ifayela elisebenzisekayo elifakiwe namafayela e-runtime ayatholakala."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Qoqa ilogi yenqubo eyingane nombiko wokuphahlazeka; isigaba sokugcina singumbono nje."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Hlola isigaba sokugcina nezibali zaso; hlola inqubo eyingane ngaphambi kokuzama futhi."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Hlola inani lesethingi, ukusekelwa yidivayisi nokuqinisekisa komsingathi."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Hlola isikhala sesitoreji nokufinyelela kuhla lwemibhalo lwesimo se-AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Hlola ilogi yesevisi/yenqubo yomsingathi nengxenye yokuqala ehlulekile."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Isigaba asibikiwe"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Ukuqaliswa kwewindi elikude"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Ukuqinisekiswa kokungena ngemvume"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Ukusesha umsingathi"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Ukutholwa kwendlela yenethiwekhi"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Ukugunyazwa kweseshini yeseva"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Ukugunyazwa komsingathi"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Ukuqinisekiswa kobunikazi bomsingathi"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Uxhumano oluqondile lwe-UDP / i-handshake ephephile"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Ukuqaliswa kwewindi elikude"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Ukuqaliswa kwe-decoder yevidiyo"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Ukuqaliswa komsindo"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Ukuqaliswa kokokufaka"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Ukukhethwa kwesibonisi esibonakalayo"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Iphakethe levidiyo lokuqala"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Ukuhlanganiswa kabusha kwefreyimu yevidiyo"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Ifreyimu yokuqala eqaqiwe"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Ukwethulwa kwefreyimu yokuqala"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Ukusakaza"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Ukuthumela amalogi kudinga ikheli le-API le-HTTPS. Hlola ukulungiselelwa kweseva."
+
+msgid "Check your sign-in and try again."
+msgstr "Hlola ukungena kwakho ngemvume bese uzama futhi."
+
+msgid "Too many reports. Please try again later."
+msgstr "Imibiko eminingi kakhulu. Sicela uzame futhi kamuva."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Okulayishwayo kukhulu kakhulu. Vala leli bhokisi bese ulungiselela umbiko omusha."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Iseva ayikwazanga ukuqinisekisa lo mbiko noma inguqulo yokuvumelana. Buyekeza i-app bese uzama futhi."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Ukuthunyelwa kwamalogi akutholakali kule seva. Zama futhi kamuva."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Ayikwazanga ukuqinisekisa ukulethwa. Hlola uxhumano lwakho bese uzama futhi. Umbiko kungenzeka usufikile."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Awekho amalogi e-app atholakele. Khiqiza inkinga futhi bese uvula kabusha leli bhokisi."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Ayikwazanga ukulungiselela amalogi. Vala leli bhokisi bese uzama futhi."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Ayikwazanga ukuvula isiphequluli. Vakashela {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Gcina incazelo ingeqi amabhayithi e-UTF-8 ayi-1,000."
+
+msgid "Logs exceed the upload limit."
+msgstr "Amalogi eqa umkhawulo wokulayisha."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Idatha yosekelo ayikwazanga ukulondolozwa.\n\nHambisa ifayela eliphathwayo ufake kufolda evamile ebhalekayo, njenge-Desktop, bese ulisebenzisa futhi. Uma inkinga iqhubeka, nikeza abosekelo ikhodi yokuphuma engezansi."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "I-AirDesk Support isivele iyasebenza kule folda.\n\nBuyela ewindini layo elivuliwe. Ukuze uqale kabusha, phuma kuhlelo olukhona usuka kulelo windi ngaphambi kokuluqalisa futhi."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "I-AirDesk Support ihlangane nephutha ebelingalindelekile.\n\nVala leli windi bese uqalisa i-AirDesk Support futhi. Uma inkinga iqhubeka, nikeza abosekelo ikhodi yokuphuma engezansi."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "I-AirDesk Support ayikwazanga ukuqala.\n\nVala leli windi, landa ifayela eliphathwayo futhi kuwebhusayithi esemthethweni, bese uliqalisa. Uma inkinga iqhubeka, nikeza abosekelo ikhodi yokuphuma engezansi."
+
+msgid "Exit code: {code}"
+msgstr "Ikhodi yokuphuma: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Uxhumano nomsingathi luphelile"
+
+msgid "Product feature approval is turned off."
+msgstr "Ukugunyazwa kwezici zomkhiqizo kuvaliwe."
+
+msgid "Ad · {sponsor}"
+msgstr "Isikhangiso · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Funda kabanzi  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Isikhangiso"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Faka inombolo ye-AirDesk enezinombolo eziyi-9."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Inombolo ayitholakalanga noma awunayo imvume yokuxhuma."
+
+msgid "Computer not found."
+msgstr "Ikhompyutha ayitholakali."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Umsingathi akakwazi ukuthumela ividiyo ngaleli zinga lamafreyimu; kugcinwa izinga lamafreyimu lamanje"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Umsingathi akakwazi ukuthumela ividiyo ngezinga lamafreyimu eliceliwe; kusetshenziswa izinga eliphansi"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Leli zinga lamafreyimu lidinga i-Pro kubo bonke ababukeli; kugcinwa izinga lamafreyimu lamanje"
+
+msgid "Allow AirDesk"
+msgstr "Vumela i-AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Hudulela i-AirDesk ohlwini"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Dedela isithonjana ohlwini lwama-app ku-System Settings, bese uvula iswishi yayo."
+
+msgid "More options"
+msgstr "Izinketho ezengeziwe"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Okuzenzakalelayo kukhetha i-codec womabili amadivayisi ayisekela ngehadiwe: i-HEVC, bese i-AV1, bese i-H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Okuzenzakalelayo"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Kuvaliwe: ukuvuselelwa kwesibonisi kufanele okungenani kube ngu-2x we-FPS yokusakaza"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Kuvaliwe: ividiyo inkulu kune-1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Kuvaliwe: idinga ividiyo ye-8-bit SDR"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Kuvaliwe: i-FPS yokusakaza kufanele ibe ngu-30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Kuvaliwe: iwashi lesibonisi alitholakali"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "I-PC ekude ishintshela kudeskithophu engene ngemvume. Ixhuma kabusha..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Kufika ku-4× we-FPS yokusakaza"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K noma ngaphansi · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Kuvaliwe: ividiyo inkulu kune-4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Isebenzisa i-LS1 kuze kube umshayeli uyayamukela"
+
+msgid "Not allowed on this computer:"
+msgstr "Akuvunyelwe kule khompyutha:"
+
+msgid "keyboard and mouse"
+msgstr "ikhibhodi nemawusi"
+
+msgid "audio"
+msgstr "umsindo"
+
+msgid "clipboard"
+msgstr "ibhodi lokunamathisela"
+
+msgid "file transfer"
+msgstr "ukudluliswa kwamafayela"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Ezinye izinto azikwazanga ukususwa. Vuselela ukuze ubone okusele."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Into ayikwazanga ukususwa. Kungenzeka ivuliwe kolunye uhlelo."
+
+msgid "This folder has too many items for this action."
+msgstr "Le folda inezinto eziningi kakhulu kulesi senzo."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Buyekeza i-AirDesk kumsingathi ukuze usebenzise lesi senzo."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Leli fayela akuwona umbhalo futhi alikwazi ukuhlelwa."
+
+msgid "This file's text encoding is not supported."
+msgstr "Ukubhalwa kombhalo kwaleli fayela akusekelwa."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Amafayela amakhulu kuno-64 MiB awakwazi ukuhlelwa."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Ezinye izinhlamvu azikwazi ukulondolozwa ekubhalweni kwaleli fayela."
+
+msgid "Choose a file."
+msgstr "Khetha ifayela."
+
+msgid "Deleting…"
+msgstr "Iyasusa…"
+
+msgid "Deleted"
+msgstr "Kususiwe"
+
+msgid "Deleted {count} items"
+msgstr "Kususwe izinto ezingu-{count}"
+
+msgid "Duplicating…"
+msgstr "Iyaphinda…"
+
+msgid "Duplicated as {name}"
+msgstr "Kuphindwe njengo-{name}"
+
+msgid "Opening…"
+msgstr "Iyavula…"
+
+msgid "Saving…"
+msgstr "Iyalondoloza…"
+
+msgid "Saved"
+msgstr "Kulondoloziwe"
+
+msgid "Another file operation is running."
+msgstr "Omunye umsebenzi wefayela uyaqhubeka."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Umugqa {line}/{lines}, ikholomu {column}"
+
+msgid "The cut buffer is empty"
+msgstr "I-buffer yokusika ayinalutho"
+
+msgid "Nothing to undo"
+msgstr "Akukho okungahlehliswa"
+
+msgid "Nothing to redo"
+msgstr "Akukho okungaphindwa"
+
+msgid "Not found"
+msgstr "Akutholakalanga"
+
+msgid "Replaced {count} occurrences"
+msgstr "Kubuyiselwe izindawo ezingu-{count}"
+
+msgid "Enter a line number"
+msgstr "Faka inombolo yomugqa"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Dedela amafayela ephanelini yekhompyutha ekude ukuze uwathumele."
+
+msgid "Remote computer"
+msgstr "Ikhompyutha ekude"
+
+msgid "This computer"
+msgstr "Le khompyutha"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Imvume yomlawuli yenqatshiwe. Amasethingi okuvusa awashintshwanga."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "I-Windows isasebenzisa amasethingi okuvusa. Hlola futhi maduze."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Ayikwazanga ukushintsha amasethingi okuvusa. Zama futhi noma uwavule ku-Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Imvume yomlawuli yenqatshiwe. Isevisi ayishintshwanga."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Imvume yenqatshiwe. Ukuqala lapho ungena ngemvume akushintshwanga."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Ayikwazanga ukufaka isevisi ye-AirDesk. Zama futhi noma ufake kabusha i-AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Ayikwazanga ukususa isevisi ye-AirDesk. Zama futhi."
+
+msgid "Could not change start on login."
+msgstr "Ayikwazanga ukushintsha ukuqala lapho ungena ngemvume."
+
+msgid "AirDesk service installed"
+msgstr "Isevisi ye-AirDesk ifakiwe"
+
+msgid "AirDesk service removed"
+msgstr "Isevisi ye-AirDesk isusiwe"
+
+msgid "Start on login turned on"
+msgstr "Ukuqala lapho ungena ngemvume kuvuliwe"
+
+msgid "Start on login turned off"
+msgstr "Ukuqala lapho ungena ngemvume kuvaliwe"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Imvume yomlawuli ye-Windows yenqatshiwe, ngakho isibuyekezo asifakwanga. I-AirDesk ngeke iphinde icele uze ukhethe u-Zama futhi noma uqale kabusha i-AirDesk."
+
+msgid "This computer is already online."
+msgstr "Le khompyutha isivele iku-inthanethi."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Isicelo sokuvusa sifike kudivayisi ye-AirDesk. Hlola isimo sekhompyutha ngemva kokuba iqalile."
+
+msgid "Last device activity"
+msgstr "Umsebenzi wokugcina wedivayisi"
+
+msgid "Remote boot"
+msgstr "Ukuqalisa ukude"
+
+msgid "Unknown"
+msgstr "Akwaziwa"
+
+msgid "{ext} file"
+msgstr "Ifayela le-{ext}"
+
+msgid "{count} items"
+msgstr "Izinto ezingu-{count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Amafayela angu-{files} namafolda angu-{folders}. Usayizi usuwonke: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Ikhompyutha ekude ivimbele ukufinyelela kule folda. Ku-Mac, vumela i-AirDesk ku-System Settings → Privacy & Security → Files & Folders (noma Full Disk Access) kuleyo khompyutha."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "I-macOS ivimbele ukufinyelela kule folda. Vumela i-AirDesk ku-System Settings → Privacy & Security → Files & Folders (noma Full Disk Access), bese uvuselela."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Ukufinyelela kule folda kwenqatshiwe kule khompyutha."
+
+msgid "CCTV view"
+msgstr "Ukubuka kwe-CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Phuma ekubukeni kwe-CCTV"
+
+msgid "{count} computers"
+msgstr "Amakhompyutha angu-{count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Isevisi yokwabelana nge-USB ayitholakali."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Hlola umkhiphi we-USB/IP kule PC."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Awekho amadivayisi e-USB abelwe kule PC."
+
+msgid "Share a device, then search again."
+msgstr "Yabelana ngedivayisi, bese usesha futhi."
+
+msgid "Shared on this PC"
+msgstr "Kwabelwane ku-PC le"
+
+msgid "Shared on the remote PC"
+msgstr "Kwabelwane ku-PC ekude"
+
+msgid "Send to remote"
+msgstr "Thumela kude"
+
+msgid "Use on this PC"
+msgstr "Sebenzisa kule PC"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Ukwamukela i-USB ekude akutholakali."
+
+msgid "Searching the remote PC…"
+msgstr "Isesha i-PC ekude…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Ukwabelana nge-USB ekude akutholakali."
+
+msgid "Search to check the remote PC."
+msgstr "Sesha ukuze uhlole i-PC ekude."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Awekho amadivayisi e-USB abelwe ku-PC ekude."
+
+msgid "Other USB devices on this PC"
+msgstr "Amanye amadivayisi e-USB kule PC"
+
+msgid "This PC"
+msgstr "Le PC"
+
+msgid "Remote PC"
+msgstr "I-PC ekude"
+
+msgid "Searching this PC…"
+msgstr "Isesha le PC…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Amanye amadivayisi e-USB ku-PC ekude"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Vula ideskithophu ye-Windows ku-PC ekude."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "I-USB ekude idinga izimvume zokokufaka nezokudlulisa amafayela."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "I-PC ekude ayikusekeli ukutholwa kwamadivayisi e-USB."
+
+msgid "Remote USB search timed out."
+msgstr "Ukusesha i-USB ekude kuphelelwe isikhathi."
+
+msgid "Remote USB search failed."
+msgstr "Ukusesha i-USB ekude kwehlulekile."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Amadivayisi axhunyiwe adinga i-AirDesk entsha ku-PC ekude."
+
+msgid "Share a device locally to send it."
+msgstr "Yabelana ngedivayisi endaweni ukuze uyithumele."
+
+msgid "{count} more USB devices"
+msgstr "Amanye amadivayisi e-USB angu-{count}"
+
+msgid "USB devices"
+msgstr "Amadivayisi e-USB"
+
+msgid "USB device"
+msgstr "Idivayisi ye-USB"
+
+msgid "Refresh"
+msgstr "Vuselela"
+
+msgid "Forwarding"
+msgstr "Iyadlulisela"
+
+msgid "Release device"
+msgstr "Dedela idivayisi"
+
+msgid "This PC → Remote PC"
+msgstr "Le PC → I-PC ekude"
+
+msgid "Remote PC → This PC"
+msgstr "I-PC ekude → Le PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Vuselela ukuze uhlole amadivayisi e-USB kule PC."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Vuselela ukuze uhlole amadivayisi e-USB ku-PC ekude."
+
+msgid "Share a device, then refresh."
+msgstr "Yabelana ngedivayisi, bese uvuselela."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Uma ingekho, faka i-USB/IP kule PC."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Uma ingekho, faka i-USB/IP ku-PC ekude."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Amasethingi → Ukusingatha → Faka i-USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Kule PC, hlola i-USB/IP kokuthi Amasethingi → Ukusingatha ukuze uvule ukwabelana kwesikhashana."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "I-PC eyamukelayo idinga i-USB/IP."
+
+msgid "Share and send"
+msgstr "Yabelana uthumele"
+
+msgid "Not shared"
+msgstr "Akwabelwana"
+
+msgid "Preparing USB device…"
+msgstr "Ilungiselela idivayisi ye-USB…"
+
+msgid "Reconnect this session"
+msgstr "Xhuma kabusha le seshini"
+
+msgid "Reconnecting"
+msgstr "Ixhuma kabusha"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Cela umnikazi abelane ku-PC ekude."
+
+msgid "USB permissions required."
+msgstr "Kudingeka izimvume ze-USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Okokufaka, ikhibhodi, imawusi nokudluliswa kwamafayela"
+
+msgid "Cancel"
+msgstr "Khansela"
+
+msgid "Send as mic"
+msgstr "Thumela njengemakrofoni"
+
+msgid "The whole USB device moves."
+msgstr "Idivayisi ye-USB yonke iyahamba."
+
+msgid "Sets the remote default input."
+msgstr "Isetha okokufaka okuzenzakalelayo okude."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Imakrofoni ye-USB ixhunywe njengokokufaka okuzenzakalelayo okude."
+
+msgid "Share microphone"
+msgstr "Yabelana ngemakrofoni"
+
+msgid "Stop sharing microphone"
+msgstr "Misa ukwabelana ngemakrofoni"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Yabelana ngale makrofoni ne-PC ekude."
+
+msgid "Microphone sharing stopped."
+msgstr "Ukwabelana ngemakrofoni kumisiwe."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Hlola ukwamukelwa kwemakrofoni kumsingathi. I-Windows idinga i-AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Buyekeza i-AirDesk kumsingathi ukuze wabelane ngemakrofoni yakho."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Ukwabelana ngemakrofoni kudinga imvume yomsindo."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Hlola imakrofoni yakho nezimvume zayo zobumfihlo."
+
+msgid "Checking the remote microphone…"
+msgstr "Ihlola imakrofoni ekude…"
+
+msgid "Host microphone unavailable"
+msgstr "Imakrofoni yomsingathi ayitholakali"
+
+msgid "Host microphone ready"
+msgstr "Imakrofoni yomsingathi isilungile"
+
+msgid "USB audio"
+msgstr "Umsindo we-USB"
+
+msgid "USB/IP setup required"
+msgstr "Kudingeka ukusethwa kwe-USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Khetha idivayisi ukuze usethe i-USB/IP kule PC."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Setha i-USB/IP futhi wabelane ngale divayisi?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "I-AirDesk izovula ukusethwa kwe-USB/IP ngokugunyazwa komlawuli, bese yabelana ngale divayisi. Ukusetha kungaqala kabusha ama-USB hub futhi kushintshe isevisi yokwabelana ukuthi iqale lapho idingeka."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Yonke imisebenzi yomsindo ihamba ndawonye. Uma imakrofoni ingakhethwanga ngokuzenzakalelayo, yikhethe ku-Sound → Input ku-PC ekude."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Ukwabelana nge-USB kuphela lapho le seshini inqanyulwa. Idivayisi ayitholakali endaweni ngenkathi isetshenziswa ukude."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Umsindo we-USB uxhunyiwe. Khetha imakrofoni ku-Sound → Input ku-PC ekude."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "I-AirDesk ayikwazanga ukuqinisekisa i-usbipd-win 5.3.0. Hlola inguqulo yayo, isiginesha nefolda yokufaka."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Qala kabusha i-Windows ukuze uqedele ukusethwa kwe-USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "I-Windows App Control ivimbele ukusethwa kwe-USB/IP. Xhumana nomlawuli wakho."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Ukusethwa kwe-USB/IP kwehlulekile. Hlola i-USB/IP kokuthi Amasethingi → Ukusingatha."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Ukwabelana kwe-USB kwesikhashana kusavaliwe. Vala olunye uxhumano lwe-USB/IP futhi uhlole amasethingi esevisi ne-firewall."
+
+msgid "Device"
+msgstr "Idivayisi"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Le divayisi izohlala yabelwe ngemva kokuphela kweseshini. Amanye amakhompyutha angafinyelela isevisi ye-USB/IP nawo angayifinyelela. Idivayisi ayitholakali endaweni ngenkathi isetshenziswa ukude."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Ukuze umise ukwabelana, qinisekisa i-bus ID nge-usbipd list bese uqalisa lo myalo njengomlawuli:"
+
+msgid "USB sharing was cancelled."
+msgstr "Ukwabelana nge-USB kukhanseliwe."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Idivayisi ye-USB ishintshile. Vuselela uhlu bese uzama futhi."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Ukwabelana nge-USB kwehlulekile. Hlola isevisi ye-USB/IP futhi uvuselele uhlu."
+
+msgid "This USB device is already in use"
+msgstr "Le divayisi ye-USB isivele iyasetshenziswa"
+
+msgid "The host USB connection limit was reached"
+msgstr "Umkhawulo woxhumano lwe-USB womsingathi ufinyelelwe"
+
+msgid "This USB session is already open"
+msgstr "Le seshini ye-USB isivele ivuliwe"
+
+msgid "The USB device check timed out"
+msgstr "Ukuhlolwa kwedivayisi ye-USB kuphelelwe isikhathi"
+
+msgid "USB/IP device check could not start"
+msgstr "Ukuhlolwa kwedivayisi ye-USB/IP akukwazanga ukuqala"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Hlola i-USB/IP ku-PC eyamukelayo futhi uvuselele uhlu."
+
+msgid "USB device connection stopped"
+msgstr "Uxhumano lwedivayisi ye-USB lumile"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Ayikwazanga ukuxhuma kabusha idivayisi ye-USB. Vuselela uhlu bese uzama futhi."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Isicelo sokwabelana nge-USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Buyekeza isicelo ewindini eliyinhloko le-AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Kudingeka ukusethwa kwemakrofoni"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Faka umshayeli we-USB/IP ewindini eliyinhloko le-AirDesk ukuze wamukele umsindo wemakrofoni."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Umshayeli wokwamukela we-USB/IP awukho"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Vula iwindi eliyinhloko le-AirDesk bese ufaka umshayeli ukuze wamukele amadivayisi e-USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Ukwabelana nge-USB"
+
+msgid "The USB share request was not approved."
+msgstr "Isicelo sokwabelana nge-USB asigunyazwanga."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Ayikwazanga ukuxhuma idivayisi ye-USB ekude. Hlola imenyu ye-USB ku-AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Kucelwe uxhumano lwedivayisi ye-USB"
+
+msgid "USB device disconnected"
+msgstr "Idivayisi ye-USB inqanyuliwe"
+
+msgid "USB device connected"
+msgstr "Idivayisi ye-USB ixhunyiwe"
+
+msgid "USB device connection timed out"
+msgstr "Uxhumano lwedivayisi ye-USB luphelelwe isikhathi"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Nqamula idivayisi ye-USB ekhona ukuze uxhume enye"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Sesha futhi; le divayisi ye-USB ayisabelwana ngaphansi kwaleyo ID"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "I-USB/IP idinga ubulungu be-Pro nezimvume zekhibhodi, zemawusi nezokudlulisa amafayela ezivuliwe"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Ukukhishwa kwe-USB/IP kudinga ideskithophu ye-Windows esebenzayo"
+
+msgid "USB/IP export is no longer available"
+msgstr "Ukukhishwa kwe-USB/IP akusatholakali"
+
+msgid "USB/IP is not ready"
+msgstr "I-USB/IP ayikalungi"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Le divayisi ye-USB isivele ixhunyiwe noma iyaxhuma"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Linda idivayisi ye-USB yangaphambilini iqede ukunqamuka"
+
+msgid "Administrator permission was declined."
+msgstr "Imvume yomlawuli yenqatshiwe."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Ayikwazi ukuhlonza i-PC eyamukelayo."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Ukwabelana kungenzeka kusavuliwe. Hlola uhlu lwamadivayisi e-USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Ukudlulisela kukhanseliwe. Hlola ukuthi ukwabelana nge-USB kusavuliwe yini."
+
+msgid "Remote volume"
+msgstr "Ivolumu ekude"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Skrola phezulu"
+
+msgid "Scroll down"
+msgstr "Skrola phansi"
+
+msgid "Menu"
+msgstr "Imenyu"
+
+msgid "Show"
+msgstr "Bonisa"
+
+msgid "Absolute mouse mode"
+msgstr "Imodi yemawusi eqondile"
+
+msgid "Automatic"
+msgstr "Okuzenzakalelayo"
+
+msgid "Exit fullscreen"
+msgstr "Phuma esikrinini esigcwele"
+
+msgid "Hide log"
+msgstr "Fihla ilogi"
+
+msgid "Hide toolbar"
+msgstr "Fihla ibha yamathuluzi"
+
+msgid "Keyboard and navigation"
+msgstr "Ikhibhodi nokuzulazula"
+
+msgid "Next"
+msgstr "Okulandelayo"
+
+msgid "Previous"
+msgstr "Okwangaphambili"
+
+msgid "Recent apps"
+msgstr "Ama-app akamuva"
+
+msgid "Refresh Android screen"
+msgstr "Vuselela isikrini se-Android"
+
+msgid "Show all windows"
+msgstr "Bonisa wonke amawindi"
+
+msgid "Source size"
+msgstr "Usayizi womthombo"
+
+msgid "Stream resolution"
+msgstr "Ukucaca kokusakaza"
+
+msgid "Host video total"
+msgstr "Isamba sevidiyo yomsingathi"
+
+msgid "Host capture"
+msgstr "Ukuthwebula komsingathi"
+
+msgid "Host encode"
+msgstr "Ukubhalwa ngekhodi komsingathi"
+
+msgid "Host video frame time"
+msgstr "Isikhathi sefreyimu yevidiyo yomsingathi"
+
+msgid "Client video total"
+msgstr "Isamba sevidiyo yeklayenti"
+
+msgid "Client decode"
+msgstr "Ukuqaqwa yiklayenti"
+
+msgid "Client video frame time"
+msgstr "Isikhathi sefreyimu yevidiyo yeklayenti"
+
+msgid "Network latency"
+msgstr "Ukubambezeleka kwenethiwekhi"
+
+msgid "Host audio total"
+msgstr "Isamba somsindo womsingathi"
+
+msgid "Host audio encode"
+msgstr "Ukubhalwa ngekhodi komsindo womsingathi"
+
+msgid "Host audio frame time"
+msgstr "Isikhathi sefreyimu yomsindo womsingathi"
+
+msgid "Client audio total"
+msgstr "Isamba somsindo weklayenti"
+
+msgid "Client audio decode"
+msgstr "Ukuqaqwa komsindo weklayenti"
+
+msgid "Client audio frame time"
+msgstr "Isikhathi sefreyimu yomsindo weklayenti"
+
+msgid "AirDesk packet metrics"
+msgstr "Izilinganiso zamaphakethe e-AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Cela ukuphrinta i-PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Khetha i-PDF ozoyiphrinta ku-{host}"
+
+msgid "Send to remote printer"
+msgstr "Thumela kuphrinta ekude"
+
+msgid "PDF documents"
+msgstr "Amadokhumenti e-PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "I-PDF engavumelekile noma eshintshiwe. Khetha i-PDF yendawo efika ku-256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Umsebenzi wokuphrinta we-PDF usuqhubeka."
+
+msgid "Could not open the PDF chooser."
+msgstr "Ayikwazanga ukuvula isikhethi se-PDF."
+
+msgid "PDF print request queued."
+msgstr "Isicelo sokuphrinta i-PDF sibekwe emgqeni."
+
+msgid "PDF print request failed."
+msgstr "Isicelo sokuphrinta i-PDF sehlulekile."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Ukuphrinta ukude akutholakali kule seshini."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — I-PDF ekude"
+
+msgid "PDF submitted to the host print portal."
+msgstr "I-PDF ithunyelwe ku-print portal yomsingathi."
+
+msgid "Printing was cancelled on the host."
+msgstr "Ukuphrinta kukhanseliwe kumsingathi."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Ukuthunyelwa kwe-PDF yokuphrinta akuqinisekisiwe. Hlola umugqa wokuphrinta womsingathi ngaphambi kokuzama futhi."
+
+msgid "PDF handed to the host print handler."
+msgstr "I-PDF inikezwe isiphathi sokuphrinta somsingathi."
+
+msgid "No PDF was selected."
+msgstr "Ayikho i-PDF ekhethiwe."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "I-PDF ilondolozwe kumsingathi. Ukuphrinta akuqalanga."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Isithombe-skrini silondoloziwe: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Isithombe-skrini sehlulekile: ayikwazanga ukuthwebula ifreyimu yamanje"
+
+msgid "Could not save the screenshot."
+msgstr "Ayikwazanga ukulondoloza isithombe-skrini."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Ayikwazanga ukuqinisekisa isithombe-skrini esilondoloziwe."
+
+msgid "Could not save the screenshot details."
+msgstr "Ayikwazanga ukulondoloza imininingwane yesithombe-skrini."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Ayikwazanga ukukopishela isithombe-skrini ebhodini lokunamathisela."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Isithombe-skrini sikopishelwe ebhodini lokunamathisela"
+
+msgid "Could not open the captures folder."
+msgstr "Ayikwazanga ukuvula ifolda yokuthwetshuliwe."
+
+msgid "Captures folder opened"
+msgstr "Ifolda yokuthwetshuliwe ivuliwe"
+
+msgid "Recording started: {folder}"
+msgstr "Ukuqopha kuqalile: {folder}"
+
+msgid "Recording stopped"
+msgstr "Ukuqopha kumisiwe"
+
+msgid "Recording disabled by host policy"
+msgstr "Ukuqopha kukhutshazwe inqubomgomo yomsingathi"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Ukuqopha kumile: isabelo sediski seqiwe"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Ukuqopha kumile: ayikwazanga ukulondoloza ifreyimu"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Ukuqopha kumile: ayikwazanga ukubhala ifayela levidiyo"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Okokufaka okude akutholakali. Hlola ukufinyelela kwale akhawunti ku-/dev/uinput. I-AirDesk izama futhi njalo ngemizuzwana emi-5."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Okokufaka okude akutholakali. Hlola ukuthi imojula ye-uinput ilayishiwe. I-AirDesk izama futhi njalo ngemizuzwana emi-5."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Okokufaka okude akutholakali. Hlola ukufinyelela kwesibonisi se-X11. I-AirDesk izama futhi njalo ngemizuzwana emi-5."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Okokufaka okude akutholakali. I-AirDesk izama futhi njalo ngemizuzwana emi-5."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Le ndlela yokokufaka ekude ayitholakali. Hlola amasethingi okokufaka nenguqulo efakiwe."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Ayikwazi ukuthumela lokhu okudedelwe: khetha amafayela afika ku-256 anezindlela ezivumelekile."
+
+msgid "Unable to read the dropped file path."
+msgstr "Ayikwazi ukufunda indlela yefayela elidedelwe."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "kudingeka iseshini ye-Pro yedeskithophu exhunyiwe ukuze kubukwe konke amamonitha"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "umsingathi akakaqinisekisi amandla okubuka konke amamonitha"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Usayizi womthombo wokubuka konke amamonitha awutholakali"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Linda ukubuka konke amamonitha kwangaphambilini kubuyisele ukusakaza kwakho"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Linda ushintsho lwesibonisi lwamanje ngaphambi kokuvula ukubuka konke amamonitha"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Ukubuyiselwa kokusakaza kokubuka konke amamonitha kuphelelwe isikhathi; amasethingi alondoloziwe agciniwe"
+
+msgid "Monitor overview source request timed out"
+msgstr "Isicelo somthombo wokubuka konke amamonitha siphelelwe isikhathi"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Ukubuyiselwa kokusakaza kokubuka konke amamonitha kwehlulekile: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Ukubuka konke amamonitha akukwazanga ukubuyisela ukusakaza; amasethingi alondoloziwe agciniwe"
+
+msgid "Monitor overview window is not ready"
+msgstr "Iwindi lokubuka konke amamonitha alikalungi"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Linda ifreyimu yevidiyo yokuqala ngaphambi kokuvula ukubuka konke amamonitha"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Okokufaka kokubuka konke amamonitha akukwazanga ukuqaliswa"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Ukusakaza kokubuka konke amamonitha kwehlulekile: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Ukubuka konke amamonitha kulinde umsingathi abuyisele ukusakaza"
+
+msgid "No video"
+msgstr "Ayikho ividiyo"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ukwabelana ngesikrini akugunyazwanga. Nqamula wonke amaseshini akude, bese uxhuma futhi uvumele ukwabelana kule khompyutha."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ukwabelana ngesikrini kuphelile. Nqamula wonke amaseshini akude bese uxhuma futhi ukuze ucele ukwabelana futhi."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Isicelo sokwabelana ngesikrini siphelelwe isikhathi. Nqamula wonke amaseshini akude bese uxhuma futhi ukuze uzame futhi."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Ukwabelana ngewindi akutholakali. Hlola ukuthi ideskithophu yakho iyakusekela ukwabelana ngewindi elilodwa."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ukwabelana ngesikrini akutholakali. Hlola isevisi yokwabelana yedeskithophu, bese unqamula wonke amaseshini akude uxhume futhi."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Kulondolozwe ku-Downloads/AirDesk. Ibhodi lokunamathisela alishintshile."
+
+msgid "Client GPU display"
+msgstr "Isibonisi se-GPU yeklayenti"
+
+msgid "Current / limit"
+msgstr "Okwamanje / umkhawulo"
+
+msgid "Pending data"
+msgstr "Idatha elindile"
+
+msgid "In flight"
+msgstr "Iyadluliswa"
+
+msgid "Packet loss"
+msgstr "Ukulahleka kwamaphakethe"
+
+msgid "Sent / received"
+msgstr "Kuthunyelwe / kwamukelwe"
+
+msgid "Save logs here"
+msgstr "Londoloza amalogi lapha"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Ayikwazanga ukulondoloza amalogi. Khetha ifolda eyimfihlo eyingeyakho."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "I-PDF ifike ivela kukhompyutha ekude."
+
+msgid "Print on this computer…"
+msgstr "Phrinta kule khompyutha…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "I-PDF ithunyelwe ku-print portal yendawo."
+
+msgid "Local printing was cancelled."
+msgstr "Ukuphrinta kwendawo kukhanseliwe."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Ukuthunyelwa kokuphrinta akuqinisekisiwe. Hlola umugqa wokuphrinta wendawo ngaphambi kokuzama futhi."
+
+msgid "USB forwarding unavailable"
+msgstr "Ukudlulisela i-USB akutholakali"
+
+msgid "USB list unavailable"
+msgstr "Uhlu lwe-USB alutholakali"
+
+msgid "No local USB devices"
+msgstr "Awekho amadivayisi e-USB endawo"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Amasethingi → USB/IP → Faka i-USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Kule PC, vula Amasethingi → USB/IP ukuze uvule ukwabelana kwesikhashana."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Ukusethwa kwe-USB/IP kwehlulekile. Hlola isimo ku-Amasethingi → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Ayikwazanga ukuqinisekisa ukulethwa"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Hlola i-Downloads/AirDesk ku-PC ekude ngaphambi kokuthumela futhi."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Iskr"
+
+msgid "Screen"
+msgstr "Isikrini"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Ph"
+
+msgid "Front"
+msgstr "Phambili"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Em"
+
+msgid "Rear"
+msgstr "Emuva"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Emuva"
+
+msgid "Refresh video"
+msgstr "Vuselela ividiyo"
+
+msgid "View only"
+msgstr "Ukubuka kuphela"
+
+msgid "Select a text field before typing."
+msgstr "Khetha inkambu yombhalo ngaphambi kokuthayipha."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Umbhalo uthunyelwa lapho uqinisekiswa ku-Mac yakho."
+
+msgid "Two-way transfer limit"
+msgstr "Umkhawulo wokudlulisa nhlangothi zombili"
+
+msgid "File transfer limit"
+msgstr "Umkhawulo wokudluliswa kwamafayela"
+
+msgid "Remote printing for this session"
+msgstr "Ukuphrinta ukude kwale seshini"
+
+msgid "Allow automatic local printing"
+msgstr "Vumela ukuphrinta kwendawo okuzenzakalelayo"
+
+msgid "Video source"
+msgstr "Umthombo wevidiyo"
+
+msgid "Front camera"
+msgstr "Ikhamera yangaphambili"
+
+msgid "Rear camera"
+msgstr "Ikhamera yangemuva"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Okokufaka okude kumiswe isikhashana. Buyela kudeskithophu ye-Windows kumsingathi."
+
+msgid "The Windows desktop is active again."
+msgstr "Ideskithophu ye-Windows iyasebenza futhi."
+
+msgid "The stream resolution change got no response."
+msgstr "Ushintsho lokucaca kokusakaza alutholanga mpendulo."
+
+msgid "Could not change the stream resolution."
+msgstr "Ayikwazanga ukushintsha ukucaca kokusakaza."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Imodi yemawusi ye-gamepad ivuliwe"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Imodi yemawusi ye-gamepad ivaliwe"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Ayikwazanga ukushintsha ividiyo. Hlola imvume yekhamera yefoni nokutholakala kwayo."
+
+msgid "Reboot PC"
+msgstr "Qalisa kabusha i-PC"
+
+msgid "Restart remote PC"
+msgstr "Qala kabusha i-PC ekude"
+
+msgid "Running tasks will be closed."
+msgstr "Imisebenzi eqhubekayo izovalwa."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Isikhathi sokusetshenziswa siyaqhubeka nokubalwa ngenkathi iqala kabusha."
+
+msgid "Restart and reconnect"
+msgstr "Qala kabusha bese uxhuma futhi"
+
+msgid "Re:PC remote screen"
+msgstr "Isikrini esikude se-Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Vumela umsebenzisi okude asebenzise imiyalo yomlawuli kule seshini?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Chofoza u-Vumela kule PC noma ucindezele u-F8 kwikhibhodi yayo. I-Windows izocela ukugunyazwa komlawuli."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Uma kuqhubeka kwehluleka, elinye lamanethiwekhi kungenzeka alivumeli uxhumano oluqondile: zama enye inethiwekhi efana ne-hotspot yefoni, noma uvule i-IPv6 noma i-UPnP ku-router."

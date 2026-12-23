@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ps\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "آوټ پټ تاییدیږي"
+
+msgid "10-bit applied"
+msgstr "10-bit پلي شوی"
+
+msgid "Update the host app to use 10-bit."
+msgstr "د 10-bit کارولو لپاره د کوربه اپ تازه کړئ."
+
+msgid "Checking both devices"
+msgstr "دواړه وسیلې کتل کیږي"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "لومړی HEVC · 4:2:0 · SDR وټاکئ."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "دا وسیله 10-bit ډیکوډ/آوټ پټ نه شي کړای"
+
+msgid "Host cannot encode 10-bit"
+msgstr "کوربه 10-bit انکوډ نه شي کړای"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit په دې اتصال کې شتون نه لري."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit پلي نه شو · د بیا هڅې لپاره یې وټاکئ."
+
+msgid "Current output: 8-bit"
+msgstr "اوسنی آوټ پټ: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "د ویډیو آوټ پټ ته انتظار"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Waiting"
+msgstr "انتظار"
+
+msgid "Experimental"
+msgstr "ازمایښتي"
+
+msgid "Upscaling"
+msgstr "کچه لوړول"
+
+msgid "Only when window > video size"
+msgstr "یوازې کله چې کړکۍ > د ویډیو اندازه"
+
+msgid "Frame interpolation"
+msgstr "د چوکاټونو انټرپولیشن"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "د سکرین تازه کېدل باید د سټریم له FPS زیات وي"
+
+msgid "Up to 2× stream FPS"
+msgstr "د سټریم FPS تر 2× پورې"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS سرچینې ته اړتیا لري"
+
+msgid "Waits on a mostly static screen"
+msgstr "په اکثرو ولاړ سکرین انتظار کوي"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p یا ټیټ · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "ښايي د ښودنې ځنډ زیات کړي."
+
+msgid "Color format"
+msgstr "د رنګ بڼه"
+
+msgid "Unavailable"
+msgstr "شتون نه لري"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 په دواړو خواوو کې د هارډویر ملاتړ غواړي."
+
+msgid "Color depth"
+msgstr "د رنګ ژوروالی"
+
+msgid "8-bit color"
+msgstr "8-bit رنګ"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bit رنګ (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "دا سکرین ستاسو غوره رنګ بڼه ونه کارولای شوه. 8-bit 4:2:0 ته واوښت."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "دا سکرین په 8-bit 4:2:0 سټریم کیږي."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "دې سکرین ته په 8-bit 4:2:0 کې واوښتل نه شو."
+
+msgid "Could not switch to this display."
+msgstr "دې سکرین ته واوښتل نه شو."
+
+msgid "Pending"
+msgstr "ځنډېدلی"
+
+msgid "Applied"
+msgstr "پلی شوی"
+
+msgid "Requested"
+msgstr "غوښتل شوی"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "دواړه وسیلې · یوازې HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "د کوډېک یا 4:4:4 بدلولو مخکې 8-bit وټاکئ."
+
+msgid "Receive clipboard files"
+msgstr "د کلیپ بورډ فایلونه ترلاسه کړئ"
+
+msgid "Connected team members"
+msgstr "نښلول شوي د ټیم غړي"
+
+msgid "This connection has no team context"
+msgstr "دا اتصال د ټیم شرایط نه لري"
+
+msgid "No other team members are connected"
+msgstr "د ټیم بل غړی نه دی نښلول شوی"
+
+msgid " · Overview"
+msgstr " · کتنه"
+
+msgid "Back"
+msgstr "شاته"
+
+msgid "Auto"
+msgstr "اتومات"
+
+msgid "Fit"
+msgstr "سمون"
+
+msgid "Fit to view"
+msgstr "لید ته سمول"
+
+msgid "Close"
+msgstr "بندول"
+
+msgid "Close overview"
+msgstr "کتنه بنده کړئ"
+
+msgid "Display"
+msgstr "سکرین"
+
+msgid " · Waiting"
+msgstr " · انتظار"
+
+msgid " · View only"
+msgstr " · یوازې لیدل"
+
+msgid " · Active"
+msgstr " · فعال"
+
+msgid "Focus  ↗"
+msgstr "یوازې لید  ↗"
+
+msgid "Mute remote audio"
+msgstr "لیرې غږ غلی کړئ"
+
+msgid "Unmute remote audio"
+msgstr "لیرې غږ بیا فعال کړئ"
+
+msgid "Hide stats"
+msgstr "احصایې پټې کړئ"
+
+msgid "Native resolution"
+msgstr "اصلي ریزولوشن"
+
+msgid "Resolution"
+msgstr "ریزولوشن"
+
+msgid "Frame rate"
+msgstr "د چوکاټ کچه"
+
+msgid "Displays"
+msgstr "سکرینونه"
+
+msgid " online"
+msgstr " آنلاین"
+
+msgid "Switch here · new window on the right"
+msgstr "دلته واوړئ · ښي خوا نوې کړکۍ"
+
+msgid "Select a display in this window."
+msgstr "په دې کړکۍ کې سکرین وټاکئ."
+
+msgid "Monitor overview"
+msgstr "د مانیټرونو کتنه"
+
+msgid "Add virtual display"
+msgstr "مجازي سکرین اضافه کړئ"
+
+msgid "Add only"
+msgstr "یوازې اضافه"
+
+msgid "Add VDD in new window"
+msgstr "په نوې کړکۍ کې VDD اضافه کړئ"
+
+msgid "New window"
+msgstr "نوې کړکۍ"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "د دې اتصال لخوا اضافه شوي مجازي سکرین ID وټاکئ."
+
+msgid "Remove virtual display"
+msgstr "مجازي سکرین لرې کړئ"
+
+msgid "Refresh displays"
+msgstr "سکرینونه تازه کړئ"
+
+msgid "Extra display windows are available with Pro."
+msgstr "اضافي د سکرین کړکۍ له Pro سره شته."
+
+msgid "Organization & contract"
+msgstr "سازمان او تړون"
+
+msgid "Devices & team"
+msgstr "وسیلې او ټیم"
+
+msgid "My account"
+msgstr "زما حساب"
+
+msgid "Find USB devices"
+msgstr "USB وسیلې ومومئ"
+
+msgid "Exported on this PC"
+msgstr "په دې PC کې صادر شوی"
+
+msgid "Not available yet"
+msgstr "لا شتون نه لري"
+
+msgid "Connected"
+msgstr "نښلول شوی"
+
+msgid "Connecting"
+msgstr "نښلېدل"
+
+msgid "Connect"
+msgstr "نښلول"
+
+msgid "Disconnect USB device"
+msgstr "USB وسیله جلا کړئ"
+
+msgid "Organization"
+msgstr "سازمان"
+
+msgid "My computers"
+msgstr "زما کمپیوټرونه"
+
+msgid "Team computers · members · roles"
+msgstr "د ټیم کمپیوټرونه · غړي · رولونه"
+
+msgid "Seats · plan · billing"
+msgstr "سیټونه · پلان · بل"
+
+msgid "Plan & billing"
+msgstr "پلان او بل"
+
+msgid "Available with Pro"
+msgstr "له Pro سره شته"
+
+msgid "Multiple display windows"
+msgstr "څو د سکرین کړکۍ"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 رنګ"
+
+msgid "Screen recording"
+msgstr "د سکرین ثبتول"
+
+msgid "Explore Pro"
+msgstr "Pro وپېژنئ"
+
+msgid "Available with Teams"
+msgstr "له Teams سره شته"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · د ټیم مدیریت"
+
+msgid "Contract support"
+msgstr "د تړون ملاتړ"
+
+msgid "Deployment & support"
+msgstr "ځای پر ځای کول او ملاتړ"
+
+msgid "Support is subject to your contract."
+msgstr "ملاتړ ستاسو د تړون تابع دی."
+
+msgid "Send shortcut"
+msgstr "لنډلاره ولېږئ"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "نور وسایل"
+
+msgid "Show log"
+msgstr "لاګ وښایئ"
+
+msgid "Open captures folder"
+msgstr "د نیونو فولډر پرانیزئ"
+
+msgid "Video codec"
+msgstr "د ویډیو کوډېک"
+
+msgid "Statistics fields"
+msgstr "د احصایو ساحې"
+
+msgid "On"
+msgstr "فعال"
+
+msgid "Off"
+msgstr "بند"
+
+msgid "Quick settings"
+msgstr "چټک ترتیبات"
+
+msgid "2× interpolated"
+msgstr "2× انټرپولیټ شوی"
+
+msgid "Custom"
+msgstr "ګمرکي"
+
+msgid "Native sends the display's original pixels."
+msgstr "اصلي د سکرین اصلي پیکسلونه لېږي."
+
+msgid "Bitrate limit"
+msgstr "د بټ ریټ حد"
+
+msgid "Clipboard transfer rate"
+msgstr "د کلیپ بورډ لېږد سرعت"
+
+msgid "Video quality"
+msgstr "د ویډیو کیفیت"
+
+msgid "Bitrate"
+msgstr "بټ ریټ"
+
+msgid "Input & audio"
+msgstr "ان پټ او غږ"
+
+msgid "Mouse mode"
+msgstr "د موږک حالت"
+
+msgid "Absolute"
+msgstr "مطلق"
+
+msgid "Relative"
+msgstr "نسبي"
+
+msgid "Muted"
+msgstr "غلی"
+
+msgid "Open"
+msgstr "پرانیزئ"
+
+msgid "Privacy mode"
+msgstr "د محرمیت حالت"
+
+msgid "Hide host screen · local input allowed"
+msgstr "د کوربه سکرین پټ کړئ · ځایي ان پټ اجازه لري"
+
+msgid "Hide host screen · block local input"
+msgstr "د کوربه سکرین پټ کړئ · ځایي ان پټ بند کړئ"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ځایي خوشې کول: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "د کلیپ بورډ فایل شریکول"
+
+msgid "Send clipboard files"
+msgstr "د کلیپ بورډ فایلونه ولېږئ"
+
+msgid "File transfer list"
+msgstr "د فایل لېږد لیست"
+
+msgid "File transfer rate"
+msgstr "د فایل لېږد سرعت"
+
+msgid "Capture & statistics"
+msgstr "نیول او احصایې"
+
+msgid "Stop recording"
+msgstr "ثبتول ودروئ"
+
+msgid "Record screen"
+msgstr "سکرین ثبت کړئ"
+
+msgid "Copy screen"
+msgstr "سکرین کاپي کړئ"
+
+msgid "Capture screen"
+msgstr "سکرین ونیسئ"
+
+msgid "Hide statistics"
+msgstr "احصایې پټې کړئ"
+
+msgid "Show statistics"
+msgstr "احصایې وښایئ"
+
+msgid "More tools · statistics fields"
+msgstr "نور وسایل · د احصایو ساحې"
+
+msgid "Fullscreen"
+msgstr "بشپړ سکرین"
+
+msgid "Disconnect"
+msgstr "اتصال پرې کړئ"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "بند"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "له 1080p څخه پورته ریزولوشن، له 60 FPS څخه پورته چوکاټ کچې او 4:4:4 لپاره Pro غړیتوب ته اړتیا ده"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "براوزر پرانیستل نه شو. د امنیتي کتنې تڼۍ بیا هڅه وکړئ."
+
+msgid "Could not open browser. URL: "
+msgstr "براوزر پرانیستل نه شو. URL: "
+
+msgid "Connected computer"
+msgstr "نښلول شوی کمپیوټر"
+
+msgid "Terminal"
+msgstr "ترمینل"
+
+msgid "File explorer"
+msgstr "د فایل سپړونکی"
+
+msgid "Remote automation"
+msgstr "لیرې اتوماسیون"
+
+msgid "Remote tools"
+msgstr "لیرې وسایل"
+
+msgid "Default display"
+msgstr "ډیفالټ سکرین"
+
+msgid "Display "
+msgstr "سکرین "
+
+msgid " · Connected"
+msgstr " · نښلول شوی"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "د Windows کوربه خدمت لخوا د دې کمپیوټر ثبتېدو ته انتظار."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "د دې کمپیوټر د شریکولو ترتیب خوندي نه شو."
+
+msgid "Could not save debug mode."
+msgstr "د ډیبګ حالت خوندي نه شو."
+
+msgid "Could not save the app language. Please try again."
+msgstr "د اپ ژبه خوندي نه شوه. مهرباني وکړئ بیا هڅه وکړئ."
+
+msgid "Auto (account)"
+msgstr "اتومات (حساب)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "د کوربه لنډلارې شتون نه لري. د راتلونکو لیرې اتصالونو پای ته رسولو لپاره «شریکول ودروئ» وکاروئ."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "د کوربه لنډلارې شتون نه لري. بل د کیلیو ترکیب وازمویئ یا د سیسټم اجازې وګورئ."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "د لنډلارې نیول پیل نه شول. مهرباني وکړئ بیا هڅه وکړئ."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "د فایل لېږد لا دمخه روان دی. کله چې بشپړ شو بیا هڅه وکړئ."
+
+msgid "Failed stage: "
+msgstr "ناکامه مرحله: "
+
+msgid "Reason: "
+msgstr "لامل: "
+
+msgid "The process did not report a detailed reason."
+msgstr "پروسس تفصیلي لامل راپور نه کړ."
+
+msgid "Next step: "
+msgstr "راتلونکی ګام: "
+
+msgid "Error code: "
+msgstr "د تېروتنې کوډ: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "دا کمپیوټر د 30 ورځو پرته له بهر ته لیرې کارونې وروسته یوازې د کوربه په حالت کې دی. نورو کمپیوټرونو ته د نښلېدو لپاره دلته بیا ننوځئ. راتلونکي اتصالونه شته پاتې کیږي."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "د ثبتونو فولډر پرانیستل نه شو: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "لیرې ترتیبات ناسم دي"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "د ترتیباتو بدلون ځینو لیرې کړکیو ته ونه لېږل شو"
+
+msgid "Remote window settings match: {counts}"
+msgstr "د لیرې کړکۍ ترتیبات سمون خوري: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "د لیرې کړکۍ ترتیبات رد شول: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "د لیرې کړکۍ بټ ریټ پلي کېدل تایید نه شول: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "کوربه بل بټ ریټ حد پلي کړ: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "د لیرې کړکۍ ترتیبات تاییدیږي: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "د لیرې کړکۍ ترتیبات سمون خوري: {counts} — نه سمې کړکۍ انتظار کوي، رد شوي یا بیا نښلېدو ته اړتیا لري. هره د وسایلو پټه خپل اوسني ارزښتونه ښيي"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "دوه مانیټر اتصالونه له Pro یا لوړ پلانونو سره شته"
+
+msgid "Could not read network adapters."
+msgstr "د شبکې اډاپټرونه ونه لوستل شول."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "د مدیر اجازه اړینه ده. «اجازه» بیا هڅه وکړئ."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "لیرې بوټ چمتو · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe ویښول ښايي په BIOS/UEFI کې هم فعالولو ته اړتیا ولري."
+
+msgid "Install link sent to your account email."
+msgstr "د نصبولو لینک ستاسو د حساب بریښنالیک ته ولېږل شو."
+
+msgid "Could not send the install link. Try again later."
+msgstr "د نصبولو لینک ونه لېږل شو. وروسته بیا هڅه وکړئ."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "ستاسو انتخاب خوندي نه شو. راپور ورکول فعال نه شول. مهرباني وکړئ بیا هڅه وکړئ."
+
+msgid "Could not open browser: {url}"
+msgstr "براوزر پرانیستل نه شو: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "د کوربه لنډلارو کارولو لپاره په macOS ترتیباتو کې AirDesk ته Accessibility لاسرسی ورکړئ."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "د macOS کوربه لنډلارې F1 تر F20 فنکشن کیلۍ ملاتړ کوي."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "د کوربه لنډلارې ثبت نه شوې. د عملیاتي سیسټم اجازې وګورئ او بیا هڅه وکړئ."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "دا لنډلاره لا دمخه کارول کیږي. بل د کیلیو ترکیب وټاکئ."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "عملیاتي سیسټم دا لنډلاره ساتلې ده. بل د کیلیو ترکیب وټاکئ."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "د لنډلارې ترتیبات خوندي نه شول. مهرباني وکړئ بیا هڅه وکړئ."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "له کیلي سره Ctrl، Alt یا Meta شامل کړئ."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "دا لنډلاره پلې نه شوه. بل د کیلیو ترکیب وټاکئ."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "د مخکینۍ سکرین پاکول بند پاتې دي. نوي سکرین اتصالونه په لنډمهاله توګه شتون نه لري؛ ان پټ او ترمینل ناستې شته پاتې کیږي."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "کړنه بشپړه نه شوه. اتصال او د سیسټم اجازې وګورئ، بیا هڅه وکړئ."
+
+msgid "Authenticated user"
+msgstr "تصدیق شوی کاروونکی"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · لیرې اتصال"
+
+msgid "AirDesk remote access has started."
+msgstr "د AirDesk لیرې لاسرسی پیل شو."
+
+msgid "A remote connection has started."
+msgstr "لیرې اتصال پیل شو."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "د ټولو لیرې اتصالونو پای ته رسولو لپاره په دې PC کې {shortcut} کېکاږئ."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "کمپیوټر: {computer}\nکاروونکی: {account}"
+
+msgid "Dismiss"
+msgstr "رد کړئ"
+
+msgid "Restart"
+msgstr "بیا پیلول"
+
+msgid "Start when the computer starts"
+msgstr "کله چې کمپیوټر پیل شي پیل کړئ"
+
+msgid "Quit"
+msgstr "وتل"
+
+msgid "Turn off host service"
+msgstr "د کوربه خدمت بند کړئ"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — کوربه روان دی"
+
+msgid "Choose up to 16 files per send."
+msgstr "په هر لېږد کې تر 16 فایلونه وټاکئ."
+
+msgid "Loading…"
+msgstr "بارېږي…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "له / \\ : * ? \" < > | پرته سم نوم وکاروئ"
+
+msgid "Open a folder first."
+msgstr "لومړی فولډر پرانیزئ."
+
+msgid "There is nothing to send here."
+msgstr "دلته د لېږلو لپاره هیڅ نشته."
+
+msgid "Created"
+msgstr "جوړ شو"
+
+msgid "Renamed"
+msgstr "نوم بدل شو"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "دا ځای بار نه شو. لاره او د کوربه اجازې وګورئ."
+
+msgid "Preparing files…"
+msgstr "فایلونه چمتو کیږي…"
+
+msgid "Preparing download…"
+msgstr "ډاونلوډ چمتو کیږي…"
+
+msgid "Downloading…"
+msgstr "ډاونلوډیږي…"
+
+msgid "File sent"
+msgstr "فایل ولېږل شو"
+
+msgid "Transfer skipped"
+msgstr "لېږد پرېښودل شو"
+
+msgid "The source and destination are the same item."
+msgstr "سرچینه او هدف یو شان توکی دی."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "د فولډر میټاډاټا له 16 MiB زیات دی. کوچنۍ ډلې ولېږئ."
+
+msgid "There is not enough free space at the destination."
+msgstr "په هدف کې کافي خالي ځای نشته."
+
+msgid "Available space unknown"
+msgstr "شته ځای نامعلوم"
+
+msgid "free"
+msgstr "خالي"
+
+msgid "Download complete"
+msgstr "ډاونلوډ بشپړ شو"
+
+msgid "Cancelling…"
+msgstr "لغوه کیږي…"
+
+msgid "Transfer cancelled"
+msgstr "لېږد لغوه شو"
+
+msgid "Connection ended"
+msgstr "اتصال پای ته ورسېد"
+
+msgid "Folder"
+msgstr "فولډر"
+
+msgid "File"
+msgstr "فایل"
+
+msgid "Quick access"
+msgstr "چټک لاسرسی"
+
+msgid "Use a shorter file name filter."
+msgstr "لنډ د فایل نوم فلټر وکاروئ."
+
+msgid "Home"
+msgstr "کور"
+
+msgid "Desktop"
+msgstr "ډیسکټاپ"
+
+msgid "Documents"
+msgstr "اسناد"
+
+msgid "Downloads"
+msgstr "ډاونلوډونه"
+
+msgid "Pictures"
+msgstr "انځورونه"
+
+msgid "Music"
+msgstr "موسیقي"
+
+msgid "Videos"
+msgstr "ویډیوګانې"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "دا نوم لرونکی فایل لا دمخه شته. بل نوم وټاکئ."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "د فایل لاسرسی شتون نه لري. د کوربه اجازې وګورئ او ناسته بیا پرانیزئ."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "دې فولډر ته لاسرسی رد شو. په کوربه کې د فایل لاسرسي ته اجازه ورکړئ، بیا هڅه وکړئ."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "سرچینه د لېږد پر وخت بدله شوه. بیا یې ولېږئ."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "د فایلونو لېږدونه تاییدولو لپاره AirDesk په دواړو وسیلو کې تازه کړئ."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "د فایل تایید ناکام شو. هدف نه دی بدل شوی؛ بیا هڅه وکړئ."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "د تایید لپاره فایل ونه لوستل شو. لاسرسی وګورئ او بیا هڅه وکړئ."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "کوربه د فایل لاسرسی تایید نه کړ. دواړه کمپیوټرونه تازه کړئ او د کوربه اجازې وګورئ."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "سمبولیک لینکونه ملاتړ نه لري. اصلي فولډر وټاکئ."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "د فایل لېږد ناکام شو. ځای، اجازې او شته ظرفیت وګورئ."
+
+msgid "Original preserved at: {detail}"
+msgstr "اصلي ساتل شوی په: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} لېږل کیږي"
+
+msgid "Attention"
+msgstr "پاملرنه"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ان پټ له 16 KiB زیات دی او ونه لېږل شو."
+
+msgid "Closing"
+msgstr "بندیږي"
+
+msgid "Unable to initialize the terminal window."
+msgstr "د ترمینل کړکۍ پیل نه شوه."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ان پټ کتار نه شو. ناسته بنده او بیا پرانیزئ."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "د ترمینل اندازه ونه لېږل شوه. ناسته بنده او بیا پرانیزئ."
+
+msgid "Unable to send terminal response."
+msgstr "د ترمینل ځواب ونه لېږل شو."
+
+msgid "Unable to process terminal output."
+msgstr "د ترمینل آوټ پټ پروسس نه شو."
+
+msgid "Too many terminal responses."
+msgstr "د ترمینل ډېر ځوابونه."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "د کوربه په ترتیباتو کې لیرې ترمینل فعال کړئ."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "دا اتصال لیرې ترمینل ته د لاسرسي اجازه نه لري."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "په کوربه کې لیرې ترمینل بند شوی. ترتیبات یې وګورئ."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "د کوربه ترمینل پای ته ورسېد. دا کړکۍ بنده او بیا پرانیزئ."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ان پټ ښايي په نیمګړې توګه رسېدلی وي. آوټ پټ وګورئ او ناسته بیا پرانیزئ؛ قومانده په ړندو سترګو بیا مه لېږئ."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "د ترمینل تېروتنه. ناسته بنده او بیا پرانیزئ."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "د ترمینل آوټ پټ ضایع شو. ناسته بنده او بیا پرانیزئ."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "د ترمینل د اندازې بدلون تایید نه شو."
+
+msgid "Connection ended."
+msgstr "اتصال پای ته ورسېد."
+
+msgid "Terminal closed."
+msgstr "ترمینل بند شو."
+
+msgid "Terminal communication error."
+msgstr "د ترمینل د اړیکې تېروتنه."
+
+msgid "Terminal connection was lost."
+msgstr "د ترمینل اتصال له لاسه ووت."
+
+msgid "Switch windows"
+msgstr "کړکۍ بدلول"
+
+msgid "Privacy"
+msgstr "محرمیت"
+
+msgid "Two-way file transfer rate"
+msgstr "دوه اړخیز د فایل لېږد سرعت"
+
+msgid "Toolbar command"
+msgstr "د وسایلو د پټې قومانده"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "د محرمیت سکرین پوښ حالت تایید نه شو. بیا یې بندولو هڅه وکړئ."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "محرمیت فعال: د کوربه سکرین پټ دی. ځایي ان پټ اجازه لري"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "محرمیت بند: د کوربه سکرین بیا ښکاره شو"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "محرمیت فعال: د کوربه سکرین او ځایي ان پټ خوندي دي"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "محرمیت بند: د کوربه سکرین او ان پټ بیا ورګرځېدل"
+
+msgid "{action} applied"
+msgstr "{action} پلی شو"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: غوښتنه Windows خدمت ته ولېږل شوه"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "محرمیت د بل لیرې اتصال لخوا کارول کیږي یا خوشې کیږي"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: مخکینۍ قومانده لا پروسس کیږي. لږ وروسته بیا هڅه وکړئ"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "د محرمیت حالت د Pro حساب سره شته"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: کوربه په خپل اوسني چاپېریال کې دا ملاتړ نه کوي"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ناکام شو: د کوربه AirdeskService او د Windows د سافټویر SAS تګلاره چې Services ته اجازه ورکوي وګورئ"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: په کوربه کې پلی کول ناکام شو (د کوربه لاګ وګورئ)"
+
+msgid "Privacy mode is on"
+msgstr "د محرمیت حالت فعال دی"
+
+msgid "Privacy mode is off"
+msgstr "د محرمیت حالت بند دی"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: قومانده ونه لېږل شوه"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: کوربه ته انتظار"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: له کوربه ځواب نشته. د کوربه تازه نسخه/اتصال وګورئ (د پلي کېدو تایید شوی نه دی)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "خوندي شوی د سکرین حالت پلي نه شو؛ سکرین په اوسني حالت کې پرانیستل کیږي"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "د کوربه د سکرین حالت بدلون ناکام شو: ملاتړ شوي ریزولوشنونه او د تازه کېدو کچې وګورئ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "په انټرنټ لاره کې سټریم {fps} FPS دی، چې له 2x انټرپولیشن سره په 240 FPS ښودل کیږي."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS یوازې په ځایي شبکې (LAN) اتصال کې شته؛ په {fps} FPS سټریم کیږي."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "دا سکرین په {hz} Hz چلیږي؛ په {fps} FPS سټریم کیږي."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "د سکرین بدلول ځواب ورنه کړ، نو د ریزولوشن بدلون لغوه شو. مهرباني وکړئ بیا یې وټاکئ"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "8-bit رنګ وټاکئ او د کوډېک، 4:4:4 یا ډیکوډر بدلولو مخکې تایید ته انتظار وکړئ."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "سافټویر ډیکوډر له دې رینډرر سره شتون نه لري"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "د رینډرر بدلونونه له بیا نښلېدو وروسته پلي کیږي"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "د رینډرر {renderer} بدلون له بیا نښلېدو وروسته پلي کیږي"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "هارډویر انکوډینګ شتون نه لري، نو انکوډینګ CPU ته واوښت."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "مجازي سکرین فعال نه شو. په «ترتیبات > سکرین» کې «سکرین اضافه کړئ» وټاکئ."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD په لیرې کمپیوټر کې نصب نه دی. سکرین یې د GDI نیولو سره ښودل کیږي."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "په لیرې کمپیوټر کې AirDeskVDD شتون نه لري. سکرین یې د GDI نیولو سره ښودل کیږي."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD په لیرې کمپیوټر کې نصب نه دی"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "لیرې کمپیوټر د مجازي سکرینونو ملاتړ نه کوي"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "په لیرې کمپیوټر کې مجازي سکرین بدل نه شو"
+
+msgid "Relative mouse mode"
+msgstr "د موږک نسبي حالت"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: مطلق حالت ته واوړئ"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (شتون نه لري)"
+
+msgid "Custom {size}"
+msgstr "ګمرکي {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "اتومات"
+
+msgid "Default"
+msgstr "ډیفالټ"
+
+msgid "Display {index}"
+msgstr "سکرین {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "کلیپ بورډ لېږل کیږي... {percent}%"
+
+msgid "No video signal"
+msgstr "د ویډیو سګنال نشته"
+
+msgid "Unlimited"
+msgstr "بې حده"
+
+msgid "Connecting..."
+msgstr "نښلېدل..."
+
+msgid "Host blocked this screen"
+msgstr "کوربه دا سکرین بند کړی"
+
+msgid "The current capture path does not support local privacy"
+msgstr "اوسنۍ د نیولو لاره ځایي محرمیت ملاتړ نه کوي"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "محرمیت خوشې کیږي. لږ وروسته بیا هڅه وکړئ"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "د محرمیت پلي کولو وخت تېر یا لغوه شو"
+
+msgid "Unsupported file name: {detail}"
+msgstr "ناملاتړ شوی د فایل نوم: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "د لېږد پېژندونکی جوړ نه شو"
+
+msgid "File transfer encryption is not supported"
+msgstr "د فایل لېږد کوډ کول ملاتړ نه لري"
+
+msgid "SHA-256 initialization failed"
+msgstr "د SHA-256 پیل ناکام شو"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 ملاتړ نه لري"
+
+msgid "SHA-256 calculation failed"
+msgstr "د SHA-256 محاسبه ناکامه شوه"
+
+msgid "Not a valid absolute file path"
+msgstr "سمه مطلقه فایل لاره نه ده"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "سمبولیک لینکونه او لینک شوي فولډرونه نه شي لېږدېدای"
+
+msgid "Could not read the file"
+msgstr "فایل ونه لوستل شو"
+
+msgid "The file changed during the transfer"
+msgstr "فایل د لېږد پر وخت بدل شو"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "همدا لېږد په بل اتصال کې روان دی"
+
+msgid "The file list is too large or empty"
+msgstr "د فایلونو لیست ډېر لوی یا تش دی"
+
+msgid "Invalid file size"
+msgstr "ناسمه د فایل اندازه"
+
+msgid "The file is too large"
+msgstr "فایل ډېر لوی دی"
+
+msgid "Invalid file information"
+msgstr "د فایل ناسم معلومات"
+
+msgid "The total file size is too large"
+msgstr "د فایلونو ټوله اندازه ډېره لویه ده"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "تکراري د فایل نومونه، یا هغه نومونه چې یوازې د لویو او وړو تورو توپیر لري"
+
+msgid "Invalid folder structure"
+msgstr "د فولډر ناسم جوړښت"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "اتصال بند شو یا د فایل لېږد اجازه نشته"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "د فایل لېږد لغوه شو. د دوام لپاره بیا یې ولېږئ"
+
+msgid "Could not create a file transfer packet"
+msgstr "د فایل لېږد پاکټ جوړ نه شو"
+
+msgid "No file transfer path is available"
+msgstr "د فایل لېږد هیڅ لاره شتون نه لري"
+
+msgid "The file transfer path is not responding"
+msgstr "د فایل لېږد لاره ځواب نه ورکوي"
+
+msgid "File reception cancelled"
+msgstr "د فایل ترلاسه کول لغوه شول"
+
+msgid "The other PC could not save the file"
+msgstr "بل PC فایل خوندي نه شو کړای"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "د بل PC ترلاسه کېدو تایید ته انتظار ودرېد. د دوام لپاره بیا یې ولېږئ"
+
+msgid "Could not save the received file to disk"
+msgstr "ترلاسه شوی فایل ډیسک ته خوندي نه شو"
+
+msgid "The file list is nested too deeply"
+msgstr "د فایلونو لیست ډېر ژور ځالۍ دی"
+
+msgid "Invalid recovery identifier"
+msgstr "د بیا رغونې ناسم پېژندونکی"
+
+msgid "The saved transfer information does not match"
+msgstr "خوندي شوي د لېږد معلومات سمون نه خوري"
+
+msgid "Could not save the resume information"
+msgstr "د دوام معلومات خوندي نه شول"
+
+msgid "Invalid partial file"
+msgstr "ناسم نیمګړی فایل"
+
+msgid "Invalid file index"
+msgstr "د فایل ناسم اندکس"
+
+msgid "The file receive position does not match"
+msgstr "د فایل ترلاسه کولو ځای سمون نه خوري"
+
+msgid "Could not open the partial file"
+msgstr "نیمګړی فایل پرانیستل نه شو"
+
+msgid "Could not save the received file"
+msgstr "ترلاسه شوی فایل خوندي نه شو"
+
+msgid "Could not save an empty file"
+msgstr "تش فایل خوندي نه شو"
+
+msgid "The file did not arrive completely"
+msgstr "فایل بشپړ ونه رسېد"
+
+msgid "File verification failed. Send again to recover"
+msgstr "د فایل تایید ناکام شو. د بیا رغونې لپاره بیا یې ولېږئ"
+
+msgid "The file list has not been verified yet"
+msgstr "د فایلونو لیست لا تایید شوی نه دی"
+
+msgid "Some files are incomplete"
+msgstr "ځینې فایلونه نیمګړي دي"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "په دې PC کې دمخه داسې فایل شته چې همدې نوم ته حلیږي"
+
+msgid "Could not create the received folder"
+msgstr "ترلاسه شوی فولډر جوړ نه شو"
+
+msgid "Could not publish the received file"
+msgstr "ترلاسه شوی فایل خپور نه شو"
+
+msgid "Could not deliver the received files"
+msgstr "ترلاسه شوي فایلونه ونه سپارل شول"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "ترلاسه شوي فایلونه کلیپ بورډ ته ونه اېښودل شول"
+
+msgid "Another file transfer is in progress"
+msgstr "بل د فایل لېږد روان دی"
+
+msgid "The file list size or order is invalid"
+msgstr "د فایلونو د لیست اندازه یا ترتیب ناسم دی"
+
+msgid "Duplicate file list"
+msgstr "تکراري د فایلونو لیست"
+
+msgid "Invalid restart request"
+msgstr "د بیا پیل ناسمه غوښتنه"
+
+msgid "Could not reset the partial file"
+msgstr "نیمګړی فایل بیا تنظیم نه شو"
+
+msgid "Invalid save confirmation position"
+msgstr "د خوندي کولو ناسم تایید ځای"
+
+msgid "Unsupported file transfer request"
+msgstr "د فایل لېږد ناملاتړ شوې غوښتنه"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "د فایل ترلاسه کتار ډک دی. د دوام لپاره بیا یې ولېږئ"
+
+msgid "Could not save the recovery identifier"
+msgstr "د بیا رغونې پېژندونکی خوندي نه شو"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "خوندي شوی د بیا رغونې پېژندونکی ناسم دی"
+
+msgid "A file transfer is already in progress"
+msgstr "د فایل لېږد لا دمخه روان دی"
+
+msgid "The file list is too large"
+msgstr "د فایلونو لیست ډېر لوی دی"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "یوازې عادي فایلونه او فولډرونه لېږدېدای شي"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "تر 10,000 فایلونه او فولډرونه لېږدېدای شي"
+
+msgid "The source folder path changed"
+msgstr "د سرچینې فولډر لاره بدله شوه"
+
+msgid "Unsupported source name"
+msgstr "ناملاتړ شوی د سرچینې نوم"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "بل PC د دوام ناسم ځای راپور کړ"
+
+msgid "Could not open the file to send"
+msgstr "د لېږلو فایل پرانیستل نه شو"
+
+msgid "Invalid save confirmation response"
+msgstr "د خوندي کولو تایید ناسم ځواب"
+
+msgid "File transfer cancelled"
+msgstr "د فایل لېږد لغوه شو"
+
+msgid "Invalid file save confirmation response"
+msgstr "د فایل خوندي کولو تایید ناسم ځواب"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "د فولډرونو لېږلو لپاره په دواړو PC کې اپ وروستۍ نسخې ته تازه کړئ"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "له 10 څخه ډېر فایلونه. د لېږلو مخکې یې په ZIP کې کمپرس کول سپارښتل کیږي. ټاکل شوي: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} فایل/فولډر خوندي شول · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "فایلونه لېږل کیږي…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "فایلونه ولېږل شول. زاړه ملګري ښايي خوندي کېدل تایید نه کړي · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "هیڅ د فایل لېږد پیل نه شو. وګورئ چې فایلونه په کوربه کې کاپي شوي دي."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "هیڅ فایل ونه موندل شو. په کوربه کې فایلونه کاپي کړئ او بیا هڅه وکړئ."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "د کوربه کلیپ بورډ ونه لوستل شو. فایلونه بیا کاپي کړئ او بیا هڅه وکړئ."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "کوربه کاپي شويو فایلونو ته لاسرسی ونه شو کړای. د فایل اجازې وګورئ."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "په هر لېږد کې اعظمي 256 فایلونه یا فولډرونه وټاکئ."
+
+msgid "Sign in on the host and try again."
+msgstr "په کوربه کې ننوځئ او بیا هڅه وکړئ."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "کوربه د فایل لېږد پیل نه شو کړای. بیا هڅه وکړئ."
+
+msgid "Requested clipboard files from the host"
+msgstr "له کوربه د کلیپ بورډ فایلونه وغوښتل شول"
+
+msgid "Could not request clipboard files"
+msgstr "د کلیپ بورډ فایلونه ونه غوښتل شول"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "کلیپ بورډ یوازې نښلول شوي لیرې PC ته لېږل کېدای شي"
+
+msgid "The file transfer connection was closed"
+msgstr "د فایل لېږد اتصال بند شو"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "بل PC د فولډر لېږد ملاتړ نه کوي. «د ZIP په توګه ولېږئ» وټاکئ."
+
+msgid "Files received. Ready to paste"
+msgstr "فایلونه ترلاسه شول. پېسټ کولو ته چمتو"
+
+msgid "Verifying received files…"
+msgstr "ترلاسه شوي فایلونه تاییدیږي…"
+
+msgid "Receiving files…"
+msgstr "فایلونه ترلاسه کیږي…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "په لیرې PC کې خوندي کول تاییدیږي… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "فولډر پرانیزئ"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "د سکرین ثبتول Pro یا لوړ پلان غواړي"
+
+msgid "Timed out checking the privacy connection"
+msgstr "د محرمیت اتصال کتلو وخت تېر شو"
+
+msgid "Privacy mode was turned off locally"
+msgstr "د محرمیت حالت په ځایي توګه بند شو"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "د محرمیت سکرین پوښ پلي نه شو. د Windows تېروتنه: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "دا تایید نه شو چې د محرمیت سکرین پوښ لرې شوی"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "دا تایید نه شو چې د محرمیت سکرین پوښ لرې شوی: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "د محرمیت حالت د Windows خدمت له لارې د شریکولو پر وخت شته"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "دا کوربه عملیاتي سیسټم د ځایي سکرین محرمیت ملاتړ نه کوي"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "د محرمیت اتصال ختم شو، نو سکرین پوښ لرې شو"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "محرمیت بند شو ځکه سکرین پوښ له نیولو نه شو ایستل کېدای"
+
+msgid "No monitor is available for the screen cover"
+msgstr "د سکرین پوښ لپاره هیڅ مانیټر شتون نه لري"
+
+msgid "Could not create the screen cover window"
+msgstr "د سکرین پوښ کړکۍ جوړه نه شوه"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "د ننوتلو ناسته بدله شوه، نو سکرین پوښ لرې شو"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "د مانیټر ترتیب بدل شو، نو سکرین پوښ لرې شو"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "د AirDesk د محرمیت حالت\nیوازې سکرین پټ دی · کیبورډ او موږک ان پټ اجازه لري\nد بندولو لپاره: د لیرې وسایلو په پټه کې د محرمیت حالت بند کړئ"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del یوازې په هغو کوربو کې شته چې مالک یې AirdeskService دی"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: د Windows د سافټویر SAS تګلاره باید Services ته اجازه ورکړي"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del یوازې د Windows خدمت کوربو کې ملاتړ لري"
+
+msgid "Allow remote file access"
+msgstr "لیرې فایل لاسرسي ته اجازه ورکړئ"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ته لاسرسی ونه شو: {folders}. دا فولډرونه په System Settings → Privacy & Security → Files & Folders کې اجازه کړئ. ترمینل لاسرسی فعال پاتې دی؛ د فایلونو لټون او قوماندې یوازې هغه ځایونه کارولای شي چې تاسو یې اجازه ورکوئ. Full Disk Access د نورو خوندي ځایونو لپاره اختیاري دی او باید تاسو یې په System Settings کې فعال کړئ."
+
+msgid "Files & Folders settings"
+msgstr "د Files & Folders ترتیبات"
+
+msgid "Later"
+msgstr "وروسته"
+
+msgid "Full Disk Access settings"
+msgstr "د Full Disk Access ترتیبات"
+
+msgid "Permission needed for file transfer"
+msgstr "د فایل لېږد لپاره اجازه اړینه ده"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk ستاسو د Downloads فولډر (Downloads/AirDesk) له لارې فایلونه لېږي او ترلاسه کوي. په System Settings → Privacy & Security → Files & Folders کې AirDesk ته Downloads اجازه ورکړئ."
+
+msgid "Open settings"
+msgstr "ترتیبات پرانیزئ"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "دا کوډ، ناکامه مرحله او تفصیلي لامل راپور کړئ."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "خپل د ننوتلو تفصیلات وګورئ او بیا ننوځئ."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "د کوربه لاسرسی، کچه او د تایید ترتیبات د هغه له مالک سره وګورئ."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "د API ځواب او د AirDesk سرور سره اتصال وګورئ، بیا هڅه وکړئ."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "د کمپیوټرونو لیست تازه کړئ او وګورئ چې کوربه آنلاین دی او شریکیږي."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "د کوربه مالک ته ووایئ چې د اتصال غوښتنه وګوري او بیا هڅه وکړئ."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "کله چې د کوربه مالک د غوښتنې تاییدولو لپاره شته وي، بیا هڅه وکړئ."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "د ځواب لامل ثبت کړئ او وګورئ چې اپ او سرور نسخې مطابقت لري."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "په همدې شبکه د دې کمپیوټر په کارولو د بریښنالیک تایید لینک پرانیزئ، بیا ننوځئ. لینک 15 دقیقې اعتبار لري."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "د تایید بریښنالیک ونه لېږل شو. لږ انتظار وکړئ او بیا ننوځئ."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "د نورو کمپیوټرونو سره د نښلېدو لپاره په دې کمپیوټر کې بیا ننوځئ. راتلونکي اتصالونه شته پاتې کیږي."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "ستاسو ننوتل ختم شوي. مهرباني وکړئ بیا ننوځئ."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "د دې کمپیوټر نېټه او وخت وګورئ، د سیسټم ساعت همغږی کړئ، بیا هڅه وکړئ."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "په دواړو PC کې د LAN موندنه او د STUN/NAT مشاهدې وګورئ. یوازې د STUN ناکامي دا نه ثابتوي چې UDP بند دی."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "په دواړو PC کې کوربه، لاره او د اپ ځانګړي UDP فایروال قواعد وګورئ."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "د punch پلټنو وروسته د مستقیم UDP اتصال هڅې وخت تېر شو. بیا هڅه وکړئ او د دواړو وسیلو د اتصال لاګونه او شبکې ترتیبات پرتله کړئ. د وخت تېرېدل د هغې لامل یا مسؤله وسیله نه پېژني."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "د دواړو خواوو د handshake او هویت لاګونه وګورئ، بیا هڅه وکړئ."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "د کوربه هویت او د ناستې اجازه تایید کړئ. د سرټیفیکیټ تایید مه پرېږدئ."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "وګورئ چې کوم ځایي پروسس غوښتل شوی UDP پورټ لري او له شته پورټ سره بیا هڅه وکړئ."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "وګورئ چې کوربه درېدلی یا یوه شبکه بدله شوې، بیا ونښلئ."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "د لیرې ناستې اجازه ختمه یا لغوه شوې. د لاسرسي بیا تاییدولو لپاره بیا ونښلئ."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "په تفصیلي لامل کې د کلاینټ GPU ډرایور او رینډرر بیک اینډ وګورئ."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "د کلاینټ کوډېک رنټایم او GPU ملاتړ وګورئ؛ ملاتړ شوی کوډېک او پیکسل بڼه وازمویئ."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "په کوربه کې ټاکل شوی سکرین، د سکرین نیولو اجازه او د نیولو بیک اینډ وګورئ."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "د کوربه انکوډر رنټایم او ډرایور وګورئ؛ له ملاتړ شوي ریزولوشن، کوډېک او HDR ترتیباتو سره بیا هڅه وکړئ."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "د کوربه VDD ډرایور، د سکرین ټوپولوژي او د ADD/SELECT تایید وګورئ."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "د کوربه د نیولو/انکوډ/لېږلو شمېرونکي د کلاینټ د ترلاسه کولو شمېرونکو سره پرتله کړئ."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "په کلاینټ کې د پاکټ ضایع کېدو، چوکاټ راټولولو او زاړه چوکاټ شمېرونکي وګورئ."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "د راټول شويو او ډیکوډ شويو چوکاټونو شمېرونکي پرتله کړئ او د ډیکوډر تېروتنه وګورئ."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "د رینډر شويو چوکاټونو شمېرونکي، د کلاینټ کړکۍ او د GPU ښودنې تېروتنې وګورئ."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "د غږ وسیلې ټاکنه، اجازې او د نیولو/غږولو تېروتنه وګورئ."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "د ان پټ اجازې او د کوربه متقابل ان پټ مرستندوی وګورئ."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "د کوربه ViGEmBus ډرایور او د مجازي کنټرولر د اتصال پایله وګورئ."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "هغه اجازه چې په لامل کې نومول شوې د OS په ترتیباتو کې ورکړئ، بیا هڅه وکړئ."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "وګورئ چې نصب شوی اجرایي فایل او رنټایم فایلونه شته."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "د ماشوم پروسس لاګ او د کریش راپور راټول کړئ؛ وروستۍ مرحله یوازې مشاهده ده."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "وروستۍ مرحله او د هغې شمېرونکي وګورئ؛ د بیا هڅې مخکې ماشوم پروسس وګورئ."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "د ترتیب ارزښت، د وسیلې ملاتړ او د کوربه تایید وګورئ."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "د ذخیرې ځای او د AirDesk د حالت ډایرکټرۍ ته لاسرسی وګورئ."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "د کوربه خدمت/پروسس لاګ او د پیل ناکامه شوې برخه وګورئ."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "مرحله راپور شوې نه ده"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "د لیرې کړکۍ پیلول"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "د ننوتلو تایید"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "د کوربه لټون"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "د شبکې د لارې موندنه"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "د سرور د ناستې اجازه"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "د کوربه تایید"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "د کوربه د هویت تایید"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "مستقیم UDP اتصال / خوندي handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "د لیرې کړکۍ پیل"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "د ویډیو ډیکوډر پیل"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "د غږ پیل"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "د ان پټ پیل"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "د مجازي سکرین ټاکنه"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "لومړی ویډیو پاکټ"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "د ویډیو چوکاټ بیا راټولول"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "لومړی ډیکوډ شوی چوکاټ"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "د لومړي چوکاټ ښودنه"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "سټریمینګ"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "د لاګونو لېږل د HTTPS API پتې ته اړتیا لري. د سرور ترتیب وګورئ."
+
+msgid "Check your sign-in and try again."
+msgstr "خپل ننوتل وګورئ او بیا هڅه وکړئ."
+
+msgid "Too many reports. Please try again later."
+msgstr "ډېر راپورونه. مهرباني وکړئ وروسته بیا هڅه وکړئ."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "اپلوډ ډېر لوی دی. دا کړکۍ بنده کړئ او نوی راپور چمتو کړئ."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "سرور دا راپور یا د موافقې نسخه تایید نه کړای شوه. اپ تازه کړئ او بیا هڅه وکړئ."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "په دې سرور کې د لاګ سپارل شتون نه لري. وروسته بیا هڅه وکړئ."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "سپارل تایید نه شول. خپل اتصال وګورئ او بیا هڅه وکړئ. راپور ښايي دمخه رسېدلی وي."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "هیڅ اپ لاګ ونه موندل شو. ستونزه بیا جوړه کړئ او دا کړکۍ بیا پرانیزئ."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "لاګونه چمتو نه شول. دا کړکۍ بنده کړئ او بیا هڅه وکړئ."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "براوزر پرانیستل نه شو. {url} ته ورشئ."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "تشریح د UTF-8 په 1,000 بایټونو کې وساتئ."
+
+msgid "Logs exceed the upload limit."
+msgstr "لاګونه د اپلوډ له حد زیات دي."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "د ملاتړ معلومات خوندي نه شول.\n\nپورټیبل فایل عادي د لیکلو وړ فولډر ته، لکه Desktop، ولېږدوئ او بیا یې وچلوئ. که ستونزه دوام ومومي، لاندې د وتلو کوډ ملاتړ ته ورکړئ."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk ملاتړ دمخه له دې فولډر چلیږي.\n\nپرانیستې کړکۍ ته یې راشئ. د بیا پیلولو لپاره، د بیا چلولو مخکې له هغې کړکۍ شته پروګرام بند کړئ."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk ملاتړ له ناڅاپي تېروتنې سره مخ شو.\n\nدا کړکۍ بنده کړئ او AirDesk ملاتړ بیا وچلوئ. که ستونزه دوام ومومي، لاندې د وتلو کوډ ملاتړ ته ورکړئ."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk ملاتړ پیل نه شو.\n\nدا کړکۍ بنده کړئ، له رسمي ویب پاڼې پورټیبل فایل بیا ډاونلوډ کړئ او وچلوئ. که ستونزه دوام ومومي، لاندې د وتلو کوډ ملاتړ ته ورکړئ."
+
+msgid "Exit code: {code}"
+msgstr "د وتلو کوډ: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "کوربه سره اتصال پای ته ورسېد"
+
+msgid "Product feature approval is turned off."
+msgstr "د محصول د ځانګړنې تایید بند دی."
+
+msgid "Ad · {sponsor}"
+msgstr "اعلان · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "نور معلومات  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · اعلان"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "د 9 عددي AirDesk شمېره دننه کړئ."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "شمېره ونه موندل شوه یا تاسو د نښلېدو اجازه نه لرئ."
+
+msgid "Computer not found."
+msgstr "کمپیوټر ونه موندل شو."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "کوربه په دې د چوکاټ کچه ویډیو نه شي لېږلی؛ اوسنۍ د چوکاټ کچه ساتل کیږي"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "کوربه په غوښتل شوې د چوکاټ کچه ویډیو نه شي لېږلی؛ ټیټه کچه کارول کیږي"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "دا د چوکاټ کچه د هر لیدونکي لپاره Pro غواړي؛ اوسنۍ کچه ساتل کیږي"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk ته اجازه"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk لیست ته کش کړئ"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "آیکن په System Settings کې د اپ په لیست پرېږدئ، بیا سویچ یې فعال کړئ."
+
+msgid "More options"
+msgstr "نور اختیارونه"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "اتومات هغه کوډېک ټاکي چې دواړه وسیلې یې په هارډویر کې ملاتړ کوي: HEVC، بیا AV1، بیا H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "اتومات"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "بند: د سکرین تازه کېدل باید لږترلږه د سټریم د FPS 2x وي"
+
+msgid "Off: video is larger than 1080p"
+msgstr "بند: ویډیو له 1080p لویه ده"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "بند: 8-bit SDR ویډیو ته اړتیا ده"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "بند: د سټریم FPS باید 30-120 وي"
+
+msgid "Off: display clock unavailable"
+msgstr "بند: د سکرین ساعت شتون نه لري"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "لیرې PC ننوتلي ډیسکټاپ ته اوړي. بیا نښلېدل..."
+
+msgid "Up to 4× stream FPS"
+msgstr "د سټریم FPS تر 4× پورې"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K یا ټیټ · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "بند: ویډیو له 4K لویه ده"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "تر هغه LS1 کاروي چې ډرایور یې ومني"
+
+msgid "Not allowed on this computer:"
+msgstr "په دې کمپیوټر کې اجازه نشته:"
+
+msgid "keyboard and mouse"
+msgstr "کیبورډ او موږک"
+
+msgid "audio"
+msgstr "غږ"
+
+msgid "clipboard"
+msgstr "کلیپ بورډ"
+
+msgid "file transfer"
+msgstr "د فایل لېږد"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ځینې توکي ړنګ نه شول. د پاتې شويو لیدلو لپاره تازه کړئ."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "توکی ړنګ نه شو. ښايي په بل پروګرام کې پرانیستی وي."
+
+msgid "This folder has too many items for this action."
+msgstr "دا فولډر د دې کړنې لپاره ډېر توکي لري."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "د دې کړنې کارولو لپاره په کوربه کې AirDesk تازه کړئ."
+
+msgid "This file is not text and cannot be edited."
+msgstr "دا فایل متن نه دی او نه شي سمېدای."
+
+msgid "This file's text encoding is not supported."
+msgstr "د دې فایل د متن انکوډینګ ملاتړ نه لري."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "له 64 MiB لوی فایلونه نه شي سمېدای."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "ځینې حروف د دې فایل په انکوډینګ کې نه شي خوندي کېدای."
+
+msgid "Choose a file."
+msgstr "فایل وټاکئ."
+
+msgid "Deleting…"
+msgstr "ړنګیږي…"
+
+msgid "Deleted"
+msgstr "ړنګ شو"
+
+msgid "Deleted {count} items"
+msgstr "{count} توکي ړنګ شول"
+
+msgid "Duplicating…"
+msgstr "نقل جوړیږي…"
+
+msgid "Duplicated as {name}"
+msgstr "د {name} په توګه نقل شو"
+
+msgid "Opening…"
+msgstr "پرانیستل کیږي…"
+
+msgid "Saving…"
+msgstr "خوندي کیږي…"
+
+msgid "Saved"
+msgstr "خوندي شو"
+
+msgid "Another file operation is running."
+msgstr "بل د فایل عملیات روان دي."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "کرښه {line}/{lines}، ستون {column}"
+
+msgid "The cut buffer is empty"
+msgstr "د پرې کولو بفر تش دی"
+
+msgid "Nothing to undo"
+msgstr "د ناکړلو لپاره هیڅ نشته"
+
+msgid "Nothing to redo"
+msgstr "د بیا کولو لپاره هیڅ نشته"
+
+msgid "Not found"
+msgstr "ونه موندل شو"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} ځایونه بدل شول"
+
+msgid "Enter a line number"
+msgstr "د کرښې شمېره دننه کړئ"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "د لېږلو لپاره فایلونه د لیرې کمپیوټر برخې ته پرېږدئ."
+
+msgid "Remote computer"
+msgstr "لیرې کمپیوټر"
+
+msgid "This computer"
+msgstr "دا کمپیوټر"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "د مدیر اجازه رد شوه. د ویښولو ترتیبات بدل نه شول."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows لا هم د ویښولو ترتیبات پلي کوي. لږ وروسته بیا وګورئ."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "د ویښولو ترتیبات بدل نه شول. بیا هڅه وکړئ یا یې په Device Manager کې فعال کړئ."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "د مدیر اجازه رد شوه. خدمت بدل نه شو."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "اجازه رد شوه. د ننوتلو پر وخت پیل بدل نه شو."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "د AirDesk خدمت نصب نه شو. بیا هڅه وکړئ یا AirDesk بیا نصب کړئ."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "د AirDesk خدمت لرې نه شو. بیا هڅه وکړئ."
+
+msgid "Could not change start on login."
+msgstr "د ننوتلو پر وخت پیل بدل نه شو."
+
+msgid "AirDesk service installed"
+msgstr "د AirDesk خدمت نصب شو"
+
+msgid "AirDesk service removed"
+msgstr "د AirDesk خدمت لرې شو"
+
+msgid "Start on login turned on"
+msgstr "د ننوتلو پر وخت پیل فعال شو"
+
+msgid "Start on login turned off"
+msgstr "د ننوتلو پر وخت پیل بند شو"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "د Windows مدیر اجازه رد شوه، نو تازه نسخه نصب نه شوه. AirDesk به تر هغه بیا ونه پوښتي چې تاسو «بیا هڅه وکړئ» وټاکئ یا AirDesk بیا پیل کړئ."
+
+msgid "This computer is already online."
+msgstr "دا کمپیوټر دمخه آنلاین دی."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "د ویښولو غوښتنه AirDesk وسیلې ته ورسېده. د کمپیوټر له پیلېدو وروسته یې حالت وګورئ."
+
+msgid "Last device activity"
+msgstr "د وسیلې وروستی فعالیت"
+
+msgid "Remote boot"
+msgstr "لیرې بوټ"
+
+msgid "Unknown"
+msgstr "نامعلوم"
+
+msgid "{ext} file"
+msgstr "{ext} فایل"
+
+msgid "{count} items"
+msgstr "{count} توکي"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} فایلونه او {folders} فولډرونه. ټوله اندازه: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "لیرې کمپیوټر دې فولډر ته لاسرسی بند کړی. په Mac کې، په هغه کمپیوټر کې په System Settings → Privacy & Security → Files & Folders (یا Full Disk Access) کې AirDesk ته اجازه ورکړئ."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS دې فولډر ته لاسرسی بند کړی. په System Settings → Privacy & Security → Files & Folders (یا Full Disk Access) کې AirDesk ته اجازه ورکړئ، بیا تازه کړئ."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "په دې کمپیوټر کې دې فولډر ته لاسرسی رد شو."
+
+msgid "CCTV view"
+msgstr "CCTV لید"
+
+msgid "Exit CCTV view"
+msgstr "له CCTV لید ووځئ"
+
+msgid "{count} computers"
+msgstr "{count} کمپیوټرونه"
+
+msgid "USB sharing service unavailable."
+msgstr "د USB شریکولو خدمت شتون نه لري."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "په دې PC کې USB/IP صادرونکی وګورئ."
+
+msgid "No USB devices are shared on this PC."
+msgstr "په دې PC کې هیڅ USB وسیله شریکه شوې نه ده."
+
+msgid "Share a device, then search again."
+msgstr "وسیله شریکه کړئ، بیا یې ولټوئ."
+
+msgid "Shared on this PC"
+msgstr "په دې PC کې شریک"
+
+msgid "Shared on the remote PC"
+msgstr "په لیرې PC کې شریک"
+
+msgid "Send to remote"
+msgstr "لیرې ته ولېږئ"
+
+msgid "Use on this PC"
+msgstr "په دې PC کې وکاروئ"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "د لیرې USB ترلاسه کول شتون نه لري."
+
+msgid "Searching the remote PC…"
+msgstr "لیرې PC لټول کیږي…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "د لیرې USB شریکول شتون نه لري."
+
+msgid "Search to check the remote PC."
+msgstr "د لیرې PC کتلو لپاره ولټوئ."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "په لیرې PC کې هیڅ USB وسیله شریکه شوې نه ده."
+
+msgid "Other USB devices on this PC"
+msgstr "په دې PC کې نورې USB وسیلې"
+
+msgid "This PC"
+msgstr "دا PC"
+
+msgid "Remote PC"
+msgstr "لیرې PC"
+
+msgid "Searching this PC…"
+msgstr "دا PC لټول کیږي…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "په لیرې PC کې نورې USB وسیلې"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "په لیرې PC کې د Windows ډیسکټاپ قفل خلاص کړئ."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "لیرې USB د ان پټ او فایل لېږد اجازو ته اړتیا لري."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "لیرې PC د USB وسیلو موندنې ملاتړ نه کوي."
+
+msgid "Remote USB search timed out."
+msgstr "د لیرې USB لټون وخت تېر شو."
+
+msgid "Remote USB search failed."
+msgstr "د لیرې USB لټون ناکام شو."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "نښلول شوې وسیلې په لیرې PC کې نوې AirDesk ته اړتیا لري."
+
+msgid "Share a device locally to send it."
+msgstr "د لېږلو لپاره وسیله په ځایي توګه شریکه کړئ."
+
+msgid "{count} more USB devices"
+msgstr "{count} نورې USB وسیلې"
+
+msgid "USB devices"
+msgstr "USB وسیلې"
+
+msgid "USB device"
+msgstr "USB وسیله"
+
+msgid "Refresh"
+msgstr "تازه کړئ"
+
+msgid "Forwarding"
+msgstr "رسول کیږي"
+
+msgid "Release device"
+msgstr "وسیله خوشې کړئ"
+
+msgid "This PC → Remote PC"
+msgstr "دا PC → لیرې PC"
+
+msgid "Remote PC → This PC"
+msgstr "لیرې PC → دا PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "د دې PC د USB وسیلو کتلو لپاره تازه کړئ."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "د لیرې PC د USB وسیلو کتلو لپاره تازه کړئ."
+
+msgid "Share a device, then refresh."
+msgstr "وسیله شریکه کړئ، بیا تازه کړئ."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "که نشته، په دې PC کې USB/IP نصب کړئ."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "که نشته، په لیرې PC کې USB/IP نصب کړئ."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "ترتیبات → کوربه توب → USB/IP نصب کړئ"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "په دې PC کې، د لنډمهاله شریکولو فعالولو لپاره په «ترتیبات → کوربه توب» کې USB/IP وګورئ."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "ترلاسه کوونکی PC USB/IP ته اړتیا لري."
+
+msgid "Share and send"
+msgstr "شریک او ولېږئ"
+
+msgid "Not shared"
+msgstr "شریک نه دی"
+
+msgid "Preparing USB device…"
+msgstr "USB وسیله چمتو کیږي…"
+
+msgid "Reconnect this session"
+msgstr "دا ناسته بیا ونښلوئ"
+
+msgid "Reconnecting"
+msgstr "بیا نښلېدل"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "مالک ته ووایئ چې په لیرې PC کې یې شریک کړي."
+
+msgid "USB permissions required."
+msgstr "د USB اجازې اړینې دي."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ان پټ، کیبورډ، موږک او فایل لېږد"
+
+msgid "Cancel"
+msgstr "لغوه کړئ"
+
+msgid "Send as mic"
+msgstr "د مایک په توګه ولېږئ"
+
+msgid "The whole USB device moves."
+msgstr "ټوله USB وسیله لېږدیږي."
+
+msgid "Sets the remote default input."
+msgstr "د لیرې ډیفالټ ان پټ ټاکي."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB مایکروفون د لیرې ډیفالټ ان پټ په توګه نښلول شو."
+
+msgid "Share microphone"
+msgstr "مایکروفون شریک کړئ"
+
+msgid "Stop sharing microphone"
+msgstr "د مایکروفون شریکول ودروئ"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "دا مایکروفون له لیرې PC سره شریکیږي."
+
+msgid "Microphone sharing stopped."
+msgstr "د مایکروفون شریکول ودرېدل."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "په کوربه کې د مایکروفون ترلاسه کول وګورئ. Windows ته AirDesk USB/IP پکار دی."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "د خپل مایکروفون شریکولو لپاره په کوربه کې AirDesk تازه کړئ."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "د مایکروفون شریکول د غږ اجازې ته اړتیا لري."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "خپل مایکروفون او د هغې د محرمیت اجازې وګورئ."
+
+msgid "Checking the remote microphone…"
+msgstr "لیرې مایکروفون کتل کیږي…"
+
+msgid "Host microphone unavailable"
+msgstr "د کوربه مایکروفون شتون نه لري"
+
+msgid "Host microphone ready"
+msgstr "د کوربه مایکروفون چمتو دی"
+
+msgid "USB audio"
+msgstr "USB غږ"
+
+msgid "USB/IP setup required"
+msgstr "د USB/IP تنظیم اړین دی"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "په دې PC کې د USB/IP تنظیم لپاره وسیله وټاکئ."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP تنظیم او دا وسیله شریکه شي؟"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk به د مدیر تایید سره USB/IP تنظیم پرانیزي، بیا به دا وسیله شریکه کړي. تنظیم ښايي USB هبونه بیا پیل کړي او د شریکولو خدمت د غوښتنې پر وخت پیل ته بدل کړي."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "ټولې غږیزې دندې یوځای لېږدیږي. که مایکروفون په اتومات ډول ونه ټاکل شي، په لیرې PC کې یې په Sound → Input کې وټاکئ."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "د دې ناستې له پرې کېدو سره USB شریکول پای ته رسیږي. د لیرې کارولو پر وخت وسیله په ځایي توګه شتون نه لري."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB غږ نښلول شو. په لیرې PC کې په Sound → Input کې مایکروفون وټاکئ."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk نه شو کړای usbipd-win 5.3.0 تایید کړي. د هغې نسخه، لاسلیک او د نصبولو فولډر وګورئ."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "د USB/IP تنظیم بشپړولو لپاره Windows بیا پیل کړئ."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control د USB/IP تنظیم بند کړ. خپل مدیر سره اړیکه ونیسئ."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "د USB/IP تنظیم ناکام شو. په «ترتیبات → کوربه توب» کې USB/IP وګورئ."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "لنډمهاله USB شریکول لا هم بند دی. نور USB/IP اتصالونه وتړئ او د خدمت او فایروال ترتیبات وګورئ."
+
+msgid "Device"
+msgstr "وسیله"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "دا وسیله به د ناستې له پای وروسته هم شریکه پاتې شي. نور کمپیوټرونه چې USB/IP خدمت ته رسیږي ښايي ورته لاسرسی ولري. د لیرې کارولو پر وخت وسیله په ځایي توګه شتون نه لري."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "د شریکولو درولو لپاره، له usbipd list سره د بس ID تایید کړئ او دا قومانده د مدیر په توګه وچلوئ:"
+
+msgid "USB sharing was cancelled."
+msgstr "د USB شریکول لغوه شول."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB وسیله بدله شوه. لیست تازه کړئ او بیا هڅه وکړئ."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "د USB شریکول ناکام شول. د USB/IP خدمت وګورئ او لیست تازه کړئ."
+
+msgid "This USB device is already in use"
+msgstr "دا USB وسیله لا دمخه کارول کیږي"
+
+msgid "The host USB connection limit was reached"
+msgstr "د کوربه USB اتصال حد ته ورسېد"
+
+msgid "This USB session is already open"
+msgstr "دا USB ناسته لا دمخه پرانیستې ده"
+
+msgid "The USB device check timed out"
+msgstr "د USB وسیلې کتلو وخت تېر شو"
+
+msgid "USB/IP device check could not start"
+msgstr "د USB/IP وسیلې کتنه پیل نه شوه"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "په ترلاسه کوونکي PC کې USB/IP وګورئ او لیست تازه کړئ."
+
+msgid "USB device connection stopped"
+msgstr "د USB وسیلې اتصال ودرېد"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB وسیله بیا ونه نښلول شوه. لیست تازه کړئ او بیا هڅه وکړئ."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · د USB شریکولو غوښتنه"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "غوښتنه د AirDesk په اصلي کړکۍ کې وګورئ."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · د مایکروفون تنظیم اړین دی"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "د مایکروفون غږ ترلاسه کولو لپاره د AirDesk له اصلي کړکۍ USB/IP ډرایور نصب کړئ."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · د USB/IP ترلاسه کولو ډرایور نشته"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "د USB وسیلو ترلاسه کولو لپاره د AirDesk اصلي کړکۍ پرانیزئ او ډرایور نصب کړئ."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · د USB شریکول"
+
+msgid "The USB share request was not approved."
+msgstr "د USB شریکولو غوښتنه تایید نه شوه."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "لیرې USB وسیله ونه نښلول شوه. په AirDesk کې USB مینو وګورئ."
+
+msgid "USB device connection requested"
+msgstr "د USB وسیلې اتصال غوښتل شوی"
+
+msgid "USB device disconnected"
+msgstr "USB وسیله جلا شوه"
+
+msgid "USB device connected"
+msgstr "USB وسیله نښلول شوه"
+
+msgid "USB device connection timed out"
+msgstr "د USB وسیلې اتصال وخت تېر شو"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "د بلې نښلولو لپاره یوه شته USB وسیله جلا کړئ"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "بیا ولټوئ؛ دا USB وسیله نور په هغه ID شریکه نه ده"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP د Pro غړیتوب او فعال کیبورډ، موږک او فایل لېږد اجازو ته اړتیا لري"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "د USB/IP صادرول د فعال Windows ډیسکټاپ ته اړتیا لري"
+
+msgid "USB/IP export is no longer available"
+msgstr "د USB/IP صادرول نور شتون نه لري"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP چمتو نه دی"
+
+msgid "This USB device is already connected or connecting"
+msgstr "دا USB وسیله لا دمخه نښلول شوې یا نښلیږي"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "د مخکینۍ USB وسیلې جلا کېدو بشپړېدو ته انتظار وکړئ"
+
+msgid "Administrator permission was declined."
+msgstr "د مدیر اجازه رد شوه."
+
+msgid "Unable to identify the receiving PC."
+msgstr "ترلاسه کوونکی PC ونه پېژندل شو."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "شریکول ښايي لا هم فعال وي. د USB وسیلو لیست وګورئ."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "رسول لغوه شول. وګورئ چې د USB شریکول لا هم فعال دی."
+
+msgid "Remote volume"
+msgstr "د لیرې غږ کچه"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "پورته سکرول"
+
+msgid "Scroll down"
+msgstr "ښکته سکرول"
+
+msgid "Menu"
+msgstr "مینو"
+
+msgid "Show"
+msgstr "ښودل"
+
+msgid "Absolute mouse mode"
+msgstr "مطلق موږک حالت"
+
+msgid "Automatic"
+msgstr "اتومات"
+
+msgid "Exit fullscreen"
+msgstr "له بشپړ سکرین ووځئ"
+
+msgid "Hide log"
+msgstr "لاګ پټ کړئ"
+
+msgid "Hide toolbar"
+msgstr "د وسایلو پټه پټه کړئ"
+
+msgid "Keyboard and navigation"
+msgstr "کیبورډ او ناوبري"
+
+msgid "Next"
+msgstr "بل"
+
+msgid "Previous"
+msgstr "مخکینی"
+
+msgid "Recent apps"
+msgstr "وروستي اپونه"
+
+msgid "Refresh Android screen"
+msgstr "د Android سکرین تازه کړئ"
+
+msgid "Show all windows"
+msgstr "ټولې کړکۍ وښایئ"
+
+msgid "Source size"
+msgstr "د سرچینې اندازه"
+
+msgid "Stream resolution"
+msgstr "د سټریم ریزولوشن"
+
+msgid "Host video total"
+msgstr "د کوربه ویډیو ټول"
+
+msgid "Host capture"
+msgstr "د کوربه نیول"
+
+msgid "Host encode"
+msgstr "د کوربه انکوډ"
+
+msgid "Host video frame time"
+msgstr "د کوربه د ویډیو چوکاټ وخت"
+
+msgid "Client video total"
+msgstr "د کلاینټ ویډیو ټول"
+
+msgid "Client decode"
+msgstr "د کلاینټ ډیکوډ"
+
+msgid "Client video frame time"
+msgstr "د کلاینټ د ویډیو چوکاټ وخت"
+
+msgid "Network latency"
+msgstr "د شبکې ځنډ"
+
+msgid "Host audio total"
+msgstr "د کوربه غږ ټول"
+
+msgid "Host audio encode"
+msgstr "د کوربه غږ انکوډ"
+
+msgid "Host audio frame time"
+msgstr "د کوربه د غږ چوکاټ وخت"
+
+msgid "Client audio total"
+msgstr "د کلاینټ غږ ټول"
+
+msgid "Client audio decode"
+msgstr "د کلاینټ غږ ډیکوډ"
+
+msgid "Client audio frame time"
+msgstr "د کلاینټ د غږ چوکاټ وخت"
+
+msgid "AirDesk packet metrics"
+msgstr "د AirDesk د پاکټ معیارونه"
+
+msgid "Request PDF printing"
+msgstr "د PDF چاپ غوښتنه"
+
+msgid "Select a PDF to print on {host}"
+msgstr "په {host} کې د چاپ لپاره PDF وټاکئ"
+
+msgid "Send to remote printer"
+msgstr "لیرې پرنټر ته ولېږئ"
+
+msgid "PDF documents"
+msgstr "PDF اسناد"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "ناسم یا بدل شوی PDF. تر 256 MiB ځایي PDF وټاکئ."
+
+msgid "A PDF print job is already in progress."
+msgstr "د PDF چاپ دنده لا دمخه روانه ده."
+
+msgid "Could not open the PDF chooser."
+msgstr "د PDF ټاکونکی پرانیستل نه شو."
+
+msgid "PDF print request queued."
+msgstr "د PDF چاپ غوښتنه کتار شوه."
+
+msgid "PDF print request failed."
+msgstr "د PDF چاپ غوښتنه ناکامه شوه."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "د دې ناستې لپاره لیرې چاپ شتون نه لري."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — لیرې PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF کوربه د چاپ پورټال ته وسپارل شو."
+
+msgid "Printing was cancelled on the host."
+msgstr "چاپ په کوربه کې لغوه شو."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "د PDF چاپ سپارل تایید شوی نه دی. د بیا هڅې مخکې د کوربه د چاپ کتار وګورئ."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF کوربه د چاپ سمبالوونکي ته وسپارل شو."
+
+msgid "No PDF was selected."
+msgstr "هیڅ PDF ټاکل شوی نه دی."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF په کوربه کې خوندي شو. چاپ پیل نه شو."
+
+msgid "Screenshot saved: {filename}"
+msgstr "د سکرین انځور خوندي شو: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "د سکرین انځور ناکام شو: اوسنی چوکاټ ونه نیول شو"
+
+msgid "Could not save the screenshot."
+msgstr "د سکرین انځور خوندي نه شو."
+
+msgid "Could not verify the saved screenshot."
+msgstr "خوندي شوی د سکرین انځور تایید نه شو."
+
+msgid "Could not save the screenshot details."
+msgstr "د سکرین انځور تفصیلات خوندي نه شول."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "د سکرین انځور کلیپ بورډ ته کاپي نه شو."
+
+msgid "Screenshot copied to clipboard"
+msgstr "د سکرین انځور کلیپ بورډ ته کاپي شو"
+
+msgid "Could not open the captures folder."
+msgstr "د نیونو فولډر پرانیستل نه شو."
+
+msgid "Captures folder opened"
+msgstr "د نیونو فولډر پرانیستل شو"
+
+msgid "Recording started: {folder}"
+msgstr "ثبتول پیل شول: {folder}"
+
+msgid "Recording stopped"
+msgstr "ثبتول ودرېدل"
+
+msgid "Recording disabled by host policy"
+msgstr "ثبتول د کوربه د تګلارې لخوا بند دي"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ثبتول ودرېدل: د ډیسک بودیجه پوره شوه"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ثبتول ودرېدل: چوکاټ خوندي نه شو"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ثبتول ودرېدل: ویډیو فایل ونه لیکل شو"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "لیرې ان پټ شتون نه لري. د دې حساب لاسرسی /dev/uinput ته وګورئ. AirDesk هر 5 ثانیې بیا هڅه کوي."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "لیرې ان پټ شتون نه لري. وګورئ چې uinput ماډیول بار شوی. AirDesk هر 5 ثانیې بیا هڅه کوي."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "لیرې ان پټ شتون نه لري. X11 سکرین ته لاسرسی وګورئ. AirDesk هر 5 ثانیې بیا هڅه کوي."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "لیرې ان پټ شتون نه لري. AirDesk هر 5 ثانیې بیا هڅه کوي."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "دا لیرې ان پټ طریقه شتون نه لري. د ان پټ ترتیبات او نصب شوې نسخه وګورئ."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "دا پرېښودنه ونه لېږل شوه: تر 256 فایلونه د سمو لارو سره وټاکئ."
+
+msgid "Unable to read the dropped file path."
+msgstr "د پرېښودل شوي فایل لاره ونه لوستل شوه."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "د مانیټرونو کتنې لپاره نښلول شوې Pro ډیسکټاپ ناسته اړینه ده"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "کوربه د مانیټرونو کتنې وړتیاوې تایید نه کړې"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "د مانیټرونو کتنې د سرچینې اندازه شتون نه لري"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "د مخکینۍ مانیټرونو کتنې خپل سټریم بیا ورګرځېدو ته انتظار وکړئ"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "د مانیټرونو کتنې پرانیستلو مخکې د اوسنۍ سکرین بدلون بشپړېدو ته انتظار وکړئ"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "د مانیټرونو کتنې سټریم بیا ورګرځولو وخت تېر شو؛ خوندي شوي ترتیبات ساتل شول"
+
+msgid "Monitor overview source request timed out"
+msgstr "د مانیټرونو کتنې د سرچینې غوښتنې وخت تېر شو"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "د مانیټرونو کتنې سټریم بیا ورګرځول ناکام شول: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "د مانیټرونو کتنه سټریم بیا ونه ورګرځولای شو؛ خوندي شوي ترتیبات ساتل شول"
+
+msgid "Monitor overview window is not ready"
+msgstr "د مانیټرونو کتنې کړکۍ چمتو نه ده"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "د مانیټرونو کتنې پرانیستلو مخکې د ویډیو لومړي چوکاټ ته انتظار وکړئ"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "د مانیټرونو کتنې ان پټ پیل نه شو"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "د مانیټرونو کتنې سټریم ناکام شو: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "د مانیټرونو کتنه کوربه ته د سټریم بیا ورګرځولو په انتظار ده"
+
+msgid "No video"
+msgstr "ویډیو نشته"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "د سکرین شریکول تایید نه شو. ټولې لیرې ناستې جلا کړئ، بیا ونښلئ او په دې کمپیوټر کې شریکولو ته اجازه ورکړئ."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "د سکرین شریکول پای ته ورسېد. ټولې لیرې ناستې جلا کړئ او د بیا غوښتلو لپاره بیا ونښلئ."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "د سکرین شریکولو غوښتنې وخت تېر شو. ټولې لیرې ناستې جلا کړئ او بیا هڅې لپاره بیا ونښلئ."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "د کړکۍ شریکول شتون نه لري. وګورئ چې ستاسو ډیسکټاپ د یوې کړکۍ شریکولو ملاتړ کوي."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "د سکرین شریکول شتون نه لري. د ډیسکټاپ شریکولو خدمت وګورئ، بیا ټولې لیرې ناستې جلا کړئ او بیا ونښلئ."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk ته خوندي شو. کلیپ بورډ بدل نه شو."
+
+msgid "Client GPU display"
+msgstr "د کلاینټ GPU ښودنه"
+
+msgid "Current / limit"
+msgstr "اوسنی / حد"
+
+msgid "Pending data"
+msgstr "ځنډېدلي معلومات"
+
+msgid "In flight"
+msgstr "په لاره کې"
+
+msgid "Packet loss"
+msgstr "د پاکټ ضایع کېدل"
+
+msgid "Sent / received"
+msgstr "لېږل شوي / ترلاسه شوي"
+
+msgid "Save logs here"
+msgstr "لاګونه دلته خوندي کړئ"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "لاګونه خوندي نه شول. داسې شخصي فولډر وټاکئ چې مالک یې یاست."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "له لیرې کمپیوټر څخه PDF ورسېد."
+
+msgid "Print on this computer…"
+msgstr "په دې کمپیوټر کې چاپ کړئ…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF ځایي د چاپ پورټال ته وسپارل شو."
+
+msgid "Local printing was cancelled."
+msgstr "ځایي چاپ لغوه شو."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "د چاپ سپارل تایید شوی نه دی. د بیا هڅې مخکې ځایي د چاپ کتار وګورئ."
+
+msgid "USB forwarding unavailable"
+msgstr "د USB رسول شتون نه لري"
+
+msgid "USB list unavailable"
+msgstr "د USB لیست شتون نه لري"
+
+msgid "No local USB devices"
+msgstr "هیڅ ځایي USB وسیله نشته"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "ترتیبات → USB/IP → USB/IP نصب کړئ"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "په دې PC کې، د لنډمهاله شریکولو فعالولو لپاره «ترتیبات → USB/IP» پرانیزئ."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "د USB/IP تنظیم ناکام شو. په «ترتیبات → USB/IP» کې حالت وګورئ."
+
+msgid "Could not confirm delivery"
+msgstr "سپارل تایید نه شول"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "د بیا لېږلو مخکې په لیرې PC کې Downloads/AirDesk وګورئ."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "سکرین"
+
+msgid "Screen"
+msgstr "سکرین"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "م"
+
+msgid "Front"
+msgstr "مخکې"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "ش"
+
+msgid "Rear"
+msgstr "شاته"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "شاته"
+
+msgid "Refresh video"
+msgstr "ویډیو تازه کړئ"
+
+msgid "View only"
+msgstr "یوازې لیدل"
+
+msgid "Select a text field before typing."
+msgstr "د ټایپ کولو مخکې د متن ساحه وټاکئ."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "متن هغه وخت لېږل کیږي چې په خپل Mac کې یې وسپارئ."
+
+msgid "Two-way transfer limit"
+msgstr "دوه طرفه لېږد حد"
+
+msgid "File transfer limit"
+msgstr "د فایل لېږد حد"
+
+msgid "Remote printing for this session"
+msgstr "د دې ناستې لپاره لیرې چاپ"
+
+msgid "Allow automatic local printing"
+msgstr "اتومات ځایي چاپ ته اجازه ورکړئ"
+
+msgid "Video source"
+msgstr "د ویډیو سرچینه"
+
+msgid "Front camera"
+msgstr "مخکینۍ کمره"
+
+msgid "Rear camera"
+msgstr "شاتنۍ کمره"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "لیرې ان پټ ځنډېدلی. په کوربه کې د Windows ډیسکټاپ ته راشئ."
+
+msgid "The Windows desktop is active again."
+msgstr "د Windows ډیسکټاپ بیا فعال دی."
+
+msgid "The stream resolution change got no response."
+msgstr "د سټریم ریزولوشن بدلون ځواب ترلاسه نه کړ."
+
+msgid "Could not change the stream resolution."
+msgstr "د سټریم ریزولوشن بدل نه شو."
+
+msgid "Gamepad mouse mode is on"
+msgstr "د ګیم پیډ موږک حالت فعال دی"
+
+msgid "Gamepad mouse mode is off"
+msgstr "د ګیم پیډ موږک حالت بند دی"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ویډیو بدله نه شوه. د تلیفون کیمرې اجازه او شتون وګورئ."
+
+msgid "Reboot PC"
+msgstr "PC بیا پیل کړئ"
+
+msgid "Restart remote PC"
+msgstr "لیرې PC بیا پیل کړئ"
+
+msgid "Running tasks will be closed."
+msgstr "روانې دندې به بندې شي."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "د بیا پیل پر وخت د کارونې وخت شمېرل کیږي."
+
+msgid "Restart and reconnect"
+msgstr "بیا پیل او بیا ونښلئ"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC لیرې سکرین"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "لیرې کاروونکي ته د دې ناستې لپاره د مدیر قوماندو چلولو اجازه ورکړئ؟"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "په دې PC کې «اجازه» کلیک کړئ یا د هغې په کیبورډ F8 کېکاږئ. Windows به د مدیر تایید وغواړي."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "که بیا بیا ناکام شي، ښايي یوه شبکه مستقیم اتصالونه اجازه نه ورکوي: بله شبکه لکه د تلیفون هاټ سپاټ وازمویئ، یا په روټر کې IPv6 یا UPnP فعال کړئ."

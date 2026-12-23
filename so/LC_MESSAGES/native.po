@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: so\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Wax-soo-saarka waa la xaqiijinayaa"
+
+msgid "10-bit applied"
+msgstr "10-bit waa la dabaqay"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Cusboonaysii app-ka martigeliyaha si aad u isticmaasho 10-bit."
+
+msgid "Checking both devices"
+msgstr "Labada qalab waa la hubinayaa"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Marka hore dooro HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Qalabkani ma furfuri/soo saari karo 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Martigeliyuhu ma koodhayn karo 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit lagama heli karo xiriirkan."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit lama dabaqin · dooro si aad mar kale isku daydo."
+
+msgid "Current output: 8-bit"
+msgstr "Wax-soo-saarka hadda: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Waxaa la sugayaa wax-soo-saarka muuqaalka"
+
+msgid "Active"
+msgstr "Firfircoon"
+
+msgid "Waiting"
+msgstr "Sugaya"
+
+msgid "Experimental"
+msgstr "Tijaabo"
+
+msgid "Upscaling"
+msgstr "Kor u qaadista tayada"
+
+msgid "Only when window > video size"
+msgstr "Kaliya marka daaqaddu > cabbirka muuqaalka"
+
+msgid "Frame interpolation"
+msgstr "Buuxinta furaymada"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Cusboonaysiinta shaashaddu waa inay ka badataa FPS-ka baahinta"
+
+msgid "Up to 2× stream FPS"
+msgstr "Ugu badnaan 2× FPS-ka baahinta"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Wuxuu u baahan yahay il 30+ FPS ah"
+
+msgid "Waits on a mostly static screen"
+msgstr "Wuxuu sugaa shaashad badanaa taagan"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ama ka hoos · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Waxaa laga yaabaa inay kordhiso daahitaanka shaashadda."
+
+msgid "Color format"
+msgstr "Qaabka midabka"
+
+msgid "Unavailable"
+msgstr "Lama heli karo"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 wuxuu u baahan yahay taageerada qalabka labada dhinac."
+
+msgid "Color depth"
+msgstr "Qotada midabka"
+
+msgid "8-bit color"
+msgstr "Midab 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Midab 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Shaashaddani ma isticmaali karin qaabka midabka aad doorbidday. Waxaa loo wareegay 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Shaashaddani waxay ku baahisaa 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Looma wareegi karin shaashaddan 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Looma wareegi karin shaashaddan."
+
+msgid "Pending"
+msgstr "Sugaya"
+
+msgid "Applied"
+msgstr "La dabaqay"
+
+msgid "Requested"
+msgstr "La codsaday"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Labada qalab · HEVC 4:2:0 SDR oo keliya"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Dooro 8-bit ka hor intaadan beddelin codec ama 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Qaado faylasha clipboard-ka"
+
+msgid "Connected team members"
+msgstr "Xubnaha kooxda ee ku xiran"
+
+msgid "This connection has no team context"
+msgstr "Xiriirkani ma leh koox"
+
+msgid "No other team members are connected"
+msgstr "Xubno kale oo kooxda ah kuma xirna"
+
+msgid " · Overview"
+msgstr " · Guud-mar"
+
+msgid "Back"
+msgstr "Dib u noqo"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Ku habboon"
+
+msgid "Fit to view"
+msgstr "Ku habboonee muuqaalka"
+
+msgid "Close"
+msgstr "Xir"
+
+msgid "Close overview"
+msgstr "Xir guud-marka"
+
+msgid "Display"
+msgstr "Shaashad"
+
+msgid " · Waiting"
+msgstr " · Sugaya"
+
+msgid " · View only"
+msgstr " · Daawasho kaliya"
+
+msgid " · Active"
+msgstr " · Firfircoon"
+
+msgid "Focus  ↗"
+msgstr "Diirad  ↗"
+
+msgid "Mute remote audio"
+msgstr "Aamusi codka fog"
+
+msgid "Unmute remote audio"
+msgstr "Ka qaad aamusnaanta codka fog"
+
+msgid "Hide stats"
+msgstr "Qari tirakoobka"
+
+msgid "Native resolution"
+msgstr "Tayada sawirka asalka ah"
+
+msgid "Resolution"
+msgstr "Tayada sawirka (resolution)"
+
+msgid "Frame rate"
+msgstr "Heerka furaymka"
+
+msgid "Displays"
+msgstr "Shaashadaha"
+
+msgid " online"
+msgstr " onlayn"
+
+msgid "Switch here · new window on the right"
+msgstr "Halkan u wareeg · daaqad cusub oo midig"
+
+msgid "Select a display in this window."
+msgstr "Dooro shaashad daaqaddan."
+
+msgid "Monitor overview"
+msgstr "Guud-marka shaashadaha"
+
+msgid "Add virtual display"
+msgstr "Ku dar shaashad dalwaddii ah"
+
+msgid "Add only"
+msgstr "Kaliya ku dar"
+
+msgid "Add VDD in new window"
+msgstr "VDD ku dar daaqad cusub"
+
+msgid "New window"
+msgstr "Daaqad cusub"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Dooro ID-ga shaashad dalwaddii ah oo xiriirkan ku daray."
+
+msgid "Remove virtual display"
+msgstr "Ka saar shaashadda dalwaddii ah"
+
+msgid "Refresh displays"
+msgstr "Cusboonaysii shaashadaha"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Daaqado shaashadeed oo dheeraad ah waxaa lagu helaa Pro."
+
+msgid "Organization & contract"
+msgstr "Urur iyo qandaraas"
+
+msgid "Devices & team"
+msgstr "Qalabka iyo kooxda"
+
+msgid "My account"
+msgstr "Akoonkayga"
+
+msgid "Find USB devices"
+msgstr "Raadi qalabka USB"
+
+msgid "Exported on this PC"
+msgstr "Waxaa laga dhoofiyay PC-gan"
+
+msgid "Not available yet"
+msgstr "Weli lama heli karo"
+
+msgid "Connected"
+msgstr "Ku xiran"
+
+msgid "Connecting"
+msgstr "Waa la xirayaa"
+
+msgid "Connect"
+msgstr "Ku xiro"
+
+msgid "Disconnect USB device"
+msgstr "Goo qalabka USB"
+
+msgid "Organization"
+msgstr "Ururka"
+
+msgid "My computers"
+msgstr "Kombiyuutaradayda"
+
+msgid "Team computers · members · roles"
+msgstr "Kombiyuutarada kooxda · xubnaha · doorarka"
+
+msgid "Seats · plan · billing"
+msgstr "Kuraasta · qorshaha · lacag-bixinta"
+
+msgid "Plan & billing"
+msgstr "Qorshaha iyo lacag-bixinta"
+
+msgid "Available with Pro"
+msgstr "Waxaa lagu helaa Pro"
+
+msgid "Multiple display windows"
+msgstr "Daaqado shaashadeed oo badan"
+
+msgid "4:4:4 color"
+msgstr "Midabka 4:4:4"
+
+msgid "Screen recording"
+msgstr "Duubista shaashadda"
+
+msgid "Explore Pro"
+msgstr "Baro Pro"
+
+msgid "Available with Teams"
+msgstr "Waxaa lagu helaa Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · maamulka kooxda"
+
+msgid "Contract support"
+msgstr "Taageerada qandaraaska"
+
+msgid "Deployment & support"
+msgstr "Hawlgelin iyo taageero"
+
+msgid "Support is subject to your contract."
+msgstr "Taageeradu waxay ku xiran tahay qandaraaskaaga."
+
+msgid "Send shortcut"
+msgstr "Dir jid gaaban"
+
+msgid "Task Manager"
+msgstr "Maamulaha hawsha"
+
+msgid "More tools"
+msgstr "Qalab dheeraad ah"
+
+msgid "Show log"
+msgstr "Muuji diiwaanka"
+
+msgid "Open captures folder"
+msgstr "Fur galka sawirrada la qabtay"
+
+msgid "Video codec"
+msgstr "Codec-ga muuqaalka"
+
+msgid "Statistics fields"
+msgstr "Meelaha tirakoobka"
+
+msgid "On"
+msgstr "Daaran"
+
+msgid "Off"
+msgstr "Damsan"
+
+msgid "Quick settings"
+msgstr "Dejinta degdegga ah"
+
+msgid "2× interpolated"
+msgstr "2× la buuxiyay"
+
+msgid "Custom"
+msgstr "Gaar ah"
+
+msgid "Native sends the display's original pixels."
+msgstr "Asalku wuxuu diraa pixel-ada asalka ah ee shaashadda."
+
+msgid "Bitrate limit"
+msgstr "Xadka bitrate-ka"
+
+msgid "Clipboard transfer rate"
+msgstr "Heerka gudbinta clipboard-ka"
+
+msgid "Video quality"
+msgstr "Tayada muuqaalka"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Input & audio"
+msgstr "Gelinta iyo codka"
+
+msgid "Mouse mode"
+msgstr "Qaabka jiirka"
+
+msgid "Absolute"
+msgstr "Absolute"
+
+msgid "Relative"
+msgstr "Relative"
+
+msgid "Muted"
+msgstr "La aamusiyay"
+
+msgid "Open"
+msgstr "Fur"
+
+msgid "Privacy mode"
+msgstr "Qaabka asturnaanta"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Qari shaashadda martigeliyaha · gelinta gudaha waa la oggol yahay"
+
+msgid "Hide host screen · block local input"
+msgstr "Qari shaashadda martigeliyaha · xannib gelinta gudaha"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Sii dayn gudaha: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Wadaagga faylasha clipboard-ka"
+
+msgid "Send clipboard files"
+msgstr "Dir faylasha clipboard-ka"
+
+msgid "File transfer list"
+msgstr "Liiska gudbinta faylasha"
+
+msgid "File transfer rate"
+msgstr "Heerka gudbinta faylka"
+
+msgid "Capture & statistics"
+msgstr "Qabasho iyo tirakoob"
+
+msgid "Stop recording"
+msgstr "Jooji duubista"
+
+msgid "Record screen"
+msgstr "Duub shaashadda"
+
+msgid "Copy screen"
+msgstr "Koobiyee shaashadda"
+
+msgid "Capture screen"
+msgstr "Qabo shaashadda"
+
+msgid "Hide statistics"
+msgstr "Qari tirakoobka"
+
+msgid "Show statistics"
+msgstr "Muuji tirakoobka"
+
+msgid "More tools · statistics fields"
+msgstr "Qalab dheeraad ah · meelaha tirakoobka"
+
+msgid "Fullscreen"
+msgstr "Shaashad-buuxa"
+
+msgid "Disconnect"
+msgstr "Goo xiriirka"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Damsan"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Xubinnimo Pro ayaa loo baahan yahay tayada sawirka ka sare 1080p, heerarka furaymka ka sare 60 FPS iyo 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Lama furi karin browser-ka. Mar kale isku day badhanka hubinta amniga."
+
+msgid "Could not open browser. URL: "
+msgstr "Lama furi karin browser-ka. URL: "
+
+msgid "Connected computer"
+msgstr "Kombiyuutarka ku xiran"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Sahamiyaha faylasha"
+
+msgid "Remote automation"
+msgstr "Otomaatigga fog"
+
+msgid "Remote tools"
+msgstr "Qalabka fog"
+
+msgid "Default display"
+msgstr "Shaashadda caadiga ah"
+
+msgid "Display "
+msgstr "Shaashad "
+
+msgid " · Connected"
+msgstr " · Ku xiran"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Waxaa la sugayaa adeegga martigeliyaha Windows inuu kombiyuutarkan diiwaangeliyo."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Lama keydin karin dejinta wadaagga ee kombiyuutarkan."
+
+msgid "Could not save debug mode."
+msgstr "Lama keydin karin qaabka cillad-saarka."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Lama keydin karin luqadda app-ka. Fadlan mar kale isku day."
+
+msgid "Auto (account)"
+msgstr "Auto (akoon)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Jidadka gaagaaban ee martigeliyaha lama heli karo. Isticmaal Jooji wadaagga si aad u dhammayso xiriirada fog ee soo galaya."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Jidadka gaagaaban ee martigeliyaha lama heli karo. Isku day isku-dar fure kale ama hubi ogolaanshaha nidaamka."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Lama bilaabi karin qabashada jidka gaaban. Fadlan mar kale isku day."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Gudbin fayl ayaa horeba socota. Mar kale isku day markay dhammaato."
+
+msgid "Failed stage: "
+msgstr "Marxaladda fashilantay: "
+
+msgid "Reason: "
+msgstr "Sababta: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Hawshu ma soo sheegin sabab faahfaahsan."
+
+msgid "Next step: "
+msgstr "Tallaabada xigta: "
+
+msgid "Error code: "
+msgstr "Koodhka khaladka: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Kombiyuutarkani wuxuu ku jiraa qaabka martigeliye-kaliya kadib 30 maalmood oo aan isticmaal fog oo baxa la samayn. Halkan mar kale ka soo gal si aad ugu xirirto kombiyuutarro kale. Xiriirada soo galaya weli waa la heli karaa."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Lama furi karin galka duubista: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Dejinta fog waa khaldan tahay"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Lama diri karin beddelka dejinta daaqadaha fog qaarkood"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Dejinta daaqadda fog way isu dhigmaan: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Dejinta daaqadda fog waa la diiday: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Lama xaqiijin karin in bitrate-ka daaqadda fog la dabaqay: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Martigeliyuhu wuxuu dabaqay xad bitrate oo kale: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Dejinta daaqadda fog waa la xaqiijinayaa: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Dejinta daaqadda fog way isu dhigmaan: {counts} — daaqadaha aan isu dhigmin waa sugayaan, waa la diiday ama waxay u baahan yihiin dib u xiriir. Bar-qalabeed kasta wuxuu muujiyaa qiyamkiisa hadda"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Xiriirada laba shaashadood waxaa lagu helaa qorshayaasha Pro ama ka sare"
+
+msgid "Could not read network adapters."
+msgstr "Lama akhrin karin adabtarada shabakadda."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Ogolaanshaha maamulaha ayaa loo baahan yahay. Mar kale isku day Oggolow."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Kicinta fog waa diyaar · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Kicinta Wake on LAN / PCIe sidoo kale waxaa laga yaabaa inay u baahato in laga daaro BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Xiriiriyaha rakibidda waxaa loo diray iimaylka akoonkaaga."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Lama diri karin xiriiriyaha rakibidda. Hadhow mar kale isku day."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Lama keydin karin doorashadaada. Warbixinta lama daarin. Fadlan mar kale isku day."
+
+msgid "Could not open browser: {url}"
+msgstr "Lama furi karin browser-ka: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Ka oggolow AirDesk gelitaanka Helitaanka fudud dejinta macOS si aad u isticmaasho jidadka gaagaaban ee martigeliyaha."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Jidadka gaagaaban ee martigeliyaha macOS waxay taageeraan furayaasha shaqada F1 ilaa F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Lama diiwaangelin karin jidadka gaagaaban ee martigeliyaha. Hubi ogolaanshaha nidaamka hawlgalka oo mar kale isku day."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Jidkan gaaban horeba waa loo isticmaalayaa. Dooro isku-dar fure kale."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Nidaamka hawlgalku wuu keydsaday jidkan gaaban. Dooro isku-dar fure kale."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Lama keydin karin dejinta jidka gaaban. Fadlan mar kale isku day."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Ku dar Ctrl, Alt ama Meta furaha."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Lama dabaqi karin jidkan gaaban. Dooro isku-dar fure kale."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Nadiifinta shaashaddii hore way istaagtay. Xiriirada shaashad cusub si ku meel gaar ah loogama heli karo; kalfadhiyada gelinta iyo terminal-ku way sii jiraan."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Ficilka lama dhammaystiri karin. Hubi xiriirka iyo ogolaanshaha nidaamka, kadibna mar kale isku day."
+
+msgid "Authenticated user"
+msgstr "Isticmaale la xaqiijiyay"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Xiriir fog"
+
+msgid "AirDesk remote access has started."
+msgstr "Gelitaanka fog ee AirDesk wuu bilaabmay."
+
+msgid "A remote connection has started."
+msgstr "Xiriir fog ayaa bilaabmay."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Riix {shortcut} PC-gan si aad u dhammayso dhammaan xiriirada fog."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kombiyuutar: {computer}\nIsticmaale: {account}"
+
+msgid "Dismiss"
+msgstr "Iska dhaaf"
+
+msgid "Restart"
+msgstr "Dib u bilow"
+
+msgid "Start when the computer starts"
+msgstr "Bilow marka kombiyuutarku kaco"
+
+msgid "Quit"
+msgstr "Ka bax"
+
+msgid "Turn off host service"
+msgstr "Dami adeegga martigeliyaha"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Martigeliyuhu wuu socdaa"
+
+msgid "Choose up to 16 files per send."
+msgstr "Dooro ilaa 16 fayl dirid kasta."
+
+msgid "Loading…"
+msgstr "Waa la soo rarayaa…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Isticmaal magac sax ah oo aan lahayn / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Marka hore fur gal."
+
+msgid "There is nothing to send here."
+msgstr "Halkan wax la diro ma jiraan."
+
+msgid "Created"
+msgstr "Waa la sameeyay"
+
+msgid "Renamed"
+msgstr "Magaca waa la beddelay"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Lama soo rari karin meeshan. Hubi jidka iyo ogolaanshaha martigeliyaha."
+
+msgid "Preparing files…"
+msgstr "Faylasha waa la diyaarinayaa…"
+
+msgid "Preparing download…"
+msgstr "Soo dejinta waa la diyaarinayaa…"
+
+msgid "Downloading…"
+msgstr "Waa la soo dejinayaa…"
+
+msgid "File sent"
+msgstr "Faylka waa la diray"
+
+msgid "Transfer skipped"
+msgstr "Gudbinta waa laga booday"
+
+msgid "The source and destination are the same item."
+msgstr "Isha iyo meesha loo dirayo waa isla walax."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Xogta sharraxaadda galka waxay ka badan tahay 16 MiB. Dir kooxo yaryar."
+
+msgid "There is not enough free space at the destination."
+msgstr "Meesha loo dirayo kuma filna boos bannaan."
+
+msgid "Available space unknown"
+msgstr "Booska la heli karo lama yaqaan"
+
+msgid "free"
+msgstr "bannaan"
+
+msgid "Download complete"
+msgstr "Soo dejintu way dhammaatay"
+
+msgid "Cancelling…"
+msgstr "Waa la joojinayaa…"
+
+msgid "Transfer cancelled"
+msgstr "Gudbinta waa la joojiyay"
+
+msgid "Connection ended"
+msgstr "Xiriirku wuu dhammaaday"
+
+msgid "Folder"
+msgstr "Gal"
+
+msgid "File"
+msgstr "Fayl"
+
+msgid "Quick access"
+msgstr "Gelitaan degdeg ah"
+
+msgid "Use a shorter file name filter."
+msgstr "Isticmaal sifee magac fayl oo gaaban."
+
+msgid "Home"
+msgstr "Bogga hore"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Documents"
+msgstr "Dukumentiyada"
+
+msgid "Downloads"
+msgstr "Waxa la soo dejiyay"
+
+msgid "Pictures"
+msgstr "Sawirrada"
+
+msgid "Music"
+msgstr "Muusikada"
+
+msgid "Videos"
+msgstr "Muuqaallada"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Fayl magacan leh horeba wuu jiraa. Dooro magac kale."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Gelitaanka faylka lama heli karo. Hubi ogolaanshaha martigeliyaha oo mar kale fur kalfadhiga."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Gelitaanka galkan waa la diiday. Ka oggolow gelitaanka faylka martigeliyaha, kadibna mar kale isku day."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Ishu way isbeddeshay inta gudbintu socotay. Mar kale dir."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Ku cusboonaysii AirDesk labada qalab si loo xaqiijiyo gudbinta faylasha."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Xaqiijinta faylku way fashilantay. Meesha loo dirayay lama beddelin; mar kale isku day."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Lama akhrin karin faylka si loo xaqiijiyo. Hubi gelitaanka oo mar kale isku day."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Martigeliyuhu ma xaqiijin gelitaanka faylka. Cusboonaysii labada kombiyuutar oo hubi ogolaanshaha martigeliyaha."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Xiriiriyeyaasha calaamadda lama taageero. Dooro galka asalka ah."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Gudbinta faylku way fashilantay. Hubi meesha, ogolaanshaha iyo booska la heli karo."
+
+msgid "Original preserved at: {detail}"
+msgstr "Asalka waxaa lagu hayaa: {detail}"
+
+msgid "Sending {name}"
+msgstr "Waxaa la dirayaa {name}"
+
+msgid "Attention"
+msgstr "Dareen"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Gelintu waxay ka badan tahay 16 KiB lamana dirin."
+
+msgid "Closing"
+msgstr "Waa la xirayaa"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Lama diyaarin karin daaqadda terminal-ka."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Gelinta safka lama gelin. Xir oo mar kale fur kalfadhiga."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Lama diri karin cabbirka terminal-ka. Xir oo mar kale fur kalfadhiga."
+
+msgid "Unable to send terminal response."
+msgstr "Lama diri karin jawaabta terminal-ka."
+
+msgid "Unable to process terminal output."
+msgstr "Lama farsamayn karin wax-soo-saarka terminal-ka."
+
+msgid "Too many terminal responses."
+msgstr "Jawaabo terminal oo aad u badan."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Ka daar Terminal fog dejinta martigeliyaha."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Xiriirkan looma oggola inuu galo terminal-ka fog."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Isticmaalka terminal-ka fog waa laga damiyay martigeliyaha. Hubi dejintiisa."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminal-ka martigeliyuhu wuu dhammaaday. Xir oo mar kale fur daaqaddan."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Gelintu waxaa laga yaabaa in qayb ahaan la gaarsiiyay. Hubi wax-soo-saarka oo mar kale fur kalfadhiga; ha dirin amarka mar kale adigoon hubin."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Khalad terminal. Xir oo mar kale fur kalfadhiga."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Wax-soo-saarka terminal-ka waa la waayay. Xir oo mar kale fur kalfadhiga."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Beddelka cabbirka terminal-ka lama xaqiijin karin."
+
+msgid "Connection ended."
+msgstr "Xiriirku wuu dhammaaday."
+
+msgid "Terminal closed."
+msgstr "Terminal-ka waa la xiray."
+
+msgid "Terminal communication error."
+msgstr "Khalad xiriir terminal."
+
+msgid "Terminal connection was lost."
+msgstr "Xiriirka terminal-ka waa la waayay."
+
+msgid "Switch windows"
+msgstr "Beddel daaqadaha"
+
+msgid "Privacy"
+msgstr "Asturnaanta"
+
+msgid "Two-way file transfer rate"
+msgstr "Heerka gudbinta faylka ee labada jiho"
+
+msgid "Toolbar command"
+msgstr "Amarka bar-qalabeedka"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Lama xaqiijin karin xaaladda daboolka shaashadda asturnaanta. Mar kale isku day damiskiisa."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Asturnaanta daaran: shaashadda martigeliyaha waa qarsoon tahay. Gelinta gudaha waa la oggol yahay"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Asturnaanta damsan: shaashadda martigeliyaha waa la soo celiyay"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Asturnaanta daaran: shaashadda martigeliyaha iyo gelinta gudaha waa la ilaaliyay"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Asturnaanta damsan: shaashadda iyo gelinta martigeliyaha waa la soo celiyay"
+
+msgid "{action} applied"
+msgstr "{action} waa la dabaqay"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: codsiga waxaa loo diray adeegga Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Asturnaanta waxaa isticmaalaya xiriir fog kale ama waa la sii daynayaa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: amarkii hore weli waa la farsamaynayaa. Waxyar kadib mar kale isku day"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Qaabka asturnaanta waxaa lagu helaa akoon Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: martigeliyuhu kuma taageero deegaankiisa hadda"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del wuu fashilmay: hubi AirdeskService-ka martigeliyaha iyo siyaasadda Windows software SAS ee oggolaanaya Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: lagama dabaqi karin martigeliyaha (hubi diiwaanka martigeliyaha)"
+
+msgid "Privacy mode is on"
+msgstr "Qaabka asturnaantu waa daaran yahay"
+
+msgid "Privacy mode is off"
+msgstr "Qaabka asturnaantu waa damsan yahay"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: amarka lama diri karin"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: waxaa la sugayaa martigeliyaha"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: martigeliyuhu kama jawaabin. Hubi cusboonaysiinta/xiriirka martigeliyaha (dabaqaadda lama xaqiijin)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Lama dabaqi karin qaabka shaashadda ee la keydiyay; shaashadda waxaa lagu furayaa qaabkeeda hadda"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Beddelka qaabka shaashadda martigeliyaha wuu fashilmay: hubi tayada sawirka iyo heerarka cusboonaysiinta ee la taageero"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Jidka internetka baahintu waa {fps} FPS, waxaana lagu muujiyaa 240 FPS oo leh buuxin 2x ah."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS waxaa keliya lagu helaa xiriirka shabakadda gudaha (LAN); waxaa lagu baahinayaa {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Shaashaddani waxay ku shaqeysaa {hz} Hz; waxaa lagu baahinayaa {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Beddelka shaashaddu jawaab ma helin, markaa beddelka tayada sawirka waa la joojiyay. Fadlan mar kale dooro"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Dooro midab 8-bit oo sug xaqiijinta ka hor intaadan beddelin codec, 4:4:4 ama furfuraha."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Furfuraha software lagama heli karo sawir-sameeyahan"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Beddelka sawir-sameeyuhu wuxuu dhaqan galaa kadib dib u xiriirka"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Beddelka sawir-sameeyaha {renderer} wuxuu dhaqan galaa kadib dib u xiriirka"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Koodheynta qalabka lama heli karo, markaa koodheyntu waxay u wareegtay CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Lama firfircoonayn karin shaashadda dalwaddii ah. Dooro Ku dar shaashad gudaha Dejinta > Shaashadaha."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD kuma rakibna kombiyuutarka fog. Shaashaddiisa waxaa lagu muujinayaa qabashada GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD-ga kombiyuutarka fog lama heli karo. Shaashaddiisa waxaa lagu muujinayaa qabashada GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD kuma rakibna kombiyuutarka fog"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Kombiyuutarka fog ma taageero shaashadaha dalwaddii ah"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Lama beddeli karin shaashadda dalwaddii ah ee kombiyuutarka fog"
+
+msgid "Relative mouse mode"
+msgstr "Qaabka jiirka relative"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: u wareeg qaabka absolute"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (lama heli karo)"
+
+msgid "Custom {size}"
+msgstr "Gaar ah {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Caadi"
+
+msgid "Display {index}"
+msgstr "Shaashad {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Clipboard-ka waa la dirayaa... {percent}%"
+
+msgid "No video signal"
+msgstr "Calaamad muuqaal ma jirto"
+
+msgid "Unlimited"
+msgstr "Xad la'aan"
+
+msgid "Connecting..."
+msgstr "Waa la xirayaa..."
+
+msgid "Host blocked this screen"
+msgstr "Martigeliyuhu wuu xannibay shaashaddan"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Jidka qabashada ee hadda ma taageero asturnaanta gudaha"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Asturnaanta waa la sii daynayaa. Waxyar kadib mar kale isku day"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Dabaqaadda asturnaanta waqtigeeda wuu dhaafay ama waa la joojiyay"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Magac fayl oo aan la taageerin: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Lama samayn karin aqoonsiga gudbinta"
+
+msgid "File transfer encryption is not supported"
+msgstr "Sirta gudbinta faylka lama taageero"
+
+msgid "SHA-256 initialization failed"
+msgstr "Bilaabidda SHA-256 way fashilantay"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 lama taageero"
+
+msgid "SHA-256 calculation failed"
+msgstr "Xisaabinta SHA-256 way fashilantay"
+
+msgid "Not a valid absolute file path"
+msgstr "Ma aha jid fayl oo absolute sax ah"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Xiriiriyeyaasha calaamadda iyo gallada ku xiran lama gudbin karo"
+
+msgid "Could not read the file"
+msgstr "Lama akhrin karin faylka"
+
+msgid "The file changed during the transfer"
+msgstr "Faylka wuu isbeddelay inta gudbintu socotay"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Isla gudbintaas waxay ka socotaa xiriir kale"
+
+msgid "The file list is too large or empty"
+msgstr "Liiska faylashu aad ayuu u weyn yahay ama waa madhan yahay"
+
+msgid "Invalid file size"
+msgstr "Cabbirka faylka oo khaldan"
+
+msgid "The file is too large"
+msgstr "Faylku aad ayuu u weyn yahay"
+
+msgid "Invalid file information"
+msgstr "Macluumaadka faylka oo khaldan"
+
+msgid "The total file size is too large"
+msgstr "Wadarta cabbirka faylashu aad ayay u weyn tahay"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Magacyo fayl oo isku mid ah, ama magacyo ku kala duwan oo keliya xarfaha waaweyn/yaryar"
+
+msgid "Invalid folder structure"
+msgstr "Qaab-dhismeed gal oo khaldan"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Xiriirka waa la xiray ama gudbinta faylka lama oggola"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Gudbinta faylka waa la joojiyay. Mar kale dir si loo sii wado"
+
+msgid "Could not create a file transfer packet"
+msgstr "Lama samayn karin baakidh gudbinta fayl"
+
+msgid "No file transfer path is available"
+msgstr "Jid gudbinta fayl lama heli karo"
+
+msgid "The file transfer path is not responding"
+msgstr "Jidka gudbinta faylku ma jawaabayo"
+
+msgid "File reception cancelled"
+msgstr "Qaadashada faylka waa la joojiyay"
+
+msgid "The other PC could not save the file"
+msgstr "PC-ga kale ma keydin karin faylka"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Waa la joojiyay sugitaankii in PC-ga kale xaqiijiyo helitaanka. Mar kale dir si loo sii wado"
+
+msgid "Could not save the received file to disk"
+msgstr "Lama ku keydin karin faylka la helay disk-ga"
+
+msgid "The file list is nested too deeply"
+msgstr "Liiska faylashu aad ayuu u qotodheer yahay"
+
+msgid "Invalid recovery identifier"
+msgstr "Aqoonsiga soo kabashada oo khaldan"
+
+msgid "The saved transfer information does not match"
+msgstr "Macluumaadka gudbinta la keydiyay isma dhigmaan"
+
+msgid "Could not save the resume information"
+msgstr "Lama keydin karin macluumaadka sii wadidda"
+
+msgid "Invalid partial file"
+msgstr "Fayl qayb ah oo khaldan"
+
+msgid "Invalid file index"
+msgstr "Tusmada faylka oo khaldan"
+
+msgid "The file receive position does not match"
+msgstr "Booska qaadashada faylka isma dhigmo"
+
+msgid "Could not open the partial file"
+msgstr "Lama furi karin faylka qaybta ah"
+
+msgid "Could not save the received file"
+msgstr "Lama keydin karin faylka la helay"
+
+msgid "Could not save an empty file"
+msgstr "Lama keydin karin fayl madhan"
+
+msgid "The file did not arrive completely"
+msgstr "Faylka si buuxda uma soo gaarin"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Xaqiijinta faylku way fashilantay. Mar kale dir si loo soo celiyo"
+
+msgid "The file list has not been verified yet"
+msgstr "Liiska faylasha weli lama xaqiijin"
+
+msgid "Some files are incomplete"
+msgstr "Faylal qaar ma dhammaystirna"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Fayl u dhigma isla magacaas ayaa horeba PC-gan ugu jira"
+
+msgid "Could not create the received folder"
+msgstr "Lama samayn karin galka la helay"
+
+msgid "Could not publish the received file"
+msgstr "Lama daabici karin faylka la helay"
+
+msgid "Could not deliver the received files"
+msgstr "Lama gaarsiin karin faylasha la helay"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Lama dhigi karin faylasha la helay clipboard-ka"
+
+msgid "Another file transfer is in progress"
+msgstr "Gudbin fayl kale ayaa socota"
+
+msgid "The file list size or order is invalid"
+msgstr "Cabbirka ama habka liiska faylku waa khaldan yahay"
+
+msgid "Duplicate file list"
+msgstr "Liis fayl oo soo noqnoqday"
+
+msgid "Invalid restart request"
+msgstr "Codsi dib u bilaabid oo khaldan"
+
+msgid "Could not reset the partial file"
+msgstr "Lama dib u dejin karin faylka qaybta ah"
+
+msgid "Invalid save confirmation position"
+msgstr "Booska xaqiijinta keydinta oo khaldan"
+
+msgid "Unsupported file transfer request"
+msgstr "Codsi gudbin fayl oo aan la taageerin"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Safka qaadashada faylka waa buuxaa. Mar kale dir si loo sii wado"
+
+msgid "Could not save the recovery identifier"
+msgstr "Lama keydin karin aqoonsiga soo kabashada"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Aqoonsiga soo kabashada ee la keydiyay waa khaldan yahay"
+
+msgid "A file transfer is already in progress"
+msgstr "Gudbin fayl ayaa horeba socota"
+
+msgid "The file list is too large"
+msgstr "Liiska faylashu aad ayuu u weyn yahay"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Faylasha iyo gallada caadiga ah oo keliya ayaa la gudbin karaa"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Ilaa 10,000 fayl iyo gal ayaa la gudbin karaa"
+
+msgid "The source folder path changed"
+msgstr "Jidka galka isha wuu isbeddelay"
+
+msgid "Unsupported source name"
+msgstr "Magac il oo aan la taageerin"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC-ga kale wuxuu soo sheegay boos sii wadid oo khaldan"
+
+msgid "Could not open the file to send"
+msgstr "Lama furi karin faylka la dirayo"
+
+msgid "Invalid save confirmation response"
+msgstr "Jawaab xaqiijin keydin oo khaldan"
+
+msgid "File transfer cancelled"
+msgstr "Gudbinta faylka waa la joojiyay"
+
+msgid "Invalid file save confirmation response"
+msgstr "Jawaab xaqiijin keydin fayl oo khaldan"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Ku cusboonaysii app-ka labada PC nooca ugu dambeeyay si gallo loo gudbiyo"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "In ka badan 10 fayl. Waxaa lagu talinayaa in ZIP lagu cabbiro ka hor dirista. La doortay: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Waxaa la keydiyay {count} fayl/gal · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Faylasha waa la dirayaa…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Faylasha waa la diray. Qalabka duugga ah waxaa laga yaabaa inaanay xaqiijin keydinta · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Gudbin fayl ma bilaabmin. Hubi in faylasha lagu koobiyeeyay martigeliyaha."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Faylal lama helin. Koobiyee faylasha martigeliyaha oo mar kale isku day."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Lama akhrin karin clipboard-ka martigeliyaha. Mar kale koobiyee faylasha oo isku day."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Martigeliyuhu ma geli karin faylasha la koobiyeeyay. Hubi ogolaanshaha faylka."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Gudbin kasta dooro ugu badnaan 256 fayl ama gal."
+
+msgid "Sign in on the host and try again."
+msgstr "Ku soo gal martigeliyaha oo mar kale isku day."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Martigeliyuhu ma bilaabi karin gudbinta faylka. Mar kale isku day."
+
+msgid "Requested clipboard files from the host"
+msgstr "Waxaa martigeliyaha laga codsaday faylasha clipboard-ka"
+
+msgid "Could not request clipboard files"
+msgstr "Lama codsan karin faylasha clipboard-ka"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Clipboard-ka waxaa loo diri karaa oo keliya PC fog oo ku xiran"
+
+msgid "The file transfer connection was closed"
+msgstr "Xiriirka gudbinta faylka waa la xiray"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC-ga kale ma taageero gudbinta gallada. Dooro U dir ZIP ahaan."
+
+msgid "Files received. Ready to paste"
+msgstr "Faylasha waa la helay. Diyaar u ah dhajin"
+
+msgid "Verifying received files…"
+msgstr "Faylasha la helay waa la xaqiijinayaa…"
+
+msgid "Receiving files…"
+msgstr "Faylasha waa la qaadanayaa…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Keydinta PC-ga fog waa la xaqiijinayaa… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Fur galka"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Duubista shaashaddu waxay u baahan tahay Pro ama ka sare"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Waqtigu wuu dhammaaday inta la hubinayay xiriirka asturnaanta"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Qaabka asturnaanta gudaha ayaa laga damiyay"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Lama dabaqi karin daboolka shaashadda asturnaanta. Khaladka Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Lama xaqiijin karin in daboolka shaashadda asturnaanta laga saaray"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Lama xaqiijin karin in daboolka shaashadda asturnaanta laga saaray: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Qaabka asturnaanta waxaa la heli karaa marka lagu wadaagayo adeegga Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Nidaamka hawlgalka martigeliyahan ma taageero asturnaanta shaashadda gudaha"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Xiriirka asturnaantu wuu dhacay, markaa daboolkii shaashadda waa laga saaray"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Asturnaanta waa la damiyay maxaa yeelay daboolka shaashadda lagama reebi karin qabashada"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Shaashad loo heli karo daboolka ma jirto"
+
+msgid "Could not create the screen cover window"
+msgstr "Lama samayn karin daaqadda daboolka shaashadda"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Kalfadhiga soo gelitaanka ayaa beddelmay, markaa daboolkii shaashadda waa laga saaray"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Habaynta shaashadaha ayaa beddelantay, markaa daboolkii shaashadda waa laga saaray"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Qaabka asturnaanta AirDesk\nShaashadda oo keliya ayaa qarsoon · gelinta kiiboodhka iyo jiirka waa la oggol yahay\nSi loo damiyo: dami qaabka asturnaanta ee bar-qalabeedka fog"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del waxaa keliya lagu helaa martigeliyeyaasha ay AirdeskService leedahay"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Siyaasadda Windows software SAS waa inay oggolaataa Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del waxaa keliya taageera martigeliyeyaasha adeegga Windows"
+
+msgid "Allow remote file access"
+msgstr "Oggolow gelitaanka faylka fog"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ma geli karin: {folders}. Ka oggolow gallada System Settings → Privacy & Security → Files & Folders. Gelitaanka terminal-ku wuu sii daaran yahay; daalacashada faylka iyo amarradu waxay isticmaali karaan oo keliya meelaha aad oggolaato. Full Disk Access waa ikhtiyaari meelaha kale ee la ilaaliyo, waana inaad adigu ka daartaa System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Dejinta Files & Folders"
+
+msgid "Later"
+msgstr "Hadhow"
+
+msgid "Full Disk Access settings"
+msgstr "Dejinta Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Ogolaansho ayaa loo baahan yahay gudbinta faylka"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk wuxuu faylasha ku diraa oo ku qaataa galka Downloads (Downloads/AirDesk). Ka oggolow Downloads AirDesk gudaha System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Fur dejinta"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Soo sheeg koodhkan, marxaladda fashilantay iyo sababta faahfaahsan."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Hubi faahfaahinta soo gelitaankaaga oo mar kale soo gal."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Gelitaanka martigeliyaha, heerka iyo dejinta oggolaanshaha la hubi milkiilahiisa."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Hubi jawaabta API iyo xiriirka serverka AirDesk, kadibna isku day."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Cusboonaysii liiska kombiyuutarada oo hubi in martigeliyuhu onlayn yahay oo wadaagayo."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Weydiiso milkiilaha martigeliyaha inuu hubiyo codsiga xiriirka oo mar kale isku day."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Mar kale isku day inta milkiilaha martigeliyuhu diyaar u yahay inuu codsiga oggolaado."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Qor sababta jawaabta oo hubi in noocyada app-ka iyo serverka ay waafaqsan yihiin."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Ku fur xiriiriyaha xaqiijinta iimaylka kombiyuutarkan adigoo isticmaalaya isla shabakadda, kadibna mar kale soo gal. Xiriiriyuhu wuxuu shaqeynayaa 15 daqiiqo."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Iimaylka xaqiijinta lama diri karin. Waxoogaa sug oo mar kale soo gal."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Mar kale ku soo gal kombiyuutarkan si aad ugu xirmo kombiyuutarro kale. Xiriirada soo galaya weli waa la heli karaa."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Soo gelitaankaagu wuu dhacay. Fadlan mar kale soo gal."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Hubi taariikhda iyo waqtiga kombiyuutarkan, isku waafaji saacadda nidaamka, kadibna mar kale isku day."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Ka hubi helitaanka LAN iyo arrimaha STUN/NAT labada PC. Fashilka STUN oo keliya ma caddeeyo in UDP la xannibay."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Hubi martigeliyaha, jidka iyo xeerarka dab-damiska UDP ee app-ka labada PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Isku dayga xiriirka UDP ee tooska ah waqtigiisu wuu dhaafay kadib baaritaannada punch. Mar kale isku day oo is barbar dhig diiwaannada xiriirka iyo dejinta shabakadda ee labada qalab. Dhaafka waqtigu ma sheegayo sababtiisa ama qalabka masuulka ka ah."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Hubi diiwaannada gacan-qaadka iyo aqoonsiga ee labada dhinac, kadibna mar kale isku day."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Xaqiiji aqoonsiga martigeliyaha iyo oggolaanshaha kalfadhiga. Ha ka gudbin xaqiijinta shahaadada."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Hubi hawsha gudaha ee haysata dekedda UDP ee la codsaday, kadibna isku day deked la heli karo."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Hubi in martigeliyuhu joogsaday ama shabakad isbeddeshay, kadibna dib u xirmo."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Oggolaanshaha kalfadhiga fog wuu dhacay ama waa laga noqday. Dib u xirmo si gelitaanka mar kale loo xaqiijiyo."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Ka eeg darawalka GPU ee macmiilka iyo backend-ka sawir-sameeyaha sababta faahfaahsan."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Hubi codec runtime-ka macmiilka iyo taageerada GPU; isku day codec iyo qaab pixel oo la taageero."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Martigeliyaha, hubi shaashadda la doortay, ogolaanshaha qabashada shaashadda iyo backend-ka qabashada."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Hubi runtime-ka iyo darawalka koodheeyaha martigeliyaha; isku day tayada sawirka, codec iyo dejinta HDR ee la taageero."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Hubi darawalka VDD ee martigeliyaha, qaab-dhismeedka shaashadaha iyo xaqiijinta ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Is barbar dhig tiriyeyaasha qabashada/koodhaynta/dirista martigeliyaha iyo tiriyeyaasha qaadashada macmiilka."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Hubi luminta baakidhada, isku-darka furaymka iyo tiriyeyaasha furaymada duugoobay ee macmiilka."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Is barbar dhig tiriyeyaasha furaymada la isku daray iyo kuwa la furfuray oo baar khaladka furfuraha."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Hubi tiriyeyaasha furaymada la sawiray, daaqadda macmiilka iyo khaladaadka soo bandhigga GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Hubi doorashada qalabka codka, ogolaanshaha iyo khaladka qabashada/ciyaarista."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Hubi ogolaanshaha gelinta iyo caawiyaha gelinta is-dhexgalka ee martigeliyaha."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Hubi darawalka ViGEmBus ee martigeliyaha iyo natiijada xiriirka kontaroolaha dalwaddii ah."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Sii ogolaanshaha sababta ku xusan gudaha dejinta OS, kadibna isku day."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Hubi in faylka la rakibay iyo faylasha runtime-ku ay jiraan."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Ururi diiwaanka hawsha ilmaha iyo warbixinta burburka; marxaladda ugu dambeysay waa indho-indheyn oo keliya."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Baar marxaladda ugu dambeysay iyo tiriyeyaasheeda; hubi hawsha ilmaha ka hor intaadan mar kale isku dayin."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Hubi qiimaha dejinta, taageerada qalabka iyo xaqiijinta martigeliyaha."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Hubi booska kaydinta iyo gelitaanka galka xaaladda AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Hubi diiwaanka adeegga/hawsha martigeliyaha iyo qaybta bilawga ee fashilantay."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Marxaladda lama soo sheegin"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Furitaanka daaqadda fog"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Xaqiijinta soo gelitaanka"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Raadinta martigeliyaha"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Helitaanka jidka shabakadda"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Oggolaanshaha kalfadhiga serverka"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Oggolaanshaha martigeliyaha"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Xaqiijinta aqoonsiga martigeliyaha"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Xiriir UDP toos ah / gacan-qaad ammaan ah"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Bilaabidda daaqadda fog"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Bilaabidda furfuraha muuqaalka"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Bilaabidda codka"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Bilaabidda gelinta"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Doorashada shaashadda dalwaddii ah"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Baakidhka muuqaalka koowaad"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Dib u isku-dubarididda furaymka muuqaalka"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Furaymka koowaad ee la furfuray"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Soo bandhigga furaymka koowaad"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Baahinta"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Dirista diiwaannadu waxay u baahan tahay cinwaan API oo HTTPS ah. Hubi habaynta serverka."
+
+msgid "Check your sign-in and try again."
+msgstr "Hubi soo gelitaankaaga oo mar kale isku day."
+
+msgid "Too many reports. Please try again later."
+msgstr "Warbixino aad u badan. Fadlan hadhow mar kale isku day."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Waxa la soo gelinayo aad ayuu u weyn yahay. Xir daaqaddan oo diyaari warbixin cusub."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Serverku ma xaqiijin karin warbixintan ama nooca oggolaanshaha. Cusboonaysii app-ka oo mar kale isku day."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Dirista diiwaannada lagama heli karo serverkan. Hadhow mar kale isku day."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Lama xaqiijin karin gaarsiinta. Hubi xiriirkaaga oo mar kale isku day. Warbixinta waxaa laga yaabaa inay horeba u gaartay."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Diiwaanno app lama helin. Mar kale soo saar dhibaatada oo mar kale fur daaqaddan."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Lama diyaarin karin diiwaannada. Xir daaqaddan oo mar kale isku day."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Lama furi karin browser-ka. Booqo {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Sharraxaadda ha ka badin 1,000 bytes UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Diiwaannadu way ka badan yihiin xadka soo gelinta."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Xogta taageerada lama keydin karin.\n\nU dhaqaaji faylka la qaadan karo gal caadi ah oo wax lagu qori karo, sida Desktop, oo mar kale socodsii. Haddii dhibaatadu sii socoto, taageerada sii koodhka ka bixidda ee hoose."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support horeba wuxuu uga socdaa galkan.\n\nKu noqo daaqaddiisa furan. Si aad dib u bilowdo, ka bax barnaamijka jira daaqaddaas ka hor intaadan mar kale socodsiin."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support wuxuu la kulmay khalad aan la filayn.\n\nXir daaqaddan oo mar kale socodsii AirDesk Support. Haddii dhibaatadu sii socoto, taageerada sii koodhka ka bixidda ee hoose."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ma bilaabmi karin.\n\nXir daaqaddan, faylka la qaadan karo mar kale kala soo deg mareegta rasmiga ah, oo socodsii. Haddii dhibaatadu sii socoto, taageerada sii koodhka ka bixidda ee hoose."
+
+msgid "Exit code: {code}"
+msgstr "Koodhka ka bixidda: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Xiriirkii martigeliyaha wuu dhammaaday"
+
+msgid "Product feature approval is turned off."
+msgstr "Oggolaanshaha astaanta alaabta waa damsan yahay."
+
+msgid "Ad · {sponsor}"
+msgstr "Xayeysiis · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Wax badan baro  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Xayeysiis"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Geli lambarka AirDesk ee 9-ka lambar ah."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Lambarka lama helin ama ogolaansho uma lihid inaad ku xirto."
+
+msgid "Computer not found."
+msgstr "Kombiyuutar lama helin."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Martigeliyuhu kuma diri karo muuqaal heerkan furaymka; heerka furaymka hadda ayaa la hayaa"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Martigeliyuhu kuma diri karo muuqaal heerka furaymka la codsaday; waxaa la isticmaalayaa heer ka hooseeya"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Heerkan furaymku wuxuu u baahan yahay Pro daawade kasta; heerka furaymka hadda ayaa la hayaa"
+
+msgid "Allow AirDesk"
+msgstr "Oggolow AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "U jiid AirDesk liiska"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Sumadda ku daa liiska app-yada ee System Settings, kadibna daar furaheeda."
+
+msgid "More options"
+msgstr "Doorashooyin kale"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto wuxuu doortaa codec labada qalab qalab ahaan u taageeraan: HEVC, kadib AV1, kadib H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Damsan: cusboonaysiinta shaashaddu waa inay ugu yaraan 2x ka badataa FPS-ka baahinta"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Damsan: muuqaalku wuu ka weyn yahay 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Damsan: wuxuu u baahan yahay muuqaal 8-bit SDR"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Damsan: FPS-ka baahintu waa inuu ahaadaa 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Damsan: saacadda shaashadda lama heli karo"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC-ga fog wuxuu u wareegayaa desktop-ka la soo galay. Dib ayaa loo xirmayaa..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Ugu badnaan 4× FPS-ka baahinta"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ama ka hoos · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Damsan: muuqaalku wuu ka weyn yahay 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Wuxuu isticmaalaa LS1 ilaa darawalku aqbalo"
+
+msgid "Not allowed on this computer:"
+msgstr "Kombiyuutarkan laguma oggola:"
+
+msgid "keyboard and mouse"
+msgstr "kiiboodh iyo jiir"
+
+msgid "audio"
+msgstr "cod"
+
+msgid "clipboard"
+msgstr "clipboard"
+
+msgid "file transfer"
+msgstr "gudbinta faylka"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Walxaha qaar lama tirtiri karin. Cusboonaysii si aad u aragto waxa haray."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Walaxda lama tirtiri karin. Waxaa laga yaabaa in barnaamij kale furay."
+
+msgid "This folder has too many items for this action."
+msgstr "Galkan walxo aad u badan ayuu leeyahay oo ficilkan lagu fulin karo."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Cusboonaysii AirDesk martigeliyaha si aad u isticmaasho ficilkan."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Faylkani qoraal ma aha lamana beddeli karo."
+
+msgid "This file's text encoding is not supported."
+msgstr "Koodheynta qoraalka faylkan lama taageero."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Faylasha ka weyn 64 MiB lama beddeli karo."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Xarfaha qaar kuma keydin karaan koodheynta faylkan."
+
+msgid "Choose a file."
+msgstr "Dooro fayl."
+
+msgid "Deleting…"
+msgstr "Waa la tirtirayaa…"
+
+msgid "Deleted"
+msgstr "Waa la tirtiray"
+
+msgid "Deleted {count} items"
+msgstr "{count} walxood ayaa la tirtiray"
+
+msgid "Duplicating…"
+msgstr "Waa la labalaabayaa…"
+
+msgid "Duplicated as {name}"
+msgstr "Waxaa loo labalaabay {name}"
+
+msgid "Opening…"
+msgstr "Waa la furayaa…"
+
+msgid "Saving…"
+msgstr "Waa la keydinayaa…"
+
+msgid "Saved"
+msgstr "Waa la keydiyay"
+
+msgid "Another file operation is running."
+msgstr "Hawl fayl kale ayaa socota."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Sadarka {line}/{lines}, tiirka {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Kaydka la gooyay waa madhan yahay"
+
+msgid "Nothing to undo"
+msgstr "Wax la laabo ma jiraan"
+
+msgid "Nothing to redo"
+msgstr "Wax mar kale la sameeyo ma jiraan"
+
+msgid "Not found"
+msgstr "Lama helin"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} meelood ayaa la beddelay"
+
+msgid "Enter a line number"
+msgstr "Geli lambarka sadarka"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Faylasha ku daa qaybta kombiyuutarka fog si aad u dirto."
+
+msgid "Remote computer"
+msgstr "Kombiyuutarka fog"
+
+msgid "This computer"
+msgstr "Kombiyuutarkan"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Ogolaanshaha maamulaha waa la diiday. Dejinta kicinta lama beddelin."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows weli wuu dabaqayaa dejinta kicinta. Waxyar kadib mar kale hubi."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Lama beddeli karin dejinta kicinta. Mar kale isku day ama ka daar Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Ogolaanshaha maamulaha waa la diiday. Adeegga lama beddelin."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Ogolaanshaha waa la diiday. Bilawga marka la soo galo lama beddelin."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Lama rakibi karin adeegga AirDesk. Mar kale isku day ama dib u rakib AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Lama saari karin adeegga AirDesk. Mar kale isku day."
+
+msgid "Could not change start on login."
+msgstr "Lama beddeli karin bilawga marka la soo galo."
+
+msgid "AirDesk service installed"
+msgstr "Adeegga AirDesk waa la rakibay"
+
+msgid "AirDesk service removed"
+msgstr "Adeegga AirDesk waa la saaray"
+
+msgid "Start on login turned on"
+msgstr "Bilawga marka la soo galo waa la daaray"
+
+msgid "Start on login turned off"
+msgstr "Bilawga marka la soo galo waa la damiyay"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Ogolaanshaha maamulaha Windows waa la diiday, markaa cusboonaysiinta lama rakibin. AirDesk mar dambe ku ma weydiin doono ilaa aad doorato Mar kale isku day ama aad dib u bilowdo AirDesk."
+
+msgid "This computer is already online."
+msgstr "Kombiyuutarkan mar hore ayuu onlayn yahay."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Codsiga kicinta waxaa loo gaarsiiyay qalab AirDesk. Hubi xaaladda kombiyuutarka kadib marka uu kaco."
+
+msgid "Last device activity"
+msgstr "Dhaqdhaqaaqii qalabka ee ugu dambeeyay"
+
+msgid "Remote boot"
+msgstr "Kicinta fog"
+
+msgid "Unknown"
+msgstr "Lama yaqaan"
+
+msgid "{ext} file"
+msgstr "Fayl {ext}"
+
+msgid "{count} items"
+msgstr "{count} walxood"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} fayl iyo {folders} gal. Wadarta cabbirka: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Kombiyuutarka fog wuxuu xannibay gelitaanka galkan. Mac, ka oggolow AirDesk System Settings → Privacy & Security → Files & Folders (ama Full Disk Access) ee kombiyuutarkaas."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS wuxuu xannibay gelitaanka galkan. Ka oggolow AirDesk System Settings → Privacy & Security → Files & Folders (ama Full Disk Access), kadibna cusboonaysii."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Gelitaanka galkan waa laga diiday kombiyuutarkan."
+
+msgid "CCTV view"
+msgstr "Muuqaalka CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Ka bax muuqaalka CCTV"
+
+msgid "{count} computers"
+msgstr "{count} kombiyuutar"
+
+msgid "USB sharing service unavailable."
+msgstr "Adeegga wadaagga USB lama heli karo."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Hubi dhoofiyaha USB/IP ee PC-gan."
+
+msgid "No USB devices are shared on this PC."
+msgstr "PC-gan qalab USB oo la wadaagay ma jiro."
+
+msgid "Share a device, then search again."
+msgstr "Wadaag qalab, kadibna mar kale raadi."
+
+msgid "Shared on this PC"
+msgstr "Waxaa lagu wadaagay PC-gan"
+
+msgid "Shared on the remote PC"
+msgstr "Waxaa lagu wadaagay PC-ga fog"
+
+msgid "Send to remote"
+msgstr "U dir fogaanta"
+
+msgid "Use on this PC"
+msgstr "Ku isticmaal PC-gan"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Qaadashada USB ee fog lama heli karo."
+
+msgid "Searching the remote PC…"
+msgstr "PC-ga fog waa la baarayaa…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Wadaagga USB ee fog lama heli karo."
+
+msgid "Search to check the remote PC."
+msgstr "Raadi si aad u hubiso PC-ga fog."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "PC-ga fog qalab USB oo la wadaagay ma jiro."
+
+msgid "Other USB devices on this PC"
+msgstr "Qalab USB oo kale PC-gan"
+
+msgid "This PC"
+msgstr "PC-gan"
+
+msgid "Remote PC"
+msgstr "PC fog"
+
+msgid "Searching this PC…"
+msgstr "PC-gan waa la baarayaa…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Qalab USB oo kale PC-ga fog"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Fur quful desktop-ka Windows ee PC-ga fog."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB-ga fog wuxuu u baahan yahay ogolaanshaha gelinta iyo gudbinta faylka."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC-ga fog ma taageero helitaanka qalabka USB."
+
+msgid "Remote USB search timed out."
+msgstr "Raadinta USB-ga fog waqtigeedu wuu dhaafay."
+
+msgid "Remote USB search failed."
+msgstr "Raadinta USB-ga fog way fashilantay."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Qalabka ku xiran wuxuu u baahan yahay AirDesk ka cusub PC-ga fog."
+
+msgid "Share a device locally to send it."
+msgstr "Qalab gudaha ku wadaag si aad u dirto."
+
+msgid "{count} more USB devices"
+msgstr "{count} qalab USB oo kale"
+
+msgid "USB devices"
+msgstr "Qalabka USB"
+
+msgid "USB device"
+msgstr "Qalab USB"
+
+msgid "Refresh"
+msgstr "Cusboonaysii"
+
+msgid "Forwarding"
+msgstr "Waa la gudbinayaa"
+
+msgid "Release device"
+msgstr "Sii daa qalabka"
+
+msgid "This PC → Remote PC"
+msgstr "PC-gan → PC-ga fog"
+
+msgid "Remote PC → This PC"
+msgstr "PC-ga fog → PC-gan"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Cusboonaysii si aad u hubiso qalabka USB ee PC-gan."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Cusboonaysii si aad u hubiso qalabka USB ee PC-ga fog."
+
+msgid "Share a device, then refresh."
+msgstr "Wadaag qalab, kadibna cusboonaysii."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Haddii uu maqan yahay, ku rakib USB/IP PC-gan."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Haddii uu maqan yahay, ku rakib USB/IP PC-ga fog."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Dejinta → Martigelin → Rakib USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "PC-gan, ka hubi USB/IP Dejinta → Martigelin si aad u daarto wadaagga ku meel gaarka ah."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC-ga qaadanaya wuxuu u baahan yahay USB/IP."
+
+msgid "Share and send"
+msgstr "Wadaag oo dir"
+
+msgid "Not shared"
+msgstr "Lama wadaagin"
+
+msgid "Preparing USB device…"
+msgstr "Qalabka USB waa la diyaarinayaa…"
+
+msgid "Reconnect this session"
+msgstr "Dib u xir kalfadhigan"
+
+msgid "Reconnecting"
+msgstr "Dib ayaa loo xirmayaa"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Weydiiso milkiilaha inuu ka wadaago PC-ga fog."
+
+msgid "USB permissions required."
+msgstr "Ogolaanshaha USB ayaa loo baahan yahay."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Gelinta, kiiboodhka, jiirka iyo gudbinta faylka"
+
+msgid "Cancel"
+msgstr "Jooji"
+
+msgid "Send as mic"
+msgstr "U dir sidii makarafoon"
+
+msgid "The whole USB device moves."
+msgstr "Qalabka USB oo dhan ayaa guuraya."
+
+msgid "Sets the remote default input."
+msgstr "Wuxuu dejiyaa gelinta caadiga ah ee fog."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Makarafoonka USB wuxuu ku xirmay sidii gelinta caadiga ah ee fog."
+
+msgid "Share microphone"
+msgstr "Wadaag makarafoonka"
+
+msgid "Stop sharing microphone"
+msgstr "Jooji wadaagga makarafoonka"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Makarafoonkan waxaa lala wadaagayaa PC-ga fog."
+
+msgid "Microphone sharing stopped."
+msgstr "Wadaagga makarafoonka waa la joojiyay."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Hubi qaadashada makarafoonka martigeliyaha. Windows wuxuu u baahan yahay AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Cusboonaysii AirDesk martigeliyaha si aad u wadaagto makarafoonkaaga."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Wadaagga makarafoonku wuxuu u baahan yahay ogolaanshaha codka."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Hubi makarafoonkaaga iyo ogolaanshihiisa asturnaanta."
+
+msgid "Checking the remote microphone…"
+msgstr "Makarafoonka fog waa la hubinayaa…"
+
+msgid "Host microphone unavailable"
+msgstr "Makarafoonka martigeliyaha lama heli karo"
+
+msgid "Host microphone ready"
+msgstr "Makarafoonka martigeliyaha waa diyaar"
+
+msgid "USB audio"
+msgstr "Codka USB"
+
+msgid "USB/IP setup required"
+msgstr "Habaynta USB/IP ayaa loo baahan yahay"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Dooro qalab si aad PC-gan ugu habayso USB/IP."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Ma habeynaysaa USB/IP oo wadaagaysaa qalabkan?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk wuxuu furi doonaa habaynta USB/IP oo leh oggolaanshaha maamulaha, kadibna wadaagi doonaa qalabkan. Habayntu waxay dib u bilaabi kartaa hub-yada USB oo adeegga wadaagga u beddeli kartaa mid markii loo baahdo bilaabma."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Dhammaan shaqooyinka codku way wada guuraan. Haddii makarafoonka aan si toos ah loo dooran, ka dooro Sound → Input ee PC-ga fog."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Wadaagga USB wuu dhammaadaa marka kalfadhigani go'o. Qalabka gudaha lagama heli karo inta fog loo isticmaalayo."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Codka USB wuu ku xirmay. Ka dooro makarafoonka Sound → Input ee PC-ga fog."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk ma xaqiijin karin usbipd-win 5.3.0. Hubi noocooda, saxiixa iyo galka rakibidda."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Dib u bilow Windows si loo dhammaystiro habaynta USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control ayaa xannibay habaynta USB/IP. La xiriir maamulahaaga."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Habaynta USB/IP way fashilantay. Ka hubi USB/IP Dejinta → Martigelin."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Wadaagga USB ee ku meel gaarka ah weli waa damsan yahay. Xir xiriirada kale ee USB/IP oo hubi dejinta adeegga iyo dab-damiska."
+
+msgid "Device"
+msgstr "Qalab"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Qalabkani wuu sii wadaagsanaan doonaa kadib marka kalfadhigu dhammaado. Kombiyuutarro kale oo gaari kara adeegga USB/IP sidoo kale way geli karaan. Qalabka gudaha lagama heli karo inta fog loo isticmaalayo."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Si aad u joojiso wadaagga, ku xaqiiji bus ID-ga usbipd list, kadibna amarkan u socodsii sidii maamule:"
+
+msgid "USB sharing was cancelled."
+msgstr "Wadaagga USB waa la joojiyay."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Qalabka USB wuu isbeddelay. Cusboonaysii liiska oo mar kale isku day."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Wadaagga USB wuu fashilmay. Hubi adeegga USB/IP oo cusboonaysii liiska."
+
+msgid "This USB device is already in use"
+msgstr "Qalabkan USB horeba waa loo isticmaalayaa"
+
+msgid "The host USB connection limit was reached"
+msgstr "Xadka xiriirka USB ee martigeliyaha waa la gaaray"
+
+msgid "This USB session is already open"
+msgstr "Kalfadhigan USB horeba wuu furan yahay"
+
+msgid "The USB device check timed out"
+msgstr "Hubinta qalabka USB waqtigeedu wuu dhaafay"
+
+msgid "USB/IP device check could not start"
+msgstr "Hubinta qalabka USB/IP ma bilaabmi karin"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Ka hubi USB/IP PC-ga qaadanaya oo cusboonaysii liiska."
+
+msgid "USB device connection stopped"
+msgstr "Xiriirka qalabka USB wuu joogsaday"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Lama dib u xiri karin qalabka USB. Cusboonaysii liiska oo mar kale isku day."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Codsiga wadaagga USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Ka eeg codsiga daaqadda weyn ee AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Habayn makarafoon ayaa loo baahan yahay"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Ka rakib darawalka USB/IP daaqadda weyn ee AirDesk si loo helo codka makarafoonka."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Darawalka qaadashada USB/IP wuu maqan yahay"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Fur daaqadda weyn ee AirDesk oo rakib darawalka si loo qaato qalabka USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Wadaagga USB"
+
+msgid "The USB share request was not approved."
+msgstr "Codsiga wadaagga USB lama oggolaan."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Lama xiri karin qalabka USB ee fog. Ka hubi menu-ga USB ee AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Xiriirka qalabka USB waa la codsaday"
+
+msgid "USB device disconnected"
+msgstr "Qalabka USB wuu go'ay"
+
+msgid "USB device connected"
+msgstr "Qalabka USB wuu ku xirmay"
+
+msgid "USB device connection timed out"
+msgstr "Xiriirka qalabka USB waqtigiisu wuu dhaafay"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Goo qalab USB oo jira si aad mid kale u xirto"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Mar kale raadi; qalabkan USB mar dambe laguma wadaago ID-gaas"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP wuxuu u baahan yahay xubinnimo Pro iyo ogolaanshaha kiiboodhka, jiirka iyo gudbinta faylka oo daaran"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Dhoofinta USB/IP waxay u baahan tahay desktop-ka Windows ee firfircoon"
+
+msgid "USB/IP export is no longer available"
+msgstr "Dhoofinta USB/IP mar dambe lama heli karo"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP diyaar ma aha"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Qalabkan USB horeba wuu ku xiran yahay ama wuu xirmayaa"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Sug qalabkii USB ee hore inuu dhammeeyo goynta"
+
+msgid "Administrator permission was declined."
+msgstr "Ogolaanshaha maamulaha waa la diiday."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Lama aqoonsan karin PC-ga qaadanaya."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Wadaaggu weli wuu daarnaan karaa. Hubi liiska qalabka USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Gudbinta waa la joojiyay. Hubi in wadaagga USB weli daaran yahay."
+
+msgid "Remote volume"
+msgstr "Mugga codka fog"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Kor u rogrog"
+
+msgid "Scroll down"
+msgstr "Hoos u rogrog"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Show"
+msgstr "Muuji"
+
+msgid "Absolute mouse mode"
+msgstr "Qaabka jiirka absolute"
+
+msgid "Automatic"
+msgstr "Si toos ah"
+
+msgid "Exit fullscreen"
+msgstr "Ka bax shaashad-buuxa"
+
+msgid "Hide log"
+msgstr "Qari diiwaanka"
+
+msgid "Hide toolbar"
+msgstr "Qari bar-qalabeedka"
+
+msgid "Keyboard and navigation"
+msgstr "Kiiboodhka iyo socodka"
+
+msgid "Next"
+msgstr "Xiga"
+
+msgid "Previous"
+msgstr "Hore"
+
+msgid "Recent apps"
+msgstr "App-yada dhow"
+
+msgid "Refresh Android screen"
+msgstr "Cusboonaysii shaashadda Android"
+
+msgid "Show all windows"
+msgstr "Muuji dhammaan daaqadaha"
+
+msgid "Source size"
+msgstr "Cabbirka isha"
+
+msgid "Stream resolution"
+msgstr "Tayada sawirka baahinta"
+
+msgid "Host video total"
+msgstr "Wadarta muuqaalka martigeliyaha"
+
+msgid "Host capture"
+msgstr "Qabashada martigeliyaha"
+
+msgid "Host encode"
+msgstr "Koodheynta martigeliyaha"
+
+msgid "Host video frame time"
+msgstr "Waqtiga furaymka muuqaalka martigeliyaha"
+
+msgid "Client video total"
+msgstr "Wadarta muuqaalka macmiilka"
+
+msgid "Client decode"
+msgstr "Furfurista macmiilka"
+
+msgid "Client video frame time"
+msgstr "Waqtiga furaymka muuqaalka macmiilka"
+
+msgid "Network latency"
+msgstr "Daahitaanka shabakadda"
+
+msgid "Host audio total"
+msgstr "Wadarta codka martigeliyaha"
+
+msgid "Host audio encode"
+msgstr "Koodheynta codka martigeliyaha"
+
+msgid "Host audio frame time"
+msgstr "Waqtiga furaymka codka martigeliyaha"
+
+msgid "Client audio total"
+msgstr "Wadarta codka macmiilka"
+
+msgid "Client audio decode"
+msgstr "Furfurista codka macmiilka"
+
+msgid "Client audio frame time"
+msgstr "Waqtiga furaymka codka macmiilka"
+
+msgid "AirDesk packet metrics"
+msgstr "Cabbirrada baakidhada AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Codso daabacaad PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Dooro PDF si loogu daabaco {host}"
+
+msgid "Send to remote printer"
+msgstr "U dir daabacaha fog"
+
+msgid "PDF documents"
+msgstr "Dukumentiyada PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF khaldan ama la beddelay. Dooro PDF gudaha ah oo aan ka badnayn 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Shaqo daabacaad PDF ah ayaa horeba socota."
+
+msgid "Could not open the PDF chooser."
+msgstr "Lama furi karin doortaha PDF."
+
+msgid "PDF print request queued."
+msgstr "Codsiga daabacaadda PDF safka ayaa la geliyay."
+
+msgid "PDF print request failed."
+msgstr "Codsiga daabacaadda PDF wuu fashilmay."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Daabacaadda fog lagama heli karo kalfadhigan."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF fog"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF waxaa loo diray portal-ka daabacaadda martigeliyaha."
+
+msgid "Printing was cancelled on the host."
+msgstr "Daabacaadda waxaa laga joojiyay martigeliyaha."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Dirista daabacaadda PDF lama xaqiijin. Ka hubi safka daabacaadda martigeliyaha ka hor intaadan mar kale isku dayin."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF waxaa loo dhiibay maamulaha daabacaadda ee martigeliyaha."
+
+msgid "No PDF was selected."
+msgstr "PDF lama dooran."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF waxaa lagu keydiyay martigeliyaha. Daabacaaddu ma bilaabmin."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Sawirka shaashadda waa la keydiyay: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Sawirka shaashaddu wuu fashilmay: lama qaban karin furaymka hadda"
+
+msgid "Could not save the screenshot."
+msgstr "Lama keydin karin sawirka shaashadda."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Lama xaqiijin karin sawirka shaashadda ee la keydiyay."
+
+msgid "Could not save the screenshot details."
+msgstr "Lama keydin karin faahfaahinta sawirka shaashadda."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Lama koobiyeyn karin sawirka shaashadda clipboard-ka."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Sawirka shaashadda waxaa lagu koobiyeeyay clipboard-ka"
+
+msgid "Could not open the captures folder."
+msgstr "Lama furi karin galka sawirrada la qabtay."
+
+msgid "Captures folder opened"
+msgstr "Galka sawirrada la qabtay waa la furay"
+
+msgid "Recording started: {folder}"
+msgstr "Duubistu way bilaabatay: {folder}"
+
+msgid "Recording stopped"
+msgstr "Duubista waa la joojiyay"
+
+msgid "Recording disabled by host policy"
+msgstr "Duubista waxaa damiyay siyaasadda martigeliyaha"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Duubistu way joogsatay: miisaaniyadda disk-ga ayaa la dhaafay"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Duubistu way joogsatay: lama keydin karin furaym"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Duubistu way joogsatay: lama qori karin faylka muuqaalka"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Gelinta fog lama heli karo. Hubi gelitaanka akoonkan ee /dev/uinput. AirDesk wuxuu isku dayaa 5 ilbiriqsi kasta."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Gelinta fog lama heli karo. Hubi in module-ka uinput la soo raray. AirDesk wuxuu isku dayaa 5 ilbiriqsi kasta."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Gelinta fog lama heli karo. Hubi gelitaanka shaashadda X11. AirDesk wuxuu isku dayaa 5 ilbiriqsi kasta."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Gelinta fog lama heli karo. AirDesk wuxuu isku dayaa 5 ilbiriqsi kasta."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Habkan gelinta fog lama heli karo. Hubi dejinta gelinta iyo dhismaha la rakibay."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Lama diri karo waxan la daayay: dooro ugu badnaan 256 fayl oo leh jidad sax ah."
+
+msgid "Unable to read the dropped file path."
+msgstr "Lama akhrin karo jidka faylka la daayay."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "kalfadhi desktop oo Pro ah oo ku xiran ayaa loo baahan yahay guud-marka shaashadaha"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "martigeliyuhu ma xaqiijin awoodaha guud-marka shaashadaha"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Cabbirka isha guud-marka shaashadaha lama heli karo"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Sug guud-markii hore ee shaashadaha inuu soo celiyo baahintiisa"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Sug beddelka shaashadda hadda ka hor intaadan furin guud-marka shaashadaha"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Soo celinta baahinta guud-marka shaashadaha waqtigeedu wuu dhaafay; dejintii la keydiyay waa la ilaaliyay"
+
+msgid "Monitor overview source request timed out"
+msgstr "Codsiga isha guud-marka shaashadaha waqtigiisu wuu dhaafay"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Soo celinta baahinta guud-marka shaashadaha way fashilantay: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Guud-marka shaashadaha ma soo celin karin baahinta; dejintii la keydiyay waa la ilaaliyay"
+
+msgid "Monitor overview window is not ready"
+msgstr "Daaqadda guud-marka shaashadaha diyaar ma aha"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Sug furaymka muuqaalka koowaad ka hor intaadan furin guud-marka shaashadaha"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Gelinta guud-marka shaashadaha lama bilaabi karin"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Baahinta guud-marka shaashadaha way fashilantay: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Guud-marka shaashaduhu wuxuu sugayaa martigeliyaha inuu soo celiyo baahinta"
+
+msgid "No video"
+msgstr "Muuqaal ma jiro"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Wadaagga shaashadda lama oggolaan. Goo dhammaan kalfadhiyada fog, kadibna dib u xirmo oo ka oggolow wadaagga kombiyuutarkan."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Wadaagga shaashaddu wuu dhammaaday. Goo dhammaan kalfadhiyada fog oo dib u xirmo si aad mar kale u codsato wadaagga."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Codsiga wadaagga shaashadda waqtigiisu wuu dhaafay. Goo dhammaan kalfadhiyada fog oo dib u xirmo si aad mar kale isku daydo."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Wadaagga daaqadda lama heli karo. Hubi in desktop-kaagu taageero wadaagga hal daaqad."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Wadaagga shaashadda lama heli karo. Hubi adeegga wadaagga desktop-ka, kadibna goo dhammaan kalfadhiyada fog oo dib u xirmo."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Waxaa lagu keydiyay Downloads/AirDesk. Clipboard-ka lama beddelin."
+
+msgid "Client GPU display"
+msgstr "Shaashadda GPU-ga macmiilka"
+
+msgid "Current / limit"
+msgstr "Hadda / xadka"
+
+msgid "Pending data"
+msgstr "Xogta sugaysa"
+
+msgid "In flight"
+msgstr "Jidka ku jirta"
+
+msgid "Packet loss"
+msgstr "Luminta baakidhada"
+
+msgid "Sent / received"
+msgstr "La diray / la helay"
+
+msgid "Save logs here"
+msgstr "Halkan ku keydi diiwaannada"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Lama keydin karin diiwaannada. Dooro gal gaar ah oo aad leedahay."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF ayaa ka yimid kombiyuutarka fog."
+
+msgid "Print on this computer…"
+msgstr "Ku daabac kombiyuutarkan…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF waxaa loo diray portal-ka daabacaadda gudaha."
+
+msgid "Local printing was cancelled."
+msgstr "Daabacaadda gudaha waa la joojiyay."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Dirista daabacaadda lama xaqiijin. Ka hubi safka daabacaadda gudaha ka hor intaadan mar kale isku dayin."
+
+msgid "USB forwarding unavailable"
+msgstr "Gudbinta USB lama heli karo"
+
+msgid "USB list unavailable"
+msgstr "Liiska USB lama heli karo"
+
+msgid "No local USB devices"
+msgstr "Qalab USB oo gudaha ah ma jiro"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Dejinta → USB/IP → Rakib USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "PC-gan, fur Dejinta → USB/IP si aad u daarto wadaagga ku meel gaarka ah."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Habaynta USB/IP way fashilantay. Ka hubi xaaladda Dejinta → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Lama xaqiijin karin gaarsiinta"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Ka hubi Downloads/AirDesk ee PC-ga fog ka hor intaadan mar kale dirin."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Shsh"
+
+msgid "Screen"
+msgstr "Shaashad"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "H"
+
+msgid "Front"
+msgstr "Hore"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "G"
+
+msgid "Rear"
+msgstr "Gadaal"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Dib u noqo"
+
+msgid "Refresh video"
+msgstr "Cusboonaysii muuqaalka"
+
+msgid "View only"
+msgstr "Daawasho oo keliya"
+
+msgid "Select a text field before typing."
+msgstr "Dooro goob qoraal ka hor intaadan qorin."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Qoraalka waxaa la diraa marka aad Mac-gaaga ku xaqiijiso."
+
+msgid "Two-way transfer limit"
+msgstr "Xadka gudbinta labada dhinac"
+
+msgid "File transfer limit"
+msgstr "Xadka gudbinta faylka"
+
+msgid "Remote printing for this session"
+msgstr "Daabacaadda fog ee kalfadhigan"
+
+msgid "Allow automatic local printing"
+msgstr "Oggolow daabacaadda tooska ah ee gudaha"
+
+msgid "Video source"
+msgstr "Isha muuqaalka"
+
+msgid "Front camera"
+msgstr "Kaamirada hore"
+
+msgid "Rear camera"
+msgstr "Kaamirada dambe"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Gelinta fog waa la hakiyay. Ku noqo desktop-ka Windows ee martigeliyaha."
+
+msgid "The Windows desktop is active again."
+msgstr "Desktop-ka Windows mar kale ayuu firfircoon yahay."
+
+msgid "The stream resolution change got no response."
+msgstr "Beddelka xallinta baahinta wax jawaab ah lagama helin."
+
+msgid "Could not change the stream resolution."
+msgstr "Lama beddeli karin xallinta baahinta."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Qaabka jiirka ee gamepad waa daaran yahay"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Qaabka jiirka ee gamepad waa damsan yahay"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Lama beddeli karin muuqaalka. Hubi ogolaanshaha kaamirada taleefanka iyo helitaankeeda."
+
+msgid "Reboot PC"
+msgstr "Dib u bilow PC-ga"
+
+msgid "Restart remote PC"
+msgstr "Dib u bilow PC-ga fog"
+
+msgid "Running tasks will be closed."
+msgstr "Hawlaha socda waa la xiri doonaa."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Waqtiga isticmaalka wuu sii tirsamayaa inta uu dib u bilaabmayo."
+
+msgid "Restart and reconnect"
+msgstr "Dib u bilow oo dib u xirmo"
+
+msgid "Re:PC remote screen"
+msgstr "Shaashadda fog ee Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Ma u oggolaanaysaa isticmaalaha fog inuu socodsiiyo amarrada maamulaha kalfadhigan?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Guji Oggolow PC-gan ama ka riix F8 kiiboodhkiisa. Windows wuxuu codsan doonaa oggolaanshaha maamulaha."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Haddii uu sii fashilmo, mid ka mid ah shabakadaha ayaa laga yaabaa inaanu oggolaan xiriiro toos ah: isku day shabakad kale sida hotspot-ka taleefanka, ama ka daar IPv6 ama UPnP router-ka."

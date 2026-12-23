@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: pa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "ਆਉਟਪੁੱਟ ਦੀ ਪੁਸ਼ਟੀ ਜਾਰੀ"
+
+msgid "10-bit applied"
+msgstr "10-bit ਲਾਗੂ ਕੀਤਾ"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-bit ਵਰਤਣ ਲਈ ਹੋਸਟ ਐਪ ਅੱਪਡੇਟ ਕਰੋ।"
+
+msgid "Checking both devices"
+msgstr "ਦੋਵੇਂ ਡਿਵਾਈਸ ਜਾਂਚੇ ਜਾ ਰਹੇ ਹਨ"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ਪਹਿਲਾਂ HEVC · 4:2:0 · SDR ਚੁਣੋ।"
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "ਇਹ ਡਿਵਾਈਸ 10-bit ਡੀਕੋਡ/ਆਉਟਪੁੱਟ ਨਹੀਂ ਕਰ ਸਕਦਾ"
+
+msgid "Host cannot encode 10-bit"
+msgstr "ਹੋਸਟ 10-bit ਇੰਕੋਡ ਨਹੀਂ ਕਰ ਸਕਦਾ"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit ਇਸ ਕਨੈਕਸ਼ਨ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ।"
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit ਲਾਗੂ ਨਹੀਂ ਹੋਇਆ · ਮੁੜ ਕੋਸ਼ਿਸ਼ ਲਈ ਚੁਣੋ।"
+
+msgid "Current output: 8-bit"
+msgstr "ਮੌਜੂਦਾ ਆਉਟਪੁੱਟ: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "ਵੀਡੀਓ ਆਉਟਪੁੱਟ ਦੀ ਉਡੀਕ"
+
+msgid "Active"
+msgstr "ਸਰਗਰਮ"
+
+msgid "Waiting"
+msgstr "ਉਡੀਕ ਜਾਰੀ"
+
+msgid "Experimental"
+msgstr "ਪ੍ਰਯੋਗਾਤਮਕ"
+
+msgid "Upscaling"
+msgstr "ਅਪਸਕੇਲਿੰਗ"
+
+msgid "Only when window > video size"
+msgstr "ਸਿਰਫ਼ ਜਦੋਂ ਵਿੰਡੋ > ਵੀਡੀਓ ਆਕਾਰ"
+
+msgid "Frame interpolation"
+msgstr "ਫ੍ਰੇਮ ਇੰਟਰਪੋਲੇਸ਼ਨ"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "ਡਿਸਪਲੇ ਰਿਫ੍ਰੈਸ਼ ਸਟ੍ਰੀਮ FPS ਤੋਂ ਵੱਧ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ"
+
+msgid "Up to 2× stream FPS"
+msgstr "ਸਟ੍ਰੀਮ FPS ਦੇ 2× ਤੱਕ"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS ਸਰੋਤ ਲੋੜੀਂਦਾ ਹੈ"
+
+msgid "Waits on a mostly static screen"
+msgstr "ਜ਼ਿਆਦਾਤਰ ਸਥਿਰ ਸਕ੍ਰੀਨ 'ਤੇ ਉਡੀਕ ਕਰਦਾ ਹੈ"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ਜਾਂ ਘੱਟ · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "ਡਿਸਪਲੇ ਲੇਟੈਂਸੀ ਵਧਾ ਸਕਦਾ ਹੈ।"
+
+msgid "Color format"
+msgstr "ਰੰਗ ਫਾਰਮੈਟ"
+
+msgid "Unavailable"
+msgstr "ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 ਲਈ ਦੋਵੇਂ ਪਾਸੇ ਹਾਰਡਵੇਅਰ ਸਮਰਥਨ ਲੋੜੀਂਦਾ ਹੈ।"
+
+msgid "Color depth"
+msgstr "ਰੰਗ ਡੂੰਘਾਈ"
+
+msgid "8-bit color"
+msgstr "8-bit ਰੰਗ"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bit ਰੰਗ (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "ਇਹ ਡਿਸਪਲੇ ਤੁਹਾਡਾ ਪਸੰਦੀਦਾ ਰੰਗ ਫਾਰਮੈਟ ਨਹੀਂ ਵਰਤ ਸਕਿਆ। 8-bit 4:2:0 'ਤੇ ਬਦਲਿਆ ਗਿਆ।"
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "ਇਹ ਡਿਸਪਲੇ 8-bit 4:2:0 ਵਿੱਚ ਸਟ੍ਰੀਮ ਹੋ ਰਿਹਾ ਹੈ।"
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "ਇਸ ਡਿਸਪਲੇ 'ਤੇ 8-bit 4:2:0 ਵਿੱਚ ਨਹੀਂ ਬਦਲਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "Could not switch to this display."
+msgstr "ਇਸ ਡਿਸਪਲੇ 'ਤੇ ਨਹੀਂ ਬਦਲਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "Pending"
+msgstr "ਬਕਾਇਆ"
+
+msgid "Applied"
+msgstr "ਲਾਗੂ ਕੀਤਾ"
+
+msgid "Requested"
+msgstr "ਬੇਨਤੀ ਕੀਤੀ"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "ਦੋਵੇਂ ਡਿਵਾਈਸ · ਸਿਰਫ਼ HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "ਕੋਡੇਕ ਜਾਂ 4:4:4 ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ 8-bit ਚੁਣੋ।"
+
+msgid "Receive clipboard files"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਫਾਈਲਾਂ ਪ੍ਰਾਪਤ ਕਰੋ"
+
+msgid "Connected team members"
+msgstr "ਕਨੈਕਟ ਟੀਮ ਮੈਂਬਰ"
+
+msgid "This connection has no team context"
+msgstr "ਇਸ ਕਨੈਕਸ਼ਨ ਵਿੱਚ ਕੋਈ ਟੀਮ ਸੰਦਰਭ ਨਹੀਂ"
+
+msgid "No other team members are connected"
+msgstr "ਕੋਈ ਹੋਰ ਟੀਮ ਮੈਂਬਰ ਕਨੈਕਟ ਨਹੀਂ"
+
+msgid " · Overview"
+msgstr " · ਸੰਖੇਪ ਝਾਤ"
+
+msgid "Back"
+msgstr "ਪਿੱਛੇ"
+
+msgid "Auto"
+msgstr "ਆਟੋ"
+
+msgid "Fit"
+msgstr "ਫਿੱਟ"
+
+msgid "Fit to view"
+msgstr "ਦ੍ਰਿਸ਼ ਵਿੱਚ ਫਿੱਟ ਕਰੋ"
+
+msgid "Close"
+msgstr "ਬੰਦ ਕਰੋ"
+
+msgid "Close overview"
+msgstr "ਸੰਖੇਪ ਝਾਤ ਬੰਦ ਕਰੋ"
+
+msgid "Display"
+msgstr "ਡਿਸਪਲੇ"
+
+msgid " · Waiting"
+msgstr " · ਉਡੀਕ"
+
+msgid " · View only"
+msgstr " · ਸਿਰਫ਼ ਦੇਖੋ"
+
+msgid " · Active"
+msgstr " · ਸਰਗਰਮ"
+
+msgid "Focus  ↗"
+msgstr "ਫੋਕਸ  ↗"
+
+msgid "Mute remote audio"
+msgstr "ਰਿਮੋਟ ਆਡੀਓ ਮਿਊਟ ਕਰੋ"
+
+msgid "Unmute remote audio"
+msgstr "ਰਿਮੋਟ ਆਡੀਓ ਅਨਮਿਊਟ ਕਰੋ"
+
+msgid "Hide stats"
+msgstr "ਅੰਕੜੇ ਲੁਕਾਓ"
+
+msgid "Native resolution"
+msgstr "ਨੇਟਿਵ ਰੈਜ਼ੋਲਿਊਸ਼ਨ"
+
+msgid "Resolution"
+msgstr "ਰੈਜ਼ੋਲਿਊਸ਼ਨ"
+
+msgid "Frame rate"
+msgstr "ਫ੍ਰੇਮ ਰੇਟ"
+
+msgid "Displays"
+msgstr "ਡਿਸਪਲੇ"
+
+msgid " online"
+msgstr " ਆਨਲਾਈਨ"
+
+msgid "Switch here · new window on the right"
+msgstr "ਇੱਥੇ ਬਦਲੋ · ਸੱਜੇ ਪਾਸੇ ਨਵੀਂ ਵਿੰਡੋ"
+
+msgid "Select a display in this window."
+msgstr "ਇਸ ਵਿੰਡੋ ਵਿੱਚ ਡਿਸਪਲੇ ਚੁਣੋ।"
+
+msgid "Monitor overview"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ"
+
+msgid "Add virtual display"
+msgstr "ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਸ਼ਾਮਲ ਕਰੋ"
+
+msgid "Add only"
+msgstr "ਸਿਰਫ਼ ਸ਼ਾਮਲ ਕਰੋ"
+
+msgid "Add VDD in new window"
+msgstr "ਨਵੀਂ ਵਿੰਡੋ ਵਿੱਚ VDD ਸ਼ਾਮਲ ਕਰੋ"
+
+msgid "New window"
+msgstr "ਨਵੀਂ ਵਿੰਡੋ"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "ਇਸ ਕਨੈਕਸ਼ਨ ਦੁਆਰਾ ਸ਼ਾਮਲ ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਦੀ ID ਚੁਣੋ।"
+
+msgid "Remove virtual display"
+msgstr "ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਹਟਾਓ"
+
+msgid "Refresh displays"
+msgstr "ਡਿਸਪਲੇ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ"
+
+msgid "Extra display windows are available with Pro."
+msgstr "ਵਾਧੂ ਡਿਸਪਲੇ ਵਿੰਡੋਆਂ Pro ਨਾਲ ਉਪਲਬਧ ਹਨ।"
+
+msgid "Organization & contract"
+msgstr "ਸੰਸਥਾ ਅਤੇ ਇਕਰਾਰਨਾਮਾ"
+
+msgid "Devices & team"
+msgstr "ਡਿਵਾਈਸ ਅਤੇ ਟੀਮ"
+
+msgid "My account"
+msgstr "ਮੇਰਾ ਖਾਤਾ"
+
+msgid "Find USB devices"
+msgstr "USB ਡਿਵਾਈਸ ਲੱਭੋ"
+
+msgid "Exported on this PC"
+msgstr "ਇਸ PC 'ਤੇ ਐਕਸਪੋਰਟ ਕੀਤਾ"
+
+msgid "Not available yet"
+msgstr "ਹਾਲੇ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "Connected"
+msgstr "ਕਨੈਕਟ ਹੋਇਆ"
+
+msgid "Connecting"
+msgstr "ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ"
+
+msgid "Connect"
+msgstr "ਕਨੈਕਟ ਕਰੋ"
+
+msgid "Disconnect USB device"
+msgstr "USB ਡਿਵਾਈਸ ਡਿਸਕਨੈਕਟ ਕਰੋ"
+
+msgid "Organization"
+msgstr "ਸੰਸਥਾ"
+
+msgid "My computers"
+msgstr "ਮੇਰੇ ਕੰਪਿਊਟਰ"
+
+msgid "Team computers · members · roles"
+msgstr "ਟੀਮ ਕੰਪਿਊਟਰ · ਮੈਂਬਰ · ਭੂਮਿਕਾਵਾਂ"
+
+msgid "Seats · plan · billing"
+msgstr "ਸੀਟਾਂ · ਪਲਾਨ · ਬਿਲਿੰਗ"
+
+msgid "Plan & billing"
+msgstr "ਪਲਾਨ ਅਤੇ ਬਿਲਿੰਗ"
+
+msgid "Available with Pro"
+msgstr "Pro ਨਾਲ ਉਪਲਬਧ"
+
+msgid "Multiple display windows"
+msgstr "ਕਈ ਡਿਸਪਲੇ ਵਿੰਡੋਆਂ"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 ਰੰਗ"
+
+msgid "Screen recording"
+msgstr "ਸਕ੍ਰੀਨ ਰਿਕਾਰਡਿੰਗ"
+
+msgid "Explore Pro"
+msgstr "Pro ਜਾਣੋ"
+
+msgid "Available with Teams"
+msgstr "Teams ਨਾਲ ਉਪਲਬਧ"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ਟੀਮ ਪ੍ਰਬੰਧਨ"
+
+msgid "Contract support"
+msgstr "ਇਕਰਾਰਨਾਮਾ ਸਹਾਇਤਾ"
+
+msgid "Deployment & support"
+msgstr "ਤੈਨਾਤੀ ਅਤੇ ਸਹਾਇਤਾ"
+
+msgid "Support is subject to your contract."
+msgstr "ਸਹਾਇਤਾ ਤੁਹਾਡੇ ਇਕਰਾਰਨਾਮੇ ਦੇ ਅਧੀਨ ਹੈ।"
+
+msgid "Send shortcut"
+msgstr "ਸ਼ਾਰਟਕੱਟ ਭੇਜੋ"
+
+msgid "Task Manager"
+msgstr "ਟਾਸਕ ਮੈਨੇਜਰ"
+
+msgid "More tools"
+msgstr "ਹੋਰ ਟੂਲ"
+
+msgid "Show log"
+msgstr "ਲੌਗ ਦਿਖਾਓ"
+
+msgid "Open captures folder"
+msgstr "ਕੈਪਚਰ ਫੋਲਡਰ ਖੋਲ੍ਹੋ"
+
+msgid "Video codec"
+msgstr "ਵੀਡੀਓ ਕੋਡੇਕ"
+
+msgid "Statistics fields"
+msgstr "ਅੰਕੜਾ ਖੇਤਰ"
+
+msgid "On"
+msgstr "ਚਾਲੂ"
+
+msgid "Off"
+msgstr "ਬੰਦ"
+
+msgid "Quick settings"
+msgstr "ਤੁਰੰਤ ਸੈਟਿੰਗਾਂ"
+
+msgid "2× interpolated"
+msgstr "2× ਇੰਟਰਪੋਲੇਟ"
+
+msgid "Custom"
+msgstr "ਕਸਟਮ"
+
+msgid "Native sends the display's original pixels."
+msgstr "ਨੇਟਿਵ ਡਿਸਪਲੇ ਦੇ ਅਸਲ ਪਿਕਸਲ ਭੇਜਦਾ ਹੈ।"
+
+msgid "Bitrate limit"
+msgstr "ਬਿਟਰੇਟ ਸੀਮਾ"
+
+msgid "Clipboard transfer rate"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਟ੍ਰਾਂਸਫਰ ਦਰ"
+
+msgid "Video quality"
+msgstr "ਵੀਡੀਓ ਕੁਆਲਿਟੀ"
+
+msgid "Bitrate"
+msgstr "ਬਿਟਰੇਟ"
+
+msgid "Input & audio"
+msgstr "ਇਨਪੁੱਟ ਅਤੇ ਆਡੀਓ"
+
+msgid "Mouse mode"
+msgstr "ਮਾਊਸ ਮੋਡ"
+
+msgid "Absolute"
+msgstr "ਐਬਸੋਲਿਊਟ"
+
+msgid "Relative"
+msgstr "ਰਿਲੇਟਿਵ"
+
+msgid "Muted"
+msgstr "ਮਿਊਟ ਕੀਤਾ"
+
+msgid "Open"
+msgstr "ਖੋਲ੍ਹੋ"
+
+msgid "Privacy mode"
+msgstr "ਗੋਪਨੀਯਤਾ ਮੋਡ"
+
+msgid "Hide host screen · local input allowed"
+msgstr "ਹੋਸਟ ਸਕ੍ਰੀਨ ਲੁਕਾਓ · ਸਥਾਨਕ ਇਨਪੁੱਟ ਮਨਜ਼ੂਰ"
+
+msgid "Hide host screen · block local input"
+msgstr "ਹੋਸਟ ਸਕ੍ਰੀਨ ਲੁਕਾਓ · ਸਥਾਨਕ ਇਨਪੁੱਟ ਬਲੌਕ"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ਸਥਾਨਕ ਛੁਟਕਾਰਾ: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਫਾਈਲ ਸਾਂਝਾਕਰਨ"
+
+msgid "Send clipboard files"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਫਾਈਲਾਂ ਭੇਜੋ"
+
+msgid "File transfer list"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਸੂਚੀ"
+
+msgid "File transfer rate"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਦਰ"
+
+msgid "Capture & statistics"
+msgstr "ਕੈਪਚਰ ਅਤੇ ਅੰਕੜੇ"
+
+msgid "Stop recording"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਰੋਕੋ"
+
+msgid "Record screen"
+msgstr "ਸਕ੍ਰੀਨ ਰਿਕਾਰਡ ਕਰੋ"
+
+msgid "Copy screen"
+msgstr "ਸਕ੍ਰੀਨ ਕਾਪੀ ਕਰੋ"
+
+msgid "Capture screen"
+msgstr "ਸਕ੍ਰੀਨ ਕੈਪਚਰ ਕਰੋ"
+
+msgid "Hide statistics"
+msgstr "ਅੰਕੜੇ ਲੁਕਾਓ"
+
+msgid "Show statistics"
+msgstr "ਅੰਕੜੇ ਦਿਖਾਓ"
+
+msgid "More tools · statistics fields"
+msgstr "ਹੋਰ ਟੂਲ · ਅੰਕੜਾ ਖੇਤਰ"
+
+msgid "Fullscreen"
+msgstr "ਫੁੱਲ ਸਕ੍ਰੀਨ"
+
+msgid "Disconnect"
+msgstr "ਡਿਸਕਨੈਕਟ ਕਰੋ"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "ਬੰਦ"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p ਤੋਂ ਵੱਧ ਰੈਜ਼ੋਲਿਊਸ਼ਨ, 60 FPS ਤੋਂ ਵੱਧ ਫ੍ਰੇਮ ਦਰ ਅਤੇ 4:4:4 ਲਈ Pro ਮੈਂਬਰਸ਼ਿਪ ਲੋੜੀਂਦੀ ਹੈ"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "ਬ੍ਰਾਊਜ਼ਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ। ਸੁਰੱਖਿਆ ਜਾਂਚ ਬਟਨ ਦੁਬਾਰਾ ਅਜ਼ਮਾਓ।"
+
+msgid "Could not open browser. URL: "
+msgstr "ਬ੍ਰਾਊਜ਼ਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ। URL: "
+
+msgid "Connected computer"
+msgstr "ਕਨੈਕਟ ਕੰਪਿਊਟਰ"
+
+msgid "Terminal"
+msgstr "ਟਰਮੀਨਲ"
+
+msgid "File explorer"
+msgstr "ਫਾਈਲ ਐਕਸਪਲੋਰਰ"
+
+msgid "Remote automation"
+msgstr "ਰਿਮੋਟ ਆਟੋਮੇਸ਼ਨ"
+
+msgid "Remote tools"
+msgstr "ਰਿਮੋਟ ਟੂਲ"
+
+msgid "Default display"
+msgstr "ਡਿਫੌਲਟ ਡਿਸਪਲੇ"
+
+msgid "Display "
+msgstr "ਡਿਸਪਲੇ "
+
+msgid " · Connected"
+msgstr " · ਕਨੈਕਟ"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "ਇਸ ਕੰਪਿਊਟਰ ਨੂੰ ਰਜਿਸਟਰ ਕਰਨ ਲਈ Windows ਹੋਸਟ ਸੇਵਾ ਦੀ ਉਡੀਕ।"
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ਇਸ ਕੰਪਿਊਟਰ ਦੀ ਸਾਂਝਾਕਰਨ ਸੈਟਿੰਗ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ।"
+
+msgid "Could not save debug mode."
+msgstr "ਡੀਬੱਗ ਮੋਡ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।"
+
+msgid "Could not save the app language. Please try again."
+msgstr "ਐਪ ਭਾਸ਼ਾ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Auto (account)"
+msgstr "ਆਟੋ (ਖਾਤਾ)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "ਹੋਸਟ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਨਹੀਂ। ਆਉਣ ਵਾਲੇ ਰਿਮੋਟ ਕਨੈਕਸ਼ਨ ਖਤਮ ਕਰਨ ਲਈ 'ਸਾਂਝਾਕਰਨ ਰੋਕੋ' ਵਰਤੋ।"
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "ਹੋਸਟ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਨਹੀਂ। ਕੋਈ ਹੋਰ ਕੁੰਜੀ ਸੁਮੇਲ ਅਜ਼ਮਾਓ ਜਾਂ ਸਿਸਟਮ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ।"
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "ਸ਼ਾਰਟਕੱਟ ਕੈਪਚਰ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਪਹਿਲਾਂ ਹੀ ਜਾਰੀ ਹੈ। ਇਸ ਦੇ ਪੂਰਾ ਹੋਣ 'ਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Failed stage: "
+msgstr "ਅਸਫਲ ਪੜਾਅ: "
+
+msgid "Reason: "
+msgstr "ਕਾਰਨ: "
+
+msgid "The process did not report a detailed reason."
+msgstr "ਪ੍ਰੋਸੈਸ ਨੇ ਕੋਈ ਵਿਸਤ੍ਰਿਤ ਕਾਰਨ ਨਹੀਂ ਦੱਸਿਆ।"
+
+msgid "Next step: "
+msgstr "ਅਗਲਾ ਕਦਮ: "
+
+msgid "Error code: "
+msgstr "ਤਰੁੱਟੀ ਕੋਡ: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 ਦਿਨਾਂ ਤੱਕ ਬਾਹਰੀ ਰਿਮੋਟ ਵਰਤੋਂ ਨਾ ਹੋਣ ਕਾਰਨ ਇਹ ਕੰਪਿਊਟਰ ਸਿਰਫ਼-ਹੋਸਟ ਮੋਡ ਵਿੱਚ ਹੈ। ਹੋਰ ਕੰਪਿਊਟਰਾਂ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਇੱਥੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ। ਆਉਣ ਵਾਲੇ ਕਨੈਕਸ਼ਨ ਉਪਲਬਧ ਰਹਿੰਦੇ ਹਨ।"
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਫੋਲਡਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "ਰਿਮੋਟ ਸੈਟਿੰਗਾਂ ਅਵੈਧ ਹਨ"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "ਕੁਝ ਰਿਮੋਟ ਵਿੰਡੋਆਂ ਨੂੰ ਸੈਟਿੰਗ ਬਦਲਾਅ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ"
+
+msgid "Remote window settings match: {counts}"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਸੈਟਿੰਗਾਂ ਮੇਲ ਖਾਂਦੀਆਂ ਹਨ: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਸੈਟਿੰਗਾਂ ਰੱਦ ਕੀਤੀਆਂ ਗਈਆਂ: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਬਿਟਰੇਟ ਲਾਗੂ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "ਹੋਸਟ ਨੇ ਵੱਖਰੀ ਬਿਟਰੇਟ ਸੀਮਾ ਲਾਗੂ ਕੀਤੀ: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਸੈਟਿੰਗਾਂ ਦੀ ਪੁਸ਼ਟੀ ਜਾਰੀ: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਸੈਟਿੰਗਾਂ ਮੇਲ ਖਾਂਦੀਆਂ ਹਨ: {counts} — ਬੇਮੇਲ ਵਿੰਡੋਆਂ ਉਡੀਕ ਵਿੱਚ, ਰੱਦ ਜਾਂ ਮੁੜ ਕਨੈਕਟ ਕਰਨ ਦੀ ਲੋੜ ਵਾਲੀਆਂ ਹਨ। ਹਰ ਟੂਲਬਾਰ ਆਪਣੇ ਮੌਜੂਦਾ ਮੁੱਲ ਦਿਖਾਉਂਦਾ ਹੈ"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "ਦੋਹਰਾ ਮਾਨੀਟਰ ਕਨੈਕਸ਼ਨ Pro ਜਾਂ ਉੱਚੇ ਪਲਾਨਾਂ ਨਾਲ ਉਪਲਬਧ ਹਨ"
+
+msgid "Could not read network adapters."
+msgstr "ਨੈੱਟਵਰਕ ਅਡੈਪਟਰ ਪੜ੍ਹੇ ਨਹੀਂ ਜਾ ਸਕੇ।"
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ। 'ਇਜਾਜ਼ਤ ਦਿਓ' ਦੁਬਾਰਾ ਅਜ਼ਮਾਓ।"
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "ਰਿਮੋਟ ਬੂਟ ਤਿਆਰ · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI ਵਿੱਚ Wake on LAN / PCIe wake ਵੀ ਚਾਲੂ ਕਰਨਾ ਪੈ ਸਕਦਾ ਹੈ।"
+
+msgid "Install link sent to your account email."
+msgstr "ਇੰਸਟਾਲ ਲਿੰਕ ਤੁਹਾਡੇ ਖਾਤੇ ਦੀ ਈਮੇਲ 'ਤੇ ਭੇਜਿਆ ਗਿਆ।"
+
+msgid "Could not send the install link. Try again later."
+msgstr "ਇੰਸਟਾਲ ਲਿੰਕ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "ਤੁਹਾਡੀ ਚੋਣ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਰਿਪੋਰਟਿੰਗ ਚਾਲੂ ਨਹੀਂ ਕੀਤੀ ਗਈ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Could not open browser: {url}"
+msgstr "ਬ੍ਰਾਊਜ਼ਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "ਹੋਸਟ ਸ਼ਾਰਟਕੱਟ ਵਰਤਣ ਲਈ macOS ਸੈਟਿੰਗਾਂ ਵਿੱਚ AirDesk ਪਹੁੰਚਯੋਗਤਾ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।"
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS ਹੋਸਟ ਸ਼ਾਰਟਕੱਟ ਫੰਕਸ਼ਨ ਕੁੰਜੀਆਂ F1 ਤੋਂ F20 ਦਾ ਸਮਰਥਨ ਕਰਦੇ ਹਨ।"
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "ਹੋਸਟ ਸ਼ਾਰਟਕੱਟ ਰਜਿਸਟਰ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ। ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚ ਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ਇਹ ਸ਼ਾਰਟਕੱਟ ਪਹਿਲਾਂ ਹੀ ਵਰਤੋਂ ਵਿੱਚ ਹੈ। ਕੋਈ ਹੋਰ ਕੁੰਜੀ ਸੁਮੇਲ ਚੁਣੋ।"
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨੇ ਇਹ ਸ਼ਾਰਟਕੱਟ ਰਾਖਵਾਂ ਰੱਖਿਆ ਹੈ। ਕੋਈ ਹੋਰ ਕੁੰਜੀ ਸੁਮੇਲ ਚੁਣੋ।"
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "ਸ਼ਾਰਟਕੱਟ ਸੈਟਿੰਗਾਂ ਸੰਭਾਲੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "ਕੁੰਜੀ ਨਾਲ Ctrl, Alt ਜਾਂ Meta ਸ਼ਾਮਲ ਕਰੋ।"
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ਇਹ ਸ਼ਾਰਟਕੱਟ ਲਾਗੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਕੋਈ ਹੋਰ ਕੁੰਜੀ ਸੁਮੇਲ ਚੁਣੋ।"
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "ਪਿਛਲੀ ਸਕ੍ਰੀਨ ਸਫ਼ਾਈ ਅਟਕ ਗਈ ਹੈ। ਨਵੇਂ ਸਕ੍ਰੀਨ ਕਨੈਕਸ਼ਨ ਅਸਥਾਈ ਤੌਰ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ; ਇਨਪੁੱਟ ਅਤੇ ਟਰਮੀਨਲ ਸੈਸ਼ਨ ਉਪਲਬਧ ਰਹਿੰਦੇ ਹਨ।"
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "ਕਾਰਵਾਈ ਪੂਰੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ। ਕਨੈਕਸ਼ਨ ਅਤੇ ਸਿਸਟਮ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Authenticated user"
+msgstr "ਪ੍ਰਮਾਣਿਤ ਵਰਤੋਂਕਾਰ"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · ਰਿਮੋਟ ਕਨੈਕਸ਼ਨ"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk ਰਿਮੋਟ ਪਹੁੰਚ ਸ਼ੁਰੂ ਹੋ ਗਈ ਹੈ।"
+
+msgid "A remote connection has started."
+msgstr "ਰਿਮੋਟ ਕਨੈਕਸ਼ਨ ਸ਼ੁਰੂ ਹੋ ਗਿਆ ਹੈ।"
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "ਸਾਰੇ ਰਿਮੋਟ ਕਨੈਕਸ਼ਨ ਖਤਮ ਕਰਨ ਲਈ ਇਸ PC 'ਤੇ {shortcut} ਦਬਾਓ।"
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "ਕੰਪਿਊਟਰ: {computer}\nਵਰਤੋਂਕਾਰ: {account}"
+
+msgid "Dismiss"
+msgstr "ਖਾਰਜ ਕਰੋ"
+
+msgid "Restart"
+msgstr "ਮੁੜ ਚਾਲੂ ਕਰੋ"
+
+msgid "Start when the computer starts"
+msgstr "ਕੰਪਿਊਟਰ ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਸ਼ੁਰੂ ਕਰੋ"
+
+msgid "Quit"
+msgstr "ਬੰਦ ਕਰੋ"
+
+msgid "Turn off host service"
+msgstr "ਹੋਸਟ ਸੇਵਾ ਬੰਦ ਕਰੋ"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — ਹੋਸਟ ਚੱਲ ਰਿਹਾ ਹੈ"
+
+msgid "Choose up to 16 files per send."
+msgstr "ਹਰ ਵਾਰ ਭੇਜਣ ਲਈ 16 ਤੱਕ ਫਾਈਲਾਂ ਚੁਣੋ।"
+
+msgid "Loading…"
+msgstr "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | ਤੋਂ ਬਿਨਾਂ ਵੈਧ ਨਾਮ ਵਰਤੋ"
+
+msgid "Open a folder first."
+msgstr "ਪਹਿਲਾਂ ਫੋਲਡਰ ਖੋਲ੍ਹੋ।"
+
+msgid "There is nothing to send here."
+msgstr "ਇੱਥੇ ਭੇਜਣ ਲਈ ਕੁਝ ਨਹੀਂ।"
+
+msgid "Created"
+msgstr "ਬਣਾਇਆ ਗਿਆ"
+
+msgid "Renamed"
+msgstr "ਨਾਮ ਬਦਲਿਆ ਗਿਆ"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ਇਹ ਟਿਕਾਣਾ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਪਾਥ ਅਤੇ ਹੋਸਟ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ।"
+
+msgid "Preparing files…"
+msgstr "ਫਾਈਲਾਂ ਤਿਆਰ ਹੋ ਰਹੀਆਂ ਹਨ…"
+
+msgid "Preparing download…"
+msgstr "ਡਾਊਨਲੋਡ ਤਿਆਰ ਹੋ ਰਿਹਾ ਹੈ…"
+
+msgid "Downloading…"
+msgstr "ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…"
+
+msgid "File sent"
+msgstr "ਫਾਈਲ ਭੇਜੀ ਗਈ"
+
+msgid "Transfer skipped"
+msgstr "ਟ੍ਰਾਂਸਫਰ ਛੱਡਿਆ ਗਿਆ"
+
+msgid "The source and destination are the same item."
+msgstr "ਸਰੋਤ ਅਤੇ ਮੰਜ਼ਿਲ ਇੱਕੋ ਆਈਟਮ ਹਨ।"
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "ਫੋਲਡਰ ਮੈਟਾਡਾਟਾ 16 MiB ਤੋਂ ਵੱਧ ਹੈ। ਛੋਟੇ ਸਮੂਹ ਭੇਜੋ।"
+
+msgid "There is not enough free space at the destination."
+msgstr "ਮੰਜ਼ਿਲ 'ਤੇ ਖਾਲੀ ਥਾਂ ਕਾਫ਼ੀ ਨਹੀਂ।"
+
+msgid "Available space unknown"
+msgstr "ਉਪਲਬਧ ਥਾਂ ਅਣਜਾਣ"
+
+msgid "free"
+msgstr "ਖਾਲੀ"
+
+msgid "Download complete"
+msgstr "ਡਾਊਨਲੋਡ ਪੂਰਾ"
+
+msgid "Cancelling…"
+msgstr "ਰੱਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Transfer cancelled"
+msgstr "ਟ੍ਰਾਂਸਫਰ ਰੱਦ ਕੀਤਾ ਗਿਆ"
+
+msgid "Connection ended"
+msgstr "ਕਨੈਕਸ਼ਨ ਖਤਮ ਹੋ ਗਿਆ"
+
+msgid "Folder"
+msgstr "ਫੋਲਡਰ"
+
+msgid "File"
+msgstr "ਫਾਈਲ"
+
+msgid "Quick access"
+msgstr "ਤੇਜ਼ ਪਹੁੰਚ"
+
+msgid "Use a shorter file name filter."
+msgstr "ਛੋਟਾ ਫਾਈਲ ਨਾਮ ਫਿਲਟਰ ਵਰਤੋ।"
+
+msgid "Home"
+msgstr "ਹੋਮ"
+
+msgid "Desktop"
+msgstr "ਡੈਸਕਟਾਪ"
+
+msgid "Documents"
+msgstr "ਦਸਤਾਵੇਜ਼"
+
+msgid "Downloads"
+msgstr "ਡਾਊਨਲੋਡ"
+
+msgid "Pictures"
+msgstr "ਤਸਵੀਰਾਂ"
+
+msgid "Music"
+msgstr "ਸੰਗੀਤ"
+
+msgid "Videos"
+msgstr "ਵੀਡੀਓ"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "ਇਸ ਨਾਮ ਦੀ ਫਾਈਲ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ। ਕੋਈ ਹੋਰ ਨਾਮ ਚੁਣੋ।"
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "ਫਾਈਲ ਪਹੁੰਚ ਉਪਲਬਧ ਨਹੀਂ। ਹੋਸਟ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ ਅਤੇ ਸੈਸ਼ਨ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ਇਸ ਫੋਲਡਰ ਤੱਕ ਪਹੁੰਚ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ। ਹੋਸਟ 'ਤੇ ਫਾਈਲ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "The source changed during transfer. Send it again."
+msgstr "ਟ੍ਰਾਂਸਫਰ ਦੌਰਾਨ ਸਰੋਤ ਬਦਲ ਗਿਆ। ਇਸਨੂੰ ਦੁਬਾਰਾ ਭੇਜੋ।"
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਦੀ ਪੁਸ਼ਟੀ ਲਈ ਦੋਵੇਂ ਡਿਵਾਈਸਾਂ 'ਤੇ AirDesk ਅੱਪਡੇਟ ਕਰੋ।"
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "ਫਾਈਲ ਪੁਸ਼ਟੀ ਅਸਫਲ। ਮੰਜ਼ਿਲ ਨੂੰ ਬਦਲਿਆ ਨਹੀਂ ਗਿਆ; ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "ਪੁਸ਼ਟੀ ਲਈ ਫਾਈਲ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਪਹੁੰਚ ਜਾਂਚ ਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "ਹੋਸਟ ਨੇ ਫਾਈਲ ਪਹੁੰਚ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ। ਦੋਵੇਂ ਕੰਪਿਊਟਰ ਅੱਪਡੇਟ ਕਰੋ ਅਤੇ ਹੋਸਟ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ।"
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "ਸਿੰਬੌਲਿਕ ਲਿੰਕ ਸਮਰਥਿਤ ਨਹੀਂ। ਅਸਲ ਫੋਲਡਰ ਚੁਣੋ।"
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਅਸਫਲ। ਟਿਕਾਣਾ, ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਉਪਲਬਧ ਥਾਂ ਜਾਂਚੋ।"
+
+msgid "Original preserved at: {detail}"
+msgstr "ਅਸਲ ਇੱਥੇ ਸੁਰੱਖਿਅਤ ਹੈ: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ"
+
+msgid "Attention"
+msgstr "ਧਿਆਨ ਦਿਓ"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ਇਨਪੁੱਟ 16 KiB ਤੋਂ ਵੱਧ ਹੈ ਅਤੇ ਭੇਜਿਆ ਨਹੀਂ ਗਿਆ।"
+
+msgid "Closing"
+msgstr "ਬੰਦ ਹੋ ਰਿਹਾ ਹੈ"
+
+msgid "Unable to initialize the terminal window."
+msgstr "ਟਰਮੀਨਲ ਵਿੰਡੋ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।"
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ਇਨਪੁੱਟ ਕਤਾਰ ਵਿੱਚ ਨਹੀਂ ਪਾਇਆ ਗਿਆ। ਸੈਸ਼ਨ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "ਟਰਮੀਨਲ ਆਕਾਰ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ। ਸੈਸ਼ਨ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+
+msgid "Unable to send terminal response."
+msgstr "ਟਰਮੀਨਲ ਜਵਾਬ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "Unable to process terminal output."
+msgstr "ਟਰਮੀਨਲ ਆਉਟਪੁੱਟ 'ਤੇ ਕਾਰਵਾਈ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।"
+
+msgid "Too many terminal responses."
+msgstr "ਬਹੁਤ ਜ਼ਿਆਦਾ ਟਰਮੀਨਲ ਜਵਾਬ।"
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "ਹੋਸਟ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਰਿਮੋਟ ਟਰਮੀਨਲ ਚਾਲੂ ਕਰੋ।"
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "ਇਸ ਕਨੈਕਸ਼ਨ ਨੂੰ ਰਿਮੋਟ ਟਰਮੀਨਲ ਤੱਕ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।"
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "ਹੋਸਟ 'ਤੇ ਰਿਮੋਟ ਟਰਮੀਨਲ ਵਰਤੋਂ ਬੰਦ ਕੀਤੀ ਗਈ। ਇਸਦੀਆਂ ਸੈਟਿੰਗਾਂ ਜਾਂਚੋ।"
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "ਹੋਸਟ ਟਰਮੀਨਲ ਖਤਮ ਹੋ ਗਿਆ। ਇਹ ਵਿੰਡੋ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ਇਨਪੁੱਟ ਅੰਸ਼ਕ ਤੌਰ 'ਤੇ ਪਹੁੰਚਿਆ ਹੋ ਸਕਦਾ ਹੈ। ਆਉਟਪੁੱਟ ਜਾਂਚੋ ਅਤੇ ਸੈਸ਼ਨ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ; ਬਿਨਾਂ ਸੋਚੇ ਕਮਾਂਡ ਦੁਬਾਰਾ ਨਾ ਭੇਜੋ।"
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "ਟਰਮੀਨਲ ਤਰੁੱਟੀ। ਸੈਸ਼ਨ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "ਟਰਮੀਨਲ ਆਉਟਪੁੱਟ ਗੁੰਮ ਹੋ ਗਿਆ। ਸੈਸ਼ਨ ਬੰਦ ਕਰਕੇ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+
+msgid "Terminal resize could not be confirmed."
+msgstr "ਟਰਮੀਨਲ ਆਕਾਰ ਬਦਲਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ।"
+
+msgid "Connection ended."
+msgstr "ਕਨੈਕਸ਼ਨ ਖਤਮ ਹੋ ਗਿਆ।"
+
+msgid "Terminal closed."
+msgstr "ਟਰਮੀਨਲ ਬੰਦ ਹੋ ਗਿਆ।"
+
+msgid "Terminal communication error."
+msgstr "ਟਰਮੀਨਲ ਸੰਚਾਰ ਤਰੁੱਟੀ।"
+
+msgid "Terminal connection was lost."
+msgstr "ਟਰਮੀਨਲ ਕਨੈਕਸ਼ਨ ਟੁੱਟ ਗਿਆ।"
+
+msgid "Switch windows"
+msgstr "ਵਿੰਡੋਆਂ ਬਦਲੋ"
+
+msgid "Privacy"
+msgstr "ਗੋਪਨੀਯਤਾ"
+
+msgid "Two-way file transfer rate"
+msgstr "ਦੋ-ਤਰਫ਼ਾ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਦਰ"
+
+msgid "Toolbar command"
+msgstr "ਟੂਲਬਾਰ ਕਮਾਂਡ"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "ਗੋਪਨੀਯਤਾ ਸਕ੍ਰੀਨ ਕਵਰ ਸਥਿਤੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ। ਇਸਨੂੰ ਦੁਬਾਰਾ ਬੰਦ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "ਗੋਪਨੀਯਤਾ ਚਾਲੂ: ਹੋਸਟ ਸਕ੍ਰੀਨ ਲੁਕੀ ਹੈ। ਸਥਾਨਕ ਇਨਪੁੱਟ ਮਨਜ਼ੂਰ ਹੈ"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "ਗੋਪਨੀਯਤਾ ਬੰਦ: ਹੋਸਟ ਸਕ੍ਰੀਨ ਬਹਾਲ ਹੋ ਗਈ"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "ਗੋਪਨੀਯਤਾ ਚਾਲੂ: ਹੋਸਟ ਸਕ੍ਰੀਨ ਅਤੇ ਸਥਾਨਕ ਇਨਪੁੱਟ ਸੁਰੱਖਿਅਤ ਹਨ"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "ਗੋਪਨੀਯਤਾ ਬੰਦ: ਹੋਸਟ ਸਕ੍ਰੀਨ ਅਤੇ ਇਨਪੁੱਟ ਬਹਾਲ ਹੋ ਗਏ"
+
+msgid "{action} applied"
+msgstr "{action} ਲਾਗੂ ਕੀਤਾ"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: Windows ਸੇਵਾ ਨੂੰ ਬੇਨਤੀ ਭੇਜੀ ਗਈ"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "ਗੋਪਨੀਯਤਾ ਕਿਸੇ ਹੋਰ ਰਿਮੋਟ ਕਨੈਕਸ਼ਨ ਦੁਆਰਾ ਵਰਤੋਂ ਵਿੱਚ ਹੈ ਜਾਂ ਛੱਡੀ ਜਾ ਰਹੀ ਹੈ"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: ਪਿਛਲੀ ਕਮਾਂਡ 'ਤੇ ਹਾਲੇ ਕਾਰਵਾਈ ਜਾਰੀ ਹੈ। ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "ਗੋਪਨੀਯਤਾ ਮੋਡ Pro ਖਾਤੇ ਨਾਲ ਉਪਲਬਧ ਹੈ"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ਹੋਸਟ ਆਪਣੇ ਮੌਜੂਦਾ ਮਾਹੌਲ ਵਿੱਚ ਇਸਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ਅਸਫਲ: ਹੋਸਟ AirdeskService ਅਤੇ Services ਨੂੰ ਇਜਾਜ਼ਤ ਦੇਣ ਵਾਲੀ Windows ਸਾਫਟਵੇਅਰ SAS ਨੀਤੀ ਜਾਂਚੋ"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ਹੋਸਟ 'ਤੇ ਲਾਗੂ ਕਰਨ ਵਿੱਚ ਅਸਫਲ (ਹੋਸਟ ਲੌਗ ਜਾਂਚੋ)"
+
+msgid "Privacy mode is on"
+msgstr "ਗੋਪਨੀਯਤਾ ਮੋਡ ਚਾਲੂ ਹੈ"
+
+msgid "Privacy mode is off"
+msgstr "ਗੋਪਨੀਯਤਾ ਮੋਡ ਬੰਦ ਹੈ"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ਕਮਾਂਡ ਭੇਜਣ ਵਿੱਚ ਅਸਫਲ"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ਹੋਸਟ ਦੀ ਉਡੀਕ"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ਹੋਸਟ ਤੋਂ ਕੋਈ ਜਵਾਬ ਨਹੀਂ। ਹੋਸਟ ਅੱਪਡੇਟ/ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ (ਲਾਗੂ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "ਸੰਭਾਲਿਆ ਡਿਸਪਲੇ ਮੋਡ ਲਾਗੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ; ਡਿਸਪਲੇ ਇਸਦੇ ਮੌਜੂਦਾ ਮੋਡ ਵਿੱਚ ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "ਹੋਸਟ ਡਿਸਪਲੇ ਮੋਡ ਬਦਲਣਾ ਅਸਫਲ: ਸਮਰਥਿਤ ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਅਤੇ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ ਜਾਂਚੋ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "ਇੰਟਰਨੈੱਟ ਰੂਟ 'ਤੇ ਸਟ੍ਰੀਮ {fps} FPS ਹੈ, 2x ਇੰਟਰਪੋਲੇਸ਼ਨ ਨਾਲ 240 FPS 'ਤੇ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ।"
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ਸਿਰਫ਼ ਸਥਾਨਕ ਨੈੱਟਵਰਕ (LAN) ਕਨੈਕਸ਼ਨ 'ਤੇ ਉਪਲਬਧ ਹੈ; {fps} FPS 'ਤੇ ਸਟ੍ਰੀਮ ਹੋ ਰਿਹਾ ਹੈ।"
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "ਇਹ ਡਿਸਪਲੇ {hz} Hz 'ਤੇ ਚੱਲਦਾ ਹੈ; {fps} FPS 'ਤੇ ਸਟ੍ਰੀਮ ਹੋ ਰਿਹਾ ਹੈ।"
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "ਡਿਸਪਲੇ ਬਦਲਣ ਦਾ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਮਿਲਿਆ, ਇਸ ਲਈ ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਬਦਲਾਅ ਰੱਦ ਕੀਤਾ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਦੁਬਾਰਾ ਚੁਣੋ"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "ਕੋਡੇਕ, 4:4:4 ਜਾਂ ਡੀਕੋਡਰ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ 8-bit ਰੰਗ ਚੁਣੋ ਅਤੇ ਪੁਸ਼ਟੀ ਦੀ ਉਡੀਕ ਕਰੋ।"
+
+msgid "The software decoder is not available with this renderer"
+msgstr "ਸਾਫਟਵੇਅਰ ਡੀਕੋਡਰ ਇਸ ਰੈਂਡਰਰ ਨਾਲ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "ਰੈਂਡਰਰ ਬਦਲਾਅ ਮੁੜ ਕਨੈਕਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਲਾਗੂ ਹੁੰਦੇ ਹਨ"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "ਰੈਂਡਰਰ {renderer} ਬਦਲਾਅ ਮੁੜ ਕਨੈਕਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਲਾਗੂ ਹੁੰਦਾ ਹੈ"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "ਹਾਰਡਵੇਅਰ ਇੰਕੋਡਿੰਗ ਉਪਲਬਧ ਨਹੀਂ, ਇਸ ਲਈ ਇੰਕੋਡਿੰਗ CPU 'ਤੇ ਬਦਲ ਗਈ।"
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਸਰਗਰਮ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਸੈਟਿੰਗਾਂ > ਡਿਸਪਲੇ ਹੇਠ 'ਡਿਸਪਲੇ ਸ਼ਾਮਲ ਕਰੋ' ਚੁਣੋ।"
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ 'ਤੇ AirDeskVDD ਇੰਸਟਾਲ ਨਹੀਂ। GDI ਕੈਪਚਰ ਨਾਲ ਇਸਦੀ ਸਕ੍ਰੀਨ ਦਿਖਾਈ ਜਾ ਰਹੀ ਹੈ।"
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ 'ਤੇ AirDeskVDD ਉਪਲਬਧ ਨਹੀਂ। GDI ਕੈਪਚਰ ਨਾਲ ਇਸਦੀ ਸਕ੍ਰੀਨ ਦਿਖਾਈ ਜਾ ਰਹੀ ਹੈ।"
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ 'ਤੇ AirDeskVDD ਇੰਸਟਾਲ ਨਹੀਂ"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ 'ਤੇ ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ"
+
+msgid "Relative mouse mode"
+msgstr "ਰਿਲੇਟਿਵ ਮਾਊਸ ਮੋਡ"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: ਐਬਸੋਲਿਊਟ ਮੋਡ 'ਤੇ ਬਦਲੋ"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ਉਪਲਬਧ ਨਹੀਂ)"
+
+msgid "Custom {size}"
+msgstr "ਕਸਟਮ {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "ਆਟੋ"
+
+msgid "Default"
+msgstr "ਡਿਫੌਲਟ"
+
+msgid "Display {index}"
+msgstr "ਡਿਸਪਲੇ {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ... {percent}%"
+
+msgid "No video signal"
+msgstr "ਕੋਈ ਵੀਡੀਓ ਸਿਗਨਲ ਨਹੀਂ"
+
+msgid "Unlimited"
+msgstr "ਅਸੀਮਤ"
+
+msgid "Connecting..."
+msgstr "ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ..."
+
+msgid "Host blocked this screen"
+msgstr "ਹੋਸਟ ਨੇ ਇਹ ਸਕ੍ਰੀਨ ਬਲੌਕ ਕੀਤੀ"
+
+msgid "The current capture path does not support local privacy"
+msgstr "ਮੌਜੂਦਾ ਕੈਪਚਰ ਪਾਥ ਸਥਾਨਕ ਗੋਪਨੀਯਤਾ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "ਗੋਪਨੀਯਤਾ ਛੱਡੀ ਜਾ ਰਹੀ ਹੈ। ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "ਗੋਪਨੀਯਤਾ ਲਾਗੂ ਕਰਨ ਦਾ ਸਮਾਂ ਸਮਾਪਤ ਜਾਂ ਰੱਦ ਕੀਤਾ ਗਿਆ"
+
+msgid "Unsupported file name: {detail}"
+msgstr "ਅਸਮਰਥਿਤ ਫਾਈਲ ਨਾਮ: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "ਟ੍ਰਾਂਸਫਰ ਪਛਾਣਕਰਤਾ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਿਆ"
+
+msgid "File transfer encryption is not supported"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਇਨਕ੍ਰਿਪਸ਼ਨ ਸਮਰਥਿਤ ਨਹੀਂ"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 ਸ਼ੁਰੂਆਤ ਅਸਫਲ"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 ਸਮਰਥਿਤ ਨਹੀਂ"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 ਗਣਨਾ ਅਸਫਲ"
+
+msgid "Not a valid absolute file path"
+msgstr "ਵੈਧ ਸੰਪੂਰਨ ਫਾਈਲ ਪਾਥ ਨਹੀਂ"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "ਸਿੰਬੌਲਿਕ ਲਿੰਕ ਅਤੇ ਲਿੰਕ ਕੀਤੇ ਫੋਲਡਰ ਟ੍ਰਾਂਸਫਰ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ"
+
+msgid "Could not read the file"
+msgstr "ਫਾਈਲ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ"
+
+msgid "The file changed during the transfer"
+msgstr "ਟ੍ਰਾਂਸਫਰ ਦੌਰਾਨ ਫਾਈਲ ਬਦਲ ਗਈ"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "ਇਹੀ ਟ੍ਰਾਂਸਫਰ ਕਿਸੇ ਹੋਰ ਕਨੈਕਸ਼ਨ 'ਤੇ ਜਾਰੀ ਹੈ"
+
+msgid "The file list is too large or empty"
+msgstr "ਫਾਈਲ ਸੂਚੀ ਬਹੁਤ ਵੱਡੀ ਜਾਂ ਖਾਲੀ ਹੈ"
+
+msgid "Invalid file size"
+msgstr "ਅਵੈਧ ਫਾਈਲ ਆਕਾਰ"
+
+msgid "The file is too large"
+msgstr "ਫਾਈਲ ਬਹੁਤ ਵੱਡੀ ਹੈ"
+
+msgid "Invalid file information"
+msgstr "ਅਵੈਧ ਫਾਈਲ ਜਾਣਕਾਰੀ"
+
+msgid "The total file size is too large"
+msgstr "ਕੁੱਲ ਫਾਈਲ ਆਕਾਰ ਬਹੁਤ ਵੱਡਾ ਹੈ"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "ਡੁਪਲੀਕੇਟ ਫਾਈਲ ਨਾਮ, ਜਾਂ ਸਿਰਫ਼ ਵੱਡੇ-ਛੋਟੇ ਅੱਖਰਾਂ ਵਿੱਚ ਵੱਖਰੇ ਨਾਮ"
+
+msgid "Invalid folder structure"
+msgstr "ਅਵੈਧ ਫੋਲਡਰ ਢਾਂਚਾ"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "ਕਨੈਕਸ਼ਨ ਬੰਦ ਹੋ ਗਿਆ ਜਾਂ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਰੱਦ ਕੀਤਾ ਗਿਆ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਭੇਜੋ"
+
+msgid "Could not create a file transfer packet"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਪੈਕੇਟ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਿਆ"
+
+msgid "No file transfer path is available"
+msgstr "ਕੋਈ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਪਾਥ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "The file transfer path is not responding"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਪਾਥ ਜਵਾਬ ਨਹੀਂ ਦੇ ਰਿਹਾ"
+
+msgid "File reception cancelled"
+msgstr "ਫਾਈਲ ਪ੍ਰਾਪਤੀ ਰੱਦ ਕੀਤੀ ਗਈ"
+
+msgid "The other PC could not save the file"
+msgstr "ਦੂਜਾ PC ਫਾਈਲ ਸੰਭਾਲ ਨਹੀਂ ਸਕਿਆ"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "ਦੂਜੇ PC ਦੀ ਪ੍ਰਾਪਤੀ ਪੁਸ਼ਟੀ ਦੀ ਉਡੀਕ ਰੋਕ ਦਿੱਤੀ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਭੇਜੋ"
+
+msgid "Could not save the received file to disk"
+msgstr "ਪ੍ਰਾਪਤ ਫਾਈਲ ਡਿਸਕ 'ਤੇ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ"
+
+msgid "The file list is nested too deeply"
+msgstr "ਫਾਈਲ ਸੂਚੀ ਬਹੁਤ ਡੂੰਘੀ ਨੈਸਟ ਕੀਤੀ ਗਈ ਹੈ"
+
+msgid "Invalid recovery identifier"
+msgstr "ਅਵੈਧ ਰਿਕਵਰੀ ਪਛਾਣਕਰਤਾ"
+
+msgid "The saved transfer information does not match"
+msgstr "ਸੰਭਾਲੀ ਟ੍ਰਾਂਸਫਰ ਜਾਣਕਾਰੀ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ"
+
+msgid "Could not save the resume information"
+msgstr "ਮੁੜ-ਸ਼ੁਰੂ ਜਾਣਕਾਰੀ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ"
+
+msgid "Invalid partial file"
+msgstr "ਅਵੈਧ ਅਧੂਰੀ ਫਾਈਲ"
+
+msgid "Invalid file index"
+msgstr "ਅਵੈਧ ਫਾਈਲ ਇੰਡੈਕਸ"
+
+msgid "The file receive position does not match"
+msgstr "ਫਾਈਲ ਪ੍ਰਾਪਤੀ ਸਥਿਤੀ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ"
+
+msgid "Could not open the partial file"
+msgstr "ਅਧੂਰੀ ਫਾਈਲ ਨਹੀਂ ਖੋਲ੍ਹੀ ਜਾ ਸਕੀ"
+
+msgid "Could not save the received file"
+msgstr "ਪ੍ਰਾਪਤ ਫਾਈਲ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ"
+
+msgid "Could not save an empty file"
+msgstr "ਖਾਲੀ ਫਾਈਲ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ"
+
+msgid "The file did not arrive completely"
+msgstr "ਫਾਈਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਹੀਂ ਪਹੁੰਚੀ"
+
+msgid "File verification failed. Send again to recover"
+msgstr "ਫਾਈਲ ਪੁਸ਼ਟੀ ਅਸਫਲ। ਮੁੜ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਭੇਜੋ"
+
+msgid "The file list has not been verified yet"
+msgstr "ਫਾਈਲ ਸੂਚੀ ਦੀ ਹਾਲੇ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ"
+
+msgid "Some files are incomplete"
+msgstr "ਕੁਝ ਫਾਈਲਾਂ ਅਧੂਰੀਆਂ ਹਨ"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "ਇਸ PC 'ਤੇ ਉਸੇ ਨਾਮ ਵਿੱਚ ਬਦਲਣ ਵਾਲੀ ਫਾਈਲ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ"
+
+msgid "Could not create the received folder"
+msgstr "ਪ੍ਰਾਪਤ ਫੋਲਡਰ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਿਆ"
+
+msgid "Could not publish the received file"
+msgstr "ਪ੍ਰਾਪਤ ਫਾਈਲ ਪ੍ਰਕਾਸ਼ਿਤ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ"
+
+msgid "Could not deliver the received files"
+msgstr "ਪ੍ਰਾਪਤ ਫਾਈਲਾਂ ਪਹੁੰਚਾਈਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "ਪ੍ਰਾਪਤ ਫਾਈਲਾਂ ਕਲਿੱਪਬੋਰਡ 'ਤੇ ਨਹੀਂ ਰੱਖੀਆਂ ਜਾ ਸਕੀਆਂ"
+
+msgid "Another file transfer is in progress"
+msgstr "ਇੱਕ ਹੋਰ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਜਾਰੀ ਹੈ"
+
+msgid "The file list size or order is invalid"
+msgstr "ਫਾਈਲ ਸੂਚੀ ਦਾ ਆਕਾਰ ਜਾਂ ਕ੍ਰਮ ਅਵੈਧ ਹੈ"
+
+msgid "Duplicate file list"
+msgstr "ਡੁਪਲੀਕੇਟ ਫਾਈਲ ਸੂਚੀ"
+
+msgid "Invalid restart request"
+msgstr "ਅਵੈਧ ਮੁੜ-ਸ਼ੁਰੂ ਬੇਨਤੀ"
+
+msgid "Could not reset the partial file"
+msgstr "ਅਧੂਰੀ ਫਾਈਲ ਰੀਸੈੱਟ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ"
+
+msgid "Invalid save confirmation position"
+msgstr "ਅਵੈਧ ਸੰਭਾਲ ਪੁਸ਼ਟੀ ਸਥਿਤੀ"
+
+msgid "Unsupported file transfer request"
+msgstr "ਅਸਮਰਥਿਤ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਬੇਨਤੀ"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "ਫਾਈਲ ਪ੍ਰਾਪਤੀ ਕਤਾਰ ਭਰੀ ਹੋਈ ਹੈ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਭੇਜੋ"
+
+msgid "Could not save the recovery identifier"
+msgstr "ਰਿਕਵਰੀ ਪਛਾਣਕਰਤਾ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "ਸੰਭਾਲਿਆ ਰਿਕਵਰੀ ਪਛਾਣਕਰਤਾ ਅਵੈਧ ਹੈ"
+
+msgid "A file transfer is already in progress"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਪਹਿਲਾਂ ਹੀ ਜਾਰੀ ਹੈ"
+
+msgid "The file list is too large"
+msgstr "ਫਾਈਲ ਸੂਚੀ ਬਹੁਤ ਵੱਡੀ ਹੈ"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "ਸਿਰਫ਼ ਆਮ ਫਾਈਲਾਂ ਅਤੇ ਫੋਲਡਰ ਟ੍ਰਾਂਸਫਰ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "10,000 ਤੱਕ ਫਾਈਲਾਂ ਅਤੇ ਫੋਲਡਰ ਟ੍ਰਾਂਸਫਰ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ"
+
+msgid "The source folder path changed"
+msgstr "ਸਰੋਤ ਫੋਲਡਰ ਪਾਥ ਬਦਲ ਗਿਆ"
+
+msgid "Unsupported source name"
+msgstr "ਅਸਮਰਥਿਤ ਸਰੋਤ ਨਾਮ"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "ਦੂਜੇ PC ਨੇ ਅਵੈਧ ਮੁੜ-ਸ਼ੁਰੂ ਸਥਿਤੀ ਦੱਸੀ"
+
+msgid "Could not open the file to send"
+msgstr "ਭੇਜਣ ਲਈ ਫਾਈਲ ਨਹੀਂ ਖੋਲ੍ਹੀ ਜਾ ਸਕੀ"
+
+msgid "Invalid save confirmation response"
+msgstr "ਅਵੈਧ ਸੰਭਾਲ ਪੁਸ਼ਟੀ ਜਵਾਬ"
+
+msgid "File transfer cancelled"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਰੱਦ ਕੀਤਾ ਗਿਆ"
+
+msgid "Invalid file save confirmation response"
+msgstr "ਅਵੈਧ ਫਾਈਲ ਸੰਭਾਲ ਪੁਸ਼ਟੀ ਜਵਾਬ"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "ਫੋਲਡਰ ਟ੍ਰਾਂਸਫਰ ਕਰਨ ਲਈ ਦੋਵੇਂ PC 'ਤੇ ਐਪ ਨੂੰ ਨਵੀਨਤਮ ਵਰਜਨ 'ਤੇ ਅੱਪਡੇਟ ਕਰੋ"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10 ਤੋਂ ਵੱਧ ਫਾਈਲਾਂ। ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ZIP ਵਿੱਚ ਕੰਪ੍ਰੈਸ ਕਰਨ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਹੈ। ਚੁਣੀਆਂ: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} ਫਾਈਲ(ਾਂ)/ਫੋਲਡਰ ਸੰਭਾਲੇ · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "ਫਾਈਲਾਂ ਭੇਜੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ਫਾਈਲਾਂ ਭੇਜੀਆਂ। ਪੁਰਾਣੇ ਪੀਅਰ ਸ਼ਾਇਦ ਸੰਭਾਲ ਦੀ ਪੁਸ਼ਟੀ ਨਾ ਕਰਨ · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ਕੋਈ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਇਆ। ਜਾਂਚੋ ਕਿ ਹੋਸਟ 'ਤੇ ਫਾਈਲਾਂ ਕਾਪੀ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ।"
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ਕੋਈ ਫਾਈਲ ਨਹੀਂ ਮਿਲੀ। ਹੋਸਟ 'ਤੇ ਫਾਈਲਾਂ ਕਾਪੀ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ਹੋਸਟ ਕਲਿੱਪਬੋਰਡ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਫਾਈਲਾਂ ਦੁਬਾਰਾ ਕਾਪੀ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "ਹੋਸਟ ਕਾਪੀ ਕੀਤੀਆਂ ਫਾਈਲਾਂ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕਿਆ। ਫਾਈਲ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ।"
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "ਪ੍ਰਤੀ ਟ੍ਰਾਂਸਫਰ ਵੱਧ ਤੋਂ ਵੱਧ 256 ਫਾਈਲਾਂ ਜਾਂ ਫੋਲਡਰ ਚੁਣੋ।"
+
+msgid "Sign in on the host and try again."
+msgstr "ਹੋਸਟ 'ਤੇ ਸਾਈਨ ਇਨ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "ਹੋਸਟ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਸ਼ੁਰੂ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Requested clipboard files from the host"
+msgstr "ਹੋਸਟ ਤੋਂ ਕਲਿੱਪਬੋਰਡ ਫਾਈਲਾਂ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਗਈ"
+
+msgid "Could not request clipboard files"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਫਾਈਲਾਂ ਦੀ ਬੇਨਤੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "ਕਲਿੱਪਬੋਰਡ ਸਿਰਫ਼ ਕਨੈਕਟ ਰਿਮੋਟ PC ਨੂੰ ਭੇਜਿਆ ਜਾ ਸਕਦਾ ਹੈ"
+
+msgid "The file transfer connection was closed"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਕਨੈਕਸ਼ਨ ਬੰਦ ਹੋ ਗਿਆ"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "ਦੂਜਾ PC ਫੋਲਡਰ ਟ੍ਰਾਂਸਫਰ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ। 'ZIP ਵਜੋਂ ਭੇਜੋ' ਚੁਣੋ।"
+
+msgid "Files received. Ready to paste"
+msgstr "ਫਾਈਲਾਂ ਪ੍ਰਾਪਤ ਹੋਈਆਂ। ਪੇਸਟ ਕਰਨ ਲਈ ਤਿਆਰ"
+
+msgid "Verifying received files…"
+msgstr "ਪ੍ਰਾਪਤ ਫਾਈਲਾਂ ਦੀ ਪੁਸ਼ਟੀ ਜਾਰੀ…"
+
+msgid "Receiving files…"
+msgstr "ਫਾਈਲਾਂ ਪ੍ਰਾਪਤ ਹੋ ਰਹੀਆਂ ਹਨ…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "ਰਿਮੋਟ PC 'ਤੇ ਸੰਭਾਲ ਦੀ ਪੁਸ਼ਟੀ ਜਾਰੀ… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "ਫੋਲਡਰ ਖੋਲ੍ਹੋ"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "ਸਕ੍ਰੀਨ ਰਿਕਾਰਡਿੰਗ ਲਈ Pro ਜਾਂ ਉੱਚਾ ਪਲਾਨ ਲੋੜੀਂਦਾ ਹੈ"
+
+msgid "Timed out checking the privacy connection"
+msgstr "ਗੋਪਨੀਯਤਾ ਕਨੈਕਸ਼ਨ ਜਾਂਚਣ ਦਾ ਸਮਾਂ ਸਮਾਪਤ"
+
+msgid "Privacy mode was turned off locally"
+msgstr "ਗੋਪਨੀਯਤਾ ਮੋਡ ਸਥਾਨਕ ਤੌਰ 'ਤੇ ਬੰਦ ਕੀਤਾ ਗਿਆ"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "ਗੋਪਨੀਯਤਾ ਸਕ੍ਰੀਨ ਕਵਰ ਲਾਗੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। Windows ਤਰੁੱਟੀ: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "ਗੋਪਨੀਯਤਾ ਸਕ੍ਰੀਨ ਕਵਰ ਹਟਾਏ ਜਾਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "ਗੋਪਨੀਯਤਾ ਸਕ੍ਰੀਨ ਕਵਰ ਹਟਾਏ ਜਾਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "ਗੋਪਨੀਯਤਾ ਮੋਡ Windows ਸੇਵਾ ਰਾਹੀਂ ਸਾਂਝਾਕਰਨ ਕਰਨ ਵੇਲੇ ਉਪਲਬਧ ਹੈ"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ਇਹ ਹੋਸਟ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਸਥਾਨਕ ਸਕ੍ਰੀਨ ਗੋਪਨੀਯਤਾ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "ਗੋਪਨੀਯਤਾ ਕਨੈਕਸ਼ਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ, ਇਸ ਲਈ ਸਕ੍ਰੀਨ ਕਵਰ ਹਟਾਇਆ ਗਿਆ"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "ਸਕ੍ਰੀਨ ਕਵਰ ਨੂੰ ਕੈਪਚਰ ਤੋਂ ਬਾਹਰ ਨਾ ਰੱਖ ਸਕਣ ਕਾਰਨ ਗੋਪਨੀਯਤਾ ਬੰਦ ਕੀਤੀ ਗਈ"
+
+msgid "No monitor is available for the screen cover"
+msgstr "ਸਕ੍ਰੀਨ ਕਵਰ ਲਈ ਕੋਈ ਮਾਨੀਟਰ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "Could not create the screen cover window"
+msgstr "ਸਕ੍ਰੀਨ ਕਵਰ ਵਿੰਡੋ ਨਹੀਂ ਬਣਾਈ ਜਾ ਸਕੀ"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "ਲੌਗਇਨ ਸੈਸ਼ਨ ਬਦਲ ਗਿਆ, ਇਸ ਲਈ ਸਕ੍ਰੀਨ ਕਵਰ ਹਟਾਇਆ ਗਿਆ"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "ਮਾਨੀਟਰ ਸੰਰਚਨਾ ਬਦਲ ਗਈ, ਇਸ ਲਈ ਸਕ੍ਰੀਨ ਕਵਰ ਹਟਾਇਆ ਗਿਆ"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk ਗੋਪਨੀਯਤਾ ਮੋਡ\nਸਿਰਫ਼ ਸਕ੍ਰੀਨ ਲੁਕੀ · ਕੀਬੋਰਡ ਅਤੇ ਮਾਊਸ ਇਨਪੁੱਟ ਮਨਜ਼ੂਰ\nਬੰਦ ਕਰਨ ਲਈ: ਰਿਮੋਟ ਟੂਲਬਾਰ ਵਿੱਚ ਗੋਪਨੀਯਤਾ ਮੋਡ ਬੰਦ ਕਰੋ"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del ਸਿਰਫ਼ AirdeskService ਦੀ ਮਲਕੀਅਤ ਵਾਲੇ ਹੋਸਟਾਂ 'ਤੇ ਉਪਲਬਧ ਹੈ"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows ਸਾਫਟਵੇਅਰ SAS ਨੀਤੀ ਨੂੰ Services ਨੂੰ ਇਜਾਜ਼ਤ ਦੇਣੀ ਚਾਹੀਦੀ ਹੈ"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del ਸਿਰਫ਼ Windows ਸੇਵਾ ਹੋਸਟਾਂ 'ਤੇ ਸਮਰਥਿਤ ਹੈ"
+
+msgid "Allow remote file access"
+msgstr "ਰਿਮੋਟ ਫਾਈਲ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ਇਨ੍ਹਾਂ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕਿਆ: {folders}। System Settings → Privacy & Security → Files & Folders ਵਿੱਚ ਇਨ੍ਹਾਂ ਫੋਲਡਰਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਟਰਮੀਨਲ ਪਹੁੰਚ ਚਾਲੂ ਰਹਿੰਦੀ ਹੈ; ਫਾਈਲ ਬ੍ਰਾਊਜ਼ਿੰਗ ਅਤੇ ਕਮਾਂਡਾਂ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਮਨਜ਼ੂਰ ਟਿਕਾਣੇ ਵਰਤ ਸਕਦੀਆਂ ਹਨ। ਹੋਰ ਸੁਰੱਖਿਅਤ ਟਿਕਾਣਿਆਂ ਲਈ Full Disk Access ਵਿਕਲਪਿਕ ਹੈ ਅਤੇ ਇਸਨੂੰ ਤੁਹਾਨੂੰ System Settings ਵਿੱਚ ਚਾਲੂ ਕਰਨਾ ਪਵੇਗਾ।"
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders ਸੈਟਿੰਗਾਂ"
+
+msgid "Later"
+msgstr "ਬਾਅਦ ਵਿੱਚ"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access ਸੈਟਿੰਗਾਂ"
+
+msgid "Permission needed for file transfer"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਲਈ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਫੋਲਡਰ (Downloads/AirDesk) ਰਾਹੀਂ ਫਾਈਲਾਂ ਭੇਜਦਾ ਅਤੇ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। System Settings → Privacy & Security → Files & Folders ਵਿੱਚ AirDesk ਲਈ Downloads ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।"
+
+msgid "Open settings"
+msgstr "ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "ਇਹ ਕੋਡ, ਅਸਫਲ ਪੜਾਅ ਅਤੇ ਵਿਸਤ੍ਰਿਤ ਕਾਰਨ ਰਿਪੋਰਟ ਕਰੋ।"
+
+msgid "Check your sign-in details and sign in again."
+msgstr "ਆਪਣੇ ਸਾਈਨ-ਇਨ ਵੇਰਵੇ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ।"
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "ਹੋਸਟ ਦੀ ਪਹੁੰਚ, ਟੀਅਰ ਅਤੇ ਮਨਜ਼ੂਰੀ ਸੈਟਿੰਗਾਂ ਉਸਦੇ ਮਾਲਕ ਨਾਲ ਜਾਂਚੋ।"
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API ਜਵਾਬ ਅਤੇ AirDesk ਸਰਵਰ ਨਾਲ ਕਨੈਕਟੀਵਿਟੀ ਜਾਂਚੋ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "ਕੰਪਿਊਟਰ ਸੂਚੀ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ ਅਤੇ ਜਾਂਚੋ ਕਿ ਹੋਸਟ ਆਨਲਾਈਨ ਹੈ ਅਤੇ ਸਾਂਝਾਕਰਨ ਕਰ ਰਿਹਾ ਹੈ।"
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "ਹੋਸਟ ਮਾਲਕ ਨੂੰ ਕਨੈਕਸ਼ਨ ਬੇਨਤੀ ਜਾਂਚਣ ਲਈ ਕਹੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "ਜਦੋਂ ਹੋਸਟ ਮਾਲਕ ਬੇਨਤੀ ਮਨਜ਼ੂਰ ਕਰਨ ਲਈ ਉਪਲਬਧ ਹੋਵੇ ਤਾਂ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "ਜਵਾਬ ਦਾ ਕਾਰਨ ਦਰਜ ਕਰੋ ਅਤੇ ਜਾਂਚੋ ਕਿ ਐਪ ਅਤੇ ਸਰਵਰ ਵਰਜਨ ਅਨੁਕੂਲ ਹਨ।"
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "ਉਸੇ ਨੈੱਟਵਰਕ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਈਮੇਲ ਪੁਸ਼ਟੀ ਲਿੰਕ ਖੋਲ੍ਹੋ, ਫਿਰ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ। ਲਿੰਕ 15 ਮਿੰਟ ਲਈ ਵੈਧ ਹੈ।"
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "ਪੁਸ਼ਟੀ ਈਮੇਲ ਭੇਜੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਥੋੜ੍ਹੀ ਉਡੀਕ ਕਰਕੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ।"
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "ਹੋਰ ਕੰਪਿਊਟਰਾਂ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ। ਆਉਣ ਵਾਲੇ ਕਨੈਕਸ਼ਨ ਉਪਲਬਧ ਰਹਿੰਦੇ ਹਨ।"
+
+msgid "Your login has expired. Please sign in again."
+msgstr "ਤੁਹਾਡੇ ਲੌਗਇਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ।"
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "ਇਸ ਕੰਪਿਊਟਰ ਦੀ ਤਾਰੀਖ ਅਤੇ ਸਮਾਂ ਜਾਂਚੋ, ਸਿਸਟਮ ਘੜੀ ਸਿੰਕ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "ਦੋਵੇਂ PC 'ਤੇ LAN ਖੋਜ ਅਤੇ STUN/NAT ਨਿਰੀਖਣ ਜਾਂਚੋ। ਸਿਰਫ਼ STUN ਅਸਫਲਤਾ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ ਕਿ UDP ਬਲੌਕ ਹੈ।"
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "ਦੋਵੇਂ PC 'ਤੇ ਹੋਸਟ, ਰੂਟ ਅਤੇ ਐਪ-ਵਿਸ਼ੇਸ਼ UDP ਫਾਇਰਵਾਲ ਨਿਯਮ ਜਾਂਚੋ।"
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "ਪੰਚ ਪ੍ਰੋਬਾਂ ਤੋਂ ਬਾਅਦ ਸਿੱਧੇ UDP ਕਨੈਕਸ਼ਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਦਾ ਸਮਾਂ ਸਮਾਪਤ ਹੋ ਗਿਆ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਅਤੇ ਦੋਵੇਂ ਡਿਵਾਈਸਾਂ ਦੇ ਕਨੈਕਸ਼ਨ ਲੌਗ ਅਤੇ ਨੈੱਟਵਰਕ ਸੈਟਿੰਗਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਸਮਾਂ ਸਮਾਪਤੀ ਇਸਦਾ ਕਾਰਨ ਜਾਂ ਜ਼ਿੰਮੇਵਾਰ ਡਿਵਾਈਸ ਨਹੀਂ ਦੱਸਦੀ।"
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "ਦੋਵੇਂ ਪੀਅਰਾਂ ਦੇ ਹੈਂਡਸ਼ੇਕ ਅਤੇ ਪਛਾਣ ਲੌਗ ਜਾਂਚੋ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "ਹੋਸਟ ਪਛਾਣ ਅਤੇ ਸੈਸ਼ਨ ਅਧਿਕਾਰ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ। ਸਰਟੀਫਿਕੇਟ ਪੁਸ਼ਟੀ ਨੂੰ ਬਾਈਪਾਸ ਨਾ ਕਰੋ।"
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "ਜਾਂਚੋ ਕਿ ਬੇਨਤੀ ਕੀਤੇ UDP ਪੋਰਟ ਦਾ ਮਾਲਕ ਕਿਹੜਾ ਸਥਾਨਕ ਪ੍ਰੋਸੈਸ ਹੈ ਅਤੇ ਉਪਲਬਧ ਪੋਰਟ ਨਾਲ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "ਜਾਂਚੋ ਕਿ ਹੋਸਟ ਰੁਕ ਗਿਆ ਜਾਂ ਕੋਈ ਨੈੱਟਵਰਕ ਬਦਲਿਆ, ਫਿਰ ਮੁੜ ਕਨੈਕਟ ਕਰੋ।"
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "ਰਿਮੋਟ ਸੈਸ਼ਨ ਅਧਿਕਾਰ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ ਜਾਂ ਵਾਪਸ ਲੈ ਲਿਆ ਗਿਆ। ਦੁਬਾਰਾ ਪਹੁੰਚ ਦੀ ਪੁਸ਼ਟੀ ਲਈ ਮੁੜ ਕਨੈਕਟ ਕਰੋ।"
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "ਵਿਸਤ੍ਰਿਤ ਕਾਰਨ ਵਿੱਚ ਕਲਾਇੰਟ GPU ਡਰਾਈਵਰ ਅਤੇ ਰੈਂਡਰਰ ਬੈਕਐਂਡ ਜਾਂਚੋ।"
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "ਕਲਾਇੰਟ ਕੋਡੇਕ ਰਨਟਾਈਮ ਅਤੇ GPU ਸਮਰਥਨ ਜਾਂਚੋ; ਸਮਰਥਿਤ ਕੋਡੇਕ ਅਤੇ ਪਿਕਸਲ ਫਾਰਮੈਟ ਅਜ਼ਮਾਓ।"
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "ਹੋਸਟ 'ਤੇ, ਚੁਣਿਆ ਡਿਸਪਲੇ, ਸਕ੍ਰੀਨ-ਕੈਪਚਰ ਇਜਾਜ਼ਤ ਅਤੇ ਕੈਪਚਰ ਬੈਕਐਂਡ ਜਾਂਚੋ।"
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "ਹੋਸਟ ਇੰਕੋਡਰ ਰਨਟਾਈਮ ਅਤੇ ਡਰਾਈਵਰ ਜਾਂਚੋ; ਸਮਰਥਿਤ ਰੈਜ਼ੋਲਿਊਸ਼ਨ, ਕੋਡੇਕ ਅਤੇ HDR ਸੈਟਿੰਗਾਂ ਨਾਲ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "ਹੋਸਟ VDD ਡਰਾਈਵਰ, ਡਿਸਪਲੇ ਟੋਪੋਲੋਜੀ ਅਤੇ ADD/SELECT ਪੁਸ਼ਟੀ ਜਾਂਚੋ।"
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "ਹੋਸਟ ਕੈਪਚਰ/ਇੰਕੋਡ/ਭੇਜਣ ਕਾਊਂਟਰਾਂ ਦੀ ਕਲਾਇੰਟ ਪ੍ਰਾਪਤੀ ਕਾਊਂਟਰਾਂ ਨਾਲ ਤੁਲਨਾ ਕਰੋ।"
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "ਕਲਾਇੰਟ 'ਤੇ ਪੈਕਟ ਨੁਕਸਾਨ, ਫ੍ਰੇਮ ਅਸੈਂਬਲੀ ਅਤੇ ਪੁਰਾਣੇ-ਫ੍ਰੇਮ ਕਾਊਂਟਰ ਜਾਂਚੋ।"
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "ਅਸੈਂਬਲ ਅਤੇ ਡੀਕੋਡ ਫ੍ਰੇਮ ਕਾਊਂਟਰਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਡੀਕੋਡਰ ਤਰੁੱਟੀ ਦੀ ਜਾਂਚ ਕਰੋ।"
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "ਰੈਂਡਰ-ਫ੍ਰੇਮ ਕਾਊਂਟਰ, ਕਲਾਇੰਟ ਵਿੰਡੋ ਅਤੇ GPU ਪ੍ਰਜ਼ੈਂਟੇਸ਼ਨ ਤਰੁੱਟੀਆਂ ਜਾਂਚੋ।"
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "ਆਡੀਓ ਡਿਵਾਈਸ ਚੋਣ, ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਕੈਪਚਰ/ਪਲੇਬੈਕ ਤਰੁੱਟੀ ਜਾਂਚੋ।"
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "ਇਨਪੁੱਟ ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਹੋਸਟ ਇੰਟਰਐਕਟਿਵ ਇਨਪੁੱਟ ਸਹਾਇਕ ਜਾਂਚੋ।"
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "ਹੋਸਟ ViGEmBus ਡਰਾਈਵਰ ਅਤੇ ਵਰਚੁਅਲ-ਕੰਟਰੋਲਰ ਕਨੈਕਸ਼ਨ ਨਤੀਜਾ ਜਾਂਚੋ।"
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "OS ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕਾਰਨ ਵਿੱਚ ਦੱਸੀ ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "ਜਾਂਚੋ ਕਿ ਇੰਸਟਾਲ ਐਗਜ਼ੀਕਿਊਟੇਬਲ ਅਤੇ ਰਨਟਾਈਮ ਫਾਈਲਾਂ ਉਪਲਬਧ ਹਨ।"
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "ਚਾਈਲਡ ਪ੍ਰੋਸੈਸ ਲੌਗ ਅਤੇ ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ ਇਕੱਠੇ ਕਰੋ; ਆਖਰੀ ਪੜਾਅ ਸਿਰਫ਼ ਇੱਕ ਨਿਰੀਖਣ ਹੈ।"
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "ਆਖਰੀ ਪੜਾਅ ਅਤੇ ਇਸਦੇ ਕਾਊਂਟਰਾਂ ਦੀ ਜਾਂਚ ਕਰੋ; ਮੁੜ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਪਹਿਲਾਂ ਚਾਈਲਡ ਪ੍ਰੋਸੈਸ ਜਾਂਚੋ।"
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "ਸੈਟਿੰਗ ਮੁੱਲ, ਡਿਵਾਈਸ ਸਮਰਥਨ ਅਤੇ ਹੋਸਟ ਪੁਸ਼ਟੀ ਜਾਂਚੋ।"
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "ਸਟੋਰੇਜ ਥਾਂ ਅਤੇ AirDesk ਸਥਿਤੀ ਡਾਇਰੈਕਟਰੀ ਤੱਕ ਪਹੁੰਚ ਜਾਂਚੋ।"
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "ਹੋਸਟ ਸੇਵਾ/ਪ੍ਰੋਸੈਸ ਲੌਗ ਅਤੇ ਅਸਫਲ ਸ਼ੁਰੂਆਤੀ ਭਾਗ ਜਾਂਚੋ।"
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "ਪੜਾਅ ਰਿਪੋਰਟ ਨਹੀਂ ਕੀਤਾ ਗਿਆ"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਲਾਂਚ"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "ਸਾਈਨ-ਇਨ ਪੁਸ਼ਟੀ"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "ਹੋਸਟ ਖੋਜ"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "ਨੈੱਟਵਰਕ ਰੂਟ ਖੋਜ"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "ਸਰਵਰ ਸੈਸ਼ਨ ਅਧਿਕਾਰ"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "ਹੋਸਟ ਮਨਜ਼ੂਰੀ"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "ਹੋਸਟ ਪਛਾਣ ਪੁਸ਼ਟੀ"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "ਸਿੱਧਾ UDP ਕਨੈਕਸ਼ਨ / ਸੁਰੱਖਿਅਤ ਹੈਂਡਸ਼ੇਕ"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "ਰਿਮੋਟ ਵਿੰਡੋ ਸ਼ੁਰੂਆਤ"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "ਵੀਡੀਓ ਡੀਕੋਡਰ ਸ਼ੁਰੂਆਤ"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "ਆਡੀਓ ਸ਼ੁਰੂਆਤ"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "ਇਨਪੁੱਟ ਸ਼ੁਰੂਆਤ"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "ਵਰਚੁਅਲ ਡਿਸਪਲੇ ਚੋਣ"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "ਪਹਿਲਾ ਵੀਡੀਓ ਪੈਕਟ"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "ਵੀਡੀਓ ਫ੍ਰੇਮ ਮੁੜ-ਜੋੜ"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "ਪਹਿਲਾ ਡੀਕੋਡ ਫ੍ਰੇਮ"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "ਪਹਿਲਾ ਫ੍ਰੇਮ ਦਿਖਾਉਣਾ"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "ਸਟ੍ਰੀਮਿੰਗ"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "ਲੌਗ ਭੇਜਣ ਲਈ HTTPS API ਪਤਾ ਲੋੜੀਂਦਾ ਹੈ। ਸਰਵਰ ਸੰਰਚਨਾ ਜਾਂਚੋ।"
+
+msgid "Check your sign-in and try again."
+msgstr "ਆਪਣਾ ਸਾਈਨ-ਇਨ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Too many reports. Please try again later."
+msgstr "ਬਹੁਤ ਜ਼ਿਆਦਾ ਰਿਪੋਰਟਾਂ। ਕਿਰਪਾ ਕਰਕੇ ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "ਅੱਪਲੋਡ ਬਹੁਤ ਵੱਡਾ ਹੈ। ਇਹ ਡਾਇਲਾਗ ਬੰਦ ਕਰੋ ਅਤੇ ਨਵੀਂ ਰਿਪੋਰਟ ਤਿਆਰ ਕਰੋ।"
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "ਸਰਵਰ ਇਸ ਰਿਪੋਰਟ ਜਾਂ ਸਹਿਮਤੀ ਵਰਜਨ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਐਪ ਅੱਪਡੇਟ ਕਰੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ਇਸ ਸਰਵਰ 'ਤੇ ਲੌਗ ਜਮ੍ਹਾਂ ਕਰਨਾ ਉਪਲਬਧ ਨਹੀਂ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "ਡਿਲੀਵਰੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ। ਆਪਣਾ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਹੋ ਸਕਦਾ ਹੈ ਰਿਪੋਰਟ ਪਹਿਲਾਂ ਹੀ ਪਹੁੰਚ ਗਈ ਹੋਵੇ।"
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "ਕੋਈ ਐਪ ਲੌਗ ਨਹੀਂ ਮਿਲਿਆ। ਸਮੱਸਿਆ ਦੁਬਾਰਾ ਪੈਦਾ ਕਰੋ ਅਤੇ ਇਹ ਡਾਇਲਾਗ ਮੁੜ ਖੋਲ੍ਹੋ।"
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "ਲੌਗ ਤਿਆਰ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ। ਇਹ ਡਾਇਲਾਗ ਬੰਦ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "ਬ੍ਰਾਊਜ਼ਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ। {url} 'ਤੇ ਜਾਓ।"
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "ਵੇਰਵਾ 1,000 UTF-8 ਬਾਈਟਾਂ ਦੇ ਅੰਦਰ ਰੱਖੋ।"
+
+msgid "Logs exceed the upload limit."
+msgstr "ਲੌਗ ਅੱਪਲੋਡ ਸੀਮਾ ਤੋਂ ਵੱਧ ਹਨ।"
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "ਸਹਾਇਤਾ ਡਾਟਾ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।\n\nਪੋਰਟੇਬਲ ਫਾਈਲ ਨੂੰ ਕਿਸੇ ਆਮ ਲਿਖਣਯੋਗ ਫੋਲਡਰ, ਜਿਵੇਂ ਡੈਸਕਟਾਪ, ਵਿੱਚ ਲਿਜਾਓ ਅਤੇ ਦੁਬਾਰਾ ਚਲਾਓ। ਜੇ ਸਮੱਸਿਆ ਜਾਰੀ ਰਹੇ, ਤਾਂ ਸਹਾਇਤਾ ਟੀਮ ਨੂੰ ਹੇਠਲਾ ਐਗਜ਼ਿਟ ਕੋਡ ਦਿਓ।"
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support ਪਹਿਲਾਂ ਹੀ ਇਸ ਫੋਲਡਰ ਤੋਂ ਚੱਲ ਰਿਹਾ ਹੈ।\n\nਇਸਦੀ ਖੁੱਲ੍ਹੀ ਵਿੰਡੋ 'ਤੇ ਵਾਪਸ ਜਾਓ। ਮੁੜ ਚਾਲੂ ਕਰਨ ਲਈ, ਦੁਬਾਰਾ ਚਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਵਿੰਡੋ ਤੋਂ ਮੌਜੂਦਾ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰੋ।"
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ਵਿੱਚ ਅਚਾਨਕ ਤਰੁੱਟੀ ਆਈ।\n\nਇਹ ਵਿੰਡੋ ਬੰਦ ਕਰੋ ਅਤੇ AirDesk Support ਦੁਬਾਰਾ ਚਲਾਓ। ਜੇ ਸਮੱਸਿਆ ਜਾਰੀ ਰਹੇ, ਤਾਂ ਸਹਾਇਤਾ ਟੀਮ ਨੂੰ ਹੇਠਲਾ ਐਗਜ਼ਿਟ ਕੋਡ ਦਿਓ।"
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ।\n\nਇਹ ਵਿੰਡੋ ਬੰਦ ਕਰੋ, ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ਤੋਂ ਪੋਰਟੇਬਲ ਫਾਈਲ ਦੁਬਾਰਾ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਚਲਾਓ। ਜੇ ਸਮੱਸਿਆ ਜਾਰੀ ਰਹੇ, ਤਾਂ ਸਹਾਇਤਾ ਟੀਮ ਨੂੰ ਹੇਠਲਾ ਐਗਜ਼ਿਟ ਕੋਡ ਦਿਓ।"
+
+msgid "Exit code: {code}"
+msgstr "ਐਗਜ਼ਿਟ ਕੋਡ: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "ਹੋਸਟ ਨਾਲ ਕਨੈਕਸ਼ਨ ਖਤਮ ਹੋ ਗਿਆ ਹੈ"
+
+msgid "Product feature approval is turned off."
+msgstr "ਉਤਪਾਦ ਵਿਸ਼ੇਸ਼ਤਾ ਮਨਜ਼ੂਰੀ ਬੰਦ ਹੈ।"
+
+msgid "Ad · {sponsor}"
+msgstr "ਇਸ਼ਤਿਹਾਰ · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "ਹੋਰ ਜਾਣੋ  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · ਇਸ਼ਤਿਹਾਰ"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9-ਅੰਕਾਂ ਵਾਲਾ AirDesk ਨੰਬਰ ਦਾਖਲ ਕਰੋ।"
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "ਨੰਬਰ ਨਹੀਂ ਮਿਲਿਆ ਜਾਂ ਤੁਹਾਨੂੰ ਕਨੈਕਟ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।"
+
+msgid "Computer not found."
+msgstr "ਕੰਪਿਊਟਰ ਨਹੀਂ ਮਿਲਿਆ।"
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "ਹੋਸਟ ਇਸ ਫ੍ਰੇਮ ਦਰ 'ਤੇ ਵੀਡੀਓ ਨਹੀਂ ਭੇਜ ਸਕਦਾ; ਮੌਜੂਦਾ ਫ੍ਰੇਮ ਦਰ ਰੱਖੀ ਜਾ ਰਹੀ ਹੈ"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "ਹੋਸਟ ਬੇਨਤੀ ਕੀਤੀ ਫ੍ਰੇਮ ਦਰ 'ਤੇ ਵੀਡੀਓ ਨਹੀਂ ਭੇਜ ਸਕਦਾ; ਘੱਟ ਫ੍ਰੇਮ ਦਰ ਵਰਤੀ ਜਾ ਰਹੀ ਹੈ"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "ਇਸ ਫ੍ਰੇਮ ਦਰ ਲਈ ਹਰ ਵਿਊਅਰ ਨੂੰ Pro ਲੋੜੀਂਦਾ ਹੈ; ਮੌਜੂਦਾ ਫ੍ਰੇਮ ਦਰ ਰੱਖੀ ਜਾ ਰਹੀ ਹੈ"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk ਨੂੰ ਸੂਚੀ ਵਿੱਚ ਘਸੀਟੋ"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "System Settings ਵਿੱਚ ਐਪ ਸੂਚੀ 'ਤੇ ਆਈਕਨ ਛੱਡੋ, ਫਿਰ ਇਸਦਾ ਸਵਿੱਚ ਚਾਲੂ ਕਰੋ।"
+
+msgid "More options"
+msgstr "ਹੋਰ ਵਿਕਲਪ"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "ਆਟੋ ਉਹ ਕੋਡੇਕ ਚੁਣਦਾ ਹੈ ਜਿਸਨੂੰ ਦੋਵੇਂ ਡਿਵਾਈਸ ਹਾਰਡਵੇਅਰ ਵਿੱਚ ਸਮਰਥਨ ਦਿੰਦੇ ਹਨ: HEVC, ਫਿਰ AV1, ਫਿਰ H.264।"
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "ਆਟੋ"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "ਬੰਦ: ਡਿਸਪਲੇ ਰਿਫ੍ਰੈਸ਼ ਸਟ੍ਰੀਮ FPS ਦਾ ਘੱਟੋ-ਘੱਟ 2x ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ"
+
+msgid "Off: video is larger than 1080p"
+msgstr "ਬੰਦ: ਵੀਡੀਓ 1080p ਤੋਂ ਵੱਡਾ ਹੈ"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "ਬੰਦ: 8-bit SDR ਵੀਡੀਓ ਲੋੜੀਂਦਾ ਹੈ"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "ਬੰਦ: ਸਟ੍ਰੀਮ FPS 30-120 ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ"
+
+msgid "Off: display clock unavailable"
+msgstr "ਬੰਦ: ਡਿਸਪਲੇ ਘੜੀ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "ਰਿਮੋਟ PC ਸਾਈਨ-ਇਨ ਕੀਤੇ ਡੈਸਕਟਾਪ 'ਤੇ ਬਦਲ ਰਿਹਾ ਹੈ। ਮੁੜ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ..."
+
+msgid "Up to 4× stream FPS"
+msgstr "ਸਟ੍ਰੀਮ FPS ਦੇ 4× ਤੱਕ"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ਜਾਂ ਘੱਟ · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "ਬੰਦ: ਵੀਡੀਓ 4K ਤੋਂ ਵੱਡਾ ਹੈ"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "ਡਰਾਈਵਰ ਦੇ ਸਵੀਕਾਰ ਕਰਨ ਤੱਕ LS1 ਵਰਤਦਾ ਹੈ"
+
+msgid "Not allowed on this computer:"
+msgstr "ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਇਜਾਜ਼ਤ ਨਹੀਂ:"
+
+msgid "keyboard and mouse"
+msgstr "ਕੀਬੋਰਡ ਅਤੇ ਮਾਊਸ"
+
+msgid "audio"
+msgstr "ਆਡੀਓ"
+
+msgid "clipboard"
+msgstr "ਕਲਿੱਪਬੋਰਡ"
+
+msgid "file transfer"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ਕੁਝ ਆਈਟਮਾਂ ਮਿਟਾਈਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ। ਬਾਕੀ ਦੇਖਣ ਲਈ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "ਆਈਟਮ ਮਿਟਾਈ ਨਹੀਂ ਜਾ ਸਕੀ। ਹੋ ਸਕਦਾ ਹੈ ਇਹ ਕਿਸੇ ਹੋਰ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਹੋਵੇ।"
+
+msgid "This folder has too many items for this action."
+msgstr "ਇਸ ਕਾਰਵਾਈ ਲਈ ਇਸ ਫੋਲਡਰ ਵਿੱਚ ਬਹੁਤ ਜ਼ਿਆਦਾ ਆਈਟਮਾਂ ਹਨ।"
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "ਇਹ ਕਾਰਵਾਈ ਵਰਤਣ ਲਈ ਹੋਸਟ 'ਤੇ AirDesk ਅੱਪਡੇਟ ਕਰੋ।"
+
+msgid "This file is not text and cannot be edited."
+msgstr "ਇਹ ਫਾਈਲ ਟੈਕਸਟ ਨਹੀਂ ਅਤੇ ਸੰਪਾਦਿਤ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ।"
+
+msgid "This file's text encoding is not supported."
+msgstr "ਇਸ ਫਾਈਲ ਦੀ ਟੈਕਸਟ ਇੰਕੋਡਿੰਗ ਸਮਰਥਿਤ ਨਹੀਂ।"
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB ਤੋਂ ਵੱਡੀਆਂ ਫਾਈਲਾਂ ਸੰਪਾਦਿਤ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ।"
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "ਕੁਝ ਅੱਖਰ ਇਸ ਫਾਈਲ ਦੀ ਇੰਕੋਡਿੰਗ ਵਿੱਚ ਸੰਭਾਲੇ ਨਹੀਂ ਜਾ ਸਕਦੇ।"
+
+msgid "Choose a file."
+msgstr "ਫਾਈਲ ਚੁਣੋ।"
+
+msgid "Deleting…"
+msgstr "ਮਿਟਾਇਆ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Deleted"
+msgstr "ਮਿਟਾਇਆ ਗਿਆ"
+
+msgid "Deleted {count} items"
+msgstr "{count} ਆਈਟਮਾਂ ਮਿਟਾਈਆਂ"
+
+msgid "Duplicating…"
+msgstr "ਡੁਪਲੀਕੇਟ ਬਣਾਈ ਜਾ ਰਹੀ ਹੈ…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} ਵਜੋਂ ਡੁਪਲੀਕੇਟ ਬਣਾਈ"
+
+msgid "Opening…"
+msgstr "ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Saving…"
+msgstr "ਸੰਭਾਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Saved"
+msgstr "ਸੰਭਾਲਿਆ ਗਿਆ"
+
+msgid "Another file operation is running."
+msgstr "ਕੋਈ ਹੋਰ ਫਾਈਲ ਕਾਰਵਾਈ ਚੱਲ ਰਹੀ ਹੈ।"
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "ਲਾਈਨ {line}/{lines}, ਕਾਲਮ {column}"
+
+msgid "The cut buffer is empty"
+msgstr "ਕੱਟ ਬਫ਼ਰ ਖਾਲੀ ਹੈ"
+
+msgid "Nothing to undo"
+msgstr "ਅਨਡੂ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ"
+
+msgid "Nothing to redo"
+msgstr "ਰੀਡੂ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ"
+
+msgid "Not found"
+msgstr "ਨਹੀਂ ਮਿਲਿਆ"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} ਥਾਵਾਂ 'ਤੇ ਬਦਲਿਆ"
+
+msgid "Enter a line number"
+msgstr "ਲਾਈਨ ਨੰਬਰ ਦਾਖਲ ਕਰੋ"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "ਫਾਈਲਾਂ ਭੇਜਣ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਰਿਮੋਟ ਕੰਪਿਊਟਰ ਪੈਨ 'ਤੇ ਛੱਡੋ।"
+
+msgid "Remote computer"
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ"
+
+msgid "This computer"
+msgstr "ਇਹ ਕੰਪਿਊਟਰ"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਇਜਾਜ਼ਤ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ। ਵੇਕ ਸੈਟਿੰਗਾਂ ਨਹੀਂ ਬਦਲੀਆਂ।"
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ਹਾਲੇ ਵੀ ਵੇਕ ਸੈਟਿੰਗਾਂ ਲਾਗੂ ਕਰ ਰਿਹਾ ਹੈ। ਥੋੜ੍ਹੀ ਦੇਰ ਵਿੱਚ ਦੁਬਾਰਾ ਜਾਂਚੋ।"
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "ਵੇਕ ਸੈਟਿੰਗਾਂ ਨਹੀਂ ਬਦਲੀਆਂ ਜਾ ਸਕੀਆਂ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ Device Manager ਵਿੱਚ ਚਾਲੂ ਕਰੋ।"
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਇਜਾਜ਼ਤ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ। ਸੇਵਾ ਨਹੀਂ ਬਦਲੀ ਗਈ।"
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "ਇਜਾਜ਼ਤ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ। 'ਲੌਗਇਨ 'ਤੇ ਸ਼ੁਰੂ ਕਰੋ' ਨਹੀਂ ਬਦਲਿਆ ਗਿਆ।"
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk ਸੇਵਾ ਇੰਸਟਾਲ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ AirDesk ਮੁੜ ਇੰਸਟਾਲ ਕਰੋ।"
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk ਸੇਵਾ ਹਟਾਈ ਨਹੀਂ ਜਾ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "Could not change start on login."
+msgstr "'ਲੌਗਇਨ 'ਤੇ ਸ਼ੁਰੂ ਕਰੋ' ਨਹੀਂ ਬਦਲਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "AirDesk service installed"
+msgstr "AirDesk ਸੇਵਾ ਇੰਸਟਾਲ ਹੋ ਗਈ"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk ਸੇਵਾ ਹਟਾਈ ਗਈ"
+
+msgid "Start on login turned on"
+msgstr "ਲੌਗਇਨ 'ਤੇ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਲੂ ਕੀਤਾ"
+
+msgid "Start on login turned off"
+msgstr "ਲੌਗਇਨ 'ਤੇ ਸ਼ੁਰੂ ਕਰਨਾ ਬੰਦ ਕੀਤਾ"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਇਜਾਜ਼ਤ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ, ਇਸ ਲਈ ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਨਹੀਂ ਹੋਇਆ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ' ਨਹੀਂ ਚੁਣਦੇ ਜਾਂ AirDesk ਮੁੜ ਚਾਲੂ ਨਹੀਂ ਕਰਦੇ, AirDesk ਦੁਬਾਰਾ ਨਹੀਂ ਪੁੱਛੇਗਾ।"
+
+msgid "This computer is already online."
+msgstr "ਇਹ ਕੰਪਿਊਟਰ ਪਹਿਲਾਂ ਹੀ ਆਨਲਾਈਨ ਹੈ।"
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "ਵੇਕ ਬੇਨਤੀ AirDesk ਡਿਵਾਈਸ ਤੱਕ ਪਹੁੰਚ ਗਈ। ਕੰਪਿਊਟਰ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਬਾਅਦ ਉਸਦੀ ਸਥਿਤੀ ਜਾਂਚੋ।"
+
+msgid "Last device activity"
+msgstr "ਆਖਰੀ ਡਿਵਾਈਸ ਗਤੀਵਿਧੀ"
+
+msgid "Remote boot"
+msgstr "ਰਿਮੋਟ ਬੂਟ"
+
+msgid "Unknown"
+msgstr "ਅਣਜਾਣ"
+
+msgid "{ext} file"
+msgstr "{ext} ਫਾਈਲ"
+
+msgid "{count} items"
+msgstr "{count} ਆਈਟਮਾਂ"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ਫਾਈਲਾਂ ਅਤੇ {folders} ਫੋਲਡਰ। ਕੁੱਲ ਆਕਾਰ: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ ਨੇ ਇਸ ਫੋਲਡਰ ਤੱਕ ਪਹੁੰਚ ਬਲੌਕ ਕੀਤੀ। Mac 'ਤੇ, ਉਸ ਕੰਪਿਊਟਰ 'ਤੇ System Settings → Privacy & Security → Files & Folders (ਜਾਂ Full Disk Access) ਵਿੱਚ AirDesk ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।"
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS ਨੇ ਇਸ ਫੋਲਡਰ ਤੱਕ ਪਹੁੰਚ ਬਲੌਕ ਕੀਤੀ। System Settings → Privacy & Security → Files & Folders (ਜਾਂ Full Disk Access) ਵਿੱਚ AirDesk ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਇਸ ਫੋਲਡਰ ਤੱਕ ਪਹੁੰਚ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ।"
+
+msgid "CCTV view"
+msgstr "CCTV ਦ੍ਰਿਸ਼"
+
+msgid "Exit CCTV view"
+msgstr "CCTV ਦ੍ਰਿਸ਼ ਤੋਂ ਬਾਹਰ ਜਾਓ"
+
+msgid "{count} computers"
+msgstr "{count} ਕੰਪਿਊਟਰ"
+
+msgid "USB sharing service unavailable."
+msgstr "USB ਸਾਂਝਾਕਰਨ ਸੇਵਾ ਉਪਲਬਧ ਨਹੀਂ।"
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "ਇਸ PC 'ਤੇ USB/IP ਐਕਸਪੋਰਟਰ ਜਾਂਚੋ।"
+
+msgid "No USB devices are shared on this PC."
+msgstr "ਇਸ PC 'ਤੇ ਕੋਈ USB ਡਿਵਾਈਸ ਸਾਂਝਾ ਨਹੀਂ।"
+
+msgid "Share a device, then search again."
+msgstr "ਡਿਵਾਈਸ ਸਾਂਝਾ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਖੋਜੋ।"
+
+msgid "Shared on this PC"
+msgstr "ਇਸ PC 'ਤੇ ਸਾਂਝਾ"
+
+msgid "Shared on the remote PC"
+msgstr "ਰਿਮੋਟ PC 'ਤੇ ਸਾਂਝਾ"
+
+msgid "Send to remote"
+msgstr "ਰਿਮੋਟ ਨੂੰ ਭੇਜੋ"
+
+msgid "Use on this PC"
+msgstr "ਇਸ PC 'ਤੇ ਵਰਤੋ"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "ਰਿਮੋਟ USB ਪ੍ਰਾਪਤੀ ਉਪਲਬਧ ਨਹੀਂ।"
+
+msgid "Searching the remote PC…"
+msgstr "ਰਿਮੋਟ PC ਖੋਜਿਆ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "ਰਿਮੋਟ USB ਸਾਂਝਾਕਰਨ ਉਪਲਬਧ ਨਹੀਂ।"
+
+msgid "Search to check the remote PC."
+msgstr "ਰਿਮੋਟ PC ਜਾਂਚਣ ਲਈ ਖੋਜੋ।"
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "ਰਿਮੋਟ PC 'ਤੇ ਕੋਈ USB ਡਿਵਾਈਸ ਸਾਂਝਾ ਨਹੀਂ।"
+
+msgid "Other USB devices on this PC"
+msgstr "ਇਸ PC 'ਤੇ ਹੋਰ USB ਡਿਵਾਈਸ"
+
+msgid "This PC"
+msgstr "ਇਹ PC"
+
+msgid "Remote PC"
+msgstr "ਰਿਮੋਟ PC"
+
+msgid "Searching this PC…"
+msgstr "ਇਹ PC ਖੋਜਿਆ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "ਰਿਮੋਟ PC 'ਤੇ ਹੋਰ USB ਡਿਵਾਈਸ"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "ਰਿਮੋਟ PC 'ਤੇ Windows ਡੈਸਕਟਾਪ ਅਨਲੌਕ ਕਰੋ।"
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "ਰਿਮੋਟ USB ਲਈ ਇਨਪੁੱਟ ਅਤੇ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਇਜਾਜ਼ਤਾਂ ਲੋੜੀਂਦੀਆਂ ਹਨ।"
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "ਰਿਮੋਟ PC USB ਡਿਵਾਈਸ ਖੋਜ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ।"
+
+msgid "Remote USB search timed out."
+msgstr "ਰਿਮੋਟ USB ਖੋਜ ਦਾ ਸਮਾਂ ਸਮਾਪਤ।"
+
+msgid "Remote USB search failed."
+msgstr "ਰਿਮੋਟ USB ਖੋਜ ਅਸਫਲ।"
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "ਜੁੜੇ ਡਿਵਾਈਸਾਂ ਲਈ ਰਿਮੋਟ PC 'ਤੇ ਨਵਾਂ AirDesk ਲੋੜੀਂਦਾ ਹੈ।"
+
+msgid "Share a device locally to send it."
+msgstr "ਭੇਜਣ ਲਈ ਡਿਵਾਈਸ ਨੂੰ ਸਥਾਨਕ ਤੌਰ 'ਤੇ ਸਾਂਝਾ ਕਰੋ।"
+
+msgid "{count} more USB devices"
+msgstr "{count} ਹੋਰ USB ਡਿਵਾਈਸ"
+
+msgid "USB devices"
+msgstr "USB ਡਿਵਾਈਸ"
+
+msgid "USB device"
+msgstr "USB ਡਿਵਾਈਸ"
+
+msgid "Refresh"
+msgstr "ਰਿਫ੍ਰੈਸ਼ ਕਰੋ"
+
+msgid "Forwarding"
+msgstr "ਫਾਰਵਰਡ ਹੋ ਰਿਹਾ ਹੈ"
+
+msgid "Release device"
+msgstr "ਡਿਵਾਈਸ ਛੱਡੋ"
+
+msgid "This PC → Remote PC"
+msgstr "ਇਹ PC → ਰਿਮੋਟ PC"
+
+msgid "Remote PC → This PC"
+msgstr "ਰਿਮੋਟ PC → ਇਹ PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "ਇਸ PC 'ਤੇ USB ਡਿਵਾਈਸ ਜਾਂਚਣ ਲਈ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "ਰਿਮੋਟ PC 'ਤੇ USB ਡਿਵਾਈਸ ਜਾਂਚਣ ਲਈ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "Share a device, then refresh."
+msgstr "ਡਿਵਾਈਸ ਸਾਂਝਾ ਕਰੋ, ਫਿਰ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "ਜੇ ਗੁੰਮ ਹੈ, ਤਾਂ ਇਸ PC 'ਤੇ USB/IP ਇੰਸਟਾਲ ਕਰੋ।"
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "ਜੇ ਗੁੰਮ ਹੈ, ਤਾਂ ਰਿਮੋਟ PC 'ਤੇ USB/IP ਇੰਸਟਾਲ ਕਰੋ।"
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "ਸੈਟਿੰਗਾਂ → ਹੋਸਟਿੰਗ → USB/IP ਇੰਸਟਾਲ ਕਰੋ"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "ਅਸਥਾਈ ਸਾਂਝਾਕਰਨ ਚਾਲੂ ਕਰਨ ਲਈ ਇਸ PC 'ਤੇ ਸੈਟਿੰਗਾਂ → ਹੋਸਟਿੰਗ ਵਿੱਚ USB/IP ਜਾਂਚੋ।"
+
+msgid "The receiving PC needs USB/IP."
+msgstr "ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੇ PC ਨੂੰ USB/IP ਲੋੜੀਂਦਾ ਹੈ।"
+
+msgid "Share and send"
+msgstr "ਸਾਂਝਾ ਕਰੋ ਅਤੇ ਭੇਜੋ"
+
+msgid "Not shared"
+msgstr "ਸਾਂਝਾ ਨਹੀਂ"
+
+msgid "Preparing USB device…"
+msgstr "USB ਡਿਵਾਈਸ ਤਿਆਰ ਹੋ ਰਿਹਾ ਹੈ…"
+
+msgid "Reconnect this session"
+msgstr "ਇਹ ਸੈਸ਼ਨ ਮੁੜ ਕਨੈਕਟ ਕਰੋ"
+
+msgid "Reconnecting"
+msgstr "ਮੁੜ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "ਮਾਲਕ ਨੂੰ ਰਿਮੋਟ PC 'ਤੇ ਸਾਂਝਾ ਕਰਨ ਲਈ ਕਹੋ।"
+
+msgid "USB permissions required."
+msgstr "USB ਇਜਾਜ਼ਤਾਂ ਲੋੜੀਂਦੀਆਂ।"
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ਇਨਪੁੱਟ, ਕੀਬੋਰਡ, ਮਾਊਸ ਅਤੇ ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ"
+
+msgid "Cancel"
+msgstr "ਰੱਦ ਕਰੋ"
+
+msgid "Send as mic"
+msgstr "ਮਾਈਕ ਵਜੋਂ ਭੇਜੋ"
+
+msgid "The whole USB device moves."
+msgstr "ਪੂਰਾ USB ਡਿਵਾਈਸ ਤਬਦੀਲ ਹੁੰਦਾ ਹੈ।"
+
+msgid "Sets the remote default input."
+msgstr "ਰਿਮੋਟ ਡਿਫੌਲਟ ਇਨਪੁੱਟ ਸੈੱਟ ਕਰਦਾ ਹੈ।"
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਰਿਮੋਟ ਡਿਫੌਲਟ ਇਨਪੁੱਟ ਵਜੋਂ ਕਨੈਕਟ ਹੋਇਆ।"
+
+msgid "Share microphone"
+msgstr "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਸਾਂਝਾ ਕਰੋ"
+
+msgid "Stop sharing microphone"
+msgstr "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਸਾਂਝਾਕਰਨ ਰੋਕੋ"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "ਇਹ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਰਿਮੋਟ PC ਨਾਲ ਸਾਂਝਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।"
+
+msgid "Microphone sharing stopped."
+msgstr "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਸਾਂਝਾਕਰਨ ਰੁਕ ਗਿਆ।"
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "ਹੋਸਟ 'ਤੇ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਪ੍ਰਾਪਤੀ ਦੀ ਜਾਂਚ ਕਰੋ। Windows ਨੂੰ AirDesk USB/IP ਦੀ ਲੋੜ ਹੈ।"
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "ਆਪਣਾ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਸਾਂਝਾ ਕਰਨ ਲਈ ਹੋਸਟ 'ਤੇ AirDesk ਅੱਪਡੇਟ ਕਰੋ।"
+
+msgid "Microphone sharing requires audio permission."
+msgstr "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਸਾਂਝਾਕਰਨ ਲਈ ਆਡੀਓ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ।"
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "ਆਪਣਾ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਤੇ ਇਸਦੀਆਂ ਗੋਪਨੀਯਤਾ ਇਜਾਜ਼ਤਾਂ ਜਾਂਚੋ।"
+
+msgid "Checking the remote microphone…"
+msgstr "ਰਿਮੋਟ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਜਾਂਚਿਆ ਜਾ ਰਿਹਾ ਹੈ…"
+
+msgid "Host microphone unavailable"
+msgstr "ਹੋਸਟ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "Host microphone ready"
+msgstr "ਹੋਸਟ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਤਿਆਰ ਹੈ"
+
+msgid "USB audio"
+msgstr "USB ਆਡੀਓ"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP ਸੈੱਟਅੱਪ ਲੋੜੀਂਦਾ"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "ਇਸ PC 'ਤੇ USB/IP ਸੈੱਟ ਕਰਨ ਲਈ ਡਿਵਾਈਸ ਚੁਣੋ।"
+
+msgid "Set up USB/IP and share this device?"
+msgstr "ਕੀ USB/IP ਸੈੱਟ ਕਰਕੇ ਇਹ ਡਿਵਾਈਸ ਸਾਂਝਾ ਕਰਨਾ ਹੈ?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਮਨਜ਼ੂਰੀ ਨਾਲ USB/IP ਸੈੱਟਅੱਪ ਖੋਲ੍ਹੇਗਾ, ਫਿਰ ਇਹ ਡਿਵਾਈਸ ਸਾਂਝਾ ਕਰੇਗਾ। ਸੈੱਟਅੱਪ USB ਹੱਬ ਮੁੜ ਚਾਲੂ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਸਾਂਝਾਕਰਨ ਸੇਵਾ ਨੂੰ ਮੰਗ 'ਤੇ ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਬਦਲ ਸਕਦਾ ਹੈ।"
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "ਸਾਰੇ ਆਡੀਓ ਫੰਕਸ਼ਨ ਇਕੱਠੇ ਤਬਦੀਲ ਹੁੰਦੇ ਹਨ। ਜੇ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਆਪਣੇ-ਆਪ ਨਹੀਂ ਚੁਣਿਆ ਜਾਂਦਾ, ਤਾਂ ਰਿਮੋਟ PC 'ਤੇ Sound → Input ਵਿੱਚ ਇਸਨੂੰ ਚੁਣੋ।"
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "ਇਹ ਸੈਸ਼ਨ ਡਿਸਕਨੈਕਟ ਹੋਣ 'ਤੇ USB ਸਾਂਝਾਕਰਨ ਖਤਮ ਹੁੰਦਾ ਹੈ। ਰਿਮੋਟ ਵਰਤੋਂ ਦੌਰਾਨ ਡਿਵਾਈਸ ਸਥਾਨਕ ਤੌਰ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੁੰਦਾ।"
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB ਆਡੀਓ ਕਨੈਕਟ ਹੋਇਆ। ਰਿਮੋਟ PC 'ਤੇ Sound → Input ਵਿੱਚ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਚੁਣੋ।"
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0 ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਇਸਦਾ ਵਰਜਨ, ਦਸਤਖਤ ਅਤੇ ਇੰਸਟਾਲੇਸ਼ਨ ਫੋਲਡਰ ਜਾਂਚੋ।"
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP ਸੈੱਟਅੱਪ ਪੂਰਾ ਕਰਨ ਲਈ Windows ਮੁੜ ਚਾਲੂ ਕਰੋ।"
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control ਨੇ USB/IP ਸੈੱਟਅੱਪ ਬਲੌਕ ਕੀਤਾ। ਆਪਣੇ ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।"
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP ਸੈੱਟਅੱਪ ਅਸਫਲ। ਸੈਟਿੰਗਾਂ → ਹੋਸਟਿੰਗ ਵਿੱਚ USB/IP ਜਾਂਚੋ।"
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "ਅਸਥਾਈ USB ਸਾਂਝਾਕਰਨ ਹਾਲੇ ਵੀ ਬੰਦ ਹੈ। ਹੋਰ USB/IP ਕਨੈਕਸ਼ਨ ਬੰਦ ਕਰੋ ਅਤੇ ਸੇਵਾ ਅਤੇ ਫਾਇਰਵਾਲ ਸੈਟਿੰਗਾਂ ਜਾਂਚੋ।"
+
+msgid "Device"
+msgstr "ਡਿਵਾਈਸ"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "ਸੈਸ਼ਨ ਖਤਮ ਹੋਣ ਤੋਂ ਬਾਅਦ ਇਹ ਡਿਵਾਈਸ ਸਾਂਝਾ ਰਹੇਗਾ। USB/IP ਸੇਵਾ ਤੱਕ ਪਹੁੰਚ ਸਕਣ ਵਾਲੇ ਹੋਰ ਕੰਪਿਊਟਰ ਵੀ ਇਸ ਤੱਕ ਪਹੁੰਚ ਸਕਦੇ ਹਨ। ਰਿਮੋਟ ਵਰਤੋਂ ਦੌਰਾਨ ਡਿਵਾਈਸ ਸਥਾਨਕ ਤੌਰ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੁੰਦਾ।"
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "ਸਾਂਝਾਕਰਨ ਰੋਕਣ ਲਈ, usbipd list ਨਾਲ ਬੱਸ ID ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ ਅਤੇ ਇਹ ਕਮਾਂਡ ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਵਜੋਂ ਚਲਾਓ:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB ਸਾਂਝਾਕਰਨ ਰੱਦ ਕੀਤਾ ਗਿਆ।"
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB ਡਿਵਾਈਸ ਬਦਲ ਗਿਆ। ਸੂਚੀ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB ਸਾਂਝਾਕਰਨ ਅਸਫਲ। USB/IP ਸੇਵਾ ਜਾਂਚੋ ਅਤੇ ਸੂਚੀ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "This USB device is already in use"
+msgstr "ਇਹ USB ਡਿਵਾਈਸ ਪਹਿਲਾਂ ਹੀ ਵਰਤੋਂ ਵਿੱਚ ਹੈ"
+
+msgid "The host USB connection limit was reached"
+msgstr "ਹੋਸਟ USB ਕਨੈਕਸ਼ਨ ਸੀਮਾ 'ਤੇ ਪਹੁੰਚ ਗਿਆ"
+
+msgid "This USB session is already open"
+msgstr "ਇਹ USB ਸੈਸ਼ਨ ਪਹਿਲਾਂ ਹੀ ਖੁੱਲ੍ਹਾ ਹੈ"
+
+msgid "The USB device check timed out"
+msgstr "USB ਡਿਵਾਈਸ ਜਾਂਚ ਦਾ ਸਮਾਂ ਸਮਾਪਤ"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP ਡਿਵਾਈਸ ਜਾਂਚ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕੀ"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੇ PC 'ਤੇ USB/IP ਜਾਂਚੋ ਅਤੇ ਸੂਚੀ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ।"
+
+msgid "USB device connection stopped"
+msgstr "USB ਡਿਵਾਈਸ ਕਨੈਕਸ਼ਨ ਰੁਕ ਗਿਆ"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB ਡਿਵਾਈਸ ਮੁੜ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਸੂਚੀ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB ਸਾਂਝਾਕਰਨ ਬੇਨਤੀ"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "AirDesk ਮੁੱਖ ਵਿੰਡੋ ਵਿੱਚ ਬੇਨਤੀ ਦੀ ਸਮੀਖਿਆ ਕਰੋ।"
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਸੈੱਟਅੱਪ ਲੋੜੀਂਦਾ"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਆਡੀਓ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ AirDesk ਮੁੱਖ ਵਿੰਡੋ ਤੋਂ USB/IP ਡਰਾਈਵਰ ਇੰਸਟਾਲ ਕਰੋ।"
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP ਪ੍ਰਾਪਤੀ ਡਰਾਈਵਰ ਗੁੰਮ"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB ਡਿਵਾਈਸ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ AirDesk ਮੁੱਖ ਵਿੰਡੋ ਖੋਲ੍ਹੋ ਅਤੇ ਡਰਾਈਵਰ ਇੰਸਟਾਲ ਕਰੋ।"
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB ਸਾਂਝਾਕਰਨ"
+
+msgid "The USB share request was not approved."
+msgstr "USB ਸਾਂਝਾਕਰਨ ਬੇਨਤੀ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੋਈ।"
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "ਰਿਮੋਟ USB ਡਿਵਾਈਸ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। AirDesk ਵਿੱਚ USB ਮੀਨੂ ਜਾਂਚੋ।"
+
+msgid "USB device connection requested"
+msgstr "USB ਡਿਵਾਈਸ ਕਨੈਕਸ਼ਨ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਗਈ"
+
+msgid "USB device disconnected"
+msgstr "USB ਡਿਵਾਈਸ ਡਿਸਕਨੈਕਟ ਹੋਇਆ"
+
+msgid "USB device connected"
+msgstr "USB ਡਿਵਾਈਸ ਕਨੈਕਟ ਹੋਇਆ"
+
+msgid "USB device connection timed out"
+msgstr "USB ਡਿਵਾਈਸ ਕਨੈਕਸ਼ਨ ਦਾ ਸਮਾਂ ਸਮਾਪਤ"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "ਹੋਰ ਕਨੈਕਟ ਕਰਨ ਲਈ ਮੌਜੂਦਾ USB ਡਿਵਾਈਸ ਡਿਸਕਨੈਕਟ ਕਰੋ"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ਦੁਬਾਰਾ ਖੋਜੋ; ਇਹ USB ਡਿਵਾਈਸ ਹੁਣ ਉਸ ID ਹੇਠ ਸਾਂਝਾ ਨਹੀਂ"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP ਲਈ Pro ਮੈਂਬਰਸ਼ਿਪ ਅਤੇ ਕੀਬੋਰਡ, ਮਾਊਸ ਅਤੇ ਫਾਈਲ-ਟ੍ਰਾਂਸਫਰ ਇਜਾਜ਼ਤਾਂ ਚਾਲੂ ਹੋਣੀਆਂ ਲੋੜੀਂਦੀਆਂ ਹਨ"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP ਐਕਸਪੋਰਟ ਲਈ ਸਰਗਰਮ Windows ਡੈਸਕਟਾਪ ਲੋੜੀਂਦਾ ਹੈ"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP ਐਕਸਪੋਰਟ ਹੁਣ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ਤਿਆਰ ਨਹੀਂ ਹੈ"
+
+msgid "This USB device is already connected or connecting"
+msgstr "ਇਹ USB ਡਿਵਾਈਸ ਪਹਿਲਾਂ ਹੀ ਕਨੈਕਟ ਹੈ ਜਾਂ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "ਪਿਛਲੇ USB ਡਿਵਾਈਸ ਦੇ ਡਿਸਕਨੈਕਟ ਹੋਣ ਦੀ ਉਡੀਕ ਕਰੋ"
+
+msgid "Administrator permission was declined."
+msgstr "ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਇਜਾਜ਼ਤ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ ਗਈ।"
+
+msgid "Unable to identify the receiving PC."
+msgstr "ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੇ PC ਦੀ ਪਛਾਣ ਨਹੀਂ ਹੋ ਸਕੀ।"
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "ਸਾਂਝਾਕਰਨ ਹਾਲੇ ਵੀ ਚਾਲੂ ਹੋ ਸਕਦਾ ਹੈ। USB ਡਿਵਾਈਸ ਸੂਚੀ ਜਾਂਚੋ।"
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ਫਾਰਵਰਡਿੰਗ ਰੱਦ ਕੀਤੀ ਗਈ। ਜਾਂਚੋ ਕਿ USB ਸਾਂਝਾਕਰਨ ਹਾਲੇ ਵੀ ਚਾਲੂ ਹੈ ਜਾਂ ਨਹੀਂ।"
+
+msgid "Remote volume"
+msgstr "ਰਿਮੋਟ ਆਵਾਜ਼ ਪੱਧਰ"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "ਉੱਪਰ ਸਕ੍ਰੋਲ ਕਰੋ"
+
+msgid "Scroll down"
+msgstr "ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ"
+
+msgid "Menu"
+msgstr "ਮੀਨੂ"
+
+msgid "Show"
+msgstr "ਦਿਖਾਓ"
+
+msgid "Absolute mouse mode"
+msgstr "ਐਬਸੋਲਿਊਟ ਮਾਊਸ ਮੋਡ"
+
+msgid "Automatic"
+msgstr "ਆਟੋਮੈਟਿਕ"
+
+msgid "Exit fullscreen"
+msgstr "ਫੁੱਲ ਸਕ੍ਰੀਨ ਤੋਂ ਬਾਹਰ ਜਾਓ"
+
+msgid "Hide log"
+msgstr "ਲੌਗ ਲੁਕਾਓ"
+
+msgid "Hide toolbar"
+msgstr "ਟੂਲਬਾਰ ਲੁਕਾਓ"
+
+msgid "Keyboard and navigation"
+msgstr "ਕੀਬੋਰਡ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ"
+
+msgid "Next"
+msgstr "ਅਗਲਾ"
+
+msgid "Previous"
+msgstr "ਪਿਛਲਾ"
+
+msgid "Recent apps"
+msgstr "ਹਾਲੀਆ ਐਪਾਂ"
+
+msgid "Refresh Android screen"
+msgstr "Android ਸਕ੍ਰੀਨ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ"
+
+msgid "Show all windows"
+msgstr "ਸਾਰੀਆਂ ਵਿੰਡੋਆਂ ਦਿਖਾਓ"
+
+msgid "Source size"
+msgstr "ਸਰੋਤ ਆਕਾਰ"
+
+msgid "Stream resolution"
+msgstr "ਸਟ੍ਰੀਮ ਰੈਜ਼ੋਲਿਊਸ਼ਨ"
+
+msgid "Host video total"
+msgstr "ਹੋਸਟ ਵੀਡੀਓ ਕੁੱਲ"
+
+msgid "Host capture"
+msgstr "ਹੋਸਟ ਕੈਪਚਰ"
+
+msgid "Host encode"
+msgstr "ਹੋਸਟ ਇੰਕੋਡ"
+
+msgid "Host video frame time"
+msgstr "ਹੋਸਟ ਵੀਡੀਓ ਫ੍ਰੇਮ ਸਮਾਂ"
+
+msgid "Client video total"
+msgstr "ਕਲਾਇੰਟ ਵੀਡੀਓ ਕੁੱਲ"
+
+msgid "Client decode"
+msgstr "ਕਲਾਇੰਟ ਡੀਕੋਡ"
+
+msgid "Client video frame time"
+msgstr "ਕਲਾਇੰਟ ਵੀਡੀਓ ਫ੍ਰੇਮ ਸਮਾਂ"
+
+msgid "Network latency"
+msgstr "ਨੈੱਟਵਰਕ ਲੇਟੈਂਸੀ"
+
+msgid "Host audio total"
+msgstr "ਹੋਸਟ ਆਡੀਓ ਕੁੱਲ"
+
+msgid "Host audio encode"
+msgstr "ਹੋਸਟ ਆਡੀਓ ਇੰਕੋਡ"
+
+msgid "Host audio frame time"
+msgstr "ਹੋਸਟ ਆਡੀਓ ਫ੍ਰੇਮ ਸਮਾਂ"
+
+msgid "Client audio total"
+msgstr "ਕਲਾਇੰਟ ਆਡੀਓ ਕੁੱਲ"
+
+msgid "Client audio decode"
+msgstr "ਕਲਾਇੰਟ ਆਡੀਓ ਡੀਕੋਡ"
+
+msgid "Client audio frame time"
+msgstr "ਕਲਾਇੰਟ ਆਡੀਓ ਫ੍ਰੇਮ ਸਮਾਂ"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk ਪੈਕਟ ਮੈਟ੍ਰਿਕਸ"
+
+msgid "Request PDF printing"
+msgstr "PDF ਪ੍ਰਿੰਟਿੰਗ ਦੀ ਬੇਨਤੀ ਕਰੋ"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} 'ਤੇ ਪ੍ਰਿੰਟ ਕਰਨ ਲਈ PDF ਚੁਣੋ"
+
+msgid "Send to remote printer"
+msgstr "ਰਿਮੋਟ ਪ੍ਰਿੰਟਰ ਨੂੰ ਭੇਜੋ"
+
+msgid "PDF documents"
+msgstr "PDF ਦਸਤਾਵੇਜ਼"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "ਅਵੈਧ ਜਾਂ ਬਦਲਿਆ PDF। 256 MiB ਤੱਕ ਸਥਾਨਕ PDF ਚੁਣੋ।"
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF ਪ੍ਰਿੰਟ ਕੰਮ ਪਹਿਲਾਂ ਹੀ ਜਾਰੀ ਹੈ।"
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF ਚੋਣਕਾਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "PDF print request queued."
+msgstr "PDF ਪ੍ਰਿੰਟ ਬੇਨਤੀ ਕਤਾਰ ਵਿੱਚ ਹੈ।"
+
+msgid "PDF print request failed."
+msgstr "PDF ਪ੍ਰਿੰਟ ਬੇਨਤੀ ਅਸਫਲ।"
+
+msgid "Remote printing is unavailable for this session."
+msgstr "ਇਸ ਸੈਸ਼ਨ ਲਈ ਰਿਮੋਟ ਪ੍ਰਿੰਟਿੰਗ ਉਪਲਬਧ ਨਹੀਂ।"
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — ਰਿਮੋਟ PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF ਹੋਸਟ ਪ੍ਰਿੰਟ ਪੋਰਟਲ ਨੂੰ ਜਮ੍ਹਾਂ ਕੀਤਾ ਗਿਆ।"
+
+msgid "Printing was cancelled on the host."
+msgstr "ਹੋਸਟ 'ਤੇ ਪ੍ਰਿੰਟਿੰਗ ਰੱਦ ਕੀਤੀ ਗਈ।"
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF ਪ੍ਰਿੰਟ ਜਮ੍ਹਾਂ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਪਹਿਲਾਂ ਹੋਸਟ ਪ੍ਰਿੰਟ ਕਤਾਰ ਜਾਂਚੋ।"
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF ਹੋਸਟ ਪ੍ਰਿੰਟ ਹੈਂਡਲਰ ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ।"
+
+msgid "No PDF was selected."
+msgstr "ਕੋਈ PDF ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ।"
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF ਹੋਸਟ 'ਤੇ ਸੰਭਾਲਿਆ ਗਿਆ। ਪ੍ਰਿੰਟਿੰਗ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਈ।"
+
+msgid "Screenshot saved: {filename}"
+msgstr "ਸਕ੍ਰੀਨਸ਼ਾਟ ਸੰਭਾਲਿਆ: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "ਸਕ੍ਰੀਨਸ਼ਾਟ ਅਸਫਲ: ਮੌਜੂਦਾ ਫ੍ਰੇਮ ਕੈਪਚਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
+
+msgid "Could not save the screenshot."
+msgstr "ਸਕ੍ਰੀਨਸ਼ਾਟ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।"
+
+msgid "Could not verify the saved screenshot."
+msgstr "ਸੰਭਾਲੇ ਸਕ੍ਰੀਨਸ਼ਾਟ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ।"
+
+msgid "Could not save the screenshot details."
+msgstr "ਸਕ੍ਰੀਨਸ਼ਾਟ ਵੇਰਵੇ ਸੰਭਾਲੇ ਨਹੀਂ ਜਾ ਸਕੇ।"
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "ਸਕ੍ਰੀਨਸ਼ਾਟ ਕਲਿੱਪਬੋਰਡ 'ਤੇ ਕਾਪੀ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।"
+
+msgid "Screenshot copied to clipboard"
+msgstr "ਸਕ੍ਰੀਨਸ਼ਾਟ ਕਲਿੱਪਬੋਰਡ 'ਤੇ ਕਾਪੀ ਕੀਤਾ ਗਿਆ"
+
+msgid "Could not open the captures folder."
+msgstr "ਕੈਪਚਰ ਫੋਲਡਰ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "Captures folder opened"
+msgstr "ਕੈਪਚਰ ਫੋਲਡਰ ਖੋਲ੍ਹਿਆ ਗਿਆ"
+
+msgid "Recording started: {folder}"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ ਹੋਈ: {folder}"
+
+msgid "Recording stopped"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਰੁਕ ਗਈ"
+
+msgid "Recording disabled by host policy"
+msgstr "ਹੋਸਟ ਨੀਤੀ ਨੇ ਰਿਕਾਰਡਿੰਗ ਬੰਦ ਕੀਤੀ"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਰੁਕ ਗਈ: ਡਿਸਕ ਬਜਟ ਵੱਧ ਗਿਆ"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਰੁਕ ਗਈ: ਫ੍ਰੇਮ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ਰਿਕਾਰਡਿੰਗ ਰੁਕ ਗਈ: ਵੀਡੀਓ ਫਾਈਲ ਲਿਖੀ ਨਹੀਂ ਜਾ ਸਕੀ"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "ਰਿਮੋਟ ਇਨਪੁੱਟ ਉਪਲਬਧ ਨਹੀਂ। /dev/uinput ਤੱਕ ਇਸ ਖਾਤੇ ਦੀ ਪਹੁੰਚ ਜਾਂਚੋ। AirDesk ਹਰ 5 ਸਕਿੰਟ ਬਾਅਦ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ।"
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "ਰਿਮੋਟ ਇਨਪੁੱਟ ਉਪਲਬਧ ਨਹੀਂ। ਜਾਂਚੋ ਕਿ uinput ਮੋਡੀਊਲ ਲੋਡ ਹੈ। AirDesk ਹਰ 5 ਸਕਿੰਟ ਬਾਅਦ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ।"
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "ਰਿਮੋਟ ਇਨਪੁੱਟ ਉਪਲਬਧ ਨਹੀਂ। X11 ਡਿਸਪਲੇ ਤੱਕ ਪਹੁੰਚ ਜਾਂਚੋ। AirDesk ਹਰ 5 ਸਕਿੰਟ ਬਾਅਦ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ।"
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "ਰਿਮੋਟ ਇਨਪੁੱਟ ਉਪਲਬਧ ਨਹੀਂ। AirDesk ਹਰ 5 ਸਕਿੰਟ ਬਾਅਦ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ।"
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "ਇਹ ਰਿਮੋਟ ਇਨਪੁੱਟ ਵਿਧੀ ਉਪਲਬਧ ਨਹੀਂ। ਇਨਪੁੱਟ ਸੈਟਿੰਗਾਂ ਅਤੇ ਇੰਸਟਾਲ ਬਿਲਡ ਜਾਂਚੋ।"
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ਇਹ ਛੱਡੀਆਂ ਫਾਈਲਾਂ ਨਹੀਂ ਭੇਜੀਆਂ ਜਾ ਸਕੀਆਂ: ਵੈਧ ਪਾਥਾਂ ਵਾਲੀਆਂ 256 ਤੱਕ ਫਾਈਲਾਂ ਚੁਣੋ।"
+
+msgid "Unable to read the dropped file path."
+msgstr "ਛੱਡੀ ਗਈ ਫਾਈਲ ਦਾ ਪਾਥ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।"
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਲਈ ਕਨੈਕਟ Pro ਡੈਸਕਟਾਪ ਸੈਸ਼ਨ ਲੋੜੀਂਦਾ ਹੈ"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ਹੋਸਟ ਨੇ ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਮਰੱਥਾਵਾਂ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਰੋਤ ਆਕਾਰ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "ਪਿਛਲੀ ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਦੇ ਆਪਣੀ ਸਟ੍ਰੀਮ ਬਹਾਲ ਕਰਨ ਦੀ ਉਡੀਕ ਕਰੋ"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਮੌਜੂਦਾ ਡਿਸਪਲੇ ਬਦਲਾਅ ਦੀ ਉਡੀਕ ਕਰੋ"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਟ੍ਰੀਮ ਬਹਾਲੀ ਦਾ ਸਮਾਂ ਸਮਾਪਤ; ਸੰਭਾਲੀਆਂ ਸੈਟਿੰਗਾਂ ਸੁਰੱਖਿਅਤ ਰਹੀਆਂ"
+
+msgid "Monitor overview source request timed out"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਰੋਤ ਬੇਨਤੀ ਦਾ ਸਮਾਂ ਸਮਾਪਤ"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਟ੍ਰੀਮ ਬਹਾਲੀ ਅਸਫਲ: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਟ੍ਰੀਮ ਬਹਾਲ ਨਹੀਂ ਕਰ ਸਕੀ; ਸੰਭਾਲੀਆਂ ਸੈਟਿੰਗਾਂ ਸੁਰੱਖਿਅਤ ਰਹੀਆਂ"
+
+msgid "Monitor overview window is not ready"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਵਿੰਡੋ ਤਿਆਰ ਨਹੀਂ ਹੈ"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਪਹਿਲੇ ਵੀਡੀਓ ਫ੍ਰੇਮ ਦੀ ਉਡੀਕ ਕਰੋ"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਇਨਪੁੱਟ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਸਟ੍ਰੀਮ ਅਸਫਲ: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ਮਾਨੀਟਰ ਸੰਖੇਪ ਝਾਤ ਹੋਸਟ ਵੱਲੋਂ ਸਟ੍ਰੀਮ ਬਹਾਲ ਕਰਨ ਦੀ ਉਡੀਕ ਕਰ ਰਹੀ ਹੈ"
+
+msgid "No video"
+msgstr "ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੋਇਆ। ਸਾਰੇ ਰਿਮੋਟ ਸੈਸ਼ਨ ਡਿਸਕਨੈਕਟ ਕਰੋ, ਫਿਰ ਮੁੜ ਕਨੈਕਟ ਕਰੋ ਅਤੇ ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਸਾਂਝਾਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।"
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਖਤਮ ਹੋ ਗਿਆ। ਸਾਰੇ ਰਿਮੋਟ ਸੈਸ਼ਨ ਡਿਸਕਨੈਕਟ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਸਾਂਝਾਕਰਨ ਦੀ ਬੇਨਤੀ ਕਰਨ ਲਈ ਮੁੜ ਕਨੈਕਟ ਕਰੋ।"
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਬੇਨਤੀ ਦਾ ਸਮਾਂ ਸਮਾਪਤ। ਸਾਰੇ ਰਿਮੋਟ ਸੈਸ਼ਨ ਡਿਸਕਨੈਕਟ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਲਈ ਮੁੜ ਕਨੈਕਟ ਕਰੋ।"
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "ਵਿੰਡੋ ਸਾਂਝਾਕਰਨ ਉਪਲਬਧ ਨਹੀਂ। ਜਾਂਚੋ ਕਿ ਤੁਹਾਡਾ ਡੈਸਕਟਾਪ ਇੱਕ ਵਿੰਡੋ ਸਾਂਝੀ ਕਰਨ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ।"
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਉਪਲਬਧ ਨਹੀਂ। ਡੈਸਕਟਾਪ ਸਾਂਝਾਕਰਨ ਸੇਵਾ ਜਾਂਚੋ, ਫਿਰ ਸਾਰੇ ਰਿਮੋਟ ਸੈਸ਼ਨ ਡਿਸਕਨੈਕਟ ਕਰਕੇ ਮੁੜ ਕਨੈਕਟ ਕਰੋ।"
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk ਵਿੱਚ ਸੰਭਾਲਿਆ। ਕਲਿੱਪਬੋਰਡ ਨਹੀਂ ਬਦਲਿਆ।"
+
+msgid "Client GPU display"
+msgstr "ਕਲਾਇੰਟ GPU ਡਿਸਪਲੇ"
+
+msgid "Current / limit"
+msgstr "ਮੌਜੂਦਾ / ਸੀਮਾ"
+
+msgid "Pending data"
+msgstr "ਬਕਾਇਆ ਡਾਟਾ"
+
+msgid "In flight"
+msgstr "ਰਸਤੇ ਵਿੱਚ"
+
+msgid "Packet loss"
+msgstr "ਪੈਕਟ ਨੁਕਸਾਨ"
+
+msgid "Sent / received"
+msgstr "ਭੇਜੇ / ਪ੍ਰਾਪਤ"
+
+msgid "Save logs here"
+msgstr "ਲੌਗ ਇੱਥੇ ਸੰਭਾਲੋ"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ਲੌਗ ਸੰਭਾਲੇ ਨਹੀਂ ਜਾ ਸਕੇ। ਆਪਣੀ ਮਲਕੀਅਤ ਵਾਲਾ ਨਿੱਜੀ ਫੋਲਡਰ ਚੁਣੋ।"
+
+msgid "A PDF arrived from the remote computer."
+msgstr "ਰਿਮੋਟ ਕੰਪਿਊਟਰ ਤੋਂ PDF ਆਇਆ।"
+
+msgid "Print on this computer…"
+msgstr "ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਪ੍ਰਿੰਟ ਕਰੋ…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF ਸਥਾਨਕ ਪ੍ਰਿੰਟ ਪੋਰਟਲ ਨੂੰ ਜਮ੍ਹਾਂ ਕੀਤਾ ਗਿਆ।"
+
+msgid "Local printing was cancelled."
+msgstr "ਸਥਾਨਕ ਪ੍ਰਿੰਟਿੰਗ ਰੱਦ ਕੀਤੀ ਗਈ।"
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ਪ੍ਰਿੰਟ ਜਮ੍ਹਾਂ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਪਹਿਲਾਂ ਸਥਾਨਕ ਪ੍ਰਿੰਟ ਕਤਾਰ ਜਾਂਚੋ।"
+
+msgid "USB forwarding unavailable"
+msgstr "USB ਫਾਰਵਰਡਿੰਗ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "USB list unavailable"
+msgstr "USB ਸੂਚੀ ਉਪਲਬਧ ਨਹੀਂ"
+
+msgid "No local USB devices"
+msgstr "ਕੋਈ ਸਥਾਨਕ USB ਡਿਵਾਈਸ ਨਹੀਂ"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "ਸੈਟਿੰਗਾਂ → USB/IP → USB/IP ਇੰਸਟਾਲ ਕਰੋ"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "ਅਸਥਾਈ ਸਾਂਝਾਕਰਨ ਚਾਲੂ ਕਰਨ ਲਈ ਇਸ PC 'ਤੇ ਸੈਟਿੰਗਾਂ → USB/IP ਖੋਲ੍ਹੋ।"
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP ਸੈੱਟਅੱਪ ਅਸਫਲ। ਸੈਟਿੰਗਾਂ → USB/IP ਵਿੱਚ ਸਥਿਤੀ ਜਾਂਚੋ।"
+
+msgid "Could not confirm delivery"
+msgstr "ਡਿਲੀਵਰੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋ ਸਕੀ"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "ਦੁਬਾਰਾ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਰਿਮੋਟ PC 'ਤੇ Downloads/AirDesk ਜਾਂਚੋ।"
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "ਸਕ੍ਰੀਨ"
+
+msgid "Screen"
+msgstr "ਸਕ੍ਰੀਨ"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "ਅਗ"
+
+msgid "Front"
+msgstr "ਅਗਲਾ"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "ਪਿਛ"
+
+msgid "Rear"
+msgstr "ਪਿਛਲਾ"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "ਪਿੱਛੇ"
+
+msgid "Refresh video"
+msgstr "ਵੀਡੀਓ ਰਿਫ੍ਰੈਸ਼ ਕਰੋ"
+
+msgid "View only"
+msgstr "ਸਿਰਫ਼ ਦੇਖੋ"
+
+msgid "Select a text field before typing."
+msgstr "ਟਾਈਪ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਟੈਕਸਟ ਖੇਤਰ ਚੁਣੋ।"
+
+msgid "Text is sent when committed on your Mac."
+msgstr "ਤੁਹਾਡੇ Mac 'ਤੇ ਪੱਕਾ ਕਰਨ 'ਤੇ ਟੈਕਸਟ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।"
+
+msgid "Two-way transfer limit"
+msgstr "ਦੋ-ਪਾਸੀ ਟ੍ਰਾਂਸਫਰ ਸੀਮਾ"
+
+msgid "File transfer limit"
+msgstr "ਫਾਈਲ ਟ੍ਰਾਂਸਫਰ ਸੀਮਾ"
+
+msgid "Remote printing for this session"
+msgstr "ਇਸ ਸੈਸ਼ਨ ਲਈ ਰਿਮੋਟ ਪ੍ਰਿੰਟਿੰਗ"
+
+msgid "Allow automatic local printing"
+msgstr "ਆਟੋਮੈਟਿਕ ਸਥਾਨਕ ਪ੍ਰਿੰਟਿੰਗ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ"
+
+msgid "Video source"
+msgstr "ਵੀਡੀਓ ਸਰੋਤ"
+
+msgid "Front camera"
+msgstr "ਸਾਹਮਣੇ ਵਾਲਾ ਕੈਮਰਾ"
+
+msgid "Rear camera"
+msgstr "ਪਿਛਲਾ ਕੈਮਰਾ"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "ਰਿਮੋਟ ਇਨਪੁੱਟ ਰੁਕਿਆ ਹੈ। ਹੋਸਟ 'ਤੇ Windows ਡੈਸਕਟਾਪ 'ਤੇ ਵਾਪਸ ਜਾਓ।"
+
+msgid "The Windows desktop is active again."
+msgstr "Windows ਡੈਸਕਟਾਪ ਦੁਬਾਰਾ ਸਰਗਰਮ ਹੈ।"
+
+msgid "The stream resolution change got no response."
+msgstr "ਸਟ੍ਰੀਮ ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਬਦਲਣ ਦਾ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਮਿਲਿਆ।"
+
+msgid "Could not change the stream resolution."
+msgstr "ਸਟ੍ਰੀਮ ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਨਹੀਂ ਬਦਲਿਆ ਜਾ ਸਕਿਆ।"
+
+msgid "Gamepad mouse mode is on"
+msgstr "ਗੇਮਪੈਡ ਮਾਊਸ ਮੋਡ ਚਾਲੂ ਹੈ"
+
+msgid "Gamepad mouse mode is off"
+msgstr "ਗੇਮਪੈਡ ਮਾਊਸ ਮੋਡ ਬੰਦ ਹੈ"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ਵੀਡੀਓ ਨਹੀਂ ਬਦਲੀ ਜਾ ਸਕੀ। ਫ਼ੋਨ ਦੀ ਕੈਮਰਾ ਇਜਾਜ਼ਤ ਅਤੇ ਉਪਲਬਧਤਾ ਜਾਂਚੋ।"
+
+msgid "Reboot PC"
+msgstr "PC ਰੀਬੂਟ ਕਰੋ"
+
+msgid "Restart remote PC"
+msgstr "ਰਿਮੋਟ PC ਮੁੜ ਚਾਲੂ ਕਰੋ"
+
+msgid "Running tasks will be closed."
+msgstr "ਚੱਲ ਰਹੇ ਕੰਮ ਬੰਦ ਹੋ ਜਾਣਗੇ।"
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "ਮੁੜ ਚਾਲੂ ਹੋਣ ਦੌਰਾਨ ਵਰਤੋਂ ਸਮਾਂ ਗਿਣਿਆ ਜਾਂਦਾ ਰਹਿੰਦਾ ਹੈ।"
+
+msgid "Restart and reconnect"
+msgstr "ਮੁੜ ਚਾਲੂ ਕਰੋ ਅਤੇ ਮੁੜ ਕਨੈਕਟ ਕਰੋ"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC ਰਿਮੋਟ ਸਕ੍ਰੀਨ"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "ਕੀ ਰਿਮੋਟ ਵਰਤੋਂਕਾਰ ਨੂੰ ਇਸ ਸੈਸ਼ਨ ਲਈ ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਕਮਾਂਡਾਂ ਚਲਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "ਇਸ PC 'ਤੇ ਇਜਾਜ਼ਤ ਦਿਓ 'ਤੇ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਇਸਦੇ ਕੀਬੋਰਡ 'ਤੇ F8 ਦਬਾਓ। Windows ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਮਨਜ਼ੂਰੀ ਮੰਗੇਗਾ।"
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "ਜੇ ਇਹ ਵਾਰ-ਵਾਰ ਅਸਫਲ ਹੋਵੇ, ਤਾਂ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਇੱਕ ਨੈੱਟਵਰਕ ਸਿੱਧੇ ਕਨੈਕਸ਼ਨ ਮਨਜ਼ੂਰ ਨਾ ਕਰਦਾ ਹੋਵੇ: ਫ਼ੋਨ ਹੌਟਸਪੌਟ ਵਰਗਾ ਹੋਰ ਨੈੱਟਵਰਕ ਅਜ਼ਮਾਓ, ਜਾਂ ਰਾਊਟਰ 'ਤੇ IPv6 ਜਾਂ UPnP ਚਾਲੂ ਕਰੋ।"
