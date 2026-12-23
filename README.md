@@ -5,6 +5,9 @@ Android, iOS). Every platform reads the same files, so a language added here
 shows up on desktop and mobile in the next app build. No app code changes are
 needed.
 
+The translations of the website, [airdesk.co.kr](https://airdesk.co.kr), are in
+[`web/`](#website-translations).
+
 ## Layout
 
 ```text
@@ -12,6 +15,8 @@ languages.tsv                    language registry (the only language list)
 <code>/LC_MESSAGES/repc.po       UI strings: desktop Slint UI + mobile screens (required)
 <code>/LC_MESSAGES/native.po     desktop native strings: overlay toolbar etc. (optional)
 tools/catalog.py                 status / check / add / sync (Python 3 stdlib only)
+web/<code>.json                  website texts, one file per language
+tools/web.py                     check the website texts (Python 3 stdlib only)
 ```
 
 - Catalogs are gettext `.po` files. **`msgid` is the English source text.**
@@ -64,11 +69,38 @@ All of them scan `languages.tsv` when the app builds, so a new line + its
 folder is picked up automatically. Lookup at runtime: exact code (`pt-BR`,
 case and `_` ignored) → base language (`pt`) → the English msgid.
 
+## Website translations
+
+`web/<code>.json` holds every website text in one language, grouped by screen.
+`web/en.json` is the source. Most languages were translated by AI and have not
+been reviewed by a native speaker, so corrections are very welcome.
+
+To correct a language, edit the text on the right side of each line:
+
+```json
+"source-rear-title": "Caméra arrière",
+```
+
+- Keep the keys on the left and `{name}` style placeholders unchanged.
+- Do not add links, email addresses or HTML.
+- Leave product names such as AirDesk, AirDesk Host and Android as they are.
+- `en.json` and `ko.json` are written by the AirDesk team and are replaced on
+  every update. Open an issue to suggest a change there.
+- To add a language, copy `en.json` to `<code>.json`, translate all of it, and
+  use the same code as `languages.tsv`. Unlike the app catalogs, a website
+  language must be complete.
+- Legal documents and blog posts are not translated here.
+
+Run `python tools/web.py check` (or `python tools/web.py check fr`) before you
+open a pull request. Merged translations appear on the website after the
+AirDesk team reviews and publishes them.
+
 ## Contributing
 
-1. Edit or add `.po` files. Keep UTF-8 and LF line endings.
-2. Run `python tools/catalog.py check`.
-3. Open a pull request.
+1. Edit or add `.po` files (apps) or `web/*.json` files (website). Keep UTF-8
+   and LF line endings.
+2. Run `python tools/catalog.py check` and `python tools/web.py check`.
+3. Open a pull request. The same checks run there automatically.
 
 ## License
 
