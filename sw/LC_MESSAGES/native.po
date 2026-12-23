@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Inathibitisha toleo"
+
+msgid "10-bit applied"
+msgstr "10-bit imetumika"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Sasisha programu ya mwenyeji ili utumie 10-bit."
+
+msgid "Checking both devices"
+msgstr "Inakagua vifaa vyote viwili"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Chagua HEVC · 4:2:0 · SDR kwanza."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Kifaa hiki hakiwezi kusimbua/kutoa 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Mwenyeji hawezi kusimba 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit haipatikani kwenye muunganisho huu."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit haijatumika · chagua ili ujaribu tena."
+
+msgid "Current output: 8-bit"
+msgstr "Toleo la sasa: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Inasubiri toleo la video"
+
+msgid "Active"
+msgstr "Inatumika"
+
+msgid "Waiting"
+msgstr "Inasubiri"
+
+msgid "Experimental"
+msgstr "Majaribio"
+
+msgid "Upscaling"
+msgstr "Ukuzaji wa ubora"
+
+msgid "Only when window > video size"
+msgstr "Tu wakati dirisha > ukubwa wa video"
+
+msgid "Frame interpolation"
+msgstr "Ukadiriaji wa fremu za kati"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Kasi ya kuonyesha upya lazima izidi FPS ya mtiririko"
+
+msgid "Up to 2× stream FPS"
+msgstr "Hadi 2× FPS ya mtiririko"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Inahitaji chanzo cha FPS 30+"
+
+msgid "Waits on a mostly static screen"
+msgstr "Husubiri kwenye skrini isiyosogea sana"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p au chini · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Inaweza kuongeza muda wa kusubiri wa onyesho."
+
+msgid "Color format"
+msgstr "Muundo wa rangi"
+
+msgid "Unavailable"
+msgstr "Haipatikani"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 inahitaji usaidizi wa maunzi kwenye pande zote mbili."
+
+msgid "Color depth"
+msgstr "Kina cha rangi"
+
+msgid "8-bit color"
+msgstr "Rangi ya 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Rangi ya 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Onyesho hili halikuweza kutumia muundo wa rangi unaoupendelea. Imebadilisha hadi 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Onyesho hili linatiririsha kwa 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Imeshindwa kubadili hadi onyesho hili kwa 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Imeshindwa kubadili hadi onyesho hili."
+
+msgid "Pending"
+msgstr "Inasubiri"
+
+msgid "Applied"
+msgstr "Imetumika"
+
+msgid "Requested"
+msgstr "Imeombwa"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Vifaa vyote viwili · HEVC 4:2:0 SDR pekee"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Chagua 8-bit kabla ya kubadilisha kodeki au 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Pokea faili za ubao wa kunakili"
+
+msgid "Connected team members"
+msgstr "Wanachama wa timu waliounganishwa"
+
+msgid "This connection has no team context"
+msgstr "Muunganisho huu hauna muktadha wa timu"
+
+msgid "No other team members are connected"
+msgstr "Hakuna wanachama wengine wa timu waliounganishwa"
+
+msgid " · Overview"
+msgstr " · Muhtasari"
+
+msgid "Back"
+msgstr "Rudi"
+
+msgid "Auto"
+msgstr "Otomatiki"
+
+msgid "Fit"
+msgstr "Tosheleza"
+
+msgid "Fit to view"
+msgstr "Tosheleza kwenye mwonekano"
+
+msgid "Close"
+msgstr "Funga"
+
+msgid "Close overview"
+msgstr "Funga muhtasari"
+
+msgid "Display"
+msgstr "Onyesho"
+
+msgid " · Waiting"
+msgstr " · Inasubiri"
+
+msgid " · View only"
+msgstr " · Kutazama tu"
+
+msgid " · Active"
+msgstr " · Inatumika"
+
+msgid "Focus  ↗"
+msgstr "Lenga  ↗"
+
+msgid "Mute remote audio"
+msgstr "Nyamazisha sauti ya mbali"
+
+msgid "Unmute remote audio"
+msgstr "Rejesha sauti ya mbali"
+
+msgid "Hide stats"
+msgstr "Ficha takwimu"
+
+msgid "Native resolution"
+msgstr "Mwonekano asili"
+
+msgid "Resolution"
+msgstr "Mwonekano"
+
+msgid "Frame rate"
+msgstr "Kasi ya fremu"
+
+msgid "Displays"
+msgstr "Maonyesho"
+
+msgid " online"
+msgstr " mtandaoni"
+
+msgid "Switch here · new window on the right"
+msgstr "Badili hapa · dirisha jipya kulia"
+
+msgid "Select a display in this window."
+msgstr "Chagua onyesho katika dirisha hili."
+
+msgid "Monitor overview"
+msgstr "Muhtasari wa skrini"
+
+msgid "Add virtual display"
+msgstr "Ongeza onyesho pepe"
+
+msgid "Add only"
+msgstr "Ongeza tu"
+
+msgid "Add VDD in new window"
+msgstr "Ongeza VDD katika dirisha jipya"
+
+msgid "New window"
+msgstr "Dirisha jipya"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Chagua kitambulisho cha onyesho pepe lililoongezwa na muunganisho huu."
+
+msgid "Remove virtual display"
+msgstr "Ondoa onyesho pepe"
+
+msgid "Refresh displays"
+msgstr "Onyesha upya maonyesho"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Madirisha ya ziada ya maonyesho yanapatikana kwa Pro."
+
+msgid "Organization & contract"
+msgstr "Shirika na mkataba"
+
+msgid "Devices & team"
+msgstr "Vifaa na timu"
+
+msgid "My account"
+msgstr "Akaunti yangu"
+
+msgid "Find USB devices"
+msgstr "Tafuta vifaa vya USB"
+
+msgid "Exported on this PC"
+msgstr "Vilivyohamishwa kwenye kompyuta hii"
+
+msgid "Not available yet"
+msgstr "Bado haipatikani"
+
+msgid "Connected"
+msgstr "Imeunganishwa"
+
+msgid "Connecting"
+msgstr "Inaunganisha"
+
+msgid "Connect"
+msgstr "Unganisha"
+
+msgid "Disconnect USB device"
+msgstr "Tenganisha kifaa cha USB"
+
+msgid "Organization"
+msgstr "Shirika"
+
+msgid "My computers"
+msgstr "Kompyuta zangu"
+
+msgid "Team computers · members · roles"
+msgstr "Kompyuta za timu · wanachama · majukumu"
+
+msgid "Seats · plan · billing"
+msgstr "Viti · mpango · malipo"
+
+msgid "Plan & billing"
+msgstr "Mpango na malipo"
+
+msgid "Available with Pro"
+msgstr "Inapatikana kwa Pro"
+
+msgid "Multiple display windows"
+msgstr "Madirisha mengi ya maonyesho"
+
+msgid "4:4:4 color"
+msgstr "Rangi ya 4:4:4"
+
+msgid "Screen recording"
+msgstr "Kurekodi skrini"
+
+msgid "Explore Pro"
+msgstr "Gundua Pro"
+
+msgid "Available with Teams"
+msgstr "Inapatikana kwa Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · udhibiti wa timu"
+
+msgid "Contract support"
+msgstr "Usaidizi wa mkataba"
+
+msgid "Deployment & support"
+msgstr "Usambazaji na usaidizi"
+
+msgid "Support is subject to your contract."
+msgstr "Usaidizi unategemea mkataba wako."
+
+msgid "Send shortcut"
+msgstr "Tuma njia ya mkato"
+
+msgid "Task Manager"
+msgstr "Kidhibiti cha kazi"
+
+msgid "More tools"
+msgstr "Zana zaidi"
+
+msgid "Show log"
+msgstr "Onyesha kumbukumbu"
+
+msgid "Open captures folder"
+msgstr "Fungua folda ya zilizonaswa"
+
+msgid "Video codec"
+msgstr "Kodeki ya video"
+
+msgid "Statistics fields"
+msgstr "Sehemu za takwimu"
+
+msgid "On"
+msgstr "Imewashwa"
+
+msgid "Off"
+msgstr "Imezimwa"
+
+msgid "Quick settings"
+msgstr "Mipangilio ya haraka"
+
+msgid "2× interpolated"
+msgstr "Imekadiriwa 2×"
+
+msgid "Custom"
+msgstr "Maalum"
+
+msgid "Native sends the display's original pixels."
+msgstr "Asili hutuma pikseli halisi za onyesho."
+
+msgid "Bitrate limit"
+msgstr "Kikomo cha kasi ya biti"
+
+msgid "Clipboard transfer rate"
+msgstr "Kasi ya uhamishaji wa ubao wa kunakili"
+
+msgid "Video quality"
+msgstr "Ubora wa video"
+
+msgid "Bitrate"
+msgstr "Kasi ya biti"
+
+msgid "Input & audio"
+msgstr "Ingizo na sauti"
+
+msgid "Mouse mode"
+msgstr "Hali ya kipanya"
+
+msgid "Absolute"
+msgstr "Kamili"
+
+msgid "Relative"
+msgstr "Linganishi"
+
+msgid "Muted"
+msgstr "Imenyamazishwa"
+
+msgid "Open"
+msgstr "Fungua"
+
+msgid "Privacy mode"
+msgstr "Hali ya faragha"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Ficha skrini ya mwenyeji · ingizo la karibu linaruhusiwa"
+
+msgid "Hide host screen · block local input"
+msgstr "Ficha skrini ya mwenyeji · zuia ingizo la karibu"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Kuachilia kwa karibu: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Kushiriki faili za ubao wa kunakili"
+
+msgid "Send clipboard files"
+msgstr "Tuma faili za ubao wa kunakili"
+
+msgid "File transfer list"
+msgstr "Orodha ya uhamishaji wa faili"
+
+msgid "File transfer rate"
+msgstr "Kasi ya uhamishaji wa faili"
+
+msgid "Capture & statistics"
+msgstr "Kunasa na takwimu"
+
+msgid "Stop recording"
+msgstr "Simamisha kurekodi"
+
+msgid "Record screen"
+msgstr "Rekodi skrini"
+
+msgid "Copy screen"
+msgstr "Nakili skrini"
+
+msgid "Capture screen"
+msgstr "Nasa skrini"
+
+msgid "Hide statistics"
+msgstr "Ficha takwimu"
+
+msgid "Show statistics"
+msgstr "Onyesha takwimu"
+
+msgid "More tools · statistics fields"
+msgstr "Zana zaidi · sehemu za takwimu"
+
+msgid "Fullscreen"
+msgstr "Skrini nzima"
+
+msgid "Disconnect"
+msgstr "Tenganisha"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Imezimwa"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Uanachama wa Pro unahitajika kwa mwonekano wa juu ya 1080p, kasi za fremu za juu ya FPS 60 na 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Imeshindwa kufungua kivinjari. Jaribu kitufe cha ukaguzi wa usalama tena."
+
+msgid "Could not open browser. URL: "
+msgstr "Imeshindwa kufungua kivinjari. URL: "
+
+msgid "Connected computer"
+msgstr "Kompyuta iliyounganishwa"
+
+msgid "Terminal"
+msgstr "Terminali"
+
+msgid "File explorer"
+msgstr "Kichunguzi cha faili"
+
+msgid "Remote automation"
+msgstr "Uendeshaji otomatiki wa mbali"
+
+msgid "Remote tools"
+msgstr "Zana za mbali"
+
+msgid "Default display"
+msgstr "Onyesho chaguomsingi"
+
+msgid "Display "
+msgstr "Onyesho "
+
+msgid " · Connected"
+msgstr " · Imeunganishwa"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Inasubiri huduma ya mwenyeji ya Windows isajili kompyuta hii."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Imeshindwa kuhifadhi mpangilio wa kushiriki wa kompyuta hii."
+
+msgid "Could not save debug mode."
+msgstr "Imeshindwa kuhifadhi hali ya utatuzi."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Imeshindwa kuhifadhi lugha ya programu. Tafadhali jaribu tena."
+
+msgid "Auto (account)"
+msgstr "Otomatiki (akaunti)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Njia za mkato za mwenyeji hazipatikani. Tumia Acha kushiriki ili ukatishe miunganisho ya mbali inayoingia."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Njia za mkato za mwenyeji hazipatikani. Jaribu mchanganyiko mwingine wa vitufe au kagua ruhusa za mfumo."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Imeshindwa kuanza kunasa njia ya mkato. Tafadhali jaribu tena."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Uhamishaji wa faili tayari unaendelea. Jaribu tena utakapoisha."
+
+msgid "Failed stage: "
+msgstr "Hatua iliyoshindwa: "
+
+msgid "Reason: "
+msgstr "Sababu: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Mchakato haukuripoti sababu ya kina."
+
+msgid "Next step: "
+msgstr "Hatua inayofuata: "
+
+msgid "Error code: "
+msgstr "Msimbo wa hitilafu: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Kompyuta hii iko katika hali ya mwenyeji pekee baada ya siku 30 bila matumizi ya mbali yanayotoka. Ingia tena hapa ili uunganishe kwenye kompyuta nyingine. Miunganisho inayoingia inaendelea kupatikana."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Imeshindwa kufungua folda ya rekodi: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Mipangilio ya mbali si sahihi"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Imeshindwa kutuma mabadiliko ya mpangilio kwa baadhi ya madirisha ya mbali"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Mipangilio ya madirisha ya mbali inalingana: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Mipangilio ya madirisha ya mbali imekataliwa: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Imeshindwa kuthibitisha kama kasi ya biti ya dirisha la mbali imetumika: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Mwenyeji ametumia kikomo tofauti cha kasi ya biti: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Inathibitisha mipangilio ya madirisha ya mbali: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Mipangilio ya madirisha ya mbali inalingana: {counts} — madirisha yasiyolingana yanasubiri, yamekataliwa au yanahitaji kuunganishwa tena. Kila upau wa vidhibiti unaonyesha thamani zake za sasa"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Miunganisho ya skrini mbili inapatikana kwa mipango ya Pro au zaidi"
+
+msgid "Could not read network adapters."
+msgstr "Imeshindwa kusoma adapta za mtandao."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Ruhusa ya msimamizi inahitajika. Jaribu Ruhusu tena."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Kuwasha kwa mbali kuko tayari · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Huenda pia ukahitaji kuwasha Wake on LAN / PCIe wake katika BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Kiungo cha usakinishaji kimetumwa kwa barua pepe ya akaunti yako."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Imeshindwa kutuma kiungo cha usakinishaji. Jaribu tena baadaye."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Imeshindwa kuhifadhi chaguo lako. Kuripoti hakukuwashwa. Tafadhali jaribu tena."
+
+msgid "Could not open browser: {url}"
+msgstr "Imeshindwa kufungua kivinjari: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Ruhusu ufikiaji wa Ufikivu wa AirDesk katika Mipangilio ya macOS ili utumie njia za mkato za mwenyeji."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Njia za mkato za mwenyeji wa macOS zinatumia vitufe vya utendaji F1 hadi F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Imeshindwa kusajili njia za mkato za mwenyeji. Kagua ruhusa za mfumo wa uendeshaji na ujaribu tena."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Njia hii ya mkato tayari inatumika. Chagua mchanganyiko mwingine wa vitufe."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Mfumo wa uendeshaji umehifadhi njia hii ya mkato. Chagua mchanganyiko mwingine wa vitufe."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Imeshindwa kuhifadhi mipangilio ya njia za mkato. Tafadhali jaribu tena."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Jumuisha Ctrl, Alt au Meta pamoja na kitufe."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Imeshindwa kutumia njia hii ya mkato. Chagua mchanganyiko mwingine wa vitufe."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Usafishaji wa skrini iliyotangulia umekwama. Miunganisho mipya ya skrini haipatikani kwa muda; vipindi vya ingizo na terminali vinaendelea kupatikana."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Kitendo hakikuweza kukamilishwa. Kagua muunganisho na ruhusa za mfumo, kisha ujaribu tena."
+
+msgid "Authenticated user"
+msgstr "Mtumiaji aliyethibitishwa"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Muunganisho wa mbali"
+
+msgid "AirDesk remote access has started."
+msgstr "Ufikiaji wa mbali wa AirDesk umeanza."
+
+msgid "A remote connection has started."
+msgstr "Muunganisho wa mbali umeanza."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Bonyeza {shortcut} kwenye kompyuta hii ili ukatishe miunganisho yote ya mbali."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kompyuta: {computer}\nMtumiaji: {account}"
+
+msgid "Dismiss"
+msgstr "Ondoa"
+
+msgid "Restart"
+msgstr "Washa upya"
+
+msgid "Start when the computer starts"
+msgstr "Anza kompyuta inapowashwa"
+
+msgid "Quit"
+msgstr "Ondoka"
+
+msgid "Turn off host service"
+msgstr "Zima huduma ya mwenyeji"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Mwenyeji anafanya kazi"
+
+msgid "Choose up to 16 files per send."
+msgstr "Chagua hadi faili 16 kwa kila utumaji."
+
+msgid "Loading…"
+msgstr "Inapakia…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Tumia jina sahihi bila / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Fungua folda kwanza."
+
+msgid "There is nothing to send here."
+msgstr "Hakuna cha kutuma hapa."
+
+msgid "Created"
+msgstr "Imeundwa"
+
+msgid "Renamed"
+msgstr "Jina limebadilishwa"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Imeshindwa kupakia mahali hapa. Kagua njia na ruhusa za mwenyeji."
+
+msgid "Preparing files…"
+msgstr "Inaandaa faili…"
+
+msgid "Preparing download…"
+msgstr "Inaandaa upakuaji…"
+
+msgid "Downloading…"
+msgstr "Inapakua…"
+
+msgid "File sent"
+msgstr "Faili imetumwa"
+
+msgid "Transfer skipped"
+msgstr "Uhamishaji umerukwa"
+
+msgid "The source and destination are the same item."
+msgstr "Chanzo na lengwa ni kipengee kile kile."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metadata ya folda inazidi MiB 16. Tuma vikundi vidogo zaidi."
+
+msgid "There is not enough free space at the destination."
+msgstr "Hakuna nafasi ya kutosha mahali lengwa."
+
+msgid "Available space unknown"
+msgstr "Nafasi inayopatikana haijulikani"
+
+msgid "free"
+msgstr "wazi"
+
+msgid "Download complete"
+msgstr "Upakuaji umekamilika"
+
+msgid "Cancelling…"
+msgstr "Inaghairi…"
+
+msgid "Transfer cancelled"
+msgstr "Uhamishaji umeghairiwa"
+
+msgid "Connection ended"
+msgstr "Muunganisho umekatika"
+
+msgid "Folder"
+msgstr "Folda"
+
+msgid "File"
+msgstr "Faili"
+
+msgid "Quick access"
+msgstr "Ufikiaji wa haraka"
+
+msgid "Use a shorter file name filter."
+msgstr "Tumia kichujio kifupi cha jina la faili."
+
+msgid "Home"
+msgstr "Mwanzo"
+
+msgid "Desktop"
+msgstr "Eneo-kazi"
+
+msgid "Documents"
+msgstr "Hati"
+
+msgid "Downloads"
+msgstr "Vipakuliwa"
+
+msgid "Pictures"
+msgstr "Picha"
+
+msgid "Music"
+msgstr "Muziki"
+
+msgid "Videos"
+msgstr "Video"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Faili yenye jina hili tayari ipo. Chagua jina lingine."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Ufikiaji wa faili haupatikani. Kagua ruhusa za mwenyeji na ufungue tena kipindi."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Ufikiaji wa folda hii umekataliwa. Ruhusu ufikiaji wa faili kwenye mwenyeji, kisha ujaribu tena."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Chanzo kilibadilika wakati wa uhamishaji. Kitume tena."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Sasisha AirDesk kwenye vifaa vyote viwili ili uthibitishe uhamishaji wa faili."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Uthibitishaji wa faili umeshindwa. Faili lengwa haikubadilishwa; jaribu tena."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Imeshindwa kusoma faili kwa uthibitishaji. Kagua ufikiaji na ujaribu tena."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Mwenyeji hakuthibitisha ufikiaji wa faili. Sasisha kompyuta zote mbili na ukague ruhusa za mwenyeji."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Viungo vya ishara havitumiki. Chagua folda asili."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Uhamishaji wa faili umeshindwa. Kagua mahali, ruhusa na nafasi inayopatikana."
+
+msgid "Original preserved at: {detail}"
+msgstr "Asili imehifadhiwa hapa: {detail}"
+
+msgid "Sending {name}"
+msgstr "Inatuma {name}"
+
+msgid "Attention"
+msgstr "Tahadhari"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Ingizo linazidi KiB 16 na halikutumwa."
+
+msgid "Closing"
+msgstr "Inafunga"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Imeshindwa kuanzisha dirisha la terminali."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Ingizo halikuwekwa foleni. Funga na ufungue tena kipindi."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Imeshindwa kutuma ukubwa wa terminali. Funga na ufungue tena kipindi."
+
+msgid "Unable to send terminal response."
+msgstr "Imeshindwa kutuma jibu la terminali."
+
+msgid "Unable to process terminal output."
+msgstr "Imeshindwa kuchakata matokeo ya terminali."
+
+msgid "Too many terminal responses."
+msgstr "Majibu mengi mno ya terminali."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Washa Terminali ya mbali katika mipangilio ya mwenyeji."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Muunganisho huu hauruhusiwi kufikia terminali ya mbali."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Matumizi ya terminali ya mbali yamezimwa kwenye mwenyeji. Kagua mipangilio yake."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminali ya mwenyeji imeisha. Funga na ufungue tena dirisha hili."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Huenda ingizo limewasilishwa kwa sehemu. Kagua matokeo na ufungue tena kipindi; usitume tena amri bila kuangalia."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Hitilafu ya terminali. Funga na ufungue tena kipindi."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Matokeo ya terminali yamepotea. Funga na ufungue tena kipindi."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Mabadiliko ya ukubwa wa terminali hayakuweza kuthibitishwa."
+
+msgid "Connection ended."
+msgstr "Muunganisho umekatika."
+
+msgid "Terminal closed."
+msgstr "Terminali imefungwa."
+
+msgid "Terminal communication error."
+msgstr "Hitilafu ya mawasiliano ya terminali."
+
+msgid "Terminal connection was lost."
+msgstr "Muunganisho wa terminali umepotea."
+
+msgid "Switch windows"
+msgstr "Badili madirisha"
+
+msgid "Privacy"
+msgstr "Faragha"
+
+msgid "Two-way file transfer rate"
+msgstr "Kasi ya uhamishaji wa faili wa pande mbili"
+
+msgid "Toolbar command"
+msgstr "Amri ya upau wa vidhibiti"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Imeshindwa kuthibitisha hali ya kifuniko cha skrini cha faragha. Jaribu kukizima tena."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Faragha imewashwa: skrini ya mwenyeji imefichwa. Ingizo la karibu linaruhusiwa"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Faragha imezimwa: skrini ya mwenyeji imerejeshwa"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Faragha imewashwa: skrini ya mwenyeji na ingizo la karibu vinalindwa"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Faragha imezimwa: skrini ya mwenyeji na ingizo vimerejeshwa"
+
+msgid "{action} applied"
+msgstr "{action} imetumika"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: ombi limetumwa kwa huduma ya Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Faragha inatumiwa na muunganisho mwingine wa mbali au inaachiliwa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: amri iliyotangulia bado inachakatwa. Jaribu tena hivi karibuni"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Hali ya faragha inapatikana kwa akaunti ya Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: mwenyeji haitumii hili katika mazingira yake ya sasa"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del imeshindwa: kagua AirdeskService ya mwenyeji na sera ya Windows ya software SAS inayoruhusu Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: imeshindwa kutumika kwenye mwenyeji (kagua kumbukumbu ya mwenyeji)"
+
+msgid "Privacy mode is on"
+msgstr "Hali ya faragha imewashwa"
+
+msgid "Privacy mode is off"
+msgstr "Hali ya faragha imezimwa"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: imeshindwa kutuma amri"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: inasubiri mwenyeji"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: hakuna jibu kutoka kwa mwenyeji. Kagua sasisho/muunganisho wa mwenyeji (haijathibitishwa kuwa imetumika)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Imeshindwa kutumia hali ya onyesho iliyohifadhiwa; inafungua onyesho katika hali yake ya sasa"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Kubadilisha hali ya onyesho la mwenyeji kumeshindwa: kagua mwonekano na kasi za kuonyesha upya zinazotumika"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Kwenye njia ya intaneti mtiririko ni FPS {fps}, unaoonyeshwa kwa FPS 240 kwa ukadiriaji wa 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "FPS 240 inapatikana tu kwenye muunganisho wa mtandao wa karibu (LAN); inatiririsha kwa FPS {fps}."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Onyesho hili linafanya kazi kwa {hz} Hz; inatiririsha kwa FPS {fps}."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Kubadilisha onyesho hakukupata jibu, kwa hivyo mabadiliko ya mwonekano yameghairiwa. Tafadhali lichague tena"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Chagua rangi ya 8-bit na usubiri uthibitisho kabla ya kubadilisha kodeki, 4:4:4, au kisimbuaji."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Kisimbuaji cha programu hakipatikani na kionyeshi hiki"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Mabadiliko ya kionyeshi yatatumika baada ya kuunganisha tena"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Mabadiliko ya kionyeshi {renderer} yatatumika baada ya kuunganisha tena"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Usimbaji wa maunzi haupatikani, kwa hivyo usimbaji umehamia kwa CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Imeshindwa kuwasha onyesho pepe. Chagua Ongeza onyesho chini ya Mipangilio > Maonyesho."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD haijasakinishwa kwenye kompyuta ya mbali. Inaonyesha skrini yake kwa kunasa kwa GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD kwenye kompyuta ya mbali haipatikani. Inaonyesha skrini yake kwa kunasa kwa GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD haijasakinishwa kwenye kompyuta ya mbali"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Kompyuta ya mbali haitumii maonyesho pepe"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Imeshindwa kubadilisha onyesho pepe kwenye kompyuta ya mbali"
+
+msgid "Relative mouse mode"
+msgstr "Hali ya kipanya linganishi"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: badili hadi hali kamili"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (haipatikani)"
+
+msgid "Custom {size}"
+msgstr "Maalum {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Otomatiki"
+
+msgid "Default"
+msgstr "Chaguomsingi"
+
+msgid "Display {index}"
+msgstr "Onyesho {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Inatuma ubao wa kunakili... {percent}%"
+
+msgid "No video signal"
+msgstr "Hakuna ishara ya video"
+
+msgid "Unlimited"
+msgstr "Bila kikomo"
+
+msgid "Connecting..."
+msgstr "Inaunganisha..."
+
+msgid "Host blocked this screen"
+msgstr "Mwenyeji amezuia skrini hii"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Njia ya sasa ya kunasa haitumii faragha ya karibu"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Faragha inaachiliwa. Jaribu tena hivi karibuni"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Muda wa kutumia faragha umeisha au imeghairiwa"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Jina la faili lisilotumika: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Imeshindwa kuunda kitambulisho cha uhamishaji"
+
+msgid "File transfer encryption is not supported"
+msgstr "Usimbaji fiche wa uhamishaji wa faili hautumiki"
+
+msgid "SHA-256 initialization failed"
+msgstr "Uanzishaji wa SHA-256 umeshindwa"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 haitumiki"
+
+msgid "SHA-256 calculation failed"
+msgstr "Ukokotoaji wa SHA-256 umeshindwa"
+
+msgid "Not a valid absolute file path"
+msgstr "Si njia kamili sahihi ya faili"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Viungo vya ishara na folda zilizounganishwa haziwezi kuhamishwa"
+
+msgid "Could not read the file"
+msgstr "Imeshindwa kusoma faili"
+
+msgid "The file changed during the transfer"
+msgstr "Faili ilibadilika wakati wa uhamishaji"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Uhamishaji huo huo unaendelea kwenye muunganisho mwingine"
+
+msgid "The file list is too large or empty"
+msgstr "Orodha ya faili ni kubwa mno au ni tupu"
+
+msgid "Invalid file size"
+msgstr "Ukubwa wa faili si sahihi"
+
+msgid "The file is too large"
+msgstr "Faili ni kubwa mno"
+
+msgid "Invalid file information"
+msgstr "Taarifa za faili si sahihi"
+
+msgid "The total file size is too large"
+msgstr "Jumla ya ukubwa wa faili ni kubwa mno"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Majina ya faili yanayorudiwa, au majina yanayotofautiana kwa herufi kubwa na ndogo tu"
+
+msgid "Invalid folder structure"
+msgstr "Muundo wa folda si sahihi"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Muunganisho umefungwa au uhamishaji wa faili hauruhusiwi"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Uhamishaji wa faili umeghairiwa. Tuma tena ili kuendeleza"
+
+msgid "Could not create a file transfer packet"
+msgstr "Imeshindwa kuunda pakiti ya uhamishaji wa faili"
+
+msgid "No file transfer path is available"
+msgstr "Hakuna njia ya uhamishaji wa faili inayopatikana"
+
+msgid "The file transfer path is not responding"
+msgstr "Njia ya uhamishaji wa faili haijibu"
+
+msgid "File reception cancelled"
+msgstr "Upokeaji wa faili umeghairiwa"
+
+msgid "The other PC could not save the file"
+msgstr "Kompyuta nyingine haikuweza kuhifadhi faili"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Imeacha kusubiri kompyuta nyingine ithibitishe upokeaji. Tuma tena ili kuendeleza"
+
+msgid "Could not save the received file to disk"
+msgstr "Imeshindwa kuhifadhi faili iliyopokelewa kwenye diski"
+
+msgid "The file list is nested too deeply"
+msgstr "Orodha ya faili ina viwango vingi mno vya ndani"
+
+msgid "Invalid recovery identifier"
+msgstr "Kitambulisho cha urejeshaji si sahihi"
+
+msgid "The saved transfer information does not match"
+msgstr "Taarifa za uhamishaji zilizohifadhiwa hazilingani"
+
+msgid "Could not save the resume information"
+msgstr "Imeshindwa kuhifadhi taarifa za kuendeleza"
+
+msgid "Invalid partial file"
+msgstr "Faili ya sehemu si sahihi"
+
+msgid "Invalid file index"
+msgstr "Faharasa ya faili si sahihi"
+
+msgid "The file receive position does not match"
+msgstr "Mahali pa kupokea faili hapalingani"
+
+msgid "Could not open the partial file"
+msgstr "Imeshindwa kufungua faili ya sehemu"
+
+msgid "Could not save the received file"
+msgstr "Imeshindwa kuhifadhi faili iliyopokelewa"
+
+msgid "Could not save an empty file"
+msgstr "Imeshindwa kuhifadhi faili tupu"
+
+msgid "The file did not arrive completely"
+msgstr "Faili haikufika kikamilifu"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Uthibitishaji wa faili umeshindwa. Tuma tena ili kurejesha"
+
+msgid "The file list has not been verified yet"
+msgstr "Orodha ya faili bado haijathibitishwa"
+
+msgid "Some files are incomplete"
+msgstr "Baadhi ya faili hazijakamilika"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Faili yenye jina linalolingana tayari ipo kwenye kompyuta hii"
+
+msgid "Could not create the received folder"
+msgstr "Imeshindwa kuunda folda ya zilizopokelewa"
+
+msgid "Could not publish the received file"
+msgstr "Imeshindwa kuchapisha faili iliyopokelewa"
+
+msgid "Could not deliver the received files"
+msgstr "Imeshindwa kuwasilisha faili zilizopokelewa"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Imeshindwa kuweka faili zilizopokelewa kwenye ubao wa kunakili"
+
+msgid "Another file transfer is in progress"
+msgstr "Uhamishaji mwingine wa faili unaendelea"
+
+msgid "The file list size or order is invalid"
+msgstr "Ukubwa au mpangilio wa orodha ya faili si sahihi"
+
+msgid "Duplicate file list"
+msgstr "Orodha ya faili imerudiwa"
+
+msgid "Invalid restart request"
+msgstr "Ombi la kuanza upya si sahihi"
+
+msgid "Could not reset the partial file"
+msgstr "Imeshindwa kuweka upya faili ya sehemu"
+
+msgid "Invalid save confirmation position"
+msgstr "Mahali pa uthibitisho wa kuhifadhi si sahihi"
+
+msgid "Unsupported file transfer request"
+msgstr "Ombi la uhamishaji wa faili lisilotumika"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Foleni ya kupokea faili imejaa. Tuma tena ili kuendeleza"
+
+msgid "Could not save the recovery identifier"
+msgstr "Imeshindwa kuhifadhi kitambulisho cha urejeshaji"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Kitambulisho cha urejeshaji kilichohifadhiwa si sahihi"
+
+msgid "A file transfer is already in progress"
+msgstr "Uhamishaji wa faili tayari unaendelea"
+
+msgid "The file list is too large"
+msgstr "Orodha ya faili ni kubwa mno"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Ni faili na folda za kawaida pekee zinazoweza kuhamishwa"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Hadi faili na folda 10,000 zinaweza kuhamishwa"
+
+msgid "The source folder path changed"
+msgstr "Njia ya folda chanzo imebadilika"
+
+msgid "Unsupported source name"
+msgstr "Jina la chanzo lisilotumika"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Kompyuta nyingine imeripoti mahali batili pa kuendeleza"
+
+msgid "Could not open the file to send"
+msgstr "Imeshindwa kufungua faili ya kutuma"
+
+msgid "Invalid save confirmation response"
+msgstr "Jibu batili la uthibitisho wa kuhifadhi"
+
+msgid "File transfer cancelled"
+msgstr "Uhamishaji wa faili umeghairiwa"
+
+msgid "Invalid file save confirmation response"
+msgstr "Jibu batili la uthibitisho wa kuhifadhi faili"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Sasisha programu kwenye kompyuta zote mbili hadi toleo la hivi karibuni ili uhamishe folda"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Faili zaidi ya 10. Inapendekezwa kuzibana kuwa ZIP kabla ya kutuma. Zilizochaguliwa: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Faili/folda {count} zimehifadhiwa · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Inatuma faili…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Faili zimetumwa. Vifaa vya zamani huenda visithibitishe kuhifadhi · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Hakuna uhamishaji wa faili ulioanza. Kagua kwamba faili zimenakiliwa kwenye mwenyeji."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Hakuna faili zilizopatikana. Nakili faili kwenye mwenyeji na ujaribu tena."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Imeshindwa kusoma ubao wa kunakili wa mwenyeji. Nakili faili tena na ujaribu tena."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Mwenyeji hakuweza kufikia faili zilizonakiliwa. Kagua ruhusa za faili."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Chagua faili au folda zisizozidi 256 kwa kila uhamishaji."
+
+msgid "Sign in on the host and try again."
+msgstr "Ingia kwenye mwenyeji na ujaribu tena."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Mwenyeji hakuweza kuanza uhamishaji wa faili. Jaribu tena."
+
+msgid "Requested clipboard files from the host"
+msgstr "Imeomba faili za ubao wa kunakili kutoka kwa mwenyeji"
+
+msgid "Could not request clipboard files"
+msgstr "Imeshindwa kuomba faili za ubao wa kunakili"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Ubao wa kunakili unaweza kutumwa tu kwa kompyuta ya mbali iliyounganishwa"
+
+msgid "The file transfer connection was closed"
+msgstr "Muunganisho wa uhamishaji wa faili umefungwa"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Kompyuta nyingine haitumii uhamishaji wa folda. Chagua Tuma kama ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Faili zimepokelewa. Tayari kubandikwa"
+
+msgid "Verifying received files…"
+msgstr "Inathibitisha faili zilizopokelewa…"
+
+msgid "Receiving files…"
+msgstr "Inapokea faili…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Inathibitisha kuhifadhi kwenye kompyuta ya mbali… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Fungua folda"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Kurekodi skrini kunahitaji Pro au zaidi"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Muda umeisha wakati wa kukagua muunganisho wa faragha"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Hali ya faragha imezimwa kwenye kompyuta ya karibu"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Imeshindwa kuweka kifuniko cha skrini cha faragha. Hitilafu ya Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Imeshindwa kuthibitisha kwamba kifuniko cha skrini cha faragha kimeondolewa"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Imeshindwa kuthibitisha kwamba kifuniko cha skrini cha faragha kimeondolewa: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Hali ya faragha inapatikana unaposhiriki kupitia huduma ya Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Mfumo huu wa uendeshaji wa mwenyeji hautumii faragha ya skrini ya karibu"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Muunganisho wa faragha umeisha muda, kwa hivyo kifuniko cha skrini kimeondolewa"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Faragha imezimwa kwa sababu kifuniko cha skrini hakikuweza kutengwa na kunasa"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Hakuna skrini inayopatikana kwa kifuniko cha skrini"
+
+msgid "Could not create the screen cover window"
+msgstr "Imeshindwa kuunda dirisha la kifuniko cha skrini"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Kipindi cha kuingia kimebadilika, kwa hivyo kifuniko cha skrini kimeondolewa"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Mpangilio wa skrini umebadilika, kwa hivyo kifuniko cha skrini kimeondolewa"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Hali ya faragha ya AirDesk\nSkrini imefichwa pekee · ingizo la kibodi na kipanya linaruhusiwa\nIli kuzima: zima hali ya faragha kwenye upau wa vidhibiti wa mbali"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del inapatikana tu kwenye wenyeji wanaomilikiwa na AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Sera ya Windows ya software SAS lazima iruhusu Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del inatumika tu kwenye wenyeji wa huduma ya Windows"
+
+msgid "Allow remote file access"
+msgstr "Ruhusu ufikiaji wa faili wa mbali"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk haikuweza kufikia: {folders}. Ruhusu folda hizi katika System Settings → Privacy & Security → Files & Folders. Ufikiaji wa terminali unabaki umewashwa; kuvinjari faili na amri zinaweza tu kutumia mahali unaporuhusu. Full Disk Access ni ya hiari kwa mahali pengine palipolindwa na lazima uiwashe wewe mwenyewe katika System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Mipangilio ya Files & Folders"
+
+msgid "Later"
+msgstr "Baadaye"
+
+msgid "Full Disk Access settings"
+msgstr "Mipangilio ya Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Ruhusa inahitajika kwa uhamishaji wa faili"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk hutuma na kupokea faili kupitia folda yako ya Vipakuliwa (Downloads/AirDesk). Ruhusu Vipakuliwa kwa AirDesk katika System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Fungua mipangilio"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Ripoti msimbo huu, hatua iliyoshindwa na sababu ya kina."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Kagua maelezo yako ya kuingia na uingie tena."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Kagua mipangilio ya ufikiaji, daraja na idhini ya mwenyeji pamoja na mmiliki wake."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Kagua jibu la API na muunganisho kwa seva ya AirDesk, kisha ujaribu tena."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Onyesha upya orodha ya kompyuta na ukague kwamba mwenyeji yuko mtandaoni na anashiriki."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Mwombe mmiliki wa mwenyeji akague ombi la muunganisho na ujaribu tena."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Jaribu tena wakati mmiliki wa mwenyeji yupo ili aidhinishe ombi."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Rekodi sababu ya jibu na ukague kwamba matoleo ya programu na seva yanaoana."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Fungua kiungo cha uthibitishaji kilichotumwa kwa barua pepe kwenye kompyuta hii ukitumia mtandao ule ule, kisha uingie tena. Kiungo ni halali kwa dakika 15."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Barua pepe ya uthibitishaji haikuweza kutumwa. Subiri kidogo na uingie tena."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Ingia tena kwenye kompyuta hii ili uunganishe kwenye kompyuta nyingine. Miunganisho inayoingia inaendelea kupatikana."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Muda wa kuingia kwako umeisha. Tafadhali ingia tena."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Kagua tarehe na saa ya kompyuta hii, sawazisha saa ya mfumo, kisha ujaribu tena."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Kagua ugunduzi wa LAN na uchunguzi wa STUN/NAT kwenye kompyuta zote mbili. Kushindwa kwa STUN pekee hakuthibitishi kuwa UDP imezuiwa."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Kagua mwenyeji, njia na sheria za ngome ya UDP mahususi za programu kwenye kompyuta zote mbili."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Muda wa jaribio la muunganisho wa UDP wa moja kwa moja umeisha baada ya majaribio ya punch. Jaribu tena na ulinganishe kumbukumbu za muunganisho na mipangilio ya mtandao ya vifaa vyote viwili. Kuisha kwa muda hakubainishi chanzo chake wala kifaa kinachohusika."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Kagua kumbukumbu za handshake na utambulisho za pande zote mbili, kisha ujaribu tena."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Thibitisha utambulisho wa mwenyeji na idhini ya kipindi. Usikwepe uthibitishaji wa cheti."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Kagua mchakato upi wa karibu unamiliki lango la UDP lililoombwa na ujaribu tena kwa lango linalopatikana."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Kagua kama mwenyeji alisimama au mtandao wowote ulibadilika, kisha uunganishe tena."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Idhini ya kipindi cha mbali imeisha muda au imebatilishwa. Unganisha tena ili uthibitishe ufikiaji upya."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Kagua kiendeshi cha GPU cha kiteja na mfumo wa uonyeshaji katika sababu ya kina."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Kagua mfumo wa kodeki wa kiteja na usaidizi wa GPU; jaribu kodeki na muundo wa pikseli unaotumika."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Kwenye mwenyeji, kagua onyesho lililochaguliwa, ruhusa ya kunasa skrini na mfumo wa kunasa."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Kagua mfumo wa kisimbaji na kiendeshi cha mwenyeji; jaribu tena kwa mwonekano, kodeki na mipangilio ya HDR inayotumika."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Kagua kiendeshi cha VDD cha mwenyeji, mpangilio wa maonyesho na uthibitisho wa ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Linganisha vihesabio vya kunasa/kusimba/kutuma vya mwenyeji na vihesabio vya upokeaji vya kiteja."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Kagua upotevu wa pakiti, uunganishaji wa fremu na vihesabio vya fremu zilizopitwa na wakati kwenye kiteja."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Linganisha vihesabio vya fremu zilizounganishwa na zilizosimbuliwa na ukague hitilafu ya kisimbuaji."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Kagua vihesabio vya fremu zilizoonyeshwa, dirisha la kiteja na hitilafu za uonyeshaji wa GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Kagua uteuzi wa kifaa cha sauti, ruhusa na hitilafu ya kunasa/uchezaji."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Kagua ruhusa za ingizo na kisaidizi cha ingizo shirikishi cha mwenyeji."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Kagua kiendeshi cha ViGEmBus cha mwenyeji na matokeo ya muunganisho wa kidhibiti pepe."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Toa ruhusa iliyotajwa katika sababu kwenye mipangilio ya mfumo wa uendeshaji, kisha ujaribu tena."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Kagua kwamba faili ya programu iliyosakinishwa na faili za uendeshaji zinapatikana."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Kusanya kumbukumbu ya mchakato tanzu na ripoti ya kuacha kufanya kazi; hatua ya mwisho ni uchunguzi tu."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Kagua hatua ya mwisho na vihesabio vyake; kagua mchakato tanzu kabla ya kujaribu tena."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Kagua thamani ya mpangilio, usaidizi wa kifaa na uthibitisho wa mwenyeji."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Kagua nafasi ya hifadhi na ufikiaji wa saraka ya hali ya AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Kagua kumbukumbu ya huduma/mchakato wa mwenyeji na kijenzi cha kuanzia kilichoshindwa."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Hatua haikuripotiwa"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Kufungua dirisha la mbali"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Uthibitishaji wa kuingia"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Utafutaji wa mwenyeji"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Ugunduzi wa njia ya mtandao"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Idhini ya kipindi ya seva"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Idhini ya mwenyeji"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Uthibitishaji wa utambulisho wa mwenyeji"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Muunganisho wa UDP wa moja kwa moja / handshake salama"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Uanzishaji wa dirisha la mbali"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Uanzishaji wa kisimbuaji cha video"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Uanzishaji wa sauti"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Uanzishaji wa ingizo"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Uteuzi wa onyesho pepe"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Pakiti ya kwanza ya video"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Uunganishaji upya wa fremu za video"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Fremu ya kwanza iliyosimbuliwa"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Uonyeshaji wa fremu ya kwanza"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Utiririshaji"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Kutuma kumbukumbu kunahitaji anwani ya API ya HTTPS. Kagua usanidi wa seva."
+
+msgid "Check your sign-in and try again."
+msgstr "Kagua kuingia kwako na ujaribu tena."
+
+msgid "Too many reports. Please try again later."
+msgstr "Ripoti nyingi mno. Tafadhali jaribu tena baadaye."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Upakiaji ni mkubwa mno. Funga kisanduku hiki na uandae ripoti mpya."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Seva haikuweza kuthibitisha ripoti hii au toleo la idhini. Sasisha programu na ujaribu tena."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Uwasilishaji wa kumbukumbu haupatikani kwenye seva hii. Jaribu tena baadaye."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Imeshindwa kuthibitisha uwasilishaji. Kagua muunganisho wako na ujaribu tena. Huenda ripoti tayari imefika."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Hakuna kumbukumbu za programu zilizopatikana. Rudia tatizo na ufungue tena kisanduku hiki."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Imeshindwa kuandaa kumbukumbu. Funga kisanduku hiki na ujaribu tena."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Imeshindwa kufungua kivinjari. Tembelea {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Maelezo yasizidi baiti 1,000 za UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Kumbukumbu zinazidi kikomo cha upakiaji."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Data ya usaidizi haikuweza kuhifadhiwa.\n\nHamishia faili inayobebeka kwenye folda ya kawaida inayoweza kuandikwa, kama vile Eneo-kazi, na uiendeshe tena. Tatizo likiendelea, mpe msaidizi msimbo wa kuondoka ulio hapa chini."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Usaidizi wa AirDesk tayari unaendeshwa kutoka folda hii.\n\nRudi kwenye dirisha lake lililofunguliwa. Ili kuanza upya, funga programu iliyopo kutoka dirisha hilo kabla ya kuiendesha tena."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Usaidizi wa AirDesk umekumbana na hitilafu isiyotarajiwa.\n\nFunga dirisha hili na uendeshe Usaidizi wa AirDesk tena. Tatizo likiendelea, mpe msaidizi msimbo wa kuondoka ulio hapa chini."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Usaidizi wa AirDesk haukuweza kuanza.\n\nFunga dirisha hili, pakua tena faili inayobebeka kutoka tovuti rasmi, na uiendeshe. Tatizo likiendelea, mpe msaidizi msimbo wa kuondoka ulio hapa chini."
+
+msgid "Exit code: {code}"
+msgstr "Msimbo wa kuondoka: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Muunganisho kwa mwenyeji umekatika"
+
+msgid "Product feature approval is turned off."
+msgstr "Idhini ya kipengele cha bidhaa imezimwa."
+
+msgid "Ad · {sponsor}"
+msgstr "Tangazo · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Pata maelezo zaidi  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Tangazo"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Weka nambari ya AirDesk ya tarakimu 9."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Nambari haikupatikana au huna ruhusa ya kuunganisha."
+
+msgid "Computer not found."
+msgstr "Kompyuta haikupatikana."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Mwenyeji hawezi kutuma video kwa kasi hii ya fremu; inadumisha kasi ya sasa ya fremu"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Mwenyeji hawezi kutuma video kwa kasi ya fremu iliyoombwa; inatumia kasi ya chini ya fremu"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Kasi hii ya fremu inahitaji Pro kwa kila mtazamaji; inadumisha kasi ya sasa ya fremu"
+
+msgid "Allow AirDesk"
+msgstr "Ruhusu AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Buruta AirDesk kwenye orodha"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Dondosha aikoni kwenye orodha ya programu katika System Settings, kisha washa swichi yake."
+
+msgid "More options"
+msgstr "Chaguo zaidi"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Otomatiki huchagua kodeki ambayo vifaa vyote viwili vinaitumia kwenye maunzi: HEVC, kisha AV1, kisha H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Otomatiki"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Imezimwa: kasi ya kuonyesha upya lazima iwe angalau mara 2 ya FPS ya mtiririko"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Imezimwa: video ni kubwa kuliko 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Imezimwa: inahitaji video ya 8-bit SDR"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Imezimwa: FPS ya mtiririko lazima iwe 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Imezimwa: saa ya onyesho haipatikani"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Kompyuta ya mbali inahamia kwenye eneo-kazi la mtumiaji aliyeingia. Inaunganisha tena..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Hadi 4× FPS ya mtiririko"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K au chini · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Imezimwa: video ni kubwa kuliko 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Inatumia LS1 hadi kiendeshi kiikubali"
+
+msgid "Not allowed on this computer:"
+msgstr "Hairuhusiwi kwenye kompyuta hii:"
+
+msgid "keyboard and mouse"
+msgstr "kibodi na kipanya"
+
+msgid "audio"
+msgstr "sauti"
+
+msgid "clipboard"
+msgstr "ubao wa kunakili"
+
+msgid "file transfer"
+msgstr "uhamishaji wa faili"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Baadhi ya vipengee havikuweza kufutwa. Onyesha upya ili uone vilivyobaki."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Kipengee hakikuweza kufutwa. Huenda kimefunguliwa kwenye programu nyingine."
+
+msgid "This folder has too many items for this action."
+msgstr "Folda hii ina vipengee vingi mno kwa kitendo hiki."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Sasisha AirDesk kwenye mwenyeji ili utumie kitendo hiki."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Faili hii si ya maandishi na haiwezi kuhaririwa."
+
+msgid "This file's text encoding is not supported."
+msgstr "Usimbaji wa maandishi wa faili hii hautumiki."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Faili kubwa kuliko MiB 64 haziwezi kuhaririwa."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Baadhi ya herufi haziwezi kuhifadhiwa katika usimbaji wa faili hii."
+
+msgid "Choose a file."
+msgstr "Chagua faili."
+
+msgid "Deleting…"
+msgstr "Inafuta…"
+
+msgid "Deleted"
+msgstr "Imefutwa"
+
+msgid "Deleted {count} items"
+msgstr "Vipengee {count} vimefutwa"
+
+msgid "Duplicating…"
+msgstr "Inarudufisha…"
+
+msgid "Duplicated as {name}"
+msgstr "Imerudufishwa kama {name}"
+
+msgid "Opening…"
+msgstr "Inafungua…"
+
+msgid "Saving…"
+msgstr "Inahifadhi…"
+
+msgid "Saved"
+msgstr "Imehifadhiwa"
+
+msgid "Another file operation is running."
+msgstr "Kitendo kingine cha faili kinaendelea."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Mstari {line}/{lines}, safu {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Bafa ya kukata ni tupu"
+
+msgid "Nothing to undo"
+msgstr "Hakuna cha kutendua"
+
+msgid "Nothing to redo"
+msgstr "Hakuna cha kufanya tena"
+
+msgid "Not found"
+msgstr "Haikupatikana"
+
+msgid "Replaced {count} occurrences"
+msgstr "Matukio {count} yamebadilishwa"
+
+msgid "Enter a line number"
+msgstr "Weka nambari ya mstari"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Dondosha faili kwenye kidirisha cha kompyuta ya mbali ili uzitume."
+
+msgid "Remote computer"
+msgstr "Kompyuta ya mbali"
+
+msgid "This computer"
+msgstr "Kompyuta hii"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Ruhusa ya msimamizi ilikataliwa. Mipangilio ya kuamsha haikubadilishwa."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows bado inatumia mipangilio ya kuamsha. Kagua tena baada ya muda mfupi."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Imeshindwa kubadilisha mipangilio ya kuamsha. Jaribu tena au uiwashe katika Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Ruhusa ya msimamizi ilikataliwa. Huduma haikubadilishwa."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Ruhusa ilikataliwa. Kuanza wakati wa kuingia hakukubadilishwa."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Imeshindwa kusakinisha huduma ya AirDesk. Jaribu tena au sakinisha upya AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Imeshindwa kuondoa huduma ya AirDesk. Jaribu tena."
+
+msgid "Could not change start on login."
+msgstr "Imeshindwa kubadilisha kuanza wakati wa kuingia."
+
+msgid "AirDesk service installed"
+msgstr "Huduma ya AirDesk imesakinishwa"
+
+msgid "AirDesk service removed"
+msgstr "Huduma ya AirDesk imeondolewa"
+
+msgid "Start on login turned on"
+msgstr "Kuanza wakati wa kuingia kumewashwa"
+
+msgid "Start on login turned off"
+msgstr "Kuanza wakati wa kuingia kumezimwa"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Ruhusa ya msimamizi wa Windows ilikataliwa, kwa hivyo sasisho halikusakinishwa. AirDesk haitauliza tena hadi uchague Jaribu tena au uwashe upya AirDesk."
+
+msgid "This computer is already online."
+msgstr "Kompyuta hii tayari iko mtandaoni."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Ombi la kuamsha limewasilishwa kwa kifaa cha AirDesk. Kagua hali ya kompyuta baada ya kuwaka."
+
+msgid "Last device activity"
+msgstr "Shughuli ya mwisho ya kifaa"
+
+msgid "Remote boot"
+msgstr "Kuwasha kwa mbali"
+
+msgid "Unknown"
+msgstr "Haijulikani"
+
+msgid "{ext} file"
+msgstr "Faili ya {ext}"
+
+msgid "{count} items"
+msgstr "Vipengee {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Faili {files} na folda {folders}. Jumla ya ukubwa: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Kompyuta ya mbali imezuia ufikiaji wa folda hii. Kwenye Mac, ruhusu AirDesk katika System Settings → Privacy & Security → Files & Folders (au Full Disk Access) kwenye kompyuta hiyo."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS imezuia ufikiaji wa folda hii. Ruhusu AirDesk katika System Settings → Privacy & Security → Files & Folders (au Full Disk Access), kisha uonyeshe upya."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Ufikiaji wa folda hii umekataliwa kwenye kompyuta hii."
+
+msgid "CCTV view"
+msgstr "Mwonekano wa CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Ondoka kwenye mwonekano wa CCTV"
+
+msgid "{count} computers"
+msgstr "Kompyuta {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Huduma ya kushiriki USB haipatikani."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Kagua kihamishaji cha USB/IP kwenye kompyuta hii."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Hakuna vifaa vya USB vilivyoshirikiwa kwenye kompyuta hii."
+
+msgid "Share a device, then search again."
+msgstr "Shiriki kifaa, kisha utafute tena."
+
+msgid "Shared on this PC"
+msgstr "Vilivyoshirikiwa kwenye kompyuta hii"
+
+msgid "Shared on the remote PC"
+msgstr "Vilivyoshirikiwa kwenye kompyuta ya mbali"
+
+msgid "Send to remote"
+msgstr "Tuma kwa kompyuta ya mbali"
+
+msgid "Use on this PC"
+msgstr "Tumia kwenye kompyuta hii"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Upokeaji wa USB wa mbali haupatikani."
+
+msgid "Searching the remote PC…"
+msgstr "Inatafuta kompyuta ya mbali…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Kushiriki USB kwa mbali hakupatikani."
+
+msgid "Search to check the remote PC."
+msgstr "Tafuta ili kukagua kompyuta ya mbali."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Hakuna vifaa vya USB vilivyoshirikiwa kwenye kompyuta ya mbali."
+
+msgid "Other USB devices on this PC"
+msgstr "Vifaa vingine vya USB kwenye kompyuta hii"
+
+msgid "This PC"
+msgstr "Kompyuta hii"
+
+msgid "Remote PC"
+msgstr "Kompyuta ya mbali"
+
+msgid "Searching this PC…"
+msgstr "Inatafuta kompyuta hii…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Vifaa vingine vya USB kwenye kompyuta ya mbali"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Fungua eneo-kazi la Windows kwenye kompyuta ya mbali."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB ya mbali inahitaji ruhusa za ingizo na uhamishaji wa faili."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Kompyuta ya mbali haitumii ugunduzi wa vifaa vya USB."
+
+msgid "Remote USB search timed out."
+msgstr "Muda wa kutafuta USB ya mbali umeisha."
+
+msgid "Remote USB search failed."
+msgstr "Utafutaji wa USB ya mbali umeshindwa."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Vifaa vilivyounganishwa vinahitaji AirDesk mpya zaidi kwenye kompyuta ya mbali."
+
+msgid "Share a device locally to send it."
+msgstr "Shiriki kifaa kwenye kompyuta ya karibu ili ukitume."
+
+msgid "{count} more USB devices"
+msgstr "Vifaa {count} zaidi vya USB"
+
+msgid "USB devices"
+msgstr "Vifaa vya USB"
+
+msgid "USB device"
+msgstr "Kifaa cha USB"
+
+msgid "Refresh"
+msgstr "Onyesha upya"
+
+msgid "Forwarding"
+msgstr "Inasambaza"
+
+msgid "Release device"
+msgstr "Achilia kifaa"
+
+msgid "This PC → Remote PC"
+msgstr "Kompyuta hii → Kompyuta ya mbali"
+
+msgid "Remote PC → This PC"
+msgstr "Kompyuta ya mbali → Kompyuta hii"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Onyesha upya ili ukague vifaa vya USB kwenye kompyuta hii."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Onyesha upya ili ukague vifaa vya USB kwenye kompyuta ya mbali."
+
+msgid "Share a device, then refresh."
+msgstr "Shiriki kifaa, kisha uonyeshe upya."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Ikiwa haipo, sakinisha USB/IP kwenye kompyuta hii."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Ikiwa haipo, sakinisha USB/IP kwenye kompyuta ya mbali."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Mipangilio → Kuwa mwenyeji → Sakinisha USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Kwenye kompyuta hii, kagua USB/IP katika Mipangilio → Kuwa mwenyeji ili uwashe kushiriki kwa muda."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Kompyuta inayopokea inahitaji USB/IP."
+
+msgid "Share and send"
+msgstr "Shiriki na utume"
+
+msgid "Not shared"
+msgstr "Haijashirikiwa"
+
+msgid "Preparing USB device…"
+msgstr "Inaandaa kifaa cha USB…"
+
+msgid "Reconnect this session"
+msgstr "Unganisha tena kipindi hiki"
+
+msgid "Reconnecting"
+msgstr "Inaunganisha tena"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Mwombe mmiliki ashiriki kwenye kompyuta ya mbali."
+
+msgid "USB permissions required."
+msgstr "Ruhusa za USB zinahitajika."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Ingizo, kibodi, kipanya na uhamishaji wa faili"
+
+msgid "Cancel"
+msgstr "Ghairi"
+
+msgid "Send as mic"
+msgstr "Tuma kama maikrofoni"
+
+msgid "The whole USB device moves."
+msgstr "Kifaa kizima cha USB kinahamishwa."
+
+msgid "Sets the remote default input."
+msgstr "Huweka ingizo chaguomsingi la mbali."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Maikrofoni ya USB imeunganishwa kama ingizo chaguomsingi la mbali."
+
+msgid "Share microphone"
+msgstr "Shiriki maikrofoni"
+
+msgid "Stop sharing microphone"
+msgstr "Acha kushiriki maikrofoni"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Inashiriki maikrofoni hii na kompyuta ya mbali."
+
+msgid "Microphone sharing stopped."
+msgstr "Kushiriki maikrofoni kumesimama."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Kagua upokeaji wa maikrofoni kwenye mwenyeji. Windows inahitaji AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Sasisha AirDesk kwenye mwenyeji ili ushiriki maikrofoni yako."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Kushiriki maikrofoni kunahitaji ruhusa ya sauti."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Kagua maikrofoni yako na ruhusa zake za faragha."
+
+msgid "Checking the remote microphone…"
+msgstr "Inakagua maikrofoni ya mbali…"
+
+msgid "Host microphone unavailable"
+msgstr "Maikrofoni ya mwenyeji haipatikani"
+
+msgid "Host microphone ready"
+msgstr "Maikrofoni ya mwenyeji iko tayari"
+
+msgid "USB audio"
+msgstr "Sauti ya USB"
+
+msgid "USB/IP setup required"
+msgstr "Usanidi wa USB/IP unahitajika"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Chagua kifaa ili usanidi USB/IP kwenye kompyuta hii."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Ungependa kusanidi USB/IP na kushiriki kifaa hiki?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk itafungua usanidi wa USB/IP kwa idhini ya msimamizi, kisha ishiriki kifaa hiki. Usanidi unaweza kuwasha upya vitovu vya USB na kubadilisha huduma ya kushiriki ianze inapohitajika."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Vitendaji vyote vya sauti vinahamishwa pamoja. Ikiwa maikrofoni haijachaguliwa kiotomatiki, ichague katika Sound → Input kwenye kompyuta ya mbali."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Kushiriki USB kunaisha kipindi hiki kinapotenganishwa. Kifaa hakipatikani kwenye kompyuta ya karibu kinapotumika kwa mbali."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Sauti ya USB imeunganishwa. Chagua maikrofoni katika Sound → Input kwenye kompyuta ya mbali."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk haikuweza kuthibitisha usbipd-win 5.3.0. Kagua toleo lake, sahihi na folda ya usakinishaji."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Washa upya Windows ili ukamilishe usanidi wa USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control imezuia usanidi wa USB/IP. Wasiliana na msimamizi wako."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Usanidi wa USB/IP umeshindwa. Kagua USB/IP katika Mipangilio → Kuwa mwenyeji."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Kushiriki USB kwa muda bado kumezimwa. Funga miunganisho mingine ya USB/IP na ukague mipangilio ya huduma na ngome."
+
+msgid "Device"
+msgstr "Kifaa"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Kifaa hiki kitabaki kimeshirikiwa baada ya kipindi kuisha. Kompyuta nyingine zinazoweza kufikia huduma ya USB/IP zinaweza pia kukifikia. Kifaa hakipatikani kwenye kompyuta ya karibu kinapotumika kwa mbali."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Ili kuacha kushiriki, thibitisha kitambulisho cha basi kwa usbipd list na uendeshe amri hii kama msimamizi:"
+
+msgid "USB sharing was cancelled."
+msgstr "Kushiriki USB kumeghairiwa."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Kifaa cha USB kimebadilika. Onyesha upya orodha na ujaribu tena."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Kushiriki USB kumeshindwa. Kagua huduma ya USB/IP na uonyeshe upya orodha."
+
+msgid "This USB device is already in use"
+msgstr "Kifaa hiki cha USB tayari kinatumika"
+
+msgid "The host USB connection limit was reached"
+msgstr "Kikomo cha miunganisho ya USB ya mwenyeji kimefikiwa"
+
+msgid "This USB session is already open"
+msgstr "Kipindi hiki cha USB tayari kimefunguliwa"
+
+msgid "The USB device check timed out"
+msgstr "Muda wa ukaguzi wa kifaa cha USB umeisha"
+
+msgid "USB/IP device check could not start"
+msgstr "Ukaguzi wa kifaa cha USB/IP haukuweza kuanza"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Kagua USB/IP kwenye kompyuta inayopokea na uonyeshe upya orodha."
+
+msgid "USB device connection stopped"
+msgstr "Muunganisho wa kifaa cha USB umesimama"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Imeshindwa kuunganisha tena kifaa cha USB. Onyesha upya orodha na ujaribu tena."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Ombi la kushiriki USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Kagua ombi kwenye dirisha kuu la AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Usanidi wa maikrofoni unahitajika"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Sakinisha kiendeshi cha USB/IP kutoka dirisha kuu la AirDesk ili upokee sauti ya maikrofoni."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Kiendeshi cha upokeaji cha USB/IP hakipo"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Fungua dirisha kuu la AirDesk na usakinishe kiendeshi ili upokee vifaa vya USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Kushiriki USB"
+
+msgid "The USB share request was not approved."
+msgstr "Ombi la kushiriki USB halikuidhinishwa."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Imeshindwa kuunganisha kifaa cha USB cha mbali. Kagua menyu ya USB katika AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Muunganisho wa kifaa cha USB umeombwa"
+
+msgid "USB device disconnected"
+msgstr "Kifaa cha USB kimetenganishwa"
+
+msgid "USB device connected"
+msgstr "Kifaa cha USB kimeunganishwa"
+
+msgid "USB device connection timed out"
+msgstr "Muda wa muunganisho wa kifaa cha USB umeisha"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Tenganisha kifaa cha USB kilichopo ili uunganishe kingine"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Tafuta tena; kifaa hiki cha USB hakishirikiwi tena chini ya kitambulisho hicho"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP inahitaji uanachama wa Pro na ruhusa zilizowashwa za kibodi, kipanya na uhamishaji wa faili"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Uhamishaji wa USB/IP unahitaji eneo-kazi la Windows linalotumika"
+
+msgid "USB/IP export is no longer available"
+msgstr "Uhamishaji wa USB/IP haupatikani tena"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP haiko tayari"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Kifaa hiki cha USB tayari kimeunganishwa au kinaunganishwa"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Subiri kifaa cha awali cha USB kimalize kutenganishwa"
+
+msgid "Administrator permission was declined."
+msgstr "Ruhusa ya msimamizi ilikataliwa."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Haiwezi kutambua kompyuta inayopokea."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Huenda kushiriki bado kumewashwa. Kagua orodha ya vifaa vya USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Usambazaji umeghairiwa. Kagua kama kushiriki USB bado kumewashwa."
+
+msgid "Remote volume"
+msgstr "Sauti ya mbali"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Sogeza juu"
+
+msgid "Scroll down"
+msgstr "Sogeza chini"
+
+msgid "Menu"
+msgstr "Menyu"
+
+msgid "Show"
+msgstr "Onyesha"
+
+msgid "Absolute mouse mode"
+msgstr "Hali ya kipanya kamili"
+
+msgid "Automatic"
+msgstr "Otomatiki"
+
+msgid "Exit fullscreen"
+msgstr "Ondoka kwenye skrini nzima"
+
+msgid "Hide log"
+msgstr "Ficha kumbukumbu"
+
+msgid "Hide toolbar"
+msgstr "Ficha upau wa vidhibiti"
+
+msgid "Keyboard and navigation"
+msgstr "Kibodi na urambazaji"
+
+msgid "Next"
+msgstr "Inayofuata"
+
+msgid "Previous"
+msgstr "Iliyotangulia"
+
+msgid "Recent apps"
+msgstr "Programu za hivi karibuni"
+
+msgid "Refresh Android screen"
+msgstr "Onyesha upya skrini ya Android"
+
+msgid "Show all windows"
+msgstr "Onyesha madirisha yote"
+
+msgid "Source size"
+msgstr "Ukubwa wa chanzo"
+
+msgid "Stream resolution"
+msgstr "Mwonekano wa mtiririko"
+
+msgid "Host video total"
+msgstr "Jumla ya video ya mwenyeji"
+
+msgid "Host capture"
+msgstr "Kunasa kwa mwenyeji"
+
+msgid "Host encode"
+msgstr "Usimbaji wa mwenyeji"
+
+msgid "Host video frame time"
+msgstr "Muda wa fremu ya video ya mwenyeji"
+
+msgid "Client video total"
+msgstr "Jumla ya video ya kiteja"
+
+msgid "Client decode"
+msgstr "Usimbuaji wa kiteja"
+
+msgid "Client video frame time"
+msgstr "Muda wa fremu ya video ya kiteja"
+
+msgid "Network latency"
+msgstr "Muda wa kusubiri wa mtandao"
+
+msgid "Host audio total"
+msgstr "Jumla ya sauti ya mwenyeji"
+
+msgid "Host audio encode"
+msgstr "Usimbaji wa sauti wa mwenyeji"
+
+msgid "Host audio frame time"
+msgstr "Muda wa fremu ya sauti ya mwenyeji"
+
+msgid "Client audio total"
+msgstr "Jumla ya sauti ya kiteja"
+
+msgid "Client audio decode"
+msgstr "Usimbuaji wa sauti wa kiteja"
+
+msgid "Client audio frame time"
+msgstr "Muda wa fremu ya sauti ya kiteja"
+
+msgid "AirDesk packet metrics"
+msgstr "Vipimo vya pakiti vya AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Omba kuchapisha PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Chagua PDF ya kuchapisha kwenye {host}"
+
+msgid "Send to remote printer"
+msgstr "Tuma kwa printa ya mbali"
+
+msgid "PDF documents"
+msgstr "Hati za PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF si sahihi au imebadilika. Chagua PDF ya karibu ya hadi MiB 256."
+
+msgid "A PDF print job is already in progress."
+msgstr "Kazi ya kuchapisha PDF tayari inaendelea."
+
+msgid "Could not open the PDF chooser."
+msgstr "Imeshindwa kufungua kiteuzi cha PDF."
+
+msgid "PDF print request queued."
+msgstr "Ombi la kuchapisha PDF limewekwa foleni."
+
+msgid "PDF print request failed."
+msgstr "Ombi la kuchapisha PDF limeshindwa."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Uchapishaji wa mbali haupatikani kwa kipindi hiki."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF ya mbali"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF imewasilishwa kwa lango la uchapishaji la mwenyeji."
+
+msgid "Printing was cancelled on the host."
+msgstr "Uchapishaji umeghairiwa kwenye mwenyeji."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Uwasilishaji wa uchapishaji wa PDF haujathibitishwa. Kagua foleni ya uchapishaji ya mwenyeji kabla ya kujaribu tena."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF imekabidhiwa kwa kishughulikia uchapishaji cha mwenyeji."
+
+msgid "No PDF was selected."
+msgstr "Hakuna PDF iliyochaguliwa."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF imehifadhiwa kwenye mwenyeji. Uchapishaji haukuanza."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Picha ya skrini imehifadhiwa: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Picha ya skrini imeshindwa: haikuweza kunasa fremu ya sasa"
+
+msgid "Could not save the screenshot."
+msgstr "Imeshindwa kuhifadhi picha ya skrini."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Imeshindwa kuthibitisha picha ya skrini iliyohifadhiwa."
+
+msgid "Could not save the screenshot details."
+msgstr "Imeshindwa kuhifadhi maelezo ya picha ya skrini."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Imeshindwa kunakili picha ya skrini kwenye ubao wa kunakili."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Picha ya skrini imenakiliwa kwenye ubao wa kunakili"
+
+msgid "Could not open the captures folder."
+msgstr "Imeshindwa kufungua folda ya zilizonaswa."
+
+msgid "Captures folder opened"
+msgstr "Folda ya zilizonaswa imefunguliwa"
+
+msgid "Recording started: {folder}"
+msgstr "Kurekodi kumeanza: {folder}"
+
+msgid "Recording stopped"
+msgstr "Kurekodi kumesimama"
+
+msgid "Recording disabled by host policy"
+msgstr "Kurekodi kumezimwa na sera ya mwenyeji"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Kurekodi kumesimama: kikomo cha diski kimezidi"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Kurekodi kumesimama: haikuweza kuhifadhi fremu"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Kurekodi kumesimama: haikuweza kuandika faili ya video"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Ingizo la mbali halipatikani. Kagua ufikiaji wa akaunti hii kwa /dev/uinput. AirDesk hujaribu tena kila sekunde 5."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Ingizo la mbali halipatikani. Kagua kwamba moduli ya uinput imepakiwa. AirDesk hujaribu tena kila sekunde 5."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Ingizo la mbali halipatikani. Kagua ufikiaji wa onyesho la X11. AirDesk hujaribu tena kila sekunde 5."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Ingizo la mbali halipatikani. AirDesk hujaribu tena kila sekunde 5."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Njia hii ya ingizo la mbali haipatikani. Kagua mipangilio ya ingizo na toleo lililosakinishwa."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Haiwezi kutuma ulichodondosha: chagua hadi faili 256 zenye njia sahihi."
+
+msgid "Unable to read the dropped file path."
+msgstr "Haiwezi kusoma njia ya faili iliyodondoshwa."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "kipindi cha kompyuta cha Pro kilichounganishwa kinahitajika kwa muhtasari wa skrini"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "mwenyeji hajathibitisha uwezo wa muhtasari wa skrini"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Ukubwa wa chanzo cha muhtasari wa skrini haupatikani"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Subiri muhtasari wa awali wa skrini urejeshe mtiririko wake"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Subiri mabadiliko ya sasa ya onyesho kabla ya kufungua muhtasari wa skrini"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Muda wa kurejesha mtiririko wa muhtasari wa skrini umeisha; mipangilio iliyohifadhiwa imedumishwa"
+
+msgid "Monitor overview source request timed out"
+msgstr "Muda wa ombi la chanzo cha muhtasari wa skrini umeisha"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Urejeshaji wa mtiririko wa muhtasari wa skrini umeshindwa: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Muhtasari wa skrini haukuweza kurejesha mtiririko; mipangilio iliyohifadhiwa imedumishwa"
+
+msgid "Monitor overview window is not ready"
+msgstr "Dirisha la muhtasari wa skrini haliko tayari"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Subiri fremu ya kwanza ya video kabla ya kufungua muhtasari wa skrini"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Ingizo la muhtasari wa skrini halikuweza kuanzishwa"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Mtiririko wa muhtasari wa skrini umeshindwa: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Muhtasari wa skrini unasubiri mwenyeji arejeshe mtiririko"
+
+msgid "No video"
+msgstr "Hakuna video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Kushiriki skrini hakukuidhinishwa. Tenganisha vipindi vyote vya mbali, kisha uunganishe tena na uruhusu kushiriki kwenye kompyuta hii."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Kushiriki skrini kumeisha. Tenganisha vipindi vyote vya mbali na uunganishe tena ili uombe kushiriki tena."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Muda wa ombi la kushiriki skrini umeisha. Tenganisha vipindi vyote vya mbali na uunganishe tena ili ujaribu tena."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Kushiriki dirisha hakupatikani. Kagua kwamba eneo-kazi lako linatumia kushiriki dirisha moja."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Kushiriki skrini hakupatikani. Kagua huduma ya kushiriki eneo-kazi, kisha utenganishe vipindi vyote vya mbali na uunganishe tena."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Imehifadhiwa katika Downloads/AirDesk. Ubao wa kunakili haujabadilika."
+
+msgid "Client GPU display"
+msgstr "Onyesho la GPU la kiteja"
+
+msgid "Current / limit"
+msgstr "Ya sasa / kikomo"
+
+msgid "Pending data"
+msgstr "Data inayosubiri"
+
+msgid "In flight"
+msgstr "Zinazosafirishwa"
+
+msgid "Packet loss"
+msgstr "Upotevu wa pakiti"
+
+msgid "Sent / received"
+msgstr "Zilizotumwa / zilizopokelewa"
+
+msgid "Save logs here"
+msgstr "Hifadhi kumbukumbu hapa"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Imeshindwa kuhifadhi kumbukumbu. Chagua folda ya faragha unayomiliki."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF imefika kutoka kompyuta ya mbali."
+
+msgid "Print on this computer…"
+msgstr "Chapisha kwenye kompyuta hii…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF imewasilishwa kwa lango la uchapishaji la karibu."
+
+msgid "Local printing was cancelled."
+msgstr "Uchapishaji wa karibu umeghairiwa."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Uwasilishaji wa uchapishaji haujathibitishwa. Kagua foleni ya uchapishaji ya karibu kabla ya kujaribu tena."
+
+msgid "USB forwarding unavailable"
+msgstr "Usambazaji wa USB haupatikani"
+
+msgid "USB list unavailable"
+msgstr "Orodha ya USB haipatikani"
+
+msgid "No local USB devices"
+msgstr "Hakuna vifaa vya USB vya karibu"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Mipangilio → USB/IP → Sakinisha USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Kwenye kompyuta hii, fungua Mipangilio → USB/IP ili uwashe kushiriki kwa muda."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Usanidi wa USB/IP umeshindwa. Kagua hali katika Mipangilio → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Imeshindwa kuthibitisha uwasilishaji"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Kagua Downloads/AirDesk kwenye kompyuta ya mbali kabla ya kutuma tena."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Skr"
+
+msgid "Screen"
+msgstr "Skrini"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Mb"
+
+msgid "Front"
+msgstr "Mbele"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Ny"
+
+msgid "Rear"
+msgstr "Nyuma"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Rudi"
+
+msgid "Refresh video"
+msgstr "Onyesha upya video"
+
+msgid "View only"
+msgstr "Kutazama pekee"
+
+msgid "Select a text field before typing."
+msgstr "Chagua sehemu ya maandishi kabla ya kuandika."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Maandishi hutumwa yanapothibitishwa kwenye Mac yako."
+
+msgid "Two-way transfer limit"
+msgstr "Kikomo cha uhamishaji wa pande mbili"
+
+msgid "File transfer limit"
+msgstr "Kikomo cha uhamishaji wa faili"
+
+msgid "Remote printing for this session"
+msgstr "Uchapishaji wa mbali kwa kipindi hiki"
+
+msgid "Allow automatic local printing"
+msgstr "Ruhusu uchapishaji wa kiotomatiki wa karibu"
+
+msgid "Video source"
+msgstr "Chanzo cha video"
+
+msgid "Front camera"
+msgstr "Kamera ya mbele"
+
+msgid "Rear camera"
+msgstr "Kamera ya nyuma"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Ingizo la mbali limesitishwa. Rudi kwenye eneo-kazi la Windows kwenye mwenyeji."
+
+msgid "The Windows desktop is active again."
+msgstr "Eneo-kazi la Windows linatumika tena."
+
+msgid "The stream resolution change got no response."
+msgstr "Mabadiliko ya mwonekano wa utiririshaji hayakupata jibu."
+
+msgid "Could not change the stream resolution."
+msgstr "Imeshindwa kubadilisha mwonekano wa utiririshaji."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Hali ya kipanya ya padi ya michezo imewashwa"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Hali ya kipanya ya padi ya michezo imezimwa"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Imeshindwa kubadili video. Angalia ruhusa na upatikanaji wa kamera ya simu."
+
+msgid "Reboot PC"
+msgstr "Washa upya"
+
+msgid "Restart remote PC"
+msgstr "Washa upya kompyuta ya mbali"
+
+msgid "Running tasks will be closed."
+msgstr "Kazi zinazoendeshwa zitafungwa."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Muda wa matumizi unaendelea kuhesabiwa inapowashwa upya."
+
+msgid "Restart and reconnect"
+msgstr "Washa upya na uunganishe tena"
+
+msgid "Re:PC remote screen"
+msgstr "Skrini ya mbali ya Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Ungependa kumruhusu mtumiaji wa mbali aendeshe amri za msimamizi kwa kipindi hiki?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Bofya Ruhusu kwenye kompyuta hii au ubonyeze F8 kwenye kibodi yake. Windows itaomba idhini ya msimamizi."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Ikiendelea kushindwa, huenda mojawapo ya mitandao hairuhusu miunganisho ya moja kwa moja: jaribu mtandao mwingine kama vile mtandao-hewa wa simu, au washa IPv6 au UPnP kwenye kipanga njia."

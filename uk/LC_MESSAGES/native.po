@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Підтвердження виводу"
+
+msgid "10-bit applied"
+msgstr "10 біт застосовано"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Оновіть програму на хості, щоб використовувати 10 біт."
+
+msgid "Checking both devices"
+msgstr "Перевірка обох пристроїв"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Спочатку виберіть HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Цей пристрій не може декодувати чи виводити 10 біт"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Хост не може кодувати 10 біт"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 біт недоступні в цьому підключенні."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 біт не застосовано · виберіть, щоб повторити."
+
+msgid "Current output: 8-bit"
+msgstr "Поточний вивід: 8 біт"
+
+msgid "Waiting for video output"
+msgstr "Очікування виводу відео"
+
+msgid "Active"
+msgstr "Активно"
+
+msgid "Waiting"
+msgstr "Очікування"
+
+msgid "Experimental"
+msgstr "Експериментально"
+
+msgid "Upscaling"
+msgstr "Масштабування"
+
+msgid "Only when window > video size"
+msgstr "Лише коли вікно > розміру відео"
+
+msgid "Frame interpolation"
+msgstr "Інтерполяція кадрів"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Частота дисплея має перевищувати FPS потоку"
+
+msgid "Up to 2× stream FPS"
+msgstr "До 2× FPS потоку"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Потрібне джерело 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Чекає на переважно статичному екрані"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p або нижче · 8-біт SDR"
+
+msgid "May add display latency."
+msgstr "Може додати затримку дисплея."
+
+msgid "Color format"
+msgstr "Формат кольору"
+
+msgid "Unavailable"
+msgstr "Недоступно"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "Для 4:4:4 потрібна апаратна підтримка з обох сторін."
+
+msgid "Color depth"
+msgstr "Глибина кольору"
+
+msgid "8-bit color"
+msgstr "8-бітний колір"
+
+msgid "10-bit color (SDR)"
+msgstr "10-бітний колір (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Цей дисплей не зміг використати бажаний формат кольору. Перемкнено на 8 біт 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Цей дисплей транслюється у 8 бітах 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Не вдалося перейти на цей дисплей у 8 бітах 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Не вдалося перейти на цей дисплей."
+
+msgid "Pending"
+msgstr "Очікується"
+
+msgid "Applied"
+msgstr "Застосовано"
+
+msgid "Requested"
+msgstr "Запитано"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Обидва пристрої · лише HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Перш ніж змінювати кодек чи 4:4:4, виберіть 8 біт."
+
+msgid "Receive clipboard files"
+msgstr "Отримати файли з буфера обміну"
+
+msgid "Connected team members"
+msgstr "Підключені учасники команди"
+
+msgid "This connection has no team context"
+msgstr "Це підключення не має контексту команди"
+
+msgid "No other team members are connected"
+msgstr "Інші учасники команди не підключені"
+
+msgid " · Overview"
+msgstr " · Огляд"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Fit"
+msgstr "Підігнати"
+
+msgid "Fit to view"
+msgstr "Вмістити у вікно"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Close overview"
+msgstr "Закрити огляд"
+
+msgid "Display"
+msgstr "Дисплей"
+
+msgid " · Waiting"
+msgstr " · Очікування"
+
+msgid " · View only"
+msgstr " · Лише перегляд"
+
+msgid " · Active"
+msgstr " · Активний"
+
+msgid "Focus  ↗"
+msgstr "Фокус  ↗"
+
+msgid "Mute remote audio"
+msgstr "Вимкнути віддалений звук"
+
+msgid "Unmute remote audio"
+msgstr "Увімкнути віддалений звук"
+
+msgid "Hide stats"
+msgstr "Сховати статистику"
+
+msgid "Native resolution"
+msgstr "Рідна роздільна здатність"
+
+msgid "Resolution"
+msgstr "Роздільна здатність"
+
+msgid "Frame rate"
+msgstr "Частота кадрів"
+
+msgid "Displays"
+msgstr "Дисплеї"
+
+msgid " online"
+msgstr " у мережі"
+
+msgid "Switch here · new window on the right"
+msgstr "Перемкнути тут · нове вікно праворуч"
+
+msgid "Select a display in this window."
+msgstr "Виберіть дисплей у цьому вікні."
+
+msgid "Monitor overview"
+msgstr "Огляд моніторів"
+
+msgid "Add virtual display"
+msgstr "Додати віртуальний дисплей"
+
+msgid "Add only"
+msgstr "Лише додати"
+
+msgid "Add VDD in new window"
+msgstr "Додати VDD у новому вікні"
+
+msgid "New window"
+msgstr "Нове вікно"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Виберіть ID віртуального дисплея, доданого цим підключенням."
+
+msgid "Remove virtual display"
+msgstr "Видалити віртуальний дисплей"
+
+msgid "Refresh displays"
+msgstr "Оновити дисплеї"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Додаткові вікна дисплеїв доступні з Pro."
+
+msgid "Organization & contract"
+msgstr "Організація та договір"
+
+msgid "Devices & team"
+msgstr "Пристрої та команда"
+
+msgid "My account"
+msgstr "Мій обліковий запис"
+
+msgid "Find USB devices"
+msgstr "Знайти USB-пристрої"
+
+msgid "Exported on this PC"
+msgstr "Експортовано на цьому ПК"
+
+msgid "Not available yet"
+msgstr "Ще недоступно"
+
+msgid "Connected"
+msgstr "Підключено"
+
+msgid "Connecting"
+msgstr "Підключення"
+
+msgid "Connect"
+msgstr "Підключитися"
+
+msgid "Disconnect USB device"
+msgstr "Відключити USB-пристрій"
+
+msgid "Organization"
+msgstr "Організація"
+
+msgid "My computers"
+msgstr "Мої комп’ютери"
+
+msgid "Team computers · members · roles"
+msgstr "Комп’ютери команди · учасники · ролі"
+
+msgid "Seats · plan · billing"
+msgstr "Місця · план · оплата"
+
+msgid "Plan & billing"
+msgstr "План і оплата"
+
+msgid "Available with Pro"
+msgstr "Доступно з Pro"
+
+msgid "Multiple display windows"
+msgstr "Кілька вікон дисплеїв"
+
+msgid "4:4:4 color"
+msgstr "Колір 4:4:4"
+
+msgid "Screen recording"
+msgstr "Запис екрана"
+
+msgid "Explore Pro"
+msgstr "Функції Pro"
+
+msgid "Available with Teams"
+msgstr "Доступно з Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · керування командою"
+
+msgid "Contract support"
+msgstr "Підтримка за договором"
+
+msgid "Deployment & support"
+msgstr "Розгортання та підтримка"
+
+msgid "Support is subject to your contract."
+msgstr "Підтримка залежить від вашого договору."
+
+msgid "Send shortcut"
+msgstr "Надіслати комбінацію"
+
+msgid "Task Manager"
+msgstr "Диспетчер завдань"
+
+msgid "More tools"
+msgstr "Інші інструменти"
+
+msgid "Show log"
+msgstr "Показати журнал"
+
+msgid "Open captures folder"
+msgstr "Відкрити папку записів"
+
+msgid "Video codec"
+msgstr "Відеокодек"
+
+msgid "Statistics fields"
+msgstr "Поля статистики"
+
+msgid "On"
+msgstr "Увімк."
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "Quick settings"
+msgstr "Швидкі налаштування"
+
+msgid "2× interpolated"
+msgstr "2× інтерпольовано"
+
+msgid "Custom"
+msgstr "Власне"
+
+msgid "Native sends the display's original pixels."
+msgstr "«Рідна» надсилає оригінальні пікселі дисплея."
+
+msgid "Bitrate limit"
+msgstr "Обмеження бітрейту"
+
+msgid "Clipboard transfer rate"
+msgstr "Швидкість передавання буфера"
+
+msgid "Video quality"
+msgstr "Якість зображення"
+
+msgid "Bitrate"
+msgstr "Бітрейт"
+
+msgid "Input & audio"
+msgstr "Введення та звук"
+
+msgid "Mouse mode"
+msgstr "Режим миші"
+
+msgid "Absolute"
+msgstr "Абсолютний"
+
+msgid "Relative"
+msgstr "Відносний"
+
+msgid "Muted"
+msgstr "Без звуку"
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Privacy mode"
+msgstr "Режим приватності"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Сховати екран хоста · локальне введення дозволено"
+
+msgid "Hide host screen · block local input"
+msgstr "Сховати екран хоста · заблокувати локальне введення"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Локальне зняття: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Спільний доступ до файлів буфера"
+
+msgid "Send clipboard files"
+msgstr "Надіслати файли з буфера"
+
+msgid "File transfer list"
+msgstr "Список передавань файлів"
+
+msgid "File transfer rate"
+msgstr "Швидкість передавання файлів"
+
+msgid "Capture & statistics"
+msgstr "Записи та статистика"
+
+msgid "Stop recording"
+msgstr "Зупинити запис"
+
+msgid "Record screen"
+msgstr "Записати екран"
+
+msgid "Copy screen"
+msgstr "Копіювати екран"
+
+msgid "Capture screen"
+msgstr "Знімок екрана"
+
+msgid "Hide statistics"
+msgstr "Сховати статистику"
+
+msgid "Show statistics"
+msgstr "Показати статистику"
+
+msgid "More tools · statistics fields"
+msgstr "Інші інструменти · поля статистики"
+
+msgid "Fullscreen"
+msgstr "Повний екран"
+
+msgid "Disconnect"
+msgstr "Відключитися"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Вимк."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Для роздільної здатності понад 1080p, частоти кадрів понад 60 FPS і 4:4:4 потрібна участь Pro"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Не вдалося відкрити браузер. Спробуйте кнопку перевірки безпеки ще раз."
+
+msgid "Could not open browser. URL: "
+msgstr "Не вдалося відкрити браузер. URL: "
+
+msgid "Connected computer"
+msgstr "Підключений комп’ютер"
+
+msgid "Terminal"
+msgstr "Термінал"
+
+msgid "File explorer"
+msgstr "Провідник файлів"
+
+msgid "Remote automation"
+msgstr "Віддалена автоматизація"
+
+msgid "Remote tools"
+msgstr "Віддалені інструменти"
+
+msgid "Default display"
+msgstr "Типовий дисплей"
+
+msgid "Display "
+msgstr "Дисплей "
+
+msgid " · Connected"
+msgstr " · Підключено"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Очікування, доки служба хоста Windows зареєструє цей комп’ютер."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Не вдалося зберегти налаштування спільного доступу цього комп’ютера."
+
+msgid "Could not save debug mode."
+msgstr "Не вдалося зберегти режим налагодження."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Не вдалося зберегти мову програми. Спробуйте ще раз."
+
+msgid "Auto (account)"
+msgstr "Авто (обліковий запис)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Комбінації хоста недоступні. Щоб завершити вхідні віддалені підключення, скористайтеся «Припинити доступ»."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Комбінації хоста недоступні. Спробуйте іншу комбінацію клавіш або перевірте системні дозволи."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Не вдалося почати захоплення комбінації. Спробуйте ще раз."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Передавання файлів уже триває. Спробуйте ще раз, коли воно завершиться."
+
+msgid "Failed stage: "
+msgstr "Етап помилки: "
+
+msgid "Reason: "
+msgstr "Причина: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Процес не повідомив докладної причини."
+
+msgid "Next step: "
+msgstr "Наступний крок: "
+
+msgid "Error code: "
+msgstr "Код помилки: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Оскільки вихідне віддалене підключення не використовувалося 30 днів, цей комп’ютер працює лише як хост. Увійдіть тут знову, щоб підключатися до інших комп’ютерів. Вхідні підключення залишаються доступними."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Не вдалося відкрити папку записів: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Віддалені налаштування неправильні"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Не вдалося надіслати зміну налаштувань у деякі віддалені вікна"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Налаштування віддалених вікон збігаються: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Налаштування віддалених вікон відхилено: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Не вдалося підтвердити, чи застосовано бітрейт віддаленого вікна: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Хост застосував інше обмеження бітрейту: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Підтвердження налаштувань віддалених вікон: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Налаштування віддалених вікон збігаються: {counts} — незбіжні вікна очікують, відхилені або потребують перепідключення. Кожна панель показує свої поточні значення"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Підключення з двома моніторами доступне в планах Pro та вище"
+
+msgid "Could not read network adapters."
+msgstr "Не вдалося прочитати мережеві адаптери."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Потрібен дозвіл адміністратора. Спробуйте «Дозволити» ще раз."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Віддалене ввімкнення готове · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe wake також може потребувати ввімкнення в BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Посилання на встановлення надіслано на email облікового запису."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Не вдалося надіслати посилання на встановлення. Спробуйте пізніше."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Не вдалося зберегти ваш вибір. Звітування не ввімкнено. Спробуйте ще раз."
+
+msgid "Could not open browser: {url}"
+msgstr "Не вдалося відкрити браузер: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Дозвольте AirDesk доступ до спеціальних можливостей у налаштуваннях macOS, щоб використовувати комбінації хоста."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Комбінації хоста в macOS підтримують функціональні клавіші F1–F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Не вдалося зареєструвати комбінації хоста. Перевірте дозволи операційної системи та спробуйте ще раз."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Ця комбінація вже використовується. Виберіть іншу."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Операційна система зарезервувала цю комбінацію. Виберіть іншу."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Не вдалося зберегти налаштування комбінацій. Спробуйте ще раз."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Додайте до клавіші Ctrl, Alt або Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Не вдалося застосувати комбінацію. Виберіть іншу."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Очищення попереднього екрана зависло. Нові підключення екрана тимчасово недоступні; сеанси введення та термінала доступні."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Не вдалося виконати дію. Перевірте підключення та системні дозволи й спробуйте ще раз."
+
+msgid "Authenticated user"
+msgstr "Автентифікований користувач"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Віддалене підключення"
+
+msgid "AirDesk remote access has started."
+msgstr "Віддалений доступ AirDesk розпочато."
+
+msgid "A remote connection has started."
+msgstr "Почалося віддалене підключення."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Натисніть {shortcut} на цьому ПК, щоб завершити всі віддалені підключення."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Комп’ютер: {computer}\nКористувач: {account}"
+
+msgid "Dismiss"
+msgstr "Закрити"
+
+msgid "Restart"
+msgstr "Перезапуск"
+
+msgid "Start when the computer starts"
+msgstr "Запускати під час запуску комп’ютера"
+
+msgid "Quit"
+msgstr "Вийти"
+
+msgid "Turn off host service"
+msgstr "Вимкнути службу хоста"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — хост працює"
+
+msgid "Choose up to 16 files per send."
+msgstr "Виберіть до 16 файлів за одне надсилання."
+
+msgid "Loading…"
+msgstr "Завантаження…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Використайте допустиму назву без / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Спочатку відкрийте папку."
+
+msgid "There is nothing to send here."
+msgstr "Тут немає чого надсилати."
+
+msgid "Created"
+msgstr "Створено"
+
+msgid "Renamed"
+msgstr "Перейменовано"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Не вдалося завантажити це розташування. Перевірте шлях і дозволи хоста."
+
+msgid "Preparing files…"
+msgstr "Підготовка файлів…"
+
+msgid "Preparing download…"
+msgstr "Підготовка завантаження…"
+
+msgid "Downloading…"
+msgstr "Завантаження…"
+
+msgid "File sent"
+msgstr "Файл надіслано"
+
+msgid "Transfer skipped"
+msgstr "Передавання пропущено"
+
+msgid "The source and destination are the same item."
+msgstr "Джерело та місце призначення — той самий елемент."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Метадані папки перевищують 16 МіБ. Надсилайте меншими групами."
+
+msgid "There is not enough free space at the destination."
+msgstr "На місці призначення недостатньо вільного місця."
+
+msgid "Available space unknown"
+msgstr "Вільний обсяг невідомий"
+
+msgid "free"
+msgstr "вільно"
+
+msgid "Download complete"
+msgstr "Завантаження завершено"
+
+msgid "Cancelling…"
+msgstr "Скасування…"
+
+msgid "Transfer cancelled"
+msgstr "Передавання скасовано"
+
+msgid "Connection ended"
+msgstr "Підключення завершено"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Quick access"
+msgstr "Швидкий доступ"
+
+msgid "Use a shorter file name filter."
+msgstr "Використайте коротший фільтр назви файлу."
+
+msgid "Home"
+msgstr "Головна"
+
+msgid "Desktop"
+msgstr "Робочий стіл"
+
+msgid "Documents"
+msgstr "Документи"
+
+msgid "Downloads"
+msgstr "Завантаження"
+
+msgid "Pictures"
+msgstr "Зображення"
+
+msgid "Music"
+msgstr "Музика"
+
+msgid "Videos"
+msgstr "Відео"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Файл із такою назвою вже існує. Виберіть іншу."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Доступ до файлів недоступний. Перевірте дозволи хоста й відкрийте сеанс знову."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Доступ до цієї папки заборонено. Дозвольте доступ до файлів на хості та спробуйте ще раз."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Джерело змінилося під час передавання. Надішліть ще раз."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Оновіть AirDesk на обох пристроях, щоб перевіряти передавання файлів."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Перевірка файлу не вдалася. Файл призначення не замінено; спробуйте ще раз."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Не вдалося прочитати файл для перевірки. Перевірте доступ і спробуйте ще раз."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Хост не підтвердив доступ до файлів. Оновіть обидва комп’ютери та перевірте дозволи хоста."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Символічні посилання не підтримуються. Виберіть оригінальну папку."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Помилка передавання файлу. Перевірте розташування, дозволи та вільне місце."
+
+msgid "Original preserved at: {detail}"
+msgstr "Оригінал збережено в: {detail}"
+
+msgid "Sending {name}"
+msgstr "Надсилання {name}"
+
+msgid "Attention"
+msgstr "Увага"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Введення перевищує 16 КіБ і не було надіслано."
+
+msgid "Closing"
+msgstr "Закриття"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Не вдається ініціалізувати вікно термінала."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Введення не поставлено в чергу. Закрийте сеанс і відкрийте знову."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Не вдається надіслати розмір термінала. Закрийте сеанс і відкрийте знову."
+
+msgid "Unable to send terminal response."
+msgstr "Не вдається надіслати відповідь термінала."
+
+msgid "Unable to process terminal output."
+msgstr "Не вдається обробити вивід термінала."
+
+msgid "Too many terminal responses."
+msgstr "Забагато відповідей термінала."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Увімкніть віддалений термінал у налаштуваннях хоста."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Цьому підключенню не дозволено доступ до віддаленого термінала."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Віддалений термінал вимкнено на хості. Перевірте його налаштування."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Термінал хоста завершився. Закрийте це вікно та відкрийте знову."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Введення могло бути доставлено частково. Перевірте вивід і відкрийте сеанс знову; не надсилайте команду повторно навмання."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Помилка термінала. Закрийте сеанс і відкрийте знову."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Вивід термінала втрачено. Закрийте сеанс і відкрийте знову."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Не вдалося підтвердити зміну розміру термінала."
+
+msgid "Connection ended."
+msgstr "Підключення завершено."
+
+msgid "Terminal closed."
+msgstr "Термінал закрито."
+
+msgid "Terminal communication error."
+msgstr "Помилка зв’язку термінала."
+
+msgid "Terminal connection was lost."
+msgstr "Підключення термінала втрачено."
+
+msgid "Switch windows"
+msgstr "Перемикання вікон"
+
+msgid "Privacy"
+msgstr "Приватність"
+
+msgid "Two-way file transfer rate"
+msgstr "Швидкість передавання в обидва боки"
+
+msgid "Toolbar command"
+msgstr "Команда панелі"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Не вдалося підтвердити стан покриття екрана приватності. Спробуйте вимкнути його ще раз."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Приватність увімкнено: екран хоста сховано. Локальне введення дозволено"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Приватність вимкнено: екран хоста відновлено"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Приватність увімкнено: екран хоста та локальне введення захищено"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Приватність вимкнено: екран хоста та введення відновлено"
+
+msgid "{action} applied"
+msgstr "{action}: застосовано"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: запит надіслано службі Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Приватність використовується іншим віддаленим підключенням або знімається"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: попередня команда ще обробляється. Спробуйте трохи згодом"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Режим приватності доступний з обліковим записом Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: хост не підтримує це в поточному середовищі"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del не вдалося: перевірте AirdeskService на хості та політику software SAS Windows, яка дозволяє Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: не вдалося застосувати на хості (перевірте журнал хоста)"
+
+msgid "Privacy mode is on"
+msgstr "Режим приватності ввімкнено"
+
+msgid "Privacy mode is off"
+msgstr "Режим приватності вимкнено"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: не вдалося надіслати команду"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: очікування хоста"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: хост не відповідає. Перевірте оновлення та підключення хоста (застосування не підтверджено)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Не вдалося застосувати збережений режим дисплея; дисплей відкривається в поточному режимі"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Не вдалося змінити режим дисплея хоста: перевірте підтримувані роздільності та частоти оновлення"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Через інтернет потік іде з {fps} FPS і показується з 240 FPS завдяки 2x інтерполяції."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS доступні лише в локальній мережі (LAN); трансляція з {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Цей дисплей працює на {hz} Гц; трансляція з {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Перемикання дисплея не дало відповіді, тому зміну роздільності скасовано. Виберіть знову"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Перш ніж змінювати кодек, 4:4:4 чи декодер, виберіть 8 біт і дочекайтеся підтвердження."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Програмний декодер недоступний з цим засобом візуалізації"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Зміни засобу візуалізації застосуються після перепідключення"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Зміна засобу візуалізації {renderer} застосується після перепідключення"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Апаратне кодування недоступне, тому кодування перемкнено на CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Не вдалося активувати віртуальний дисплей. У «Налаштування > Дисплеї» виберіть «Додати дисплей»."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD не встановлено на віддаленому комп’ютері. Його екран показується через захоплення GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD на віддаленому комп’ютері недоступний. Його екран показується через захоплення GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD не встановлено на віддаленому комп’ютері"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Віддалений комп’ютер не підтримує віртуальні дисплеї"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Не вдалося змінити віртуальний дисплей на віддаленому комп’ютері"
+
+msgid "Relative mouse mode"
+msgstr "Режим відносної миші"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: перейти в абсолютний режим"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (недоступно)"
+
+msgid "Custom {size}"
+msgstr "Власне {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Default"
+msgstr "Типова"
+
+msgid "Display {index}"
+msgstr "Дисплей {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Надсилання буфера обміну... {percent}%"
+
+msgid "No video signal"
+msgstr "Немає відеосигналу"
+
+msgid "Unlimited"
+msgstr "Без обмежень"
+
+msgid "Connecting..."
+msgstr "Підключення..."
+
+msgid "Host blocked this screen"
+msgstr "Хост заблокував цей екран"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Поточний метод захоплення не підтримує локальну приватність"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Приватність знімається. Спробуйте трохи згодом"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Час застосування приватності вийшов або його скасовано"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Непідтримувана назва файлу: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Не вдалося створити ідентифікатор передавання"
+
+msgid "File transfer encryption is not supported"
+msgstr "Шифрування передавання файлів не підтримується"
+
+msgid "SHA-256 initialization failed"
+msgstr "Не вдалося ініціалізувати SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 не підтримується"
+
+msgid "SHA-256 calculation failed"
+msgstr "Не вдалося обчислити SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "Неправильний абсолютний шлях до файлу"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Символічні посилання та пов’язані папки передавати не можна"
+
+msgid "Could not read the file"
+msgstr "Не вдалося прочитати файл"
+
+msgid "The file changed during the transfer"
+msgstr "Файл змінився під час передавання"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Таке саме передавання триває в іншому підключенні"
+
+msgid "The file list is too large or empty"
+msgstr "Список файлів завеликий або порожній"
+
+msgid "Invalid file size"
+msgstr "Неправильний розмір файлу"
+
+msgid "The file is too large"
+msgstr "Файл завеликий"
+
+msgid "Invalid file information"
+msgstr "Неправильні відомості про файл"
+
+msgid "The total file size is too large"
+msgstr "Загальний розмір файлів завеликий"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Повторювані назви файлів або назви, що відрізняються лише регістром"
+
+msgid "Invalid folder structure"
+msgstr "Неправильна структура папок"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Підключення закрито або передавання файлів не дозволено"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Передавання файлу скасовано. Надішліть знову, щоб продовжити"
+
+msgid "Could not create a file transfer packet"
+msgstr "Не вдалося створити пакет передавання файлу"
+
+msgid "No file transfer path is available"
+msgstr "Немає доступного шляху передавання файлів"
+
+msgid "The file transfer path is not responding"
+msgstr "Шлях передавання файлів не відповідає"
+
+msgid "File reception cancelled"
+msgstr "Отримання файлу скасовано"
+
+msgid "The other PC could not save the file"
+msgstr "Інший ПК не зміг зберегти файл"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Очікування підтвердження отримання від іншого ПК припинено. Надішліть знову, щоб продовжити"
+
+msgid "Could not save the received file to disk"
+msgstr "Не вдалося зберегти отриманий файл на диск"
+
+msgid "The file list is nested too deeply"
+msgstr "Список файлів має завелику вкладеність"
+
+msgid "Invalid recovery identifier"
+msgstr "Неправильний ідентифікатор відновлення"
+
+msgid "The saved transfer information does not match"
+msgstr "Збережені дані передавання не збігаються"
+
+msgid "Could not save the resume information"
+msgstr "Не вдалося зберегти дані для відновлення"
+
+msgid "Invalid partial file"
+msgstr "Неправильний частковий файл"
+
+msgid "Invalid file index"
+msgstr "Неправильний індекс файлу"
+
+msgid "The file receive position does not match"
+msgstr "Позиція отримання файлу не збігається"
+
+msgid "Could not open the partial file"
+msgstr "Не вдалося відкрити частковий файл"
+
+msgid "Could not save the received file"
+msgstr "Не вдалося зберегти отриманий файл"
+
+msgid "Could not save an empty file"
+msgstr "Не вдалося зберегти порожній файл"
+
+msgid "The file did not arrive completely"
+msgstr "Файл надійшов не повністю"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Перевірка файлу не вдалася. Надішліть знову, щоб відновити"
+
+msgid "The file list has not been verified yet"
+msgstr "Список файлів ще не перевірено"
+
+msgid "Some files are incomplete"
+msgstr "Деякі файли неповні"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "На цьому ПК уже є файл, назва якого перетворюється на ту саму"
+
+msgid "Could not create the received folder"
+msgstr "Не вдалося створити папку отриманих файлів"
+
+msgid "Could not publish the received file"
+msgstr "Не вдалося опублікувати отриманий файл"
+
+msgid "Could not deliver the received files"
+msgstr "Не вдалося доставити отримані файли"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Не вдалося помістити отримані файли в буфер обміну"
+
+msgid "Another file transfer is in progress"
+msgstr "Триває інше передавання файлів"
+
+msgid "The file list size or order is invalid"
+msgstr "Неправильний розмір або порядок списку файлів"
+
+msgid "Duplicate file list"
+msgstr "Повторюваний список файлів"
+
+msgid "Invalid restart request"
+msgstr "Неправильний запит на перезапуск"
+
+msgid "Could not reset the partial file"
+msgstr "Не вдалося скинути частковий файл"
+
+msgid "Invalid save confirmation position"
+msgstr "Неправильна позиція підтвердження збереження"
+
+msgid "Unsupported file transfer request"
+msgstr "Непідтримуваний запит передавання файлів"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Черга отримання файлів заповнена. Надішліть знову, щоб продовжити"
+
+msgid "Could not save the recovery identifier"
+msgstr "Не вдалося зберегти ідентифікатор відновлення"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Збережений ідентифікатор відновлення неправильний"
+
+msgid "A file transfer is already in progress"
+msgstr "Передавання файлів уже триває"
+
+msgid "The file list is too large"
+msgstr "Список файлів завеликий"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Передавати можна лише звичайні файли та папки"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Можна передати до 10 000 файлів і папок"
+
+msgid "The source folder path changed"
+msgstr "Шлях вихідної папки змінився"
+
+msgid "Unsupported source name"
+msgstr "Непідтримувана назва джерела"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Інший ПК повідомив неправильну позицію відновлення"
+
+msgid "Could not open the file to send"
+msgstr "Не вдалося відкрити файл для надсилання"
+
+msgid "Invalid save confirmation response"
+msgstr "Неправильна відповідь підтвердження збереження"
+
+msgid "File transfer cancelled"
+msgstr "Передавання файлу скасовано"
+
+msgid "Invalid file save confirmation response"
+msgstr "Неправильна відповідь підтвердження збереження файлу"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Щоб передавати папки, оновіть програму на обох ПК до найновішої версії"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Понад 10 файлів. Перед надсиланням радимо стиснути їх у ZIP. Вибрано: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Збережено файлів/папок: {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Надсилання файлів…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Файли надіслано. Старіші клієнти можуть не підтверджувати збереження · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Передавання файлів не почалося. Переконайтеся, що файли скопійовано на хості."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Файлів не знайдено. Скопіюйте файли на хості та спробуйте ще раз."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Не вдалося прочитати буфер обміну хоста. Скопіюйте файли знову й повторіть."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Хост не зміг отримати доступ до скопійованих файлів. Перевірте дозволи на файли."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Виберіть не більше 256 файлів чи папок за одне передавання."
+
+msgid "Sign in on the host and try again."
+msgstr "Увійдіть на хості та спробуйте ще раз."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Хост не зміг почати передавання файлів. Спробуйте ще раз."
+
+msgid "Requested clipboard files from the host"
+msgstr "Запитано файли з буфера обміну хоста"
+
+msgid "Could not request clipboard files"
+msgstr "Не вдалося запитати файли з буфера обміну"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Буфер обміну можна надіслати лише на підключений віддалений ПК"
+
+msgid "The file transfer connection was closed"
+msgstr "Підключення передавання файлів закрито"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Інший ПК не підтримує передавання папок. Виберіть «Надіслати як ZIP»."
+
+msgid "Files received. Ready to paste"
+msgstr "Файли отримано. Можна вставити"
+
+msgid "Verifying received files…"
+msgstr "Перевірка отриманих файлів…"
+
+msgid "Receiving files…"
+msgstr "Отримання файлів…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Підтвердження збереження на віддаленому ПК… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Відкрити папку"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Для запису екрана потрібен Pro або вище"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Час перевірки підключення приватності вийшов"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Режим приватності вимкнено локально"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Не вдалося застосувати покриття екрана приватності. Помилка Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Не вдалося підтвердити, що покриття екрана приватності прибрано"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Не вдалося підтвердити, що покриття екрана приватності прибрано: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Режим приватності доступний під час доступу через службу Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Ця операційна система хоста не підтримує локальну приватність екрана"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Термін підключення приватності минув, тому покриття екрана прибрано"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Приватність вимкнено, бо покриття екрана не вдалося виключити із захоплення"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Немає монітора для покриття екрана"
+
+msgid "Could not create the screen cover window"
+msgstr "Не вдалося створити вікно покриття екрана"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Сеанс входу змінився, тому покриття екрана прибрано"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Конфігурація моніторів змінилася, тому покриття екрана прибрано"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Режим приватності AirDesk\nЕкран лише сховано · введення з клавіатури та миші дозволено\nЩоб вимкнути: вимкніть режим приватності на віддаленій панелі інструментів"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del доступна лише на хостах під керуванням AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: політика software SAS Windows має дозволяти Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del підтримується лише на хостах служби Windows"
+
+msgid "Allow remote file access"
+msgstr "Дозволити віддалений доступ до файлів"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk не зміг отримати доступ: {folders}. Дозвольте ці папки в «Системні параметри → Приватність і безпека → Файли та папки». Доступ термінала залишається увімкненим; перегляд файлів і команди можуть використовувати лише дозволені вами розташування. Повний доступ до диска необов’язковий для інших захищених розташувань, і ви маєте увімкнути його в Системних параметрах самостійно."
+
+msgid "Files & Folders settings"
+msgstr "Налаштування «Файли та папки»"
+
+msgid "Later"
+msgstr "Пізніше"
+
+msgid "Full Disk Access settings"
+msgstr "Налаштування повного доступу до диска"
+
+msgid "Permission needed for file transfer"
+msgstr "Потрібен дозвіл для передавання файлів"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk надсилає й отримує файли через вашу папку «Завантаження» (Downloads/AirDesk). Дозвольте AirDesk доступ до «Завантажень» у «Системні параметри → Приватність і безпека → Файли та папки»."
+
+msgid "Open settings"
+msgstr "Відкрити налаштування"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Повідомте цей код, етап помилки та докладну причину."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Перевірте дані входу та увійдіть знову."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Уточніть у власника налаштування доступу, рівня та схвалення хоста."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Перевірте відповідь API та зв’язок із сервером AirDesk і повторіть спробу."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Оновіть список комп’ютерів і перевірте, чи хост у мережі та чи відкрито доступ."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Попросіть власника хоста перевірити запит на підключення та повторіть."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Повторіть, коли власник хоста зможе схвалити запит."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Запишіть причину відповіді та перевірте сумісність версій програми й сервера."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Відкрийте посилання з листа підтвердження на цьому комп’ютері в тій самій мережі, а потім увійдіть знову. Посилання дійсне 15 хвилин."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Не вдалося надіслати лист підтвердження. Зачекайте трохи й увійдіть знову."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Увійдіть знову на цьому комп’ютері, щоб підключатися до інших комп’ютерів. Вхідні підключення залишаються доступними."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Ваш вхід прострочено. Увійдіть знову."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Перевірте дату й час цього комп’ютера, синхронізуйте системний годинник і спробуйте ще раз."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Перевірте виявлення LAN і спостереження STUN/NAT на обох ПК. Сама помилка STUN не доводить, що UDP заблоковано."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Перевірте правила брандмауера хоста, маршруту та UDP-правила програми на обох ПК."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Час спроби прямого UDP-підключення вийшов після пробних punch-пакетів. Повторіть і порівняйте журнали підключення та мережеві налаштування обох пристроїв. Тайм-аут не визначає його причину чи винний пристрій."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Перевірте журнали рукостискання та ідентичності обох сторін і повторіть."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Перевірте ідентичність хоста та авторизацію сеансу. Не обходьте перевірку сертифіката."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Перевірте, який локальний процес займає потрібний UDP-порт, і повторіть з вільним портом."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Перевірте, чи не зупинився хост і чи не змінилася мережа, а потім підключіться знову."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Авторизація віддаленого сеансу закінчилася або її відкликано. Підключіться знову, щоб підтвердити доступ."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Перевірте драйвер GPU клієнта та бекенд візуалізації в докладній причині."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Перевірте середовище кодеків клієнта та підтримку GPU; спробуйте підтримувані кодек і формат пікселів."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "На хості перевірте вибраний дисплей, дозвіл на захоплення екрана та метод захоплення."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Перевірте середовище та драйвер кодера хоста; повторіть з підтримуваними роздільністю, кодеком і HDR."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Перевірте драйвер VDD хоста, топологію дисплеїв і підтвердження ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Порівняйте лічильники захоплення, кодування й надсилання хоста з лічильниками отримання клієнта."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Перевірте на клієнті втрати пакетів, збирання кадрів і лічильники застарілих кадрів."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Порівняйте лічильники зібраних і декодованих кадрів та перегляньте помилку декодера."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Перевірте лічильники відтворених кадрів, вікно клієнта та помилки показу GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Перевірте вибір аудіопристрою, дозволи та помилку захоплення чи відтворення."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Перевірте дозволи введення та інтерактивний помічник введення хоста."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Перевірте драйвер ViGEmBus хоста та результат підключення віртуального контролера."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Надайте названий у причині дозвіл у налаштуваннях ОС і повторіть."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Перевірте, чи доступні встановлений виконуваний файл і файли середовища."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Зберіть журнал дочірнього процесу та звіт про збій; останній етап — лише спостереження."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Перегляньте останній етап і його лічильники; перед повтором перевірте дочірній процес."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Перевірте значення налаштування, підтримку пристрою та підтвердження хоста."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Перевірте вільне місце та доступ до каталогу стану AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Перевірте журнал служби чи процесу хоста та компонент, який не запустився."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Етап не повідомлено"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Запуск віддаленого вікна"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Перевірка входу"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Пошук хоста"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Виявлення мережевого маршруту"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Авторизація сеансу на сервері"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Схвалення хоста"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Перевірка ідентичності хоста"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Пряме UDP-підключення / захищене рукостискання"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Ініціалізація віддаленого вікна"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Ініціалізація відеодекодера"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Ініціалізація звуку"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Ініціалізація введення"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Вибір віртуального дисплея"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Перший відеопакет"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Збирання відеокадру"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Перший декодований кадр"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Показ першого кадру"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Трансляція"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Для надсилання журналів потрібна адреса API з HTTPS. Перевірте конфігурацію сервера."
+
+msgid "Check your sign-in and try again."
+msgstr "Перевірте вхід і спробуйте ще раз."
+
+msgid "Too many reports. Please try again later."
+msgstr "Забагато звітів. Спробуйте пізніше."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Обсяг вивантаження завеликий. Закрийте це вікно та підготуйте новий звіт."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Сервер не зміг перевірити цей звіт чи версію згоди. Оновіть програму та повторіть."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Надсилання журналів недоступне на цьому сервері. Спробуйте пізніше."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Не вдалося підтвердити доставку. Перевірте підключення та повторіть. Можливо, звіт уже надійшов."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Журналів програми не знайдено. Відтворіть проблему та відкрийте це вікно знову."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Не вдалося підготувати журнали. Закрийте це вікно та спробуйте ще раз."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Не вдалося відкрити браузер. Відвідайте {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Опис має вміщатися в 1000 байтів UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Журнали перевищують ліміт вивантаження."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Не вдалося зберегти дані підтримки.\n\nПеремістіть портативний файл у звичайну папку з доступом на запис, наприклад на Робочий стіл, і запустіть його знову. Якщо проблема повториться, повідомте підтримці наведений нижче код завершення."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support уже запущено з цієї папки.\n\nПоверніться до відкритого вікна. Щоб перезапустити, закрийте наявну програму з того вікна, перш ніж запускати її знову."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "В AirDesk Support сталася неочікувана помилка.\n\nЗакрийте це вікно та запустіть AirDesk Support знову. Якщо проблема повториться, повідомте підтримці наведений нижче код завершення."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Не вдалося запустити AirDesk Support.\n\nЗакрийте це вікно, знову завантажте портативний файл з офіційного вебсайту та запустіть його. Якщо проблема повториться, повідомте підтримці наведений нижче код завершення."
+
+msgid "Exit code: {code}"
+msgstr "Код завершення: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Підключення до хоста завершено"
+
+msgid "Product feature approval is turned off."
+msgstr "Схвалення функцій продукту вимкнено."
+
+msgid "Ad · {sponsor}"
+msgstr "Реклама · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Докладніше  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Реклама"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Введіть 9-значний номер AirDesk."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Номер не знайдено або у вас немає дозволу на підключення."
+
+msgid "Computer not found."
+msgstr "Комп’ютер не знайдено."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Хост не може надсилати відео з такою частотою кадрів; залишається поточна частота"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Хост не може надсилати відео з запитаною частотою кадрів; використовується нижча"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Для цієї частоти кадрів кожному глядачу потрібен Pro; залишається поточна частота"
+
+msgid "Allow AirDesk"
+msgstr "Дозволити AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Перетягніть AirDesk у список"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Перетягніть значок на список програм у Системних параметрах і ввімкніть перемикач."
+
+msgid "More options"
+msgstr "Інші параметри"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Авто вибирає кодек, який обидва пристрої підтримують апаратно: спочатку HEVC, потім AV1, потім H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Вимк.: частота дисплея має бути щонайменше вдвічі вищою за FPS потоку"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Вимк.: відео більше за 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Вимк.: потрібне відео 8-біт SDR"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Вимк.: FPS потоку має бути 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "Вимк.: годинник дисплея недоступний"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Віддалений ПК перемикається на робочий стіл користувача. Перепідключення..."
+
+msgid "Up to 4× stream FPS"
+msgstr "До 4× FPS потоку"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K або нижче · 8-біт SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Вимк.: відео більше за 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Використовує LS1, доки драйвер не прийме"
+
+msgid "Not allowed on this computer:"
+msgstr "Не дозволено на цьому комп’ютері:"
+
+msgid "keyboard and mouse"
+msgstr "клавіатура та миша"
+
+msgid "audio"
+msgstr "звук"
+
+msgid "clipboard"
+msgstr "буфер обміну"
+
+msgid "file transfer"
+msgstr "передавання файлів"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Деякі елементи не вдалося видалити. Оновіть, щоб побачити, що залишилося."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Не вдалося видалити елемент. Можливо, його відкрито в іншій програмі."
+
+msgid "This folder has too many items for this action."
+msgstr "У цій папці забагато елементів для цієї дії."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Щоб виконати цю дію, оновіть AirDesk на хості."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Цей файл не є текстовим і його не можна редагувати."
+
+msgid "This file's text encoding is not supported."
+msgstr "Кодування тексту цього файлу не підтримується."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Файли понад 64 МіБ редагувати не можна."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Деякі символи неможливо зберегти в кодуванні цього файлу."
+
+msgid "Choose a file."
+msgstr "Виберіть файл."
+
+msgid "Deleting…"
+msgstr "Видалення…"
+
+msgid "Deleted"
+msgstr "Видалено"
+
+msgid "Deleted {count} items"
+msgstr "Видалено елементів: {count}"
+
+msgid "Duplicating…"
+msgstr "Дублювання…"
+
+msgid "Duplicated as {name}"
+msgstr "Здубльовано як {name}"
+
+msgid "Opening…"
+msgstr "Відкриття…"
+
+msgid "Saving…"
+msgstr "Збереження…"
+
+msgid "Saved"
+msgstr "Збережено"
+
+msgid "Another file operation is running."
+msgstr "Триває інша операція з файлами."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Рядок {line}/{lines}, стовпець {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Буфер вирізання порожній"
+
+msgid "Nothing to undo"
+msgstr "Нема чого скасовувати"
+
+msgid "Nothing to redo"
+msgstr "Нема чого повторювати"
+
+msgid "Not found"
+msgstr "Не знайдено"
+
+msgid "Replaced {count} occurrences"
+msgstr "Замінено входжень: {count}"
+
+msgid "Enter a line number"
+msgstr "Введіть номер рядка"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Перетягніть файли на панель віддаленого комп’ютера, щоб надіслати їх."
+
+msgid "Remote computer"
+msgstr "Віддалений комп’ютер"
+
+msgid "This computer"
+msgstr "Цей комп’ютер"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Дозвіл адміністратора відхилено. Налаштування пробудження не змінено."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ще застосовує налаштування пробудження. Перевірте трохи згодом."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Не вдалося змінити налаштування пробудження. Спробуйте ще раз або увімкніть їх у Диспетчері пристроїв."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Дозвіл адміністратора відхилено. Службу не змінено."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Дозвіл відхилено. Запуск під час входу не змінено."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Не вдалося встановити службу AirDesk. Спробуйте ще раз або перевстановіть AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Не вдалося видалити службу AirDesk. Спробуйте ще раз."
+
+msgid "Could not change start on login."
+msgstr "Не вдалося змінити запуск під час входу."
+
+msgid "AirDesk service installed"
+msgstr "Службу AirDesk установлено"
+
+msgid "AirDesk service removed"
+msgstr "Службу AirDesk видалено"
+
+msgid "Start on login turned on"
+msgstr "Запуск під час входу ввімкнено"
+
+msgid "Start on login turned off"
+msgstr "Запуск під час входу вимкнено"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Дозвіл адміністратора Windows відхилено, тому оновлення не встановлено. AirDesk не запитуватиме знову, доки ви не виберете «Спробувати ще раз» або не перезапустите AirDesk."
+
+msgid "This computer is already online."
+msgstr "Цей комп’ютер уже в мережі."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Запит пробудження доставлено на пристрій AirDesk. Перевірте стан комп’ютера після запуску."
+
+msgid "Last device activity"
+msgstr "Остання активність пристрою"
+
+msgid "Remote boot"
+msgstr "Віддалене ввімкнення"
+
+msgid "Unknown"
+msgstr "Невідомо"
+
+msgid "{ext} file"
+msgstr "Файл {ext}"
+
+msgid "{count} items"
+msgstr "Елементів: {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Файлів: {files}, папок: {folders}. Загальний розмір: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Віддалений комп’ютер заблокував доступ до цієї папки. На Mac дозвольте AirDesk у «Системні параметри → Приватність і безпека → Файли та папки» (або «Повний доступ до диска») на тому комп’ютері."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS заблокувала доступ до цієї папки. Дозвольте AirDesk у «Системні параметри → Приватність і безпека → Файли та папки» (або «Повний доступ до диска»), а потім оновіть."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Доступ до цієї папки на цьому комп’ютері заборонено."
+
+msgid "CCTV view"
+msgstr "Режим CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Вийти з режиму CCTV"
+
+msgid "{count} computers"
+msgstr "Комп’ютерів: {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Служба спільного доступу USB недоступна."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Перевірте експортер USB/IP на цьому ПК."
+
+msgid "No USB devices are shared on this PC."
+msgstr "На цьому ПК немає спільних USB-пристроїв."
+
+msgid "Share a device, then search again."
+msgstr "Поділіться пристроєм і повторіть пошук."
+
+msgid "Shared on this PC"
+msgstr "Спільні на цьому ПК"
+
+msgid "Shared on the remote PC"
+msgstr "Спільні на віддаленому ПК"
+
+msgid "Send to remote"
+msgstr "Надіслати на віддалений"
+
+msgid "Use on this PC"
+msgstr "Використати на цьому ПК"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Отримання віддаленого USB недоступне."
+
+msgid "Searching the remote PC…"
+msgstr "Пошук на віддаленому ПК…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Спільний доступ віддаленого USB недоступний."
+
+msgid "Search to check the remote PC."
+msgstr "Виконайте пошук, щоб перевірити віддалений ПК."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "На віддаленому ПК немає спільних USB-пристроїв."
+
+msgid "Other USB devices on this PC"
+msgstr "Інші USB-пристрої на цьому ПК"
+
+msgid "This PC"
+msgstr "Цей ПК"
+
+msgid "Remote PC"
+msgstr "Віддалений ПК"
+
+msgid "Searching this PC…"
+msgstr "Пошук на цьому ПК…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Інші USB-пристрої на віддаленому ПК"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Розблокуйте робочий стіл Windows на віддаленому ПК."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Для віддаленого USB потрібні дозволи на введення та передавання файлів."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Віддалений ПК не підтримує виявлення USB-пристроїв."
+
+msgid "Remote USB search timed out."
+msgstr "Час пошуку віддаленого USB вийшов."
+
+msgid "Remote USB search failed."
+msgstr "Помилка пошуку віддаленого USB."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Для підключених пристроїв потрібен новіший AirDesk на віддаленому ПК."
+
+msgid "Share a device locally to send it."
+msgstr "Поділіться пристроєм локально, щоб надіслати його."
+
+msgid "{count} more USB devices"
+msgstr "Ще USB-пристроїв: {count}"
+
+msgid "USB devices"
+msgstr "USB-пристрої"
+
+msgid "USB device"
+msgstr "USB-пристрій"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+msgid "Forwarding"
+msgstr "Переспрямування"
+
+msgid "Release device"
+msgstr "Звільнити пристрій"
+
+msgid "This PC → Remote PC"
+msgstr "Цей ПК → Віддалений ПК"
+
+msgid "Remote PC → This PC"
+msgstr "Віддалений ПК → Цей ПК"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Оновіть, щоб перевірити USB-пристрої на цьому ПК."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Оновіть, щоб перевірити USB-пристрої на віддаленому ПК."
+
+msgid "Share a device, then refresh."
+msgstr "Поділіться пристроєм і оновіть."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Якщо немає, установіть USB/IP на цьому ПК."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Якщо немає, установіть USB/IP на віддаленому ПК."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Налаштування → Хостинг → Установити USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "На цьому ПК перевірте USB/IP у «Налаштування → Хостинг», щоб увімкнути тимчасовий доступ."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "ПК-отримувачу потрібен USB/IP."
+
+msgid "Share and send"
+msgstr "Поділитися й надіслати"
+
+msgid "Not shared"
+msgstr "Не спільний"
+
+msgid "Preparing USB device…"
+msgstr "Підготовка USB-пристрою…"
+
+msgid "Reconnect this session"
+msgstr "Перепідключити цей сеанс"
+
+msgid "Reconnecting"
+msgstr "Перепідключення"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Попросіть власника поділитися на віддаленому ПК."
+
+msgid "USB permissions required."
+msgstr "Потрібні дозволи USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Введення, клавіатура, миша та передавання файлів"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Send as mic"
+msgstr "Надіслати як мікрофон"
+
+msgid "The whole USB device moves."
+msgstr "Переміщується весь USB-пристрій."
+
+msgid "Sets the remote default input."
+msgstr "Установлює типовий віддалений пристрій введення."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB-мікрофон підключено як типовий віддалений пристрій введення."
+
+msgid "Share microphone"
+msgstr "Поділитися мікрофоном"
+
+msgid "Stop sharing microphone"
+msgstr "Припинити передавання мікрофона"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Цей мікрофон передається на віддалений ПК."
+
+msgid "Microphone sharing stopped."
+msgstr "Передавання мікрофона припинено."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Перевірте приймання мікрофона на хості. Windows потребує AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Оновіть AirDesk на хості, щоб ділитися мікрофоном."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Для передавання мікрофона потрібен дозвіл на звук."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Перевірте мікрофон і його дозволи приватності."
+
+msgid "Checking the remote microphone…"
+msgstr "Перевірка віддаленого мікрофона…"
+
+msgid "Host microphone unavailable"
+msgstr "Мікрофон хоста недоступний"
+
+msgid "Host microphone ready"
+msgstr "Мікрофон хоста готовий"
+
+msgid "USB audio"
+msgstr "USB-звук"
+
+msgid "USB/IP setup required"
+msgstr "Потрібне налаштування USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Виберіть пристрій, щоб налаштувати USB/IP на цьому ПК."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Налаштувати USB/IP і поділитися цим пристроєм?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk відкриє налаштування USB/IP з дозволом адміністратора, а потім поділиться цим пристроєм. Налаштування може перезапустити USB-концентратори та перемкнути службу спільного доступу на запуск за потреби."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Усі аудіофункції переносяться разом. Якщо мікрофон не вибрано автоматично, виберіть його в «Звук → Введення» на віддаленому ПК."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Спільний доступ USB завершується, коли сеанс відключається. Поки пристрій використовується віддалено, локально він недоступний."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB-звук підключено. Виберіть мікрофон у «Звук → Введення» на віддаленому ПК."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk не зміг перевірити usbipd-win 5.3.0. Перевірте версію, підпис і папку встановлення."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Перезапустіть Windows, щоб завершити налаштування USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control заблокував налаштування USB/IP. Зверніться до адміністратора."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Не вдалося налаштувати USB/IP. Перевірте USB/IP у «Налаштування → Хостинг»."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Тимчасовий спільний доступ USB досі вимкнено. Закрийте інші підключення USB/IP і перевірте службу та брандмауер."
+
+msgid "Device"
+msgstr "Пристрій"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Цей пристрій залишиться спільним після завершення сеансу. Доступ до нього можуть отримати й інші комп’ютери, яким доступна служба USB/IP. Поки пристрій використовується віддалено, локально він недоступний."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Щоб припинити доступ, перевірте ID шини за допомогою usbipd list і виконайте цю команду від імені адміністратора:"
+
+msgid "USB sharing was cancelled."
+msgstr "Спільний доступ USB скасовано."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB-пристрій змінився. Оновіть список і спробуйте ще раз."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Не вдалося поділитися USB. Перевірте службу USB/IP та оновіть список."
+
+msgid "This USB device is already in use"
+msgstr "Цей USB-пристрій уже використовується"
+
+msgid "The host USB connection limit was reached"
+msgstr "Досягнуто ліміту USB-підключень хоста"
+
+msgid "This USB session is already open"
+msgstr "Цей USB-сеанс уже відкрито"
+
+msgid "The USB device check timed out"
+msgstr "Час перевірки USB-пристрою вийшов"
+
+msgid "USB/IP device check could not start"
+msgstr "Не вдалося почати перевірку пристрою USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Перевірте USB/IP на ПК-отримувачі та оновіть список."
+
+msgid "USB device connection stopped"
+msgstr "Підключення USB-пристрою припинено"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Не вдалося перепідключити USB-пристрій. Оновіть список і спробуйте ще раз."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Запит спільного доступу USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Перегляньте запит у головному вікні AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Потрібне налаштування мікрофона"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Щоб отримувати звук з мікрофона, установіть драйвер USB/IP з головного вікна AirDesk."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Немає драйвера приймання USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Відкрийте головне вікно AirDesk і встановіть драйвер, щоб отримувати USB-пристрої."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Спільний доступ USB"
+
+msgid "The USB share request was not approved."
+msgstr "Запит на спільний доступ USB не схвалено."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Не вдалося підключити віддалений USB-пристрій. Перевірте меню USB в AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Запитано підключення USB-пристрою"
+
+msgid "USB device disconnected"
+msgstr "USB-пристрій відключено"
+
+msgid "USB device connected"
+msgstr "USB-пристрій підключено"
+
+msgid "USB device connection timed out"
+msgstr "Час підключення USB-пристрою вийшов"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Відключіть наявний USB-пристрій, щоб підключити інший"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Повторіть пошук: цей USB-пристрій більше не спільний під цим ID"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Для USB/IP потрібні участь Pro та ввімкнені дозволи на клавіатуру, мишу й передавання файлів"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Для експорту USB/IP потрібен активний робочий стіл Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "Експорт USB/IP більше недоступний"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP не готовий"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Цей USB-пристрій уже підключено або він підключається"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Зачекайте, доки попередній USB-пристрій відключиться"
+
+msgid "Administrator permission was declined."
+msgstr "Дозвіл адміністратора відхилено."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Не вдається визначити ПК-отримувач."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Можливо, спільний доступ досі увімкнено. Перевірте список USB-пристроїв."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Переспрямування скасовано. Перевірте, чи досі увімкнено спільний доступ USB."
+
+msgid "Remote volume"
+msgstr "Віддалена гучність"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Прокрутити вгору"
+
+msgid "Scroll down"
+msgstr "Прокрутити вниз"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Show"
+msgstr "Показати"
+
+msgid "Absolute mouse mode"
+msgstr "Режим абсолютної миші"
+
+msgid "Automatic"
+msgstr "Автоматично"
+
+msgid "Exit fullscreen"
+msgstr "Вийти з повноекранного режиму"
+
+msgid "Hide log"
+msgstr "Сховати журнал"
+
+msgid "Hide toolbar"
+msgstr "Сховати панель інструментів"
+
+msgid "Keyboard and navigation"
+msgstr "Клавіатура та навігація"
+
+msgid "Next"
+msgstr "Далі"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Recent apps"
+msgstr "Недавні програми"
+
+msgid "Refresh Android screen"
+msgstr "Оновити екран Android"
+
+msgid "Show all windows"
+msgstr "Показати всі вікна"
+
+msgid "Source size"
+msgstr "Розмір джерела"
+
+msgid "Stream resolution"
+msgstr "Роздільність потоку"
+
+msgid "Host video total"
+msgstr "Відео хоста загалом"
+
+msgid "Host capture"
+msgstr "Захоплення на хості"
+
+msgid "Host encode"
+msgstr "Кодування на хості"
+
+msgid "Host video frame time"
+msgstr "Час відеокадру хоста"
+
+msgid "Client video total"
+msgstr "Відео клієнта загалом"
+
+msgid "Client decode"
+msgstr "Декодування на клієнті"
+
+msgid "Client video frame time"
+msgstr "Час відеокадру клієнта"
+
+msgid "Network latency"
+msgstr "Затримка мережі"
+
+msgid "Host audio total"
+msgstr "Звук хоста загалом"
+
+msgid "Host audio encode"
+msgstr "Кодування звуку на хості"
+
+msgid "Host audio frame time"
+msgstr "Час аудіокадру хоста"
+
+msgid "Client audio total"
+msgstr "Звук клієнта загалом"
+
+msgid "Client audio decode"
+msgstr "Декодування звуку на клієнті"
+
+msgid "Client audio frame time"
+msgstr "Час аудіокадру клієнта"
+
+msgid "AirDesk packet metrics"
+msgstr "Показники пакетів AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Запитати друк PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Виберіть PDF для друку на {host}"
+
+msgid "Send to remote printer"
+msgstr "Надіслати на віддалений принтер"
+
+msgid "PDF documents"
+msgstr "PDF-документи"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Неправильний або змінений PDF. Виберіть локальний PDF до 256 МіБ."
+
+msgid "A PDF print job is already in progress."
+msgstr "Завдання друку PDF уже виконується."
+
+msgid "Could not open the PDF chooser."
+msgstr "Не вдалося відкрити вибір PDF."
+
+msgid "PDF print request queued."
+msgstr "Запит друку PDF поставлено в чергу."
+
+msgid "PDF print request failed."
+msgstr "Не вдалося надіслати запит друку PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Віддалений друк недоступний для цього сеансу."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — віддалений PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF надіслано на портал друку хоста."
+
+msgid "Printing was cancelled on the host."
+msgstr "Друк скасовано на хості."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Надсилання PDF на друк не підтверджено. Перед повтором перевірте чергу друку хоста."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF передано обробнику друку хоста."
+
+msgid "No PDF was selected."
+msgstr "PDF не вибрано."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF збережено на хості. Друк не почався."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Знімок екрана збережено: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Помилка знімка: не вдалося захопити поточний кадр"
+
+msgid "Could not save the screenshot."
+msgstr "Не вдалося зберегти знімок екрана."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Не вдалося перевірити збережений знімок."
+
+msgid "Could not save the screenshot details."
+msgstr "Не вдалося зберегти відомості про знімок."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Не вдалося скопіювати знімок у буфер обміну."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Знімок екрана скопійовано в буфер обміну"
+
+msgid "Could not open the captures folder."
+msgstr "Не вдалося відкрити папку записів."
+
+msgid "Captures folder opened"
+msgstr "Папку записів відкрито"
+
+msgid "Recording started: {folder}"
+msgstr "Запис почато: {folder}"
+
+msgid "Recording stopped"
+msgstr "Запис зупинено"
+
+msgid "Recording disabled by host policy"
+msgstr "Запис вимкнено політикою хоста"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Запис зупинено: перевищено бюджет диска"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Запис зупинено: не вдалося зберегти кадр"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Запис зупинено: не вдалося записати відеофайл"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Віддалене введення недоступне. Перевірте доступ цього облікового запису до /dev/uinput. AirDesk повторює кожні 5 секунд."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Віддалене введення недоступне. Перевірте, чи завантажено модуль uinput. AirDesk повторює кожні 5 секунд."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Віддалене введення недоступне. Перевірте доступ до дисплея X11. AirDesk повторює кожні 5 секунд."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Віддалене введення недоступне. AirDesk повторює кожні 5 секунд."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Цей спосіб віддаленого введення недоступний. Перевірте налаштування введення та встановлену збірку."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Не вдається надіслати перетягнуте: виберіть до 256 файлів із дійсними шляхами."
+
+msgid "Unable to read the dropped file path."
+msgstr "Не вдається прочитати шлях перетягнутого файлу."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "для огляду моніторів потрібен підключений сеанс комп’ютера Pro"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "хост не підтвердив можливості огляду моніторів"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Розмір джерела для огляду моніторів недоступний"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Зачекайте, доки попередній огляд моніторів відновить свій потік"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Зачекайте на поточну зміну дисплея, перш ніж відкривати огляд моніторів"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Час відновлення потоку огляду моніторів вийшов; збережені налаштування не змінено"
+
+msgid "Monitor overview source request timed out"
+msgstr "Час запиту джерела огляду моніторів вийшов"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Не вдалося відновити потік огляду моніторів: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Огляд моніторів не зміг відновити потік; збережені налаштування не змінено"
+
+msgid "Monitor overview window is not ready"
+msgstr "Вікно огляду моніторів не готове"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Зачекайте на перший відеокадр, перш ніж відкривати огляд моніторів"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Не вдалося ініціалізувати введення огляду моніторів"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Помилка потоку огляду моніторів: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Огляд моніторів чекає, доки хост відновить потік"
+
+msgid "No video"
+msgstr "Немає відео"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Показ екрана не схвалено. Відключіть усі віддалені сеанси, підключіться знову та дозвольте доступ на цьому комп’ютері."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Показ екрана завершено. Відключіть усі віддалені сеанси та підключіться знову, щоб запитати доступ повторно."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Час запиту на показ екрана вийшов. Відключіть усі віддалені сеанси та підключіться знову."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Показ вікна недоступний. Перевірте, чи ваш робочий стіл підтримує показ одного вікна."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Показ екрана недоступний. Перевірте службу показу робочого столу, відключіть усі віддалені сеанси та підключіться знову."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Збережено в Downloads/AirDesk. Буфер обміну не змінено."
+
+msgid "Client GPU display"
+msgstr "Дисплей GPU клієнта"
+
+msgid "Current / limit"
+msgstr "Поточне / ліміт"
+
+msgid "Pending data"
+msgstr "Дані в черзі"
+
+msgid "In flight"
+msgstr "У дорозі"
+
+msgid "Packet loss"
+msgstr "Втрата пакетів"
+
+msgid "Sent / received"
+msgstr "Надіслано / отримано"
+
+msgid "Save logs here"
+msgstr "Зберегти журнали тут"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Не вдалося зберегти журнали. Виберіть власну приватну папку."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "З віддаленого комп’ютера надійшов PDF."
+
+msgid "Print on this computer…"
+msgstr "Надрукувати на цьому комп’ютері…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF надіслано на локальний портал друку."
+
+msgid "Local printing was cancelled."
+msgstr "Локальний друк скасовано."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Надсилання на друк не підтверджено. Перед повтором перевірте локальну чергу друку."
+
+msgid "USB forwarding unavailable"
+msgstr "Переспрямування USB недоступне"
+
+msgid "USB list unavailable"
+msgstr "Список USB недоступний"
+
+msgid "No local USB devices"
+msgstr "Немає локальних USB-пристроїв"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Налаштування → USB/IP → Установити USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "На цьому ПК відкрийте «Налаштування → USB/IP», щоб увімкнути тимчасовий спільний доступ."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Не вдалося налаштувати USB/IP. Перевірте стан у «Налаштування → USB/IP»."
+
+msgid "Could not confirm delivery"
+msgstr "Не вдалося підтвердити доставку"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Перед повторним надсиланням перевірте Downloads/AirDesk на віддаленому ПК."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Екр"
+
+msgid "Screen"
+msgstr "Екран"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "П"
+
+msgid "Front"
+msgstr "Передня"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "З"
+
+msgid "Rear"
+msgstr "Задня"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Назад"
+
+msgid "Refresh video"
+msgstr "Оновити відео"
+
+msgid "View only"
+msgstr "Лише перегляд"
+
+msgid "Select a text field before typing."
+msgstr "Виберіть текстове поле, перш ніж вводити."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Текст надсилається після підтвердження на вашому Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Ліміт двостороннього передавання"
+
+msgid "File transfer limit"
+msgstr "Ліміт передавання файлів"
+
+msgid "Remote printing for this session"
+msgstr "Віддалений друк у цьому сеансі"
+
+msgid "Allow automatic local printing"
+msgstr "Дозволити автоматичний локальний друк"
+
+msgid "Video source"
+msgstr "Джерело відео"
+
+msgid "Front camera"
+msgstr "Передня камера"
+
+msgid "Rear camera"
+msgstr "Задня камера"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Віддалене введення призупинено. Поверніться на робочий стіл Windows на хості."
+
+msgid "The Windows desktop is active again."
+msgstr "Робочий стіл Windows знову активний."
+
+msgid "The stream resolution change got no response."
+msgstr "Немає відповіді на запит зміни роздільної здатності трансляції."
+
+msgid "Could not change the stream resolution."
+msgstr "Не вдалося змінити роздільну здатність трансляції."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Режим миші на геймпаді ввімкнено"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Режим миші на геймпаді вимкнено"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Не вдалося перемкнути відео. Перевірте дозвіл на камеру телефона та її доступність."
+
+msgid "Reboot PC"
+msgstr "Перезавантажити ПК"
+
+msgid "Restart remote PC"
+msgstr "Перезавантажити віддалений ПК"
+
+msgid "Running tasks will be closed."
+msgstr "Запущені завдання буде закрито."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Час використання продовжує враховуватися під час перезавантаження."
+
+msgid "Restart and reconnect"
+msgstr "Перезавантажити й підключитися"
+
+msgid "Re:PC remote screen"
+msgstr "Віддалений екран Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Дозволити віддаленому користувачу виконувати команди адміністратора в цьому сеансі?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Натисніть «Дозволити» на цьому ПК або клавішу F8 на його клавіатурі. Windows запитає підтвердження адміністратора."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Якщо помилка повторюється, можливо, одна з мереж не допускає прямих підключень: спробуйте іншу мережу, наприклад точку доступу телефона, або ввімкніть IPv6 чи UPnP на роутері."

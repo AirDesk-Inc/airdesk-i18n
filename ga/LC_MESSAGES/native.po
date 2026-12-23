@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Aschur á dheimhniú"
+
+msgid "10-bit applied"
+msgstr "10 ngiotán curtha i bhfeidhm"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Nuashonraigh aip an óstaigh chun 10 ngiotán a úsáid."
+
+msgid "Checking both devices"
+msgstr "An dá ghléas á seiceáil"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Roghnaigh HEVC · 4:2:0 · SDR ar dtús."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Ní féidir leis an ngléas seo 10 ngiotán a dhíchódú/a aschur"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Ní féidir leis an óstach 10 ngiotán a ionchódú"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Níl 10 ngiotán ar fáil ar an nasc seo."
+
+msgid "10-bit not applied · select to retry."
+msgstr "Níor cuireadh 10 ngiotán i bhfeidhm · roghnaigh chun triail eile a bhaint."
+
+msgid "Current output: 8-bit"
+msgstr "Aschur reatha: 8 ngiotán"
+
+msgid "Waiting for video output"
+msgstr "Ag fanacht le haschur físe"
+
+msgid "Active"
+msgstr "Gníomhach"
+
+msgid "Waiting"
+msgstr "Ag fanacht"
+
+msgid "Experimental"
+msgstr "Turgnamhach"
+
+msgid "Upscaling"
+msgstr "Uas-scálú"
+
+msgid "Only when window > video size"
+msgstr "Nuair atá an fhuinneog > méid an fhíseáin amháin"
+
+msgid "Frame interpolation"
+msgstr "Idirshuíomh frámaí"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Ní mór d'athnuachan an scáileáin FPS an tsrutha a shárú"
+
+msgid "Up to 2× stream FPS"
+msgstr "Suas le 2× FPS an tsrutha"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Teastaíonn foinse 30+ FPS uaidh"
+
+msgid "Waits on a mostly static screen"
+msgstr "Fanann sé ar scáileán atá statach den chuid is mó"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p nó níos ísle · SDR 8 ngiotán"
+
+msgid "May add display latency."
+msgstr "D'fhéadfadh sé aga folaigh taispeána a chur leis."
+
+msgid "Color format"
+msgstr "Formáid datha"
+
+msgid "Unavailable"
+msgstr "Níl sé ar fáil"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "Teastaíonn tacaíocht crua-earraí ar an dá thaobh do 4:4:4."
+
+msgid "Color depth"
+msgstr "Doimhneacht datha"
+
+msgid "8-bit color"
+msgstr "Dath 8 ngiotán"
+
+msgid "10-bit color (SDR)"
+msgstr "Dath 10 ngiotán (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Níorbh fhéidir leis an scáileán seo do rogha formáide datha a úsáid. Aistríodh go 8 ngiotán 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Tá an scáileán seo á shruthú in 8 ngiotán 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Níorbh fhéidir aistriú go dtí an scáileán seo in 8 ngiotán 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Níorbh fhéidir aistriú go dtí an scáileán seo."
+
+msgid "Pending"
+msgstr "Ar feitheamh"
+
+msgid "Applied"
+msgstr "Curtha i bhfeidhm"
+
+msgid "Requested"
+msgstr "Iarrtha"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "An dá ghléas · HEVC 4:2:0 SDR amháin"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Roghnaigh 8 ngiotán sula n-athraíonn tú códec nó 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Faigh comhaid ghearrthaisce"
+
+msgid "Connected team members"
+msgstr "Baill foirne ceangailte"
+
+msgid "This connection has no team context"
+msgstr "Níl comhthéacs foirne ag an nasc seo"
+
+msgid "No other team members are connected"
+msgstr "Níl aon bhall foirne eile ceangailte"
+
+msgid " · Overview"
+msgstr " · Forbhreathnú"
+
+msgid "Back"
+msgstr "Siar"
+
+msgid "Auto"
+msgstr "Uathoibríoch"
+
+msgid "Fit"
+msgstr "Oiriúnaigh"
+
+msgid "Fit to view"
+msgstr "Oiriúnaigh don radharc"
+
+msgid "Close"
+msgstr "Dún"
+
+msgid "Close overview"
+msgstr "Dún an forbhreathnú"
+
+msgid "Display"
+msgstr "Scáileán"
+
+msgid " · Waiting"
+msgstr " · Ag fanacht"
+
+msgid " · View only"
+msgstr " · Amharc amháin"
+
+msgid " · Active"
+msgstr " · Gníomhach"
+
+msgid "Focus  ↗"
+msgstr "Fócas  ↗"
+
+msgid "Mute remote audio"
+msgstr "Balbhaigh cianfhuaim"
+
+msgid "Unmute remote audio"
+msgstr "Díbhalbhaigh cianfhuaim"
+
+msgid "Hide stats"
+msgstr "Folaigh staitisticí"
+
+msgid "Native resolution"
+msgstr "Taifeach dúchasach"
+
+msgid "Resolution"
+msgstr "Taifeach"
+
+msgid "Frame rate"
+msgstr "Ráta fráma"
+
+msgid "Displays"
+msgstr "Scáileáin"
+
+msgid " online"
+msgstr " ar líne"
+
+msgid "Switch here · new window on the right"
+msgstr "Aistrigh anseo · fuinneog nua ar dheis"
+
+msgid "Select a display in this window."
+msgstr "Roghnaigh scáileán san fhuinneog seo."
+
+msgid "Monitor overview"
+msgstr "Forbhreathnú monatóirí"
+
+msgid "Add virtual display"
+msgstr "Cuir scáileán fíorúil leis"
+
+msgid "Add only"
+msgstr "Cuir leis amháin"
+
+msgid "Add VDD in new window"
+msgstr "Cuir VDD leis i bhfuinneog nua"
+
+msgid "New window"
+msgstr "Fuinneog nua"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Roghnaigh aitheantas scáileáin fhíorúil a chuir an nasc seo leis."
+
+msgid "Remove virtual display"
+msgstr "Bain scáileán fíorúil"
+
+msgid "Refresh displays"
+msgstr "Athnuaigh scáileáin"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Tá fuinneoga breise taispeána ar fáil le Pro."
+
+msgid "Organization & contract"
+msgstr "Eagraíocht agus conradh"
+
+msgid "Devices & team"
+msgstr "Gléasanna agus foireann"
+
+msgid "My account"
+msgstr "Mo chuntas"
+
+msgid "Find USB devices"
+msgstr "Aimsigh gléasanna USB"
+
+msgid "Exported on this PC"
+msgstr "Easpórtáilte ar an ríomhaire seo"
+
+msgid "Not available yet"
+msgstr "Níl sé ar fáil fós"
+
+msgid "Connected"
+msgstr "Ceangailte"
+
+msgid "Connecting"
+msgstr "Ag ceangal"
+
+msgid "Connect"
+msgstr "Ceangail"
+
+msgid "Disconnect USB device"
+msgstr "Dícheangail an gléas USB"
+
+msgid "Organization"
+msgstr "Eagraíocht"
+
+msgid "My computers"
+msgstr "Mo ríomhairí"
+
+msgid "Team computers · members · roles"
+msgstr "Ríomhairí foirne · baill · róil"
+
+msgid "Seats · plan · billing"
+msgstr "Suíocháin · plean · billeáil"
+
+msgid "Plan & billing"
+msgstr "Plean agus billeáil"
+
+msgid "Available with Pro"
+msgstr "Ar fáil le Pro"
+
+msgid "Multiple display windows"
+msgstr "Iliomad fuinneog taispeána"
+
+msgid "4:4:4 color"
+msgstr "Dath 4:4:4"
+
+msgid "Screen recording"
+msgstr "Taifeadadh scáileáin"
+
+msgid "Explore Pro"
+msgstr "Féach ar Pro"
+
+msgid "Available with Teams"
+msgstr "Ar fáil le Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · bainistiú foirne"
+
+msgid "Contract support"
+msgstr "Tacaíocht chonartha"
+
+msgid "Deployment & support"
+msgstr "Imlonnú agus tacaíocht"
+
+msgid "Support is subject to your contract."
+msgstr "Tá an tacaíocht faoi réir do chonartha."
+
+msgid "Send shortcut"
+msgstr "Seol aicearra"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "Tuilleadh uirlisí"
+
+msgid "Show log"
+msgstr "Taispeáin an loga"
+
+msgid "Open captures folder"
+msgstr "Oscail fillteán na ngabhálacha"
+
+msgid "Video codec"
+msgstr "Códec físe"
+
+msgid "Statistics fields"
+msgstr "Réimsí staitisticí"
+
+msgid "On"
+msgstr "Ar siúl"
+
+msgid "Off"
+msgstr "As"
+
+msgid "Quick settings"
+msgstr "Mearshocruithe"
+
+msgid "2× interpolated"
+msgstr "Idirshuite 2×"
+
+msgid "Custom"
+msgstr "Saincheaptha"
+
+msgid "Native sends the display's original pixels."
+msgstr "Seolann an rogha Dúchasach picteilíní bunaidh an scáileáin."
+
+msgid "Bitrate limit"
+msgstr "Teorainn ghiotánráta"
+
+msgid "Clipboard transfer rate"
+msgstr "Ráta aistrithe gearrthaisce"
+
+msgid "Video quality"
+msgstr "Cáilíocht físe"
+
+msgid "Bitrate"
+msgstr "Giotánráta"
+
+msgid "Input & audio"
+msgstr "Ionchur agus fuaim"
+
+msgid "Mouse mode"
+msgstr "Mód luiche"
+
+msgid "Absolute"
+msgstr "Absalóideach"
+
+msgid "Relative"
+msgstr "Coibhneasta"
+
+msgid "Muted"
+msgstr "Balbhaithe"
+
+msgid "Open"
+msgstr "Oscail"
+
+msgid "Privacy mode"
+msgstr "Mód príobháideachta"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Folaigh scáileán an óstaigh · ionchur áitiúil ceadaithe"
+
+msgid "Hide host screen · block local input"
+msgstr "Folaigh scáileán an óstaigh · blocáil ionchur áitiúil"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Scaoileadh áitiúil: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Comhroinnt comhad gearrthaisce"
+
+msgid "Send clipboard files"
+msgstr "Seol comhaid ghearrthaisce"
+
+msgid "File transfer list"
+msgstr "Liosta aistrithe comhad"
+
+msgid "File transfer rate"
+msgstr "Ráta aistrithe comhad"
+
+msgid "Capture & statistics"
+msgstr "Gabháil agus staitisticí"
+
+msgid "Stop recording"
+msgstr "Stop taifeadadh"
+
+msgid "Record screen"
+msgstr "Taifead an scáileán"
+
+msgid "Copy screen"
+msgstr "Cóipeáil an scáileán"
+
+msgid "Capture screen"
+msgstr "Gabh an scáileán"
+
+msgid "Hide statistics"
+msgstr "Folaigh staitisticí"
+
+msgid "Show statistics"
+msgstr "Taispeáin staitisticí"
+
+msgid "More tools · statistics fields"
+msgstr "Tuilleadh uirlisí · réimsí staitisticí"
+
+msgid "Fullscreen"
+msgstr "Lánscáileán"
+
+msgid "Disconnect"
+msgstr "Dícheangail"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "As"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Teastaíonn ballraíocht Pro le haghaidh taifigh os cionn 1080p, rátaí fráma os cionn 60 FPS agus 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Níorbh fhéidir an brabhsálaí a oscailt. Triail an cnaipe seiceála slándála arís."
+
+msgid "Could not open browser. URL: "
+msgstr "Níorbh fhéidir an brabhsálaí a oscailt. URL: "
+
+msgid "Connected computer"
+msgstr "Ríomhaire ceangailte"
+
+msgid "Terminal"
+msgstr "Teirminéal"
+
+msgid "File explorer"
+msgstr "Taiscéalaí comhad"
+
+msgid "Remote automation"
+msgstr "Cian-uathoibriú"
+
+msgid "Remote tools"
+msgstr "Cianuirlisí"
+
+msgid "Default display"
+msgstr "Scáileán réamhshocraithe"
+
+msgid "Display "
+msgstr "Scáileán "
+
+msgid " · Connected"
+msgstr " · Ceangailte"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Ag fanacht le seirbhís óstaigh Windows chun an ríomhaire seo a chlárú."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Níorbh fhéidir socrú comhroinnte an ríomhaire seo a shábháil."
+
+msgid "Could not save debug mode."
+msgstr "Níorbh fhéidir an mód dífhabhtaithe a shábháil."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Níorbh fhéidir teanga na haipe a shábháil. Bain triail eile as."
+
+msgid "Auto (account)"
+msgstr "Uathoibríoch (cuntas)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Níl aicearraí óstaigh ar fáil. Úsáid Stop an chomhroinnt chun deireadh a chur le cianaisc isteach."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Níl aicearraí óstaigh ar fáil. Triail teaglaim eochracha eile nó seiceáil ceadanna an chórais."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Níorbh fhéidir gabháil an aicearra a thosú. Bain triail eile as."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Tá aistriú comhad ar siúl cheana. Bain triail eile as nuair a chríochnaíonn sé."
+
+msgid "Failed stage: "
+msgstr "Céim ar theip uirthi: "
+
+msgid "Reason: "
+msgstr "Cúis: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Níor thuairiscigh an próiseas cúis mhionsonraithe."
+
+msgid "Next step: "
+msgstr "An chéad chéim eile: "
+
+msgid "Error code: "
+msgstr "Cód earráide: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Tá an ríomhaire seo i mód óstaigh amháin tar éis 30 lá gan cianúsáid amach. Sínigh isteach arís anseo chun nascadh le ríomhairí eile. Fanann naisc isteach ar fáil."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Níorbh fhéidir fillteán na dtaifeadtaí a oscailt: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Tá na cian-socruithe neamhbhailí"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Níorbh fhéidir athrú an tsocraithe a sheoladh chuig roinnt cianfhuinneog"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Meaitseálann socruithe na cianfhuinneoige: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Diúltaíodh socruithe na cianfhuinneoige: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Níorbh fhéidir a dheimhniú ar cuireadh giotánráta na cianfhuinneoige i bhfeidhm: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Chuir an t-óstach teorainn ghiotánráta eile i bhfeidhm: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Socruithe na cianfhuinneoige á ndeimhniú: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Meaitseálann socruithe na cianfhuinneoige: {counts} — tá fuinneoga gan meaitseáil ag fanacht, diúltaithe nó caithfear iad a athcheangal. Taispeánann gach barra uirlisí a luachanna reatha"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Tá naisc dhá mhonatóir ar fáil le pleananna Pro nó níos airde"
+
+msgid "Could not read network adapters."
+msgstr "Níorbh fhéidir na cuibheoirí líonra a léamh."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Cead riarthóra de dhíth. Bain triail eile as Ceadaigh."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Tosú cianda réidh · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "D'fhéadfadh gá a bheith le Wake on LAN / dúiseacht PCIe a chumasú in BIOS/UEFI freisin."
+
+msgid "Install link sent to your account email."
+msgstr "Seoladh an nasc suiteála chuig ríomhphost do chuntais."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Níorbh fhéidir an nasc suiteála a sheoladh. Bain triail eile as níos déanaí."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Níorbh fhéidir do rogha a shábháil. Níor cumasaíodh tuairisciú. Bain triail eile as."
+
+msgid "Could not open browser: {url}"
+msgstr "Níorbh fhéidir an brabhsálaí a oscailt: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Ceadaigh rochtain AirDesk ar Accessibility i Settings macOS chun aicearraí óstaigh a úsáid."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Tacaíonn aicearraí óstaigh macOS le heochracha feidhme F1 go F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Níorbh fhéidir aicearraí óstaigh a chlárú. Seiceáil ceadanna an chórais oibriúcháin agus bain triail eile as."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Tá an t-aicearra seo in úsáid cheana. Roghnaigh teaglaim eochracha eile."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Tá an t-aicearra seo curtha in áirithe ag an gcóras oibriúcháin. Roghnaigh teaglaim eochracha eile."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Níorbh fhéidir socruithe an aicearra a shábháil. Bain triail eile as."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Cuir Ctrl, Alt nó Meta leis an eochair."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Níorbh fhéidir an t-aicearra seo a chur i bhfeidhm. Roghnaigh teaglaim eochracha eile."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Tá glanadh an scáileáin roimhe sin i bhfostú. Níl naisc scáileáin nua ar fáil go sealadach; fanann seisiúin ionchuir agus teirminéil ar fáil."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Níorbh fhéidir an gníomh a chur i gcrích. Seiceáil an nasc agus ceadanna an chórais, ansin bain triail eile as."
+
+msgid "Authenticated user"
+msgstr "Úsáideoir fíordheimhnithe"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Cianasc"
+
+msgid "AirDesk remote access has started."
+msgstr "Tá cianrochtain AirDesk tosaithe."
+
+msgid "A remote connection has started."
+msgstr "Tá cianasc tosaithe."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Brúigh {shortcut} ar an ríomhaire seo chun deireadh a chur le gach cianasc."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Ríomhaire: {computer}\nÚsáideoir: {account}"
+
+msgid "Dismiss"
+msgstr "Ruaig"
+
+msgid "Restart"
+msgstr "Atosaigh"
+
+msgid "Start when the computer starts"
+msgstr "Tosaigh nuair a thosaíonn an ríomhaire"
+
+msgid "Quit"
+msgstr "Scoir"
+
+msgid "Turn off host service"
+msgstr "Múch an tseirbhís óstaigh"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Óstach ag rith"
+
+msgid "Choose up to 16 files per send."
+msgstr "Roghnaigh suas le 16 chomhad in aghaidh an tseolta."
+
+msgid "Loading…"
+msgstr "Á lódáil…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Úsáid ainm bailí gan / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Oscail fillteán ar dtús."
+
+msgid "There is nothing to send here."
+msgstr "Níl rud ar bith le seoladh anseo."
+
+msgid "Created"
+msgstr "Cruthaithe"
+
+msgid "Renamed"
+msgstr "Athainmnithe"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Níorbh fhéidir an suíomh seo a lódáil. Seiceáil an chonair agus ceadanna an óstaigh."
+
+msgid "Preparing files…"
+msgstr "Comhaid á n-ullmhú…"
+
+msgid "Preparing download…"
+msgstr "Íoslódáil á hullmhú…"
+
+msgid "Downloading…"
+msgstr "Á íoslódáil…"
+
+msgid "File sent"
+msgstr "Comhad seolta"
+
+msgid "Transfer skipped"
+msgstr "Scipeáladh an t-aistriú"
+
+msgid "The source and destination are the same item."
+msgstr "Is í an mhír chéanna an fhoinse agus an ceann scríbe."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Sáraíonn meiteashonraí an fhillteáin 16 MiB. Seol grúpaí níos lú."
+
+msgid "There is not enough free space at the destination."
+msgstr "Níl go leor spáis shaoir ag an gceann scríbe."
+
+msgid "Available space unknown"
+msgstr "Spás ar fáil anaithnid"
+
+msgid "free"
+msgstr "saor"
+
+msgid "Download complete"
+msgstr "Íoslódáil críochnaithe"
+
+msgid "Cancelling…"
+msgstr "Á chealú…"
+
+msgid "Transfer cancelled"
+msgstr "Cealaíodh an t-aistriú"
+
+msgid "Connection ended"
+msgstr "Chríochnaigh an nasc"
+
+msgid "Folder"
+msgstr "Fillteán"
+
+msgid "File"
+msgstr "Comhad"
+
+msgid "Quick access"
+msgstr "Rochtain thapa"
+
+msgid "Use a shorter file name filter."
+msgstr "Úsáid scagaire ainm comhaid níos giorra."
+
+msgid "Home"
+msgstr "Baile"
+
+msgid "Desktop"
+msgstr "Deasc"
+
+msgid "Documents"
+msgstr "Cáipéisí"
+
+msgid "Downloads"
+msgstr "Íoslódálacha"
+
+msgid "Pictures"
+msgstr "Pictiúir"
+
+msgid "Music"
+msgstr "Ceol"
+
+msgid "Videos"
+msgstr "Físeáin"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Tá comhad ar a bhfuil an t-ainm seo ann cheana. Roghnaigh ainm eile."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Níl rochtain comhad ar fáil. Seiceáil ceadanna an óstaigh agus athoscail an seisiún."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Diúltaíodh rochtain ar an bhfillteán seo. Ceadaigh rochtain comhad ar an óstach, ansin bain triail eile as."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "D'athraigh an fhoinse le linn an aistrithe. Seol arís é."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Nuashonraigh AirDesk ar an dá ghléas chun aistrithe comhad a fhíorú."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Theip ar fhíorú an chomhaid. Níor cuireadh in ionad an chinn scríbe; bain triail eile as."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Níorbh fhéidir an comhad a léamh le fíorú. Seiceáil an rochtain agus bain triail eile as."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Níor dheimhnigh an t-óstach rochtain comhad. Nuashonraigh an dá ríomhaire agus seiceáil ceadanna an óstaigh."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Ní thacaítear le naisc shiombalacha. Roghnaigh an fillteán bunaidh."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Theip ar aistriú an chomhaid. Seiceáil an suíomh, na ceadanna agus an spás atá ar fáil."
+
+msgid "Original preserved at: {detail}"
+msgstr "Coinníodh an bunchomhad ag: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} á sheoladh"
+
+msgid "Attention"
+msgstr "Aire"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Sáraíonn an t-ionchur 16 KiB agus níor seoladh é."
+
+msgid "Closing"
+msgstr "Á dhúnadh"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Ní féidir fuinneog an teirminéil a thúsú."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Níor cuireadh an t-ionchur sa scuaine. Dún agus athoscail an seisiún."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Ní féidir méid an teirminéil a sheoladh. Dún agus athoscail an seisiún."
+
+msgid "Unable to send terminal response."
+msgstr "Ní féidir freagra an teirminéil a sheoladh."
+
+msgid "Unable to process terminal output."
+msgstr "Ní féidir aschur an teirminéil a phróiseáil."
+
+msgid "Too many terminal responses."
+msgstr "An iomarca freagraí teirminéil."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Cumasaigh Cianteirminéal i socruithe an óstaigh."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Níl cead ag an nasc seo rochtain a fháil ar an gcianteirminéal."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Díchumasaíodh úsáid an chianteirminéil ar an óstach. Seiceáil a shocruithe."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Chríochnaigh teirminéal an óstaigh. Dún agus athoscail an fhuinneog seo."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "D'fhéadfadh an t-ionchur a bheith seachadta go páirteach. Seiceáil an t-aschur agus athoscail an seisiún; ná seol an t-ordú arís gan smaoineamh."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Earráid teirminéil. Dún agus athoscail an seisiún."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Cailleadh aschur an teirminéil. Dún agus athoscail an seisiún."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Níorbh fhéidir athrú méid an teirminéil a dheimhniú."
+
+msgid "Connection ended."
+msgstr "Chríochnaigh an nasc."
+
+msgid "Terminal closed."
+msgstr "Dúnadh an teirminéal."
+
+msgid "Terminal communication error."
+msgstr "Earráid chumarsáide teirminéil."
+
+msgid "Terminal connection was lost."
+msgstr "Cailleadh nasc an teirminéil."
+
+msgid "Switch windows"
+msgstr "Athraigh fuinneoga"
+
+msgid "Privacy"
+msgstr "Príobháideacht"
+
+msgid "Two-way file transfer rate"
+msgstr "Ráta aistrithe comhad dhá threo"
+
+msgid "Toolbar command"
+msgstr "Ordú an bharra uirlisí"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Níorbh fhéidir staid chlúdach an scáileáin phríobháidigh a dheimhniú. Triail é a mhúchadh arís."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Príobháideacht ar siúl: tá scáileán an óstaigh i bhfolach. Ceadaítear ionchur áitiúil"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Príobháideacht as: athchóiríodh scáileán an óstaigh"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Príobháideacht ar siúl: tá scáileán an óstaigh agus an t-ionchur áitiúil faoi chosaint"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Príobháideacht as: athchóiríodh scáileán agus ionchur an óstaigh"
+
+msgid "{action} applied"
+msgstr "{action} curtha i bhfeidhm"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: seoladh an t-iarratas chuig seirbhís Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Tá príobháideacht in úsáid ag cianasc eile nó á scaoileadh"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: tá an t-ordú roimhe sin á phróiseáil fós. Bain triail eile as gan mhoill"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Tá mód príobháideachta ar fáil le cuntas Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ní thacaíonn an t-óstach leis seo ina thimpeallacht reatha"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Theip ar Ctrl+Alt+Del: seiceáil AirdeskService an óstaigh agus beartas SAS bogearraí Windows a cheadaíonn Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: theip ar é a chur i bhfeidhm ar an óstach (seiceáil loga an óstaigh)"
+
+msgid "Privacy mode is on"
+msgstr "Tá mód príobháideachta ar siúl"
+
+msgid "Privacy mode is off"
+msgstr "Tá mód príobháideachta as"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: theip ar an ordú a sheoladh"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ag fanacht leis an óstach"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: gan freagra ón óstach. Seiceáil nuashonrú/nasc an óstaigh (níor deimhníodh gur cuireadh i bhfeidhm é)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Níorbh fhéidir an mód taispeána sábháilte a chur i bhfeidhm; an scáileán á oscailt ina mhód reatha"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Theip ar athrú mhód taispeána an óstaigh: seiceáil na taifigh agus na rátaí athnuachana a dtacaítear leo"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Ar chonair idirlín is é {fps} FPS an sruth, a thaispeántar ag 240 FPS le hidirshuíomh 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "Níl 240 FPS ar fáil ach ar nasc líonra áitiúil (LAN); ag sruthú ag {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Ritheann an scáileán seo ag {hz} Hz; ag sruthú ag {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ní bhfuarthas freagra ar athrú an scáileáin, mar sin cealaíodh athrú an taifigh. Roghnaigh arís é"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Roghnaigh dath 8 ngiotán agus fan le deimhniú sula n-athraíonn tú códec, 4:4:4 nó díchódóir."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Níl an díchódóir bogearraí ar fáil leis an rindreálaí seo"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Cuirtear athruithe ar an rindreálaí i bhfeidhm tar éis athcheangail"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Cuirtear an t-athrú go rindreálaí {renderer} i bhfeidhm tar éis athcheangail"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Níl ionchódú crua-earraí ar fáil, mar sin aistríodh an t-ionchódú chuig an CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Níorbh fhéidir an scáileán fíorúil a ghníomhachtú. Roghnaigh Cuir scáileán leis faoi Socruithe > Scáileáin."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Níl AirDeskVDD suiteáilte ar an gcianríomhaire. A scáileán á thaispeáint le gabháil GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Níl AirDeskVDD ar an gcianríomhaire ar fáil. A scáileán á thaispeáint le gabháil GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Níl AirDeskVDD suiteáilte ar an gcianríomhaire"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Ní thacaíonn an cianríomhaire le scáileáin fhíorúla"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Níorbh fhéidir an scáileán fíorúil ar an gcianríomhaire a athrú"
+
+msgid "Relative mouse mode"
+msgstr "Mód luiche coibhneasta"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: aistrigh go mód absalóideach"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (níl ar fáil)"
+
+msgid "Custom {size}"
+msgstr "Saincheaptha {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Uathoibríoch"
+
+msgid "Default"
+msgstr "Réamhshocrú"
+
+msgid "Display {index}"
+msgstr "Scáileán {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Gearrthaisce á seoladh... {percent}%"
+
+msgid "No video signal"
+msgstr "Gan comhartha físe"
+
+msgid "Unlimited"
+msgstr "Gan teorainn"
+
+msgid "Connecting..."
+msgstr "Ag ceangal..."
+
+msgid "Host blocked this screen"
+msgstr "Bhlocáil an t-óstach an scáileán seo"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Ní thacaíonn an chonair ghabhála reatha le príobháideacht áitiúil"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Tá an phríobháideacht á scaoileadh. Bain triail eile as gan mhoill"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "D'imigh an t-am ar chur i bhfeidhm na príobháideachta nó cealaíodh é"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Ainm comhaid gan tacaíocht: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Níorbh fhéidir aitheantóir aistrithe a chruthú"
+
+msgid "File transfer encryption is not supported"
+msgstr "Ní thacaítear le criptiú aistrithe comhad"
+
+msgid "SHA-256 initialization failed"
+msgstr "Theip ar thúsú SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "Ní thacaítear le SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "Theip ar ríomh SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "Ní conair chomhaid absalóideach bhailí í"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Ní féidir naisc shiombalacha ná fillteáin nasctha a aistriú"
+
+msgid "Could not read the file"
+msgstr "Níorbh fhéidir an comhad a léamh"
+
+msgid "The file changed during the transfer"
+msgstr "D'athraigh an comhad le linn an aistrithe"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Tá an t-aistriú céanna ar siúl ar nasc eile"
+
+msgid "The file list is too large or empty"
+msgstr "Tá liosta na gcomhad rómhór nó folamh"
+
+msgid "Invalid file size"
+msgstr "Méid comhaid neamhbhailí"
+
+msgid "The file is too large"
+msgstr "Tá an comhad rómhór"
+
+msgid "Invalid file information"
+msgstr "Eolas comhaid neamhbhailí"
+
+msgid "The total file size is too large"
+msgstr "Tá méid iomlán na gcomhad rómhór"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Ainmneacha comhaid dúblacha, nó ainmneacha nach bhfuil difriúil ach ó thaobh cás litreach"
+
+msgid "Invalid folder structure"
+msgstr "Struchtúr fillteán neamhbhailí"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Dúnadh an nasc nó ní cheadaítear aistriú comhad"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Cealaíodh aistriú an chomhaid. Seol arís chun leanúint ar aghaidh"
+
+msgid "Could not create a file transfer packet"
+msgstr "Níorbh fhéidir paicéad aistrithe comhaid a chruthú"
+
+msgid "No file transfer path is available"
+msgstr "Níl conair aistrithe comhad ar fáil"
+
+msgid "The file transfer path is not responding"
+msgstr "Níl conair aistrithe na gcomhad ag freagairt"
+
+msgid "File reception cancelled"
+msgstr "Cealaíodh fáil na gcomhad"
+
+msgid "The other PC could not save the file"
+msgstr "Níorbh fhéidir leis an ríomhaire eile an comhad a shábháil"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Stopadh ag fanacht le deimhniú fála ón ríomhaire eile. Seol arís chun leanúint ar aghaidh"
+
+msgid "Could not save the received file to disk"
+msgstr "Níorbh fhéidir an comhad faighte a shábháil ar an diosca"
+
+msgid "The file list is nested too deeply"
+msgstr "Tá liosta na gcomhad neadaithe ródhomhain"
+
+msgid "Invalid recovery identifier"
+msgstr "Aitheantóir aisghabhála neamhbhailí"
+
+msgid "The saved transfer information does not match"
+msgstr "Ní mheaitseálann an t-eolas aistrithe sábháilte"
+
+msgid "Could not save the resume information"
+msgstr "Níorbh fhéidir an t-eolas atosaithe a shábháil"
+
+msgid "Invalid partial file"
+msgstr "Comhad páirteach neamhbhailí"
+
+msgid "Invalid file index"
+msgstr "Innéacs comhaid neamhbhailí"
+
+msgid "The file receive position does not match"
+msgstr "Ní mheaitseálann suíomh fála an chomhaid"
+
+msgid "Could not open the partial file"
+msgstr "Níorbh fhéidir an comhad páirteach a oscailt"
+
+msgid "Could not save the received file"
+msgstr "Níorbh fhéidir an comhad faighte a shábháil"
+
+msgid "Could not save an empty file"
+msgstr "Níorbh fhéidir comhad folamh a shábháil"
+
+msgid "The file did not arrive completely"
+msgstr "Níor tháinig an comhad ina iomláine"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Theip ar fhíorú an chomhaid. Seol arís chun é a aisghabháil"
+
+msgid "The file list has not been verified yet"
+msgstr "Níor fíoraíodh liosta na gcomhad fós"
+
+msgid "Some files are incomplete"
+msgstr "Tá roinnt comhad neamhiomlán"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Tá comhad a réitíonn go dtí an t-ainm céanna ar an ríomhaire seo cheana"
+
+msgid "Could not create the received folder"
+msgstr "Níorbh fhéidir an fillteán faighte a chruthú"
+
+msgid "Could not publish the received file"
+msgstr "Níorbh fhéidir an comhad faighte a fhoilsiú"
+
+msgid "Could not deliver the received files"
+msgstr "Níorbh fhéidir na comhaid faighte a sheachadadh"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Níorbh fhéidir na comhaid faighte a chur ar an ngearrthaisce"
+
+msgid "Another file transfer is in progress"
+msgstr "Tá aistriú comhad eile ar siúl"
+
+msgid "The file list size or order is invalid"
+msgstr "Tá méid nó ord liosta na gcomhad neamhbhailí"
+
+msgid "Duplicate file list"
+msgstr "Liosta comhad dúblach"
+
+msgid "Invalid restart request"
+msgstr "Iarratas atosaithe neamhbhailí"
+
+msgid "Could not reset the partial file"
+msgstr "Níorbh fhéidir an comhad páirteach a athshocrú"
+
+msgid "Invalid save confirmation position"
+msgstr "Suíomh deimhnithe sábhála neamhbhailí"
+
+msgid "Unsupported file transfer request"
+msgstr "Iarratas aistrithe comhad gan tacaíocht"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Tá scuaine fála na gcomhad lán. Seol arís chun leanúint ar aghaidh"
+
+msgid "Could not save the recovery identifier"
+msgstr "Níorbh fhéidir an t-aitheantóir aisghabhála a shábháil"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Tá an t-aitheantóir aisghabhála sábháilte neamhbhailí"
+
+msgid "A file transfer is already in progress"
+msgstr "Tá aistriú comhad ar siúl cheana"
+
+msgid "The file list is too large"
+msgstr "Tá liosta na gcomhad rómhór"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Ní féidir ach gnáthchomhaid agus fillteáin a aistriú"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Is féidir suas le 10,000 comhad agus fillteán a aistriú"
+
+msgid "The source folder path changed"
+msgstr "D'athraigh conair an fhillteáin foinse"
+
+msgid "Unsupported source name"
+msgstr "Ainm foinse gan tacaíocht"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Thuairiscigh an ríomhaire eile suíomh atosaithe neamhbhailí"
+
+msgid "Could not open the file to send"
+msgstr "Níorbh fhéidir an comhad le seoladh a oscailt"
+
+msgid "Invalid save confirmation response"
+msgstr "Freagra neamhbhailí ar dheimhniú sábhála"
+
+msgid "File transfer cancelled"
+msgstr "Cealaíodh aistriú an chomhaid"
+
+msgid "Invalid file save confirmation response"
+msgstr "Freagra neamhbhailí ar dheimhniú sábhála comhaid"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Nuashonraigh an aip ar an dá ríomhaire go dtí an leagan is déanaí chun fillteáin a aistriú"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Níos mó ná 10 gcomhad. Moltar iad a chomhbhrú in ZIP sula seolann tú. Roghnaithe: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Sábháladh {count} comhad/fillteán · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Comhaid á seoladh…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Comhaid seolta. D'fhéadfadh sé nach ndeimhneodh piaraí níos sine an sábháil · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Níor tosaíodh aon aistriú comhad. Seiceáil go bhfuil comhaid cóipeáilte ar an óstach."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Níor aimsíodh comhaid. Cóipeáil na comhaid ar an óstach agus bain triail eile as."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Níorbh fhéidir gearrthaisce an óstaigh a léamh. Cóipeáil na comhaid arís agus bain triail eile as."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Níorbh fhéidir leis an óstach na comhaid chóipeáilte a rochtain. Seiceáil ceadanna na gcomhad."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Roghnaigh 256 chomhad nó fillteán ar a mhéad in aghaidh an aistrithe."
+
+msgid "Sign in on the host and try again."
+msgstr "Sínigh isteach ar an óstach agus bain triail eile as."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Níorbh fhéidir leis an óstach aistriú na gcomhad a thosú. Bain triail eile as."
+
+msgid "Requested clipboard files from the host"
+msgstr "Iarradh comhaid ghearrthaisce ón óstach"
+
+msgid "Could not request clipboard files"
+msgstr "Níorbh fhéidir comhaid ghearrthaisce a iarraidh"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Ní féidir an ghearrthaisce a sheoladh ach chuig cianríomhaire ceangailte"
+
+msgid "The file transfer connection was closed"
+msgstr "Dúnadh nasc aistrithe na gcomhad"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Ní thacaíonn an ríomhaire eile le haistriú fillteán. Roghnaigh Seol mar ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Comhaid faighte. Réidh le greamú"
+
+msgid "Verifying received files…"
+msgstr "Comhaid faighte á bhfíorú…"
+
+msgid "Receiving files…"
+msgstr "Comhaid á bhfáil…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Sábháil ar an gcianríomhaire á deimhniú… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Oscail fillteán"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Teastaíonn Pro nó níos airde le haghaidh taifeadadh scáileáin"
+
+msgid "Timed out checking the privacy connection"
+msgstr "D'imigh an t-am ar sheiceáil an naisc phríobháideachta"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Múchadh an mód príobháideachta go háitiúil"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Níorbh fhéidir clúdach an scáileáin phríobháidigh a chur i bhfeidhm. Earráid Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Níorbh fhéidir a dheimhniú gur baineadh clúdach an scáileáin phríobháidigh"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Níorbh fhéidir a dheimhniú gur baineadh clúdach an scáileáin phríobháidigh: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Tá mód príobháideachta ar fáil nuair a chomhroinntear trí sheirbhís Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Ní thacaíonn an córas oibriúcháin óstaigh seo le príobháideacht scáileáin áitiúil"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Chuaigh an nasc príobháideachta as feidhm, mar sin baineadh clúdach an scáileáin"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Múchadh an phríobháideacht mar nár féidir clúdach an scáileáin a eisiamh ón ngabháil"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Níl monatóir ar bith ar fáil do chlúdach an scáileáin"
+
+msgid "Could not create the screen cover window"
+msgstr "Níorbh fhéidir fuinneog chlúdaigh an scáileáin a chruthú"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "D'athraigh an seisiún logála isteach, mar sin baineadh clúdach an scáileáin"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "D'athraigh cumraíocht na monatóirí, mar sin baineadh clúdach an scáileáin"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Mód príobháideachta AirDesk\nNí fholaítear ach an scáileán · ceadaítear ionchur méarchláir agus luiche\nChun é a mhúchadh: múch an mód príobháideachta sa chianbharra uirlisí"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Níl Ctrl+Alt+Del ar fáil ach ar óstaigh atá faoi AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Ní mór do bheartas SAS bogearraí Windows Services a cheadú"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ní thacaítear le Ctrl+Alt+Del ach ar óstaigh seirbhíse Windows"
+
+msgid "Allow remote file access"
+msgstr "Ceadaigh cianrochtain comhad"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "Níorbh fhéidir le AirDesk rochtain a fháil ar: {folders}. Ceadaigh na fillteáin seo i System Settings → Privacy & Security → Files & Folders. Fanann rochtain teirminéil cumasaithe; ní féidir le brabhsáil comhad ná orduithe ach suíomhanna a cheadaíonn tú a úsáid. Tá Full Disk Access roghnach do shuíomhanna cosanta eile agus ní mór duit féin é a chumasú i System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Socruithe Files & Folders"
+
+msgid "Later"
+msgstr "Níos déanaí"
+
+msgid "Full Disk Access settings"
+msgstr "Socruithe Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Cead de dhíth le haghaidh aistriú comhad"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "Seolann agus faigheann AirDesk comhaid trí d'fhillteán Downloads (Downloads/AirDesk). Ceadaigh Downloads do AirDesk i System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Oscail socruithe"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Tuairiscigh an cód seo, an chéim ar theip uirthi agus an chúis mhionsonraithe."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Seiceáil do shonraí sínithe isteach agus sínigh isteach arís."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Seiceáil socruithe rochtana, sraithe agus faofa an óstaigh lena úinéir."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Seiceáil freagra an API agus an nasc leis an bhfreastalaí AirDesk, ansin bain triail eile as."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Athnuaigh liosta na ríomhairí agus seiceáil go bhfuil an t-óstach ar líne agus á chomhroinnt."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Iarr ar úinéir an óstaigh an t-iarratas ar nasc a sheiceáil agus bain triail eile as."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Bain triail eile as fad atá úinéir an óstaigh ar fáil chun an t-iarratas a fhaomhadh."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Breac síos cúis an fhreagra agus seiceáil go bhfuil leaganacha na haipe agus an fhreastalaí comhoiriúnach."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Oscail an nasc fíoraithe sa ríomhphost ar an ríomhaire seo agus an líonra céanna in úsáid, ansin sínigh isteach arís. Tá an nasc bailí ar feadh 15 nóiméad."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Níorbh fhéidir an ríomhphost fíoraithe a sheoladh. Fan nóiméad agus sínigh isteach arís."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Sínigh isteach arís ar an ríomhaire seo chun nascadh le ríomhairí eile. Fanann naisc isteach ar fáil."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Chuaigh do logáil isteach as feidhm. Sínigh isteach arís."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Seiceáil dáta agus am an ríomhaire seo, sioncronaigh clog an chórais, ansin bain triail eile as."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Seiceáil aimsiú LAN agus breathnuithe STUN/NAT ar an dá ríomhaire. Ní chruthaíonn teip STUN leis féin go bhfuil UDP blocáilte."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Seiceáil rialacha balla dóiteáin UDP an óstaigh, an bhealaigh agus na haipe ar an dá ríomhaire."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "D'imigh an t-am ar iarracht nasc díreach UDP tar éis na bpróbaí pollta. Bain triail eile as agus cuir logaí naisc agus socruithe líonra an dá ghléas i gcomparáid. Ní shainaithníonn an t-imeacht ama a chúis ná an gléas atá freagrach."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Seiceáil logaí croitheadh láimhe agus céannachta an dá phiara, ansin bain triail eile as."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Fíoraigh céannacht an óstaigh agus údarú an tseisiúin. Ná seachain fíorú teastais."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Seiceáil cén próiseas áitiúil ar leis an port UDP iarrtha agus bain triail eile as le port atá ar fáil."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Seiceáil ar stop an t-óstach nó ar athraigh ceachtar den dá líonra, ansin athcheangail."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Chuaigh údarú an chianseisiúin as feidhm nó cúlghaireadh é. Athcheangail chun rochtain a fhíorú arís."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Seiceáil tiománaí GPU an chliaint agus inneall an rindreálaí sa chúis mhionsonraithe."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Seiceáil am rite códec an chliaint agus tacaíocht GPU; triail códec agus formáid picteilíní a dtacaítear leo."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Ar an óstach, seiceáil an scáileán roghnaithe, an cead gabhála scáileáin agus an t-inneall gabhála."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Seiceáil am rite ionchódóra agus tiománaí an óstaigh; bain triail eile as le taifeach, códec agus socruithe HDR a dtacaítear leo."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Seiceáil tiománaí VDD an óstaigh, toipeolaíocht na scáileán agus an t-admháil ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Cuir cuntair ghabhála/ionchódaithe/seolta an óstaigh i gcomparáid le cuntair fála an chliaint."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Seiceáil cuntair chaillteanais paicéad, chóimeála frámaí agus frámaí seanchaite ar an gcliant."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Cuir cuntair na bhfrámaí cóimeáilte agus díchódaithe i gcomparáid agus scrúdaigh earráid an díchódóra."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Seiceáil cuntair na bhfrámaí rindreáilte, fuinneog an chliaint agus earráidí cur i láthair GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Seiceáil rogha an ghléis fuaime, na ceadanna agus an earráid ghabhála/athsheinnte."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Seiceáil ceadanna ionchuir agus cúntóir ionchuir idirghníomhaigh an óstaigh."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Seiceáil tiománaí ViGEmBus an óstaigh agus toradh nasc an rialaitheora fhíorúil."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Tabhair an cead atá ainmnithe sa chúis i socruithe an chórais, ansin bain triail eile as."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Seiceáil go bhfuil an comhad infheidhmithe suiteáilte agus na comhaid am rite ar fáil."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Bailigh loga an mhacphróisis agus tuairisc na tuairte; níl sa chéim dheireanach ach breathnú."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Scrúdaigh an chéim dheireanach agus a cuntair; seiceáil an macphróiseas sula mbaineann tú triail eile as."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Seiceáil luach an tsocraithe, tacaíocht an ghléis agus admháil an óstaigh."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Seiceáil spás stórála agus rochtain ar eolaire stáit AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Seiceáil loga seirbhíse/próisis an óstaigh agus an chomhpháirt tosaithe ar theip uirthi."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Céim gan tuairisciú"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Lainseáil cianfhuinneoige"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Fíorú an tsínithe isteach"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Cuardach an óstaigh"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Aimsiú an bhealaigh líonra"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Údarú seisiúin ón bhfreastalaí"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Faomhadh an óstaigh"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Fíorú céannachta an óstaigh"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Nasc díreach UDP / croitheadh láimhe slán"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Túsú na cianfhuinneoige"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Túsú an díchódóra físe"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Túsú fuaime"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Túsú ionchuir"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Roghnú scáileáin fhíorúil"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "An chéad phaicéad físe"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Athchóimeáil frámaí físe"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "An chéad fhráma díchódaithe"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "An chéad chur i láthair fráma"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Sruthú"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Teastaíonn seoladh API HTTPS chun logaí a sheoladh. Seiceáil cumraíocht an fhreastalaí."
+
+msgid "Check your sign-in and try again."
+msgstr "Seiceáil do shíniú isteach agus bain triail eile as."
+
+msgid "Too many reports. Please try again later."
+msgstr "An iomarca tuairiscí. Bain triail eile as níos déanaí."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Tá an uaslódáil rómhór. Dún an dialóg seo agus ullmhaigh tuairisc nua."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Níorbh fhéidir leis an bhfreastalaí an tuairisc seo ná an leagan toilithe a bhailíochtú. Nuashonraigh an aip agus bain triail eile as."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Níl seoladh logaí ar fáil ar an bhfreastalaí seo. Bain triail eile as níos déanaí."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Níorbh fhéidir an seachadadh a dheimhniú. Seiceáil do nasc agus bain triail eile as. D'fhéadfadh an tuairisc a bheith tagtha cheana."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Níor aimsíodh logaí aipe. Atáirg an fhadhb agus oscail an dialóg seo arís."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Níorbh fhéidir na logaí a ullmhú. Dún an dialóg seo agus bain triail eile as."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Níorbh fhéidir an brabhsálaí a oscailt. Tabhair cuairt ar {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Coinnigh an cur síos faoi 1,000 beart UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Sáraíonn na logaí an teorainn uaslódála."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Níorbh fhéidir sonraí tacaíochta a shábháil.\n\nBog an comhad iniompartha go gnáthfhillteán inscríofa, amhail Desktop, agus rith arís é. Má leanann an fhadhb, tabhair an cód scoir thíos don tacaíocht."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Tá AirDesk Support ag rith cheana ón bhfillteán seo.\n\nFill ar a fhuinneog oscailte. Chun atosú, scoir den chlár atá ann ón bhfuinneog sin sula ritheann tú arís é."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Tharla earráid gan choinne in AirDesk Support.\n\nDún an fhuinneog seo agus rith AirDesk Support arís. Má leanann an fhadhb, tabhair an cód scoir thíos don tacaíocht."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Níorbh fhéidir AirDesk Support a thosú.\n\nDún an fhuinneog seo, íoslódáil an comhad iniompartha arís ón suíomh gréasáin oifigiúil, agus rith é. Má leanann an fhadhb, tabhair an cód scoir thíos don tacaíocht."
+
+msgid "Exit code: {code}"
+msgstr "Cód scoir: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Chríochnaigh an nasc leis an óstach"
+
+msgid "Product feature approval is turned off."
+msgstr "Tá faomhadh gnéithe an táirge múchta."
+
+msgid "Ad · {sponsor}"
+msgstr "Fógra · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Tuilleadh eolais  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Fógra"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Iontráil an uimhir AirDesk 9 ndigit."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Níor aimsíodh an uimhir nó níl cead agat nascadh."
+
+msgid "Computer not found."
+msgstr "Níor aimsíodh an ríomhaire."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Ní féidir leis an óstach físeán a sheoladh ag an ráta fráma seo; an ráta fráma reatha á choinneáil"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Ní féidir leis an óstach físeán a sheoladh ag an ráta fráma iarrtha; ráta fráma níos ísle in úsáid"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Teastaíonn Pro do gach amharcóir don ráta fráma seo; an ráta fráma reatha á choinneáil"
+
+msgid "Allow AirDesk"
+msgstr "Ceadaigh AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Tarraing AirDesk isteach sa liosta"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Scaoil an deilbhín ar liosta na n-aipeanna i System Settings, ansin cuir a lasc ar siúl."
+
+msgid "More options"
+msgstr "Tuilleadh roghanna"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Roghnaíonn Uathoibríoch códec a dtacaíonn an dá ghléas leis sna crua-earraí: HEVC, ansin AV1, ansin H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Uathoibríoch"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "As: ní mór d'athnuachan an scáileáin a bheith 2x FPS an tsrutha ar a laghad"
+
+msgid "Off: video is larger than 1080p"
+msgstr "As: tá an físeán níos mó ná 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "As: teastaíonn físeán SDR 8 ngiotán"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "As: ní mór FPS an tsrutha a bheith idir 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "As: níl clog an scáileáin ar fáil"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Tá an cianríomhaire ag aistriú go dtí an deasc shínithe isteach. Ag athcheangal..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Suas le 4× FPS an tsrutha"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K nó níos ísle · SDR 8 ngiotán"
+
+msgid "Off: video is larger than 4K"
+msgstr "As: tá an físeán níos mó ná 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Úsáideann sé LS1 go dtí go nglacfaidh an tiománaí leis"
+
+msgid "Not allowed on this computer:"
+msgstr "Gan cead ar an ríomhaire seo:"
+
+msgid "keyboard and mouse"
+msgstr "méarchlár agus luch"
+
+msgid "audio"
+msgstr "fuaim"
+
+msgid "clipboard"
+msgstr "gearrthaisce"
+
+msgid "file transfer"
+msgstr "aistriú comhad"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Níorbh fhéidir roinnt míreanna a scriosadh. Athnuaigh chun a bhfuil fágtha a fheiceáil."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Níorbh fhéidir an mhír a scriosadh. D'fhéadfadh sí a bheith oscailte i gclár eile."
+
+msgid "This folder has too many items for this action."
+msgstr "Tá an iomarca míreanna sa fhillteán seo don ghníomh seo."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Nuashonraigh AirDesk ar an óstach chun an gníomh seo a úsáid."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Ní téacs é an comhad seo agus ní féidir é a chur in eagar."
+
+msgid "This file's text encoding is not supported."
+msgstr "Ní thacaítear le hionchódú téacs an chomhaid seo."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Ní féidir comhaid níos mó ná 64 MiB a chur in eagar."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Ní féidir roinnt carachtar a shábháil in ionchódú an chomhaid seo."
+
+msgid "Choose a file."
+msgstr "Roghnaigh comhad."
+
+msgid "Deleting…"
+msgstr "Á scriosadh…"
+
+msgid "Deleted"
+msgstr "Scriosta"
+
+msgid "Deleted {count} items"
+msgstr "Scriosadh {count} mír"
+
+msgid "Duplicating…"
+msgstr "Á dhúbailt…"
+
+msgid "Duplicated as {name}"
+msgstr "Dúbailte mar {name}"
+
+msgid "Opening…"
+msgstr "Á oscailt…"
+
+msgid "Saving…"
+msgstr "Á shábháil…"
+
+msgid "Saved"
+msgstr "Sábháilte"
+
+msgid "Another file operation is running."
+msgstr "Tá oibríocht chomhaid eile ar siúl."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Líne {line}/{lines}, colún {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Tá an maolán gearrtha folamh"
+
+msgid "Nothing to undo"
+msgstr "Níl rud ar bith le cealú"
+
+msgid "Nothing to redo"
+msgstr "Níl rud ar bith le hathdhéanamh"
+
+msgid "Not found"
+msgstr "Níor aimsíodh"
+
+msgid "Replaced {count} occurrences"
+msgstr "Ionadaíodh {count} cheann"
+
+msgid "Enter a line number"
+msgstr "Iontráil uimhir líne"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Scaoil comhaid ar phána an chianríomhaire chun iad a sheoladh."
+
+msgid "Remote computer"
+msgstr "Cianríomhaire"
+
+msgid "This computer"
+msgstr "An ríomhaire seo"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Diúltaíodh cead riarthóra. Níor athraíodh na socruithe dúisithe."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Tá Windows fós ag cur na socruithe dúisithe i bhfeidhm. Seiceáil arís gan mhoill."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Níorbh fhéidir na socruithe dúisithe a athrú. Bain triail eile as nó cumasaigh iad in Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Diúltaíodh cead riarthóra. Níor athraíodh an tseirbhís."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Diúltaíodh an cead. Níor athraíodh tosú ag logáil isteach."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Níorbh fhéidir seirbhís AirDesk a shuiteáil. Bain triail eile as nó athshuiteáil AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Níorbh fhéidir seirbhís AirDesk a bhaint. Bain triail eile as."
+
+msgid "Could not change start on login."
+msgstr "Níorbh fhéidir tosú ag logáil isteach a athrú."
+
+msgid "AirDesk service installed"
+msgstr "Suiteáladh seirbhís AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "Baineadh seirbhís AirDesk"
+
+msgid "Start on login turned on"
+msgstr "Cuireadh tosú ag logáil isteach ar siúl"
+
+msgid "Start on login turned off"
+msgstr "Múchadh tosú ag logáil isteach"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Diúltaíodh cead riarthóra Windows, mar sin níor suiteáladh an nuashonrú. Ní iarrfaidh AirDesk arís go dtí go roghnaíonn tú Bain triail eile as nó go n-atosaíonn tú AirDesk."
+
+msgid "This computer is already online."
+msgstr "Tá an ríomhaire seo ar líne cheana."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Seachadadh an t-iarratas dúisithe chuig gléas AirDesk. Seiceáil stádas an ríomhaire tar éis dó tosú."
+
+msgid "Last device activity"
+msgstr "Gníomhaíocht dheireanach an ghléis"
+
+msgid "Remote boot"
+msgstr "Tosú cianda"
+
+msgid "Unknown"
+msgstr "Anaithnid"
+
+msgid "{ext} file"
+msgstr "Comhad {ext}"
+
+msgid "{count} items"
+msgstr "{count} mír"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} comhad agus {folders} fillteán. Méid iomlán: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Bhlocáil an cianríomhaire rochtain ar an bhfillteán seo. Ar Mac, ceadaigh AirDesk i System Settings → Privacy & Security → Files & Folders (nó Full Disk Access) ar an ríomhaire sin."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "Bhlocáil macOS rochtain ar an bhfillteán seo. Ceadaigh AirDesk i System Settings → Privacy & Security → Files & Folders (nó Full Disk Access), ansin athnuaigh."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Diúltaíodh rochtain ar an bhfillteán seo ar an ríomhaire seo."
+
+msgid "CCTV view"
+msgstr "Amharc CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Scoir den amharc CCTV"
+
+msgid "{count} computers"
+msgstr "{count} ríomhaire"
+
+msgid "USB sharing service unavailable."
+msgstr "Níl an tseirbhís chomhroinnte USB ar fáil."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Seiceáil easpórtálaí USB/IP an ríomhaire seo."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Níl gléasanna USB comhroinnte ar an ríomhaire seo."
+
+msgid "Share a device, then search again."
+msgstr "Comhroinn gléas, ansin cuardaigh arís."
+
+msgid "Shared on this PC"
+msgstr "Comhroinnte ar an ríomhaire seo"
+
+msgid "Shared on the remote PC"
+msgstr "Comhroinnte ar an gcianríomhaire"
+
+msgid "Send to remote"
+msgstr "Seol chuig an gcianríomhaire"
+
+msgid "Use on this PC"
+msgstr "Úsáid ar an ríomhaire seo"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Níl glacadh cian-USB ar fáil."
+
+msgid "Searching the remote PC…"
+msgstr "An cianríomhaire á chuardach…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Níl comhroinnt cian-USB ar fáil."
+
+msgid "Search to check the remote PC."
+msgstr "Cuardaigh chun an cianríomhaire a sheiceáil."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Níl gléasanna USB comhroinnte ar an gcianríomhaire."
+
+msgid "Other USB devices on this PC"
+msgstr "Gléasanna USB eile ar an ríomhaire seo"
+
+msgid "This PC"
+msgstr "An ríomhaire seo"
+
+msgid "Remote PC"
+msgstr "Cianríomhaire"
+
+msgid "Searching this PC…"
+msgstr "An ríomhaire seo á chuardach…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Gléasanna USB eile ar an gcianríomhaire"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Díghlasáil deasc Windows ar an gcianríomhaire."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Teastaíonn ceadanna ionchuir agus aistrithe comhad do chian-USB."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Ní thacaíonn an cianríomhaire le haimsiú gléasanna USB."
+
+msgid "Remote USB search timed out."
+msgstr "D'imigh an t-am ar an gcuardach cian-USB."
+
+msgid "Remote USB search failed."
+msgstr "Theip ar an gcuardach cian-USB."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Teastaíonn AirDesk níos nuaí ar an gcianríomhaire do ghléasanna ceangailte."
+
+msgid "Share a device locally to send it."
+msgstr "Comhroinn gléas go háitiúil chun é a sheoladh."
+
+msgid "{count} more USB devices"
+msgstr "{count} gléas USB eile"
+
+msgid "USB devices"
+msgstr "Gléasanna USB"
+
+msgid "USB device"
+msgstr "Gléas USB"
+
+msgid "Refresh"
+msgstr "Athnuaigh"
+
+msgid "Forwarding"
+msgstr "Á sheoladh ar aghaidh"
+
+msgid "Release device"
+msgstr "Scaoil an gléas"
+
+msgid "This PC → Remote PC"
+msgstr "An ríomhaire seo → Cianríomhaire"
+
+msgid "Remote PC → This PC"
+msgstr "Cianríomhaire → An ríomhaire seo"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Athnuaigh chun gléasanna USB ar an ríomhaire seo a sheiceáil."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Athnuaigh chun gléasanna USB ar an gcianríomhaire a sheiceáil."
+
+msgid "Share a device, then refresh."
+msgstr "Comhroinn gléas, ansin athnuaigh."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Má tá sé ar iarraidh, suiteáil USB/IP ar an ríomhaire seo."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Má tá sé ar iarraidh, suiteáil USB/IP ar an gcianríomhaire."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Settings → Hosting → Suiteáil USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Ar an ríomhaire seo, seiceáil USB/IP in Settings → Hosting chun comhroinnt shealadach a chumasú."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Teastaíonn USB/IP ar an ríomhaire glactha."
+
+msgid "Share and send"
+msgstr "Comhroinn agus seol"
+
+msgid "Not shared"
+msgstr "Gan comhroinnt"
+
+msgid "Preparing USB device…"
+msgstr "Gléas USB á ullmhú…"
+
+msgid "Reconnect this session"
+msgstr "Athcheangail an seisiún seo"
+
+msgid "Reconnecting"
+msgstr "Ag athcheangal"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Iarr ar an úinéir é a chomhroinnt ar an gcianríomhaire."
+
+msgid "USB permissions required."
+msgstr "Ceadanna USB de dhíth."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Ionchur, méarchlár, luch agus aistriú comhad"
+
+msgid "Cancel"
+msgstr "Cealaigh"
+
+msgid "Send as mic"
+msgstr "Seol mar mhicreafón"
+
+msgid "The whole USB device moves."
+msgstr "Bogtar an gléas USB iomlán."
+
+msgid "Sets the remote default input."
+msgstr "Socraíonn sé an cianionchur réamhshocraithe."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Micreafón USB ceangailte mar chianionchur réamhshocraithe."
+
+msgid "Share microphone"
+msgstr "Comhroinn micreafón"
+
+msgid "Stop sharing microphone"
+msgstr "Stop comhroinnt an mhicreafóin"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "An micreafón seo á chomhroinnt leis an gcianríomhaire."
+
+msgid "Microphone sharing stopped."
+msgstr "Stopadh comhroinnt an mhicreafóin."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Seiceáil glacadh an mhicreafóin ar an óstach. Teastaíonn AirDesk USB/IP ar Windows."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Nuashonraigh AirDesk ar an óstach chun do mhicreafón a chomhroinnt."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Teastaíonn cead fuaime le haghaidh comhroinnt micreafóin."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Seiceáil do mhicreafón agus a cheadanna príobháideachais."
+
+msgid "Checking the remote microphone…"
+msgstr "An cianmhicreafón á sheiceáil…"
+
+msgid "Host microphone unavailable"
+msgstr "Níl micreafón an óstaigh ar fáil"
+
+msgid "Host microphone ready"
+msgstr "Tá micreafón an óstaigh réidh"
+
+msgid "USB audio"
+msgstr "Fuaim USB"
+
+msgid "USB/IP setup required"
+msgstr "Socrú USB/IP de dhíth"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Roghnaigh gléas chun USB/IP a shocrú ar an ríomhaire seo."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Socraigh USB/IP agus comhroinn an gléas seo?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "Osclóidh AirDesk socrú USB/IP le faomhadh riarthóra, ansin comhroinnfidh sé an gléas seo. D'fhéadfadh an socrú moil USB a atosú agus an tseirbhís chomhroinnte a athrú go tosú ar éileamh."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Bogann gach feidhm fuaime le chéile. Mura roghnaítear an micreafón go huathoibríoch, roghnaigh é in Sound → Input ar an gcianríomhaire."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Críochnaíonn comhroinnt USB nuair a dhícheanglaíonn an seisiún seo. Níl an gléas ar fáil go háitiúil fad atá sé in úsáid go cianda."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Fuaim USB ceangailte. Roghnaigh an micreafón in Sound → Input ar an gcianríomhaire."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "Níorbh fhéidir le AirDesk usbipd-win 5.3.0 a fhíorú. Seiceáil a leagan, a shíniú agus a fhillteán suiteála."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Atosaigh Windows chun socrú USB/IP a chríochnú."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Bhlocáil Windows App Control socrú USB/IP. Déan teagmháil le do riarthóir."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Theip ar shocrú USB/IP. Seiceáil USB/IP in Settings → Hosting."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Tá comhroinnt shealadach USB as fós. Dún naisc USB/IP eile agus seiceáil socruithe na seirbhíse agus an bhalla dóiteáin."
+
+msgid "Device"
+msgstr "Gléas"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Fanfaidh an gléas seo comhroinnte tar éis don seisiún críochnú. D'fhéadfadh ríomhairí eile ar féidir leo an tseirbhís USB/IP a shroicheadh rochtain a fháil air freisin. Níl an gléas ar fáil go háitiúil fad atá sé in úsáid go cianda."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Chun an chomhroinnt a stopadh, deimhnigh ID an bhus le usbipd list agus rith an t-ordú seo mar riarthóir:"
+
+msgid "USB sharing was cancelled."
+msgstr "Cealaíodh comhroinnt USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "D'athraigh an gléas USB. Athnuaigh an liosta agus bain triail eile as."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Theip ar chomhroinnt USB. Seiceáil an tseirbhís USB/IP agus athnuaigh an liosta."
+
+msgid "This USB device is already in use"
+msgstr "Tá an gléas USB seo in úsáid cheana"
+
+msgid "The host USB connection limit was reached"
+msgstr "Sroicheadh teorainn naisc USB an óstaigh"
+
+msgid "This USB session is already open"
+msgstr "Tá an seisiún USB seo oscailte cheana"
+
+msgid "The USB device check timed out"
+msgstr "D'imigh an t-am ar sheiceáil an ghléis USB"
+
+msgid "USB/IP device check could not start"
+msgstr "Níorbh fhéidir seiceáil ghléas USB/IP a thosú"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Seiceáil USB/IP ar an ríomhaire glactha agus athnuaigh an liosta."
+
+msgid "USB device connection stopped"
+msgstr "Stopadh nasc an ghléis USB"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Níorbh fhéidir athcheangal leis an ngléas USB. Athnuaigh an liosta agus bain triail eile as."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Iarratas ar chomhroinnt USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Athbhreithnigh an t-iarratas i bpríomhfhuinneog AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Socrú micreafóin de dhíth"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Suiteáil an tiománaí USB/IP ó phríomhfhuinneog AirDesk chun fuaim mhicreafóin a fháil."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Tiománaí glactha USB/IP ar iarraidh"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Oscail príomhfhuinneog AirDesk agus suiteáil an tiománaí chun gléasanna USB a fháil."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Comhroinnt USB"
+
+msgid "The USB share request was not approved."
+msgstr "Níor faomhadh an t-iarratas ar chomhroinnt USB."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Níorbh fhéidir an cianghléas USB a cheangal. Seiceáil roghchlár USB in AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Iarradh nasc gléis USB"
+
+msgid "USB device disconnected"
+msgstr "Gléas USB dícheangailte"
+
+msgid "USB device connected"
+msgstr "Gléas USB ceangailte"
+
+msgid "USB device connection timed out"
+msgstr "D'imigh an t-am ar nasc an ghléis USB"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Dícheangail gléas USB atá ann chun ceann eile a cheangal"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Cuardaigh arís; ní chomhroinntear an gléas USB seo faoin aitheantas sin a thuilleadh"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Teastaíonn ballraíocht Pro agus ceadanna méarchláir, luiche agus aistrithe comhad cumasaithe do USB/IP"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Teastaíonn deasc ghníomhach Windows d'easpórtáil USB/IP"
+
+msgid "USB/IP export is no longer available"
+msgstr "Níl easpórtáil USB/IP ar fáil a thuilleadh"
+
+msgid "USB/IP is not ready"
+msgstr "Níl USB/IP réidh"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Tá an gléas USB seo ceangailte nó ag ceangal cheana"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Fan go gcríochnaíonn an gléas USB roimhe sin ag dícheangal"
+
+msgid "Administrator permission was declined."
+msgstr "Diúltaíodh cead riarthóra."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Ní féidir an ríomhaire glactha a shainaithint."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "D'fhéadfadh an chomhroinnt a bheith cumasaithe fós. Seiceáil liosta na ngléasanna USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Cealaíodh an seoladh ar aghaidh. Seiceáil an bhfuil comhroinnt USB cumasaithe fós."
+
+msgid "Remote volume"
+msgstr "Cian-airde fuaime"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Scrollaigh suas"
+
+msgid "Scroll down"
+msgstr "Scrollaigh síos"
+
+msgid "Menu"
+msgstr "Roghchlár"
+
+msgid "Show"
+msgstr "Taispeáin"
+
+msgid "Absolute mouse mode"
+msgstr "Mód luiche absalóidí"
+
+msgid "Automatic"
+msgstr "Uathoibríoch"
+
+msgid "Exit fullscreen"
+msgstr "Scoir den lánscáileán"
+
+msgid "Hide log"
+msgstr "Folaigh an loga"
+
+msgid "Hide toolbar"
+msgstr "Folaigh an barra uirlisí"
+
+msgid "Keyboard and navigation"
+msgstr "Méarchlár agus nascleanúint"
+
+msgid "Next"
+msgstr "Ar aghaidh"
+
+msgid "Previous"
+msgstr "Roimhe"
+
+msgid "Recent apps"
+msgstr "Aipeanna le déanaí"
+
+msgid "Refresh Android screen"
+msgstr "Athnuaigh scáileán Android"
+
+msgid "Show all windows"
+msgstr "Taispeáin gach fuinneog"
+
+msgid "Source size"
+msgstr "Méid na foinse"
+
+msgid "Stream resolution"
+msgstr "Taifeach an tsrutha"
+
+msgid "Host video total"
+msgstr "Físeán an óstaigh iomlán"
+
+msgid "Host capture"
+msgstr "Gabháil an óstaigh"
+
+msgid "Host encode"
+msgstr "Ionchódú an óstaigh"
+
+msgid "Host video frame time"
+msgstr "Am fráma físe an óstaigh"
+
+msgid "Client video total"
+msgstr "Físeán an chliaint iomlán"
+
+msgid "Client decode"
+msgstr "Díchódú an chliaint"
+
+msgid "Client video frame time"
+msgstr "Am fráma físe an chliaint"
+
+msgid "Network latency"
+msgstr "Aga folaigh líonra"
+
+msgid "Host audio total"
+msgstr "Fuaim an óstaigh iomlán"
+
+msgid "Host audio encode"
+msgstr "Ionchódú fuaime an óstaigh"
+
+msgid "Host audio frame time"
+msgstr "Am fráma fuaime an óstaigh"
+
+msgid "Client audio total"
+msgstr "Fuaim an chliaint iomlán"
+
+msgid "Client audio decode"
+msgstr "Díchódú fuaime an chliaint"
+
+msgid "Client audio frame time"
+msgstr "Am fráma fuaime an chliaint"
+
+msgid "AirDesk packet metrics"
+msgstr "Méadrachtaí paicéad AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Iarr priontáil PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Roghnaigh PDF le priontáil ar {host}"
+
+msgid "Send to remote printer"
+msgstr "Seol chuig an gcianphrintéir"
+
+msgid "PDF documents"
+msgstr "Cáipéisí PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF neamhbhailí nó athraithe. Roghnaigh PDF áitiúil suas le 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Tá jab priontála PDF ar siúl cheana."
+
+msgid "Could not open the PDF chooser."
+msgstr "Níorbh fhéidir roghnóir PDF a oscailt."
+
+msgid "PDF print request queued."
+msgstr "Iarratas priontála PDF sa scuaine."
+
+msgid "PDF print request failed."
+msgstr "Theip ar an iarratas priontála PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Níl cianphriontáil ar fáil don seisiún seo."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF cianda"
+
+msgid "PDF submitted to the host print portal."
+msgstr "Cuireadh an PDF faoi bhráid thairseach phriontála an óstaigh."
+
+msgid "Printing was cancelled on the host."
+msgstr "Cealaíodh an phriontáil ar an óstach."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Níor deimhníodh seoladh na priontála PDF. Seiceáil scuaine phriontála an óstaigh sula mbaineann tú triail eile as."
+
+msgid "PDF handed to the host print handler."
+msgstr "Tugadh an PDF do láimhseálaí priontála an óstaigh."
+
+msgid "No PDF was selected."
+msgstr "Níor roghnaíodh PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "Sábháladh an PDF ar an óstach. Níor thosaigh an phriontáil."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Sábháladh an seat scáileáin: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Theip ar an seat scáileáin: níorbh fhéidir an fráma reatha a ghabháil"
+
+msgid "Could not save the screenshot."
+msgstr "Níorbh fhéidir an seat scáileáin a shábháil."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Níorbh fhéidir an seat scáileáin sábháilte a fhíorú."
+
+msgid "Could not save the screenshot details."
+msgstr "Níorbh fhéidir sonraí an tseata scáileáin a shábháil."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Níorbh fhéidir an seat scáileáin a chóipeáil chuig an ngearrthaisce."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Cóipeáladh an seat scáileáin chuig an ngearrthaisce"
+
+msgid "Could not open the captures folder."
+msgstr "Níorbh fhéidir fillteán na ngabhálacha a oscailt."
+
+msgid "Captures folder opened"
+msgstr "Osclaíodh fillteán na ngabhálacha"
+
+msgid "Recording started: {folder}"
+msgstr "Tosaíodh taifeadadh: {folder}"
+
+msgid "Recording stopped"
+msgstr "Stopadh an taifeadadh."
+
+msgid "Recording disabled by host policy"
+msgstr "Taifeadadh díchumasaithe de réir beartas an óstaigh"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Stopadh an taifeadadh: sáraíodh buiséad an diosca"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Stopadh an taifeadadh: níorbh fhéidir fráma a shábháil"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Stopadh an taifeadadh: níorbh fhéidir an comhad físe a scríobh"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Níl cianionchur ar fáil. Seiceáil rochtain an chuntais seo ar /dev/uinput. Baineann AirDesk triail eile as gach 5 shoicind."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Níl cianionchur ar fáil. Seiceáil go bhfuil an modúl uinput lódáilte. Baineann AirDesk triail eile as gach 5 shoicind."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Níl cianionchur ar fáil. Seiceáil rochtain ar an scáileán X11. Baineann AirDesk triail eile as gach 5 shoicind."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Níl cianionchur ar fáil. Baineann AirDesk triail eile as gach 5 shoicind."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Níl an modh cianionchuir seo ar fáil. Seiceáil socruithe an ionchuir agus an leagan suiteáilte."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Ní féidir an méid a scaoileadh a sheoladh: roghnaigh suas le 256 chomhad le conairí bailí."
+
+msgid "Unable to read the dropped file path."
+msgstr "Ní féidir conair an chomhaid scaoilte a léamh."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "teastaíonn seisiún deisce Pro ceangailte le haghaidh forbhreathnú monatóirí"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "níor dheimhnigh an t-óstach cumais forbhreathnaithe monatóirí"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Níl méid foinse an fhorbhreathnaithe monatóirí ar fáil"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Fan go n-athchóireoidh an forbhreathnú monatóirí roimhe sin a shruth"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Fan go gcríochnaíonn athrú reatha an scáileáin sula n-osclaíonn tú an forbhreathnú monatóirí"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "D'imigh an t-am ar athchóiriú sruth an fhorbhreathnaithe monatóirí; caomhnaíodh na socruithe sábháilte"
+
+msgid "Monitor overview source request timed out"
+msgstr "D'imigh an t-am ar iarratas foinse an fhorbhreathnaithe monatóirí"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Theip ar athchóiriú sruth an fhorbhreathnaithe monatóirí: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Níorbh fhéidir leis an bhforbhreathnú monatóirí an sruth a athchóiriú; caomhnaíodh na socruithe sábháilte"
+
+msgid "Monitor overview window is not ready"
+msgstr "Níl fuinneog an fhorbhreathnaithe monatóirí réidh"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Fan leis an gcéad fhráma físe sula n-osclaíonn tú an forbhreathnú monatóirí"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Níorbh fhéidir ionchur an fhorbhreathnaithe monatóirí a thúsú"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Theip ar shruth an fhorbhreathnaithe monatóirí: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Tá an forbhreathnú monatóirí ag fanacht go n-athchóireoidh an t-óstach an sruth"
+
+msgid "No video"
+msgstr "Gan físeán"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Níor faomhadh comhroinnt scáileáin. Dícheangail gach cianseisiún, ansin athcheangail agus ceadaigh comhroinnt ar an ríomhaire seo."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Chríochnaigh an chomhroinnt scáileáin. Dícheangail gach cianseisiún agus athcheangail chun comhroinnt a iarraidh arís."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "D'imigh an t-am ar an iarratas ar chomhroinnt scáileáin. Dícheangail gach cianseisiún agus athcheangail chun triail eile a bhaint."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Níl comhroinnt fuinneoige ar fáil. Seiceáil go dtacaíonn do dheasc le fuinneog amháin a chomhroinnt."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Níl comhroinnt scáileáin ar fáil. Seiceáil an tseirbhís chomhroinnte deisce, ansin dícheangail gach cianseisiún agus athcheangail."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Sábháilte in Downloads/AirDesk. Níor athraíodh an ghearrthaisce."
+
+msgid "Client GPU display"
+msgstr "Scáileán GPU an chliaint"
+
+msgid "Current / limit"
+msgstr "Reatha / teorainn"
+
+msgid "Pending data"
+msgstr "Sonraí ar feitheamh"
+
+msgid "In flight"
+msgstr "Ar an mbealach"
+
+msgid "Packet loss"
+msgstr "Caillteanas paicéad"
+
+msgid "Sent / received"
+msgstr "Seolta / faighte"
+
+msgid "Save logs here"
+msgstr "Sábháil logaí anseo"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Níorbh fhéidir logaí a shábháil. Roghnaigh fillteán príobháideach ar leat é."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Tháinig PDF ón gcianríomhaire."
+
+msgid "Print on this computer…"
+msgstr "Priontáil ar an ríomhaire seo…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "Cuireadh an PDF faoi bhráid na tairsí priontála áitiúla."
+
+msgid "Local printing was cancelled."
+msgstr "Cealaíodh an phriontáil áitiúil."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Níor deimhníodh seoladh na priontála. Seiceáil an scuaine phriontála áitiúil sula mbaineann tú triail eile as."
+
+msgid "USB forwarding unavailable"
+msgstr "Níl seoladh USB ar aghaidh ar fáil"
+
+msgid "USB list unavailable"
+msgstr "Níl an liosta USB ar fáil"
+
+msgid "No local USB devices"
+msgstr "Gan gléasanna USB áitiúla"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Settings → USB/IP → Suiteáil USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Ar an ríomhaire seo, oscail Settings → USB/IP chun comhroinnt shealadach a chumasú."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Theip ar shocrú USB/IP. Seiceáil an stádas in Settings → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Níorbh fhéidir an seachadadh a dheimhniú"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Seiceáil Downloads/AirDesk ar an gcianríomhaire sula seolann tú arís."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Scáil"
+
+msgid "Screen"
+msgstr "Scáileán"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "T"
+
+msgid "Front"
+msgstr "Tosaigh"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "C"
+
+msgid "Rear"
+msgstr "Cúil"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Siar"
+
+msgid "Refresh video"
+msgstr "Athnuaigh físeán"
+
+msgid "View only"
+msgstr "Amharc amháin"
+
+msgid "Select a text field before typing."
+msgstr "Roghnaigh réimse téacs sula gclóscríobhann tú."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Seoltar téacs nuair a dheimhnítear é ar do Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Teorainn aistrithe dhá bhealach"
+
+msgid "File transfer limit"
+msgstr "Teorainn aistrithe comhad"
+
+msgid "Remote printing for this session"
+msgstr "Cianphriontáil don seisiún seo"
+
+msgid "Allow automatic local printing"
+msgstr "Ceadaigh priontáil áitiúil uathoibríoch"
+
+msgid "Video source"
+msgstr "Foinse físe"
+
+msgid "Front camera"
+msgstr "Ceamara tosaigh"
+
+msgid "Rear camera"
+msgstr "Ceamara cúil"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Tá cianionchur ar sos. Fill ar dheasc Windows ar an óstach."
+
+msgid "The Windows desktop is active again."
+msgstr "Tá deasc Windows gníomhach arís."
+
+msgid "The stream resolution change got no response."
+msgstr "Ní bhfuarthas freagra ar athrú thaifeach an tsrutha."
+
+msgid "Could not change the stream resolution."
+msgstr "Níorbh fhéidir taifeach an tsrutha a athrú."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Tá mód luiche an cheap cluiche ar siúl"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Tá mód luiche an cheap cluiche as"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Níorbh fhéidir an físeán a athrú. Seiceáil cead ceamara an ghutháin agus an bhfuil sé ar fáil."
+
+msgid "Reboot PC"
+msgstr "Atosaigh an ríomhaire"
+
+msgid "Restart remote PC"
+msgstr "Atosaigh an cianríomhaire"
+
+msgid "Running tasks will be closed."
+msgstr "Dúnfar tascanna atá ar siúl."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Leanann am úsáide á chomhaireamh fad atá sé ag atosú."
+
+msgid "Restart and reconnect"
+msgstr "Atosaigh agus athcheangail"
+
+msgid "Re:PC remote screen"
+msgstr "Cianscáileán Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "An gceadófar don chianúsáideoir orduithe riarthóra a rith don seisiún seo?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Cliceáil Ceadaigh ar an ríomhaire seo nó brúigh F8 ar a mhéarchlár. Iarrfaidh Windows faomhadh riarthóra."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Má theipeann air i gcónaí, d'fhéadfadh nach gceadaíonn ceann de na líonraí naisc dhíreacha: bain triail as líonra eile amhail hotspot gutháin, nó cuir IPv6 nó UPnP ar siúl ar an ródaire."

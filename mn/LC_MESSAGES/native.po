@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Гаралтыг баталж байна"
+
+msgid "10-bit applied"
+msgstr "10 бит хэрэгжсэн"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10 бит ашиглахын тулд хост аппыг шинэчилнэ үү."
+
+msgid "Checking both devices"
+msgstr "Хоёр төхөөрөмжийг шалгаж байна"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Эхлээд HEVC · 4:2:0 · SDR сонгоно уу."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Энэ төхөөрөмж 10 бит декодлож/гаргаж чадахгүй"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Хост 10 бит кодолж чадахгүй"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Энэ холболтод 10 бит боломжгүй."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 бит хэрэгжээгүй · дахин оролдохын тулд сонгоно уу."
+
+msgid "Current output: 8-bit"
+msgstr "Одоогийн гаралт: 8 бит"
+
+msgid "Waiting for video output"
+msgstr "Видео гаралт хүлээж байна"
+
+msgid "Active"
+msgstr "Идэвхтэй"
+
+msgid "Waiting"
+msgstr "Хүлээж байна"
+
+msgid "Experimental"
+msgstr "Туршилтын"
+
+msgid "Upscaling"
+msgstr "Масштаб өсгөх"
+
+msgid "Only when window > video size"
+msgstr "Зөвхөн цонх > видеоны хэмжээ үед"
+
+msgid "Frame interpolation"
+msgstr "Кадрын интерполяц"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Дэлгэцийн давтамж дамжуулалтын FPS-ээс их байх ёстой"
+
+msgid "Up to 2× stream FPS"
+msgstr "Дамжуулалтын FPS-ийн 2× хүртэл"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS эх сурвалж хэрэгтэй"
+
+msgid "Waits on a mostly static screen"
+msgstr "Ихэнхдээ хөдөлгөөнгүй дэлгэцэд хүлээнэ"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ба түүнээс доош · 8 бит SDR"
+
+msgid "May add display latency."
+msgstr "Дэлгэцийн хоцрогдол нэмж болно."
+
+msgid "Color format"
+msgstr "Өнгөний формат"
+
+msgid "Unavailable"
+msgstr "Боломжгүй"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4-д хоёр талын техник хангамжийн дэмжлэг шаардлагатай."
+
+msgid "Color depth"
+msgstr "Өнгөний гүн"
+
+msgid "8-bit color"
+msgstr "8 бит өнгө"
+
+msgid "10-bit color (SDR)"
+msgstr "10 бит өнгө (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Энэ дэлгэц таны илүүд үздэг өнгөний форматыг ашиглаж чадсангүй. 8 бит 4:2:0 руу шилжлээ."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Энэ дэлгэц 8 бит 4:2:0-оор дамжуулж байна."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Энэ дэлгэц рүү 8 бит 4:2:0-оор шилжиж чадсангүй."
+
+msgid "Could not switch to this display."
+msgstr "Энэ дэлгэц рүү шилжиж чадсангүй."
+
+msgid "Pending"
+msgstr "Хүлээгдэж буй"
+
+msgid "Applied"
+msgstr "Хэрэгжсэн"
+
+msgid "Requested"
+msgstr "Хүссэн"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Хоёр төхөөрөмж · зөвхөн HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Кодек эсвэл 4:4:4 өөрчлөхийн өмнө 8 бит сонгоно уу."
+
+msgid "Receive clipboard files"
+msgstr "Түр санах ойн файл хүлээн авах"
+
+msgid "Connected team members"
+msgstr "Холбогдсон багийн гишүүд"
+
+msgid "This connection has no team context"
+msgstr "Энэ холболтод багийн мэдээлэл алга"
+
+msgid "No other team members are connected"
+msgstr "Багийн өөр гишүүн холбогдоогүй"
+
+msgid " · Overview"
+msgstr " · Тойм"
+
+msgid "Back"
+msgstr "Буцах"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Fit"
+msgstr "Багтаах"
+
+msgid "Fit to view"
+msgstr "Харагдацад багтаах"
+
+msgid "Close"
+msgstr "Хаах"
+
+msgid "Close overview"
+msgstr "Тоймыг хаах"
+
+msgid "Display"
+msgstr "Дэлгэц"
+
+msgid " · Waiting"
+msgstr " · Хүлээж байна"
+
+msgid " · View only"
+msgstr " · Зөвхөн үзэх"
+
+msgid " · Active"
+msgstr " · Идэвхтэй"
+
+msgid "Focus  ↗"
+msgstr "Дангаар үзэх  ↗"
+
+msgid "Mute remote audio"
+msgstr "Алсын дууг хаах"
+
+msgid "Unmute remote audio"
+msgstr "Алсын дууг нээх"
+
+msgid "Hide stats"
+msgstr "Статистик нуух"
+
+msgid "Native resolution"
+msgstr "Үндсэн нягтрал"
+
+msgid "Resolution"
+msgstr "Нягтрал"
+
+msgid "Frame rate"
+msgstr "Кадрын давтамж"
+
+msgid "Displays"
+msgstr "Дэлгэцүүд"
+
+msgid " online"
+msgstr " онлайн"
+
+msgid "Switch here · new window on the right"
+msgstr "Энд шилжих · баруун талд шинэ цонх"
+
+msgid "Select a display in this window."
+msgstr "Энэ цонхонд дэлгэц сонгоно уу."
+
+msgid "Monitor overview"
+msgstr "Дэлгэцийн тойм"
+
+msgid "Add virtual display"
+msgstr "Виртуал дэлгэц нэмэх"
+
+msgid "Add only"
+msgstr "Зөвхөн нэмэх"
+
+msgid "Add VDD in new window"
+msgstr "VDD-г шинэ цонхонд нэмэх"
+
+msgid "New window"
+msgstr "Шинэ цонх"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Энэ холболтоор нэмсэн виртуал дэлгэцийн ID-г сонгоно уу."
+
+msgid "Remove virtual display"
+msgstr "Виртуал дэлгэц хасах"
+
+msgid "Refresh displays"
+msgstr "Дэлгэц шинэчлэх"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Нэмэлт дэлгэцийн цонх Pro-той боломжтой."
+
+msgid "Organization & contract"
+msgstr "Байгууллага ба гэрээ"
+
+msgid "Devices & team"
+msgstr "Төхөөрөмж ба баг"
+
+msgid "My account"
+msgstr "Миний бүртгэл"
+
+msgid "Find USB devices"
+msgstr "USB төхөөрөмж олох"
+
+msgid "Exported on this PC"
+msgstr "Энэ PC дээр экспортолсон"
+
+msgid "Not available yet"
+msgstr "Хараахан боломжгүй"
+
+msgid "Connected"
+msgstr "Холбогдсон"
+
+msgid "Connecting"
+msgstr "Холбогдож байна"
+
+msgid "Connect"
+msgstr "Холбогдох"
+
+msgid "Disconnect USB device"
+msgstr "USB төхөөрөмж салгах"
+
+msgid "Organization"
+msgstr "Байгууллага"
+
+msgid "My computers"
+msgstr "Миний компьютерууд"
+
+msgid "Team computers · members · roles"
+msgstr "Багийн компьютер · гишүүд · үүрэг"
+
+msgid "Seats · plan · billing"
+msgstr "Суудал · багц · төлбөр"
+
+msgid "Plan & billing"
+msgstr "Багц ба төлбөр"
+
+msgid "Available with Pro"
+msgstr "Pro-той боломжтой"
+
+msgid "Multiple display windows"
+msgstr "Олон дэлгэцийн цонх"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 өнгө"
+
+msgid "Screen recording"
+msgstr "Дэлгэц бичих"
+
+msgid "Explore Pro"
+msgstr "Pro-г судлах"
+
+msgid "Available with Teams"
+msgstr "Teams-тэй боломжтой"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · багийн удирдлага"
+
+msgid "Contract support"
+msgstr "Гэрээт дэмжлэг"
+
+msgid "Deployment & support"
+msgstr "Байршуулалт ба дэмжлэг"
+
+msgid "Support is subject to your contract."
+msgstr "Дэмжлэг таны гэрээнээс хамаарна."
+
+msgid "Send shortcut"
+msgstr "Товчлол илгээх"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "Бусад хэрэгсэл"
+
+msgid "Show log"
+msgstr "Бүртгэл харуулах"
+
+msgid "Open captures folder"
+msgstr "Бичлэгийн хавтас нээх"
+
+msgid "Video codec"
+msgstr "Видео кодек"
+
+msgid "Statistics fields"
+msgstr "Статистикийн талбар"
+
+msgid "On"
+msgstr "Асаасан"
+
+msgid "Off"
+msgstr "Унтраасан"
+
+msgid "Quick settings"
+msgstr "Түргэн тохиргоо"
+
+msgid "2× interpolated"
+msgstr "2× интерполяцлагдсан"
+
+msgid "Custom"
+msgstr "Тусгай"
+
+msgid "Native sends the display's original pixels."
+msgstr "Үндсэн горим дэлгэцийн анхны пикселийг илгээнэ."
+
+msgid "Bitrate limit"
+msgstr "Битрейтийн дээд хязгаар"
+
+msgid "Clipboard transfer rate"
+msgstr "Түр санах ойн шилжүүлгийн хурд"
+
+msgid "Video quality"
+msgstr "Видеоны чанар"
+
+msgid "Bitrate"
+msgstr "Битрейт"
+
+msgid "Input & audio"
+msgstr "Оролт ба дуу"
+
+msgid "Mouse mode"
+msgstr "Хулганы горим"
+
+msgid "Absolute"
+msgstr "Абсолют"
+
+msgid "Relative"
+msgstr "Харьцангуй"
+
+msgid "Muted"
+msgstr "Дуу хаасан"
+
+msgid "Open"
+msgstr "Нээх"
+
+msgid "Privacy mode"
+msgstr "Нууцлалын горим"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Хостын дэлгэцийг нуух · дотоод оролт зөвшөөрнө"
+
+msgid "Hide host screen · block local input"
+msgstr "Хостын дэлгэцийг нуух · дотоод оролт хаах"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Дотоодоор суллах: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Түр санах ойн файл хуваалцах"
+
+msgid "Send clipboard files"
+msgstr "Түр санах ойн файл илгээх"
+
+msgid "File transfer list"
+msgstr "Файл шилжүүлгийн жагсаалт"
+
+msgid "File transfer rate"
+msgstr "Файл шилжүүлгийн хурд"
+
+msgid "Capture & statistics"
+msgstr "Бичлэг ба статистик"
+
+msgid "Stop recording"
+msgstr "Бичлэг зогсоох"
+
+msgid "Record screen"
+msgstr "Дэлгэц бичих"
+
+msgid "Copy screen"
+msgstr "Дэлгэц хуулах"
+
+msgid "Capture screen"
+msgstr "Дэлгэцийн зураг авах"
+
+msgid "Hide statistics"
+msgstr "Статистик нуух"
+
+msgid "Show statistics"
+msgstr "Статистик харуулах"
+
+msgid "More tools · statistics fields"
+msgstr "Бусад хэрэгсэл · статистикийн талбар"
+
+msgid "Fullscreen"
+msgstr "Бүтэн дэлгэц"
+
+msgid "Disconnect"
+msgstr "Салгах"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Унтраалттай"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p-ээс дээш нягтрал, 60 FPS-ээс дээш кадрын давтамж, 4:4:4-д Pro гишүүнчлэл шаардлагатай"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Хөтчийг нээж чадсангүй. Аюулгүй байдлын шалгалтын товчийг дахин оролдоно уу."
+
+msgid "Could not open browser. URL: "
+msgstr "Хөтчийг нээж чадсангүй. URL: "
+
+msgid "Connected computer"
+msgstr "Холбогдсон компьютер"
+
+msgid "Terminal"
+msgstr "Терминал"
+
+msgid "File explorer"
+msgstr "Файлын хөтөч"
+
+msgid "Remote automation"
+msgstr "Алсын автоматжуулалт"
+
+msgid "Remote tools"
+msgstr "Алсын хэрэгсэл"
+
+msgid "Default display"
+msgstr "Үндсэн дэлгэц"
+
+msgid "Display "
+msgstr "Дэлгэц "
+
+msgid " · Connected"
+msgstr " · Холбогдсон"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows хостын үйлчилгээ энэ компьютерийг бүртгэхийг хүлээж байна."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Энэ компьютерийн хуваалцах тохиргоог хадгалж чадсангүй."
+
+msgid "Could not save debug mode."
+msgstr "Дибаг горимыг хадгалж чадсангүй."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Аппын хэлийг хадгалж чадсангүй. Дахин оролдоно уу."
+
+msgid "Auto (account)"
+msgstr "Авто (бүртгэл)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Хостын товчлол боломжгүй. Ирж буй алсын холболтыг дуусгахын тулд \"Хуваалцахыг зогсоох\"-ыг ашиглана уу."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Хостын товчлол боломжгүй. Өөр товчны хослол оролдох эсвэл системийн зөвшөөрлийг шалгана уу."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Товчлол барихыг эхлүүлж чадсангүй. Дахин оролдоно уу."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Файл шилжүүлэг аль хэдийн явагдаж байна. Дуусмагц дахин оролдоно уу."
+
+msgid "Failed stage: "
+msgstr "Амжилтгүй болсон үе шат: "
+
+msgid "Reason: "
+msgstr "Шалтгаан: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Процесс дэлгэрэнгүй шалтгаан мэдээлээгүй."
+
+msgid "Next step: "
+msgstr "Дараагийн алхам: "
+
+msgid "Error code: "
+msgstr "Алдааны код: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 хоног гадагш алсын холболт ашиглаагүй тул энэ компьютер зөвхөн хостын горимд байна. Бусад компьютерт холбогдохын тулд энд дахин нэвтэрнэ үү. Ирж буй холболт боломжтой хэвээр."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Бичлэгийн хавтсыг нээж чадсангүй: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Алсын тохиргоо хүчингүй"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Тохиргооны өөрчлөлтийг зарим алсын цонхонд илгээж чадсангүй"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Алсын цонхны тохиргоо таарч байна: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Алсын цонхны тохиргоог татгалзсан: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Алсын цонхны битрейт хэрэгжсэн эсэхийг баталж чадсангүй: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Хост өөр битрейтийн хязгаар хэрэгжүүлсэн: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Алсын цонхны тохиргоог баталж байна: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Алсын цонхны тохиргоо таарч байна: {counts} — таараагүй цонхнууд хүлээгдэж, татгалзагдсан эсвэл дахин холбогдох шаардлагатай. Хэрэгслийн мөр бүр одоогийн утгаа харуулна"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Хоёр дэлгэцийн холболт Pro ба түүнээс дээш багцаар боломжтой"
+
+msgid "Could not read network adapters."
+msgstr "Сүлжээний адаптерийг уншиж чадсангүй."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Администраторын зөвшөөрөл шаардлагатай. \"Зөвшөөрөх\"-ийг дахин оролдоно уу."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Алсаас асаах бэлэн · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI-д Wake on LAN / PCIe wake идэвхжүүлэх шаардлагатай байж болно."
+
+msgid "Install link sent to your account email."
+msgstr "Суулгах холбоосыг таны бүртгэлийн и-мэйл рүү илгээлээ."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Суулгах холбоосыг илгээж чадсангүй. Дараа дахин оролдоно уу."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Таны сонголтыг хадгалж чадсангүй. Мэдээлэх идэвхжээгүй. Дахин оролдоно уу."
+
+msgid "Could not open browser: {url}"
+msgstr "Хөтчийг нээж чадсангүй: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Хостын товчлол ашиглахын тулд macOS тохиргооноос AirDesk-д Хандалтын тусламжийн эрх зөвшөөрнө үү."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS хостын товчлол F1–F20 функцийн товчийг дэмждэг."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Хостын товчлолыг бүртгэж чадсангүй. Үйлдлийн системийн зөвшөөрлийг шалгаад дахин оролдоно уу."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Энэ товчлол аль хэдийн ашиглагдаж байна. Өөр хослол сонгоно уу."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Үйлдлийн систем энэ товчлолыг нөөцөлсөн. Өөр хослол сонгоно уу."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Товчлолын тохиргоог хадгалж чадсангүй. Дахин оролдоно уу."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Товчтой хамт Ctrl, Alt эсвэл Meta оруулна уу."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Энэ товчлолыг хэрэгжүүлж чадсангүй. Өөр хослол сонгоно уу."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Өмнөх дэлгэцийн цэвэрлэгээ гацсан. Шинэ дэлгэцийн холболт түр боломжгүй; оролт, терминалын сесс боломжтой хэвээр."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Үйлдлийг гүйцэтгэж чадсангүй. Холболт, системийн зөвшөөрлийг шалгаад дахин оролдоно уу."
+
+msgid "Authenticated user"
+msgstr "Баталгаажсан хэрэглэгч"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Алсын холболт"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk алсын хандалт эхэллээ."
+
+msgid "A remote connection has started."
+msgstr "Алсын холболт эхэллээ."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Бүх алсын холболтыг дуусгахын тулд энэ PC дээр {shortcut} дарна уу."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Компьютер: {computer}\nХэрэглэгч: {account}"
+
+msgid "Dismiss"
+msgstr "Ойлголоо"
+
+msgid "Restart"
+msgstr "Дахин эхлүүлэх"
+
+msgid "Start when the computer starts"
+msgstr "Компьютер асахад эхлүүлэх"
+
+msgid "Quit"
+msgstr "Гарах"
+
+msgid "Turn off host service"
+msgstr "Хостын үйлчилгээг унтраах"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Хост ажиллаж байна"
+
+msgid "Choose up to 16 files per send."
+msgstr "Нэг илгээлтэд 16 хүртэл файл сонгоно уу."
+
+msgid "Loading…"
+msgstr "Ачаалж байна…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | агуулаагүй зөв нэр ашиглана уу"
+
+msgid "Open a folder first."
+msgstr "Эхлээд хавтас нээнэ үү."
+
+msgid "There is nothing to send here."
+msgstr "Энд илгээх зүйл алга."
+
+msgid "Created"
+msgstr "Үүсгэлээ"
+
+msgid "Renamed"
+msgstr "Нэрийг өөрчиллөө"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Энэ байршлыг ачаалж чадсангүй. Зам болон хостын зөвшөөрлийг шалгана уу."
+
+msgid "Preparing files…"
+msgstr "Файл бэлдэж байна…"
+
+msgid "Preparing download…"
+msgstr "Татахад бэлдэж байна…"
+
+msgid "Downloading…"
+msgstr "Татаж байна…"
+
+msgid "File sent"
+msgstr "Файл илгээгдлээ"
+
+msgid "Transfer skipped"
+msgstr "Ижил нэртэй тул алгаслаа"
+
+msgid "The source and destination are the same item."
+msgstr "Эх болон очих газар нь ижил зүйл байна."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Хавтасны мета өгөгдөл 16 MiB-ээс хэтэрсэн. Жижиг бүлгээр илгээнэ үү."
+
+msgid "There is not enough free space at the destination."
+msgstr "Очих газарт хангалттай сул зай алга."
+
+msgid "Available space unknown"
+msgstr "Боломжтой зай тодорхойгүй"
+
+msgid "free"
+msgstr "сул"
+
+msgid "Download complete"
+msgstr "Таталт дууслаа"
+
+msgid "Cancelling…"
+msgstr "Цуцалж байна…"
+
+msgid "Transfer cancelled"
+msgstr "Шилжүүлэг цуцлагдлаа"
+
+msgid "Connection ended"
+msgstr "Холболт дууссан"
+
+msgid "Folder"
+msgstr "Хавтас"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Quick access"
+msgstr "Түргэн хандалт"
+
+msgid "Use a shorter file name filter."
+msgstr "Файлын нэрийн шүүлтүүрийг богиносгоно уу."
+
+msgid "Home"
+msgstr "Нүүр"
+
+msgid "Desktop"
+msgstr "Ширээний дэлгэц"
+
+msgid "Documents"
+msgstr "Баримт бичиг"
+
+msgid "Downloads"
+msgstr "Таталт"
+
+msgid "Pictures"
+msgstr "Зураг"
+
+msgid "Music"
+msgstr "Хөгжим"
+
+msgid "Videos"
+msgstr "Видео"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Ижил нэртэй файл аль хэдийн байна. Өөр нэр сонгоно уу."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Файлын хандалт боломжгүй. Хостын зөвшөөрлийг шалгаад сессийг дахин нээнэ үү."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Энэ хавтсанд хандахыг татгалзсан. Хост дээр файлын хандалт зөвшөөрөөд дахин оролдоно уу."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Эх файл шилжүүлгийн үед өөрчлөгдсөн. Дахин илгээнэ үү."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Файл шилжүүлгийг шалгахын тулд хоёр төхөөрөмж дээрх AirDesk-г шинэчилнэ үү."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Файлын шалгалт амжилтгүй. Очих газрыг солиогүй; дахин оролдоно уу."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Шалгахын тулд файлыг уншиж чадсангүй. Хандалтыг шалгаад дахин оролдоно уу."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Хост файлын хандалтыг баталсангүй. Хоёр компьютерийг шинэчилж, хостын зөвшөөрлийг шалгана уу."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Симболик холбоос дэмжигддэггүй. Анхны хавтсыг сонгоно уу."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Файл шилжүүлэг амжилтгүй. Байршил, зөвшөөрөл, боломжтой зайг шалгана уу."
+
+msgid "Original preserved at: {detail}"
+msgstr "Эхийг энд хадгалсан: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} илгээж байна"
+
+msgid "Attention"
+msgstr "Анхаарах"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Оролт 16 KiB-ээс хэтэрсэн тул илгээгээгүй."
+
+msgid "Closing"
+msgstr "Хааж байна"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Терминалын цонхыг эхлүүлж чадсангүй."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Оролт дараалалд ороогүй. Сессийг хаагаад дахин нээнэ үү."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Терминалын хэмжээг илгээж чадсангүй. Сессийг хаагаад дахин нээнэ үү."
+
+msgid "Unable to send terminal response."
+msgstr "Терминалын хариуг илгээж чадсангүй."
+
+msgid "Unable to process terminal output."
+msgstr "Терминалын гаралтыг боловсруулж чадсангүй."
+
+msgid "Too many terminal responses."
+msgstr "Терминалын хариу хэт олон."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Хостын тохиргооноос алсын терминалыг идэвхжүүлнэ үү."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Энэ холболт алсын терминалд хандах эрхгүй."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Хост дээр алсын терминалын хэрэглээг идэвхгүй болгосон. Тохиргоог нь шалгана уу."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Хостын терминал дууссан. Энэ цонхыг хаагаад дахин нээнэ үү."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Оролт хэсэгчлэн хүрсэн байж магадгүй. Гаралтыг шалгаад сессийг дахин нээнэ үү; тушаалыг шалгалгүй дахин бүү илгээ."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Терминалын алдаа. Сессийг хаагаад дахин нээнэ үү."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Терминалын гаралт алдагдсан. Сессийг хаагаад дахин нээнэ үү."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Терминалын хэмжээ өөрчлөлтийг баталж чадсангүй."
+
+msgid "Connection ended."
+msgstr "Холболт дууссан."
+
+msgid "Terminal closed."
+msgstr "Терминал хаагдсан."
+
+msgid "Terminal communication error."
+msgstr "Терминалын харилцааны алдаа."
+
+msgid "Terminal connection was lost."
+msgstr "Терминалын холболт тасарсан."
+
+msgid "Switch windows"
+msgstr "Цонх солих"
+
+msgid "Privacy"
+msgstr "Нууцлал"
+
+msgid "Two-way file transfer rate"
+msgstr "Хоёр чиглэлийн файл шилжүүлгийн хурд"
+
+msgid "Toolbar command"
+msgstr "Хэрэгслийн мөрийн тушаал"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Нууцлалын дэлгэцийн бүрхэвчийн төлөвийг баталж чадсангүй. Дахин унтрааж үзнэ үү."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Нууцлал асаалттай: хостын дэлгэц нуугдсан. Дотоод оролт зөвшөөрөгдөнө"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Нууцлал унтраалттай: хостын дэлгэц сэргээгдсэн"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Нууцлал асаалттай: хостын дэлгэц, дотоод оролт хамгаалагдсан"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Нууцлал унтраалттай: хостын дэлгэц, оролт сэргээгдсэн"
+
+msgid "{action} applied"
+msgstr "{action} хэрэгжсэн"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: хүсэлтийг Windows үйлчилгээ рүү илгээсэн"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Нууцлалыг өөр алсын холболт ашиглаж байгаа эсвэл сулгаж байна"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: өмнөх тушаалыг боловсруулсаар байна. Түр хүлээгээд дахин оролдоно уу"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Нууцлалын горим Pro бүртгэлээр боломжтой"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: хост одоогийн орчиндоо үүнийг дэмжихгүй"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del амжилтгүй: хостын AirdeskService болон Services-д зөвшөөрдөг Windows-ийн software SAS бодлогыг шалгана уу"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: хост дээр хэрэгжүүлж чадсангүй (хостын бүртгэлийг шалгана уу)"
+
+msgid "Privacy mode is on"
+msgstr "Нууцлалын горим асаалттай"
+
+msgid "Privacy mode is off"
+msgstr "Нууцлалын горим унтраалттай"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: тушаал илгээж чадсангүй"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: хостыг хүлээж байна"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: хостоос хариу алга. Хостын шинэчлэл/холболтыг шалгана уу (хэрэгжсэн нь батлагдаагүй)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Хадгалсан дэлгэцийн горимыг хэрэгжүүлж чадсангүй; одоогийн горимоор нь нээж байна"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Хостын дэлгэцийн горим өөрчлөх амжилтгүй: дэмжигдсэн нягтрал, давтамжийг шалгана уу"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Интернэт замаар дамжуулалт {fps} FPS бөгөөд 2× интерполяцаар 240 FPS-ээр харуулна."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS зөвхөн дотоод сүлжээний (LAN) холболтод боломжтой; {fps} FPS-ээр дамжуулж байна."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Энэ дэлгэц {hz} Hz-ээр ажилладаг; {fps} FPS-ээр дамжуулж байна."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Дэлгэц солих хариу ирээгүй тул нягтралын өөрчлөлтийг цуцаллаа. Дахин сонгоно уу"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Кодек, 4:4:4 эсвэл декодлогч өөрчлөхийн өмнө 8 бит өнгө сонгоод баталгаажуулалт хүлээнэ үү."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Энэ рендерлэгчтэй програм хангамжийн декодлогч боломжгүй"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Рендерлэгчийн өөрчлөлт дахин холбогдсоны дараа хэрэгжинэ"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Рендерлэгч {renderer}-ийн өөрчлөлт дахин холбогдсоны дараа хэрэгжинэ"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Техник хангамжийн кодлолт боломжгүй тул CPU руу шилжлээ."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Виртуал дэлгэцийг идэвхжүүлж чадсангүй. Тохиргоо > Дэлгэц хэсэгт \"Дэлгэц нэмэх\"-ийг сонгоно уу."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Алсын компьютерт AirDeskVDD суулгаагүй. Дэлгэцийг GDI бичлэгээр харуулж байна."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Алсын компьютерийн AirDeskVDD боломжгүй. Дэлгэцийг GDI бичлэгээр харуулж байна."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Алсын компьютерт AirDeskVDD суулгаагүй"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Алсын компьютер виртуал дэлгэц дэмжихгүй"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Алсын компьютерийн виртуал дэлгэцийг өөрчилж чадсангүй"
+
+msgid "Relative mouse mode"
+msgstr "Харьцангуй хулганы горим"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: абсолют горимд шилжих"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (боломжгүй)"
+
+msgid "Custom {size}"
+msgstr "Тусгай {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Default"
+msgstr "Үндсэн"
+
+msgid "Display {index}"
+msgstr "Дэлгэц {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Түр санах ой илгээж байна... {percent}%"
+
+msgid "No video signal"
+msgstr "Видео дохио алга"
+
+msgid "Unlimited"
+msgstr "Хязгааргүй"
+
+msgid "Connecting..."
+msgstr "Холбогдож байна..."
+
+msgid "Host blocked this screen"
+msgstr "Хост энэ дэлгэцийг хаасан"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Одоогийн бичлэгийн зам дотоод нууцлалыг дэмжихгүй"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Нууцлалыг сулгаж байна. Түр хүлээгээд дахин оролдоно уу"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Нууцлалыг хэрэгжүүлэх хугацаа хэтэрсэн эсвэл цуцлагдсан"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Дэмжигдээгүй файлын нэр: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Шилжүүлгийн таних тэмдэг үүсгэж чадсангүй"
+
+msgid "File transfer encryption is not supported"
+msgstr "Файл шилжүүлгийн шифрлэлт дэмжигддэггүй"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 эхлүүлэх амжилтгүй"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 дэмжигддэггүй"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 тооцоолол амжилтгүй"
+
+msgid "Not a valid absolute file path"
+msgstr "Файлын хүчинтэй абсолют зам биш"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Симболик холбоос, холбоос хавтсыг шилжүүлэх боломжгүй"
+
+msgid "Could not read the file"
+msgstr "Файл уншиж чадсангүй"
+
+msgid "The file changed during the transfer"
+msgstr "Шилжүүлгийн үед файл өөрчлөгдсөн"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Ижил шилжүүлэг өөр холболт дээр явагдаж байна"
+
+msgid "The file list is too large or empty"
+msgstr "Файлын жагсаалт хэт том эсвэл хоосон"
+
+msgid "Invalid file size"
+msgstr "Файлын хэмжээ хүчингүй"
+
+msgid "The file is too large"
+msgstr "Файл хэт том"
+
+msgid "Invalid file information"
+msgstr "Файлын мэдээлэл хүчингүй"
+
+msgid "The total file size is too large"
+msgstr "Файлын нийт хэмжээ хэт том"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Давхардсан эсвэл зөвхөн том жижиг үсгээр ялгаатай файлын нэр"
+
+msgid "Invalid folder structure"
+msgstr "Хавтасны бүтэц хүчингүй"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Холболт хаагдсан эсвэл файл шилжүүлэг зөвшөөрөгдөөгүй"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Файл шилжүүлэг цуцлагдсан. Үргэлжлүүлэхийн тулд дахин илгээнэ үү"
+
+msgid "Could not create a file transfer packet"
+msgstr "Файл шилжүүлгийн пакет үүсгэж чадсангүй"
+
+msgid "No file transfer path is available"
+msgstr "Файл шилжүүлэх зам алга"
+
+msgid "The file transfer path is not responding"
+msgstr "Файл шилжүүлэх зам хариу өгөхгүй байна"
+
+msgid "File reception cancelled"
+msgstr "Файл хүлээн авалт цуцлагдсан"
+
+msgid "The other PC could not save the file"
+msgstr "Нөгөө PC файлыг хадгалж чадсангүй"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Нөгөө PC-ийн хүлээн авалтын баталгааг хүлээхээ болилоо. Үргэлжлүүлэхийн тулд дахин илгээнэ үү"
+
+msgid "Could not save the received file to disk"
+msgstr "Хүлээн авсан файлыг диск рүү хадгалж чадсангүй"
+
+msgid "The file list is nested too deeply"
+msgstr "Файлын жагсаалт хэт гүн давхарласан"
+
+msgid "Invalid recovery identifier"
+msgstr "Сэргээх таних тэмдэг хүчингүй"
+
+msgid "The saved transfer information does not match"
+msgstr "Хадгалсан шилжүүлгийн мэдээлэл таарахгүй байна"
+
+msgid "Could not save the resume information"
+msgstr "Үргэлжлүүлэх мэдээллийг хадгалж чадсангүй"
+
+msgid "Invalid partial file"
+msgstr "Хэсэгчилсэн файл хүчингүй"
+
+msgid "Invalid file index"
+msgstr "Файлын индекс хүчингүй"
+
+msgid "The file receive position does not match"
+msgstr "Файл хүлээн авах байрлал таарахгүй"
+
+msgid "Could not open the partial file"
+msgstr "Хэсэгчилсэн файлыг нээж чадсангүй"
+
+msgid "Could not save the received file"
+msgstr "Хүлээн авсан файлыг хадгалж чадсангүй"
+
+msgid "Could not save an empty file"
+msgstr "Хоосон файл хадгалж чадсангүй"
+
+msgid "The file did not arrive completely"
+msgstr "Файл бүтнээр ирээгүй"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Файлын шалгалт амжилтгүй. Сэргээхийн тулд дахин илгээнэ үү"
+
+msgid "The file list has not been verified yet"
+msgstr "Файлын жагсаалт хараахан шалгагдаагүй"
+
+msgid "Some files are incomplete"
+msgstr "Зарим файл дутуу"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Энэ PC дээр ижил нэрд хөрвөх файл аль хэдийн байна"
+
+msgid "Could not create the received folder"
+msgstr "Хүлээн авсан хавтас үүсгэж чадсангүй"
+
+msgid "Could not publish the received file"
+msgstr "Хүлээн авсан файлыг нийтэлж чадсангүй"
+
+msgid "Could not deliver the received files"
+msgstr "Хүлээн авсан файлуудыг хүргэж чадсангүй"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Хүлээн авсан файлуудыг түр санах ойд тавьж чадсангүй"
+
+msgid "Another file transfer is in progress"
+msgstr "Өөр файл шилжүүлэг явагдаж байна"
+
+msgid "The file list size or order is invalid"
+msgstr "Файлын жагсаалтын хэмжээ эсвэл дараалал хүчингүй"
+
+msgid "Duplicate file list"
+msgstr "Файлын жагсаалт давхардсан"
+
+msgid "Invalid restart request"
+msgstr "Дахин эхлүүлэх хүсэлт хүчингүй"
+
+msgid "Could not reset the partial file"
+msgstr "Хэсэгчилсэн файлыг дахин тохируулж чадсангүй"
+
+msgid "Invalid save confirmation position"
+msgstr "Хадгалалт баталгаажуулах байрлал хүчингүй"
+
+msgid "Unsupported file transfer request"
+msgstr "Дэмжигдээгүй файл шилжүүлгийн хүсэлт"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Файл хүлээн авах дараалал дүүрсэн. Үргэлжлүүлэхийн тулд дахин илгээнэ үү"
+
+msgid "Could not save the recovery identifier"
+msgstr "Сэргээх таних тэмдгийг хадгалж чадсангүй"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Хадгалсан сэргээх таних тэмдэг хүчингүй"
+
+msgid "A file transfer is already in progress"
+msgstr "Файл шилжүүлэг аль хэдийн явагдаж байна"
+
+msgid "The file list is too large"
+msgstr "Файлын жагсаалт хэт том"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Зөвхөн энгийн файл, хавтсыг шилжүүлж болно"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "10,000 хүртэл файл, хавтас шилжүүлж болно"
+
+msgid "The source folder path changed"
+msgstr "Эх хавтасны зам өөрчлөгдсөн"
+
+msgid "Unsupported source name"
+msgstr "Дэмжигдээгүй эх нэр"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Нөгөө PC хүчингүй үргэлжлүүлэх байрлал мэдээлсэн"
+
+msgid "Could not open the file to send"
+msgstr "Илгээх файлыг нээж чадсангүй"
+
+msgid "Invalid save confirmation response"
+msgstr "Хадгалалтын баталгааны хариу хүчингүй"
+
+msgid "File transfer cancelled"
+msgstr "Файл шилжүүлэг цуцлагдлаа"
+
+msgid "Invalid file save confirmation response"
+msgstr "Файл хадгалалтын баталгааны хариу хүчингүй"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Хавтас шилжүүлэхийн тулд хоёр PC дээрх аппыг хамгийн сүүлийн хувилбар болгож шинэчилнэ үү"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10-аас олон файл байна. Илгээхийн өмнө ZIP болгож шахахыг зөвлөж байна. Сонгосон: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} файл/хавтас хадгалсан · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Файл илгээж байна…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Файлуудыг илгээлээ. Хуучин хувилбарууд хадгалалтыг баталахгүй байж болно · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Файл шилжүүлэг эхлээгүй. Хост дээр файл хуулсан эсэхийг шалгана уу."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Файл олдсонгүй. Хост дээр файлуудыг хуулаад дахин оролдоно уу."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Хостын түр санах ойг уншиж чадсангүй. Файлуудыг дахин хуулаад оролдоно уу."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Хост хуулсан файлуудад хандаж чадсангүй. Файлын зөвшөөрлийг шалгана уу."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Нэг шилжүүлэгт хамгийн ихдээ 256 файл эсвэл хавтас сонгоно уу."
+
+msgid "Sign in on the host and try again."
+msgstr "Хост дээр нэвтрээд дахин оролдоно уу."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Хост файл шилжүүлгийг эхлүүлж чадсангүй. Дахин оролдоно уу."
+
+msgid "Requested clipboard files from the host"
+msgstr "Хостоос түр санах ойн файл хүссэн"
+
+msgid "Could not request clipboard files"
+msgstr "Түр санах ойн файл хүсэж чадсангүй"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Түр санах ойг зөвхөн холбогдсон алсын PC рүү илгээж болно"
+
+msgid "The file transfer connection was closed"
+msgstr "Файл шилжүүлгийн холболт хаагдсан"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Нөгөө PC хавтас шилжүүлэхийг дэмжихгүй. \"ZIP-ээр илгээх\"-ийг сонгоно уу."
+
+msgid "Files received. Ready to paste"
+msgstr "Файлуудыг хүлээн авлаа. Буулгахад бэлэн"
+
+msgid "Verifying received files…"
+msgstr "Хүлээн авсан файлуудыг шалгаж байна…"
+
+msgid "Receiving files…"
+msgstr "Файл хүлээн авч байна…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Алсын PC дээрх хадгалалтыг баталж байна… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Хавтас нээх"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Дэлгэц бичихэд Pro ба түүнээс дээш шаардлагатай"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Нууцлалын холболт шалгах хугацаа хэтэрлээ"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Нууцлалын горимыг дотоодоос унтраасан"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Нууцлалын дэлгэцийн бүрхэвчийг хэрэгжүүлж чадсангүй. Windows алдаа: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Нууцлалын дэлгэцийн бүрхэвч арилсныг баталж чадсангүй"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Нууцлалын дэлгэцийн бүрхэвч арилсныг баталж чадсангүй: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Нууцлалын горим Windows үйлчилгээгээр хуваалцах үед боломжтой"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Энэ хостын үйлдлийн систем дотоод дэлгэцийн нууцлалыг дэмжихгүй"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Нууцлалын холболтын хугацаа дууссан тул дэлгэцийн бүрхэвчийг арилгасан"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Дэлгэцийн бүрхэвчийг бичлэгээс хасаж чадаагүй тул нууцлалыг унтраасан"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Дэлгэцийн бүрхэвчид монитор алга"
+
+msgid "Could not create the screen cover window"
+msgstr "Дэлгэцийн бүрхэвчийн цонх үүсгэж чадсангүй"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Нэвтрэлтийн сесс өөрчлөгдсөн тул дэлгэцийн бүрхэвчийг арилгасан"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Мониторын тохиргоо өөрчлөгдсөн тул дэлгэцийн бүрхэвчийг арилгасан"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk нууцлалын горим\nЗөвхөн дэлгэц нуугдсан · гар, хулганы оролт зөвшөөрөгдсөн\nУнтраахын тулд: алсын хэрэгслийн мөрөөс нууцлалын горимыг унтраана уу"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del зөвхөн AirdeskService-ийн эзэмшдэг хост дээр боломжтой"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows-ийн software SAS бодлого Services-ийг зөвшөөрөх ёстой"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del зөвхөн Windows үйлчилгээний хост дээр дэмжигдэнэ"
+
+msgid "Allow remote file access"
+msgstr "Алсын файлын хандалт зөвшөөрөх"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk дараах руу хандаж чадсангүй: {folders}. Эдгээр хавтсыг Системийн тохиргоо → Нууцлал ба аюулгүй байдал → Файл ба хавтаснаас зөвшөөрнө үү. Терминалын хандалт идэвхтэй хэвээр; файл үзэх, тушаалууд зөвхөн зөвшөөрсөн байршлыг ашиглана. Бусад хамгаалагдсан байршлын хувьд Full Disk Access нь заавал биш бөгөөд Системийн тохиргооноос өөрөө идэвхжүүлнэ."
+
+msgid "Files & Folders settings"
+msgstr "Файл ба хавтасны тохиргоо"
+
+msgid "Later"
+msgstr "Дараа"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access тохиргоо"
+
+msgid "Permission needed for file transfer"
+msgstr "Файл шилжүүлэхэд зөвшөөрөл шаардлагатай"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk файлуудыг таны Downloads хавтсаар (Downloads/AirDesk) дамжуулан илгээж, хүлээн авна. Системийн тохиргоо → Нууцлал ба аюулгүй байдал → Файл ба хавтаснаас AirDesk-д Downloads зөвшөөрнө үү."
+
+msgid "Open settings"
+msgstr "Тохиргоо нээх"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Энэ код, амжилтгүй болсон үе шат, дэлгэрэнгүй шалтгааныг мэдээлнэ үү."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Нэвтрэх мэдээллээ шалгаад дахин нэвтэрнэ үү."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Хостын хандалт, түвшин, зөвшөөрлийн тохиргоог эзэмшигчээс нь шалгуулна уу."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API-ийн хариу болон AirDesk сервертэй холболтыг шалгаад дахин оролдоно уу."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Компьютерийн жагсаалтыг шинэчилж, хост онлайн бөгөөд хуваалцаж байгаа эсэхийг шалгана уу."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Хостын эзэмшигчээс холболтын хүсэлтийг шалгахыг хүсээд дахин оролдоно уу."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Хостын эзэмшигч хүсэлтийг зөвшөөрөхөд бэлэн үед дахин оролдоно уу."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Хариуны шалтгааныг тэмдэглэж, апп болон серверийн хувилбар нийцэж байгаа эсэхийг шалгана уу."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Ижил сүлжээг ашиглан энэ компьютер дээр и-мэйл баталгаажуулах холбоосыг нээгээд дахин нэвтэрнэ үү. Холбоос 15 минутын турш хүчинтэй."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Баталгаажуулах и-мэйл илгээж чадсангүй. Түр хүлээгээд дахин нэвтэрнэ үү."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Бусад компьютерт холбогдохын тулд энэ компьютер дээр дахин нэвтэрнэ үү. Ирж буй холболт боломжтой хэвээр."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Таны нэвтрэлтийн хугацаа дууссан. Дахин нэвтэрнэ үү."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Компьютерийн огноо, цагийг шалгаж, системийн цагийг синхрончлоод дахин оролдоно уу."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Хоёр PC дээр LAN илрүүлэлт болон STUN/NAT ажиглалтыг шалгана уу. STUN амжилтгүй болсон нь дангаараа UDP хаагдсаныг батлахгүй."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Хоёр PC дээр хост, зам, аппын UDP галт ханын дүрмийг шалгана уу."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Punch шалгалтын дараа шууд UDP холболтын оролдлогын хугацаа хэтэрсэн. Дахин оролдож, хоёр төхөөрөмжийн холболтын бүртгэл, сүлжээний тохиргоог харьцуулна уу. Хугацаа хэтрэлт нь шалтгаан эсвэл хариуцах төхөөрөмжийг тодорхойлохгүй."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Хоёр талын handshake болон таних бүртгэлийг шалгаад дахин оролдоно уу."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Хостын таних мэдээлэл болон сессийн зөвшөөрлийг шалгана уу. Гэрчилгээний шалгалтыг бүү тойр."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Хүссэн UDP портыг ямар дотоод процесс эзэмшиж байгааг шалгаад боломжтой портоор дахин оролдоно уу."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Хост зогссон эсвэл аль нэг сүлжээ өөрчлөгдсөн эсэхийг шалгаад дахин холбогдоно уу."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Алсын сессийн зөвшөөрөл хугацаа дууссан эсвэл цуцлагдсан. Хандалтыг дахин баталгаажуулахын тулд дахин холбогдоно уу."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Дэлгэрэнгүй шалтгаанаас клиентийн GPU драйвер, рендерлэгчийн backend-ийг шалгана уу."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Клиентийн кодек runtime болон GPU дэмжлэгийг шалгаж, дэмжигдсэн кодек, пикселийн форматыг оролдоно уу."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Хост дээр сонгосон дэлгэц, дэлгэц бичих зөвшөөрөл, бичлэгийн backend-ийг шалгана уу."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Хостын кодлогчийн runtime, драйверыг шалгаж, дэмжигдсэн нягтрал, кодек, HDR тохиргоогоор дахин оролдоно уу."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Хостын VDD драйвер, дэлгэцийн бүтэц, ADD/SELECT баталгаажуулалтыг шалгана уу."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Хостын бичлэг/кодлолт/илгээлтийн тоолуурыг клиентийн хүлээн авалтын тоолууртай харьцуулна уу."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Клиент дээр пакетын алдагдал, кадр угсралт, хуучирсан кадрын тоолуурыг шалгана уу."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Угсарсан болон декодолсон кадрын тоолуурыг харьцуулж, декодлогчийн алдааг шалгана уу."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Дүрсэлсэн кадрын тоолуур, клиентийн цонх, GPU гаралтын алдааг шалгана уу."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Дууны төхөөрөмжийн сонголт, зөвшөөрөл, бичлэг/тоглуулалтын алдааг шалгана уу."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Оролтын зөвшөөрөл болон хостын интерактив оролтын туслагчийг шалгана уу."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Хостын ViGEmBus драйвер болон виртуал контроллерын холболтын үр дүнг шалгана уу."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Шалтгаанд нэрлэсэн зөвшөөрлийг OS тохиргооноос олгоод дахин оролдоно уу."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Суулгасан гүйцэтгэх файл болон runtime файлууд байгаа эсэхийг шалгана уу."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Хүүхэд процессын бүртгэл, сүйрлийн тайланг цуглуулна уу; сүүлийн үе шат зөвхөн ажиглалт юм."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Сүүлийн үе шат болон тоолуурыг шалгаж, дахин оролдохын өмнө хүүхэд процессыг шалгана уу."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Тохиргооны утга, төхөөрөмжийн дэмжлэг, хостын баталгаажуулалтыг шалгана уу."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Хадгалах зай болон AirDesk төлөвийн хавтсанд хандах эрхийг шалгана уу."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Хостын үйлчилгээ/процессын бүртгэл болон амжилтгүй болсон эхлэлийн бүрэлдэхүүнийг шалгана уу."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Үе шат мэдээлээгүй"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Алсын цонх нээх"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Нэвтрэлт баталгаажуулах"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Хост хайх"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Сүлжээний зам илрүүлэх"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Серверийн сессийн зөвшөөрөл"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Хостын зөвшөөрөл"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Хостын таних мэдээлэл шалгах"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Шууд UDP холболт / аюулгүй handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Алсын цонх эхлүүлэх"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Видео декодлогч эхлүүлэх"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Дуу эхлүүлэх"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Оролт эхлүүлэх"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Виртуал дэлгэц сонгох"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Эхний видео пакет"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Видео кадр дахин угсрах"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Эхний декодолсон кадр"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Эхний кадр харуулах"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Дамжуулалт"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Бүртгэл илгээхэд HTTPS API хаяг шаардлагатай. Серверийн тохиргоог шалгана уу."
+
+msgid "Check your sign-in and try again."
+msgstr "Нэвтрэлтээ шалгаад дахин оролдоно уу."
+
+msgid "Too many reports. Please try again later."
+msgstr "Тайлан хэт олон байна. Дараа дахин оролдоно уу."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Байршуулах файл хэт том. Энэ цонхыг хаагаад шинэ тайлан бэлдэнэ үү."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Сервер энэ тайлан эсвэл зөвшөөрлийн хувилбарыг шалгаж чадсангүй. Аппыг шинэчлээд дахин оролдоно уу."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Энэ сервер дээр бүртгэл илгээх боломжгүй. Дараа дахин оролдоно уу."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Хүргэлтийг баталж чадсангүй. Холболтоо шалгаад дахин оролдоно уу. Тайлан аль хэдийн очсон байж болно."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Аппын бүртгэл олдсонгүй. Асуудлыг дахин гаргаад энэ цонхыг дахин нээнэ үү."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Бүртгэл бэлдэж чадсангүй. Энэ цонхыг хаагаад дахин оролдоно уу."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Хөтчийг нээж чадсангүй. {url} руу орно уу."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Тайлбарыг 1,000 UTF-8 байт дотор багтаана уу."
+
+msgid "Logs exceed the upload limit."
+msgstr "Бүртгэл байршуулах хязгаараас хэтэрсэн."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Дэмжлэгийн өгөгдлийг хадгалж чадсангүй.\n\nЗөөврийн файлыг Ширээний дэлгэц гэх мэт энгийн бичих боломжтой хавтас руу зөөгөөд дахин ажиллуулна уу. Асуудал үргэлжилбэл дэмжлэгт доорх гарах кодыг өгнө үү."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support энэ хавтсаас аль хэдийн ажиллаж байна.\n\nНээлттэй цонх руу нь буцна уу. Дахин эхлүүлэхийн тулд дахин ажиллуулахын өмнө тэр цонхноос одоогийн програмаас гарна уу."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support гэнэтийн алдаатай тулгарлаа.\n\nЭнэ цонхыг хаагаад AirDesk Support-г дахин ажиллуулна уу. Асуудал үргэлжилбэл дэмжлэгт доорх гарах кодыг өгнө үү."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support эхэлж чадсангүй.\n\nЭнэ цонхыг хааж, албан ёсны вэбсайтаас зөөврийн файлыг дахин татаж ажиллуулна уу. Асуудал үргэлжилбэл дэмжлэгт доорх гарах кодыг өгнө үү."
+
+msgid "Exit code: {code}"
+msgstr "Гарах код: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Хосттой холболт дууссан"
+
+msgid "Product feature approval is turned off."
+msgstr "Бүтээгдэхүүний боломжийн зөвшөөрөл унтраалттай."
+
+msgid "Ad · {sponsor}"
+msgstr "Зар · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Дэлгэрэнгүй  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Зар"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9 оронтой AirDesk дугаарыг оруулна уу."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Дугаар олдсонгүй эсвэл танд холбогдох зөвшөөрөл алга."
+
+msgid "Computer not found."
+msgstr "Компьютер олдсонгүй."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Хост энэ кадрын давтамжаар видео илгээж чадахгүй; одоогийн кадрын давтамжийг хадгалж байна"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Хост хүссэн кадрын давтамжаар видео илгээж чадахгүй; бага кадрын давтамж ашиглаж байна"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Энэ кадрын давтамжид бүх үзэгч Pro байх шаардлагатай; одоогийн кадрын давтамжийг хадгалж байна"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk-г зөвшөөрөх"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk-г жагсаалт руу чирнэ үү"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Дүрсийг Системийн тохиргооны аппын жагсаалт дээр тавиад унтраалгыг нь асаана уу."
+
+msgid "More options"
+msgstr "Бусад сонголт"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Авто нь хоёр төхөөрөмжийн техник хангамжаар дэмждэг кодекийг HEVC → AV1 → H.264 дарааллаар сонгоно."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Унтраалттай: дэлгэцийн давтамж дамжуулалтын FPS-ээс дор хаяж 2× байх ёстой"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Унтраалттай: видео 1080p-ээс том"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Унтраалттай: 8 бит SDR видео хэрэгтэй"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Унтраалттай: дамжуулалтын FPS 30–120 байх ёстой"
+
+msgid "Off: display clock unavailable"
+msgstr "Унтраалттай: дэлгэцийн цаг боломжгүй"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Алсын PC нэвтэрсэн ширээ рүү шилжиж байна. Дахин холбогдож байна..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Дамжуулалтын FPS-ийн 4× хүртэл"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ба түүнээс доош · 8 бит SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Унтраалттай: видео 4K-аас том"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Драйвер хүлээн авах хүртэл LS1 ашиглана"
+
+msgid "Not allowed on this computer:"
+msgstr "Энэ компьютерт зөвшөөрөөгүй:"
+
+msgid "keyboard and mouse"
+msgstr "гар ба хулгана"
+
+msgid "audio"
+msgstr "дуу"
+
+msgid "clipboard"
+msgstr "түр санах ой"
+
+msgid "file transfer"
+msgstr "файл шилжүүлэг"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Зарим зүйлийг устгаж чадсангүй. Үлдсэнийг харахын тулд шинэчилнэ үү."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Зүйлийг устгаж чадсангүй. Өөр програмд нээлттэй байж магадгүй."
+
+msgid "This folder has too many items for this action."
+msgstr "Энэ хавтсанд энэ үйлдэлд хэт олон зүйл байна."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Энэ үйлдлийг ашиглахын тулд хост дээрх AirDesk-г шинэчилнэ үү."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Энэ файл бичвэр биш тул засах боломжгүй."
+
+msgid "This file's text encoding is not supported."
+msgstr "Энэ файлын бичвэрийн кодчилол дэмжигдээгүй."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB-ээс том файлыг засах боломжгүй."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Зарим тэмдэгтийг энэ файлын кодчиллоор хадгалах боломжгүй."
+
+msgid "Choose a file."
+msgstr "Файл сонгоно уу."
+
+msgid "Deleting…"
+msgstr "Устгаж байна…"
+
+msgid "Deleted"
+msgstr "Устгалаа"
+
+msgid "Deleted {count} items"
+msgstr "{count} зүйл устгалаа"
+
+msgid "Duplicating…"
+msgstr "Хувилж байна…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} нэрээр хувилсан"
+
+msgid "Opening…"
+msgstr "Нээж байна…"
+
+msgid "Saving…"
+msgstr "Хадгалж байна…"
+
+msgid "Saved"
+msgstr "Хадгаллаа"
+
+msgid "Another file operation is running."
+msgstr "Өөр файлын үйлдэл явагдаж байна."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Мөр {line}/{lines}, багана {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Тасалсан буфер хоосон"
+
+msgid "Nothing to undo"
+msgstr "Буцаах зүйл алга"
+
+msgid "Nothing to redo"
+msgstr "Дахин хийх зүйл алга"
+
+msgid "Not found"
+msgstr "Олдсонгүй"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} удаа сольсон"
+
+msgid "Enter a line number"
+msgstr "Мөрийн дугаар оруулна уу"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Илгээхийн тулд файлуудыг алсын компьютерийн самбар дээр тавина уу."
+
+msgid "Remote computer"
+msgstr "Алсын компьютер"
+
+msgid "This computer"
+msgstr "Энэ компьютер"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Администраторын зөвшөөрлийг татгалзсан. Асаах тохиргоо өөрчлөгдөөгүй."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows асаах тохиргоог хэрэгжүүлсээр байна. Түр хүлээгээд дахин шалгана уу."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Асаах тохиргоог өөрчилж чадсангүй. Дахин оролдох эсвэл Device Manager-аас идэвхжүүлнэ үү."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Администраторын зөвшөөрлийг татгалзсан. Үйлчилгээ өөрчлөгдөөгүй."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Зөвшөөрлийг татгалзсан. Нэвтрэхэд эхлүүлэх тохиргоо өөрчлөгдөөгүй."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk үйлчилгээг суулгаж чадсангүй. Дахин оролдох эсвэл AirDesk-г дахин суулгана уу."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk үйлчилгээг устгаж чадсангүй. Дахин оролдоно уу."
+
+msgid "Could not change start on login."
+msgstr "Нэвтрэхэд эхлүүлэх тохиргоог өөрчилж чадсангүй."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk үйлчилгээ суулгагдлаа"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk үйлчилгээ устгагдлаа"
+
+msgid "Start on login turned on"
+msgstr "Нэвтрэхэд эхлүүлэхийг асаалаа"
+
+msgid "Start on login turned off"
+msgstr "Нэвтрэхэд эхлүүлэхийг унтраалаа"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows администраторын зөвшөөрлийг татгалзсан тул шинэчлэлт суулгагдаагүй. Та \"Дахин оролдох\"-ыг сонгох эсвэл AirDesk-г дахин эхлүүлэх хүртэл AirDesk дахин асуухгүй."
+
+msgid "This computer is already online."
+msgstr "Энэ компьютер аль хэдийн онлайн байна."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Асаах хүсэлт AirDesk төхөөрөмжид хүрсэн. Компьютер асасны дараа төлөвийг шалгана уу."
+
+msgid "Last device activity"
+msgstr "Төхөөрөмжийн сүүлийн идэвх"
+
+msgid "Remote boot"
+msgstr "Алсаас асаах"
+
+msgid "Unknown"
+msgstr "Тодорхойгүй"
+
+msgid "{ext} file"
+msgstr "{ext} файл"
+
+msgid "{count} items"
+msgstr "{count} зүйл"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} файл, {folders} хавтас. Нийт хэмжээ: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Алсын компьютер энэ хавтсанд хандахыг хаасан. Mac дээр тэр компьютерийн Системийн тохиргоо → Нууцлал ба аюулгүй байдал → Файл ба хавтас (эсвэл Full Disk Access) хэсэгт AirDesk-г зөвшөөрнө үү."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS энэ хавтсанд хандахыг хаасан. Системийн тохиргоо → Нууцлал ба аюулгүй байдал → Файл ба хавтас (эсвэл Full Disk Access) хэсэгт AirDesk-г зөвшөөрөөд шинэчилнэ үү."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Энэ компьютер дээр энэ хавтсанд хандахыг татгалзсан."
+
+msgid "CCTV view"
+msgstr "CCTV харагдац"
+
+msgid "Exit CCTV view"
+msgstr "CCTV харагдацаас гарах"
+
+msgid "{count} computers"
+msgstr "{count} компьютер"
+
+msgid "USB sharing service unavailable."
+msgstr "USB хуваалцах үйлчилгээ боломжгүй."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Энэ PC дээрх USB/IP экспортлогчийг шалгана уу."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Энэ PC дээр хуваалцсан USB төхөөрөмж алга."
+
+msgid "Share a device, then search again."
+msgstr "Төхөөрөмж хуваалцаад дахин хайна уу."
+
+msgid "Shared on this PC"
+msgstr "Энэ PC дээр хуваалцсан"
+
+msgid "Shared on the remote PC"
+msgstr "Алсын PC дээр хуваалцсан"
+
+msgid "Send to remote"
+msgstr "Алсад илгээх"
+
+msgid "Use on this PC"
+msgstr "Энэ PC дээр ашиглах"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Алсын USB хүлээн авах боломжгүй."
+
+msgid "Searching the remote PC…"
+msgstr "Алсын PC-г хайж байна…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Алсын USB хуваалцах боломжгүй."
+
+msgid "Search to check the remote PC."
+msgstr "Алсын PC-г шалгахын тулд хайна уу."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Алсын PC дээр хуваалцсан USB төхөөрөмж алга."
+
+msgid "Other USB devices on this PC"
+msgstr "Энэ PC-ийн бусад USB төхөөрөмж"
+
+msgid "This PC"
+msgstr "Энэ PC"
+
+msgid "Remote PC"
+msgstr "Алсын PC"
+
+msgid "Searching this PC…"
+msgstr "Энэ PC-г хайж байна…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Алсын PC-ийн бусад USB төхөөрөмж"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Алсын PC дээрх Windows ширээг түгжээнээс нь тайлна уу."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Алсын USB-д оролт болон файл шилжүүлэх зөвшөөрөл шаардлагатай."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Алсын PC USB төхөөрөмж илрүүлэхийг дэмжихгүй."
+
+msgid "Remote USB search timed out."
+msgstr "Алсын USB хайлтын хугацаа хэтэрлээ."
+
+msgid "Remote USB search failed."
+msgstr "Алсын USB хайлт амжилтгүй."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Холбогдсон төхөөрөмжид алсын PC дээр шинэ AirDesk шаардлагатай."
+
+msgid "Share a device locally to send it."
+msgstr "Илгээхийн тулд төхөөрөмжийг дотоодод хуваалцана уу."
+
+msgid "{count} more USB devices"
+msgstr "Өөр {count} USB төхөөрөмж"
+
+msgid "USB devices"
+msgstr "USB төхөөрөмжүүд"
+
+msgid "USB device"
+msgstr "USB төхөөрөмж"
+
+msgid "Refresh"
+msgstr "Шинэчлэх"
+
+msgid "Forwarding"
+msgstr "Дамжуулж байна"
+
+msgid "Release device"
+msgstr "Төхөөрөмжийг суллах"
+
+msgid "This PC → Remote PC"
+msgstr "Энэ PC → Алсын PC"
+
+msgid "Remote PC → This PC"
+msgstr "Алсын PC → Энэ PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Энэ PC дээрх USB төхөөрөмжийг шалгахын тулд шинэчилнэ үү."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Алсын PC дээрх USB төхөөрөмжийг шалгахын тулд шинэчилнэ үү."
+
+msgid "Share a device, then refresh."
+msgstr "Төхөөрөмж хуваалцаад шинэчилнэ үү."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Байхгүй бол энэ PC дээр USB/IP суулгана уу."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Байхгүй бол алсын PC дээр USB/IP суулгана уу."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Тохиргоо → Хост → USB/IP суулгах"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Энэ PC дээр түр хуваалцахыг идэвхжүүлэхийн тулд Тохиргоо → Хост хэсгээс USB/IP-г шалгана уу."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Хүлээн авах PC-д USB/IP хэрэгтэй."
+
+msgid "Share and send"
+msgstr "Хуваалцаад илгээх"
+
+msgid "Not shared"
+msgstr "Хуваалцаагүй"
+
+msgid "Preparing USB device…"
+msgstr "USB төхөөрөмжийг бэлдэж байна…"
+
+msgid "Reconnect this session"
+msgstr "Энэ сессийг дахин холбох"
+
+msgid "Reconnecting"
+msgstr "Дахин холбогдож байна"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Эзэмшигчээс алсын PC дээр хуваалцахыг хүснэ үү."
+
+msgid "USB permissions required."
+msgstr "USB зөвшөөрөл шаардлагатай."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Оролт, гар, хулгана, файл шилжүүлэг"
+
+msgid "Cancel"
+msgstr "Цуцлах"
+
+msgid "Send as mic"
+msgstr "Микрофон болгож илгээх"
+
+msgid "The whole USB device moves."
+msgstr "USB төхөөрөмж бүхэлдээ шилжинэ."
+
+msgid "Sets the remote default input."
+msgstr "Алсын үндсэн оролтыг тохируулна."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB микрофон алсын үндсэн оролт болж холбогдлоо."
+
+msgid "Share microphone"
+msgstr "Микрофон хуваалцах"
+
+msgid "Stop sharing microphone"
+msgstr "Микрофон хуваалцахыг зогсоох"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Энэ микрофоныг алсын PC-тэй хуваалцаж байна."
+
+msgid "Microphone sharing stopped."
+msgstr "Микрофон хуваалцах зогслоо."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Хост дээр микрофон хүлээн авч байгааг шалгана уу. Windows-д AirDesk USB/IP шаардлагатай."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Микрофоноо хуваалцахын тулд хост дээрх AirDesk-г шинэчилнэ үү."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Микрофон хуваалцахад дууны зөвшөөрөл шаардлагатай."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Микрофон болон нууцлалын зөвшөөрлөө шалгана уу."
+
+msgid "Checking the remote microphone…"
+msgstr "Алсын микрофоныг шалгаж байна…"
+
+msgid "Host microphone unavailable"
+msgstr "Хостын микрофон боломжгүй"
+
+msgid "Host microphone ready"
+msgstr "Хостын микрофон бэлэн"
+
+msgid "USB audio"
+msgstr "USB дуу"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP тохируулах шаардлагатай"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Энэ PC дээр USB/IP тохируулахын тулд төхөөрөмж сонгоно уу."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP тохируулаад энэ төхөөрөмжийг хуваалцах уу?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk администраторын зөвшөөрлөөр USB/IP тохируулгыг нээгээд энэ төхөөрөмжийг хуваалцана. Тохируулга USB hub-уудыг дахин эхлүүлж, хуваалцах үйлчилгээг шаардлагатай үед эхлүүлэх горимд шилжүүлж болно."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Бүх дууны функц хамт шилжинэ. Микрофон автоматаар сонгогдохгүй бол алсын PC дээр Sound → Input хэсгээс сонгоно уу."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Энэ сесс салахад USB хуваалцах дуусна. Алсаас ашиглах үед төхөөрөмж дотоодод боломжгүй."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB дуу холбогдлоо. Алсын PC дээр Sound → Input хэсгээс микрофоныг сонгоно уу."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0-ийг шалгаж чадсангүй. Хувилбар, гарын үсэг, суулгасан хавтсыг шалгана уу."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP тохируулгыг дуусгахын тулд Windows-г дахин эхлүүлнэ үү."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control USB/IP тохируулгыг хаасан. Администратортоо хандана уу."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP тохируулга амжилтгүй. Тохиргоо → Хост хэсгээс USB/IP-г шалгана уу."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Түр USB хуваалцах унтраалттай хэвээр. Бусад USB/IP холболтыг хааж, үйлчилгээ, галт ханын тохиргоог шалгана уу."
+
+msgid "Device"
+msgstr "Төхөөрөмж"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Энэ төхөөрөмж сесс дууссаны дараа хуваалцсан хэвээр байна. USB/IP үйлчилгээнд хүрч чадах бусад компьютер ч хандаж болзошгүй. Алсаас ашиглах үед төхөөрөмж дотоодод боломжгүй."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Хуваалцахыг зогсоохын тулд usbipd list-ээр bus ID-г шалгаад энэ тушаалыг администратороор ажиллуулна уу:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB хуваалцахыг цуцалсан."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB төхөөрөмж өөрчлөгдсөн. Жагсаалтыг шинэчлээд дахин оролдоно уу."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB хуваалцах амжилтгүй. USB/IP үйлчилгээг шалгаад жагсаалтыг шинэчилнэ үү."
+
+msgid "This USB device is already in use"
+msgstr "Энэ USB төхөөрөмж аль хэдийн ашиглагдаж байна"
+
+msgid "The host USB connection limit was reached"
+msgstr "Хостын USB холболтын хязгаарт хүрсэн"
+
+msgid "This USB session is already open"
+msgstr "Энэ USB сесс аль хэдийн нээлттэй"
+
+msgid "The USB device check timed out"
+msgstr "USB төхөөрөмж шалгах хугацаа хэтэрсэн"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP төхөөрөмжийн шалгалтыг эхлүүлж чадсангүй"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Хүлээн авах PC дээр USB/IP-г шалгаад жагсаалтыг шинэчилнэ үү."
+
+msgid "USB device connection stopped"
+msgstr "USB төхөөрөмжийн холболт зогслоо"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB төхөөрөмжийг дахин холбож чадсангүй. Жагсаалтыг шинэчлээд дахин оролдоно уу."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB хуваалцах хүсэлт"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "AirDesk үндсэн цонхонд хүсэлтийг шалгана уу."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Микрофоны тохируулга шаардлагатай"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Микрофоны дуу хүлээн авахын тулд AirDesk үндсэн цонхноос USB/IP драйвер суулгана уу."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP хүлээн авах драйвер байхгүй"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB төхөөрөмж хүлээн авахын тулд AirDesk үндсэн цонхыг нээгээд драйвер суулгана уу."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB хуваалцах"
+
+msgid "The USB share request was not approved."
+msgstr "USB хуваалцах хүсэлтийг зөвшөөрөөгүй."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Алсын USB төхөөрөмжийг холбож чадсангүй. AirDesk дахь USB цэсийг шалгана уу."
+
+msgid "USB device connection requested"
+msgstr "USB төхөөрөмжийн холболт хүссэн"
+
+msgid "USB device disconnected"
+msgstr "USB төхөөрөмж салсан"
+
+msgid "USB device connected"
+msgstr "USB төхөөрөмж холбогдсон"
+
+msgid "USB device connection timed out"
+msgstr "USB төхөөрөмжийн холболтын хугацаа хэтэрсэн"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Өөрийг холбохын тулд одоо байгаа USB төхөөрөмжийг салгана уу"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Дахин хайна уу; энэ USB төхөөрөмж уг ID-гаар хуваалцагдахаа больсон"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP-д Pro гишүүнчлэл болон идэвхтэй гар, хулгана, файл шилжүүлэх зөвшөөрөл шаардлагатай"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP экспортод идэвхтэй Windows ширээ шаардлагатай"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP экспорт боломжгүй болсон"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP бэлэн биш"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Энэ USB төхөөрөмж холбогдсон эсвэл холбогдож байна"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Өмнөх USB төхөөрөмж салж дуустал хүлээнэ үү"
+
+msgid "Administrator permission was declined."
+msgstr "Администраторын зөвшөөрлийг татгалзсан."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Хүлээн авах PC-г таних боломжгүй."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Хуваалцах идэвхтэй хэвээр байж болно. USB төхөөрөмжийн жагсаалтыг шалгана уу."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Дамжуулалт цуцлагдсан. USB хуваалцах идэвхтэй хэвээр эсэхийг шалгана уу."
+
+msgid "Remote volume"
+msgstr "Алсын дууны түвшин"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Дээш гүйлгэх"
+
+msgid "Scroll down"
+msgstr "Доош гүйлгэх"
+
+msgid "Menu"
+msgstr "Цэс"
+
+msgid "Show"
+msgstr "Харуулах"
+
+msgid "Absolute mouse mode"
+msgstr "Абсолют хулганы горим"
+
+msgid "Automatic"
+msgstr "Автомат"
+
+msgid "Exit fullscreen"
+msgstr "Бүтэн дэлгэцээс гарах"
+
+msgid "Hide log"
+msgstr "Бүртгэл нуух"
+
+msgid "Hide toolbar"
+msgstr "Хэрэгслийн мөр нуух"
+
+msgid "Keyboard and navigation"
+msgstr "Гар ба навигац"
+
+msgid "Next"
+msgstr "Дараах"
+
+msgid "Previous"
+msgstr "Өмнөх"
+
+msgid "Recent apps"
+msgstr "Сүүлийн апп"
+
+msgid "Refresh Android screen"
+msgstr "Android дэлгэц шинэчлэх"
+
+msgid "Show all windows"
+msgstr "Бүх цонх харуулах"
+
+msgid "Source size"
+msgstr "Эх хэмжээ"
+
+msgid "Stream resolution"
+msgstr "Дамжуулалтын нягтрал"
+
+msgid "Host video total"
+msgstr "Хостын видео нийт"
+
+msgid "Host capture"
+msgstr "Хостын бичлэг"
+
+msgid "Host encode"
+msgstr "Хостын кодлолт"
+
+msgid "Host video frame time"
+msgstr "Хостын видео кадрын хугацаа"
+
+msgid "Client video total"
+msgstr "Клиентийн видео нийт"
+
+msgid "Client decode"
+msgstr "Клиентийн декодлолт"
+
+msgid "Client video frame time"
+msgstr "Клиентийн видео кадрын хугацаа"
+
+msgid "Network latency"
+msgstr "Сүлжээний хоцрогдол"
+
+msgid "Host audio total"
+msgstr "Хостын дуу нийт"
+
+msgid "Host audio encode"
+msgstr "Хостын дуу кодлолт"
+
+msgid "Host audio frame time"
+msgstr "Хостын дууны кадрын хугацаа"
+
+msgid "Client audio total"
+msgstr "Клиентийн дуу нийт"
+
+msgid "Client audio decode"
+msgstr "Клиентийн дуу декодлолт"
+
+msgid "Client audio frame time"
+msgstr "Клиентийн дууны кадрын хугацаа"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk пакетын хэмжүүр"
+
+msgid "Request PDF printing"
+msgstr "PDF хэвлэхийг хүсэх"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} дээр хэвлэх PDF сонгоно уу"
+
+msgid "Send to remote printer"
+msgstr "Алсын принтер руу илгээх"
+
+msgid "PDF documents"
+msgstr "PDF баримт"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF хүчингүй эсвэл өөрчлөгдсөн. 256 MiB хүртэлх дотоод PDF сонгоно уу."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF хэвлэх ажил аль хэдийн явагдаж байна."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF сонгогчийг нээж чадсангүй."
+
+msgid "PDF print request queued."
+msgstr "PDF хэвлэх хүсэлт дараалалд орсон."
+
+msgid "PDF print request failed."
+msgstr "PDF хэвлэх хүсэлт амжилтгүй."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Энэ сессэд алсаас хэвлэх боломжгүй."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Алсын PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF-г хостын хэвлэх portal руу илгээсэн."
+
+msgid "Printing was cancelled on the host."
+msgstr "Хост дээр хэвлэлт цуцлагдсан."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF хэвлэх илгээлт баталгаажаагүй. Дахин оролдохын өмнө хостын хэвлэх дарааллыг шалгана уу."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF-г хостын хэвлэх боловсруулагчид өгсөн."
+
+msgid "No PDF was selected."
+msgstr "PDF сонгоогүй."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF хост дээр хадгалагдсан. Хэвлэлт эхлээгүй."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Дэлгэцийн зураг хадгалагдлаа: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Дэлгэцийн зураг амжилтгүй: одоогийн кадрыг бичиж чадсангүй"
+
+msgid "Could not save the screenshot."
+msgstr "Дэлгэцийн зургийг хадгалж чадсангүй."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Хадгалсан дэлгэцийн зургийг шалгаж чадсангүй."
+
+msgid "Could not save the screenshot details."
+msgstr "Дэлгэцийн зургийн дэлгэрэнгүйг хадгалж чадсангүй."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Дэлгэцийн зургийг түр санах ойд хуулж чадсангүй."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Дэлгэцийн зураг түр санах ойд хуулагдлаа"
+
+msgid "Could not open the captures folder."
+msgstr "Бичлэгийн хавтсыг нээж чадсангүй."
+
+msgid "Captures folder opened"
+msgstr "Бичлэгийн хавтас нээгдсэн"
+
+msgid "Recording started: {folder}"
+msgstr "Бичлэг эхэллээ: {folder}"
+
+msgid "Recording stopped"
+msgstr "Бичлэг зогслоо"
+
+msgid "Recording disabled by host policy"
+msgstr "Хостын бодлогоор бичлэг идэвхгүй"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Бичлэг зогслоо: дискний квот хэтэрсэн"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Бичлэг зогслоо: кадр хадгалж чадсангүй"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Бичлэг зогслоо: видео файл бичиж чадсангүй"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Алсын оролт боломжгүй. Энэ бүртгэлийн /dev/uinput хандалтыг шалгана уу. AirDesk 5 секунд тутам дахин оролдоно."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Алсын оролт боломжгүй. uinput модуль ачаалагдсан эсэхийг шалгана уу. AirDesk 5 секунд тутам дахин оролдоно."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Алсын оролт боломжгүй. X11 дэлгэцийн хандалтыг шалгана уу. AirDesk 5 секунд тутам дахин оролдоно."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Алсын оролт боломжгүй. AirDesk 5 секунд тутам дахин оролдоно."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Энэ алсын оролтын арга боломжгүй. Оролтын тохиргоо болон суулгасан хувилбарыг шалгана уу."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Энэ тавилтыг илгээх боломжгүй: зөв замтай 256 хүртэл файл сонгоно уу."
+
+msgid "Unable to read the dropped file path."
+msgstr "Тавьсан файлын замыг уншиж чадсангүй."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "дэлгэцийн тоймд холбогдсон Pro ширээний сесс шаардлагатай"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "хост дэлгэцийн тоймын боломжийг баталгаажуулаагүй"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Дэлгэцийн тоймын эх хэмжээ тодорхойгүй"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Өмнөх дэлгэцийн тойм дамжуулалтаа сэргээх хүртэл хүлээнэ үү"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Дэлгэцийн тойм нээхээсээ өмнө одоогийн дэлгэцийн өөрчлөлтийг хүлээнэ үү"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Дэлгэцийн тоймын дамжуулалт сэргээх хугацаа хэтэрсэн; хадгалсан тохиргоо хэвээр"
+
+msgid "Monitor overview source request timed out"
+msgstr "Дэлгэцийн тоймын эх хүсэлт хугацаа хэтэрсэн"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Дэлгэцийн тоймын дамжуулалт сэргээх амжилтгүй: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Дэлгэцийн тойм дамжуулалтыг сэргээж чадсангүй; хадгалсан тохиргоо хэвээр"
+
+msgid "Monitor overview window is not ready"
+msgstr "Дэлгэцийн тоймын цонх бэлэн биш"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Дэлгэцийн тойм нээхээсээ өмнө эхний видео кадрыг хүлээнэ үү"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Дэлгэцийн тоймын оролтыг эхлүүлж чадсангүй"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Дэлгэцийн тоймын дамжуулалт амжилтгүй: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Дэлгэцийн тойм хост дамжуулалтыг сэргээхийг хүлээж байна"
+
+msgid "No video"
+msgstr "Видео алга"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Дэлгэц хуваалцахыг зөвшөөрөөгүй. Бүх алсын сессийг салгаад дахин холбогдож, энэ компьютер дээр хуваалцахыг зөвшөөрнө үү."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Дэлгэц хуваалцах дууссан. Дахин хуваалцахыг хүсэхийн тулд бүх алсын сессийг салгаад дахин холбогдоно уу."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Дэлгэц хуваалцах хүсэлтийн хугацаа хэтэрсэн. Бүх алсын сессийг салгаад дахин холбогдож үзнэ үү."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Цонх хуваалцах боломжгүй. Таны ширээний орчин нэг цонх хуваалцахыг дэмждэг эсэхийг шалгана уу."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Дэлгэц хуваалцах боломжгүй. Ширээний хуваалцах үйлчилгээг шалгаад бүх алсын сессийг салгаж дахин холбогдоно уу."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk-д хадгаллаа. Түр санах ой өөрчлөгдөөгүй."
+
+msgid "Client GPU display"
+msgstr "Клиентийн GPU гаралт"
+
+msgid "Current / limit"
+msgstr "Одоогийн / хязгаар"
+
+msgid "Pending data"
+msgstr "Хүлээгдэж буй өгөгдөл"
+
+msgid "In flight"
+msgstr "Замдаа яваа"
+
+msgid "Packet loss"
+msgstr "Пакетын алдагдал"
+
+msgid "Sent / received"
+msgstr "Илгээсэн / хүлээн авсан"
+
+msgid "Save logs here"
+msgstr "Бүртгэлийг энд хадгалах"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Бүртгэл хадгалж чадсангүй. Өөрийн эзэмшдэг хувийн хавтас сонгоно уу."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Алсын компьютерээс PDF ирлээ."
+
+msgid "Print on this computer…"
+msgstr "Энэ компьютер дээр хэвлэх…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF-г дотоод хэвлэх portal руу илгээсэн."
+
+msgid "Local printing was cancelled."
+msgstr "Дотоод хэвлэлт цуцлагдсан."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Хэвлэх илгээлт баталгаажаагүй. Дахин оролдохын өмнө дотоод хэвлэх дарааллыг шалгана уу."
+
+msgid "USB forwarding unavailable"
+msgstr "USB дамжуулах боломжгүй"
+
+msgid "USB list unavailable"
+msgstr "USB жагсаалт боломжгүй"
+
+msgid "No local USB devices"
+msgstr "Дотоод USB төхөөрөмж алга"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Тохиргоо → USB/IP → USB/IP суулгах"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Энэ PC дээр түр хуваалцахыг идэвхжүүлэхийн тулд Тохиргоо → USB/IP нээнэ үү."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP тохируулга амжилтгүй. Тохиргоо → USB/IP хэсгээс төлөвийг шалгана уу."
+
+msgid "Could not confirm delivery"
+msgstr "Хүргэлтийг баталж чадсангүй"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Дахин илгээхийн өмнө алсын PC-ийн Downloads/AirDesk-г шалгана уу."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Дэлг"
+
+msgid "Screen"
+msgstr "Дэлгэц"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "У"
+
+msgid "Front"
+msgstr "Урд"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "А"
+
+msgid "Rear"
+msgstr "Ар"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Буцах"
+
+msgid "Refresh video"
+msgstr "Видео шинэчлэх"
+
+msgid "View only"
+msgstr "Зөвхөн үзэх"
+
+msgid "Select a text field before typing."
+msgstr "Бичихийн өмнө бичвэрийн талбар сонгоно уу."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Бичвэрийг Mac дээр баталмагц илгээнэ."
+
+msgid "Two-way transfer limit"
+msgstr "Хоёр талын шилжүүлгийн хязгаар"
+
+msgid "File transfer limit"
+msgstr "Файл шилжүүлгийн хязгаар"
+
+msgid "Remote printing for this session"
+msgstr "Энэ сессийн алсын хэвлэлт"
+
+msgid "Allow automatic local printing"
+msgstr "Автомат дотоод хэвлэлтийг зөвшөөрөх"
+
+msgid "Video source"
+msgstr "Видео эх сурвалж"
+
+msgid "Front camera"
+msgstr "Урд камер"
+
+msgid "Rear camera"
+msgstr "Арын камер"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Алсын оролт түр зогссон. Хост дээрх Windows ширээ рүү буцна уу."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows ширээ дахин идэвхтэй болсон."
+
+msgid "The stream resolution change got no response."
+msgstr "Дамжуулалтын нягтрал өөрчлөхөд хариу ирсэнгүй."
+
+msgid "Could not change the stream resolution."
+msgstr "Дамжуулалтын нягтралыг өөрчилж чадсангүй."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Геймпадын хулганы горим асаалттай"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Геймпадын хулганы горим унтраалттай"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Видео сольж чадсангүй. Утасны камерын зөвшөөрөл, боломжтой эсэхийг шалгана уу."
+
+msgid "Reboot PC"
+msgstr "PC дахин асаах"
+
+msgid "Restart remote PC"
+msgstr "Алсын PC дахин эхлүүлэх"
+
+msgid "Running tasks will be closed."
+msgstr "Ажиллаж буй даалгаврууд хаагдана."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Дахин эхэлж байхад ашиглалтын хугацаа тоологдсоор байна."
+
+msgid "Restart and reconnect"
+msgstr "Дахин эхлүүлээд дахин холбогдох"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC алсын дэлгэц"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Алсын хэрэглэгчид энэ сесст администраторын тушаал ажиллуулахыг зөвшөөрөх үү?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Энэ PC дээр \"Зөвшөөрөх\"-ийг товшино уу эсвэл түүний гар дээр F8 дарна уу. Windows администраторын зөвшөөрөл асууна."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Амжилтгүй хэвээр бол аль нэг сүлжээ шууд холболтыг зөвшөөрдөггүй байж болзошгүй: утасны hotspot гэх мэт өөр сүлжээ туршина уу эсвэл рутер дээр IPv6 эсвэл UPnP-г асаана уу."

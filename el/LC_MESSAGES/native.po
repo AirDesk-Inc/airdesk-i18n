@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Επιβεβαίωση εξόδου"
+
+msgid "10-bit applied"
+msgstr "10-bit εφαρμόστηκε"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Ενημερώστε την εφαρμογή του κεντρικού υπολογιστή για να χρησιμοποιήσετε 10-bit."
+
+msgid "Checking both devices"
+msgstr "Έλεγχος και των δύο συσκευών"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Επιλέξτε πρώτα HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Αυτή η συσκευή δεν μπορεί να αποκωδικοποιήσει/εμφανίσει 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Ο κεντρικός υπολογιστής δεν μπορεί να κωδικοποιήσει 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Το 10-bit δεν είναι διαθέσιμο σε αυτήν τη σύνδεση."
+
+msgid "10-bit not applied · select to retry."
+msgstr "Το 10-bit δεν εφαρμόστηκε · επιλέξτε για νέα προσπάθεια."
+
+msgid "Current output: 8-bit"
+msgstr "Τρέχουσα έξοδος: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Αναμονή εξόδου βίντεο"
+
+msgid "Active"
+msgstr "Ενεργό"
+
+msgid "Waiting"
+msgstr "Αναμονή"
+
+msgid "Experimental"
+msgstr "Πειραματικό"
+
+msgid "Upscaling"
+msgstr "Αναβάθμιση κλίμακας"
+
+msgid "Only when window > video size"
+msgstr "Μόνο όταν το παράθυρο > μέγεθος βίντεο"
+
+msgid "Frame interpolation"
+msgstr "Παρεμβολή καρέ"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Η ανανέωση οθόνης πρέπει να υπερβαίνει τα FPS ροής"
+
+msgid "Up to 2× stream FPS"
+msgstr "Έως 2× τα FPS ροής"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Χρειάζεται πηγή 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Αναμονή σε κυρίως στατική οθόνη"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ή χαμηλότερη · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Μπορεί να προσθέσει καθυστέρηση εμφάνισης."
+
+msgid "Color format"
+msgstr "Μορφή χρώματος"
+
+msgid "Unavailable"
+msgstr "Μη διαθέσιμο"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "Το 4:4:4 χρειάζεται υποστήριξη υλικού και στις δύο πλευρές."
+
+msgid "Color depth"
+msgstr "Βάθος χρώματος"
+
+msgid "8-bit color"
+msgstr "Χρώμα 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Χρώμα 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Αυτή η οθόνη δεν μπόρεσε να χρησιμοποιήσει την προτιμώμενη μορφή χρώματος. Έγινε εναλλαγή σε 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Αυτή η οθόνη μεταδίδει σε 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Δεν ήταν δυνατή η εναλλαγή σε αυτήν την οθόνη σε 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Δεν ήταν δυνατή η εναλλαγή σε αυτήν την οθόνη."
+
+msgid "Pending"
+msgstr "Σε εκκρεμότητα"
+
+msgid "Applied"
+msgstr "Εφαρμόστηκε"
+
+msgid "Requested"
+msgstr "Ζητήθηκε"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Και οι δύο συσκευές · μόνο HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Επιλέξτε 8-bit πριν αλλάξετε codec ή 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Λήψη αρχείων προχείρου"
+
+msgid "Connected team members"
+msgstr "Συνδεδεμένα μέλη ομάδας"
+
+msgid "This connection has no team context"
+msgstr "Αυτή η σύνδεση δεν ανήκει σε ομάδα"
+
+msgid "No other team members are connected"
+msgstr "Δεν υπάρχουν άλλα συνδεδεμένα μέλη ομάδας"
+
+msgid " · Overview"
+msgstr " · Επισκόπηση"
+
+msgid "Back"
+msgstr "Πίσω"
+
+msgid "Auto"
+msgstr "Αυτόματα"
+
+msgid "Fit"
+msgstr "Προσαρμογή"
+
+msgid "Fit to view"
+msgstr "Προσαρμογή στην προβολή"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Close overview"
+msgstr "Κλείσιμο επισκόπησης"
+
+msgid "Display"
+msgstr "Οθόνη"
+
+msgid " · Waiting"
+msgstr " · Αναμονή"
+
+msgid " · View only"
+msgstr " · Μόνο προβολή"
+
+msgid " · Active"
+msgstr " · Ενεργό"
+
+msgid "Focus  ↗"
+msgstr "Εστίαση  ↗"
+
+msgid "Mute remote audio"
+msgstr "Σίγαση απομακρυσμένου ήχου"
+
+msgid "Unmute remote audio"
+msgstr "Κατάργηση σίγασης απομακρυσμένου ήχου"
+
+msgid "Hide stats"
+msgstr "Απόκρυψη στατιστικών"
+
+msgid "Native resolution"
+msgstr "Εγγενής ανάλυση"
+
+msgid "Resolution"
+msgstr "Ανάλυση"
+
+msgid "Frame rate"
+msgstr "Ρυθμός καρέ"
+
+msgid "Displays"
+msgstr "Οθόνες"
+
+msgid " online"
+msgstr " σε σύνδεση"
+
+msgid "Switch here · new window on the right"
+msgstr "Εναλλαγή εδώ · νέο παράθυρο δεξιά"
+
+msgid "Select a display in this window."
+msgstr "Επιλέξτε μια οθόνη σε αυτό το παράθυρο."
+
+msgid "Monitor overview"
+msgstr "Επισκόπηση οθονών"
+
+msgid "Add virtual display"
+msgstr "Προσθήκη εικονικής οθόνης"
+
+msgid "Add only"
+msgstr "Μόνο προσθήκη"
+
+msgid "Add VDD in new window"
+msgstr "Προσθήκη VDD σε νέο παράθυρο"
+
+msgid "New window"
+msgstr "Νέο παράθυρο"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Επιλέξτε το ID μιας εικονικής οθόνης που προστέθηκε από αυτήν τη σύνδεση."
+
+msgid "Remove virtual display"
+msgstr "Κατάργηση εικονικής οθόνης"
+
+msgid "Refresh displays"
+msgstr "Ανανέωση οθονών"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Τα πρόσθετα παράθυρα οθόνης είναι διαθέσιμα με το Pro."
+
+msgid "Organization & contract"
+msgstr "Οργανισμός και συμβόλαιο"
+
+msgid "Devices & team"
+msgstr "Συσκευές και ομάδα"
+
+msgid "My account"
+msgstr "Ο λογαριασμός μου"
+
+msgid "Find USB devices"
+msgstr "Εύρεση συσκευών USB"
+
+msgid "Exported on this PC"
+msgstr "Εξαγόμενες σε αυτόν τον υπολογιστή"
+
+msgid "Not available yet"
+msgstr "Μη διαθέσιμο ακόμη"
+
+msgid "Connected"
+msgstr "Συνδέθηκε"
+
+msgid "Connecting"
+msgstr "Σύνδεση σε εξέλιξη"
+
+msgid "Connect"
+msgstr "Σύνδεση"
+
+msgid "Disconnect USB device"
+msgstr "Αποσύνδεση συσκευής USB"
+
+msgid "Organization"
+msgstr "Οργανισμός"
+
+msgid "My computers"
+msgstr "Οι υπολογιστές μου"
+
+msgid "Team computers · members · roles"
+msgstr "Υπολογιστές ομάδας · μέλη · ρόλοι"
+
+msgid "Seats · plan · billing"
+msgstr "Θέσεις · πρόγραμμα · χρέωση"
+
+msgid "Plan & billing"
+msgstr "Πρόγραμμα και χρέωση"
+
+msgid "Available with Pro"
+msgstr "Διαθέσιμο με το Pro"
+
+msgid "Multiple display windows"
+msgstr "Πολλαπλά παράθυρα οθόνης"
+
+msgid "4:4:4 color"
+msgstr "Χρώμα 4:4:4"
+
+msgid "Screen recording"
+msgstr "Εγγραφή οθόνης"
+
+msgid "Explore Pro"
+msgstr "Εξερευνήστε το Pro"
+
+msgid "Available with Teams"
+msgstr "Διαθέσιμο με το Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · διαχείριση ομάδας"
+
+msgid "Contract support"
+msgstr "Υποστήριξη βάσει συμβολαίου"
+
+msgid "Deployment & support"
+msgstr "Ανάπτυξη και υποστήριξη"
+
+msgid "Support is subject to your contract."
+msgstr "Η υποστήριξη εξαρτάται από το συμβόλαιό σας."
+
+msgid "Send shortcut"
+msgstr "Αποστολή συντόμευσης"
+
+msgid "Task Manager"
+msgstr "Διαχείριση Εργασιών"
+
+msgid "More tools"
+msgstr "Περισσότερα εργαλεία"
+
+msgid "Show log"
+msgstr "Εμφάνιση καταγραφής"
+
+msgid "Open captures folder"
+msgstr "Άνοιγμα φακέλου λήψεων οθόνης"
+
+msgid "Video codec"
+msgstr "Codec βίντεο"
+
+msgid "Statistics fields"
+msgstr "Πεδία στατιστικών"
+
+msgid "On"
+msgstr "Ενεργό"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Quick settings"
+msgstr "Γρήγορες ρυθμίσεις"
+
+msgid "2× interpolated"
+msgstr "2× με παρεμβολή"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "Native sends the display's original pixels."
+msgstr "Η εγγενής λειτουργία στέλνει τα αρχικά pixel της οθόνης."
+
+msgid "Bitrate limit"
+msgstr "Όριο ρυθμού bit"
+
+msgid "Clipboard transfer rate"
+msgstr "Ταχύτητα μεταφοράς προχείρου"
+
+msgid "Video quality"
+msgstr "Ποιότητα βίντεο"
+
+msgid "Bitrate"
+msgstr "Ρυθμός bit"
+
+msgid "Input & audio"
+msgstr "Είσοδος και ήχος"
+
+msgid "Mouse mode"
+msgstr "Λειτουργία ποντικιού"
+
+msgid "Absolute"
+msgstr "Απόλυτο"
+
+msgid "Relative"
+msgstr "Σχετικό"
+
+msgid "Muted"
+msgstr "Σε σίγαση"
+
+msgid "Open"
+msgstr "Άνοιγμα"
+
+msgid "Privacy mode"
+msgstr "Λειτουργία απορρήτου"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Απόκρυψη οθόνης κεντρικού · επιτρέπεται η τοπική είσοδος"
+
+msgid "Hide host screen · block local input"
+msgstr "Απόκρυψη οθόνης κεντρικού · αποκλεισμός τοπικής εισόδου"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Τοπική απελευθέρωση: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Κοινή χρήση αρχείων προχείρου"
+
+msgid "Send clipboard files"
+msgstr "Αποστολή αρχείων προχείρου"
+
+msgid "File transfer list"
+msgstr "Λίστα μεταφορών αρχείων"
+
+msgid "File transfer rate"
+msgstr "Ταχύτητα μεταφοράς αρχείων"
+
+msgid "Capture & statistics"
+msgstr "Λήψη οθόνης και στατιστικά"
+
+msgid "Stop recording"
+msgstr "Διακοπή εγγραφής"
+
+msgid "Record screen"
+msgstr "Εγγραφή οθόνης"
+
+msgid "Copy screen"
+msgstr "Αντιγραφή οθόνης"
+
+msgid "Capture screen"
+msgstr "Στιγμιότυπο οθόνης"
+
+msgid "Hide statistics"
+msgstr "Απόκρυψη στατιστικών"
+
+msgid "Show statistics"
+msgstr "Εμφάνιση στατιστικών"
+
+msgid "More tools · statistics fields"
+msgstr "Περισσότερα εργαλεία · πεδία στατιστικών"
+
+msgid "Fullscreen"
+msgstr "Πλήρης οθόνη"
+
+msgid "Disconnect"
+msgstr "Αποσύνδεση"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Απαιτείται συνδρομή Pro για αναλύσεις πάνω από 1080p, ρυθμούς καρέ πάνω από 60 FPS και 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του προγράμματος περιήγησης. Δοκιμάστε ξανά το κουμπί ελέγχου ασφαλείας."
+
+msgid "Could not open browser. URL: "
+msgstr "Δεν ήταν δυνατό το άνοιγμα του προγράμματος περιήγησης. URL: "
+
+msgid "Connected computer"
+msgstr "Συνδεδεμένος υπολογιστής"
+
+msgid "Terminal"
+msgstr "Τερματικό"
+
+msgid "File explorer"
+msgstr "Εξερεύνηση αρχείων"
+
+msgid "Remote automation"
+msgstr "Απομακρυσμένος αυτοματισμός"
+
+msgid "Remote tools"
+msgstr "Απομακρυσμένα εργαλεία"
+
+msgid "Default display"
+msgstr "Προεπιλεγμένη οθόνη"
+
+msgid "Display "
+msgstr "Οθόνη "
+
+msgid " · Connected"
+msgstr " · Συνδέθηκε"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Αναμονή να καταχωρίσει η υπηρεσία κεντρικού υπολογιστή των Windows αυτόν τον υπολογιστή."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της ρύθμισης κοινής χρήσης αυτού του υπολογιστή."
+
+msgid "Could not save debug mode."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της λειτουργίας αποσφαλμάτωσης."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της γλώσσας της εφαρμογής. Δοκιμάστε ξανά."
+
+msgid "Auto (account)"
+msgstr "Αυτόματα (λογαριασμός)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Οι συντομεύσεις του κεντρικού υπολογιστή δεν είναι διαθέσιμες. Χρησιμοποιήστε τη «Διακοπή κοινής χρήσης» για να τερματίσετε τις εισερχόμενες απομακρυσμένες συνδέσεις."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Οι συντομεύσεις του κεντρικού υπολογιστή δεν είναι διαθέσιμες. Δοκιμάστε άλλο συνδυασμό πλήκτρων ή ελέγξτε τις άδειες του συστήματος."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Δεν ήταν δυνατή η έναρξη της καταγραφής συντόμευσης. Δοκιμάστε ξανά."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Μια μεταφορά αρχείων βρίσκεται ήδη σε εξέλιξη. Δοκιμάστε ξανά όταν ολοκληρωθεί."
+
+msgid "Failed stage: "
+msgstr "Στάδιο αποτυχίας: "
+
+msgid "Reason: "
+msgstr "Αιτία: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Η διεργασία δεν ανέφερε λεπτομερή αιτία."
+
+msgid "Next step: "
+msgstr "Επόμενο βήμα: "
+
+msgid "Error code: "
+msgstr "Κωδικός σφάλματος: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Αυτός ο υπολογιστής βρίσκεται σε λειτουργία μόνο κεντρικού υπολογιστή, μετά από 30 ημέρες χωρίς εξερχόμενη απομακρυσμένη χρήση. Κάντε ξανά είσοδο εδώ για να συνδεθείτε σε άλλους υπολογιστές. Οι εισερχόμενες συνδέσεις παραμένουν διαθέσιμες."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Δεν ήταν δυνατό το άνοιγμα του φακέλου εγγραφών: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Οι απομακρυσμένες ρυθμίσεις δεν είναι έγκυρες"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Δεν ήταν δυνατή η αποστολή της αλλαγής ρύθμισης σε ορισμένα απομακρυσμένα παράθυρα"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Οι ρυθμίσεις των απομακρυσμένων παραθύρων συμφωνούν: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Οι ρυθμίσεις των απομακρυσμένων παραθύρων απορρίφθηκαν: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της εφαρμογής του ρυθμού bit στα απομακρυσμένα παράθυρα: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Ο κεντρικός υπολογιστής εφάρμοσε διαφορετικό όριο ρυθμού bit: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Επιβεβαίωση ρυθμίσεων απομακρυσμένων παραθύρων: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Οι ρυθμίσεις των απομακρυσμένων παραθύρων συμφωνούν: {counts} — τα υπόλοιπα παράθυρα περιμένουν, απορρίφθηκαν ή πρέπει να επανασυνδεθούν. Κάθε γραμμή εργαλείων δείχνει τις τρέχουσες τιμές της"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Οι συνδέσεις διπλής οθόνης είναι διαθέσιμες με τα προγράμματα Pro ή ανώτερα"
+
+msgid "Could not read network adapters."
+msgstr "Δεν ήταν δυνατή η ανάγνωση των προσαρμογέων δικτύου."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Απαιτείται άδεια διαχειριστή. Δοκιμάστε ξανά να το επιτρέψετε."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Έτοιμο για απομακρυσμένη εκκίνηση · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Ενδέχεται να χρειάζεται επίσης ενεργοποίηση του Wake on LAN / PCIe στο BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Ο σύνδεσμος εγκατάστασης στάλθηκε στο email του λογαριασμού σας."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Δεν ήταν δυνατή η αποστολή του συνδέσμου εγκατάστασης. Δοκιμάστε ξανά αργότερα."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της επιλογής σας. Η αναφορά δεν ενεργοποιήθηκε. Δοκιμάστε ξανά."
+
+msgid "Could not open browser: {url}"
+msgstr "Δεν ήταν δυνατό το άνοιγμα του προγράμματος περιήγησης: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Επιτρέψτε την πρόσβαση Προσβασιμότητας του AirDesk στις ρυθμίσεις του macOS για να χρησιμοποιήσετε συντομεύσεις κεντρικού υπολογιστή."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Οι συντομεύσεις κεντρικού υπολογιστή στο macOS υποστηρίζουν τα πλήκτρα λειτουργιών F1 έως F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Δεν ήταν δυνατή η καταχώριση των συντομεύσεων κεντρικού υπολογιστή. Ελέγξτε τις άδειες του λειτουργικού συστήματος και δοκιμάστε ξανά."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Αυτή η συντόμευση χρησιμοποιείται ήδη. Επιλέξτε άλλο συνδυασμό πλήκτρων."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Το λειτουργικό σύστημα δεσμεύει αυτήν τη συντόμευση. Επιλέξτε άλλο συνδυασμό πλήκτρων."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων συντομεύσεων. Δοκιμάστε ξανά."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Συμπεριλάβετε το Ctrl, το Alt ή το Meta με το πλήκτρο."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Δεν ήταν δυνατή η εφαρμογή αυτής της συντόμευσης. Επιλέξτε άλλο συνδυασμό πλήκτρων."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Ο καθαρισμός της προηγούμενης οθόνης έχει κολλήσει. Οι νέες συνδέσεις οθόνης δεν είναι προσωρινά διαθέσιμες· οι συνεδρίες εισόδου και τερματικού παραμένουν διαθέσιμες."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Δεν ήταν δυνατή η ολοκλήρωση της ενέργειας. Ελέγξτε τη σύνδεση και τις άδειες του συστήματος και δοκιμάστε ξανά."
+
+msgid "Authenticated user"
+msgstr "Πιστοποιημένος χρήστης"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Απομακρυσμένη σύνδεση"
+
+msgid "AirDesk remote access has started."
+msgstr "Η απομακρυσμένη πρόσβαση του AirDesk ξεκίνησε."
+
+msgid "A remote connection has started."
+msgstr "Ξεκίνησε μια απομακρυσμένη σύνδεση."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Πατήστε {shortcut} σε αυτόν τον υπολογιστή για να τερματίσετε όλες τις απομακρυσμένες συνδέσεις."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Υπολογιστής: {computer}\nΧρήστης: {account}"
+
+msgid "Dismiss"
+msgstr "Παράβλεψη"
+
+msgid "Restart"
+msgstr "Επανεκκίνηση"
+
+msgid "Start when the computer starts"
+msgstr "Εκκίνηση με την εκκίνηση του υπολογιστή"
+
+msgid "Quit"
+msgstr "Έξοδος"
+
+msgid "Turn off host service"
+msgstr "Απενεργοποίηση υπηρεσίας κεντρικού υπολογιστή"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Ο κεντρικός υπολογιστής εκτελείται"
+
+msgid "Choose up to 16 files per send."
+msgstr "Επιλέξτε έως 16 αρχεία ανά αποστολή."
+
+msgid "Loading…"
+msgstr "Φόρτωση…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Χρησιμοποιήστε έγκυρο όνομα χωρίς / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Ανοίξτε πρώτα έναν φάκελο."
+
+msgid "There is nothing to send here."
+msgstr "Δεν υπάρχει τίποτα προς αποστολή εδώ."
+
+msgid "Created"
+msgstr "Δημιουργήθηκε"
+
+msgid "Renamed"
+msgstr "Μετονομάστηκε"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Δεν ήταν δυνατή η φόρτωση αυτής της θέσης. Ελέγξτε τη διαδρομή και τις άδειες του κεντρικού υπολογιστή."
+
+msgid "Preparing files…"
+msgstr "Προετοιμασία αρχείων…"
+
+msgid "Preparing download…"
+msgstr "Προετοιμασία λήψης…"
+
+msgid "Downloading…"
+msgstr "Λήψη…"
+
+msgid "File sent"
+msgstr "Το αρχείο στάλθηκε"
+
+msgid "Transfer skipped"
+msgstr "Η μεταφορά παραλείφθηκε"
+
+msgid "The source and destination are the same item."
+msgstr "Η πηγή και ο προορισμός είναι το ίδιο στοιχείο."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Τα μεταδεδομένα του φακέλου υπερβαίνουν τα 16 MiB. Στείλτε μικρότερες ομάδες."
+
+msgid "There is not enough free space at the destination."
+msgstr "Δεν υπάρχει αρκετός ελεύθερος χώρος στον προορισμό."
+
+msgid "Available space unknown"
+msgstr "Άγνωστος διαθέσιμος χώρος"
+
+msgid "free"
+msgstr "ελεύθερα"
+
+msgid "Download complete"
+msgstr "Η λήψη ολοκληρώθηκε"
+
+msgid "Cancelling…"
+msgstr "Ακύρωση…"
+
+msgid "Transfer cancelled"
+msgstr "Η μεταφορά ακυρώθηκε"
+
+msgid "Connection ended"
+msgstr "Η σύνδεση τερματίστηκε"
+
+msgid "Folder"
+msgstr "Φάκελος"
+
+msgid "File"
+msgstr "Αρχείο"
+
+msgid "Quick access"
+msgstr "Γρήγορη πρόσβαση"
+
+msgid "Use a shorter file name filter."
+msgstr "Χρησιμοποιήστε συντομότερο φίλτρο ονόματος αρχείου."
+
+msgid "Home"
+msgstr "Αρχική"
+
+msgid "Desktop"
+msgstr "Επιφάνεια εργασίας"
+
+msgid "Documents"
+msgstr "Έγγραφα"
+
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgid "Pictures"
+msgstr "Εικόνες"
+
+msgid "Music"
+msgstr "Μουσική"
+
+msgid "Videos"
+msgstr "Βίντεο"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Υπάρχει ήδη αρχείο με αυτό το όνομα. Επιλέξτε άλλο όνομα."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Η πρόσβαση σε αρχεία δεν είναι διαθέσιμη. Ελέγξτε τις άδειες του κεντρικού υπολογιστή και ανοίξτε ξανά τη συνεδρία."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Η πρόσβαση σε αυτόν τον φάκελο απορρίφθηκε. Επιτρέψτε την πρόσβαση σε αρχεία στον κεντρικό υπολογιστή και δοκιμάστε ξανά."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Η πηγή άλλαξε κατά τη μεταφορά. Στείλτε την ξανά."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Ενημερώστε το AirDesk και στις δύο συσκευές για να επαληθεύονται οι μεταφορές αρχείων."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Η επαλήθευση του αρχείου απέτυχε. Ο προορισμός δεν αντικαταστάθηκε· δοκιμάστε ξανά."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Δεν ήταν δυνατή η ανάγνωση του αρχείου για επαλήθευση. Ελέγξτε την πρόσβαση και δοκιμάστε ξανά."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Ο κεντρικός υπολογιστής δεν επιβεβαίωσε την πρόσβαση σε αρχεία. Ενημερώστε και τους δύο υπολογιστές και ελέγξτε τις άδειες του κεντρικού υπολογιστή."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Οι συμβολικοί σύνδεσμοι δεν υποστηρίζονται. Επιλέξτε τον αρχικό φάκελο."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Η μεταφορά αρχείου απέτυχε. Ελέγξτε τη θέση, τις άδειες και τον διαθέσιμο χώρο."
+
+msgid "Original preserved at: {detail}"
+msgstr "Το αρχικό διατηρήθηκε στο: {detail}"
+
+msgid "Sending {name}"
+msgstr "Αποστολή του {name}"
+
+msgid "Attention"
+msgstr "Προσοχή"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Η είσοδος υπερβαίνει τα 16 KiB και δεν στάλθηκε."
+
+msgid "Closing"
+msgstr "Κλείσιμο"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Δεν ήταν δυνατή η προετοιμασία του παραθύρου τερματικού."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Η είσοδος δεν μπήκε στην ουρά. Κλείστε και ανοίξτε ξανά τη συνεδρία."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Δεν ήταν δυνατή η αποστολή του μεγέθους τερματικού. Κλείστε και ανοίξτε ξανά τη συνεδρία."
+
+msgid "Unable to send terminal response."
+msgstr "Δεν ήταν δυνατή η αποστολή απόκρισης τερματικού."
+
+msgid "Unable to process terminal output."
+msgstr "Δεν ήταν δυνατή η επεξεργασία της εξόδου τερματικού."
+
+msgid "Too many terminal responses."
+msgstr "Πάρα πολλές αποκρίσεις τερματικού."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Ενεργοποιήστε το Απομακρυσμένο τερματικό στις ρυθμίσεις του κεντρικού υπολογιστή."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Αυτή η σύνδεση δεν επιτρέπεται να έχει πρόσβαση στο απομακρυσμένο τερματικό."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Η χρήση του απομακρυσμένου τερματικού απενεργοποιήθηκε στον κεντρικό υπολογιστή. Ελέγξτε τις ρυθμίσεις του."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Το τερματικό του κεντρικού υπολογιστή τερματίστηκε. Κλείστε και ανοίξτε ξανά αυτό το παράθυρο."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Η είσοδος ενδέχεται να παραδόθηκε μερικώς. Ελέγξτε την έξοδο και ανοίξτε ξανά τη συνεδρία· μην ξαναστείλετε την εντολή χωρίς έλεγχο."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Σφάλμα τερματικού. Κλείστε και ανοίξτε ξανά τη συνεδρία."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Η έξοδος του τερματικού χάθηκε. Κλείστε και ανοίξτε ξανά τη συνεδρία."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της αλλαγής μεγέθους του τερματικού."
+
+msgid "Connection ended."
+msgstr "Η σύνδεση τερματίστηκε."
+
+msgid "Terminal closed."
+msgstr "Το τερματικό έκλεισε."
+
+msgid "Terminal communication error."
+msgstr "Σφάλμα επικοινωνίας τερματικού."
+
+msgid "Terminal connection was lost."
+msgstr "Η σύνδεση τερματικού χάθηκε."
+
+msgid "Switch windows"
+msgstr "Εναλλαγή παραθύρων"
+
+msgid "Privacy"
+msgstr "Απόρρητο"
+
+msgid "Two-way file transfer rate"
+msgstr "Ταχύτητα αμφίδρομης μεταφοράς αρχείων"
+
+msgid "Toolbar command"
+msgstr "Εντολή γραμμής εργαλείων"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της κατάστασης της κάλυψης απορρήτου της οθόνης. Δοκιμάστε να την απενεργοποιήσετε ξανά."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Απόρρητο ενεργό: η οθόνη του κεντρικού υπολογιστή είναι κρυφή. Η τοπική είσοδος επιτρέπεται"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Απόρρητο ανενεργό: η οθόνη του κεντρικού υπολογιστή αποκαταστάθηκε"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Απόρρητο ενεργό: η οθόνη και η τοπική είσοδος του κεντρικού υπολογιστή προστατεύονται"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Απόρρητο ανενεργό: η οθόνη και η είσοδος του κεντρικού υπολογιστή αποκαταστάθηκαν"
+
+msgid "{action} applied"
+msgstr "Η ενέργεια {action} εφαρμόστηκε"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: το αίτημα στάλθηκε στην υπηρεσία Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Το απόρρητο χρησιμοποιείται από άλλη απομακρυσμένη σύνδεση ή απελευθερώνεται"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: η προηγούμενη εντολή βρίσκεται ακόμη σε επεξεργασία. Δοκιμάστε ξανά σε λίγο"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Η λειτουργία απορρήτου είναι διαθέσιμη με λογαριασμό Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ο κεντρικός υπολογιστής δεν το υποστηρίζει στο τρέχον περιβάλλον του"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Το Ctrl+Alt+Del απέτυχε: ελέγξτε το AirdeskService του κεντρικού υπολογιστή και την πολιτική Software SAS των Windows που επιτρέπει τις Υπηρεσίες"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: απέτυχε η εφαρμογή στον κεντρικό υπολογιστή (ελέγξτε την καταγραφή του)"
+
+msgid "Privacy mode is on"
+msgstr "Η λειτουργία απορρήτου είναι ενεργή"
+
+msgid "Privacy mode is off"
+msgstr "Η λειτουργία απορρήτου είναι ανενεργή"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: απέτυχε η αποστολή της εντολής"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: αναμονή κεντρικού υπολογιστή"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: καμία απόκριση από τον κεντρικό υπολογιστή. Ελέγξτε την ενημέρωση/σύνδεσή του (η εφαρμογή δεν επιβεβαιώθηκε)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Δεν ήταν δυνατή η εφαρμογή της αποθηκευμένης λειτουργίας οθόνης· η οθόνη ανοίγει στην τρέχουσα λειτουργία της"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Η αλλαγή λειτουργίας οθόνης του κεντρικού υπολογιστή απέτυχε: ελέγξτε τις υποστηριζόμενες αναλύσεις και ρυθμούς ανανέωσης"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Σε διαδρομή διαδικτύου η ροή είναι {fps} FPS και εμφανίζεται στα 240 FPS με παρεμβολή 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "Τα 240 FPS είναι διαθέσιμα μόνο σε σύνδεση τοπικού δικτύου (LAN)· μετάδοση στα {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Αυτή η οθόνη λειτουργεί στα {hz} Hz· μετάδοση στα {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Η εναλλαγή οθόνης δεν έλαβε απόκριση, γι' αυτό η αλλαγή ανάλυσης ακυρώθηκε. Επιλέξτε την ξανά"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Επιλέξτε χρώμα 8-bit και περιμένετε επιβεβαίωση πριν αλλάξετε codec, 4:4:4 ή αποκωδικοποιητή."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Ο αποκωδικοποιητής λογισμικού δεν είναι διαθέσιμος με αυτό το σύστημα απόδοσης"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Οι αλλαγές στο σύστημα απόδοσης ισχύουν μετά από επανασύνδεση"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Η αλλαγή του συστήματος απόδοσης {renderer} ισχύει μετά από επανασύνδεση"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Η κωδικοποίηση υλικού δεν είναι διαθέσιμη, γι' αυτό η κωδικοποίηση γίνεται με τη CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Δεν ήταν δυνατή η ενεργοποίηση της εικονικής οθόνης. Επιλέξτε «Προσθήκη οθόνης» στις Ρυθμίσεις > Οθόνες."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Το AirDeskVDD δεν είναι εγκατεστημένο στον απομακρυσμένο υπολογιστή. Η οθόνη του εμφανίζεται με καταγραφή GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Το AirDeskVDD στον απομακρυσμένο υπολογιστή δεν είναι διαθέσιμο. Η οθόνη του εμφανίζεται με καταγραφή GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Το AirDeskVDD δεν είναι εγκατεστημένο στον απομακρυσμένο υπολογιστή"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Ο απομακρυσμένος υπολογιστής δεν υποστηρίζει εικονικές οθόνες"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Δεν ήταν δυνατή η αλλαγή της εικονικής οθόνης στον απομακρυσμένο υπολογιστή"
+
+msgid "Relative mouse mode"
+msgstr "Λειτουργία σχετικού ποντικιού"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: εναλλαγή σε απόλυτη λειτουργία"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (μη διαθέσιμο)"
+
+msgid "Custom {size}"
+msgstr "Προσαρμοσμένο {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Αυτόματα"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "Display {index}"
+msgstr "Οθόνη {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Αποστολή προχείρου... {percent}%"
+
+msgid "No video signal"
+msgstr "Δεν υπάρχει σήμα βίντεο"
+
+msgid "Unlimited"
+msgstr "Απεριόριστο"
+
+msgid "Connecting..."
+msgstr "Σύνδεση..."
+
+msgid "Host blocked this screen"
+msgstr "Ο κεντρικός υπολογιστής απέκλεισε αυτήν την οθόνη"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Η τρέχουσα διαδρομή καταγραφής δεν υποστηρίζει τοπικό απόρρητο"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Το απόρρητο απελευθερώνεται. Δοκιμάστε ξανά σε λίγο"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Η εφαρμογή του απορρήτου έληξε λόγω χρόνου ή ακυρώθηκε"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Μη υποστηριζόμενο όνομα αρχείου: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Δεν ήταν δυνατή η δημιουργία αναγνωριστικού μεταφοράς"
+
+msgid "File transfer encryption is not supported"
+msgstr "Η κρυπτογράφηση μεταφοράς αρχείων δεν υποστηρίζεται"
+
+msgid "SHA-256 initialization failed"
+msgstr "Η προετοιμασία SHA-256 απέτυχε"
+
+msgid "SHA-256 is not supported"
+msgstr "Το SHA-256 δεν υποστηρίζεται"
+
+msgid "SHA-256 calculation failed"
+msgstr "Ο υπολογισμός SHA-256 απέτυχε"
+
+msgid "Not a valid absolute file path"
+msgstr "Μη έγκυρη απόλυτη διαδρομή αρχείου"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Δεν είναι δυνατή η μεταφορά συμβολικών συνδέσμων και συνδεδεμένων φακέλων"
+
+msgid "Could not read the file"
+msgstr "Δεν ήταν δυνατή η ανάγνωση του αρχείου"
+
+msgid "The file changed during the transfer"
+msgstr "Το αρχείο άλλαξε κατά τη μεταφορά"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Η ίδια μεταφορά βρίσκεται σε εξέλιξη σε άλλη σύνδεση"
+
+msgid "The file list is too large or empty"
+msgstr "Η λίστα αρχείων είναι πολύ μεγάλη ή κενή"
+
+msgid "Invalid file size"
+msgstr "Μη έγκυρο μέγεθος αρχείου"
+
+msgid "The file is too large"
+msgstr "Το αρχείο είναι πολύ μεγάλο"
+
+msgid "Invalid file information"
+msgstr "Μη έγκυρες πληροφορίες αρχείου"
+
+msgid "The total file size is too large"
+msgstr "Το συνολικό μέγεθος αρχείων είναι πολύ μεγάλο"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Διπλότυπα ονόματα αρχείων ή ονόματα που διαφέρουν μόνο σε πεζά/κεφαλαία"
+
+msgid "Invalid folder structure"
+msgstr "Μη έγκυρη δομή φακέλων"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Η σύνδεση έκλεισε ή η μεταφορά αρχείων δεν επιτρέπεται"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Η μεταφορά αρχείου ακυρώθηκε. Στείλτε ξανά για να συνεχιστεί"
+
+msgid "Could not create a file transfer packet"
+msgstr "Δεν ήταν δυνατή η δημιουργία πακέτου μεταφοράς αρχείου"
+
+msgid "No file transfer path is available"
+msgstr "Δεν υπάρχει διαθέσιμη διαδρομή μεταφοράς αρχείων"
+
+msgid "The file transfer path is not responding"
+msgstr "Η διαδρομή μεταφοράς αρχείων δεν αποκρίνεται"
+
+msgid "File reception cancelled"
+msgstr "Η λήψη αρχείων ακυρώθηκε"
+
+msgid "The other PC could not save the file"
+msgstr "Ο άλλος υπολογιστής δεν μπόρεσε να αποθηκεύσει το αρχείο"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Διακόπηκε η αναμονή επιβεβαίωσης λήψης από τον άλλο υπολογιστή. Στείλτε ξανά για να συνεχιστεί"
+
+msgid "Could not save the received file to disk"
+msgstr "Δεν ήταν δυνατή η αποθήκευση του ληφθέντος αρχείου στον δίσκο"
+
+msgid "The file list is nested too deeply"
+msgstr "Η λίστα αρχείων έχει πολύ βαθιά ένθεση"
+
+msgid "Invalid recovery identifier"
+msgstr "Μη έγκυρο αναγνωριστικό ανάκτησης"
+
+msgid "The saved transfer information does not match"
+msgstr "Οι αποθηκευμένες πληροφορίες μεταφοράς δεν ταιριάζουν"
+
+msgid "Could not save the resume information"
+msgstr "Δεν ήταν δυνατή η αποθήκευση των πληροφοριών συνέχισης"
+
+msgid "Invalid partial file"
+msgstr "Μη έγκυρο μερικό αρχείο"
+
+msgid "Invalid file index"
+msgstr "Μη έγκυρος δείκτης αρχείου"
+
+msgid "The file receive position does not match"
+msgstr "Η θέση λήψης του αρχείου δεν ταιριάζει"
+
+msgid "Could not open the partial file"
+msgstr "Δεν ήταν δυνατό το άνοιγμα του μερικού αρχείου"
+
+msgid "Could not save the received file"
+msgstr "Δεν ήταν δυνατή η αποθήκευση του ληφθέντος αρχείου"
+
+msgid "Could not save an empty file"
+msgstr "Δεν ήταν δυνατή η αποθήκευση κενού αρχείου"
+
+msgid "The file did not arrive completely"
+msgstr "Το αρχείο δεν έφτασε ολόκληρο"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Η επαλήθευση του αρχείου απέτυχε. Στείλτε ξανά για ανάκτηση"
+
+msgid "The file list has not been verified yet"
+msgstr "Η λίστα αρχείων δεν έχει επαληθευτεί ακόμη"
+
+msgid "Some files are incomplete"
+msgstr "Ορισμένα αρχεία είναι ημιτελή"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Υπάρχει ήδη σε αυτόν τον υπολογιστή αρχείο που αντιστοιχεί στο ίδιο όνομα"
+
+msgid "Could not create the received folder"
+msgstr "Δεν ήταν δυνατή η δημιουργία του φακέλου λήψης"
+
+msgid "Could not publish the received file"
+msgstr "Δεν ήταν δυνατή η τελική αποθήκευση του ληφθέντος αρχείου"
+
+msgid "Could not deliver the received files"
+msgstr "Δεν ήταν δυνατή η παράδοση των ληφθέντων αρχείων"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Δεν ήταν δυνατή η τοποθέτηση των ληφθέντων αρχείων στο πρόχειρο"
+
+msgid "Another file transfer is in progress"
+msgstr "Μια άλλη μεταφορά αρχείων βρίσκεται σε εξέλιξη"
+
+msgid "The file list size or order is invalid"
+msgstr "Μη έγκυρο μέγεθος ή σειρά της λίστας αρχείων"
+
+msgid "Duplicate file list"
+msgstr "Διπλότυπη λίστα αρχείων"
+
+msgid "Invalid restart request"
+msgstr "Μη έγκυρο αίτημα επανεκκίνησης"
+
+msgid "Could not reset the partial file"
+msgstr "Δεν ήταν δυνατή η επαναφορά του μερικού αρχείου"
+
+msgid "Invalid save confirmation position"
+msgstr "Μη έγκυρη θέση επιβεβαίωσης αποθήκευσης"
+
+msgid "Unsupported file transfer request"
+msgstr "Μη υποστηριζόμενο αίτημα μεταφοράς αρχείου"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Η ουρά λήψης αρχείων είναι γεμάτη. Στείλτε ξανά για να συνεχιστεί"
+
+msgid "Could not save the recovery identifier"
+msgstr "Δεν ήταν δυνατή η αποθήκευση του αναγνωριστικού ανάκτησης"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Το αποθηκευμένο αναγνωριστικό ανάκτησης δεν είναι έγκυρο"
+
+msgid "A file transfer is already in progress"
+msgstr "Μια μεταφορά αρχείων βρίσκεται ήδη σε εξέλιξη"
+
+msgid "The file list is too large"
+msgstr "Η λίστα αρχείων είναι πολύ μεγάλη"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Μπορούν να μεταφερθούν μόνο κανονικά αρχεία και φάκελοι"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Μπορούν να μεταφερθούν έως 10.000 αρχεία και φάκελοι"
+
+msgid "The source folder path changed"
+msgstr "Η διαδρομή του φακέλου προέλευσης άλλαξε"
+
+msgid "Unsupported source name"
+msgstr "Μη υποστηριζόμενο όνομα προέλευσης"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Ο άλλος υπολογιστής ανέφερε μη έγκυρη θέση συνέχισης"
+
+msgid "Could not open the file to send"
+msgstr "Δεν ήταν δυνατό το άνοιγμα του αρχείου προς αποστολή"
+
+msgid "Invalid save confirmation response"
+msgstr "Μη έγκυρη απόκριση επιβεβαίωσης αποθήκευσης"
+
+msgid "File transfer cancelled"
+msgstr "Η μεταφορά αρχείων ακυρώθηκε"
+
+msgid "Invalid file save confirmation response"
+msgstr "Μη έγκυρη απόκριση επιβεβαίωσης αποθήκευσης αρχείου"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Ενημερώστε την εφαρμογή και στους δύο υπολογιστές στην πιο πρόσφατη έκδοση για να μεταφέρετε φακέλους"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Περισσότερα από 10 αρχεία. Συνιστάται να τα συμπιέσετε σε ZIP πριν την αποστολή. Επιλεγμένα: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Αποθηκεύτηκαν {count} αρχεία/φάκελοι · Λήψεις/AirDesk"
+
+msgid "Sending files…"
+msgstr "Αποστολή αρχείων…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Τα αρχεία στάλθηκαν. Παλαιότερες εκδόσεις ενδέχεται να μην επιβεβαιώνουν την αποθήκευση · Λήψεις/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Δεν ξεκίνησε μεταφορά αρχείων. Ελέγξτε ότι τα αρχεία έχουν αντιγραφεί στον κεντρικό υπολογιστή."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Δεν βρέθηκαν αρχεία. Αντιγράψτε τα αρχεία στον κεντρικό υπολογιστή και δοκιμάστε ξανά."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Δεν ήταν δυνατή η ανάγνωση του προχείρου του κεντρικού υπολογιστή. Αντιγράψτε ξανά τα αρχεία και δοκιμάστε πάλι."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Ο κεντρικός υπολογιστής δεν μπόρεσε να αποκτήσει πρόσβαση στα αντιγραμμένα αρχεία. Ελέγξτε τις άδειες των αρχείων."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Επιλέξτε το πολύ 256 αρχεία ή φακέλους ανά μεταφορά."
+
+msgid "Sign in on the host and try again."
+msgstr "Κάντε είσοδο στον κεντρικό υπολογιστή και δοκιμάστε ξανά."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Ο κεντρικός υπολογιστής δεν μπόρεσε να ξεκινήσει τη μεταφορά αρχείων. Δοκιμάστε ξανά."
+
+msgid "Requested clipboard files from the host"
+msgstr "Ζητήθηκαν αρχεία προχείρου από τον κεντρικό υπολογιστή"
+
+msgid "Could not request clipboard files"
+msgstr "Δεν ήταν δυνατό το αίτημα για αρχεία προχείρου"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Το πρόχειρο μπορεί να σταλεί μόνο σε συνδεδεμένο απομακρυσμένο υπολογιστή"
+
+msgid "The file transfer connection was closed"
+msgstr "Η σύνδεση μεταφοράς αρχείων έκλεισε"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Ο άλλος υπολογιστής δεν υποστηρίζει μεταφορά φακέλων. Επιλέξτε «Αποστολή ως ZIP»."
+
+msgid "Files received. Ready to paste"
+msgstr "Τα αρχεία λήφθηκαν. Έτοιμα για επικόλληση"
+
+msgid "Verifying received files…"
+msgstr "Επαλήθευση ληφθέντων αρχείων…"
+
+msgid "Receiving files…"
+msgstr "Λήψη αρχείων…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Επιβεβαίωση αποθήκευσης στον απομακρυσμένο υπολογιστή… · Λήψεις/AirDesk"
+
+msgid "Open folder"
+msgstr "Άνοιγμα φακέλου"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Η εγγραφή οθόνης απαιτεί Pro ή ανώτερο"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Έληξε το χρονικό όριο ελέγχου της σύνδεσης απορρήτου"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Η λειτουργία απορρήτου απενεργοποιήθηκε τοπικά"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Δεν ήταν δυνατή η εφαρμογή της κάλυψης απορρήτου της οθόνης. Σφάλμα των Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της αφαίρεσης της κάλυψης απορρήτου της οθόνης"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της αφαίρεσης της κάλυψης απορρήτου της οθόνης: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Η λειτουργία απορρήτου είναι διαθέσιμη όταν η κοινή χρήση γίνεται μέσω της υπηρεσίας Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Το λειτουργικό σύστημα αυτού του κεντρικού υπολογιστή δεν υποστηρίζει τοπικό απόρρητο οθόνης"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Η σύνδεση απορρήτου έληξε, γι' αυτό η κάλυψη οθόνης αφαιρέθηκε"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Το απόρρητο απενεργοποιήθηκε επειδή η κάλυψη οθόνης δεν μπορούσε να εξαιρεθεί από την καταγραφή"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Δεν υπάρχει διαθέσιμη οθόνη για την κάλυψη"
+
+msgid "Could not create the screen cover window"
+msgstr "Δεν ήταν δυνατή η δημιουργία του παραθύρου κάλυψης οθόνης"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Η περίοδος εισόδου άλλαξε, γι' αυτό η κάλυψη οθόνης αφαιρέθηκε"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Η διαμόρφωση οθονών άλλαξε, γι' αυτό η κάλυψη οθόνης αφαιρέθηκε"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Λειτουργία απορρήτου AirDesk\nΜόνο απόκρυψη οθόνης · επιτρέπεται η είσοδος πληκτρολογίου και ποντικιού\nΓια απενεργοποίηση: κλείστε τη λειτουργία απορρήτου στην απομακρυσμένη γραμμή εργαλείων"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Το Ctrl+Alt+Del είναι διαθέσιμο μόνο σε κεντρικούς υπολογιστές που ανήκουν στο AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: η πολιτική Software SAS των Windows πρέπει να επιτρέπει τις Υπηρεσίες"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Το Ctrl+Alt+Del υποστηρίζεται μόνο σε κεντρικούς υπολογιστές με την υπηρεσία Windows"
+
+msgid "Allow remote file access"
+msgstr "Να επιτρέπεται η απομακρυσμένη πρόσβαση σε αρχεία"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "Το AirDesk δεν μπόρεσε να αποκτήσει πρόσβαση σε: {folders}. Επιτρέψτε αυτούς τους φακέλους στις Ρυθμίσεις συστήματος → Απόρρητο και ασφάλεια → Αρχεία και φάκελοι. Η πρόσβαση τερματικού παραμένει ενεργή· η περιήγηση αρχείων και οι εντολές μπορούν να χρησιμοποιούν μόνο τις θέσεις που επιτρέπετε. Η Πλήρης πρόσβαση στον δίσκο είναι προαιρετική για άλλες προστατευμένες θέσεις και πρέπει να την ενεργοποιήσετε εσείς στις Ρυθμίσεις συστήματος."
+
+msgid "Files & Folders settings"
+msgstr "Ρυθμίσεις «Αρχεία και φάκελοι»"
+
+msgid "Later"
+msgstr "Αργότερα"
+
+msgid "Full Disk Access settings"
+msgstr "Ρυθμίσεις «Πλήρης πρόσβαση στον δίσκο»"
+
+msgid "Permission needed for file transfer"
+msgstr "Απαιτείται άδεια για τη μεταφορά αρχείων"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "Το AirDesk στέλνει και λαμβάνει αρχεία μέσω του φακέλου Λήψεις (Λήψεις/AirDesk). Επιτρέψτε τις Λήψεις για το AirDesk στις Ρυθμίσεις συστήματος → Απόρρητο και ασφάλεια → Αρχεία και φάκελοι."
+
+msgid "Open settings"
+msgstr "Άνοιγμα ρυθμίσεων"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Αναφέρετε αυτόν τον κωδικό, το στάδιο αποτυχίας και τη λεπτομερή αιτία."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Ελέγξτε τα στοιχεία εισόδου σας και κάντε ξανά είσοδο."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Ελέγξτε με τον κάτοχο του κεντρικού υπολογιστή τις ρυθμίσεις πρόσβασης, βαθμίδας και εγκρίσεων."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Ελέγξτε την απόκριση του API και τη συνδεσιμότητα με τον διακομιστή AirDesk και δοκιμάστε ξανά."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Ανανεώστε τη λίστα υπολογιστών και ελέγξτε ότι ο κεντρικός υπολογιστής είναι σε σύνδεση και σε κοινή χρήση."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Ζητήστε από τον κάτοχο του κεντρικού υπολογιστή να ελέγξει το αίτημα σύνδεσης και δοκιμάστε ξανά."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Δοκιμάστε ξανά όταν ο κάτοχος του κεντρικού υπολογιστή είναι διαθέσιμος για να εγκρίνει το αίτημα."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Καταγράψτε την αιτία της απόκρισης και ελέγξτε ότι οι εκδόσεις εφαρμογής και διακομιστή είναι συμβατές."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Ανοίξτε τον σύνδεσμο επαλήθευσης του email σε αυτόν τον υπολογιστή χρησιμοποιώντας το ίδιο δίκτυο και κάντε ξανά είσοδο. Ο σύνδεσμος ισχύει για 15 λεπτά."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Δεν ήταν δυνατή η αποστολή του email επαλήθευσης. Περιμένετε λίγο και κάντε ξανά είσοδο."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Κάντε ξανά είσοδο σε αυτόν τον υπολογιστή για να συνδεθείτε σε άλλους υπολογιστές. Οι εισερχόμενες συνδέσεις παραμένουν διαθέσιμες."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Η είσοδός σας έληξε. Κάντε ξανά είσοδο."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Ελέγξτε την ημερομηνία και την ώρα αυτού του υπολογιστή, συγχρονίστε το ρολόι του συστήματος και δοκιμάστε ξανά."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Ελέγξτε τον εντοπισμό LAN και τις παρατηρήσεις STUN/NAT και στους δύο υπολογιστές. Μια αποτυχία STUN από μόνη της δεν αποδεικνύει ότι το UDP είναι αποκλεισμένο."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Ελέγξτε τους κανόνες τείχους προστασίας UDP του κεντρικού υπολογιστή, της διαδρομής και της εφαρμογής και στους δύο υπολογιστές."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Η απευθείας προσπάθεια σύνδεσης UDP έληξε λόγω χρόνου μετά τους ελέγχους punch. Δοκιμάστε ξανά και συγκρίνετε τις καταγραφές σύνδεσης και τις ρυθμίσεις δικτύου των δύο συσκευών. Η λήξη χρόνου δεν προσδιορίζει την αιτία ή την υπεύθυνη συσκευή."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Ελέγξτε τις καταγραφές χειραψίας και ταυτότητας και των δύο πλευρών και δοκιμάστε ξανά."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Επαληθεύστε την ταυτότητα του κεντρικού υπολογιστή και την εξουσιοδότηση της συνεδρίας. Μην παρακάμπτετε την επαλήθευση πιστοποιητικού."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Ελέγξτε ποια τοπική διεργασία καταλαμβάνει τη ζητούμενη θύρα UDP και δοκιμάστε ξανά με διαθέσιμη θύρα."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Ελέγξτε αν ο κεντρικός υπολογιστής σταμάτησε ή αν άλλαξε κάποιο από τα δύο δίκτυα και επανασυνδεθείτε."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Η εξουσιοδότηση της απομακρυσμένης συνεδρίας έληξε ή ανακλήθηκε. Συνδεθείτε ξανά για να επαληθευτεί η πρόσβαση."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Ελέγξτε το πρόγραμμα οδήγησης GPU του πελάτη και το backend απόδοσης στη λεπτομερή αιτία."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Ελέγξτε το περιβάλλον εκτέλεσης codec του πελάτη και την υποστήριξη GPU· δοκιμάστε υποστηριζόμενο codec και μορφή pixel."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Στον κεντρικό υπολογιστή, ελέγξτε την επιλεγμένη οθόνη, την άδεια καταγραφής οθόνης και το backend καταγραφής."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Ελέγξτε το περιβάλλον εκτέλεσης του κωδικοποιητή και το πρόγραμμα οδήγησης του κεντρικού υπολογιστή· δοκιμάστε ξανά με υποστηριζόμενη ανάλυση, codec και ρυθμίσεις HDR."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Ελέγξτε το πρόγραμμα οδήγησης VDD του κεντρικού υπολογιστή, την τοπολογία οθονών και την επιβεβαίωση ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Συγκρίνετε τους μετρητές καταγραφής/κωδικοποίησης/αποστολής του κεντρικού υπολογιστή με τους μετρητές λήψης του πελάτη."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Ελέγξτε στον πελάτη την απώλεια πακέτων και τους μετρητές συναρμολόγησης καρέ και παλιών καρέ."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Συγκρίνετε τους μετρητές συναρμολογημένων και αποκωδικοποιημένων καρέ και εξετάστε το σφάλμα του αποκωδικοποιητή."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Ελέγξτε τους μετρητές αποδομένων καρέ, το παράθυρο πελάτη και τα σφάλματα παρουσίασης GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Ελέγξτε την επιλογή συσκευής ήχου, τις άδειες και το σφάλμα καταγραφής/αναπαραγωγής."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Ελέγξτε τις άδειες εισόδου και τον βοηθό διαδραστικής εισόδου του κεντρικού υπολογιστή."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Ελέγξτε το πρόγραμμα οδήγησης ViGEmBus του κεντρικού υπολογιστή και το αποτέλεσμα σύνδεσης του εικονικού χειριστηρίου."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Παραχωρήστε την άδεια που αναφέρεται στην αιτία από τις ρυθμίσεις του λειτουργικού συστήματος και δοκιμάστε ξανά."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Ελέγξτε ότι το εγκατεστημένο εκτελέσιμο και τα αρχεία εκτέλεσης είναι διαθέσιμα."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Συλλέξτε την καταγραφή της θυγατρικής διεργασίας και την αναφορά σφάλματος· το τελευταίο στάδιο είναι μόνο παρατήρηση."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Εξετάστε το τελευταίο στάδιο και τους μετρητές του· ελέγξτε τη θυγατρική διεργασία πριν δοκιμάσετε ξανά."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Ελέγξτε την τιμή της ρύθμισης, την υποστήριξη της συσκευής και την επιβεβαίωση του κεντρικού υπολογιστή."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Ελέγξτε τον αποθηκευτικό χώρο και την πρόσβαση στον φάκελο κατάστασης του AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Ελέγξτε την καταγραφή της υπηρεσίας/διεργασίας του κεντρικού υπολογιστή και το στοιχείο εκκίνησης που απέτυχε."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Το στάδιο δεν αναφέρθηκε"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Εκκίνηση απομακρυσμένου παραθύρου"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Επαλήθευση εισόδου"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Αναζήτηση κεντρικού υπολογιστή"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Εντοπισμός διαδρομής δικτύου"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Εξουσιοδότηση συνεδρίας από τον διακομιστή"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Έγκριση κεντρικού υπολογιστή"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Επαλήθευση ταυτότητας κεντρικού υπολογιστή"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Απευθείας σύνδεση UDP / ασφαλής χειραψία"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Προετοιμασία απομακρυσμένου παραθύρου"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Προετοιμασία αποκωδικοποιητή βίντεο"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Προετοιμασία ήχου"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Προετοιμασία εισόδου"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Επιλογή εικονικής οθόνης"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Πρώτο πακέτο βίντεο"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Ανασύνθεση καρέ βίντεο"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Πρώτο αποκωδικοποιημένο καρέ"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Εμφάνιση πρώτου καρέ"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Ροή"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Η αποστολή καταγραφών απαιτεί διεύθυνση API HTTPS. Ελέγξτε τη διαμόρφωση του διακομιστή."
+
+msgid "Check your sign-in and try again."
+msgstr "Ελέγξτε την είσοδό σας και δοκιμάστε ξανά."
+
+msgid "Too many reports. Please try again later."
+msgstr "Πάρα πολλές αναφορές. Δοκιμάστε ξανά αργότερα."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Η μεταφόρτωση είναι πολύ μεγάλη. Κλείστε αυτό το παράθυρο διαλόγου και ετοιμάστε νέα αναφορά."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Ο διακομιστής δεν μπόρεσε να επικυρώσει αυτήν την αναφορά ή την έκδοση συγκατάθεσης. Ενημερώστε την εφαρμογή και δοκιμάστε ξανά."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Η υποβολή καταγραφών δεν είναι διαθέσιμη σε αυτόν τον διακομιστή. Δοκιμάστε ξανά αργότερα."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της παράδοσης. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά. Η αναφορά μπορεί να έχει ήδη φτάσει."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Δεν βρέθηκαν καταγραφές εφαρμογής. Αναπαραγάγετε το πρόβλημα και ανοίξτε ξανά αυτό το παράθυρο διαλόγου."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Δεν ήταν δυνατή η προετοιμασία των καταγραφών. Κλείστε αυτό το παράθυρο διαλόγου και δοκιμάστε ξανά."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του προγράμματος περιήγησης. Επισκεφθείτε το {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Η περιγραφή να μην υπερβαίνει τα 1.000 byte UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Οι καταγραφές υπερβαίνουν το όριο μεταφόρτωσης."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Δεν ήταν δυνατή η αποθήκευση των δεδομένων υποστήριξης.\n\nΜετακινήστε το φορητό αρχείο σε έναν κανονικό εγγράψιμο φάκελο, όπως η Επιφάνεια εργασίας, και εκτελέστε το ξανά. Αν το πρόβλημα συνεχιστεί, δώστε στην υποστήριξη τον παρακάτω κωδικό εξόδου."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Το AirDesk Support εκτελείται ήδη από αυτόν τον φάκελο.\n\nΕπιστρέψτε στο ανοιχτό παράθυρό του. Για επανεκκίνηση, κλείστε το υπάρχον πρόγραμμα από εκείνο το παράθυρο πριν το εκτελέσετε ξανά."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Το AirDesk Support αντιμετώπισε ένα απρόσμενο σφάλμα.\n\nΚλείστε αυτό το παράθυρο και εκτελέστε ξανά το AirDesk Support. Αν το πρόβλημα συνεχιστεί, δώστε στην υποστήριξη τον παρακάτω κωδικό εξόδου."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Δεν ήταν δυνατή η εκκίνηση του AirDesk Support.\n\nΚλείστε αυτό το παράθυρο, κατεβάστε ξανά το φορητό αρχείο από τον επίσημο ιστότοπο και εκτελέστε το. Αν το πρόβλημα συνεχιστεί, δώστε στην υποστήριξη τον παρακάτω κωδικό εξόδου."
+
+msgid "Exit code: {code}"
+msgstr "Κωδικός εξόδου: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Η σύνδεση με τον κεντρικό υπολογιστή τερματίστηκε"
+
+msgid "Product feature approval is turned off."
+msgstr "Η έγκριση λειτουργιών του προϊόντος είναι απενεργοποιημένη."
+
+msgid "Ad · {sponsor}"
+msgstr "Διαφήμιση · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Μάθετε περισσότερα  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Διαφήμιση"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Εισαγάγετε τον 9ψήφιο αριθμό AirDesk."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Ο αριθμός δεν βρέθηκε ή δεν έχετε άδεια σύνδεσης."
+
+msgid "Computer not found."
+msgstr "Ο υπολογιστής δεν βρέθηκε."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Ο κεντρικός υπολογιστής δεν μπορεί να στείλει βίντεο με αυτόν τον ρυθμό καρέ· διατηρείται ο τρέχων"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Ο κεντρικός υπολογιστής δεν μπορεί να στείλει βίντεο με τον ζητούμενο ρυθμό καρέ· χρησιμοποιείται χαμηλότερος"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Αυτός ο ρυθμός καρέ απαιτεί Pro για κάθε θεατή· διατηρείται ο τρέχων"
+
+msgid "Allow AirDesk"
+msgstr "Να επιτραπεί το AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Σύρετε το AirDesk στη λίστα"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Αφήστε το εικονίδιο στη λίστα εφαρμογών στις Ρυθμίσεις συστήματος και ενεργοποιήστε τον διακόπτη του."
+
+msgid "More options"
+msgstr "Περισσότερες επιλογές"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Η αυτόματη επιλογή διαλέγει codec που υποστηρίζουν με υλικό και οι δύο συσκευές: HEVC, μετά AV1 και μετά H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Αυτόματα"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Ανενεργό: η ανανέωση οθόνης πρέπει να είναι τουλάχιστον 2x τα FPS ροής"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Ανενεργό: το βίντεο υπερβαίνει τα 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Ανενεργό: χρειάζεται βίντεο 8-bit SDR"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Ανενεργό: τα FPS ροής πρέπει να είναι 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Ανενεργό: το ρολόι οθόνης δεν είναι διαθέσιμο"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Ο απομακρυσμένος υπολογιστής μεταβαίνει στη συνδεδεμένη επιφάνεια εργασίας. Επανασύνδεση..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Έως 4× τα FPS ροής"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ή χαμηλότερη · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Ανενεργό: το βίντεο υπερβαίνει το 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Χρησιμοποιεί LS1 μέχρι να το δεχτεί το πρόγραμμα οδήγησης"
+
+msgid "Not allowed on this computer:"
+msgstr "Δεν επιτρέπονται σε αυτόν τον υπολογιστή:"
+
+msgid "keyboard and mouse"
+msgstr "πληκτρολόγιο και ποντίκι"
+
+msgid "audio"
+msgstr "ήχος"
+
+msgid "clipboard"
+msgstr "πρόχειρο"
+
+msgid "file transfer"
+msgstr "μεταφορά αρχείων"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Ορισμένα στοιχεία δεν ήταν δυνατό να διαγραφούν. Ανανεώστε για να δείτε τι απομένει."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Δεν ήταν δυνατή η διαγραφή του στοιχείου. Ίσως είναι ανοιχτό σε άλλο πρόγραμμα."
+
+msgid "This folder has too many items for this action."
+msgstr "Αυτός ο φάκελος έχει πάρα πολλά στοιχεία για αυτήν την ενέργεια."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Ενημερώστε το AirDesk στον κεντρικό υπολογιστή για να χρησιμοποιήσετε αυτήν την ενέργεια."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Αυτό το αρχείο δεν είναι κείμενο και δεν μπορεί να υποστεί επεξεργασία."
+
+msgid "This file's text encoding is not supported."
+msgstr "Η κωδικοποίηση κειμένου αυτού του αρχείου δεν υποστηρίζεται."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Δεν είναι δυνατή η επεξεργασία αρχείων μεγαλύτερων των 64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Ορισμένοι χαρακτήρες δεν μπορούν να αποθηκευτούν με την κωδικοποίηση αυτού του αρχείου."
+
+msgid "Choose a file."
+msgstr "Επιλέξτε ένα αρχείο."
+
+msgid "Deleting…"
+msgstr "Διαγραφή…"
+
+msgid "Deleted"
+msgstr "Διαγράφηκε"
+
+msgid "Deleted {count} items"
+msgstr "Διαγράφηκαν {count} στοιχεία"
+
+msgid "Duplicating…"
+msgstr "Δημιουργία διπλότυπου…"
+
+msgid "Duplicated as {name}"
+msgstr "Δημιουργήθηκε διπλότυπο με όνομα {name}"
+
+msgid "Opening…"
+msgstr "Άνοιγμα…"
+
+msgid "Saving…"
+msgstr "Αποθήκευση…"
+
+msgid "Saved"
+msgstr "Αποθηκεύτηκε"
+
+msgid "Another file operation is running."
+msgstr "Εκτελείται μια άλλη λειτουργία αρχείων."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Γραμμή {line}/{lines}, στήλη {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Η προσωρινή μνήμη αποκοπής είναι κενή"
+
+msgid "Nothing to undo"
+msgstr "Δεν υπάρχει τίποτα προς αναίρεση"
+
+msgid "Nothing to redo"
+msgstr "Δεν υπάρχει τίποτα προς επανάληψη"
+
+msgid "Not found"
+msgstr "Δεν βρέθηκε"
+
+msgid "Replaced {count} occurrences"
+msgstr "Αντικαταστάθηκαν {count} εμφανίσεις"
+
+msgid "Enter a line number"
+msgstr "Εισαγάγετε αριθμό γραμμής"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Αφήστε αρχεία στο πλαίσιο του απομακρυσμένου υπολογιστή για να τα στείλετε."
+
+msgid "Remote computer"
+msgstr "Απομακρυσμένος υπολογιστής"
+
+msgid "This computer"
+msgstr "Αυτός ο υπολογιστής"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Η άδεια διαχειριστή απορρίφθηκε. Οι ρυθμίσεις αφύπνισης δεν άλλαξαν."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Τα Windows εφαρμόζουν ακόμη τις ρυθμίσεις αφύπνισης. Ελέγξτε ξανά σε λίγο."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Δεν ήταν δυνατή η αλλαγή των ρυθμίσεων αφύπνισης. Δοκιμάστε ξανά ή ενεργοποιήστε τις από τη Διαχείριση Συσκευών."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Η άδεια διαχειριστή απορρίφθηκε. Η υπηρεσία δεν άλλαξε."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Η άδεια απορρίφθηκε. Η εκκίνηση κατά την είσοδο δεν άλλαξε."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Δεν ήταν δυνατή η εγκατάσταση της υπηρεσίας AirDesk. Δοκιμάστε ξανά ή εγκαταστήστε ξανά το AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Δεν ήταν δυνατή η κατάργηση της υπηρεσίας AirDesk. Δοκιμάστε ξανά."
+
+msgid "Could not change start on login."
+msgstr "Δεν ήταν δυνατή η αλλαγή της εκκίνησης κατά την είσοδο."
+
+msgid "AirDesk service installed"
+msgstr "Η υπηρεσία AirDesk εγκαταστάθηκε"
+
+msgid "AirDesk service removed"
+msgstr "Η υπηρεσία AirDesk καταργήθηκε"
+
+msgid "Start on login turned on"
+msgstr "Η εκκίνηση κατά την είσοδο ενεργοποιήθηκε"
+
+msgid "Start on login turned off"
+msgstr "Η εκκίνηση κατά την είσοδο απενεργοποιήθηκε"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Η άδεια διαχειριστή των Windows απορρίφθηκε, επομένως η ενημέρωση δεν εγκαταστάθηκε. Το AirDesk δεν θα ρωτήσει ξανά μέχρι να επιλέξετε «Δοκιμάστε ξανά» ή να το επανεκκινήσετε."
+
+msgid "This computer is already online."
+msgstr "Αυτός ο υπολογιστής είναι ήδη σε σύνδεση."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Το αίτημα αφύπνισης παραδόθηκε σε συσκευή AirDesk. Ελέγξτε την κατάσταση του υπολογιστή αφού ξεκινήσει."
+
+msgid "Last device activity"
+msgstr "Τελευταία δραστηριότητα συσκευής"
+
+msgid "Remote boot"
+msgstr "Απομακρυσμένη εκκίνηση"
+
+msgid "Unknown"
+msgstr "Άγνωστο"
+
+msgid "{ext} file"
+msgstr "Αρχείο {ext}"
+
+msgid "{count} items"
+msgstr "{count} στοιχεία"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} αρχεία και {folders} φάκελοι. Συνολικό μέγεθος: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Ο απομακρυσμένος υπολογιστής απέκλεισε την πρόσβαση σε αυτόν τον φάκελο. Σε Mac, επιτρέψτε το AirDesk στις Ρυθμίσεις συστήματος → Απόρρητο και ασφάλεια → Αρχεία και φάκελοι (ή Πλήρης πρόσβαση στον δίσκο) σε εκείνον τον υπολογιστή."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "Το macOS απέκλεισε την πρόσβαση σε αυτόν τον φάκελο. Επιτρέψτε το AirDesk στις Ρυθμίσεις συστήματος → Απόρρητο και ασφάλεια → Αρχεία και φάκελοι (ή Πλήρης πρόσβαση στον δίσκο) και ανανεώστε."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Η πρόσβαση σε αυτόν τον φάκελο απορρίφθηκε σε αυτόν τον υπολογιστή."
+
+msgid "CCTV view"
+msgstr "Προβολή CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Έξοδος από την προβολή CCTV"
+
+msgid "{count} computers"
+msgstr "{count} υπολογιστές"
+
+msgid "USB sharing service unavailable."
+msgstr "Η υπηρεσία κοινής χρήσης USB δεν είναι διαθέσιμη."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Ελέγξτε τον εξαγωγέα USB/IP σε αυτόν τον υπολογιστή."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Δεν υπάρχουν κοινόχρηστες συσκευές USB σε αυτόν τον υπολογιστή."
+
+msgid "Share a device, then search again."
+msgstr "Κοινοποιήστε μια συσκευή και αναζητήστε ξανά."
+
+msgid "Shared on this PC"
+msgstr "Κοινόχρηστες σε αυτόν τον υπολογιστή"
+
+msgid "Shared on the remote PC"
+msgstr "Κοινόχρηστες στον απομακρυσμένο υπολογιστή"
+
+msgid "Send to remote"
+msgstr "Αποστολή στον απομακρυσμένο"
+
+msgid "Use on this PC"
+msgstr "Χρήση σε αυτόν τον υπολογιστή"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Η απομακρυσμένη λήψη USB δεν είναι διαθέσιμη."
+
+msgid "Searching the remote PC…"
+msgstr "Αναζήτηση στον απομακρυσμένο υπολογιστή…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Η απομακρυσμένη κοινή χρήση USB δεν είναι διαθέσιμη."
+
+msgid "Search to check the remote PC."
+msgstr "Πραγματοποιήστε αναζήτηση για να ελέγξετε τον απομακρυσμένο υπολογιστή."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Δεν υπάρχουν κοινόχρηστες συσκευές USB στον απομακρυσμένο υπολογιστή."
+
+msgid "Other USB devices on this PC"
+msgstr "Άλλες συσκευές USB σε αυτόν τον υπολογιστή"
+
+msgid "This PC"
+msgstr "Αυτός ο υπολογιστής"
+
+msgid "Remote PC"
+msgstr "Απομ. υπολογιστής"
+
+msgid "Searching this PC…"
+msgstr "Αναζήτηση σε αυτόν τον υπολογιστή…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Άλλες συσκευές USB στον απομακρυσμένο υπολογιστή"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Ξεκλειδώστε την επιφάνεια εργασίας των Windows στον απομακρυσμένο υπολογιστή."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Το απομακρυσμένο USB απαιτεί άδειες εισόδου και μεταφοράς αρχείων."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Ο απομακρυσμένος υπολογιστής δεν υποστηρίζει τον εντοπισμό συσκευών USB."
+
+msgid "Remote USB search timed out."
+msgstr "Η απομακρυσμένη αναζήτηση USB έληξε λόγω χρόνου."
+
+msgid "Remote USB search failed."
+msgstr "Η απομακρυσμένη αναζήτηση USB απέτυχε."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Οι συνδεδεμένες συσκευές απαιτούν νεότερο AirDesk στον απομακρυσμένο υπολογιστή."
+
+msgid "Share a device locally to send it."
+msgstr "Κοινοποιήστε μια συσκευή τοπικά για να τη στείλετε."
+
+msgid "{count} more USB devices"
+msgstr "{count} ακόμη συσκευές USB"
+
+msgid "USB devices"
+msgstr "Συσκευές USB"
+
+msgid "USB device"
+msgstr "Συσκευή USB"
+
+msgid "Refresh"
+msgstr "Ανανέωση"
+
+msgid "Forwarding"
+msgstr "Προώθηση"
+
+msgid "Release device"
+msgstr "Απελευθέρωση συσκευής"
+
+msgid "This PC → Remote PC"
+msgstr "Αυτός ο υπολογιστής → Απομακρυσμένος υπολογιστής"
+
+msgid "Remote PC → This PC"
+msgstr "Απομακρυσμένος υπολογιστής → Αυτός ο υπολογιστής"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Ανανεώστε για να ελέγξετε τις συσκευές USB αυτού του υπολογιστή."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Ανανεώστε για να ελέγξετε τις συσκευές USB του απομακρυσμένου υπολογιστή."
+
+msgid "Share a device, then refresh."
+msgstr "Κοινοποιήστε μια συσκευή και ανανεώστε."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Αν λείπει, εγκαταστήστε το USB/IP σε αυτόν τον υπολογιστή."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Αν λείπει, εγκαταστήστε το USB/IP στον απομακρυσμένο υπολογιστή."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Ρυθμίσεις → Φιλοξενία → Εγκατάσταση USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Σε αυτόν τον υπολογιστή, ελέγξτε το USB/IP στις Ρυθμίσεις → Φιλοξενία για να ενεργοποιήσετε την προσωρινή κοινή χρήση."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Ο υπολογιστής λήψης χρειάζεται το USB/IP."
+
+msgid "Share and send"
+msgstr "Κοινοποίηση και αποστολή"
+
+msgid "Not shared"
+msgstr "Δεν είναι κοινόχρηστη"
+
+msgid "Preparing USB device…"
+msgstr "Προετοιμασία συσκευής USB…"
+
+msgid "Reconnect this session"
+msgstr "Επανασύνδεση αυτής της συνεδρίας"
+
+msgid "Reconnecting"
+msgstr "Επανασύνδεση"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Ζητήστε από τον κάτοχο να την κοινοποιήσει στον απομακρυσμένο υπολογιστή."
+
+msgid "USB permissions required."
+msgstr "Απαιτούνται άδειες USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Είσοδος, πληκτρολόγιο, ποντίκι και μεταφορά αρχείων"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Send as mic"
+msgstr "Αποστολή ως μικρόφωνο"
+
+msgid "The whole USB device moves."
+msgstr "Μετακινείται ολόκληρη η συσκευή USB."
+
+msgid "Sets the remote default input."
+msgstr "Ορίζει την απομακρυσμένη προεπιλεγμένη είσοδο."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Το μικρόφωνο USB συνδέθηκε ως απομακρυσμένη προεπιλεγμένη είσοδος."
+
+msgid "Share microphone"
+msgstr "Κοινή χρήση μικροφώνου"
+
+msgid "Stop sharing microphone"
+msgstr "Διακοπή κοινής χρήσης μικροφώνου"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Αυτό το μικρόφωνο κοινοποιείται στον απομακρυσμένο υπολογιστή."
+
+msgid "Microphone sharing stopped."
+msgstr "Η κοινή χρήση μικροφώνου διακόπηκε."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Ελέγξτε τη λήψη μικροφώνου στον κεντρικό υπολογιστή. Τα Windows χρειάζονται το AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Ενημερώστε το AirDesk στον κεντρικό υπολογιστή για να μοιραστείτε το μικρόφωνό σας."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Η κοινή χρήση μικροφώνου απαιτεί άδεια ήχου."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Ελέγξτε το μικρόφωνό σας και τις άδειες απορρήτου του."
+
+msgid "Checking the remote microphone…"
+msgstr "Έλεγχος του απομακρυσμένου μικροφώνου…"
+
+msgid "Host microphone unavailable"
+msgstr "Το μικρόφωνο του κεντρικού υπολογιστή δεν είναι διαθέσιμο"
+
+msgid "Host microphone ready"
+msgstr "Το μικρόφωνο του κεντρικού υπολογιστή είναι έτοιμο"
+
+msgid "USB audio"
+msgstr "Ήχος USB"
+
+msgid "USB/IP setup required"
+msgstr "Απαιτείται ρύθμιση USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Επιλέξτε μια συσκευή για να ρυθμίσετε το USB/IP σε αυτόν τον υπολογιστή."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Να ρυθμιστεί το USB/IP και να κοινοποιηθεί αυτή η συσκευή;"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "Το AirDesk θα ανοίξει τη ρύθμιση USB/IP με έγκριση διαχειριστή και μετά θα κοινοποιήσει αυτήν τη συσκευή. Η ρύθμιση ενδέχεται να επανεκκινήσει διανομείς USB και να ορίσει την υπηρεσία κοινής χρήσης να ξεκινά κατ' απαίτηση."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Όλες οι λειτουργίες ήχου μετακινούνται μαζί. Αν το μικρόφωνο δεν επιλεγεί αυτόματα, επιλέξτε το στο Ήχος → Είσοδος στον απομακρυσμένο υπολογιστή."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Η κοινή χρήση USB τερματίζεται όταν αποσυνδεθεί αυτή η συνεδρία. Η συσκευή δεν είναι διαθέσιμη τοπικά όσο χρησιμοποιείται απομακρυσμένα."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Ο ήχος USB συνδέθηκε. Επιλέξτε το μικρόφωνο στο Ήχος → Είσοδος στον απομακρυσμένο υπολογιστή."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "Το AirDesk δεν μπόρεσε να επαληθεύσει το usbipd-win 5.3.0. Ελέγξτε την έκδοση, την υπογραφή και τον φάκελο εγκατάστασης."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Κάντε επανεκκίνηση των Windows για να ολοκληρωθεί η ρύθμιση USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Ο Έλεγχος εφαρμογών των Windows απέκλεισε τη ρύθμιση USB/IP. Επικοινωνήστε με τον διαχειριστή σας."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Η ρύθμιση USB/IP απέτυχε. Ελέγξτε το USB/IP στις Ρυθμίσεις → Φιλοξενία."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Η προσωρινή κοινή χρήση USB εξακολουθεί να είναι ανενεργή. Κλείστε τις άλλες συνδέσεις USB/IP και ελέγξτε την υπηρεσία και τις ρυθμίσεις του τείχους προστασίας."
+
+msgid "Device"
+msgstr "Συσκευή"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Αυτή η συσκευή θα παραμείνει κοινόχρηστη μετά το τέλος της συνεδρίας. Άλλοι υπολογιστές που μπορούν να φτάσουν την υπηρεσία USB/IP μπορεί επίσης να έχουν πρόσβαση. Η συσκευή δεν είναι διαθέσιμη τοπικά όσο χρησιμοποιείται απομακρυσμένα."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Για να διακόψετε την κοινή χρήση, επαληθεύστε το αναγνωριστικό διαύλου με usbipd list και εκτελέστε αυτήν την εντολή ως διαχειριστής:"
+
+msgid "USB sharing was cancelled."
+msgstr "Η κοινή χρήση USB ακυρώθηκε."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Η συσκευή USB άλλαξε. Ανανεώστε τη λίστα και δοκιμάστε ξανά."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Η κοινή χρήση USB απέτυχε. Ελέγξτε την υπηρεσία USB/IP και ανανεώστε τη λίστα."
+
+msgid "This USB device is already in use"
+msgstr "Αυτή η συσκευή USB χρησιμοποιείται ήδη"
+
+msgid "The host USB connection limit was reached"
+msgstr "Συμπληρώθηκε το όριο συνδέσεων USB του κεντρικού υπολογιστή"
+
+msgid "This USB session is already open"
+msgstr "Αυτή η συνεδρία USB είναι ήδη ανοιχτή"
+
+msgid "The USB device check timed out"
+msgstr "Ο έλεγχος της συσκευής USB έληξε λόγω χρόνου"
+
+msgid "USB/IP device check could not start"
+msgstr "Δεν ήταν δυνατή η έναρξη του ελέγχου συσκευών USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Ελέγξτε το USB/IP στον υπολογιστή λήψης και ανανεώστε τη λίστα."
+
+msgid "USB device connection stopped"
+msgstr "Η σύνδεση της συσκευής USB διακόπηκε"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Δεν ήταν δυνατή η επανασύνδεση της συσκευής USB. Ανανεώστε τη λίστα και δοκιμάστε ξανά."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Αίτημα κοινής χρήσης USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Ελέγξτε το αίτημα στο κύριο παράθυρο του AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Απαιτείται ρύθμιση μικροφώνου"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Εγκαταστήστε το πρόγραμμα οδήγησης USB/IP από το κύριο παράθυρο του AirDesk για να λαμβάνετε ήχο μικροφώνου."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Λείπει το πρόγραμμα οδήγησης λήψης USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Ανοίξτε το κύριο παράθυρο του AirDesk και εγκαταστήστε το πρόγραμμα οδήγησης για να λαμβάνετε συσκευές USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Κοινή χρήση USB"
+
+msgid "The USB share request was not approved."
+msgstr "Το αίτημα κοινής χρήσης USB δεν εγκρίθηκε."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Δεν ήταν δυνατή η σύνδεση της απομακρυσμένης συσκευής USB. Ελέγξτε το μενού USB στο AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Ζητήθηκε σύνδεση συσκευής USB"
+
+msgid "USB device disconnected"
+msgstr "Η συσκευή USB αποσυνδέθηκε"
+
+msgid "USB device connected"
+msgstr "Η συσκευή USB συνδέθηκε"
+
+msgid "USB device connection timed out"
+msgstr "Η σύνδεση της συσκευής USB έληξε λόγω χρόνου"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Αποσυνδέστε μια υπάρχουσα συσκευή USB για να συνδέσετε άλλη"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Αναζητήστε ξανά· αυτή η συσκευή USB δεν κοινοποιείται πλέον με αυτό το αναγνωριστικό"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Το USB/IP απαιτεί συνδρομή Pro και ενεργές άδειες πληκτρολογίου, ποντικιού και μεταφοράς αρχείων"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Η εξαγωγή USB/IP απαιτεί την ενεργή επιφάνεια εργασίας των Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "Η εξαγωγή USB/IP δεν είναι πλέον διαθέσιμη"
+
+msgid "USB/IP is not ready"
+msgstr "Το USB/IP δεν είναι έτοιμο"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Αυτή η συσκευή USB είναι ήδη συνδεδεμένη ή συνδέεται"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Περιμένετε να ολοκληρωθεί η αποσύνδεση της προηγούμενης συσκευής USB"
+
+msgid "Administrator permission was declined."
+msgstr "Η άδεια διαχειριστή απορρίφθηκε."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Δεν ήταν δυνατή η αναγνώριση του υπολογιστή λήψης."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Η κοινή χρήση ενδέχεται να είναι ακόμη ενεργή. Ελέγξτε τη λίστα συσκευών USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Η προώθηση ακυρώθηκε. Ελέγξτε αν η κοινή χρήση USB είναι ακόμη ενεργή."
+
+msgid "Remote volume"
+msgstr "Ένταση απομακρυσμένου ήχου"
+
+msgid "Downloads/AirDesk"
+msgstr "Λήψεις/AirDesk"
+
+msgid "Scroll up"
+msgstr "Κύλιση προς τα επάνω"
+
+msgid "Scroll down"
+msgstr "Κύλιση προς τα κάτω"
+
+msgid "Menu"
+msgstr "Μενού"
+
+msgid "Show"
+msgstr "Εμφάνιση"
+
+msgid "Absolute mouse mode"
+msgstr "Λειτουργία απόλυτου ποντικιού"
+
+msgid "Automatic"
+msgstr "Αυτόματα"
+
+msgid "Exit fullscreen"
+msgstr "Έξοδος από πλήρη οθόνη"
+
+msgid "Hide log"
+msgstr "Απόκρυψη καταγραφής"
+
+msgid "Hide toolbar"
+msgstr "Απόκρυψη γραμμής εργαλείων"
+
+msgid "Keyboard and navigation"
+msgstr "Πληκτρολόγιο και πλοήγηση"
+
+msgid "Next"
+msgstr "Επόμενο"
+
+msgid "Previous"
+msgstr "Προηγούμενο"
+
+msgid "Recent apps"
+msgstr "Πρόσφατες εφαρμογές"
+
+msgid "Refresh Android screen"
+msgstr "Ανανέωση οθόνης Android"
+
+msgid "Show all windows"
+msgstr "Εμφάνιση όλων των παραθύρων"
+
+msgid "Source size"
+msgstr "Μέγεθος πηγής"
+
+msgid "Stream resolution"
+msgstr "Ανάλυση ροής"
+
+msgid "Host video total"
+msgstr "Σύνολο βίντεο κεντρικού υπολογιστή"
+
+msgid "Host capture"
+msgstr "Καταγραφή κεντρικού υπολογιστή"
+
+msgid "Host encode"
+msgstr "Κωδικοποίηση κεντρικού υπολογιστή"
+
+msgid "Host video frame time"
+msgstr "Χρόνος καρέ βίντεο κεντρικού υπολογιστή"
+
+msgid "Client video total"
+msgstr "Σύνολο βίντεο πελάτη"
+
+msgid "Client decode"
+msgstr "Αποκωδικοποίηση πελάτη"
+
+msgid "Client video frame time"
+msgstr "Χρόνος καρέ βίντεο πελάτη"
+
+msgid "Network latency"
+msgstr "Καθυστέρηση δικτύου"
+
+msgid "Host audio total"
+msgstr "Σύνολο ήχου κεντρικού υπολογιστή"
+
+msgid "Host audio encode"
+msgstr "Κωδικοποίηση ήχου κεντρικού υπολογιστή"
+
+msgid "Host audio frame time"
+msgstr "Χρόνος καρέ ήχου κεντρικού υπολογιστή"
+
+msgid "Client audio total"
+msgstr "Σύνολο ήχου πελάτη"
+
+msgid "Client audio decode"
+msgstr "Αποκωδικοποίηση ήχου πελάτη"
+
+msgid "Client audio frame time"
+msgstr "Χρόνος καρέ ήχου πελάτη"
+
+msgid "AirDesk packet metrics"
+msgstr "Μετρήσεις πακέτων AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Αίτημα εκτύπωσης PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Επιλέξτε ένα PDF για εκτύπωση στο {host}"
+
+msgid "Send to remote printer"
+msgstr "Αποστολή στον απομακρυσμένο εκτυπωτή"
+
+msgid "PDF documents"
+msgstr "Έγγραφα PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Μη έγκυρο ή αλλαγμένο PDF. Επιλέξτε τοπικό PDF έως 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Μια εργασία εκτύπωσης PDF βρίσκεται ήδη σε εξέλιξη."
+
+msgid "Could not open the PDF chooser."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του επιλογέα PDF."
+
+msgid "PDF print request queued."
+msgstr "Το αίτημα εκτύπωσης PDF μπήκε σε ουρά."
+
+msgid "PDF print request failed."
+msgstr "Το αίτημα εκτύπωσης PDF απέτυχε."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Η απομακρυσμένη εκτύπωση δεν είναι διαθέσιμη για αυτήν τη συνεδρία."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Απομακρυσμένο PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "Το PDF υποβλήθηκε στην πύλη εκτύπωσης του κεντρικού υπολογιστή."
+
+msgid "Printing was cancelled on the host."
+msgstr "Η εκτύπωση ακυρώθηκε στον κεντρικό υπολογιστή."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Η υποβολή εκτύπωσης PDF δεν επιβεβαιώθηκε. Ελέγξτε την ουρά εκτύπωσης του κεντρικού υπολογιστή πριν δοκιμάσετε ξανά."
+
+msgid "PDF handed to the host print handler."
+msgstr "Το PDF παραδόθηκε στον χειριστή εκτύπωσης του κεντρικού υπολογιστή."
+
+msgid "No PDF was selected."
+msgstr "Δεν επιλέχθηκε PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "Το PDF αποθηκεύτηκε στον κεντρικό υπολογιστή. Η εκτύπωση δεν ξεκίνησε."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Το στιγμιότυπο οθόνης αποθηκεύτηκε: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Το στιγμιότυπο οθόνης απέτυχε: δεν ήταν δυνατή η λήψη του τρέχοντος καρέ"
+
+msgid "Could not save the screenshot."
+msgstr "Δεν ήταν δυνατή η αποθήκευση του στιγμιότυπου οθόνης."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Δεν ήταν δυνατή η επαλήθευση του αποθηκευμένου στιγμιότυπου."
+
+msgid "Could not save the screenshot details."
+msgstr "Δεν ήταν δυνατή η αποθήκευση των λεπτομερειών του στιγμιότυπου."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Δεν ήταν δυνατή η αντιγραφή του στιγμιότυπου στο πρόχειρο."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Το στιγμιότυπο αντιγράφηκε στο πρόχειρο"
+
+msgid "Could not open the captures folder."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του φακέλου λήψεων οθόνης."
+
+msgid "Captures folder opened"
+msgstr "Ο φάκελος λήψεων οθόνης άνοιξε"
+
+msgid "Recording started: {folder}"
+msgstr "Η εγγραφή ξεκίνησε: {folder}"
+
+msgid "Recording stopped"
+msgstr "Η εγγραφή διακόπηκε"
+
+msgid "Recording disabled by host policy"
+msgstr "Η εγγραφή απενεργοποιήθηκε από την πολιτική του κεντρικού υπολογιστή"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Η εγγραφή διακόπηκε: υπερβλήθηκε το όριο χώρου στον δίσκο"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Η εγγραφή διακόπηκε: δεν ήταν δυνατή η αποθήκευση ενός καρέ"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Η εγγραφή διακόπηκε: δεν ήταν δυνατή η εγγραφή του αρχείου βίντεο"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Η απομακρυσμένη είσοδος δεν είναι διαθέσιμη. Ελέγξτε την πρόσβαση αυτού του λογαριασμού στο /dev/uinput. Το AirDesk δοκιμάζει ξανά κάθε 5 δευτερόλεπτα."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Η απομακρυσμένη είσοδος δεν είναι διαθέσιμη. Ελέγξτε ότι η λειτουργική μονάδα uinput είναι φορτωμένη. Το AirDesk δοκιμάζει ξανά κάθε 5 δευτερόλεπτα."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Η απομακρυσμένη είσοδος δεν είναι διαθέσιμη. Ελέγξτε την πρόσβαση στην οθόνη X11. Το AirDesk δοκιμάζει ξανά κάθε 5 δευτερόλεπτα."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Η απομακρυσμένη είσοδος δεν είναι διαθέσιμη. Το AirDesk δοκιμάζει ξανά κάθε 5 δευτερόλεπτα."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Αυτή η μέθοδος απομακρυσμένης εισόδου δεν είναι διαθέσιμη. Ελέγξτε τις ρυθμίσεις εισόδου και την εγκατεστημένη έκδοση."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Δεν είναι δυνατή η αποστολή όσων αφήσατε: επιλέξτε έως 256 αρχεία με έγκυρες διαδρομές."
+
+msgid "Unable to read the dropped file path."
+msgstr "Δεν ήταν δυνατή η ανάγνωση της διαδρομής του αρχείου που αφήσατε."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "απαιτείται συνδεδεμένη συνεδρία υπολογιστή Pro για την επισκόπηση οθονών"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ο κεντρικός υπολογιστής δεν έχει επιβεβαιώσει τις δυνατότητες επισκόπησης οθονών"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Το μέγεθος πηγής της επισκόπησης οθονών δεν είναι διαθέσιμο"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Περιμένετε να επαναφέρει τη ροή της η προηγούμενη επισκόπηση οθονών"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Περιμένετε να ολοκληρωθεί η τρέχουσα αλλαγή οθόνης πριν ανοίξετε την επισκόπηση οθονών"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Η επαναφορά ροής της επισκόπησης οθονών έληξε λόγω χρόνου· οι αποθηκευμένες ρυθμίσεις διατηρήθηκαν"
+
+msgid "Monitor overview source request timed out"
+msgstr "Το αίτημα πηγής της επισκόπησης οθονών έληξε λόγω χρόνου"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Η επαναφορά ροής της επισκόπησης οθονών απέτυχε: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Η επισκόπηση οθονών δεν μπόρεσε να επαναφέρει τη ροή· οι αποθηκευμένες ρυθμίσεις διατηρήθηκαν"
+
+msgid "Monitor overview window is not ready"
+msgstr "Το παράθυρο επισκόπησης οθονών δεν είναι έτοιμο"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Περιμένετε το πρώτο καρέ βίντεο πριν ανοίξετε την επισκόπηση οθονών"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Δεν ήταν δυνατή η προετοιμασία της εισόδου στην επισκόπηση οθονών"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Η ροή της επισκόπησης οθονών απέτυχε: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Η επισκόπηση οθονών περιμένει τον κεντρικό υπολογιστή να επαναφέρει τη ροή"
+
+msgid "No video"
+msgstr "Χωρίς βίντεο"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Η κοινή χρήση οθόνης δεν εγκρίθηκε. Αποσυνδέστε όλες τις απομακρυσμένες συνεδρίες, επανασυνδεθείτε και επιτρέψτε την κοινή χρήση σε αυτόν τον υπολογιστή."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Η κοινή χρήση οθόνης τερματίστηκε. Αποσυνδέστε όλες τις απομακρυσμένες συνεδρίες και επανασυνδεθείτε για να ζητήσετε ξανά κοινή χρήση."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Το αίτημα κοινής χρήσης οθόνης έληξε λόγω χρόνου. Αποσυνδέστε όλες τις απομακρυσμένες συνεδρίες και επανασυνδεθείτε για να δοκιμάσετε ξανά."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Η κοινή χρήση παραθύρου δεν είναι διαθέσιμη. Ελέγξτε ότι η επιφάνεια εργασίας σας υποστηρίζει την κοινή χρήση μεμονωμένου παραθύρου."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Η κοινή χρήση οθόνης δεν είναι διαθέσιμη. Ελέγξτε την υπηρεσία κοινής χρήσης επιφάνειας εργασίας, αποσυνδέστε όλες τις απομακρυσμένες συνεδρίες και επανασυνδεθείτε."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Αποθηκεύτηκε στις Λήψεις/AirDesk. Το πρόχειρο δεν άλλαξε."
+
+msgid "Client GPU display"
+msgstr "Οθόνη GPU πελάτη"
+
+msgid "Current / limit"
+msgstr "Τρέχον / όριο"
+
+msgid "Pending data"
+msgstr "Εκκρεμή δεδομένα"
+
+msgid "In flight"
+msgstr "Σε μεταφορά"
+
+msgid "Packet loss"
+msgstr "Απώλεια πακέτων"
+
+msgid "Sent / received"
+msgstr "Στάλθηκαν / λήφθηκαν"
+
+msgid "Save logs here"
+msgstr "Αποθήκευση καταγραφών εδώ"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Δεν ήταν δυνατή η αποθήκευση των καταγραφών. Επιλέξτε έναν ιδιωτικό φάκελο που σας ανήκει."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Έφτασε ένα PDF από τον απομακρυσμένο υπολογιστή."
+
+msgid "Print on this computer…"
+msgstr "Εκτύπωση σε αυτόν τον υπολογιστή…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "Το PDF υποβλήθηκε στην τοπική πύλη εκτύπωσης."
+
+msgid "Local printing was cancelled."
+msgstr "Η τοπική εκτύπωση ακυρώθηκε."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Η υποβολή εκτύπωσης δεν επιβεβαιώθηκε. Ελέγξτε την τοπική ουρά εκτύπωσης πριν δοκιμάσετε ξανά."
+
+msgid "USB forwarding unavailable"
+msgstr "Η προώθηση USB δεν είναι διαθέσιμη"
+
+msgid "USB list unavailable"
+msgstr "Η λίστα USB δεν είναι διαθέσιμη"
+
+msgid "No local USB devices"
+msgstr "Δεν υπάρχουν τοπικές συσκευές USB"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Ρυθμίσεις → USB/IP → Εγκατάσταση USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Σε αυτόν τον υπολογιστή, ανοίξτε Ρυθμίσεις → USB/IP για να ενεργοποιήσετε την προσωρινή κοινή χρήση."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Η ρύθμιση USB/IP απέτυχε. Ελέγξτε την κατάσταση στις Ρυθμίσεις → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της παράδοσης"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Ελέγξτε τις Λήψεις/AirDesk στον απομακρυσμένο υπολογιστή πριν στείλετε ξανά."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Οθ."
+
+msgid "Screen"
+msgstr "Οθόνη"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Εμ"
+
+msgid "Front"
+msgstr "Εμπρός"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Πί"
+
+msgid "Rear"
+msgstr "Πίσω"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Πίσω"
+
+msgid "Refresh video"
+msgstr "Ανανέωση βίντεο"
+
+msgid "View only"
+msgstr "Μόνο προβολή"
+
+msgid "Select a text field before typing."
+msgstr "Επιλέξτε ένα πεδίο κειμένου πριν πληκτρολογήσετε."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Το κείμενο αποστέλλεται όταν επιβεβαιωθεί στο Mac σας."
+
+msgid "Two-way transfer limit"
+msgstr "Όριο αμφίδρομης μεταφοράς"
+
+msgid "File transfer limit"
+msgstr "Όριο μεταφοράς αρχείων"
+
+msgid "Remote printing for this session"
+msgstr "Απομακρυσμένη εκτύπωση για αυτήν τη συνεδρία"
+
+msgid "Allow automatic local printing"
+msgstr "Να επιτρέπεται η αυτόματη τοπική εκτύπωση"
+
+msgid "Video source"
+msgstr "Πηγή βίντεο"
+
+msgid "Front camera"
+msgstr "Μπροστινή κάμερα"
+
+msgid "Rear camera"
+msgstr "Πίσω κάμερα"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Η απομακρυσμένη είσοδος έχει τεθεί σε παύση. Επιστρέψτε στην επιφάνεια εργασίας των Windows στον κεντρικό υπολογιστή."
+
+msgid "The Windows desktop is active again."
+msgstr "Η επιφάνεια εργασίας των Windows είναι ξανά ενεργή."
+
+msgid "The stream resolution change got no response."
+msgstr "Η αλλαγή ανάλυσης ροής δεν έλαβε απόκριση."
+
+msgid "Could not change the stream resolution."
+msgstr "Δεν ήταν δυνατή η αλλαγή της ανάλυσης ροής."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Η λειτουργία ποντικιού με χειριστήριο είναι ενεργή"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Η λειτουργία ποντικιού με χειριστήριο είναι ανενεργή"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Δεν ήταν δυνατή η αλλαγή βίντεο. Ελέγξτε την άδεια και τη διαθεσιμότητα της κάμερας του τηλεφώνου."
+
+msgid "Reboot PC"
+msgstr "Επανεκκίνηση PC"
+
+msgid "Restart remote PC"
+msgstr "Επανεκκίνηση απομακρυσμένου PC"
+
+msgid "Running tasks will be closed."
+msgstr "Οι εργασίες που εκτελούνται θα κλείσουν."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Ο χρόνος χρήσης συνεχίζει να μετρά κατά την επανεκκίνηση."
+
+msgid "Restart and reconnect"
+msgstr "Επανεκκίνηση και επανασύνδεση"
+
+msgid "Re:PC remote screen"
+msgstr "Απομακρυσμένη οθόνη Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Να επιτραπεί στον απομακρυσμένο χρήστη να εκτελεί εντολές διαχειριστή σε αυτήν τη συνεδρία;"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Κάντε κλικ στο «Να επιτρέπεται» σε αυτό το PC ή πατήστε F8 στο πληκτρολόγιό του. Τα Windows θα ζητήσουν έγκριση διαχειριστή."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Αν συνεχίζει να αποτυγχάνει, ίσως ένα από τα δίκτυα δεν επιτρέπει απευθείας συνδέσεις: δοκιμάστε άλλο δίκτυο, όπως το σημείο πρόσβασης του τηλεφώνου, ή ενεργοποιήστε το IPv6 ή το UPnP στον δρομολογητή."

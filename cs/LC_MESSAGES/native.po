@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Potvrzování výstupu"
+
+msgid "10-bit applied"
+msgstr "10bitové barvy použity"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Chcete-li používat 10 bitů, aktualizujte aplikaci hostitele."
+
+msgid "Checking both devices"
+msgstr "Kontrola obou zařízení"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Nejprve vyberte HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Toto zařízení neumí dekódovat ani zobrazit 10 bitů"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Hostitel neumí kódovat 10 bitů"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 bitů není v tomto připojení k dispozici."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bitů nepoužito · výběrem to zkusíte znovu."
+
+msgid "Current output: 8-bit"
+msgstr "Aktuální výstup: 8 bitů"
+
+msgid "Waiting for video output"
+msgstr "Čeká se na video výstup"
+
+msgid "Active"
+msgstr "Aktivní"
+
+msgid "Waiting"
+msgstr "Čekání"
+
+msgid "Experimental"
+msgstr "Experimentální"
+
+msgid "Upscaling"
+msgstr "Upscaling"
+
+msgid "Only when window > video size"
+msgstr "Jen když je okno > video"
+
+msgid "Frame interpolation"
+msgstr "Interpolace snímků"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Obnovovací frekvence displeje musí být vyšší než FPS streamu"
+
+msgid "Up to 2× stream FPS"
+msgstr "Až 2× FPS streamu"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Vyžaduje zdroj s 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Na převážně statické obrazovce čeká"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "Nejvýše 1080p · 8bitové SDR"
+
+msgid "May add display latency."
+msgstr "Může zvýšit latenci zobrazení."
+
+msgid "Color format"
+msgstr "Barevný formát"
+
+msgid "Unavailable"
+msgstr "Nedostupné"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 vyžaduje hardwarovou podporu na obou stranách."
+
+msgid "Color depth"
+msgstr "Barevná hloubka"
+
+msgid "8-bit color"
+msgstr "8bitové barvy"
+
+msgid "10-bit color (SDR)"
+msgstr "10bitové barvy (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Tento displej nemohl použít preferovaný barevný formát. Přepnuto na 8 bitů 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Tento displej se streamuje v 8 bitech 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Na tento displej se nepodařilo přepnout v 8 bitech 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Na tento displej se nepodařilo přepnout."
+
+msgid "Pending"
+msgstr "Čeká na potvrzení"
+
+msgid "Applied"
+msgstr "Použito"
+
+msgid "Requested"
+msgstr "Vyžádáno"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Obě zařízení · jen HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Před změnou kodeku nebo 4:4:4 zvolte 8 bitů."
+
+msgid "Receive clipboard files"
+msgstr "Přijmout soubory ze schránky"
+
+msgid "Connected team members"
+msgstr "Připojení členové týmu"
+
+msgid "This connection has no team context"
+msgstr "Toto připojení nemá týmový kontext"
+
+msgid "No other team members are connected"
+msgstr "Nejsou připojeni žádní další členové týmu"
+
+msgid " · Overview"
+msgstr " · Přehled"
+
+msgid "Back"
+msgstr "Zpět"
+
+msgid "Auto"
+msgstr "Automaticky"
+
+msgid "Fit"
+msgstr "Přizpůsobit"
+
+msgid "Fit to view"
+msgstr "Přizpůsobit zobrazení"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Close overview"
+msgstr "Zavřít přehled"
+
+msgid "Display"
+msgstr "Displej"
+
+msgid " · Waiting"
+msgstr " · Čeká"
+
+msgid " · View only"
+msgstr " · Jen sledování"
+
+msgid " · Active"
+msgstr " · Aktivní"
+
+msgid "Focus  ↗"
+msgstr "Jen tento  ↗"
+
+msgid "Mute remote audio"
+msgstr "Ztlumit vzdálený zvuk"
+
+msgid "Unmute remote audio"
+msgstr "Zapnout vzdálený zvuk"
+
+msgid "Hide stats"
+msgstr "Skrýt statistiky"
+
+msgid "Native resolution"
+msgstr "Nativní rozlišení"
+
+msgid "Resolution"
+msgstr "Rozlišení"
+
+msgid "Frame rate"
+msgstr "Snímková frekvence"
+
+msgid "Displays"
+msgstr "Displeje"
+
+msgid " online"
+msgstr " online"
+
+msgid "Switch here · new window on the right"
+msgstr "Přepnout sem · nové okno vpravo"
+
+msgid "Select a display in this window."
+msgstr "Vyberte displej v tomto okně."
+
+msgid "Monitor overview"
+msgstr "Přehled monitorů"
+
+msgid "Add virtual display"
+msgstr "Přidat virtuální displej"
+
+msgid "Add only"
+msgstr "Jen přidat"
+
+msgid "Add VDD in new window"
+msgstr "Přidat VDD v novém okně"
+
+msgid "New window"
+msgstr "Nové okno"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Vyberte ID virtuálního displeje přidaného tímto připojením."
+
+msgid "Remove virtual display"
+msgstr "Odebrat virtuální displej"
+
+msgid "Refresh displays"
+msgstr "Obnovit displeje"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Další okna displejů jsou dostupná s tarifem Pro."
+
+msgid "Organization & contract"
+msgstr "Organizace a smlouva"
+
+msgid "Devices & team"
+msgstr "Zařízení a tým"
+
+msgid "My account"
+msgstr "Můj účet"
+
+msgid "Find USB devices"
+msgstr "Najít zařízení USB"
+
+msgid "Exported on this PC"
+msgstr "Exportováno na tomto počítači"
+
+msgid "Not available yet"
+msgstr "Zatím není k dispozici"
+
+msgid "Connected"
+msgstr "Připojeno"
+
+msgid "Connecting"
+msgstr "Připojování"
+
+msgid "Connect"
+msgstr "Připojit"
+
+msgid "Disconnect USB device"
+msgstr "Odpojit zařízení USB"
+
+msgid "Organization"
+msgstr "Organizace"
+
+msgid "My computers"
+msgstr "Moje počítače"
+
+msgid "Team computers · members · roles"
+msgstr "Týmové počítače · členové · role"
+
+msgid "Seats · plan · billing"
+msgstr "Místa · tarif · fakturace"
+
+msgid "Plan & billing"
+msgstr "Tarif a fakturace"
+
+msgid "Available with Pro"
+msgstr "Dostupné s Pro"
+
+msgid "Multiple display windows"
+msgstr "Více oken displejů"
+
+msgid "4:4:4 color"
+msgstr "Barvy 4:4:4"
+
+msgid "Screen recording"
+msgstr "Nahrávání obrazovky"
+
+msgid "Explore Pro"
+msgstr "Prozkoumat Pro"
+
+msgid "Available with Teams"
+msgstr "Dostupné s Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · správa týmu"
+
+msgid "Contract support"
+msgstr "Smluvní podpora"
+
+msgid "Deployment & support"
+msgstr "Nasazení a podpora"
+
+msgid "Support is subject to your contract."
+msgstr "Podpora se řídí vaší smlouvou."
+
+msgid "Send shortcut"
+msgstr "Poslat zkratku"
+
+msgid "Task Manager"
+msgstr "Správce úloh"
+
+msgid "More tools"
+msgstr "Další nástroje"
+
+msgid "Show log"
+msgstr "Zobrazit protokol"
+
+msgid "Open captures folder"
+msgstr "Otevřít složku záznamů"
+
+msgid "Video codec"
+msgstr "Videokodek"
+
+msgid "Statistics fields"
+msgstr "Položky statistik"
+
+msgid "On"
+msgstr "Zapnuto"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "Quick settings"
+msgstr "Rychlé nastavení"
+
+msgid "2× interpolated"
+msgstr "2× interpolováno"
+
+msgid "Custom"
+msgstr "Vlastní"
+
+msgid "Native sends the display's original pixels."
+msgstr "Nativní režim posílá původní pixely displeje."
+
+msgid "Bitrate limit"
+msgstr "Limit datového toku"
+
+msgid "Clipboard transfer rate"
+msgstr "Rychlost přenosu schránky"
+
+msgid "Video quality"
+msgstr "Kvalita videa"
+
+msgid "Bitrate"
+msgstr "Datový tok"
+
+msgid "Input & audio"
+msgstr "Vstup a zvuk"
+
+msgid "Mouse mode"
+msgstr "Režim myši"
+
+msgid "Absolute"
+msgstr "Absolutní"
+
+msgid "Relative"
+msgstr "Relativní"
+
+msgid "Muted"
+msgstr "Ztlumeno"
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Privacy mode"
+msgstr "Režim soukromí"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Skrýt obrazovku hostitele · místní vstup povolen"
+
+msgid "Hide host screen · block local input"
+msgstr "Skrýt obrazovku hostitele · blokovat místní vstup"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Místní uvolnění: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Sdílení souborů schránkou"
+
+msgid "Send clipboard files"
+msgstr "Odeslat soubory ze schránky"
+
+msgid "File transfer list"
+msgstr "Seznam přenosů souborů"
+
+msgid "File transfer rate"
+msgstr "Rychlost přenosu souborů"
+
+msgid "Capture & statistics"
+msgstr "Záznamy a statistiky"
+
+msgid "Stop recording"
+msgstr "Zastavit nahrávání"
+
+msgid "Record screen"
+msgstr "Nahrát obrazovku"
+
+msgid "Copy screen"
+msgstr "Kopírovat obrazovku"
+
+msgid "Capture screen"
+msgstr "Snímek obrazovky"
+
+msgid "Hide statistics"
+msgstr "Skrýt statistiky"
+
+msgid "Show statistics"
+msgstr "Zobrazit statistiky"
+
+msgid "More tools · statistics fields"
+msgstr "Další nástroje · položky statistik"
+
+msgid "Fullscreen"
+msgstr "Celá obrazovka"
+
+msgid "Disconnect"
+msgstr "Odpojit"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Vyp."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Pro rozlišení nad 1080p, snímkovou frekvenci nad 60 FPS a 4:4:4 je nutné členství Pro"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Prohlížeč se nepodařilo otevřít. Zkuste tlačítko bezpečnostní kontroly znovu."
+
+msgid "Could not open browser. URL: "
+msgstr "Prohlížeč se nepodařilo otevřít. URL: "
+
+msgid "Connected computer"
+msgstr "Připojený počítač"
+
+msgid "Terminal"
+msgstr "Terminál"
+
+msgid "File explorer"
+msgstr "Průzkumník souborů"
+
+msgid "Remote automation"
+msgstr "Vzdálená automatizace"
+
+msgid "Remote tools"
+msgstr "Vzdálené nástroje"
+
+msgid "Default display"
+msgstr "Výchozí displej"
+
+msgid "Display "
+msgstr "Displej "
+
+msgid " · Connected"
+msgstr " · Připojeno"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Čeká se, až služba hostitele Windows tento počítač zaregistruje."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Nastavení sdílení tohoto počítače se nepodařilo uložit."
+
+msgid "Could not save debug mode."
+msgstr "Režim ladění se nepodařilo uložit."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Jazyk aplikace se nepodařilo uložit. Zkuste to znovu."
+
+msgid "Auto (account)"
+msgstr "Automaticky (účet)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Zkratky hostitele nejsou dostupné. Příchozí vzdálená připojení ukončíte pomocí Ukončit sdílení."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Zkratky hostitele nejsou dostupné. Zkuste jinou kombinaci kláves nebo zkontrolujte oprávnění systému."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Zachytávání zkratky se nepodařilo spustit. Zkuste to znovu."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Přenos souboru už probíhá. Zkuste to po jeho dokončení."
+
+msgid "Failed stage: "
+msgstr "Fáze, ve které došlo k chybě: "
+
+msgid "Reason: "
+msgstr "Důvod: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Proces neuvedl podrobný důvod."
+
+msgid "Next step: "
+msgstr "Další krok: "
+
+msgid "Error code: "
+msgstr "Kód chyby: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Po 30 dnech bez odchozího vzdáleného použití je tento počítač v režimu pouze hostitele. Chcete-li se připojovat k jiným počítačům, přihlaste se zde znovu. Příchozí připojení zůstávají dostupná."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Složku se záznamy se nepodařilo otevřít: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Vzdálená nastavení nejsou platná"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Změnu nastavení se nepodařilo poslat do některých vzdálených oken"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Nastavení vzdálených oken se shodují: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Nastavení vzdálených oken byla odmítnuta: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Nepodařilo se potvrdit, zda byl datový tok vzdálených oken použit: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Hostitel použil jiný limit datového toku: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Potvrzování nastavení vzdálených oken: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Nastavení vzdálených oken se shodují: {counts} — neshodná okna čekají, byla odmítnuta nebo se musí znovu připojit. Aktuální hodnoty ukazuje panel nástrojů každého okna"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Připojení se dvěma monitory jsou dostupná v tarifu Pro a vyšších"
+
+msgid "Could not read network adapters."
+msgstr "Síťové adaptéry se nepodařilo načíst."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Vyžaduje se oprávnění správce. Zkuste znovu Povolit."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Vzdálené spuštění připraveno · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Může být nutné zapnout Wake on LAN / probuzení přes PCIe také v BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Instalační odkaz byl odeslán na e-mail vašeho účtu."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Instalační odkaz se nepodařilo odeslat. Zkuste to později."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Vaši volbu se nepodařilo uložit. Hlášení nebylo zapnuto. Zkuste to znovu."
+
+msgid "Could not open browser: {url}"
+msgstr "Prohlížeč se nepodařilo otevřít: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Chcete-li používat zkratky hostitele, povolte AirDesk v nastavení macOS v části Zpřístupnění."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Zkratky hostitele v macOS podporují funkční klávesy F1 až F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Zkratky hostitele se nepodařilo zaregistrovat. Zkontrolujte oprávnění operačního systému a zkuste to znovu."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Tato zkratka se už používá. Zvolte jinou kombinaci kláves."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Tuto zkratku si vyhrazuje operační systém. Zvolte jinou kombinaci kláves."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Nastavení zkratek se nepodařilo uložit. Zkuste to znovu."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Ke klávese přidejte Ctrl, Alt nebo Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Tuto zkratku se nepodařilo použít. Zvolte jinou kombinaci kláves."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Úklid po předchozím sdílení obrazovky uvázl. Nová připojení k obrazovce dočasně nejsou dostupná, vstup a relace terminálu fungují dál."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Akci se nepodařilo dokončit. Zkontrolujte připojení a oprávnění systému a zkuste to znovu."
+
+msgid "Authenticated user"
+msgstr "Ověřený uživatel"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Vzdálené připojení"
+
+msgid "AirDesk remote access has started."
+msgstr "Vzdálený přístup AirDesk začal."
+
+msgid "A remote connection has started."
+msgstr "Začalo vzdálené připojení."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Všechna vzdálená připojení ukončíte stisknutím {shortcut} na tomto počítači."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Počítač: {computer}\nUživatel: {account}"
+
+msgid "Dismiss"
+msgstr "Zavřít"
+
+msgid "Restart"
+msgstr "Restartovat"
+
+msgid "Start when the computer starts"
+msgstr "Spouštět při spuštění počítače"
+
+msgid "Quit"
+msgstr "Ukončit"
+
+msgid "Turn off host service"
+msgstr "Vypnout službu hostitele"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Hostitel běží"
+
+msgid "Choose up to 16 files per send."
+msgstr "V jednom odeslání vyberte nejvýše 16 souborů."
+
+msgid "Loading…"
+msgstr "Načítání…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Použijte platný název bez znaků / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Nejprve otevřete složku."
+
+msgid "There is nothing to send here."
+msgstr "Není tu nic k odeslání."
+
+msgid "Created"
+msgstr "Vytvořeno"
+
+msgid "Renamed"
+msgstr "Přejmenováno"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Toto umístění se nepodařilo načíst. Zkontrolujte cestu a oprávnění hostitele."
+
+msgid "Preparing files…"
+msgstr "Příprava souborů…"
+
+msgid "Preparing download…"
+msgstr "Příprava stahování…"
+
+msgid "Downloading…"
+msgstr "Stahování…"
+
+msgid "File sent"
+msgstr "Soubor odeslán"
+
+msgid "Transfer skipped"
+msgstr "Přenos přeskočen"
+
+msgid "The source and destination are the same item."
+msgstr "Zdroj a cíl jsou stejná položka."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metadata složky přesahují 16 MiB. Posílejte po menších skupinách."
+
+msgid "There is not enough free space at the destination."
+msgstr "V cíli není dost volného místa."
+
+msgid "Available space unknown"
+msgstr "Volné místo není známo"
+
+msgid "free"
+msgstr "volných"
+
+msgid "Download complete"
+msgstr "Stahování dokončeno"
+
+msgid "Cancelling…"
+msgstr "Rušení…"
+
+msgid "Transfer cancelled"
+msgstr "Přenos zrušen"
+
+msgid "Connection ended"
+msgstr "Připojení skončilo"
+
+msgid "Folder"
+msgstr "Složka"
+
+msgid "File"
+msgstr "Soubor"
+
+msgid "Quick access"
+msgstr "Rychlý přístup"
+
+msgid "Use a shorter file name filter."
+msgstr "Použijte kratší filtr názvu souboru."
+
+msgid "Home"
+msgstr "Domů"
+
+msgid "Desktop"
+msgstr "Plocha"
+
+msgid "Documents"
+msgstr "Dokumenty"
+
+msgid "Downloads"
+msgstr "Stažené soubory"
+
+msgid "Pictures"
+msgstr "Obrázky"
+
+msgid "Music"
+msgstr "Hudba"
+
+msgid "Videos"
+msgstr "Videa"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Soubor s tímto názvem už existuje. Zvolte jiný název."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Přístup k souborům není dostupný. Zkontrolujte oprávnění hostitele a relaci otevřete znovu."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Přístup k této složce byl odepřen. Povolte na hostiteli přístup k souborům a zkuste to znovu."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Zdroj se během přenosu změnil. Odešlete ho znovu."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Pro ověřování přenosů souborů aktualizujte AirDesk na obou zařízeních."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Ověření souboru se nezdařilo. Cíl nebyl nahrazen. Zkuste to znovu."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Soubor se nepodařilo přečíst pro ověření. Zkontrolujte přístup a zkuste to znovu."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Hostitel přístup k souborům nepotvrdil. Aktualizujte oba počítače a zkontrolujte oprávnění hostitele."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Symbolické odkazy nejsou podporovány. Vyberte původní složku."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Přenos souboru se nezdařil. Zkontrolujte umístění, oprávnění a volné místo."
+
+msgid "Original preserved at: {detail}"
+msgstr "Originál zachován v: {detail}"
+
+msgid "Sending {name}"
+msgstr "Odesílání: {name}"
+
+msgid "Attention"
+msgstr "Pozor"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Vstup přesahuje 16 KiB a nebyl odeslán."
+
+msgid "Closing"
+msgstr "Zavírání"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Okno terminálu se nepodařilo inicializovat."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Vstup nebyl zařazen do fronty. Zavřete relaci a otevřete ji znovu."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Velikost terminálu se nepodařilo odeslat. Zavřete relaci a otevřete ji znovu."
+
+msgid "Unable to send terminal response."
+msgstr "Odpověď terminálu se nepodařilo odeslat."
+
+msgid "Unable to process terminal output."
+msgstr "Výstup terminálu se nepodařilo zpracovat."
+
+msgid "Too many terminal responses."
+msgstr "Příliš mnoho odpovědí terminálu."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "V nastavení hostitele zapněte Vzdálený terminál."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Toto připojení nemá povolen přístup ke vzdálenému terminálu."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Používání vzdáleného terminálu bylo na hostiteli vypnuto. Zkontrolujte jeho nastavení."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminál hostitele skončil. Zavřete toto okno a otevřete ho znovu."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Vstup mohl být doručen jen částečně. Zkontrolujte výstup a relaci otevřete znovu. Neposílejte příkaz znovu naslepo."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Chyba terminálu. Zavřete relaci a otevřete ji znovu."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Výstup terminálu byl ztracen. Zavřete relaci a otevřete ji znovu."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Změnu velikosti terminálu se nepodařilo potvrdit."
+
+msgid "Connection ended."
+msgstr "Připojení skončilo."
+
+msgid "Terminal closed."
+msgstr "Terminál byl zavřen."
+
+msgid "Terminal communication error."
+msgstr "Chyba komunikace terminálu."
+
+msgid "Terminal connection was lost."
+msgstr "Připojení terminálu bylo ztraceno."
+
+msgid "Switch windows"
+msgstr "Přepnout okna"
+
+msgid "Privacy"
+msgstr "Soukromí"
+
+msgid "Two-way file transfer rate"
+msgstr "Rychlost obousměrného přenosu souborů"
+
+msgid "Toolbar command"
+msgstr "Příkaz panelu nástrojů"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Stav zakrytí obrazovky se nepodařilo potvrdit. Zkuste ho vypnout znovu."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Soukromí zapnuto: obrazovka hostitele je skrytá. Místní vstup je povolen"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Soukromí vypnuto: obrazovka hostitele je obnovena"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Soukromí zapnuto: obrazovka hostitele i místní vstup jsou chráněny"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Soukromí vypnuto: obrazovka i vstup hostitele jsou obnoveny"
+
+msgid "{action} applied"
+msgstr "{action}: použito"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: požadavek odeslán službě Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Soukromí používá jiné vzdálené připojení nebo se právě uvolňuje"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: předchozí příkaz se ještě zpracovává. Zkuste to za chvíli"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Režim soukromí je dostupný s účtem Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: hostitel to ve svém aktuálním prostředí nepodporuje"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del selhalo: zkontrolujte AirdeskService na hostiteli a zásadu Windows pro softwarovou SAS, která povoluje služby"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: na hostiteli se nepodařilo použít (zkontrolujte protokol hostitele)"
+
+msgid "Privacy mode is on"
+msgstr "Režim soukromí je zapnutý"
+
+msgid "Privacy mode is off"
+msgstr "Režim soukromí je vypnutý"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: příkaz se nepodařilo odeslat"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: čeká se na hostitele"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: žádná odpověď od hostitele. Zkontrolujte aktualizaci a připojení hostitele (použití nepotvrzeno)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Uložený režim zobrazení se nepodařilo použít, displej se otevírá v aktuálním režimu"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Změna režimu zobrazení hostitele selhala: zkontrolujte podporovaná rozlišení a obnovovací frekvence"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Na internetové trase má stream {fps} FPS a zobrazuje se při 240 FPS s interpolací 2×."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS je dostupných jen u připojení v místní síti (LAN), streamuje se při {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Tento displej běží na {hz} Hz, streamuje se při {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Na přepnutí displeje nepřišla odpověď, proto byla změna rozlišení zrušena. Vyberte ho znovu"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Před změnou kodeku, 4:4:4 nebo dekodéru zvolte 8bitové barvy a počkejte na potvrzení."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Softwarový dekodér není s tímto vykreslovačem dostupný"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Změna vykreslovače se použije po opětovném připojení"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Změna vykreslovače {renderer} se použije po opětovném připojení"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Hardwarové kódování není dostupné, kódování se přepnulo na CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Virtuální displej se nepodařilo aktivovat. V části Nastavení > Displeje zvolte Přidat displej."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Na vzdáleném počítači není nainstalováno AirDeskVDD. Jeho obrazovka se zobrazuje pomocí snímání GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD na vzdáleném počítači není dostupné. Jeho obrazovka se zobrazuje pomocí snímání GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Na vzdáleném počítači není nainstalováno AirDeskVDD"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Vzdálený počítač nepodporuje virtuální displeje"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Virtuální displej na vzdáleném počítači se nepodařilo změnit"
+
+msgid "Relative mouse mode"
+msgstr "Režim relativní myši"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: přepnout do absolutního režimu"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (nedostupné)"
+
+msgid "Custom {size}"
+msgstr "Vlastní {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automaticky"
+
+msgid "Default"
+msgstr "Výchozí"
+
+msgid "Display {index}"
+msgstr "Displej {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Odesílání schránky... {percent} %"
+
+msgid "No video signal"
+msgstr "Žádný video signál"
+
+msgid "Unlimited"
+msgstr "Neomezeno"
+
+msgid "Connecting..."
+msgstr "Připojování..."
+
+msgid "Host blocked this screen"
+msgstr "Hostitel tuto obrazovku zablokoval"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Aktuální způsob snímání místní soukromí nepodporuje"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Soukromí se uvolňuje. Zkuste to za chvíli"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Zapnutí soukromí vypršelo nebo bylo zrušeno"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nepodporovaný název souboru: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Nepodařilo se vytvořit identifikátor přenosu"
+
+msgid "File transfer encryption is not supported"
+msgstr "Šifrování přenosu souborů není podporováno"
+
+msgid "SHA-256 initialization failed"
+msgstr "Inicializace SHA-256 se nezdařila"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 není podporováno"
+
+msgid "SHA-256 calculation failed"
+msgstr "Výpočet SHA-256 se nezdařil"
+
+msgid "Not a valid absolute file path"
+msgstr "Neplatná absolutní cesta k souboru"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Symbolické odkazy a propojené složky nelze přenášet"
+
+msgid "Could not read the file"
+msgstr "Soubor se nepodařilo přečíst"
+
+msgid "The file changed during the transfer"
+msgstr "Soubor se během přenosu změnil"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Stejný přenos právě probíhá v jiném připojení"
+
+msgid "The file list is too large or empty"
+msgstr "Seznam souborů je příliš velký nebo prázdný"
+
+msgid "Invalid file size"
+msgstr "Neplatná velikost souboru"
+
+msgid "The file is too large"
+msgstr "Soubor je příliš velký"
+
+msgid "Invalid file information"
+msgstr "Neplatné informace o souboru"
+
+msgid "The total file size is too large"
+msgstr "Celková velikost souborů je příliš velká"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Duplicitní názvy souborů nebo názvy lišící se jen velikostí písmen"
+
+msgid "Invalid folder structure"
+msgstr "Neplatná struktura složek"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Připojení bylo ukončeno nebo přenos souborů není povolen"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Přenos souborů zrušen. Dalším odesláním budete pokračovat"
+
+msgid "Could not create a file transfer packet"
+msgstr "Nepodařilo se vytvořit paket přenosu souborů"
+
+msgid "No file transfer path is available"
+msgstr "Není k dispozici žádná cesta pro přenos souborů"
+
+msgid "The file transfer path is not responding"
+msgstr "Cesta pro přenos souborů neodpovídá"
+
+msgid "File reception cancelled"
+msgstr "Příjem souborů zrušen"
+
+msgid "The other PC could not save the file"
+msgstr "Druhý počítač soubor nedokázal uložit"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Čekání na potvrzení přijetí od druhého počítače bylo ukončeno. Dalším odesláním budete pokračovat"
+
+msgid "Could not save the received file to disk"
+msgstr "Přijatý soubor se nepodařilo uložit na disk"
+
+msgid "The file list is nested too deeply"
+msgstr "Seznam souborů je vnořen příliš hluboko"
+
+msgid "Invalid recovery identifier"
+msgstr "Neplatný identifikátor obnovení"
+
+msgid "The saved transfer information does not match"
+msgstr "Uložené informace o přenosu neodpovídají"
+
+msgid "Could not save the resume information"
+msgstr "Informace pro pokračování se nepodařilo uložit"
+
+msgid "Invalid partial file"
+msgstr "Neplatný částečný soubor"
+
+msgid "Invalid file index"
+msgstr "Neplatný index souboru"
+
+msgid "The file receive position does not match"
+msgstr "Pozice přijímání souboru neodpovídá"
+
+msgid "Could not open the partial file"
+msgstr "Částečný soubor se nepodařilo otevřít"
+
+msgid "Could not save the received file"
+msgstr "Přijatý soubor se nepodařilo uložit"
+
+msgid "Could not save an empty file"
+msgstr "Prázdný soubor se nepodařilo uložit"
+
+msgid "The file did not arrive completely"
+msgstr "Soubor nedorazil celý"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Ověření souboru se nezdařilo. Obnovíte ho dalším odesláním"
+
+msgid "The file list has not been verified yet"
+msgstr "Seznam souborů ještě nebyl ověřen"
+
+msgid "Some files are incomplete"
+msgstr "Některé soubory jsou neúplné"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Na tomto počítači už existuje soubor se stejným názvem po převodu"
+
+msgid "Could not create the received folder"
+msgstr "Složku pro přijaté soubory se nepodařilo vytvořit"
+
+msgid "Could not publish the received file"
+msgstr "Přijatý soubor se nepodařilo zpřístupnit"
+
+msgid "Could not deliver the received files"
+msgstr "Přijaté soubory se nepodařilo doručit"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Přijaté soubory se nepodařilo vložit do schránky"
+
+msgid "Another file transfer is in progress"
+msgstr "Probíhá jiný přenos souborů"
+
+msgid "The file list size or order is invalid"
+msgstr "Velikost nebo pořadí seznamu souborů není platné"
+
+msgid "Duplicate file list"
+msgstr "Duplicitní seznam souborů"
+
+msgid "Invalid restart request"
+msgstr "Neplatný požadavek na restart"
+
+msgid "Could not reset the partial file"
+msgstr "Částečný soubor se nepodařilo vynulovat"
+
+msgid "Invalid save confirmation position"
+msgstr "Neplatná pozice potvrzení uložení"
+
+msgid "Unsupported file transfer request"
+msgstr "Nepodporovaný požadavek na přenos souboru"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Fronta příjmu souborů je plná. Dalším odesláním budete pokračovat"
+
+msgid "Could not save the recovery identifier"
+msgstr "Identifikátor obnovení se nepodařilo uložit"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Uložený identifikátor obnovení není platný"
+
+msgid "A file transfer is already in progress"
+msgstr "Přenos souboru už probíhá"
+
+msgid "The file list is too large"
+msgstr "Seznam souborů je příliš velký"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Přenášet lze jen běžné soubory a složky"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Přenést lze až 10 000 souborů a složek"
+
+msgid "The source folder path changed"
+msgstr "Cesta ke zdrojové složce se změnila"
+
+msgid "Unsupported source name"
+msgstr "Nepodporovaný název zdroje"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Druhý počítač nahlásil neplatnou pozici pro pokračování"
+
+msgid "Could not open the file to send"
+msgstr "Soubor k odeslání se nepodařilo otevřít"
+
+msgid "Invalid save confirmation response"
+msgstr "Neplatná odpověď na potvrzení uložení"
+
+msgid "File transfer cancelled"
+msgstr "Přenos souboru byl zrušen"
+
+msgid "Invalid file save confirmation response"
+msgstr "Neplatná odpověď na potvrzení uložení souboru"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Pro přenos složek aktualizujte aplikaci na obou počítačích na nejnovější verzi"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Více než 10 souborů. Před odesláním je doporučujeme zabalit do ZIP. Vybráno: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Uloženo souborů a složek: {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Odesílání souborů…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Soubory odeslány. Starší verze nemusí uložení potvrdit · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Žádný přenos souborů nezačal. Zkontrolujte, že jsou na hostiteli zkopírované soubory."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Nenalezeny žádné soubory. Zkopírujte je na hostiteli a zkuste to znovu."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Schránku hostitele se nepodařilo přečíst. Zkopírujte soubory znovu a opakujte akci."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Hostitel nemá přístup ke zkopírovaným souborům. Zkontrolujte oprávnění souborů."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "V jednom přenosu vyberte nejvýše 256 souborů nebo složek."
+
+msgid "Sign in on the host and try again."
+msgstr "Přihlaste se na hostiteli a zkuste to znovu."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Hostitel nedokázal přenos souborů zahájit. Zkuste to znovu."
+
+msgid "Requested clipboard files from the host"
+msgstr "Od hostitele byly vyžádány soubory ze schránky"
+
+msgid "Could not request clipboard files"
+msgstr "Soubory ze schránky se nepodařilo vyžádat"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Schránku lze odeslat jen do připojeného vzdáleného počítače"
+
+msgid "The file transfer connection was closed"
+msgstr "Připojení pro přenos souborů bylo ukončeno"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Druhý počítač přenos složek nepodporuje. Zvolte Odeslat jako ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Soubory přijaty. Připraveny k vložení"
+
+msgid "Verifying received files…"
+msgstr "Ověřování přijatých souborů…"
+
+msgid "Receiving files…"
+msgstr "Přijímání souborů…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Potvrzování uložení na vzdáleném počítači… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Otevřít složku"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Nahrávání obrazovky vyžaduje Pro nebo vyšší"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Kontrola připojení soukromí vypršela"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Režim soukromí byl vypnut místně"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Zakrytí obrazovky se nepodařilo použít. Chyba Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Nepodařilo se potvrdit, že zakrytí obrazovky bylo odstraněno"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Nepodařilo se potvrdit, že zakrytí obrazovky bylo odstraněno: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Režim soukromí je dostupný při sdílení přes službu Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Operační systém tohoto hostitele nepodporuje místní soukromí obrazovky"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Připojení soukromí vypršelo, zakrytí obrazovky proto bylo odstraněno"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Soukromí bylo vypnuto, protože zakrytí obrazovky nešlo vyloučit ze snímání"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Pro zakrytí obrazovky není k dispozici žádný monitor"
+
+msgid "Could not create the screen cover window"
+msgstr "Okno pro zakrytí obrazovky se nepodařilo vytvořit"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Přihlašovací relace se změnila, zakrytí obrazovky proto bylo odstraněno"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Uspořádání monitorů se změnilo, zakrytí obrazovky proto bylo odstraněno"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Režim soukromí AirDesk\nSkryta jen obrazovka · vstup z klávesnice a myši povolen\nVypnutí: vypněte režim soukromí na vzdáleném panelu nástrojů"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del je dostupné jen u hostitelů spravovaných službou AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Zásada Windows pro softwarovou SAS musí povolovat služby"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del je podporováno jen u hostitelů se službou Windows"
+
+msgid "Allow remote file access"
+msgstr "Povolit vzdálený přístup k souborům"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk neměl přístup k: {folders}. Povolte tyto složky v části Nastavení systému → Soukromí a zabezpečení → Soubory a složky. Přístup k terminálu zůstává zapnutý, procházení souborů a příkazy mohou používat jen povolená umístění. Plný přístup k disku je volitelný pro další chráněná umístění a musíte ho zapnout sami v Nastavení systému."
+
+msgid "Files & Folders settings"
+msgstr "Nastavení Soubory a složky"
+
+msgid "Later"
+msgstr "Později"
+
+msgid "Full Disk Access settings"
+msgstr "Nastavení Plný přístup k disku"
+
+msgid "Permission needed for file transfer"
+msgstr "Pro přenos souborů je nutné oprávnění"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk odesílá a přijímá soubory přes složku Stažené soubory (Downloads/AirDesk). Povolte AirDesk přístup ke Stahování v části Nastavení systému → Soukromí a zabezpečení → Soubory a složky."
+
+msgid "Open settings"
+msgstr "Otevřít nastavení"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Nahlaste tento kód, fázi, ve které došlo k chybě, a podrobný důvod."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Zkontrolujte přihlašovací údaje a přihlaste se znovu."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Ověřte u vlastníka hostitele nastavení přístupu, úrovně a schvalování."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Zkontrolujte odpověď API a spojení se serverem AirDesk a zkuste to znovu."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Obnovte seznam počítačů a zkontrolujte, že je hostitel online a sdílí."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Požádejte vlastníka hostitele, aby zkontroloval žádost o připojení, a zkuste to znovu."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Zkuste to znovu, až bude vlastník hostitele moci žádost schválit."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Zaznamenejte důvod odpovědi a zkontrolujte, že jsou verze aplikace a serveru kompatibilní."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Otevřete ověřovací odkaz z e-mailu na tomto počítači ve stejné síti a pak se znovu přihlaste. Odkaz platí 15 minut."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Ověřovací e-mail se nepodařilo odeslat. Chvíli počkejte a přihlaste se znovu."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Chcete-li se připojovat k jiným počítačům, přihlaste se na tomto počítači znovu. Příchozí připojení zůstávají dostupná."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Platnost přihlášení vypršela. Přihlaste se znovu."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Zkontrolujte datum a čas tohoto počítače, synchronizujte systémové hodiny a zkuste to znovu."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Zkontrolujte na obou počítačích vyhledávání v LAN a výsledky STUN/NAT. Samotné selhání STUN neznamená, že je UDP blokováno."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Zkontrolujte na obou počítačích hostitele, trasu a pravidla firewallu pro UDP dané aplikace."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Pokus o přímé připojení UDP vypršel po sondách pro navázání spojení. Zkuste to znovu a porovnejte protokoly připojení a nastavení sítě obou zařízení. Vypršení neurčuje příčinu ani odpovědné zařízení."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Zkontrolujte u obou stran protokoly navazování spojení a identity a zkuste to znovu."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Ověřte identitu hostitele a autorizaci relace. Ověření certifikátu neobcházejte."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Zkontrolujte, který místní proces používá požadovaný port UDP, a zkuste to s volným portem."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Zkontrolujte, zda se hostitel nezastavil nebo se nezměnila některá ze sítí, a připojte se znovu."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Oprávnění vzdálené relace vypršelo nebo bylo zrušeno. Znovu se připojte, aby se přístup ověřil."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "V podrobném důvodu zkontrolujte ovladač GPU klienta a vykreslovací backend."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Zkontrolujte běhové prostředí kodeků klienta a podporu GPU. Zkuste podporovaný kodek a formát pixelů."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Na hostiteli zkontrolujte vybraný displej, oprávnění ke snímání obrazovky a backend snímání."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Zkontrolujte běhové prostředí a ovladač kodéru hostitele. Zkuste to s podporovaným rozlišením, kodekem a nastavením HDR."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Zkontrolujte ovladač VDD hostitele, topologii displejů a potvrzení ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Porovnejte počítadla snímání, kódování a odesílání hostitele s počítadly příjmu klienta."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Na klientovi zkontrolujte ztrátu paketů, sestavování snímků a počítadla zastaralých snímků."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Porovnejte počítadla sestavených a dekódovaných snímků a prověřte chybu dekodéru."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Zkontrolujte počítadla vykreslených snímků, okno klienta a chyby zobrazování přes GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Zkontrolujte výběr zvukového zařízení, oprávnění a chybu snímání nebo přehrávání."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Zkontrolujte oprávnění vstupu a pomocný proces interaktivního vstupu hostitele."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Zkontrolujte ovladač ViGEmBus hostitele a výsledek připojení virtuálního ovladače."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Udělte v nastavení systému oprávnění uvedené v důvodu a zkuste to znovu."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Zkontrolujte, že je k dispozici nainstalovaný spustitelný soubor a běhové soubory."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Shromážděte protokol podřízeného procesu a hlášení o pádu. Poslední fáze je jen pozorování."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Prověřte poslední fázi a její počítadla. Před dalším pokusem zkontrolujte podřízený proces."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Zkontrolujte hodnotu nastavení, podporu zařízení a potvrzení hostitele."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Zkontrolujte místo v úložišti a přístup ke složce se stavem AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Zkontrolujte protokol služby nebo procesu hostitele a komponentu, jejíž spuštění selhalo."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Fáze neuvedena"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Spuštění vzdáleného okna"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Ověření přihlášení"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Vyhledání hostitele"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Zjišťování síťové trasy"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Autorizace relace serverem"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Schválení hostitelem"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Ověření identity hostitele"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Přímé připojení UDP / zabezpečené navázání spojení"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Inicializace vzdáleného okna"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Inicializace videodekodéru"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Inicializace zvuku"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Inicializace vstupu"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Výběr virtuálního displeje"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "První videopaket"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Sestavování snímků videa"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "První dekódovaný snímek"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Zobrazení prvního snímku"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Streamování"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Odesílání protokolů vyžaduje adresu API přes HTTPS. Zkontrolujte konfiguraci serveru."
+
+msgid "Check your sign-in and try again."
+msgstr "Zkontrolujte přihlášení a zkuste to znovu."
+
+msgid "Too many reports. Please try again later."
+msgstr "Příliš mnoho hlášení. Zkuste to později."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Nahrávaná data jsou příliš velká. Zavřete tento dialog a připravte nové hlášení."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Server nedokázal ověřit toto hlášení nebo verzi souhlasu. Aktualizujte aplikaci a zkuste to znovu."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Odesílání protokolů není na tomto serveru dostupné. Zkuste to později."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Doručení se nepodařilo potvrdit. Zkontrolujte připojení a zkuste to znovu. Hlášení už mohlo dorazit."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Nenalezeny žádné protokoly aplikace. Vyvolejte problém znovu a otevřete tento dialog."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Protokoly se nepodařilo připravit. Zavřete tento dialog a zkuste to znovu."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Prohlížeč se nepodařilo otevřít. Přejděte na {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Popis musí mít nejvýše 1 000 bajtů v UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Protokoly překračují limit nahrávání."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Data podpory se nepodařilo uložit.\n\nPřesuňte přenosný soubor do běžné zapisovatelné složky, například na plochu, a spusťte ho znovu. Pokud potíže přetrvají, sdělte podpoře ukončovací kód níže."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support už z této složky běží.\n\nVraťte se do jeho otevřeného okna. Chcete-li ho restartovat, nejprve běžící program v tom okně ukončete a pak ho spusťte znovu."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "V AirDesk Support došlo k neočekávané chybě.\n\nZavřete toto okno a spusťte AirDesk Support znovu. Pokud potíže přetrvají, sdělte podpoře ukončovací kód níže."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support se nepodařilo spustit.\n\nZavřete toto okno, stáhněte přenosný soubor znovu z oficiálního webu a spusťte ho. Pokud potíže přetrvají, sdělte podpoře ukončovací kód níže."
+
+msgid "Exit code: {code}"
+msgstr "Ukončovací kód: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Připojení k hostiteli skončilo"
+
+msgid "Product feature approval is turned off."
+msgstr "Schvalování funkcí produktu je vypnuté."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklama · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Zjistit více  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklama"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Zadejte devítimístné číslo AirDesk."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Číslo nebylo nalezeno nebo nemáte oprávnění se připojit."
+
+msgid "Computer not found."
+msgstr "Počítač nenalezen."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Hostitel nedokáže posílat video s touto snímkovou frekvencí, aktuální frekvence se zachová"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Hostitel nedokáže posílat video s požadovanou snímkovou frekvencí, použije se nižší"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Tato snímková frekvence vyžaduje Pro u každého klienta, aktuální frekvence se zachová"
+
+msgid "Allow AirDesk"
+msgstr "Povolit AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Přetáhněte AirDesk do seznamu"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Přetáhněte ikonu do seznamu aplikací v Nastavení systému a pak zapněte její přepínač."
+
+msgid "More options"
+msgstr "Další možnosti"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Režim Automaticky vybere kodek, který obě zařízení podporují hardwarově: HEVC, pak AV1, pak H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automaticky"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Vyp.: obnovovací frekvence displeje musí být aspoň 2× FPS streamu"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Vyp.: video je větší než 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Vyp.: vyžaduje 8bitové SDR video"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Vyp.: FPS streamu musí být 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "Vyp.: hodiny displeje nejsou k dispozici"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Vzdálený počítač přepíná na plochu přihlášeného uživatele. Probíhá opětovné připojování..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Až 4× FPS streamu"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "Nejvýše 4K · 8bitové SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Vyp.: video je větší než 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Používá LS1, dokud ho ovladač nepřijme"
+
+msgid "Not allowed on this computer:"
+msgstr "Na tomto počítači nepovoleno:"
+
+msgid "keyboard and mouse"
+msgstr "klávesnice a myš"
+
+msgid "audio"
+msgstr "zvuk"
+
+msgid "clipboard"
+msgstr "schránka"
+
+msgid "file transfer"
+msgstr "přenos souborů"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Některé položky se nepodařilo smazat. Obnovením zobrazíte, co zůstalo."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Položku se nepodařilo smazat. Může být otevřená v jiném programu."
+
+msgid "This folder has too many items for this action."
+msgstr "Tato složka má pro tuto akci příliš mnoho položek."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Chcete-li použít tuto akci, aktualizujte AirDesk na hostiteli."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Tento soubor není textový a nelze ho upravit."
+
+msgid "This file's text encoding is not supported."
+msgstr "Kódování textu tohoto souboru není podporováno."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Soubory větší než 64 MiB nelze upravovat."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Některé znaky nelze v kódování tohoto souboru uložit."
+
+msgid "Choose a file."
+msgstr "Vyberte soubor."
+
+msgid "Deleting…"
+msgstr "Mazání…"
+
+msgid "Deleted"
+msgstr "Smazáno"
+
+msgid "Deleted {count} items"
+msgstr "Smazáno položek: {count}"
+
+msgid "Duplicating…"
+msgstr "Duplikování…"
+
+msgid "Duplicated as {name}"
+msgstr "Duplikováno jako {name}"
+
+msgid "Opening…"
+msgstr "Otevírání…"
+
+msgid "Saving…"
+msgstr "Ukládání…"
+
+msgid "Saved"
+msgstr "Uloženo"
+
+msgid "Another file operation is running."
+msgstr "Probíhá jiná operace se soubory."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Řádek {line}/{lines}, sloupec {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Vyrovnávací paměť vyjmutého textu je prázdná"
+
+msgid "Nothing to undo"
+msgstr "Není co vrátit zpět"
+
+msgid "Nothing to redo"
+msgstr "Není co provést znovu"
+
+msgid "Not found"
+msgstr "Nenalezeno"
+
+msgid "Replaced {count} occurrences"
+msgstr "Počet nahrazených výskytů: {count}"
+
+msgid "Enter a line number"
+msgstr "Zadejte číslo řádku"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Soubory odešlete přetažením na panel vzdáleného počítače."
+
+msgid "Remote computer"
+msgstr "Vzdálený počítač"
+
+msgid "This computer"
+msgstr "Tento počítač"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Oprávnění správce bylo zamítnuto. Nastavení probouzení se nezměnilo."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows nastavení probouzení stále používá. Za chvíli to zkontrolujte znovu."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Nastavení probouzení se nepodařilo změnit. Zkuste to znovu nebo je zapněte ve Správci zařízení."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Oprávnění správce bylo zamítnuto. Služba se nezměnila."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Oprávnění bylo zamítnuto. Spouštění po přihlášení se nezměnilo."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Službu AirDesk se nepodařilo nainstalovat. Zkuste to znovu nebo přeinstalujte AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Službu AirDesk se nepodařilo odebrat. Zkuste to znovu."
+
+msgid "Could not change start on login."
+msgstr "Spouštění po přihlášení se nepodařilo změnit."
+
+msgid "AirDesk service installed"
+msgstr "Služba AirDesk nainstalována"
+
+msgid "AirDesk service removed"
+msgstr "Služba AirDesk odebrána"
+
+msgid "Start on login turned on"
+msgstr "Spouštění po přihlášení zapnuto"
+
+msgid "Start on login turned off"
+msgstr "Spouštění po přihlášení vypnuto"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Oprávnění správce Windows bylo zamítnuto, takže aktualizace se nenainstalovala. AirDesk se znovu nezeptá, dokud nezvolíte Zkusit znovu nebo AirDesk nerestartujete."
+
+msgid "This computer is already online."
+msgstr "Tento počítač už je online."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Žádost o probuzení doručena zařízení s AirDesk. Po spuštění zkontrolujte stav počítače."
+
+msgid "Last device activity"
+msgstr "Poslední aktivita zařízení"
+
+msgid "Remote boot"
+msgstr "Vzdálené spuštění"
+
+msgid "Unknown"
+msgstr "Neznámé"
+
+msgid "{ext} file"
+msgstr "Soubor {ext}"
+
+msgid "{count} items"
+msgstr "Počet položek: {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Soubory: {files}, složky: {folders}. Celková velikost: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Vzdálený počítač zablokoval přístup k této složce. Na Macu povolte AirDesk na daném počítači v části Nastavení systému → Soukromí a zabezpečení → Soubory a složky (nebo Plný přístup k disku)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS zablokoval přístup k této složce. Povolte AirDesk v části Nastavení systému → Soukromí a zabezpečení → Soubory a složky (nebo Plný přístup k disku) a obnovte."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Přístup k této složce byl na tomto počítači odepřen."
+
+msgid "CCTV view"
+msgstr "Zobrazení CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Ukončit zobrazení CCTV"
+
+msgid "{count} computers"
+msgstr "Počet počítačů: {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Služba sdílení USB není dostupná."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Zkontrolujte exportér USB/IP na tomto počítači."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Na tomto počítači nejsou sdílena žádná zařízení USB."
+
+msgid "Share a device, then search again."
+msgstr "Sdílejte zařízení a pak hledejte znovu."
+
+msgid "Shared on this PC"
+msgstr "Sdíleno na tomto počítači"
+
+msgid "Shared on the remote PC"
+msgstr "Sdíleno na vzdáleném počítači"
+
+msgid "Send to remote"
+msgstr "Poslat do vzdáleného"
+
+msgid "Use on this PC"
+msgstr "Použít na tomto počítači"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Vzdálený příjem USB není dostupný."
+
+msgid "Searching the remote PC…"
+msgstr "Prohledávání vzdáleného počítače…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Vzdálené sdílení USB není dostupné."
+
+msgid "Search to check the remote PC."
+msgstr "Vyhledáním zkontrolujete vzdálený počítač."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Na vzdáleném počítači nejsou sdílena žádná zařízení USB."
+
+msgid "Other USB devices on this PC"
+msgstr "Další zařízení USB na tomto počítači"
+
+msgid "This PC"
+msgstr "Tento počítač"
+
+msgid "Remote PC"
+msgstr "Vzdálený počítač"
+
+msgid "Searching this PC…"
+msgstr "Prohledávání tohoto počítače…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Další zařízení USB na vzdáleném počítači"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Odemkněte na vzdáleném počítači plochu Windows."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Vzdálené USB vyžaduje oprávnění vstupu a přenosu souborů."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Vzdálený počítač nepodporuje vyhledávání zařízení USB."
+
+msgid "Remote USB search timed out."
+msgstr "Vyhledávání vzdáleného USB vypršelo."
+
+msgid "Remote USB search failed."
+msgstr "Vyhledávání vzdáleného USB selhalo."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Připojená zařízení vyžadují na vzdáleném počítači novější AirDesk."
+
+msgid "Share a device locally to send it."
+msgstr "Chcete-li zařízení poslat, sdílejte ho místně."
+
+msgid "{count} more USB devices"
+msgstr "Další zařízení USB: {count}"
+
+msgid "USB devices"
+msgstr "Zařízení USB"
+
+msgid "USB device"
+msgstr "Zařízení USB"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Forwarding"
+msgstr "Přesměrovává se"
+
+msgid "Release device"
+msgstr "Uvolnit zařízení"
+
+msgid "This PC → Remote PC"
+msgstr "Tento počítač → Vzdálený počítač"
+
+msgid "Remote PC → This PC"
+msgstr "Vzdálený počítač → Tento počítač"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Obnovením zkontrolujete zařízení USB na tomto počítači."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Obnovením zkontrolujete zařízení USB na vzdáleném počítači."
+
+msgid "Share a device, then refresh."
+msgstr "Sdílejte zařízení a pak obnovte."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Pokud chybí, nainstalujte na tomto počítači USB/IP."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Pokud chybí, nainstalujte na vzdáleném počítači USB/IP."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Nastavení → Hostování → Nainstalovat USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Dočasné sdílení zapnete po kontrole USB/IP na tomto počítači v části Nastavení → Hostování."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Přijímající počítač potřebuje USB/IP."
+
+msgid "Share and send"
+msgstr "Sdílet a poslat"
+
+msgid "Not shared"
+msgstr "Nesdíleno"
+
+msgid "Preparing USB device…"
+msgstr "Příprava zařízení USB…"
+
+msgid "Reconnect this session"
+msgstr "Znovu připojit tuto relaci"
+
+msgid "Reconnecting"
+msgstr "Opětovné připojování"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Požádejte vlastníka, aby zařízení sdílel na vzdáleném počítači."
+
+msgid "USB permissions required."
+msgstr "Vyžadují se oprávnění pro USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Vstup, klávesnice, myš a přenos souborů"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Send as mic"
+msgstr "Poslat jako mikrofon"
+
+msgid "The whole USB device moves."
+msgstr "Přesune se celé zařízení USB."
+
+msgid "Sets the remote default input."
+msgstr "Nastaví vzdálený výchozí vstup."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Mikrofon USB připojen jako vzdálený výchozí vstup."
+
+msgid "Share microphone"
+msgstr "Sdílet mikrofon"
+
+msgid "Stop sharing microphone"
+msgstr "Ukončit sdílení mikrofonu"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Tento mikrofon se sdílí se vzdáleným počítačem."
+
+msgid "Microphone sharing stopped."
+msgstr "Sdílení mikrofonu ukončeno."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Zkontrolujte příjem mikrofonu na hostiteli. Windows vyžaduje AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Chcete-li sdílet mikrofon, aktualizujte AirDesk na hostiteli."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Sdílení mikrofonu vyžaduje oprávnění ke zvuku."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Zkontrolujte mikrofon a oprávnění v nastavení soukromí."
+
+msgid "Checking the remote microphone…"
+msgstr "Kontrola vzdáleného mikrofonu…"
+
+msgid "Host microphone unavailable"
+msgstr "Mikrofon hostitele není dostupný"
+
+msgid "Host microphone ready"
+msgstr "Mikrofon hostitele je připraven"
+
+msgid "USB audio"
+msgstr "Zvuk USB"
+
+msgid "USB/IP setup required"
+msgstr "Vyžaduje instalaci USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Výběrem zařízení nastavíte na tomto počítači USB/IP."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Nastavit USB/IP a sdílet toto zařízení?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk se schválením správce otevře instalaci USB/IP a pak toto zařízení sdílí. Instalace může restartovat rozbočovače USB a přepnout službu sdílení na spouštění na vyžádání."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Všechny zvukové funkce se přesunou společně. Pokud se mikrofon nevybere automaticky, vyberte ho na vzdáleném počítači v části Zvuk → Vstup."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Sdílení USB skončí odpojením této relace. Při vzdáleném používání zařízení není místně dostupné."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Zvuk USB připojen. Na vzdáleném počítači vyberte mikrofon v části Zvuk → Vstup."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk nemohl ověřit usbipd-win 5.3.0. Zkontrolujte jeho verzi, podpis a instalační složku."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Instalaci USB/IP dokončíte restartováním Windows."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Řízení aplikací Windows zablokovalo instalaci USB/IP. Obraťte se na správce."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Instalace USB/IP selhala. Zkontrolujte USB/IP v části Nastavení → Hostování."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Dočasné sdílení USB je stále vypnuté. Ukončete ostatní připojení USB/IP a zkontrolujte nastavení služby a firewallu."
+
+msgid "Device"
+msgstr "Zařízení"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Toto zařízení zůstane sdílené i po skončení relace. Mohou k němu přistupovat i další počítače, které dosáhnou na službu USB/IP. Při vzdáleném používání zařízení není místně dostupné."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Chcete-li sdílení ukončit, ověřte ID sběrnice pomocí usbipd list a spusťte tento příkaz jako správce:"
+
+msgid "USB sharing was cancelled."
+msgstr "Sdílení USB bylo zrušeno."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Zařízení USB se změnilo. Obnovte seznam a zkuste to znovu."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Sdílení USB selhalo. Zkontrolujte službu USB/IP a obnovte seznam."
+
+msgid "This USB device is already in use"
+msgstr "Toto zařízení USB se už používá"
+
+msgid "The host USB connection limit was reached"
+msgstr "Byl dosažen limit připojení USB hostitele"
+
+msgid "This USB session is already open"
+msgstr "Tato relace USB je už otevřená"
+
+msgid "The USB device check timed out"
+msgstr "Kontrola zařízení USB vypršela"
+
+msgid "USB/IP device check could not start"
+msgstr "Kontrolu zařízení USB/IP se nepodařilo spustit"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Zkontrolujte USB/IP na přijímajícím počítači a obnovte seznam."
+
+msgid "USB device connection stopped"
+msgstr "Připojení zařízení USB bylo ukončeno"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Zařízení USB se nepodařilo znovu připojit. Obnovte seznam a zkuste to znovu."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Žádost o sdílení USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Žádost zkontrolujte v hlavním okně AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Je nutné nastavit mikrofon"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Chcete-li přijímat zvuk z mikrofonu, nainstalujte ovladač USB/IP z hlavního okna AirDesk."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Chybí přijímací ovladač USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Chcete-li přijímat zařízení USB, otevřete hlavní okno AirDesk a nainstalujte ovladač."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Sdílení USB"
+
+msgid "The USB share request was not approved."
+msgstr "Žádost o sdílení USB nebyla schválena."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Vzdálené zařízení USB se nepodařilo připojit. Zkontrolujte nabídku USB v AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Vyžádáno připojení zařízení USB"
+
+msgid "USB device disconnected"
+msgstr "Zařízení USB odpojeno"
+
+msgid "USB device connected"
+msgstr "Zařízení USB připojeno"
+
+msgid "USB device connection timed out"
+msgstr "Připojení zařízení USB vypršelo"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Chcete-li připojit další, odpojte některé připojené zařízení USB"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Vyhledejte znovu, toto zařízení USB už pod tímto ID sdíleno není"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP vyžaduje členství Pro a povolenou klávesnici, myš a přenos souborů"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Export USB/IP vyžaduje aktivní plochu Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "Export USB/IP už není dostupný"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP není připraveno"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Toto zařízení USB je už připojené nebo se připojuje"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Počkejte, až se dokončí odpojení předchozího zařízení USB"
+
+msgid "Administrator permission was declined."
+msgstr "Oprávnění správce bylo zamítnuto."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Přijímající počítač se nepodařilo identifikovat."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Sdílení může být stále zapnuté. Zkontrolujte seznam zařízení USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Přesměrování zrušeno. Zkontrolujte, zda je sdílení USB stále zapnuté."
+
+msgid "Remote volume"
+msgstr "Vzdálená hlasitost"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Posunout nahoru"
+
+msgid "Scroll down"
+msgstr "Posunout dolů"
+
+msgid "Menu"
+msgstr "Nabídka"
+
+msgid "Show"
+msgstr "Zobrazit"
+
+msgid "Absolute mouse mode"
+msgstr "Režim absolutní myši"
+
+msgid "Automatic"
+msgstr "Automaticky"
+
+msgid "Exit fullscreen"
+msgstr "Ukončit celou obrazovku"
+
+msgid "Hide log"
+msgstr "Skrýt protokol"
+
+msgid "Hide toolbar"
+msgstr "Skrýt panel nástrojů"
+
+msgid "Keyboard and navigation"
+msgstr "Klávesnice a navigace"
+
+msgid "Next"
+msgstr "Další"
+
+msgid "Previous"
+msgstr "Předchozí"
+
+msgid "Recent apps"
+msgstr "Nedávné aplikace"
+
+msgid "Refresh Android screen"
+msgstr "Obnovit obrazovku Android"
+
+msgid "Show all windows"
+msgstr "Zobrazit všechna okna"
+
+msgid "Source size"
+msgstr "Velikost zdroje"
+
+msgid "Stream resolution"
+msgstr "Rozlišení streamu"
+
+msgid "Host video total"
+msgstr "Video hostitele celkem"
+
+msgid "Host capture"
+msgstr "Snímání na hostiteli"
+
+msgid "Host encode"
+msgstr "Kódování na hostiteli"
+
+msgid "Host video frame time"
+msgstr "Doba snímku videa hostitele"
+
+msgid "Client video total"
+msgstr "Video klienta celkem"
+
+msgid "Client decode"
+msgstr "Dekódování na klientovi"
+
+msgid "Client video frame time"
+msgstr "Doba snímku videa klienta"
+
+msgid "Network latency"
+msgstr "Latence sítě"
+
+msgid "Host audio total"
+msgstr "Zvuk hostitele celkem"
+
+msgid "Host audio encode"
+msgstr "Kódování zvuku na hostiteli"
+
+msgid "Host audio frame time"
+msgstr "Doba zvukového rámce hostitele"
+
+msgid "Client audio total"
+msgstr "Zvuk klienta celkem"
+
+msgid "Client audio decode"
+msgstr "Dekódování zvuku na klientovi"
+
+msgid "Client audio frame time"
+msgstr "Doba zvukového rámce klienta"
+
+msgid "AirDesk packet metrics"
+msgstr "Metriky paketů AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Požádat o tisk PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Vyberte PDF k vytištění na {host}"
+
+msgid "Send to remote printer"
+msgstr "Poslat na vzdálenou tiskárnu"
+
+msgid "PDF documents"
+msgstr "Dokumenty PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Neplatné nebo změněné PDF. Vyberte místní PDF do 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Tisková úloha PDF už probíhá."
+
+msgid "Could not open the PDF chooser."
+msgstr "Výběr PDF se nepodařilo otevřít."
+
+msgid "PDF print request queued."
+msgstr "Požadavek na tisk PDF zařazen do fronty."
+
+msgid "PDF print request failed."
+msgstr "Požadavek na tisk PDF selhal."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Vzdálený tisk není pro tuto relaci dostupný."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Vzdálené PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF odesláno do tiskového portálu hostitele."
+
+msgid "Printing was cancelled on the host."
+msgstr "Tisk byl na hostiteli zrušen."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Odeslání PDF k tisku nepotvrzeno. Před dalším pokusem zkontrolujte tiskovou frontu hostitele."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF předáno tiskové obsluze hostitele."
+
+msgid "No PDF was selected."
+msgstr "Nebylo vybráno žádné PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF uloženo na hostiteli. Tisk nezačal."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Snímek obrazovky uložen: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Snímek obrazovky se nezdařil: aktuální snímek nelze zachytit"
+
+msgid "Could not save the screenshot."
+msgstr "Snímek obrazovky se nepodařilo uložit."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Uložený snímek obrazovky se nepodařilo ověřit."
+
+msgid "Could not save the screenshot details."
+msgstr "Podrobnosti o snímku obrazovky se nepodařilo uložit."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Snímek obrazovky se nepodařilo zkopírovat do schránky."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Snímek obrazovky zkopírován do schránky"
+
+msgid "Could not open the captures folder."
+msgstr "Složku záznamů se nepodařilo otevřít."
+
+msgid "Captures folder opened"
+msgstr "Složka záznamů otevřena"
+
+msgid "Recording started: {folder}"
+msgstr "Nahrávání začalo: {folder}"
+
+msgid "Recording stopped"
+msgstr "Nahrávání zastaveno"
+
+msgid "Recording disabled by host policy"
+msgstr "Nahrávání zakázáno zásadou hostitele"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Nahrávání zastaveno: překročen limit místa na disku"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Nahrávání zastaveno: snímek se nepodařilo uložit"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Nahrávání zastaveno: videosoubor se nepodařilo zapsat"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Vzdálený vstup není dostupný. Zkontrolujte přístup tohoto účtu k /dev/uinput. AirDesk to zkouší znovu každých 5 sekund."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Vzdálený vstup není dostupný. Zkontrolujte, že je načten modul uinput. AirDesk to zkouší znovu každých 5 sekund."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Vzdálený vstup není dostupný. Zkontrolujte přístup k displeji X11. AirDesk to zkouší znovu každých 5 sekund."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Vzdálený vstup není dostupný. AirDesk to zkouší znovu každých 5 sekund."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Tato metoda vzdáleného vstupu není dostupná. Zkontrolujte nastavení vstupu a nainstalované sestavení."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Přetažené položky nelze odeslat: vyberte nejvýše 256 souborů s platnými cestami."
+
+msgid "Unable to read the dropped file path."
+msgstr "Cestu přetaženého souboru nelze přečíst."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "pro přehled monitorů je nutná připojená relace Pro z počítače"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "hostitel nepotvrdil podporu přehledu monitorů"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Velikost zdroje přehledu monitorů není k dispozici"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Počkejte, až předchozí přehled monitorů obnoví svůj stream"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Před otevřením přehledu monitorů počkejte na dokončení aktuální změny displeje"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Obnovení streamu po přehledu monitorů vypršelo, uložená nastavení byla zachována"
+
+msgid "Monitor overview source request timed out"
+msgstr "Žádost o zdroj přehledu monitorů vypršela"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Obnovení streamu po přehledu monitorů selhalo: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Přehled monitorů nedokázal obnovit stream, uložená nastavení byla zachována"
+
+msgid "Monitor overview window is not ready"
+msgstr "Okno přehledu monitorů není připraveno"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Před otevřením přehledu monitorů počkejte na první snímek videa"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Vstup přehledu monitorů se nepodařilo inicializovat"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Stream přehledu monitorů selhal: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Přehled monitorů čeká, až hostitel obnoví stream"
+
+msgid "No video"
+msgstr "Žádné video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Sdílení obrazovky nebylo schváleno. Odpojte všechny vzdálené relace, znovu se připojte a povolte sdílení na tomto počítači."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Sdílení obrazovky skončilo. Odpojte všechny vzdálené relace a znovu se připojte, abyste o sdílení požádali znovu."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Žádost o sdílení obrazovky vypršela. Odpojte všechny vzdálené relace a znovu se připojte."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Sdílení okna není dostupné. Zkontrolujte, zda vaše desktopové prostředí podporuje sdílení jednoho okna."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Sdílení obrazovky není dostupné. Zkontrolujte službu sdílení plochy, pak odpojte všechny vzdálené relace a znovu se připojte."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Uloženo do Downloads/AirDesk. Schránka se nezměnila."
+
+msgid "Client GPU display"
+msgstr "Zobrazování na GPU klienta"
+
+msgid "Current / limit"
+msgstr "Aktuální / limit"
+
+msgid "Pending data"
+msgstr "Čekající data"
+
+msgid "In flight"
+msgstr "Na cestě"
+
+msgid "Packet loss"
+msgstr "Ztráta paketů"
+
+msgid "Sent / received"
+msgstr "Odesláno / přijato"
+
+msgid "Save logs here"
+msgstr "Uložit protokoly sem"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Protokoly se nepodařilo uložit. Vyberte soukromou složku, kterou vlastníte."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Ze vzdáleného počítače dorazilo PDF."
+
+msgid "Print on this computer…"
+msgstr "Vytisknout na tomto počítači…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF odesláno do místního tiskového portálu."
+
+msgid "Local printing was cancelled."
+msgstr "Místní tisk byl zrušen."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Odeslání k tisku nepotvrzeno. Před dalším pokusem zkontrolujte místní tiskovou frontu."
+
+msgid "USB forwarding unavailable"
+msgstr "Přesměrování USB není dostupné"
+
+msgid "USB list unavailable"
+msgstr "Seznam USB není dostupný"
+
+msgid "No local USB devices"
+msgstr "Žádná místní zařízení USB"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Nastavení → USB/IP → Nainstalovat USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Dočasné sdílení zapnete na tomto počítači v části Nastavení → USB/IP."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Instalace USB/IP se nezdařila. Zkontrolujte stav v části Nastavení → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Doručení se nepodařilo potvrdit"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Před dalším odesláním zkontrolujte Downloads/AirDesk na vzdáleném počítači."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Obr"
+
+msgid "Screen"
+msgstr "Obrazovka"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "P"
+
+msgid "Front"
+msgstr "Přední"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Z"
+
+msgid "Rear"
+msgstr "Zadní"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Zpět"
+
+msgid "Refresh video"
+msgstr "Obnovit video"
+
+msgid "View only"
+msgstr "Jen zobrazení"
+
+msgid "Select a text field before typing."
+msgstr "Před psaním vyberte textové pole."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Text se odešle po potvrzení na vašem Macu."
+
+msgid "Two-way transfer limit"
+msgstr "Limit obousměrného přenosu"
+
+msgid "File transfer limit"
+msgstr "Limit přenosu souborů"
+
+msgid "Remote printing for this session"
+msgstr "Vzdálený tisk pro tuto relaci"
+
+msgid "Allow automatic local printing"
+msgstr "Povolit automatický místní tisk"
+
+msgid "Video source"
+msgstr "Zdroj videa"
+
+msgid "Front camera"
+msgstr "Přední fotoaparát"
+
+msgid "Rear camera"
+msgstr "Zadní fotoaparát"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Vzdálený vstup je pozastaven. Vraťte se na hostiteli na plochu Windows."
+
+msgid "The Windows desktop is active again."
+msgstr "Plocha Windows je opět aktivní."
+
+msgid "The stream resolution change got no response."
+msgstr "Na změnu rozlišení streamu nepřišla žádná odpověď."
+
+msgid "Could not change the stream resolution."
+msgstr "Rozlišení streamu se nepodařilo změnit."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Režim myši na gamepadu je zapnutý"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Režim myši na gamepadu je vypnutý"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Video se nepodařilo přepnout. Zkontrolujte oprávnění a dostupnost fotoaparátu telefonu."
+
+msgid "Reboot PC"
+msgstr "Restartovat PC"
+
+msgid "Restart remote PC"
+msgstr "Restartovat vzdálený počítač"
+
+msgid "Running tasks will be closed."
+msgstr "Spuštěné úlohy budou ukončeny."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Doba používání se během restartu dál počítá."
+
+msgid "Restart and reconnect"
+msgstr "Restartovat a znovu připojit"
+
+msgid "Re:PC remote screen"
+msgstr "Vzdálená obrazovka Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Povolit vzdálenému uživateli spouštět v této relaci příkazy správce?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Klikněte na tomto počítači na Povolit nebo na jeho klávesnici stiskněte F8. Windows si vyžádá schválení správce."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Pokud připojení stále selhává, jedna ze sítí možná nepovoluje přímá připojení: zkuste jinou síť, například hotspot z telefonu, nebo na routeru zapněte IPv6 či UPnP."

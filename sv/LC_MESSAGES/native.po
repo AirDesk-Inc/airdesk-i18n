@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Bekräftar utdata"
+
+msgid "10-bit applied"
+msgstr "10-bit tillämpat"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Uppdatera värdappen för att använda 10-bit."
+
+msgid "Checking both devices"
+msgstr "Kontrollerar båda enheterna"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Välj först HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Den här enheten kan inte avkoda eller visa 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Värden kan inte koda 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit är inte tillgängligt på den här anslutningen."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit tillämpades inte · välj för att försöka igen."
+
+msgid "Current output: 8-bit"
+msgstr "Aktuell utdata: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Väntar på videoutdata"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Waiting"
+msgstr "Väntar"
+
+msgid "Experimental"
+msgstr "Experimentell"
+
+msgid "Upscaling"
+msgstr "Uppskalning"
+
+msgid "Only when window > video size"
+msgstr "Endast när fönstret är större än videon"
+
+msgid "Frame interpolation"
+msgstr "Bildruteinterpolering"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Skärmens uppdatering måste överstiga strömmens FPS"
+
+msgid "Up to 2× stream FPS"
+msgstr "Upp till 2× strömmens FPS"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Kräver en källa med 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Väntar vid en mestadels stillastående skärm"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p eller lägre · 8-bitars SDR"
+
+msgid "May add display latency."
+msgstr "Kan öka skärmlatensen."
+
+msgid "Color format"
+msgstr "Färgformat"
+
+msgid "Unavailable"
+msgstr "Inte tillgänglig"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 kräver maskinvarustöd på båda sidor."
+
+msgid "Color depth"
+msgstr "Färgdjup"
+
+msgid "8-bit color"
+msgstr "8-bitars färg"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bitars färg (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Skärmen kunde inte använda ditt föredragna färgformat. Bytte till 8-bitars 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Skärmen strömmar i 8-bitars 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Det gick inte att växla till skärmen i 8-bitars 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Det gick inte att växla till den här skärmen."
+
+msgid "Pending"
+msgstr "Väntar"
+
+msgid "Applied"
+msgstr "Tillämpad"
+
+msgid "Requested"
+msgstr "Begärd"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Båda enheterna · endast HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Välj 8-bit innan du byter kodek eller 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Ta emot filer från urklipp"
+
+msgid "Connected team members"
+msgstr "Anslutna teammedlemmar"
+
+msgid "This connection has no team context"
+msgstr "Anslutningen har inget teamsammanhang"
+
+msgid "No other team members are connected"
+msgstr "Inga andra teammedlemmar är anslutna"
+
+msgid " · Overview"
+msgstr " · Översikt"
+
+msgid "Back"
+msgstr "Tillbaka"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Anpassa"
+
+msgid "Fit to view"
+msgstr "Anpassa till vyn"
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Close overview"
+msgstr "Stäng översikten"
+
+msgid "Display"
+msgstr "Skärm"
+
+msgid " · Waiting"
+msgstr " · Väntar"
+
+msgid " · View only"
+msgstr " · Endast visning"
+
+msgid " · Active"
+msgstr " · Aktiv"
+
+msgid "Focus  ↗"
+msgstr "Fokusera  ↗"
+
+msgid "Mute remote audio"
+msgstr "Stäng av fjärrljudet"
+
+msgid "Unmute remote audio"
+msgstr "Slå på fjärrljudet"
+
+msgid "Hide stats"
+msgstr "Dölj statistik"
+
+msgid "Native resolution"
+msgstr "Ursprunglig upplösning"
+
+msgid "Resolution"
+msgstr "Upplösning"
+
+msgid "Frame rate"
+msgstr "Bildfrekvens"
+
+msgid "Displays"
+msgstr "Skärmar"
+
+msgid " online"
+msgstr " online"
+
+msgid "Switch here · new window on the right"
+msgstr "Växla här · nytt fönster till höger"
+
+msgid "Select a display in this window."
+msgstr "Välj en skärm i det här fönstret."
+
+msgid "Monitor overview"
+msgstr "Skärmöversikt"
+
+msgid "Add virtual display"
+msgstr "Lägg till virtuell skärm"
+
+msgid "Add only"
+msgstr "Lägg bara till"
+
+msgid "Add VDD in new window"
+msgstr "Lägg till VDD i nytt fönster"
+
+msgid "New window"
+msgstr "Nytt fönster"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Välj ID för en virtuell skärm som lagts till av den här anslutningen."
+
+msgid "Remove virtual display"
+msgstr "Ta bort virtuell skärm"
+
+msgid "Refresh displays"
+msgstr "Uppdatera skärmar"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Extra skärmfönster finns med Pro."
+
+msgid "Organization & contract"
+msgstr "Organisation och avtal"
+
+msgid "Devices & team"
+msgstr "Enheter och team"
+
+msgid "My account"
+msgstr "Mitt konto"
+
+msgid "Find USB devices"
+msgstr "Sök USB-enheter"
+
+msgid "Exported on this PC"
+msgstr "Exporterad på den här datorn"
+
+msgid "Not available yet"
+msgstr "Inte tillgängligt än"
+
+msgid "Connected"
+msgstr "Ansluten"
+
+msgid "Connecting"
+msgstr "Ansluter"
+
+msgid "Connect"
+msgstr "Anslut"
+
+msgid "Disconnect USB device"
+msgstr "Koppla från USB-enheten"
+
+msgid "Organization"
+msgstr "Organisation"
+
+msgid "My computers"
+msgstr "Mina datorer"
+
+msgid "Team computers · members · roles"
+msgstr "Teamdatorer · medlemmar · roller"
+
+msgid "Seats · plan · billing"
+msgstr "Platser · plan · fakturering"
+
+msgid "Plan & billing"
+msgstr "Plan och fakturering"
+
+msgid "Available with Pro"
+msgstr "Finns med Pro"
+
+msgid "Multiple display windows"
+msgstr "Flera skärmfönster"
+
+msgid "4:4:4 color"
+msgstr "4:4:4-färg"
+
+msgid "Screen recording"
+msgstr "Skärminspelning"
+
+msgid "Explore Pro"
+msgstr "Utforska Pro"
+
+msgid "Available with Teams"
+msgstr "Finns med Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · teamhantering"
+
+msgid "Contract support"
+msgstr "Avtalssupport"
+
+msgid "Deployment & support"
+msgstr "Driftsättning och support"
+
+msgid "Support is subject to your contract."
+msgstr "Support enligt ditt avtal."
+
+msgid "Send shortcut"
+msgstr "Skicka kortkommando"
+
+msgid "Task Manager"
+msgstr "Aktivitetshanteraren"
+
+msgid "More tools"
+msgstr "Fler verktyg"
+
+msgid "Show log"
+msgstr "Visa logg"
+
+msgid "Open captures folder"
+msgstr "Öppna inspelningsmappen"
+
+msgid "Video codec"
+msgstr "Videokodek"
+
+msgid "Statistics fields"
+msgstr "Statistikfält"
+
+msgid "On"
+msgstr "På"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "Quick settings"
+msgstr "Snabbinställningar"
+
+msgid "2× interpolated"
+msgstr "2× interpolerat"
+
+msgid "Custom"
+msgstr "Anpassad"
+
+msgid "Native sends the display's original pixels."
+msgstr "Ursprunglig skickar skärmens egna pixlar."
+
+msgid "Bitrate limit"
+msgstr "Bithastighetsgräns"
+
+msgid "Clipboard transfer rate"
+msgstr "Överföringstakt för urklipp"
+
+msgid "Video quality"
+msgstr "Videokvalitet"
+
+msgid "Bitrate"
+msgstr "Bithastighet"
+
+msgid "Input & audio"
+msgstr "Inmatning och ljud"
+
+msgid "Mouse mode"
+msgstr "Musläge"
+
+msgid "Absolute"
+msgstr "Absolut"
+
+msgid "Relative"
+msgstr "Relativ"
+
+msgid "Muted"
+msgstr "Ljudet av"
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Privacy mode"
+msgstr "Sekretessläge"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Dölj värdskärmen · lokal inmatning tillåten"
+
+msgid "Hide host screen · block local input"
+msgstr "Dölj värdskärmen · blockera lokal inmatning"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Lås upp lokalt: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Fildelning via urklipp"
+
+msgid "Send clipboard files"
+msgstr "Skicka filer i urklipp"
+
+msgid "File transfer list"
+msgstr "Lista över filöverföringar"
+
+msgid "File transfer rate"
+msgstr "Hastighet för filöverföring"
+
+msgid "Capture & statistics"
+msgstr "Inspelning och statistik"
+
+msgid "Stop recording"
+msgstr "Stoppa inspelning"
+
+msgid "Record screen"
+msgstr "Spela in skärmen"
+
+msgid "Copy screen"
+msgstr "Kopiera skärmen"
+
+msgid "Capture screen"
+msgstr "Fånga skärmen"
+
+msgid "Hide statistics"
+msgstr "Dölj statistik"
+
+msgid "Show statistics"
+msgstr "Visa statistik"
+
+msgid "More tools · statistics fields"
+msgstr "Fler verktyg · statistikfält"
+
+msgid "Fullscreen"
+msgstr "Helskärm"
+
+msgid "Disconnect"
+msgstr "Koppla från"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Av"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Pro-medlemskap krävs för upplösningar över 1080p, bildfrekvenser över 60 FPS och 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Det gick inte att öppna webbläsaren. Prova knappen för säkerhetskontroll igen."
+
+msgid "Could not open browser. URL: "
+msgstr "Det gick inte att öppna webbläsaren. URL: "
+
+msgid "Connected computer"
+msgstr "Ansluten dator"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Utforskaren"
+
+msgid "Remote automation"
+msgstr "Fjärrautomatisering"
+
+msgid "Remote tools"
+msgstr "Fjärrverktyg"
+
+msgid "Default display"
+msgstr "Standardskärm"
+
+msgid "Display "
+msgstr "Skärm "
+
+msgid " · Connected"
+msgstr " · Ansluten"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Väntar på att Windows-värdtjänsten ska registrera datorn."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Det gick inte att spara datorns delningsinställning."
+
+msgid "Could not save debug mode."
+msgstr "Det gick inte att spara felsökningsläget."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Det gick inte att spara appens språk. Försök igen."
+
+msgid "Auto (account)"
+msgstr "Auto (konto)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Värdens kortkommandon är inte tillgängliga. Använd Sluta dela för att avsluta inkommande fjärranslutningar."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Värdens kortkommandon är inte tillgängliga. Prova en annan tangentkombination eller kontrollera systembehörigheterna."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Det gick inte att starta fångsten av kortkommandot. Försök igen."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "En filöverföring pågår redan. Försök igen när den är klar."
+
+msgid "Failed stage: "
+msgstr "Misslyckat steg: "
+
+msgid "Reason: "
+msgstr "Orsak: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Processen rapporterade ingen detaljerad orsak."
+
+msgid "Next step: "
+msgstr "Nästa steg: "
+
+msgid "Error code: "
+msgstr "Felkod: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Den här datorn är i endast värdläge efter 30 dagar utan utgående fjärranvändning. Logga in igen här för att ansluta till andra datorer. Inkommande anslutningar är fortfarande tillgängliga."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Det gick inte att öppna inspelningsmappen: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Fjärrinställningarna är ogiltiga"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Det gick inte att skicka inställningsändringen till vissa fjärrfönster"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Inställningarna för fjärrfönstren överensstämmer: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Inställningarna för fjärrfönstren avvisades: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Det gick inte att bekräfta om fjärrfönstrets bithastighet tillämpades: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Värden tillämpade en annan bithastighetsgräns: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Bekräftar inställningarna för fjärrfönstren: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Inställningarna för fjärrfönstren överensstämmer: {counts} — övriga fönster väntar, avvisades eller behöver anslutas igen. Varje verktygsfält visar sina aktuella värden"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Anslutning med dubbla skärmar finns med Pro eller högre planer"
+
+msgid "Could not read network adapters."
+msgstr "Det gick inte att läsa nätverkskorten."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Administratörsbehörighet krävs. Försök Tillåt igen."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Fjärrstart redo · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe-väckning kan också behöva aktiveras i BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Installationslänken har skickats till kontots e-postadress."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Det gick inte att skicka installationslänken. Försök igen senare."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Det gick inte att spara ditt val. Rapporteringen aktiverades inte. Försök igen."
+
+msgid "Could not open browser: {url}"
+msgstr "Det gick inte att öppna webbläsaren: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Tillåt AirDesk åtkomst till Hjälpmedel i macOS Inställningar för att använda värdens kortkommandon."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Värdens kortkommandon i macOS stöder funktionstangenterna F1 till F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Det gick inte att registrera värdens kortkommandon. Kontrollera operativsystemets behörigheter och försök igen."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Kortkommandot används redan. Välj en annan tangentkombination."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Operativsystemet har reserverat kortkommandot. Välj en annan tangentkombination."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Det gick inte att spara inställningarna för kortkommandon. Försök igen."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Ta med Ctrl, Alt eller Meta tillsammans med tangenten."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Det gick inte att tillämpa kortkommandot. Välj en annan tangentkombination."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Rensningen av den tidigare skärmen har fastnat. Nya skärmanslutningar är tillfälligt inte tillgängliga; inmatnings- och terminalsessioner fungerar fortfarande."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Åtgärden kunde inte slutföras. Kontrollera anslutningen och systembehörigheterna och försök sedan igen."
+
+msgid "Authenticated user"
+msgstr "Autentiserad användare"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Fjärranslutning"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk-fjärråtkomst har startat."
+
+msgid "A remote connection has started."
+msgstr "En fjärranslutning har startat."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Tryck på {shortcut} på den här datorn för att avsluta alla fjärranslutningar."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Dator: {computer}\nAnvändare: {account}"
+
+msgid "Dismiss"
+msgstr "Stäng"
+
+msgid "Restart"
+msgstr "Starta om"
+
+msgid "Start when the computer starts"
+msgstr "Starta när datorn startar"
+
+msgid "Quit"
+msgstr "Avsluta"
+
+msgid "Turn off host service"
+msgstr "Stäng av värdtjänsten"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Värden körs"
+
+msgid "Choose up to 16 files per send."
+msgstr "Välj upp till 16 filer per sändning."
+
+msgid "Loading…"
+msgstr "Läser in…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Använd ett giltigt namn utan / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Öppna en mapp först."
+
+msgid "There is nothing to send here."
+msgstr "Det finns inget att skicka här."
+
+msgid "Created"
+msgstr "Skapad"
+
+msgid "Renamed"
+msgstr "Namnet har ändrats"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Det gick inte att läsa in platsen. Kontrollera sökvägen och värdens behörigheter."
+
+msgid "Preparing files…"
+msgstr "Förbereder filer…"
+
+msgid "Preparing download…"
+msgstr "Förbereder nedladdning…"
+
+msgid "Downloading…"
+msgstr "Laddar ned…"
+
+msgid "File sent"
+msgstr "Filen har skickats"
+
+msgid "Transfer skipped"
+msgstr "Överföringen hoppades över"
+
+msgid "The source and destination are the same item."
+msgstr "Källan och målet är samma objekt."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Mappmetadata överskrider 16 MiB. Skicka mindre grupper."
+
+msgid "There is not enough free space at the destination."
+msgstr "Det finns inte tillräckligt med ledigt utrymme på målet."
+
+msgid "Available space unknown"
+msgstr "Okänt ledigt utrymme"
+
+msgid "free"
+msgstr "ledigt"
+
+msgid "Download complete"
+msgstr "Nedladdningen är klar"
+
+msgid "Cancelling…"
+msgstr "Avbryter…"
+
+msgid "Transfer cancelled"
+msgstr "Överföringen avbröts"
+
+msgid "Connection ended"
+msgstr "Anslutningen har avslutats"
+
+msgid "Folder"
+msgstr "Mapp"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "Quick access"
+msgstr "Snabbåtkomst"
+
+msgid "Use a shorter file name filter."
+msgstr "Använd ett kortare filnamnsfilter."
+
+msgid "Home"
+msgstr "Hem"
+
+msgid "Desktop"
+msgstr "Skrivbord"
+
+msgid "Documents"
+msgstr "Dokument"
+
+msgid "Downloads"
+msgstr "Hämtade filer"
+
+msgid "Pictures"
+msgstr "Bilder"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Videos"
+msgstr "Videor"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Det finns redan en fil med det här namnet. Välj ett annat namn."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Filåtkomst är inte tillgänglig. Kontrollera värdens behörigheter och öppna sessionen igen."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Åtkomst till mappen nekades. Tillåt filåtkomst på värden och försök sedan igen."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Källan ändrades under överföringen. Skicka den igen."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Uppdatera AirDesk på båda enheterna för att verifiera filöverföringar."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Filverifieringen misslyckades. Målfilen ersattes inte; försök igen."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Det gick inte att läsa filen för verifiering. Kontrollera åtkomsten och försök igen."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Värden bekräftade inte filåtkomsten. Uppdatera båda datorerna och kontrollera värdens behörigheter."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Symboliska länkar stöds inte. Välj den ursprungliga mappen."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Filöverföringen misslyckades. Kontrollera platsen, behörigheterna och ledigt utrymme."
+
+msgid "Original preserved at: {detail}"
+msgstr "Originalet har bevarats i: {detail}"
+
+msgid "Sending {name}"
+msgstr "Skickar {name}"
+
+msgid "Attention"
+msgstr "Observera"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Inmatningen överskrider 16 KiB och skickades inte."
+
+msgid "Closing"
+msgstr "Stänger"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Det gick inte att initiera terminalfönstret."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Inmatningen köades inte. Stäng och öppna sessionen igen."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Det gick inte att skicka terminalstorleken. Stäng och öppna sessionen igen."
+
+msgid "Unable to send terminal response."
+msgstr "Det gick inte att skicka terminalsvaret."
+
+msgid "Unable to process terminal output."
+msgstr "Det gick inte att behandla terminalutdata."
+
+msgid "Too many terminal responses."
+msgstr "För många terminalsvar."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Aktivera Fjärrterminal i värdens inställningar."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Anslutningen har inte behörighet att använda fjärrterminalen."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Användning av fjärrterminalen har inaktiverats på värden. Kontrollera inställningarna där."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Värdens terminal avslutades. Stäng och öppna fönstret igen."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Inmatningen kan ha levererats delvis. Kontrollera utdata och öppna sessionen igen; skicka inte kommandot på nytt utan att kontrollera."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminalfel. Stäng och öppna sessionen igen."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminalutdata gick förlorade. Stäng och öppna sessionen igen."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Det gick inte att bekräfta terminalens storleksändring."
+
+msgid "Connection ended."
+msgstr "Anslutningen har avslutats."
+
+msgid "Terminal closed."
+msgstr "Terminalen har stängts."
+
+msgid "Terminal communication error."
+msgstr "Kommunikationsfel i terminalen."
+
+msgid "Terminal connection was lost."
+msgstr "Anslutningen till terminalen bröts."
+
+msgid "Switch windows"
+msgstr "Växla fönster"
+
+msgid "Privacy"
+msgstr "Sekretess"
+
+msgid "Two-way file transfer rate"
+msgstr "Överföringshastighet för filer i båda riktningarna"
+
+msgid "Toolbar command"
+msgstr "Verktygsfältskommando"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Det gick inte att bekräfta sekretesskärmens tillstånd. Försök stänga av det igen."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Sekretess på: värdskärmen är dold. Lokal inmatning är tillåten"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Sekretess av: värdskärmen är återställd"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Sekretess på: värdskärmen och lokal inmatning är skyddade"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Sekretess av: värdskärmen och inmatningen är återställda"
+
+msgid "{action} applied"
+msgstr "{action} har tillämpats"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: begäran skickad till Windows-tjänsten"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Sekretessläget används av en annan fjärranslutning eller håller på att frigöras"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: det föregående kommandot behandlas fortfarande. Försök igen om en stund"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Sekretessläget finns med ett Pro-konto"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: värden har inte stöd för detta i sin nuvarande miljö"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del misslyckades: kontrollera AirdeskService på värden och Windows-principen för programvarustyrd SAS som tillåter tjänster"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: kunde inte tillämpas på värden (kontrollera värdens logg)"
+
+msgid "Privacy mode is on"
+msgstr "Sekretessläget är på"
+
+msgid "Privacy mode is off"
+msgstr "Sekretessläget är av"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: kommandot kunde inte skickas"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: väntar på värden"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: inget svar från värden. Kontrollera värdens uppdatering och anslutning (inte bekräftat tillämpat)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Det gick inte att tillämpa det sparade visningsläget; öppnar skärmen i dess nuvarande läge"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Det gick inte att ändra värdens visningsläge: kontrollera vilka upplösningar och uppdateringsfrekvenser som stöds"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Via internet är strömmen {fps} FPS och visas i 240 FPS med 2x interpolering."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS är endast tillgängligt via en anslutning i det lokala nätverket (LAN); strömmar i {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Skärmen körs i {hz} Hz; strömmar i {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Skärmbytet gav inget svar, så upplösningsändringen avbröts. Välj den igen"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Välj 8-bitars färg och vänta på bekräftelse innan du byter kodek, 4:4:4 eller avkodare."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Programvaruavkodaren är inte tillgänglig med den här renderaren"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Byte av renderare gäller efter återanslutning"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Bytet till renderaren {renderer} gäller efter återanslutning"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Maskinvarukodning är inte tillgänglig, så kodningen bytte till CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Det gick inte att aktivera den virtuella skärmen. Välj Lägg till skärm under Inställningar > Skärmar."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD är inte installerat på fjärrdatorn. Skärmen visas med GDI-fångst."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD på fjärrdatorn är inte tillgängligt. Skärmen visas med GDI-fångst."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD är inte installerat på fjärrdatorn"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Fjärrdatorn har inte stöd för virtuella skärmar"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Det gick inte att ändra den virtuella skärmen på fjärrdatorn"
+
+msgid "Relative mouse mode"
+msgstr "Relativt musläge"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: växla till absolut läge"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (inte tillgänglig)"
+
+msgid "Custom {size}"
+msgstr "Anpassad {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Display {index}"
+msgstr "Skärm {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Skickar urklipp... {percent}%"
+
+msgid "No video signal"
+msgstr "Ingen videosignal"
+
+msgid "Unlimited"
+msgstr "Obegränsat"
+
+msgid "Connecting..."
+msgstr "Ansluter..."
+
+msgid "Host blocked this screen"
+msgstr "Värden har blockerat skärmen"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Den aktuella fångstvägen har inte stöd för lokal sekretess"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Sekretessläget frigörs. Försök igen om en stund"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Tillämpningen av sekretessläget översteg tidsgränsen eller avbröts"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Filnamnet stöds inte: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Det gick inte att skapa en överföringsidentifierare"
+
+msgid "File transfer encryption is not supported"
+msgstr "Kryptering av filöverföring stöds inte"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 kunde inte initieras"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 stöds inte"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256-beräkningen misslyckades"
+
+msgid "Not a valid absolute file path"
+msgstr "Inte en giltig absolut sökväg"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Symboliska länkar och länkade mappar kan inte överföras"
+
+msgid "Could not read the file"
+msgstr "Det gick inte att läsa filen"
+
+msgid "The file changed during the transfer"
+msgstr "Filen ändrades under överföringen"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Samma överföring pågår på en annan anslutning"
+
+msgid "The file list is too large or empty"
+msgstr "Fillistan är för stor eller tom"
+
+msgid "Invalid file size"
+msgstr "Ogiltig filstorlek"
+
+msgid "The file is too large"
+msgstr "Filen är för stor"
+
+msgid "Invalid file information"
+msgstr "Ogiltig filinformation"
+
+msgid "The total file size is too large"
+msgstr "Den totala filstorleken är för stor"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Dubbla filnamn eller namn som endast skiljer sig i versaler och gemener"
+
+msgid "Invalid folder structure"
+msgstr "Ogiltig mappstruktur"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Anslutningen stängdes eller filöverföring är inte tillåten"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Filöverföringen avbröts. Skicka igen för att återuppta"
+
+msgid "Could not create a file transfer packet"
+msgstr "Det gick inte att skapa ett paket för filöverföring"
+
+msgid "No file transfer path is available"
+msgstr "Ingen väg för filöverföring är tillgänglig"
+
+msgid "The file transfer path is not responding"
+msgstr "Vägen för filöverföring svarar inte"
+
+msgid "File reception cancelled"
+msgstr "Filmottagningen avbröts"
+
+msgid "The other PC could not save the file"
+msgstr "Den andra datorn kunde inte spara filen"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Slutade vänta på att den andra datorn skulle bekräfta mottagningen. Skicka igen för att återuppta"
+
+msgid "Could not save the received file to disk"
+msgstr "Det gick inte att spara den mottagna filen på disk"
+
+msgid "The file list is nested too deeply"
+msgstr "Fillistan är för djupt kapslad"
+
+msgid "Invalid recovery identifier"
+msgstr "Ogiltig återställningsidentifierare"
+
+msgid "The saved transfer information does not match"
+msgstr "Den sparade överföringsinformationen stämmer inte"
+
+msgid "Could not save the resume information"
+msgstr "Det gick inte att spara återupptagningsinformationen"
+
+msgid "Invalid partial file"
+msgstr "Ogiltig delfil"
+
+msgid "Invalid file index"
+msgstr "Ogiltigt filindex"
+
+msgid "The file receive position does not match"
+msgstr "Filens mottagningsposition stämmer inte"
+
+msgid "Could not open the partial file"
+msgstr "Det gick inte att öppna delfilen"
+
+msgid "Could not save the received file"
+msgstr "Det gick inte att spara den mottagna filen"
+
+msgid "Could not save an empty file"
+msgstr "Det gick inte att spara en tom fil"
+
+msgid "The file did not arrive completely"
+msgstr "Filen kom inte fram i sin helhet"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Filverifieringen misslyckades. Skicka igen för att återställa"
+
+msgid "The file list has not been verified yet"
+msgstr "Fillistan har inte verifierats än"
+
+msgid "Some files are incomplete"
+msgstr "Vissa filer är ofullständiga"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Det finns redan en fil på den här datorn som motsvarar samma namn"
+
+msgid "Could not create the received folder"
+msgstr "Det gick inte att skapa mappen för mottagna filer"
+
+msgid "Could not publish the received file"
+msgstr "Det gick inte att publicera den mottagna filen"
+
+msgid "Could not deliver the received files"
+msgstr "Det gick inte att leverera de mottagna filerna"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Det gick inte att lägga de mottagna filerna i urklipp"
+
+msgid "Another file transfer is in progress"
+msgstr "En annan filöverföring pågår"
+
+msgid "The file list size or order is invalid"
+msgstr "Fillistans storlek eller ordning är ogiltig"
+
+msgid "Duplicate file list"
+msgstr "Dubblett av fillistan"
+
+msgid "Invalid restart request"
+msgstr "Ogiltig begäran om omstart"
+
+msgid "Could not reset the partial file"
+msgstr "Det gick inte att återställa delfilen"
+
+msgid "Invalid save confirmation position"
+msgstr "Ogiltig position för sparbekräftelse"
+
+msgid "Unsupported file transfer request"
+msgstr "Begäran om filöverföring stöds inte"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Mottagningskön för filer är full. Skicka igen för att återuppta"
+
+msgid "Could not save the recovery identifier"
+msgstr "Det gick inte att spara återställningsidentifieraren"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Den sparade återställningsidentifieraren är ogiltig"
+
+msgid "A file transfer is already in progress"
+msgstr "En filöverföring pågår redan"
+
+msgid "The file list is too large"
+msgstr "Fillistan är för stor"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Endast vanliga filer och mappar kan överföras"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Upp till 10 000 filer och mappar kan överföras"
+
+msgid "The source folder path changed"
+msgstr "Källmappens sökväg har ändrats"
+
+msgid "Unsupported source name"
+msgstr "Källans namn stöds inte"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Den andra datorn rapporterade en ogiltig återupptagningsposition"
+
+msgid "Could not open the file to send"
+msgstr "Det gick inte att öppna filen som skulle skickas"
+
+msgid "Invalid save confirmation response"
+msgstr "Ogiltigt svar på sparbekräftelsen"
+
+msgid "File transfer cancelled"
+msgstr "Filöverföringen avbröts"
+
+msgid "Invalid file save confirmation response"
+msgstr "Ogiltigt svar på bekräftelsen av filsparandet"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Uppdatera appen till senaste versionen på båda datorerna för att överföra mappar"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Fler än 10 filer. Det rekommenderas att komprimera dem till en ZIP innan de skickas. Valda: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Sparade {count} fil(er)/mapp(ar) · Hämtade filer/AirDesk"
+
+msgid "Sending files…"
+msgstr "Skickar filer…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Filerna har skickats. Äldre motparter kanske inte bekräftar sparandet · Hämtade filer/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Ingen filöverföring startades. Kontrollera att filer har kopierats på värden."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Inga filer hittades. Kopiera filerna på värden och försök igen."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Det gick inte att läsa värdens urklipp. Kopiera filerna igen och försök på nytt."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Värden kunde inte komma åt de kopierade filerna. Kontrollera filbehörigheterna."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Välj högst 256 filer eller mappar per överföring."
+
+msgid "Sign in on the host and try again."
+msgstr "Logga in på värden och försök igen."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Värden kunde inte starta filöverföringen. Försök igen."
+
+msgid "Requested clipboard files from the host"
+msgstr "Filer i urklipp har begärts från värden"
+
+msgid "Could not request clipboard files"
+msgstr "Det gick inte att begära filerna i urklipp"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Urklippet kan bara skickas till en ansluten fjärrdator"
+
+msgid "The file transfer connection was closed"
+msgstr "Anslutningen för filöverföring stängdes"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Den andra datorn har inte stöd för mappöverföring. Välj Skicka som ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Filerna har tagits emot. Redo att klistra in"
+
+msgid "Verifying received files…"
+msgstr "Verifierar mottagna filer…"
+
+msgid "Receiving files…"
+msgstr "Tar emot filer…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Bekräftar sparandet på fjärrdatorn… · Hämtade filer/AirDesk"
+
+msgid "Open folder"
+msgstr "Öppna mapp"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Skärminspelning kräver Pro eller högre"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Tidsgränsen överskreds vid kontroll av sekretessanslutningen"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Sekretessläget stängdes av lokalt"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Det gick inte att lägga på sekretesskärmen. Windows-fel: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Det gick inte att bekräfta att sekretesskärmen togs bort"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Det gick inte att bekräfta att sekretesskärmen togs bort: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Sekretessläget är tillgängligt vid delning via Windows-tjänsten"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Värdens operativsystem har inte stöd för lokal skärmsekretess"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Sekretessanslutningen upphörde, så skärmtäckningen togs bort"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Sekretessläget stängdes av eftersom skärmtäckningen inte kunde uteslutas från fångsten"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Det finns ingen skärm för skärmtäckningen"
+
+msgid "Could not create the screen cover window"
+msgstr "Det gick inte att skapa fönstret för skärmtäckningen"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Inloggningssessionen ändrades, så skärmtäckningen togs bort"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Skärmkonfigurationen ändrades, så skärmtäckningen togs bort"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk sekretessläge\nEndast skärmen är dold · inmatning med tangentbord och mus tillåts\nStäng av: slå av sekretessläget i fjärrverktygsfältet"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del är endast tillgängligt på värdar som ägs av AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows-principen för programvarustyrd SAS måste tillåta tjänster"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del stöds endast på Windows-tjänstvärdar"
+
+msgid "Allow remote file access"
+msgstr "Tillåt fjärråtkomst till filer"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk kunde inte komma åt: {folders}. Tillåt mapparna i Systeminställningar → Integritet och säkerhet → Filer och mappar. Terminalåtkomsten är fortfarande aktiverad; filbläddring och kommandon kan bara använda platser du tillåter. Full skivåtkomst är valfritt för andra skyddade platser och måste aktiveras av dig i Systeminställningar."
+
+msgid "Files & Folders settings"
+msgstr "Inställningar för Filer och mappar"
+
+msgid "Later"
+msgstr "Senare"
+
+msgid "Full Disk Access settings"
+msgstr "Inställningar för Full skivåtkomst"
+
+msgid "Permission needed for file transfer"
+msgstr "Behörighet krävs för filöverföring"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk skickar och tar emot filer via mappen Hämtade filer (Hämtade filer/AirDesk). Tillåt Hämtade filer för AirDesk i Systeminställningar → Integritet och säkerhet → Filer och mappar."
+
+msgid "Open settings"
+msgstr "Öppna inställningar"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Rapportera den här koden, det misslyckade steget och den detaljerade orsaken."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Kontrollera dina inloggningsuppgifter och logga in igen."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Kontrollera värdens inställningar för åtkomst, nivå och godkännande med dess ägare."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Kontrollera API-svaret och anslutningen till AirDesk-servern och försök sedan igen."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Uppdatera datorlistan och kontrollera att värden är online och delar."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Be värdens ägare att kontrollera anslutningsbegäran och försök igen."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Försök igen när värdens ägare kan godkänna begäran."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Notera svarsorsaken och kontrollera att app- och serverversionerna är kompatibla."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Öppna verifieringslänken i e-postmeddelandet på den här datorn i samma nätverk och logga sedan in igen. Länken gäller i 15 minuter."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Verifieringsmeddelandet kunde inte skickas. Vänta en stund och logga in igen."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Logga in igen på den här datorn för att ansluta till andra datorer. Inkommande anslutningar är fortfarande tillgängliga."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Din inloggning har upphört att gälla. Logga in igen."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Kontrollera datorns datum och tid, synkronisera systemklockan och försök sedan igen."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Kontrollera LAN-sökningen och STUN/NAT-observationerna på båda datorerna. Ett STUN-fel bevisar inte i sig att UDP är blockerat."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Kontrollera värden, rutten och appens brandväggsregler för UDP på båda datorerna."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Försöket till direkt UDP-anslutning översteg tidsgränsen efter hålslagningsförsöken. Försök igen och jämför båda enheternas anslutningsloggar och nätverksinställningar. Tidsgränsen visar inte orsaken eller vilken enhet som ligger bakom."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Kontrollera båda parternas handskaknings- och identitetsloggar och försök sedan igen."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Verifiera värdens identitet och sessionens auktorisering. Kringgå inte certifikatverifieringen."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Kontrollera vilken lokal process som använder den begärda UDP-porten och försök igen med en ledig port."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Kontrollera om värden har stoppats eller något av nätverken har ändrats och anslut sedan igen."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Fjärrsessionens auktorisering har upphört att gälla eller återkallats. Anslut igen för att verifiera åtkomsten på nytt."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Kontrollera klientens GPU-drivrutin och renderarens backend i den detaljerade orsaken."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Kontrollera klientens kodekkörmiljö och GPU-stöd; prova en kodek och ett pixelformat som stöds."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Kontrollera på värden den valda skärmen, behörigheten för skärmfångst och fångstmetoden."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Kontrollera värdens kodarkörmiljö och drivrutin; försök igen med en upplösning, kodek och HDR-inställning som stöds."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Kontrollera värdens VDD-drivrutin, skärmtopologin och bekräftelsen av ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Jämför värdens räknare för fångst, kodning och sändning med klientens mottagningsräknare."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Kontrollera klientens räknare för paketförlust, bildsammansättning och inaktuella bildrutor."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Jämför räknarna för sammansatta och avkodade bildrutor och granska avkodarfelet."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Kontrollera räknarna för renderade bildrutor, klientfönstret och GPU-presentationsfel."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Kontrollera valet av ljudenhet, behörigheterna och felet vid fångst eller uppspelning."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Kontrollera inmatningsbehörigheterna och värdens interaktiva inmatningshjälpare."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Kontrollera värdens ViGEmBus-drivrutin och resultatet av anslutningen av den virtuella handkontrollen."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Ge behörigheten som anges i orsaken i operativsystemets inställningar och försök sedan igen."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Kontrollera att den installerade körbara filen och körmiljöfilerna finns."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Samla in barnprocessens logg och kraschrapport; det senaste steget är endast en observation."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Granska det senaste steget och dess räknare; kontrollera barnprocessen innan du försöker igen."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Kontrollera inställningsvärdet, enhetens stöd och värdens bekräftelse."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Kontrollera lagringsutrymmet och åtkomsten till AirDesks tillståndskatalog."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Kontrollera värdtjänstens eller processens logg och den startkomponent som misslyckades."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Steget rapporterades inte"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Start av fjärrfönstret"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Inloggningsverifiering"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Värduppslagning"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Identifiering av nätverksrutt"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Serverns sessionsauktorisering"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Värdens godkännande"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Verifiering av värdens identitet"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Direkt UDP-anslutning / säker handskakning"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Initiering av fjärrfönstret"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Initiering av videoavkodaren"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Ljudinitiering"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Inmatningsinitiering"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Val av virtuell skärm"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Första videopaketet"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Återmontering av videobildrutor"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Första avkodade bildrutan"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Visning av första bildrutan"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Strömning"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Att skicka loggar kräver en API-adress med HTTPS. Kontrollera serverkonfigurationen."
+
+msgid "Check your sign-in and try again."
+msgstr "Kontrollera inloggningen och försök igen."
+
+msgid "Too many reports. Please try again later."
+msgstr "För många rapporter. Försök igen senare."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Uppladdningen är för stor. Stäng dialogrutan och förbered en ny rapport."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Servern kunde inte validera rapporten eller samtyckesversionen. Uppdatera appen och försök igen."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Inskickning av loggar är inte tillgänglig på den här servern. Försök igen senare."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Det gick inte att bekräfta leveransen. Kontrollera anslutningen och försök igen. Rapporten kan redan ha kommit fram."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Inga apploggar hittades. Återskapa problemet och öppna dialogrutan igen."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Det gick inte att förbereda loggarna. Stäng dialogrutan och försök igen."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Det gick inte att öppna webbläsaren. Besök {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Håll beskrivningen inom 1 000 UTF-8-byte."
+
+msgid "Logs exceed the upload limit."
+msgstr "Loggarna överskrider uppladdningsgränsen."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Supportdata kunde inte sparas.\n\nFlytta den portabla filen till en vanlig skrivbar mapp, till exempel Skrivbord, och kör den igen. Om problemet kvarstår ger du supporten avslutningskoden nedan."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support körs redan från den här mappen.\n\nGå tillbaka till det öppna fönstret. Vill du starta om avslutar du det befintliga programmet från det fönstret innan du kör det igen."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support stötte på ett oväntat fel.\n\nStäng fönstret och kör AirDesk Support igen. Om problemet kvarstår ger du supporten avslutningskoden nedan."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support kunde inte starta.\n\nStäng fönstret, ladda ned den portabla filen igen från den officiella webbplatsen och kör den. Om problemet kvarstår ger du supporten avslutningskoden nedan."
+
+msgid "Exit code: {code}"
+msgstr "Avslutningskod: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Anslutningen till värden har avslutats"
+
+msgid "Product feature approval is turned off."
+msgstr "Godkännande av produktfunktioner är avstängt."
+
+msgid "Ad · {sponsor}"
+msgstr "Annons · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Läs mer  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Annons"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Ange det 9-siffriga AirDesk-numret."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numret hittades inte eller så har du inte behörighet att ansluta."
+
+msgid "Computer not found."
+msgstr "Datorn hittades inte."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Värden kan inte skicka video i den här bildfrekvensen; den nuvarande bildfrekvensen behålls"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Värden kan inte skicka video i den begärda bildfrekvensen; en lägre bildfrekvens används"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Den här bildfrekvensen kräver Pro för alla visare; den nuvarande bildfrekvensen behålls"
+
+msgid "Allow AirDesk"
+msgstr "Tillåt AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Dra AirDesk till listan"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Släpp ikonen på applistan i Systeminställningar och slå sedan på dess reglage."
+
+msgid "More options"
+msgstr "Fler alternativ"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto väljer en kodek som båda enheterna stöder i maskinvara: HEVC, sedan AV1, sedan H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Av: skärmens uppdateringsfrekvens måste vara minst 2x strömmens FPS"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Av: videon är större än 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Av: kräver 8-bitars SDR-video"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Av: strömmens FPS måste vara 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Av: skärmklockan är inte tillgänglig"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Fjärrdatorn växlar till det inloggade skrivbordet. Återansluter..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Upp till 4× strömmens FPS"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K eller lägre · 8-bitars SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Av: videon är större än 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Använder LS1 tills drivrutinen godtar det"
+
+msgid "Not allowed on this computer:"
+msgstr "Inte tillåtet på den här datorn:"
+
+msgid "keyboard and mouse"
+msgstr "tangentbord och mus"
+
+msgid "audio"
+msgstr "ljud"
+
+msgid "clipboard"
+msgstr "urklipp"
+
+msgid "file transfer"
+msgstr "filöverföring"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Vissa objekt kunde inte tas bort. Uppdatera för att se vad som finns kvar."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Objektet kunde inte tas bort. Det kan vara öppet i ett annat program."
+
+msgid "This folder has too many items for this action."
+msgstr "Mappen har för många objekt för den här åtgärden."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Uppdatera AirDesk på värden för att använda den här åtgärden."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Filen är inte text och kan inte redigeras."
+
+msgid "This file's text encoding is not supported."
+msgstr "Filens textkodning stöds inte."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Filer större än 64 MiB kan inte redigeras."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Vissa tecken kan inte sparas i filens kodning."
+
+msgid "Choose a file."
+msgstr "Välj en fil."
+
+msgid "Deleting…"
+msgstr "Tar bort…"
+
+msgid "Deleted"
+msgstr "Borttagen"
+
+msgid "Deleted {count} items"
+msgstr "{count} objekt har tagits bort"
+
+msgid "Duplicating…"
+msgstr "Duplicerar…"
+
+msgid "Duplicated as {name}"
+msgstr "Duplicerad som {name}"
+
+msgid "Opening…"
+msgstr "Öppnar…"
+
+msgid "Saving…"
+msgstr "Sparar…"
+
+msgid "Saved"
+msgstr "Sparad"
+
+msgid "Another file operation is running."
+msgstr "En annan filåtgärd pågår."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Rad {line}/{lines}, kolumn {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Urklippsbufferten är tom"
+
+msgid "Nothing to undo"
+msgstr "Inget att ångra"
+
+msgid "Nothing to redo"
+msgstr "Inget att göra om"
+
+msgid "Not found"
+msgstr "Hittades inte"
+
+msgid "Replaced {count} occurrences"
+msgstr "Ersatte {count} förekomster"
+
+msgid "Enter a line number"
+msgstr "Ange ett radnummer"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Släpp filer i fjärrdatorns ruta för att skicka dem."
+
+msgid "Remote computer"
+msgstr "Fjärrdator"
+
+msgid "This computer"
+msgstr "Den här datorn"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administratörsbehörighet nekades. Väckningsinställningarna ändrades inte."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows tillämpar fortfarande väckningsinställningarna. Kontrollera igen om en stund."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Det gick inte att ändra väckningsinställningarna. Försök igen eller aktivera dem i Enhetshanteraren."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administratörsbehörighet nekades. Tjänsten ändrades inte."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Behörighet nekades. Start vid inloggning ändrades inte."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Det gick inte att installera AirDesk-tjänsten. Försök igen eller installera om AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Det gick inte att ta bort AirDesk-tjänsten. Försök igen."
+
+msgid "Could not change start on login."
+msgstr "Det gick inte att ändra start vid inloggning."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk-tjänsten har installerats"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk-tjänsten har tagits bort"
+
+msgid "Start on login turned on"
+msgstr "Start vid inloggning har slagits på"
+
+msgid "Start on login turned off"
+msgstr "Start vid inloggning har stängts av"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administratörsbehörighet nekades, så uppdateringen installerades inte. AirDesk frågar inte igen förrän du väljer Försök igen eller startar om AirDesk."
+
+msgid "This computer is already online."
+msgstr "Datorn är redan online."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Väckningsbegäran har levererats till en AirDesk-enhet. Kontrollera datorns status när den har startat."
+
+msgid "Last device activity"
+msgstr "Enhetens senaste aktivitet"
+
+msgid "Remote boot"
+msgstr "Fjärrstart"
+
+msgid "Unknown"
+msgstr "Okänd"
+
+msgid "{ext} file"
+msgstr "{ext}-fil"
+
+msgid "{count} items"
+msgstr "{count} objekt"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} filer och {folders} mappar. Total storlek: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Fjärrdatorn blockerade åtkomsten till mappen. På en Mac tillåter du AirDesk i Systeminställningar → Integritet och säkerhet → Filer och mappar (eller Full skivåtkomst) på den datorn."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS blockerade åtkomsten till mappen. Tillåt AirDesk i Systeminställningar → Integritet och säkerhet → Filer och mappar (eller Full skivåtkomst) och uppdatera sedan."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Åtkomst till mappen nekades på den här datorn."
+
+msgid "CCTV view"
+msgstr "CCTV-vy"
+
+msgid "Exit CCTV view"
+msgstr "Avsluta CCTV-vyn"
+
+msgid "{count} computers"
+msgstr "{count} datorer"
+
+msgid "USB sharing service unavailable."
+msgstr "Tjänsten för USB-delning är inte tillgänglig."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Kontrollera USB/IP-exportören på den här datorn."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Inga USB-enheter delas på den här datorn."
+
+msgid "Share a device, then search again."
+msgstr "Dela en enhet och sök sedan igen."
+
+msgid "Shared on this PC"
+msgstr "Delade på den här datorn"
+
+msgid "Shared on the remote PC"
+msgstr "Delade på fjärrdatorn"
+
+msgid "Send to remote"
+msgstr "Skicka till fjärrdatorn"
+
+msgid "Use on this PC"
+msgstr "Använd på den här datorn"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Mottagning av fjärr-USB är inte tillgänglig."
+
+msgid "Searching the remote PC…"
+msgstr "Söker på fjärrdatorn…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Delning av fjärr-USB är inte tillgänglig."
+
+msgid "Search to check the remote PC."
+msgstr "Sök för att kontrollera fjärrdatorn."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Inga USB-enheter delas på fjärrdatorn."
+
+msgid "Other USB devices on this PC"
+msgstr "Andra USB-enheter på den här datorn"
+
+msgid "This PC"
+msgstr "Den här datorn"
+
+msgid "Remote PC"
+msgstr "Fjärrdator"
+
+msgid "Searching this PC…"
+msgstr "Söker på den här datorn…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Andra USB-enheter på fjärrdatorn"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Lås upp Windows-skrivbordet på fjärrdatorn."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Fjärr-USB kräver behörighet för inmatning och filöverföring."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Fjärrdatorn har inte stöd för identifiering av USB-enheter."
+
+msgid "Remote USB search timed out."
+msgstr "Sökningen efter fjärr-USB översteg tidsgränsen."
+
+msgid "Remote USB search failed."
+msgstr "Sökningen efter fjärr-USB misslyckades."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Anslutna enheter kräver en nyare AirDesk på fjärrdatorn."
+
+msgid "Share a device locally to send it."
+msgstr "Dela en enhet lokalt för att skicka den."
+
+msgid "{count} more USB devices"
+msgstr "{count} fler USB-enheter"
+
+msgid "USB devices"
+msgstr "USB-enheter"
+
+msgid "USB device"
+msgstr "USB-enhet"
+
+msgid "Refresh"
+msgstr "Uppdatera"
+
+msgid "Forwarding"
+msgstr "Vidarebefordrar"
+
+msgid "Release device"
+msgstr "Frigör enheten"
+
+msgid "This PC → Remote PC"
+msgstr "Den här datorn → Fjärrdatorn"
+
+msgid "Remote PC → This PC"
+msgstr "Fjärrdatorn → Den här datorn"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Uppdatera för att kontrollera USB-enheter på den här datorn."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Uppdatera för att kontrollera USB-enheter på fjärrdatorn."
+
+msgid "Share a device, then refresh."
+msgstr "Dela en enhet och uppdatera sedan."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Om det saknas, installera USB/IP på den här datorn."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Om det saknas, installera USB/IP på fjärrdatorn."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Inställningar → Värdläge → Installera USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Kontrollera USB/IP i Inställningar → Värdläge på den här datorn för att aktivera tillfällig delning."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Den mottagande datorn behöver USB/IP."
+
+msgid "Share and send"
+msgstr "Dela och skicka"
+
+msgid "Not shared"
+msgstr "Inte delad"
+
+msgid "Preparing USB device…"
+msgstr "Förbereder USB-enheten…"
+
+msgid "Reconnect this session"
+msgstr "Anslut sessionen igen"
+
+msgid "Reconnecting"
+msgstr "Återansluter"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Be ägaren att dela på fjärrdatorn."
+
+msgid "USB permissions required."
+msgstr "USB-behörigheter krävs."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Inmatning, tangentbord, mus och filöverföring"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Send as mic"
+msgstr "Skicka som mikrofon"
+
+msgid "The whole USB device moves."
+msgstr "Hela USB-enheten flyttas."
+
+msgid "Sets the remote default input."
+msgstr "Ställer in fjärrdatorns standardindata."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB-mikrofonen är ansluten som fjärrdatorns standardindata."
+
+msgid "Share microphone"
+msgstr "Dela mikrofonen"
+
+msgid "Stop sharing microphone"
+msgstr "Sluta dela mikrofonen"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Delar mikrofonen med fjärrdatorn."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofondelningen har stoppats."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Kontrollera mikrofonmottagningen på värden. Windows kräver AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Uppdatera AirDesk på värden för att dela din mikrofon."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofondelning kräver ljudbehörighet."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Kontrollera mikrofonen och dess sekretessbehörigheter."
+
+msgid "Checking the remote microphone…"
+msgstr "Kontrollerar fjärrmikrofonen…"
+
+msgid "Host microphone unavailable"
+msgstr "Värdens mikrofon är inte tillgänglig"
+
+msgid "Host microphone ready"
+msgstr "Värdens mikrofon är klar"
+
+msgid "USB audio"
+msgstr "USB-ljud"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP måste konfigureras"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Välj en enhet för att konfigurera USB/IP på den här datorn."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Konfigurera USB/IP och dela enheten?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk öppnar konfigurationen av USB/IP med administratörsgodkännande och delar sedan enheten. Konfigurationen kan starta om USB-hubbar och ändra delningstjänsten så att den startar vid behov."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Alla ljudfunktioner flyttas tillsammans. Om mikrofonen inte väljs automatiskt väljer du den i Ljud → Indata på fjärrdatorn."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB-delningen upphör när sessionen kopplas från. Enheten är inte tillgänglig lokalt medan den används på distans."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB-ljud anslutet. Välj mikrofonen i Ljud → Indata på fjärrdatorn."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk kunde inte verifiera usbipd-win 5.3.0. Kontrollera version, signatur och installationsmapp."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Starta om Windows för att slutföra konfigurationen av USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows programkontroll blockerade konfigurationen av USB/IP. Kontakta administratören."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Konfigurationen av USB/IP misslyckades. Kontrollera USB/IP i Inställningar → Värdläge."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Tillfällig USB-delning är fortfarande av. Stäng andra USB/IP-anslutningar och kontrollera tjänstens och brandväggens inställningar."
+
+msgid "Device"
+msgstr "Enhet"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Enheten förblir delad efter att sessionen avslutats. Andra datorer som kan nå USB/IP-tjänsten kan också komma åt den. Enheten är inte tillgänglig lokalt medan den används på distans."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Sluta dela genom att kontrollera buss-ID:t med usbipd list och köra det här kommandot som administratör:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB-delningen avbröts."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB-enheten har ändrats. Uppdatera listan och försök igen."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB-delningen misslyckades. Kontrollera USB/IP-tjänsten och uppdatera listan."
+
+msgid "This USB device is already in use"
+msgstr "USB-enheten används redan"
+
+msgid "The host USB connection limit was reached"
+msgstr "Gränsen för värdens USB-anslutningar har nåtts"
+
+msgid "This USB session is already open"
+msgstr "USB-sessionen är redan öppen"
+
+msgid "The USB device check timed out"
+msgstr "Kontrollen av USB-enheten översteg tidsgränsen"
+
+msgid "USB/IP device check could not start"
+msgstr "Kontrollen av USB/IP-enheten kunde inte startas"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Kontrollera USB/IP på den mottagande datorn och uppdatera listan."
+
+msgid "USB device connection stopped"
+msgstr "Anslutningen till USB-enheten stoppades"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Det gick inte att återansluta USB-enheten. Uppdatera listan och försök igen."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Begäran om USB-delning"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Granska begäran i AirDesks huvudfönster."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofonen måste konfigureras"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Installera USB/IP-drivrutinen från AirDesks huvudfönster för att ta emot mikrofonljud."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP-mottagardrivrutinen saknas"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Öppna AirDesks huvudfönster och installera drivrutinen för att ta emot USB-enheter."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB-delning"
+
+msgid "The USB share request was not approved."
+msgstr "Begäran om USB-delning godkändes inte."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Det gick inte att ansluta fjärr-USB-enheten. Kontrollera USB-menyn i AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Anslutning av USB-enhet begärd"
+
+msgid "USB device disconnected"
+msgstr "USB-enheten har kopplats från"
+
+msgid "USB device connected"
+msgstr "USB-enheten har anslutits"
+
+msgid "USB device connection timed out"
+msgstr "Anslutningen till USB-enheten översteg tidsgränsen"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Koppla från en ansluten USB-enhet för att ansluta en annan"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Sök igen; USB-enheten delas inte längre under det ID:t"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP kräver Pro-medlemskap och aktiverade behörigheter för tangentbord, mus och filöverföring"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP-export kräver det aktiva Windows-skrivbordet"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP-exporten är inte längre tillgänglig"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP är inte klart"
+
+msgid "This USB device is already connected or connecting"
+msgstr "USB-enheten är redan ansluten eller håller på att anslutas"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Vänta tills den tidigare USB-enheten har kopplats från helt"
+
+msgid "Administrator permission was declined."
+msgstr "Administratörsbehörighet nekades."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Det gick inte att identifiera den mottagande datorn."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Delningen kan fortfarande vara aktiverad. Kontrollera listan över USB-enheter."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Vidarebefordringen avbröts. Kontrollera om USB-delningen fortfarande är aktiverad."
+
+msgid "Remote volume"
+msgstr "Fjärrvolym"
+
+msgid "Downloads/AirDesk"
+msgstr "Hämtade filer/AirDesk"
+
+msgid "Scroll up"
+msgstr "Rulla uppåt"
+
+msgid "Scroll down"
+msgstr "Rulla nedåt"
+
+msgid "Menu"
+msgstr "Meny"
+
+msgid "Show"
+msgstr "Visa"
+
+msgid "Absolute mouse mode"
+msgstr "Absolut musläge"
+
+msgid "Automatic"
+msgstr "Automatiskt"
+
+msgid "Exit fullscreen"
+msgstr "Avsluta helskärm"
+
+msgid "Hide log"
+msgstr "Dölj loggen"
+
+msgid "Hide toolbar"
+msgstr "Dölj verktygsfältet"
+
+msgid "Keyboard and navigation"
+msgstr "Tangentbord och navigering"
+
+msgid "Next"
+msgstr "Nästa"
+
+msgid "Previous"
+msgstr "Föregående"
+
+msgid "Recent apps"
+msgstr "Senaste appar"
+
+msgid "Refresh Android screen"
+msgstr "Uppdatera Android-skärmen"
+
+msgid "Show all windows"
+msgstr "Visa alla fönster"
+
+msgid "Source size"
+msgstr "Källstorlek"
+
+msgid "Stream resolution"
+msgstr "Strömupplösning"
+
+msgid "Host video total"
+msgstr "Värdvideo totalt"
+
+msgid "Host capture"
+msgstr "Värdfångst"
+
+msgid "Host encode"
+msgstr "Kodning på värden"
+
+msgid "Host video frame time"
+msgstr "Värdens videobildrutetid"
+
+msgid "Client video total"
+msgstr "Klientvideo totalt"
+
+msgid "Client decode"
+msgstr "Avkodning på klienten"
+
+msgid "Client video frame time"
+msgstr "Klientens videobildrutetid"
+
+msgid "Network latency"
+msgstr "Nätverkslatens"
+
+msgid "Host audio total"
+msgstr "Värdljud totalt"
+
+msgid "Host audio encode"
+msgstr "Ljudkodning på värden"
+
+msgid "Host audio frame time"
+msgstr "Värdens ljudbildrutetid"
+
+msgid "Client audio total"
+msgstr "Klientljud totalt"
+
+msgid "Client audio decode"
+msgstr "Ljudavkodning på klienten"
+
+msgid "Client audio frame time"
+msgstr "Klientens ljudbildrutetid"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk-paketstatistik"
+
+msgid "Request PDF printing"
+msgstr "Begär PDF-utskrift"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Välj en PDF att skriva ut på {host}"
+
+msgid "Send to remote printer"
+msgstr "Skicka till fjärrskrivaren"
+
+msgid "PDF documents"
+msgstr "PDF-dokument"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Ogiltig eller ändrad PDF. Välj en lokal PDF på högst 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Ett PDF-utskriftsjobb pågår redan."
+
+msgid "Could not open the PDF chooser."
+msgstr "Det gick inte att öppna PDF-väljaren."
+
+msgid "PDF print request queued."
+msgstr "PDF-utskriftsbegäran har lagts i kö."
+
+msgid "PDF print request failed."
+msgstr "PDF-utskriftsbegäran misslyckades."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Fjärrutskrift är inte tillgänglig för den här sessionen."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Fjärr-PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF-filen har skickats till värdens utskriftsportal."
+
+msgid "Printing was cancelled on the host."
+msgstr "Utskriften avbröts på värden."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Överlämningen av PDF-utskriften är obekräftad. Kontrollera värdens utskriftskö innan du försöker igen."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF-filen har lämnats till värdens utskriftshanterare."
+
+msgid "No PDF was selected."
+msgstr "Ingen PDF valdes."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF-filen har sparats på värden. Utskriften startade inte."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Skärmbilden har sparats: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Skärmbilden misslyckades: det gick inte att fånga den aktuella bildrutan"
+
+msgid "Could not save the screenshot."
+msgstr "Det gick inte att spara skärmbilden."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Det gick inte att verifiera den sparade skärmbilden."
+
+msgid "Could not save the screenshot details."
+msgstr "Det gick inte att spara informationen om skärmbilden."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Det gick inte att kopiera skärmbilden till urklipp."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Skärmbilden har kopierats till urklipp"
+
+msgid "Could not open the captures folder."
+msgstr "Det gick inte att öppna inspelningsmappen."
+
+msgid "Captures folder opened"
+msgstr "Inspelningsmappen har öppnats"
+
+msgid "Recording started: {folder}"
+msgstr "Inspelningen har startat: {folder}"
+
+msgid "Recording stopped"
+msgstr "Inspelningen har stoppats"
+
+msgid "Recording disabled by host policy"
+msgstr "Inspelning är inaktiverad av värdens princip"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Inspelningen stoppades: diskbudgeten överskreds"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Inspelningen stoppades: det gick inte att spara en bildruta"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Inspelningen stoppades: det gick inte att skriva videofilen"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Fjärrinmatning är inte tillgänglig. Kontrollera att det här kontot har åtkomst till /dev/uinput. AirDesk försöker igen var 5:e sekund."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Fjärrinmatning är inte tillgänglig. Kontrollera att modulen uinput är inläst. AirDesk försöker igen var 5:e sekund."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Fjärrinmatning är inte tillgänglig. Kontrollera åtkomsten till X11-skärmen. AirDesk försöker igen var 5:e sekund."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Fjärrinmatning är inte tillgänglig. AirDesk försöker igen var 5:e sekund."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Den här metoden för fjärrinmatning är inte tillgänglig. Kontrollera inmatningsinställningarna och den installerade versionen."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Det går inte att skicka det släppta: välj högst 256 filer med giltiga sökvägar."
+
+msgid "Unable to read the dropped file path."
+msgstr "Det går inte att läsa den släppta filens sökväg."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "en ansluten Pro-datorsession krävs för skärmöversikten"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "värden har inte bekräftat stöd för skärmöversikten"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Källstorleken för skärmöversikten är inte tillgänglig"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Vänta tills den föregående skärmöversikten har återställt sin ström"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Vänta tills den pågående skärmändringen är klar innan du öppnar skärmöversikten"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Återställningen av skärmöversiktens ström översteg tidsgränsen; de sparade inställningarna behölls"
+
+msgid "Monitor overview source request timed out"
+msgstr "Begäran om skärmöversiktens källa översteg tidsgränsen"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Det gick inte att återställa skärmöversiktens ström: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Skärmöversikten kunde inte återställa strömmen; de sparade inställningarna behölls"
+
+msgid "Monitor overview window is not ready"
+msgstr "Fönstret för skärmöversikten är inte klart"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Vänta på den första videobildrutan innan du öppnar skärmöversikten"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Inmatningen för skärmöversikten kunde inte initieras"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Skärmöversiktens ström misslyckades: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Skärmöversikten väntar på att värden ska återställa strömmen"
+
+msgid "No video"
+msgstr "Ingen video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Skärmdelningen godkändes inte. Koppla från alla fjärrsessioner, anslut sedan igen och tillåt delning på den här datorn."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Skärmdelningen avslutades. Koppla från alla fjärrsessioner och anslut igen för att begära delning på nytt."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Begäran om skärmdelning översteg tidsgränsen. Koppla från alla fjärrsessioner och anslut igen för att försöka på nytt."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Fönsterdelning är inte tillgänglig. Kontrollera att skrivbordsmiljön har stöd för delning av ett enskilt fönster."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Skärmdelning är inte tillgänglig. Kontrollera skrivbordets delningstjänst, koppla sedan från alla fjärrsessioner och anslut igen."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Sparat i Hämtade filer/AirDesk. Urklipp har inte ändrats."
+
+msgid "Client GPU display"
+msgstr "Klientens GPU-visning"
+
+msgid "Current / limit"
+msgstr "Aktuell / gräns"
+
+msgid "Pending data"
+msgstr "Väntande data"
+
+msgid "In flight"
+msgstr "Under överföring"
+
+msgid "Packet loss"
+msgstr "Paketförlust"
+
+msgid "Sent / received"
+msgstr "Skickat / mottaget"
+
+msgid "Save logs here"
+msgstr "Spara loggar här"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Det gick inte att spara loggarna. Välj en privat mapp som du äger."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "En PDF har kommit från fjärrdatorn."
+
+msgid "Print on this computer…"
+msgstr "Skriv ut på den här datorn…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF-filen har skickats till den lokala utskriftsportalen."
+
+msgid "Local printing was cancelled."
+msgstr "Den lokala utskriften avbröts."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Överlämningen av utskriften är obekräftad. Kontrollera den lokala utskriftskön innan du försöker igen."
+
+msgid "USB forwarding unavailable"
+msgstr "USB-vidarebefordran är inte tillgänglig"
+
+msgid "USB list unavailable"
+msgstr "USB-listan är inte tillgänglig"
+
+msgid "No local USB devices"
+msgstr "Inga lokala USB-enheter"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Inställningar → USB/IP → Installera USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Öppna Inställningar → USB/IP på den här datorn för att aktivera tillfällig delning."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Konfigurationen av USB/IP misslyckades. Kontrollera statusen i Inställningar → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Det gick inte att bekräfta leveransen"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Kontrollera Hämtade filer/AirDesk på fjärrdatorn innan du skickar igen."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Skm"
+
+msgid "Screen"
+msgstr "Skärm"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Fr"
+
+msgid "Front"
+msgstr "Främre"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Bk"
+
+msgid "Rear"
+msgstr "Bakre"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Tillbaka"
+
+msgid "Refresh video"
+msgstr "Uppdatera video"
+
+msgid "View only"
+msgstr "Endast visning"
+
+msgid "Select a text field before typing."
+msgstr "Markera ett textfält innan du skriver."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Texten skickas när den bekräftas på din Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Gräns för överföring i båda riktningar"
+
+msgid "File transfer limit"
+msgstr "Gräns för filöverföring"
+
+msgid "Remote printing for this session"
+msgstr "Fjärrutskrift för den här sessionen"
+
+msgid "Allow automatic local printing"
+msgstr "Tillåt automatisk lokal utskrift"
+
+msgid "Video source"
+msgstr "Videokälla"
+
+msgid "Front camera"
+msgstr "Främre kamera"
+
+msgid "Rear camera"
+msgstr "Bakre kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Fjärrinmatningen är pausad. Gå tillbaka till Windows-skrivbordet på värden."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows-skrivbordet är aktivt igen."
+
+msgid "The stream resolution change got no response."
+msgstr "Ändringen av strömupplösningen fick inget svar."
+
+msgid "Could not change the stream resolution."
+msgstr "Det gick inte att ändra strömupplösningen."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Musläget för handkontroll är på"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Musläget för handkontroll är av"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Det gick inte att byta video. Kontrollera telefonens kamerabehörighet och tillgänglighet."
+
+msgid "Reboot PC"
+msgstr "Starta om datorn"
+
+msgid "Restart remote PC"
+msgstr "Starta om fjärrdatorn"
+
+msgid "Running tasks will be closed."
+msgstr "Pågående uppgifter stängs."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Användningstiden fortsätter att räknas under omstarten."
+
+msgid "Restart and reconnect"
+msgstr "Starta om och anslut igen"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC fjärrskärm"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Vill du tillåta att fjärranvändaren kör administratörskommandon under den här sessionen?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Klicka på Tillåt på den här datorn eller tryck på F8 på dess tangentbord. Windows ber om administratörsgodkännande."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Om det fortsätter att misslyckas kanske ett av nätverken inte tillåter direktanslutningar: prova ett annat nätverk, till exempel en surfzon från telefonen, eller aktivera IPv6 eller UPnP i routern."

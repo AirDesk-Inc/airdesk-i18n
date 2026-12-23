@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "מאשר את הפלט"
+
+msgid "10-bit applied"
+msgstr "10 סיביות הוחל"
+
+msgid "Update the host app to use 10-bit."
+msgstr "עדכנו את אפליקציית המארח כדי להשתמש ב-10 סיביות."
+
+msgid "Checking both devices"
+msgstr "בודק את שני המכשירים"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "בחרו תחילה HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "מכשיר זה אינו יכול לפענח/להציג 10 סיביות"
+
+msgid "Host cannot encode 10-bit"
+msgstr "המארח אינו יכול לקודד 10 סיביות"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 סיביות אינו זמין בחיבור זה."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 סיביות לא הוחל · בחרו כדי לנסות שוב."
+
+msgid "Current output: 8-bit"
+msgstr "פלט נוכחי: 8 סיביות"
+
+msgid "Waiting for video output"
+msgstr "ממתין לפלט וידאו"
+
+msgid "Active"
+msgstr "פעיל"
+
+msgid "Waiting"
+msgstr "ממתין"
+
+msgid "Experimental"
+msgstr "ניסיוני"
+
+msgid "Upscaling"
+msgstr "הגדלת רזולוציה"
+
+msgid "Only when window > video size"
+msgstr "רק כשהחלון גדול מגודל הווידאו"
+
+msgid "Frame interpolation"
+msgstr "אינטרפולציית פריימים"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "קצב הרענון של הצג חייב להיות גבוה מ-FPS הזרם"
+
+msgid "Up to 2× stream FPS"
+msgstr "עד פי 2 מ-FPS הזרם"
+
+msgid "Needs a 30+ FPS source"
+msgstr "דורש מקור של 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "ממתין במסך ברובו סטטי"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ומטה · SDR 8 סיביות"
+
+msgid "May add display latency."
+msgstr "עלול להוסיף השהיית תצוגה."
+
+msgid "Color format"
+msgstr "תבנית צבע"
+
+msgid "Unavailable"
+msgstr "לא זמין"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 דורש תמיכת חומרה בשני הצדדים."
+
+msgid "Color depth"
+msgstr "עומק צבע"
+
+msgid "8-bit color"
+msgstr "צבע 8 סיביות"
+
+msgid "10-bit color (SDR)"
+msgstr "צבע 10 סיביות (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "צג זה לא יכול להשתמש בתבנית הצבע המועדפת. עברנו ל-4:2:0 8 סיביות."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "צג זה מוזרם ב-4:2:0 8 סיביות."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "לא ניתן היה לעבור לצג זה ב-4:2:0 8 סיביות."
+
+msgid "Could not switch to this display."
+msgstr "לא ניתן היה לעבור לצג זה."
+
+msgid "Pending"
+msgstr "בהמתנה"
+
+msgid "Applied"
+msgstr "הוחל"
+
+msgid "Requested"
+msgstr "התבקש"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "שני המכשירים · HEVC 4:2:0 SDR בלבד"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "בחרו 8 סיביות לפני שינוי Codec או 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "קבלת קבצים מהלוח"
+
+msgid "Connected team members"
+msgstr "חברי צוות מחוברים"
+
+msgid "This connection has no team context"
+msgstr "לחיבור זה אין הקשר צוות"
+
+msgid "No other team members are connected"
+msgstr "אין חברי צוות אחרים מחוברים"
+
+msgid " · Overview"
+msgstr " · סקירה"
+
+msgid "Back"
+msgstr "חזרה"
+
+msgid "Auto"
+msgstr "אוטומטי"
+
+msgid "Fit"
+msgstr "התאמה"
+
+msgid "Fit to view"
+msgstr "התאמה לתצוגה"
+
+msgid "Close"
+msgstr "סגירה"
+
+msgid "Close overview"
+msgstr "סגירת הסקירה"
+
+msgid "Display"
+msgstr "צג"
+
+msgid " · Waiting"
+msgstr " · ממתין"
+
+msgid " · View only"
+msgstr " · צפייה בלבד"
+
+msgid " · Active"
+msgstr " · פעיל"
+
+msgid "Focus  ↗"
+msgstr "מיקוד  ↗"
+
+msgid "Mute remote audio"
+msgstr "השתקת השמע המרוחק"
+
+msgid "Unmute remote audio"
+msgstr "ביטול השתקת השמע המרוחק"
+
+msgid "Hide stats"
+msgstr "הסתרת סטטיסטיקה"
+
+msgid "Native resolution"
+msgstr "רזולוציה מקורית"
+
+msgid "Resolution"
+msgstr "רזולוציה"
+
+msgid "Frame rate"
+msgstr "קצב פריימים"
+
+msgid "Displays"
+msgstr "צגים"
+
+msgid " online"
+msgstr " מחוברים"
+
+msgid "Switch here · new window on the right"
+msgstr "מעבר כאן · חלון חדש בימין"
+
+msgid "Select a display in this window."
+msgstr "בחרו צג בחלון זה."
+
+msgid "Monitor overview"
+msgstr "סקירת צגים"
+
+msgid "Add virtual display"
+msgstr "הוספת צג וירטואלי"
+
+msgid "Add only"
+msgstr "הוספה בלבד"
+
+msgid "Add VDD in new window"
+msgstr "הוספת VDD בחלון חדש"
+
+msgid "New window"
+msgstr "חלון חדש"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "בחרו מזהה של צג וירטואלי שנוסף על ידי חיבור זה."
+
+msgid "Remove virtual display"
+msgstr "הסרת צג וירטואלי"
+
+msgid "Refresh displays"
+msgstr "רענון צגים"
+
+msgid "Extra display windows are available with Pro."
+msgstr "חלונות תצוגה נוספים זמינים עם Pro."
+
+msgid "Organization & contract"
+msgstr "ארגון וחוזה"
+
+msgid "Devices & team"
+msgstr "מכשירים וצוות"
+
+msgid "My account"
+msgstr "החשבון שלי"
+
+msgid "Find USB devices"
+msgstr "איתור התקני USB"
+
+msgid "Exported on this PC"
+msgstr "יוצא במחשב זה"
+
+msgid "Not available yet"
+msgstr "עדיין לא זמין"
+
+msgid "Connected"
+msgstr "מחובר"
+
+msgid "Connecting"
+msgstr "מתחבר"
+
+msgid "Connect"
+msgstr "התחברות"
+
+msgid "Disconnect USB device"
+msgstr "ניתוק התקן USB"
+
+msgid "Organization"
+msgstr "ארגון"
+
+msgid "My computers"
+msgstr "המחשבים שלי"
+
+msgid "Team computers · members · roles"
+msgstr "מחשבי צוות · חברים · תפקידים"
+
+msgid "Seats · plan · billing"
+msgstr "מושבים · תוכנית · חיוב"
+
+msgid "Plan & billing"
+msgstr "תוכנית וחיוב"
+
+msgid "Available with Pro"
+msgstr "זמין עם Pro"
+
+msgid "Multiple display windows"
+msgstr "כמה חלונות תצוגה"
+
+msgid "4:4:4 color"
+msgstr "צבע 4:4:4"
+
+msgid "Screen recording"
+msgstr "הקלטת מסך"
+
+msgid "Explore Pro"
+msgstr "גלו את Pro"
+
+msgid "Available with Teams"
+msgstr "זמין עם Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ניהול צוות"
+
+msgid "Contract support"
+msgstr "תמיכה לפי חוזה"
+
+msgid "Deployment & support"
+msgstr "פריסה ותמיכה"
+
+msgid "Support is subject to your contract."
+msgstr "התמיכה כפופה לחוזה שלכם."
+
+msgid "Send shortcut"
+msgstr "שליחת קיצור דרך"
+
+msgid "Task Manager"
+msgstr "מנהל המשימות"
+
+msgid "More tools"
+msgstr "כלים נוספים"
+
+msgid "Show log"
+msgstr "הצגת היומן"
+
+msgid "Open captures folder"
+msgstr "פתיחת תיקיית הלכידות"
+
+msgid "Video codec"
+msgstr "Codec וידאו"
+
+msgid "Statistics fields"
+msgstr "שדות סטטיסטיקה"
+
+msgid "On"
+msgstr "פועל"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "Quick settings"
+msgstr "הגדרות מהירות"
+
+msgid "2× interpolated"
+msgstr "אינטרפולציה פי 2"
+
+msgid "Custom"
+msgstr "מותאם אישית"
+
+msgid "Native sends the display's original pixels."
+msgstr "מצב מקורי שולח את הפיקסלים המקוריים של הצג."
+
+msgid "Bitrate limit"
+msgstr "מגבלת קצב סיביות"
+
+msgid "Clipboard transfer rate"
+msgstr "קצב העברת הלוח"
+
+msgid "Video quality"
+msgstr "איכות וידאו"
+
+msgid "Bitrate"
+msgstr "קצב סיביות"
+
+msgid "Input & audio"
+msgstr "קלט ושמע"
+
+msgid "Mouse mode"
+msgstr "מצב עכבר"
+
+msgid "Absolute"
+msgstr "מוחלט"
+
+msgid "Relative"
+msgstr "יחסי"
+
+msgid "Muted"
+msgstr "מושתק"
+
+msgid "Open"
+msgstr "פתיחה"
+
+msgid "Privacy mode"
+msgstr "מצב פרטיות"
+
+msgid "Hide host screen · local input allowed"
+msgstr "הסתרת מסך המארח · קלט מקומי מותר"
+
+msgid "Hide host screen · block local input"
+msgstr "הסתרת מסך המארח · חסימת קלט מקומי"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "שחרור מקומי: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "שיתוף קבצים בלוח"
+
+msgid "Send clipboard files"
+msgstr "שליחת קבצים מהלוח"
+
+msgid "File transfer list"
+msgstr "רשימת העברות קבצים"
+
+msgid "File transfer rate"
+msgstr "קצב העברת קבצים"
+
+msgid "Capture & statistics"
+msgstr "לכידה וסטטיסטיקה"
+
+msgid "Stop recording"
+msgstr "הפסקת ההקלטה"
+
+msgid "Record screen"
+msgstr "הקלטת מסך"
+
+msgid "Copy screen"
+msgstr "העתקת מסך"
+
+msgid "Capture screen"
+msgstr "לכידת מסך"
+
+msgid "Hide statistics"
+msgstr "הסתרת סטטיסטיקה"
+
+msgid "Show statistics"
+msgstr "הצגת סטטיסטיקה"
+
+msgid "More tools · statistics fields"
+msgstr "כלים נוספים · שדות סטטיסטיקה"
+
+msgid "Fullscreen"
+msgstr "מסך מלא"
+
+msgid "Disconnect"
+msgstr "ניתוק"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "כבוי"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "נדרש מינוי Pro לרזולוציות מעל 1080p, לקצבי פריימים מעל 60 FPS ול-4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "לא ניתן היה לפתוח את הדפדפן. נסו שוב את לחצן בדיקת האבטחה."
+
+msgid "Could not open browser. URL: "
+msgstr "לא ניתן היה לפתוח את הדפדפן. כתובת URL: "
+
+msgid "Connected computer"
+msgstr "מחשב מחובר"
+
+msgid "Terminal"
+msgstr "מסוף"
+
+msgid "File explorer"
+msgstr "סייר הקבצים"
+
+msgid "Remote automation"
+msgstr "אוטומציה מרחוק"
+
+msgid "Remote tools"
+msgstr "כלים מרוחקים"
+
+msgid "Default display"
+msgstr "צג ברירת מחדל"
+
+msgid "Display "
+msgstr "צג "
+
+msgid " · Connected"
+msgstr " · מחובר"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "ממתין ששירות המארח של Windows ירשום את המחשב הזה."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "לא ניתן היה לשמור את הגדרת השיתוף של מחשב זה."
+
+msgid "Could not save debug mode."
+msgstr "לא ניתן היה לשמור את מצב ניפוי השגיאות."
+
+msgid "Could not save the app language. Please try again."
+msgstr "לא ניתן היה לשמור את שפת האפליקציה. נסו שוב."
+
+msgid "Auto (account)"
+msgstr "אוטומטי (חשבון)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "קיצורי המארח אינם זמינים. השתמשו ב\"הפסקת השיתוף\" כדי לסיים חיבורים מרוחקים נכנסים."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "קיצורי המארח אינם זמינים. נסו צירוף מקשים אחר או בדקו את הרשאות המערכת."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "לא ניתן היה להתחיל את לכידת קיצור הדרך. נסו שוב."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "העברת קבצים כבר מתבצעת. נסו שוב כשתסתיים."
+
+msgid "Failed stage: "
+msgstr "שלב שנכשל: "
+
+msgid "Reason: "
+msgstr "סיבה: "
+
+msgid "The process did not report a detailed reason."
+msgstr "התהליך לא דיווח על סיבה מפורטת."
+
+msgid "Next step: "
+msgstr "השלב הבא: "
+
+msgid "Error code: "
+msgstr "קוד שגיאה: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "מחשב זה נמצא במצב מארח בלבד אחרי 30 יום ללא שימוש מרוחק יוצא. היכנסו כאן שוב כדי להתחבר למחשבים אחרים. חיבורים נכנסים נשארים זמינים."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "לא ניתן היה לפתוח את תיקיית ההקלטות: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "ההגדרות המרוחקות אינן תקינות"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "לא ניתן היה לשלוח את שינוי ההגדרה לחלק מהחלונות המרוחקים"
+
+msgid "Remote window settings match: {counts}"
+msgstr "הגדרות החלונות המרוחקים תואמות: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "הגדרות החלונות המרוחקים נדחו: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "לא ניתן היה לאשר אם קצב הסיביות של החלון המרוחק הוחל: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "המארח החיל מגבלת קצב סיביות שונה: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "מאשר הגדרות חלונות מרוחקים: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "הגדרות החלונות המרוחקים תואמות: {counts} — חלונות לא תואמים ממתינים, נדחו או צריכים להתחבר מחדש. כל סרגל כלים מציג את הערכים הנוכחיים שלו"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "חיבור לשני צגים זמין בתוכניות Pro ומעלה"
+
+msgid "Could not read network adapters."
+msgstr "לא ניתן היה לקרוא את מתאמי הרשת."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "נדרשת הרשאת מנהל. נסו שוב \"לאפשר\"."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "הפעלה מרחוק מוכנה · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "ייתכן שיש להפעיל גם Wake on LAN / PCIe wake ב-BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "קישור ההתקנה נשלח לאימייל של החשבון שלכם."
+
+msgid "Could not send the install link. Try again later."
+msgstr "לא ניתן היה לשלוח את קישור ההתקנה. נסו שוב מאוחר יותר."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "לא ניתן היה לשמור את הבחירה. הדיווח לא הופעל. נסו שוב."
+
+msgid "Could not open browser: {url}"
+msgstr "לא ניתן היה לפתוח את הדפדפן: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "אפשרו ל-AirDesk גישת נגישות בהגדרות macOS כדי להשתמש בקיצורי המארח."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "קיצורי המארח ב-macOS תומכים במקשי הפונקציה F1 עד F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "לא ניתן היה לרשום את קיצורי המארח. בדקו את הרשאות מערכת ההפעלה ונסו שוב."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "קיצור הדרך כבר בשימוש. בחרו צירוף מקשים אחר."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "מערכת ההפעלה שומרת את קיצור הדרך הזה. בחרו צירוף מקשים אחר."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "לא ניתן היה לשמור את הגדרות קיצורי הדרך. נסו שוב."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "כללו Ctrl, Alt או Meta יחד עם המקש."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "לא ניתן היה להחיל את קיצור הדרך. בחרו צירוף מקשים אחר."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "ניקוי המסך הקודם תקוע. חיבורי מסך חדשים אינם זמינים זמנית; סשנים של קלט ומסוף נשארים זמינים."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "לא ניתן היה להשלים את הפעולה. בדקו את החיבור ואת הרשאות המערכת ונסו שוב."
+
+msgid "Authenticated user"
+msgstr "משתמש מאומת"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · חיבור מרוחק"
+
+msgid "AirDesk remote access has started."
+msgstr "גישה מרחוק של AirDesk התחילה."
+
+msgid "A remote connection has started."
+msgstr "חיבור מרוחק התחיל."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "לחצו {shortcut} במחשב זה כדי לסיים את כל החיבורים המרוחקים."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "מחשב: {computer}\nמשתמש: {account}"
+
+msgid "Dismiss"
+msgstr "אישור"
+
+msgid "Restart"
+msgstr "הפעלה מחדש"
+
+msgid "Start when the computer starts"
+msgstr "הפעלה עם הפעלת המחשב"
+
+msgid "Quit"
+msgstr "יציאה"
+
+msgid "Turn off host service"
+msgstr "כיבוי שירות המארח"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — המארח פועל"
+
+msgid "Choose up to 16 files per send."
+msgstr "בחרו עד 16 קבצים בכל שליחה."
+
+msgid "Loading…"
+msgstr "טוען…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "השתמשו בשם תקין ללא / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "תחילה פתחו תיקייה."
+
+msgid "There is nothing to send here."
+msgstr "אין כאן מה לשלוח."
+
+msgid "Created"
+msgstr "נוצר"
+
+msgid "Renamed"
+msgstr "השם שונה"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "לא ניתן היה לטעון את המיקום. בדקו את הנתיב ואת הרשאות המארח."
+
+msgid "Preparing files…"
+msgstr "מכין קבצים…"
+
+msgid "Preparing download…"
+msgstr "מכין הורדה…"
+
+msgid "Downloading…"
+msgstr "מוריד…"
+
+msgid "File sent"
+msgstr "הקובץ נשלח"
+
+msgid "Transfer skipped"
+msgstr "ההעברה דולגה"
+
+msgid "The source and destination are the same item."
+msgstr "המקור והיעד הם אותו פריט."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "נתוני התיקייה חורגים מ-16 MiB. שלחו קבוצות קטנות יותר."
+
+msgid "There is not enough free space at the destination."
+msgstr "אין מספיק שטח פנוי ביעד."
+
+msgid "Available space unknown"
+msgstr "השטח הפנוי אינו ידוע"
+
+msgid "free"
+msgstr "פנוי"
+
+msgid "Download complete"
+msgstr "ההורדה הושלמה"
+
+msgid "Cancelling…"
+msgstr "מבטל…"
+
+msgid "Transfer cancelled"
+msgstr "ההעברה בוטלה"
+
+msgid "Connection ended"
+msgstr "החיבור הסתיים"
+
+msgid "Folder"
+msgstr "תיקייה"
+
+msgid "File"
+msgstr "קובץ"
+
+msgid "Quick access"
+msgstr "גישה מהירה"
+
+msgid "Use a shorter file name filter."
+msgstr "השתמשו במסנן שם קובץ קצר יותר."
+
+msgid "Home"
+msgstr "בית"
+
+msgid "Desktop"
+msgstr "שולחן עבודה"
+
+msgid "Documents"
+msgstr "מסמכים"
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid "Pictures"
+msgstr "תמונות"
+
+msgid "Music"
+msgstr "מוזיקה"
+
+msgid "Videos"
+msgstr "סרטונים"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "כבר קיים קובץ בשם זה. בחרו שם אחר."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "הגישה לקבצים אינה זמינה. בדקו את הרשאות המארח ופתחו את הסשן מחדש."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "הגישה לתיקייה נדחתה. אפשרו גישה לקבצים במארח ונסו שוב."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "המקור השתנה במהלך ההעברה. שלחו אותו שוב."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "עדכנו את AirDesk בשני המכשירים כדי לאמת העברות קבצים."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "אימות הקובץ נכשל. קובץ היעד לא הוחלף; נסו שוב."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "לא ניתן היה לקרוא את הקובץ לאימות. בדקו את הגישה ונסו שוב."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "המארח לא אישר גישה לקבצים. עדכנו את שני המחשבים ובדקו את הרשאות המארח."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "קישורים סימבוליים אינם נתמכים. בחרו את התיקייה המקורית."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "העברת הקבצים נכשלה. בדקו את המיקום, ההרשאות והשטח הפנוי."
+
+msgid "Original preserved at: {detail}"
+msgstr "המקור נשמר ב: {detail}"
+
+msgid "Sending {name}"
+msgstr "שולח את {name}"
+
+msgid "Attention"
+msgstr "לתשומת לבכם"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "הקלט חורג מ-16 KiB ולא נשלח."
+
+msgid "Closing"
+msgstr "סוגר"
+
+msgid "Unable to initialize the terminal window."
+msgstr "לא ניתן לאתחל את חלון המסוף."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "הקלט לא נוסף לתור. סגרו ופתחו את הסשן מחדש."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "לא ניתן לשלוח את גודל המסוף. סגרו ופתחו את הסשן מחדש."
+
+msgid "Unable to send terminal response."
+msgstr "לא ניתן לשלוח את תגובת המסוף."
+
+msgid "Unable to process terminal output."
+msgstr "לא ניתן לעבד את פלט המסוף."
+
+msgid "Too many terminal responses."
+msgstr "יותר מדי תגובות מסוף."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "הפעילו \"מסוף מרוחק\" בהגדרות המארח."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "חיבור זה אינו מורשה לגשת למסוף המרוחק."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "השימוש במסוף המרוחק הושבת במארח. בדקו את ההגדרות שלו."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "מסוף המארח הסתיים. סגרו ופתחו את החלון מחדש."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ייתכן שהקלט נמסר חלקית. בדקו את הפלט ופתחו את הסשן מחדש; אל תשלחו את הפקודה שוב בלי לבדוק."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "שגיאת מסוף. סגרו ופתחו את הסשן מחדש."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "פלט המסוף אבד. סגרו ופתחו את הסשן מחדש."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "לא ניתן היה לאשר את שינוי גודל המסוף."
+
+msgid "Connection ended."
+msgstr "החיבור הסתיים."
+
+msgid "Terminal closed."
+msgstr "המסוף נסגר."
+
+msgid "Terminal communication error."
+msgstr "שגיאת תקשורת במסוף."
+
+msgid "Terminal connection was lost."
+msgstr "החיבור למסוף אבד."
+
+msgid "Switch windows"
+msgstr "החלפת חלונות"
+
+msgid "Privacy"
+msgstr "פרטיות"
+
+msgid "Two-way file transfer rate"
+msgstr "קצב העברת קבצים דו-כיוונית"
+
+msgid "Toolbar command"
+msgstr "פקודת סרגל כלים"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "לא ניתן היה לאשר את מצב כיסוי מסך הפרטיות. נסו לכבות שוב."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "פרטיות פועלת: מסך המארח מוסתר. קלט מקומי מותר"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "פרטיות כבויה: מסך המארח שוחזר"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "פרטיות פועלת: מסך המארח והקלט המקומי מוגנים"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "פרטיות כבויה: מסך המארח והקלט שוחזרו"
+
+msgid "{action} applied"
+msgstr "{action} הוחל"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: הבקשה נשלחה לשירות Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "פרטיות נמצאת בשימוש בחיבור מרוחק אחר או בתהליך שחרור"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: הפקודה הקודמת עדיין מעובדת. נסו שוב בעוד רגע"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "מצב פרטיות זמין עם חשבון Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: המארח אינו תומך בכך בסביבה הנוכחית שלו"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del נכשל: בדקו את AirdeskService במארח ואת מדיניות SAS התוכנתי של Windows שמאפשרת Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ההחלה במארח נכשלה (בדקו את יומן המארח)"
+
+msgid "Privacy mode is on"
+msgstr "מצב פרטיות פועל"
+
+msgid "Privacy mode is off"
+msgstr "מצב פרטיות כבוי"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: שליחת הפקודה נכשלה"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ממתין למארח"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: אין תגובה מהמארח. בדקו את עדכון/חיבור המארח (לא אושר שהוחל)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "לא ניתן היה להחיל את מצב התצוגה השמור; פותח את הצג במצבו הנוכחי"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "שינוי מצב התצוגה במארח נכשל: בדקו את הרזולוציות וקצבי הרענון הנתמכים"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "בנתיב אינטרנט הזרם הוא {fps} FPS, ומוצג ב-240 FPS עם אינטרפולציה פי 2."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS זמין רק בחיבור לרשת מקומית (LAN); מזרים ב-{fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "צג זה פועל ב-{hz} Hz; מזרים ב-{fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "החלפת הצג לא קיבלה תגובה, ולכן שינוי הרזולוציה בוטל. בחרו אותו שוב"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "בחרו צבע 8 סיביות והמתינו לאישור לפני שינוי Codec, 4:4:4 או מפענח."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "מפענח התוכנה אינו זמין עם מעבד תצוגה זה"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "שינויים במעבד התצוגה יחולו אחרי התחברות מחדש"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "השינוי של מעבד התצוגה {renderer} יחול אחרי התחברות מחדש"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "קידוד בחומרה אינו זמין, ולכן הקידוד עבר ל-CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "לא ניתן היה להפעיל את הצג הווירטואלי. בחרו \"הוספת צג\" תחת הגדרות > צגים."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD לא מותקן במחשב המרוחק. מציג את המסך שלו בלכידת GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD במחשב המרוחק אינו זמין. מציג את המסך שלו בלכידת GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD לא מותקן במחשב המרוחק"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "המחשב המרוחק אינו תומך בצגים וירטואליים"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "לא ניתן היה לשנות את הצג הווירטואלי במחשב המרוחק"
+
+msgid "Relative mouse mode"
+msgstr "מצב עכבר יחסי"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: מעבר למצב מוחלט"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (לא זמין)"
+
+msgid "Custom {size}"
+msgstr "מותאם אישית {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "אוטומטי"
+
+msgid "Default"
+msgstr "ברירת מחדל"
+
+msgid "Display {index}"
+msgstr "צג {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "שולח את הלוח... {percent}%"
+
+msgid "No video signal"
+msgstr "אין אות וידאו"
+
+msgid "Unlimited"
+msgstr "ללא הגבלה"
+
+msgid "Connecting..."
+msgstr "מתחבר..."
+
+msgid "Host blocked this screen"
+msgstr "המארח חסם מסך זה"
+
+msgid "The current capture path does not support local privacy"
+msgstr "מסלול הלכידה הנוכחי אינו תומך בפרטיות מקומית"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "הפרטיות בתהליך שחרור. נסו שוב בעוד רגע"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "תם הזמן להחלת הפרטיות או שהיא בוטלה"
+
+msgid "Unsupported file name: {detail}"
+msgstr "שם קובץ לא נתמך: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "לא ניתן היה ליצור מזהה העברה"
+
+msgid "File transfer encryption is not supported"
+msgstr "הצפנת העברת קבצים אינה נתמכת"
+
+msgid "SHA-256 initialization failed"
+msgstr "אתחול SHA-256 נכשל"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 אינו נתמך"
+
+msgid "SHA-256 calculation failed"
+msgstr "חישוב SHA-256 נכשל"
+
+msgid "Not a valid absolute file path"
+msgstr "זה אינו נתיב קובץ מוחלט תקין"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "אי אפשר להעביר קישורים סימבוליים ותיקיות מקושרות"
+
+msgid "Could not read the file"
+msgstr "לא ניתן היה לקרוא את הקובץ"
+
+msgid "The file changed during the transfer"
+msgstr "הקובץ השתנה במהלך ההעברה"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "אותה העברה מתבצעת בחיבור אחר"
+
+msgid "The file list is too large or empty"
+msgstr "רשימת הקבצים גדולה מדי או ריקה"
+
+msgid "Invalid file size"
+msgstr "גודל קובץ לא תקין"
+
+msgid "The file is too large"
+msgstr "הקובץ גדול מדי"
+
+msgid "Invalid file information"
+msgstr "פרטי קובץ לא תקינים"
+
+msgid "The total file size is too large"
+msgstr "הגודל הכולל של הקבצים גדול מדי"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "שמות קבצים כפולים, או שמות שנבדלים רק באותיות רישיות"
+
+msgid "Invalid folder structure"
+msgstr "מבנה תיקיות לא תקין"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "החיבור נסגר או שהעברת קבצים אינה מורשית"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "העברת הקבצים בוטלה. שלחו שוב כדי להמשיך"
+
+msgid "Could not create a file transfer packet"
+msgstr "לא ניתן היה ליצור חבילת העברת קבצים"
+
+msgid "No file transfer path is available"
+msgstr "אין נתיב זמין להעברת קבצים"
+
+msgid "The file transfer path is not responding"
+msgstr "נתיב העברת הקבצים אינו מגיב"
+
+msgid "File reception cancelled"
+msgstr "קבלת הקבצים בוטלה"
+
+msgid "The other PC could not save the file"
+msgstr "המחשב השני לא הצליח לשמור את הקובץ"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "הופסקה ההמתנה לאישור קבלה מהמחשב השני. שלחו שוב כדי להמשיך"
+
+msgid "Could not save the received file to disk"
+msgstr "לא ניתן היה לשמור בדיסק את הקובץ שהתקבל"
+
+msgid "The file list is nested too deeply"
+msgstr "רשימת הקבצים מקוננת לעומק רב מדי"
+
+msgid "Invalid recovery identifier"
+msgstr "מזהה שחזור לא תקין"
+
+msgid "The saved transfer information does not match"
+msgstr "פרטי ההעברה השמורים אינם תואמים"
+
+msgid "Could not save the resume information"
+msgstr "לא ניתן היה לשמור את פרטי ההמשך"
+
+msgid "Invalid partial file"
+msgstr "קובץ חלקי לא תקין"
+
+msgid "Invalid file index"
+msgstr "אינדקס קובץ לא תקין"
+
+msgid "The file receive position does not match"
+msgstr "מיקום קבלת הקובץ אינו תואם"
+
+msgid "Could not open the partial file"
+msgstr "לא ניתן היה לפתוח את הקובץ החלקי"
+
+msgid "Could not save the received file"
+msgstr "לא ניתן היה לשמור את הקובץ שהתקבל"
+
+msgid "Could not save an empty file"
+msgstr "לא ניתן היה לשמור קובץ ריק"
+
+msgid "The file did not arrive completely"
+msgstr "הקובץ לא הגיע בשלמותו"
+
+msgid "File verification failed. Send again to recover"
+msgstr "אימות הקובץ נכשל. שלחו שוב כדי לשחזר"
+
+msgid "The file list has not been verified yet"
+msgstr "רשימת הקבצים עדיין לא אומתה"
+
+msgid "Some files are incomplete"
+msgstr "חלק מהקבצים אינם שלמים"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "במחשב זה כבר קיים קובץ שמתפרש לאותו שם"
+
+msgid "Could not create the received folder"
+msgstr "לא ניתן היה ליצור את תיקיית הקבצים שהתקבלו"
+
+msgid "Could not publish the received file"
+msgstr "לא ניתן היה לפרסם את הקובץ שהתקבל"
+
+msgid "Could not deliver the received files"
+msgstr "לא ניתן היה למסור את הקבצים שהתקבלו"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "לא ניתן היה להעתיק את הקבצים שהתקבלו ללוח"
+
+msgid "Another file transfer is in progress"
+msgstr "העברת קבצים אחרת מתבצעת"
+
+msgid "The file list size or order is invalid"
+msgstr "גודל או סדר רשימת הקבצים אינם תקינים"
+
+msgid "Duplicate file list"
+msgstr "רשימת קבצים כפולה"
+
+msgid "Invalid restart request"
+msgstr "בקשת הפעלה מחדש לא תקינה"
+
+msgid "Could not reset the partial file"
+msgstr "לא ניתן היה לאפס את הקובץ החלקי"
+
+msgid "Invalid save confirmation position"
+msgstr "מיקום אישור שמירה לא תקין"
+
+msgid "Unsupported file transfer request"
+msgstr "בקשת העברת קבצים לא נתמכת"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "תור קבלת הקבצים מלא. שלחו שוב כדי להמשיך"
+
+msgid "Could not save the recovery identifier"
+msgstr "לא ניתן היה לשמור את מזהה השחזור"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "מזהה השחזור השמור אינו תקין"
+
+msgid "A file transfer is already in progress"
+msgstr "העברת קבצים כבר מתבצעת"
+
+msgid "The file list is too large"
+msgstr "רשימת הקבצים גדולה מדי"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "אפשר להעביר רק קבצים ותיקיות רגילים"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "אפשר להעביר עד 10,000 קבצים ותיקיות"
+
+msgid "The source folder path changed"
+msgstr "נתיב תיקיית המקור השתנה"
+
+msgid "Unsupported source name"
+msgstr "שם מקור לא נתמך"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "המחשב השני דיווח על מיקום המשך לא תקין"
+
+msgid "Could not open the file to send"
+msgstr "לא ניתן היה לפתוח את הקובץ לשליחה"
+
+msgid "Invalid save confirmation response"
+msgstr "תשובת אישור שמירה לא תקינה"
+
+msgid "File transfer cancelled"
+msgstr "העברת הקבצים בוטלה"
+
+msgid "Invalid file save confirmation response"
+msgstr "תשובת אישור שמירת קובץ לא תקינה"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "עדכנו את האפליקציה בשני המחשבים לגרסה העדכנית כדי להעביר תיקיות"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "יותר מ-10 קבצים. מומלץ לדחוס אותם ל-ZIP לפני השליחה. נבחרו: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "נשמרו {count} קבצים/תיקיות · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "שולח קבצים…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "הקבצים נשלחו. ייתכן שעמיתים ישנים לא יאשרו שמירה · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "לא התחילה העברת קבצים. ודאו שהקבצים הועתקו במארח."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "לא נמצאו קבצים. העתיקו את הקבצים במארח ונסו שוב."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "לא ניתן היה לקרוא את לוח המארח. העתיקו את הקבצים שוב ונסו שוב."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "המארח לא הצליח לגשת לקבצים שהועתקו. בדקו את הרשאות הקבצים."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "בחרו עד 256 קבצים או תיקיות בכל העברה."
+
+msgid "Sign in on the host and try again."
+msgstr "היכנסו במארח ונסו שוב."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "המארח לא הצליח להתחיל את העברת הקבצים. נסו שוב."
+
+msgid "Requested clipboard files from the host"
+msgstr "התבקשו קבצים מלוח המארח"
+
+msgid "Could not request clipboard files"
+msgstr "לא ניתן היה לבקש קבצים מהלוח"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "אפשר לשלוח את הלוח רק למחשב מרוחק מחובר"
+
+msgid "The file transfer connection was closed"
+msgstr "חיבור העברת הקבצים נסגר"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "המחשב השני אינו תומך בהעברת תיקיות. בחרו \"שליחה כ-ZIP\"."
+
+msgid "Files received. Ready to paste"
+msgstr "הקבצים התקבלו. מוכנים להדבקה"
+
+msgid "Verifying received files…"
+msgstr "מאמת את הקבצים שהתקבלו…"
+
+msgid "Receiving files…"
+msgstr "מקבל קבצים…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "מאשר שמירה במחשב המרוחק… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "פתיחת תיקייה"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "הקלטת מסך דורשת Pro ומעלה"
+
+msgid "Timed out checking the privacy connection"
+msgstr "תם הזמן לבדיקת חיבור הפרטיות"
+
+msgid "Privacy mode was turned off locally"
+msgstr "מצב הפרטיות כובה מקומית"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "לא ניתן היה להחיל את כיסוי מסך הפרטיות. שגיאת Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "לא ניתן היה לאשר שכיסוי מסך הפרטיות הוסר"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "לא ניתן היה לאשר שכיסוי מסך הפרטיות הוסר: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "מצב פרטיות זמין בשיתוף דרך שירות Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "מערכת ההפעלה של המארח אינה תומכת בפרטיות מסך מקומית"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "תוקף חיבור הפרטיות פג, ולכן כיסוי המסך הוסר"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "הפרטיות כובתה כי לא ניתן היה להחריג את כיסוי המסך מהלכידה"
+
+msgid "No monitor is available for the screen cover"
+msgstr "אין צג זמין לכיסוי המסך"
+
+msgid "Could not create the screen cover window"
+msgstr "לא ניתן היה ליצור את חלון כיסוי המסך"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "סשן הכניסה השתנה, ולכן כיסוי המסך הוסר"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "תצורת הצגים השתנתה, ולכן כיסוי המסך הוסר"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "מצב פרטיות של AirDesk\nהמסך מוסתר בלבד · קלט מקלדת ועכבר מותר\nלכיבוי: כבו את מצב הפרטיות בסרגל הכלים המרוחק"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del זמין רק במארחים בבעלות AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: מדיניות SAS התוכנתי של Windows חייבת לאפשר Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del נתמך רק במארחים של שירות Windows"
+
+msgid "Allow remote file access"
+msgstr "לאפשר גישה מרחוק לקבצים"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk לא הצליח לגשת אל: {folders}. אפשרו את התיקיות האלה בהגדרות המערכת ← פרטיות ואבטחה ← קבצים ותיקיות. גישת המסוף נשארת פעילה; עיון בקבצים ופקודות יכולים להשתמש רק במיקומים שתאפשרו. גישה מלאה לדיסק היא אופציונלית למיקומים מוגנים אחרים, ועליכם להפעיל אותה בהגדרות המערכת."
+
+msgid "Files & Folders settings"
+msgstr "הגדרות \"קבצים ותיקיות\""
+
+msgid "Later"
+msgstr "מאוחר יותר"
+
+msgid "Full Disk Access settings"
+msgstr "הגדרות \"גישה מלאה לדיסק\""
+
+msgid "Permission needed for file transfer"
+msgstr "נדרשת הרשאה להעברת קבצים"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk שולח ומקבל קבצים דרך תיקיית ההורדות (Downloads/AirDesk). אפשרו \"הורדות\" עבור AirDesk בהגדרות המערכת ← פרטיות ואבטחה ← קבצים ותיקיות."
+
+msgid "Open settings"
+msgstr "פתיחת ההגדרות"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "דווחו על קוד זה, על השלב שנכשל ועל הסיבה המפורטת."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "בדקו את פרטי הכניסה והיכנסו שוב."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "בדקו עם הבעלים את הגדרות הגישה, הדרגה והאישור של המארח."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "בדקו את תגובת ה-API ואת הקישוריות לשרת AirDesk ונסו שוב."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "רעננו את רשימת המחשבים וודאו שהמארח מקוון ומשתף."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "בקשו מבעל המארח לבדוק את בקשת החיבור ונסו שוב."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "נסו שוב כשבעל המארח זמין לאשר את הבקשה."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "תעדו את סיבת התגובה וודאו שגרסאות האפליקציה והשרת תואמות."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "פתחו במחשב זה את קישור האימות שבאימייל דרך אותה רשת, ואז היכנסו שוב. הקישור תקף ל-15 דקות."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "לא ניתן היה לשלוח את אימייל האימות. המתינו רגע והיכנסו שוב."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "היכנסו שוב במחשב זה כדי להתחבר למחשבים אחרים. חיבורים נכנסים נשארים זמינים."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "תוקף הכניסה פג. היכנסו שוב."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "בדקו את התאריך והשעה במחשב, סנכרנו את שעון המערכת ונסו שוב."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "בדקו גילוי ברשת המקומית ותצפיות STUN/NAT בשני המחשבים. כשל STUN לבדו אינו מוכיח ש-UDP חסום."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "בדקו את כללי ה-UDP של חומת האש במארח, בנתיב ובאפליקציה בשני המחשבים."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "תם הזמן לניסיון החיבור הישיר ב-UDP אחרי בדיקות ניקוב. נסו שוב והשוו את יומני החיבור ואת הגדרות הרשת בשני המכשירים. תום הזמן אינו מזהה את הסיבה או את המכשיר האחראי."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "בדקו את יומני הלחיצה (handshake) והזהות בשני הצדדים ונסו שוב."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "אמתו את זהות המארח ואת הרשאת הסשן. אל תעקפו את אימות האישור הדיגיטלי."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "בדקו איזה תהליך מקומי תופס את יציאת ה-UDP המבוקשת ונסו שוב עם יציאה פנויה."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "בדקו אם המארח נעצר או שאחת הרשתות השתנתה, ואז התחברו מחדש."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "ההרשאה לסשן המרוחק פגה או בוטלה. התחברו מחדש כדי לאמת את הגישה שוב."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "בדקו את מנהל התקן ה-GPU של הלקוח ואת מנוע התצוגה בסיבה המפורטת."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "בדקו את סביבת ה-Codec ואת תמיכת ה-GPU של הלקוח; נסו Codec ותבנית פיקסלים נתמכים."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "במארח, בדקו את הצג שנבחר, את הרשאת לכידת המסך ואת מנגנון הלכידה."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "בדקו את סביבת המקודד ואת מנהל ההתקן במארח; נסו שוב עם רזולוציה, Codec והגדרות HDR נתמכים."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "בדקו את מנהל התקן VDD של המארח, את טופולוגיית הצגים ואת אישור ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "השוו את מוני הלכידה/הקידוד/השליחה של המארח למוני הקבלה של הלקוח."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "בדקו בלקוח את מוני אובדן החבילות, הרכבת הפריימים והפריימים הישנים."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "השוו את מוני הפריימים שהורכבו ופוענחו ובדקו את שגיאת המפענח."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "בדקו את מוני הפריימים המוצגים, את חלון הלקוח ואת שגיאות התצוגה של ה-GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "בדקו את בחירת התקן השמע, את ההרשאות ואת שגיאת הלכידה/ההשמעה."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "בדקו את הרשאות הקלט ואת מסייע הקלט האינטראקטיבי של המארח."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "בדקו את מנהל התקן ViGEmBus במארח ואת תוצאת החיבור של הבקר הווירטואלי."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "העניקו בהגדרות המערכת את ההרשאה שצוינה בסיבה, ואז נסו שוב."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "ודאו שקובץ ההפעלה המותקן וקובצי זמן הריצה זמינים."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "אספו את יומן תהליך הבן ואת דוח הקריסה; השלב האחרון הוא תצפית בלבד."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "בדקו את השלב האחרון ואת המונים שלו; בדקו את תהליך הבן לפני ניסיון חוזר."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "בדקו את ערך ההגדרה, את תמיכת ההתקן ואת אישור המארח."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "בדקו את שטח האחסון ואת הגישה לתיקיית המצב של AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "בדקו את יומן שירות/תהליך המארח ואת רכיב האתחול שנכשל."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "לא דווח שלב"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "פתיחת חלון מרוחק"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "אימות כניסה"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "איתור המארח"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "איתור נתיב רשת"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "אישור סשן בשרת"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "אישור המארח"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "אימות זהות המארח"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "חיבור UDP ישיר / לחיצת יד מאובטחת"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "אתחול חלון מרוחק"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "אתחול מפענח הווידאו"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "אתחול שמע"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "אתחול קלט"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "בחירת צג וירטואלי"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "חבילת הווידאו הראשונה"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "הרכבת פריימים של וידאו"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "הפריים המפוענח הראשון"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "הצגת הפריים הראשון"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "מזרים"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "שליחת יומנים דורשת כתובת API מסוג HTTPS. בדקו את הגדרות השרת."
+
+msgid "Check your sign-in and try again."
+msgstr "בדקו את הכניסה ונסו שוב."
+
+msgid "Too many reports. Please try again later."
+msgstr "יותר מדי דיווחים. נסו שוב מאוחר יותר."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "ההעלאה גדולה מדי. סגרו את תיבת הדו-שיח והכינו דוח חדש."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "השרת לא הצליח לאמת את הדוח או את גרסת ההסכמה. עדכנו את האפליקציה ונסו שוב."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "שליחת יומנים אינה זמינה בשרת זה. נסו שוב מאוחר יותר."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "לא ניתן היה לאשר את המסירה. בדקו את החיבור ונסו שוב. ייתכן שהדוח כבר הגיע."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "לא נמצאו יומני אפליקציה. שחזרו את הבעיה ופתחו שוב את תיבת הדו-שיח."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "לא ניתן היה להכין יומנים. סגרו את תיבת הדו-שיח ונסו שוב."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "לא ניתן היה לפתוח את הדפדפן. בקרו ב-{url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "הגבילו את התיאור ל-1,000 בתים ב-UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "היומנים חורגים ממגבלת ההעלאה."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "לא ניתן היה לשמור את נתוני התמיכה.\n\nהעבירו את הקובץ הנייד לתיקייה רגילה עם הרשאת כתיבה, כגון שולחן העבודה, והפעילו אותו שוב. אם הבעיה נמשכת, מסרו לתמיכה את קוד היציאה שלמטה."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support כבר פועל מתיקייה זו.\n\nחזרו לחלון הפתוח שלו. להפעלה מחדש, צאו מהתוכנית הקיימת מאותו חלון לפני הפעלה נוספת."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support נתקל בשגיאה לא צפויה.\n\nסגרו חלון זה והפעילו את AirDesk Support שוב. אם הבעיה נמשכת, מסרו לתמיכה את קוד היציאה שלמטה."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "לא ניתן היה להפעיל את AirDesk Support.\n\nסגרו חלון זה, הורידו שוב את הקובץ הנייד מהאתר הרשמי והפעילו אותו. אם הבעיה נמשכת, מסרו לתמיכה את קוד היציאה שלמטה."
+
+msgid "Exit code: {code}"
+msgstr "קוד יציאה: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "החיבור למארח הסתיים"
+
+msgid "Product feature approval is turned off."
+msgstr "אישור תכונות המוצר כבוי."
+
+msgid "Ad · {sponsor}"
+msgstr "פרסומת · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "למידע נוסף  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · פרסומת"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "הזינו את מספר AirDesk בן 9 הספרות."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "המספר לא נמצא או שאין לכם הרשאה להתחבר."
+
+msgid "Computer not found."
+msgstr "המחשב לא נמצא."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "המארח אינו יכול לשלוח וידאו בקצב פריימים זה; נשמר קצב הפריימים הנוכחי"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "המארח אינו יכול לשלוח וידאו בקצב הפריימים המבוקש; נעשה שימוש בקצב נמוך יותר"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "קצב פריימים זה דורש Pro לכל צופה; נשמר קצב הפריימים הנוכחי"
+
+msgid "Allow AirDesk"
+msgstr "לאפשר את AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "גררו את AirDesk לרשימה"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "שחררו את הסמל על רשימת האפליקציות בהגדרות המערכת ואז הפעילו את המתג שלו."
+
+msgid "More options"
+msgstr "אפשרויות נוספות"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "במצב אוטומטי נבחר Codec ששני המכשירים תומכים בו בחומרה: HEVC, אחר כך AV1 ואחר כך H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "אוטומטי"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "כבוי: רענון הצג חייב להיות לפחות פי 2 מ-FPS הזרם"
+
+msgid "Off: video is larger than 1080p"
+msgstr "כבוי: הווידאו גדול מ-1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "כבוי: דורש וידאו SDR 8 סיביות"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "כבוי: ה-FPS של הזרם חייב להיות 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "כבוי: שעון הצג אינו זמין"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "המחשב המרוחק עובר לשולחן העבודה של המשתמש המחובר. מתחבר מחדש..."
+
+msgid "Up to 4× stream FPS"
+msgstr "עד פי 4 מ-FPS הזרם"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ומטה · SDR 8 סיביות"
+
+msgid "Off: video is larger than 4K"
+msgstr "כבוי: הווידאו גדול מ-4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "משתמש ב-LS1 עד שמנהל ההתקן יקבל אותו"
+
+msgid "Not allowed on this computer:"
+msgstr "לא מותר במחשב זה:"
+
+msgid "keyboard and mouse"
+msgstr "מקלדת ועכבר"
+
+msgid "audio"
+msgstr "שמע"
+
+msgid "clipboard"
+msgstr "לוח"
+
+msgid "file transfer"
+msgstr "העברת קבצים"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "לא ניתן היה למחוק חלק מהפריטים. רעננו כדי לראות מה נשאר."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "לא ניתן היה למחוק את הפריט. ייתכן שהוא פתוח בתוכנה אחרת."
+
+msgid "This folder has too many items for this action."
+msgstr "יש בתיקייה זו יותר מדי פריטים לפעולה זו."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "עדכנו את AirDesk במארח כדי להשתמש בפעולה זו."
+
+msgid "This file is not text and cannot be edited."
+msgstr "קובץ זה אינו טקסט ואי אפשר לערוך אותו."
+
+msgid "This file's text encoding is not supported."
+msgstr "קידוד הטקסט של קובץ זה אינו נתמך."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "אי אפשר לערוך קבצים הגדולים מ-64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "אי אפשר לשמור חלק מהתווים בקידוד של קובץ זה."
+
+msgid "Choose a file."
+msgstr "בחרו קובץ."
+
+msgid "Deleting…"
+msgstr "מוחק…"
+
+msgid "Deleted"
+msgstr "נמחק"
+
+msgid "Deleted {count} items"
+msgstr "נמחקו {count} פריטים"
+
+msgid "Duplicating…"
+msgstr "משכפל…"
+
+msgid "Duplicated as {name}"
+msgstr "שוכפל בשם {name}"
+
+msgid "Opening…"
+msgstr "פותח…"
+
+msgid "Saving…"
+msgstr "שומר…"
+
+msgid "Saved"
+msgstr "נשמר"
+
+msgid "Another file operation is running."
+msgstr "פעולת קובץ אחרת מתבצעת."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "שורה {line}/{lines}, עמודה {column}"
+
+msgid "The cut buffer is empty"
+msgstr "מאגר הגזירה ריק"
+
+msgid "Nothing to undo"
+msgstr "אין מה לבטל"
+
+msgid "Nothing to redo"
+msgstr "אין מה לבצע שוב"
+
+msgid "Not found"
+msgstr "לא נמצא"
+
+msgid "Replaced {count} occurrences"
+msgstr "הוחלפו {count} מופעים"
+
+msgid "Enter a line number"
+msgstr "הזינו מספר שורה"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "שחררו קבצים על חלונית המחשב המרוחק כדי לשלוח אותם."
+
+msgid "Remote computer"
+msgstr "מחשב מרוחק"
+
+msgid "This computer"
+msgstr "מחשב זה"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "הרשאת המנהל נדחתה. הגדרות ההעירה לא שונו."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows עדיין מחיל את הגדרות ההעירה. בדקו שוב בעוד רגע."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "לא ניתן היה לשנות את הגדרות ההעירה. נסו שוב או הפעילו אותן במנהל ההתקנים."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "הרשאת המנהל נדחתה. השירות לא שונה."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "ההרשאה נדחתה. ההפעלה בכניסה לא שונתה."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "לא ניתן היה להתקין את שירות AirDesk. נסו שוב או התקינו את AirDesk מחדש."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "לא ניתן היה להסיר את שירות AirDesk. נסו שוב."
+
+msgid "Could not change start on login."
+msgstr "לא ניתן היה לשנות את ההפעלה בכניסה."
+
+msgid "AirDesk service installed"
+msgstr "שירות AirDesk הותקן"
+
+msgid "AirDesk service removed"
+msgstr "שירות AirDesk הוסר"
+
+msgid "Start on login turned on"
+msgstr "ההפעלה בכניסה הופעלה"
+
+msgid "Start on login turned off"
+msgstr "ההפעלה בכניסה כובתה"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "הרשאת מנהל של Windows נדחתה, ולכן העדכון לא הותקן. AirDesk לא ישאל שוב עד שתבחרו \"ניסיון חוזר\" או תפעילו את AirDesk מחדש."
+
+msgid "This computer is already online."
+msgstr "מחשב זה כבר מקוון."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "בקשת ההעירה נמסרה למכשיר AirDesk. בדקו את מצב המחשב אחרי שיופעל."
+
+msgid "Last device activity"
+msgstr "פעילות אחרונה של המכשיר"
+
+msgid "Remote boot"
+msgstr "הפעלה מרחוק"
+
+msgid "Unknown"
+msgstr "לא ידוע"
+
+msgid "{ext} file"
+msgstr "קובץ {ext}"
+
+msgid "{count} items"
+msgstr "{count} פריטים"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} קבצים ו-{folders} תיקיות. גודל כולל: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "המחשב המרוחק חסם את הגישה לתיקייה זו. ב-Mac, אפשרו את AirDesk באותו מחשב בהגדרות המערכת ← פרטיות ואבטחה ← קבצים ותיקיות (או גישה מלאה לדיסק)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS חסם את הגישה לתיקייה זו. אפשרו את AirDesk בהגדרות המערכת ← פרטיות ואבטחה ← קבצים ותיקיות (או גישה מלאה לדיסק) ואז רעננו."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "הגישה לתיקייה זו נדחתה במחשב זה."
+
+msgid "CCTV view"
+msgstr "תצוגת CCTV"
+
+msgid "Exit CCTV view"
+msgstr "יציאה מתצוגת CCTV"
+
+msgid "{count} computers"
+msgstr "{count} מחשבים"
+
+msgid "USB sharing service unavailable."
+msgstr "שירות שיתוף ה-USB אינו זמין."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "בדקו את מייצא ה-USB/IP במחשב זה."
+
+msgid "No USB devices are shared on this PC."
+msgstr "אין התקני USB משותפים במחשב זה."
+
+msgid "Share a device, then search again."
+msgstr "שתפו התקן ואז חפשו שוב."
+
+msgid "Shared on this PC"
+msgstr "משותף במחשב זה"
+
+msgid "Shared on the remote PC"
+msgstr "משותף במחשב המרוחק"
+
+msgid "Send to remote"
+msgstr "שליחה למרוחק"
+
+msgid "Use on this PC"
+msgstr "שימוש במחשב זה"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "קבלת USB מרוחק אינה זמינה."
+
+msgid "Searching the remote PC…"
+msgstr "מחפש במחשב המרוחק…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "שיתוף USB מרוחק אינו זמין."
+
+msgid "Search to check the remote PC."
+msgstr "חפשו כדי לבדוק את המחשב המרוחק."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "אין התקני USB משותפים במחשב המרוחק."
+
+msgid "Other USB devices on this PC"
+msgstr "התקני USB אחרים במחשב זה"
+
+msgid "This PC"
+msgstr "מחשב זה"
+
+msgid "Remote PC"
+msgstr "מחשב מרוחק"
+
+msgid "Searching this PC…"
+msgstr "מחפש במחשב זה…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "התקני USB אחרים במחשב המרוחק"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "בטלו את נעילת שולחן העבודה של Windows במחשב המרוחק."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB מרוחק דורש הרשאות קלט והעברת קבצים."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "המחשב המרוחק אינו תומך באיתור התקני USB."
+
+msgid "Remote USB search timed out."
+msgstr "תם הזמן לחיפוש USB מרוחק."
+
+msgid "Remote USB search failed."
+msgstr "חיפוש ה-USB המרוחק נכשל."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "התקנים מחוברים דורשים גרסה חדשה יותר של AirDesk במחשב המרוחק."
+
+msgid "Share a device locally to send it."
+msgstr "שתפו התקן מקומית כדי לשלוח אותו."
+
+msgid "{count} more USB devices"
+msgstr "עוד {count} התקני USB"
+
+msgid "USB devices"
+msgstr "התקני USB"
+
+msgid "USB device"
+msgstr "התקן USB"
+
+msgid "Refresh"
+msgstr "רענון"
+
+msgid "Forwarding"
+msgstr "מעביר"
+
+msgid "Release device"
+msgstr "שחרור ההתקן"
+
+msgid "This PC → Remote PC"
+msgstr "מחשב זה ← המחשב המרוחק"
+
+msgid "Remote PC → This PC"
+msgstr "המחשב המרוחק ← מחשב זה"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "רעננו כדי לבדוק התקני USB במחשב זה."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "רעננו כדי לבדוק התקני USB במחשב המרוחק."
+
+msgid "Share a device, then refresh."
+msgstr "שתפו התקן ואז רעננו."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "אם חסר, התקינו USB/IP במחשב זה."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "אם חסר, התקינו USB/IP במחשב המרוחק."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "הגדרות ← אירוח ← התקנת USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "במחשב זה, בדקו את USB/IP בהגדרות ← אירוח כדי להפעיל שיתוף זמני."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "המחשב המקבל זקוק ל-USB/IP."
+
+msgid "Share and send"
+msgstr "שיתוף ושליחה"
+
+msgid "Not shared"
+msgstr "לא משותף"
+
+msgid "Preparing USB device…"
+msgstr "מכין התקן USB…"
+
+msgid "Reconnect this session"
+msgstr "התחברו מחדש לסשן זה"
+
+msgid "Reconnecting"
+msgstr "מתחבר מחדש"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "בקשו מהבעלים לשתף במחשב המרוחק."
+
+msgid "USB permissions required."
+msgstr "נדרשות הרשאות USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "קלט, מקלדת, עכבר והעברת קבצים"
+
+msgid "Cancel"
+msgstr "ביטול"
+
+msgid "Send as mic"
+msgstr "שליחה כמיקרופון"
+
+msgid "The whole USB device moves."
+msgstr "התקן ה-USB עובר כולו."
+
+msgid "Sets the remote default input."
+msgstr "מגדיר את קלט ברירת המחדל במחשב המרוחק."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "מיקרופון ה-USB חובר כקלט ברירת המחדל במחשב המרוחק."
+
+msgid "Share microphone"
+msgstr "שיתוף המיקרופון"
+
+msgid "Stop sharing microphone"
+msgstr "הפסקת שיתוף המיקרופון"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "משתף את המיקרופון הזה עם המחשב המרוחק."
+
+msgid "Microphone sharing stopped."
+msgstr "שיתוף המיקרופון הופסק."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "בדקו את קליטת המיקרופון במארח. ב-Windows נדרש AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "עדכנו את AirDesk במארח כדי לשתף את המיקרופון."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "שיתוף המיקרופון דורש הרשאת שמע."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "בדקו את המיקרופון ואת הרשאות הפרטיות שלו."
+
+msgid "Checking the remote microphone…"
+msgstr "בודק את המיקרופון המרוחק…"
+
+msgid "Host microphone unavailable"
+msgstr "מיקרופון המארח אינו זמין"
+
+msgid "Host microphone ready"
+msgstr "מיקרופון המארח מוכן"
+
+msgid "USB audio"
+msgstr "שמע USB"
+
+msgid "USB/IP setup required"
+msgstr "נדרשת הגדרת USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "בחרו התקן כדי להגדיר USB/IP במחשב זה."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "להגדיר USB/IP ולשתף את ההתקן?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk יפתח את הגדרת USB/IP באישור מנהל ואז ישתף את ההתקן. ההגדרה עשויה להפעיל מחדש רכזות USB ולהעביר את שירות השיתוף להפעלה לפי דרישה."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "כל פונקציות השמע עוברות יחד. אם המיקרופון לא נבחר אוטומטית, בחרו אותו במחשב המרוחק תחת צליל ← קלט."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "שיתוף ה-USB מסתיים כשהסשן מתנתק. ההתקן אינו זמין מקומית בזמן שהוא בשימוש מרחוק."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "שמע ה-USB חובר. בחרו את המיקרופון במחשב המרוחק תחת צליל ← קלט."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk לא הצליח לאמת את usbipd-win 5.3.0. בדקו את הגרסה, החתימה ותיקיית ההתקנה."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "הפעילו מחדש את Windows כדי לסיים את הגדרת USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control חסם את הגדרת USB/IP. פנו למנהל המערכת."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "הגדרת USB/IP נכשלה. בדקו את USB/IP בהגדרות ← אירוח."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "שיתוף ה-USB הזמני עדיין כבוי. סגרו חיבורי USB/IP אחרים ובדקו את הגדרות השירות וחומת האש."
+
+msgid "Device"
+msgstr "התקן"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "ההתקן יישאר משותף אחרי שהסשן יסתיים. גם מחשבים אחרים שמגיעים לשירות USB/IP עשויים לגשת אליו. ההתקן אינו זמין מקומית בזמן שהוא בשימוש מרחוק."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "להפסקת השיתוף, ודאו את מזהה ה-bus באמצעות usbipd list והריצו פקודה זו כמנהל:"
+
+msgid "USB sharing was cancelled."
+msgstr "שיתוף ה-USB בוטל."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "התקן ה-USB השתנה. רעננו את הרשימה ונסו שוב."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "שיתוף ה-USB נכשל. בדקו את שירות USB/IP ורעננו את הרשימה."
+
+msgid "This USB device is already in use"
+msgstr "התקן ה-USB כבר בשימוש"
+
+msgid "The host USB connection limit was reached"
+msgstr "הגעתם למגבלת חיבורי ה-USB של המארח"
+
+msgid "This USB session is already open"
+msgstr "סשן ה-USB כבר פתוח"
+
+msgid "The USB device check timed out"
+msgstr "תם הזמן לבדיקת התקן ה-USB"
+
+msgid "USB/IP device check could not start"
+msgstr "לא ניתן היה להתחיל את בדיקת התקן USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "בדקו את USB/IP במחשב המקבל ורעננו את הרשימה."
+
+msgid "USB device connection stopped"
+msgstr "החיבור להתקן ה-USB נעצר"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "לא ניתן היה לחבר מחדש את התקן ה-USB. רעננו את הרשימה ונסו שוב."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · בקשת שיתוף USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "בדקו את הבקשה בחלון הראשי של AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · נדרשת הגדרת מיקרופון"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "התקינו את מנהל ההתקן USB/IP מהחלון הראשי של AirDesk כדי לקבל שמע מהמיקרופון."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · חסר מנהל התקן קבלה של USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "פתחו את החלון הראשי של AirDesk והתקינו את מנהל ההתקן כדי לקבל התקני USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · שיתוף USB"
+
+msgid "The USB share request was not approved."
+msgstr "בקשת שיתוף ה-USB לא אושרה."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "לא ניתן היה לחבר את התקן ה-USB המרוחק. בדקו את תפריט ה-USB ב-AirDesk."
+
+msgid "USB device connection requested"
+msgstr "התבקש חיבור התקן USB"
+
+msgid "USB device disconnected"
+msgstr "התקן USB נותק"
+
+msgid "USB device connected"
+msgstr "התקן USB חובר"
+
+msgid "USB device connection timed out"
+msgstr "תם הזמן לחיבור התקן ה-USB"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "נתקו התקן USB קיים כדי לחבר התקן נוסף"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "חפשו שוב; התקן ה-USB כבר אינו משותף תחת מזהה זה"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP דורש מינוי Pro והרשאות מקלדת, עכבר והעברת קבצים מופעלות"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "ייצוא USB/IP דורש שולחן עבודה פעיל של Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "ייצוא USB/IP כבר אינו זמין"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP אינו מוכן"
+
+msgid "This USB device is already connected or connecting"
+msgstr "התקן ה-USB כבר מחובר או בתהליך חיבור"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "המתינו עד שהתקן ה-USB הקודם יסיים להתנתק"
+
+msgid "Administrator permission was declined."
+msgstr "הרשאת המנהל נדחתה."
+
+msgid "Unable to identify the receiving PC."
+msgstr "לא ניתן לזהות את המחשב המקבל."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "ייתכן שהשיתוף עדיין מופעל. בדקו את רשימת התקני ה-USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ההעברה בוטלה. בדקו אם שיתוף ה-USB עדיין מופעל."
+
+msgid "Remote volume"
+msgstr "עוצמת קול מרוחקת"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "גלילה למעלה"
+
+msgid "Scroll down"
+msgstr "גלילה למטה"
+
+msgid "Menu"
+msgstr "תפריט"
+
+msgid "Show"
+msgstr "הצגה"
+
+msgid "Absolute mouse mode"
+msgstr "מצב עכבר מוחלט"
+
+msgid "Automatic"
+msgstr "אוטומטי"
+
+msgid "Exit fullscreen"
+msgstr "יציאה ממסך מלא"
+
+msgid "Hide log"
+msgstr "הסתרת היומן"
+
+msgid "Hide toolbar"
+msgstr "הסתרת סרגל הכלים"
+
+msgid "Keyboard and navigation"
+msgstr "מקלדת וניווט"
+
+msgid "Next"
+msgstr "הבא"
+
+msgid "Previous"
+msgstr "הקודם"
+
+msgid "Recent apps"
+msgstr "יישומים אחרונים"
+
+msgid "Refresh Android screen"
+msgstr "רענון מסך Android"
+
+msgid "Show all windows"
+msgstr "הצגת כל החלונות"
+
+msgid "Source size"
+msgstr "גודל המקור"
+
+msgid "Stream resolution"
+msgstr "רזולוציית הזרם"
+
+msgid "Host video total"
+msgstr "סה\"כ וידאו מארח"
+
+msgid "Host capture"
+msgstr "לכידת המארח"
+
+msgid "Host encode"
+msgstr "קידוד במארח"
+
+msgid "Host video frame time"
+msgstr "זמן פריים וידאו במארח"
+
+msgid "Client video total"
+msgstr "סה\"כ וידאו לקוח"
+
+msgid "Client decode"
+msgstr "פענוח בלקוח"
+
+msgid "Client video frame time"
+msgstr "זמן פריים וידאו בלקוח"
+
+msgid "Network latency"
+msgstr "השהיית רשת"
+
+msgid "Host audio total"
+msgstr "סה\"כ שמע מארח"
+
+msgid "Host audio encode"
+msgstr "קידוד שמע במארח"
+
+msgid "Host audio frame time"
+msgstr "זמן פריים שמע במארח"
+
+msgid "Client audio total"
+msgstr "סה\"כ שמע לקוח"
+
+msgid "Client audio decode"
+msgstr "פענוח שמע בלקוח"
+
+msgid "Client audio frame time"
+msgstr "זמן פריים שמע בלקוח"
+
+msgid "AirDesk packet metrics"
+msgstr "מדדי חבילות של AirDesk"
+
+msgid "Request PDF printing"
+msgstr "בקשת הדפסת PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "בחרו PDF להדפסה ב-{host}"
+
+msgid "Send to remote printer"
+msgstr "שליחה למדפסת מרוחקת"
+
+msgid "PDF documents"
+msgstr "מסמכי PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF לא תקין או שהשתנה. בחרו PDF מקומי עד 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "עבודת הדפסת PDF כבר מתבצעת."
+
+msgid "Could not open the PDF chooser."
+msgstr "לא ניתן היה לפתוח את בורר ה-PDF."
+
+msgid "PDF print request queued."
+msgstr "בקשת הדפסת PDF נוספה לתור."
+
+msgid "PDF print request failed."
+msgstr "בקשת הדפסת PDF נכשלה."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "הדפסה מרחוק אינה זמינה בסשן זה."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF מרוחק"
+
+msgid "PDF submitted to the host print portal."
+msgstr "ה-PDF נשלח לפורטל ההדפסה של המארח."
+
+msgid "Printing was cancelled on the host."
+msgstr "ההדפסה בוטלה במארח."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "שליחת ה-PDF להדפסה לא אושרה. בדקו את תור ההדפסה במארח לפני ניסיון חוזר."
+
+msgid "PDF handed to the host print handler."
+msgstr "ה-PDF הועבר למטפל ההדפסה של המארח."
+
+msgid "No PDF was selected."
+msgstr "לא נבחר PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "ה-PDF נשמר במארח. ההדפסה לא התחילה."
+
+msgid "Screenshot saved: {filename}"
+msgstr "צילום המסך נשמר: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "צילום המסך נכשל: לא ניתן היה ללכוד את הפריים הנוכחי"
+
+msgid "Could not save the screenshot."
+msgstr "לא ניתן היה לשמור את צילום המסך."
+
+msgid "Could not verify the saved screenshot."
+msgstr "לא ניתן היה לאמת את צילום המסך השמור."
+
+msgid "Could not save the screenshot details."
+msgstr "לא ניתן היה לשמור את פרטי צילום המסך."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "לא ניתן היה להעתיק את צילום המסך ללוח."
+
+msgid "Screenshot copied to clipboard"
+msgstr "צילום המסך הועתק ללוח"
+
+msgid "Could not open the captures folder."
+msgstr "לא ניתן היה לפתוח את תיקיית הלכידות."
+
+msgid "Captures folder opened"
+msgstr "תיקיית הלכידות נפתחה"
+
+msgid "Recording started: {folder}"
+msgstr "ההקלטה התחילה: {folder}"
+
+msgid "Recording stopped"
+msgstr "ההקלטה נעצרה"
+
+msgid "Recording disabled by host policy"
+msgstr "ההקלטה מושבתת לפי מדיניות המארח"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ההקלטה נעצרה: חריגה מתקציב הדיסק"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ההקלטה נעצרה: לא ניתן היה לשמור פריים"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ההקלטה נעצרה: לא ניתן היה לכתוב את קובץ הווידאו"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "קלט מרוחק אינו זמין. בדקו את הגישה של החשבון ל-/dev/uinput. AirDesk מנסה שוב כל 5 שניות."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "קלט מרוחק אינו זמין. ודאו שמודול uinput טעון. AirDesk מנסה שוב כל 5 שניות."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "קלט מרוחק אינו זמין. בדקו את הגישה לתצוגת X11. AirDesk מנסה שוב כל 5 שניות."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "קלט מרוחק אינו זמין. AirDesk מנסה שוב כל 5 שניות."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "שיטת קלט מרוחק זו אינה זמינה. בדקו את הגדרות הקלט ואת הגרסה המותקנת."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "לא ניתן לשלוח את הפריטים שנגררו: בחרו עד 256 קבצים עם נתיבים תקינים."
+
+msgid "Unable to read the dropped file path."
+msgstr "לא ניתן לקרוא את נתיב הקובץ שנגרר."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "לסקירת צגים נדרש סשן מחשב Pro מחובר"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "המארח לא אישר יכולות של סקירת צגים"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "גודל המקור לסקירת צגים אינו זמין"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "המתינו עד שסקירת הצגים הקודמת תשחזר את הזרם שלה"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "המתינו לסיום שינוי התצוגה הנוכחי לפני פתיחת סקירת צגים"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "תם הזמן לשחזור הזרם מסקירת הצגים; ההגדרות השמורות נשמרו"
+
+msgid "Monitor overview source request timed out"
+msgstr "תם הזמן לבקשת המקור לסקירת הצגים"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "שחזור הזרם מסקירת הצגים נכשל: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "סקירת הצגים לא הצליחה לשחזר את הזרם; ההגדרות השמורות נשמרו"
+
+msgid "Monitor overview window is not ready"
+msgstr "חלון סקירת הצגים אינו מוכן"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "המתינו לפריים הווידאו הראשון לפני פתיחת סקירת צגים"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "לא ניתן היה לאתחל את הקלט בסקירת הצגים"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "זרם סקירת הצגים נכשל: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "סקירת הצגים ממתינה שהמארח ישחזר את הזרם"
+
+msgid "No video"
+msgstr "אין וידאו"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "שיתוף המסך לא אושר. נתקו את כל הסשנים המרוחקים, התחברו מחדש ואפשרו שיתוף במחשב זה."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "שיתוף המסך הסתיים. נתקו את כל הסשנים המרוחקים והתחברו מחדש כדי לבקש שיתוף שוב."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "תם הזמן לבקשת שיתוף המסך. נתקו את כל הסשנים המרוחקים והתחברו מחדש כדי לנסות שוב."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "שיתוף חלון אינו זמין. ודאו ששולחן העבודה תומך בשיתוף חלון בודד."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "שיתוף המסך אינו זמין. בדקו את שירות שיתוף שולחן העבודה, נתקו את כל הסשנים המרוחקים והתחברו מחדש."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "נשמר ב-Downloads/AirDesk. הלוח לא שונה."
+
+msgid "Client GPU display"
+msgstr "תצוגת GPU בלקוח"
+
+msgid "Current / limit"
+msgstr "נוכחי / מגבלה"
+
+msgid "Pending data"
+msgstr "נתונים ממתינים"
+
+msgid "In flight"
+msgstr "בדרך"
+
+msgid "Packet loss"
+msgstr "אובדן חבילות"
+
+msgid "Sent / received"
+msgstr "נשלחו / התקבלו"
+
+msgid "Save logs here"
+msgstr "שמירת יומנים כאן"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "לא ניתן היה לשמור יומנים. בחרו תיקייה פרטית בבעלותכם."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF הגיע מהמחשב המרוחק."
+
+msgid "Print on this computer…"
+msgstr "הדפסה במחשב זה…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "ה-PDF נשלח לפורטל ההדפסה המקומי."
+
+msgid "Local printing was cancelled."
+msgstr "ההדפסה המקומית בוטלה."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "שליחה להדפסה לא אושרה. בדקו את תור ההדפסה המקומי לפני ניסיון חוזר."
+
+msgid "USB forwarding unavailable"
+msgstr "העברת USB אינה זמינה"
+
+msgid "USB list unavailable"
+msgstr "רשימת ה-USB אינה זמינה"
+
+msgid "No local USB devices"
+msgstr "אין התקני USB מקומיים"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "הגדרות ← USB/IP ← התקנת USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "במחשב זה, פתחו הגדרות ← USB/IP כדי להפעיל שיתוף זמני."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "הגדרת USB/IP נכשלה. בדקו את המצב בהגדרות ← USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "לא ניתן היה לאשר את המסירה"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "בדקו את Downloads/AirDesk במחשב המרוחק לפני שליחה חוזרת."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "מסך"
+
+msgid "Screen"
+msgstr "מסך"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "ק"
+
+msgid "Front"
+msgstr "קדמית"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "א"
+
+msgid "Rear"
+msgstr "אחורית"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "חזרה"
+
+msgid "Refresh video"
+msgstr "רענון הווידאו"
+
+msgid "View only"
+msgstr "צפייה בלבד"
+
+msgid "Select a text field before typing."
+msgstr "בחרו שדה טקסט לפני ההקלדה."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "הטקסט נשלח כשהוא מאושר ב-Mac."
+
+msgid "Two-way transfer limit"
+msgstr "מגבלת העברה דו-כיוונית"
+
+msgid "File transfer limit"
+msgstr "מגבלת העברת קבצים"
+
+msgid "Remote printing for this session"
+msgstr "הדפסה מרחוק לסשן זה"
+
+msgid "Allow automatic local printing"
+msgstr "אפשרו הדפסה מקומית אוטומטית"
+
+msgid "Video source"
+msgstr "מקור וידאו"
+
+msgid "Front camera"
+msgstr "מצלמה קדמית"
+
+msgid "Rear camera"
+msgstr "מצלמה אחורית"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "הקלט המרוחק מושהה. חזרו לשולחן העבודה של Windows במארח."
+
+msgid "The Windows desktop is active again."
+msgstr "שולחן העבודה של Windows שוב פעיל."
+
+msgid "The stream resolution change got no response."
+msgstr "לא התקבלה תגובה לשינוי רזולוציית ההזרמה."
+
+msgid "Could not change the stream resolution."
+msgstr "לא ניתן היה לשנות את רזולוציית ההזרמה."
+
+msgid "Gamepad mouse mode is on"
+msgstr "מצב עכבר בבקר משחק פועל"
+
+msgid "Gamepad mouse mode is off"
+msgstr "מצב עכבר בבקר משחק כבוי"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "לא ניתן היה להחליף וידאו. בדקו את הרשאת המצלמה בטלפון ואת זמינותה."
+
+msgid "Reboot PC"
+msgstr "אתחול המחשב"
+
+msgid "Restart remote PC"
+msgstr "הפעלה מחדש של המחשב המרוחק"
+
+msgid "Running tasks will be closed."
+msgstr "משימות פעילות ייסגרו."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "זמן השימוש ממשיך להיספר בזמן ההפעלה מחדש."
+
+msgid "Restart and reconnect"
+msgstr "הפעלה מחדש והתחברות מחדש"
+
+msgid "Re:PC remote screen"
+msgstr "מסך מרוחק של Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "לאפשר למשתמש המרוחק להריץ פקודות מנהל בסשן זה?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "לחצו על 'אפשר' במחשב זה או הקישו F8 במקלדת שלו. Windows יבקש אישור מנהל."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "אם זה ממשיך להיכשל, ייתכן שאחת הרשתות אינה מאפשרת חיבור ישיר: נסו רשת אחרת כמו נקודה חמה של הטלפון, או הפעילו IPv6 או UPnP בנתב."

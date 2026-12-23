@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "S'està confirmant la sortida"
+
+msgid "10-bit applied"
+msgstr "10 bits aplicats"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Actualitza l'aplicació de l'amfitrió per utilitzar 10 bits."
+
+msgid "Checking both devices"
+msgstr "S'estan comprovant els dos dispositius"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Selecciona primer HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Aquest dispositiu no pot descodificar ni emetre 10 bits"
+
+msgid "Host cannot encode 10-bit"
+msgstr "L'amfitrió no pot codificar 10 bits"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 bits no està disponible en aquesta connexió."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bits no aplicats · selecciona per tornar-ho a provar."
+
+msgid "Current output: 8-bit"
+msgstr "Sortida actual: 8 bits"
+
+msgid "Waiting for video output"
+msgstr "S'està esperant la sortida de vídeo"
+
+msgid "Active"
+msgstr "Actiu"
+
+msgid "Waiting"
+msgstr "En espera"
+
+msgid "Experimental"
+msgstr "Experimental"
+
+msgid "Upscaling"
+msgstr "Augment de resolució"
+
+msgid "Only when window > video size"
+msgstr "Només quan la finestra > mida del vídeo"
+
+msgid "Frame interpolation"
+msgstr "Interpolació de fotogrames"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "La freqüència d'actualització ha de superar els FPS de transmissió"
+
+msgid "Up to 2× stream FPS"
+msgstr "Fins a 2× els FPS de transmissió"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Necessita una font de 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Espera en una pantalla majoritàriament estàtica"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p o inferior · SDR de 8 bits"
+
+msgid "May add display latency."
+msgstr "Pot afegir latència de visualització."
+
+msgid "Color format"
+msgstr "Format de color"
+
+msgid "Unavailable"
+msgstr "No disponible"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 necessita compatibilitat de maquinari als dos extrems."
+
+msgid "Color depth"
+msgstr "Profunditat de color"
+
+msgid "8-bit color"
+msgstr "Color de 8 bits"
+
+msgid "10-bit color (SDR)"
+msgstr "Color de 10 bits (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Aquesta pantalla no ha pogut utilitzar el format de color que prefereixes. S'ha canviat a 4:2:0 de 8 bits."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Aquesta pantalla transmet en 4:2:0 de 8 bits."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "No s'ha pogut canviar a aquesta pantalla en 4:2:0 de 8 bits."
+
+msgid "Could not switch to this display."
+msgstr "No s'ha pogut canviar a aquesta pantalla."
+
+msgid "Pending"
+msgstr "Pendent"
+
+msgid "Applied"
+msgstr "Aplicat"
+
+msgid "Requested"
+msgstr "Sol·licitat"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Tots dos dispositius · només HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Tria 8 bits abans de canviar de còdec o 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Rep els fitxers del porta-retalls"
+
+msgid "Connected team members"
+msgstr "Membres de l'equip connectats"
+
+msgid "This connection has no team context"
+msgstr "Aquesta connexió no té context d'equip"
+
+msgid "No other team members are connected"
+msgstr "No hi ha cap altre membre de l'equip connectat"
+
+msgid " · Overview"
+msgstr " · Vista general"
+
+msgid "Back"
+msgstr "Enrere"
+
+msgid "Auto"
+msgstr "Automàtic"
+
+msgid "Fit"
+msgstr "Ajusta"
+
+msgid "Fit to view"
+msgstr "Ajusta a la vista"
+
+msgid "Close"
+msgstr "Tanca"
+
+msgid "Close overview"
+msgstr "Tanca la vista general"
+
+msgid "Display"
+msgstr "Pantalla"
+
+msgid " · Waiting"
+msgstr " · En espera"
+
+msgid " · View only"
+msgstr " · Només visualització"
+
+msgid " · Active"
+msgstr " · Actiu"
+
+msgid "Focus  ↗"
+msgstr "Focalitza  ↗"
+
+msgid "Mute remote audio"
+msgstr "Silencia l'àudio remot"
+
+msgid "Unmute remote audio"
+msgstr "Activa el so de l'àudio remot"
+
+msgid "Hide stats"
+msgstr "Amaga les estadístiques"
+
+msgid "Native resolution"
+msgstr "Resolució nativa"
+
+msgid "Resolution"
+msgstr "Resolució"
+
+msgid "Frame rate"
+msgstr "Freqüència de fotogrames"
+
+msgid "Displays"
+msgstr "Pantalles"
+
+msgid " online"
+msgstr " en línia"
+
+msgid "Switch here · new window on the right"
+msgstr "Canvia aquí · finestra nova a la dreta"
+
+msgid "Select a display in this window."
+msgstr "Selecciona una pantalla en aquesta finestra."
+
+msgid "Monitor overview"
+msgstr "Vista general de monitors"
+
+msgid "Add virtual display"
+msgstr "Afegeix una pantalla virtual"
+
+msgid "Add only"
+msgstr "Només afegeix"
+
+msgid "Add VDD in new window"
+msgstr "Afegeix VDD en una finestra nova"
+
+msgid "New window"
+msgstr "Finestra nova"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Selecciona l'ID d'una pantalla virtual afegida per aquesta connexió."
+
+msgid "Remove virtual display"
+msgstr "Elimina la pantalla virtual"
+
+msgid "Refresh displays"
+msgstr "Actualitza les pantalles"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Les finestres de pantalla addicionals estan disponibles amb Pro."
+
+msgid "Organization & contract"
+msgstr "Organització i contracte"
+
+msgid "Devices & team"
+msgstr "Dispositius i equip"
+
+msgid "My account"
+msgstr "El meu compte"
+
+msgid "Find USB devices"
+msgstr "Cerca dispositius USB"
+
+msgid "Exported on this PC"
+msgstr "Exportat en aquest PC"
+
+msgid "Not available yet"
+msgstr "Encara no disponible"
+
+msgid "Connected"
+msgstr "Connectat"
+
+msgid "Connecting"
+msgstr "S'està connectant"
+
+msgid "Connect"
+msgstr "Connecta"
+
+msgid "Disconnect USB device"
+msgstr "Desconnecta el dispositiu USB"
+
+msgid "Organization"
+msgstr "Organització"
+
+msgid "My computers"
+msgstr "Els meus ordinadors"
+
+msgid "Team computers · members · roles"
+msgstr "Ordinadors de l'equip · membres · rols"
+
+msgid "Seats · plan · billing"
+msgstr "Llocs · pla · facturació"
+
+msgid "Plan & billing"
+msgstr "Pla i facturació"
+
+msgid "Available with Pro"
+msgstr "Disponible amb Pro"
+
+msgid "Multiple display windows"
+msgstr "Diverses finestres de pantalla"
+
+msgid "4:4:4 color"
+msgstr "Color 4:4:4"
+
+msgid "Screen recording"
+msgstr "Enregistrament de pantalla"
+
+msgid "Explore Pro"
+msgstr "Descobreix Pro"
+
+msgid "Available with Teams"
+msgstr "Disponible amb Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · gestió d'equips"
+
+msgid "Contract support"
+msgstr "Assistència contractual"
+
+msgid "Deployment & support"
+msgstr "Desplegament i assistència"
+
+msgid "Support is subject to your contract."
+msgstr "L'assistència depèn del teu contracte."
+
+msgid "Send shortcut"
+msgstr "Envia drecera"
+
+msgid "Task Manager"
+msgstr "Administrador de tasques"
+
+msgid "More tools"
+msgstr "Més eines"
+
+msgid "Show log"
+msgstr "Mostra el registre"
+
+msgid "Open captures folder"
+msgstr "Obre la carpeta de captures"
+
+msgid "Video codec"
+msgstr "Còdec de vídeo"
+
+msgid "Statistics fields"
+msgstr "Camps d'estadístiques"
+
+msgid "On"
+msgstr "Activat"
+
+msgid "Off"
+msgstr "Desactivat"
+
+msgid "Quick settings"
+msgstr "Configuració ràpida"
+
+msgid "2× interpolated"
+msgstr "Interpolat 2×"
+
+msgid "Custom"
+msgstr "Personalitzat"
+
+msgid "Native sends the display's original pixels."
+msgstr "El mode natiu envia els píxels originals de la pantalla."
+
+msgid "Bitrate limit"
+msgstr "Límit de taxa de bits"
+
+msgid "Clipboard transfer rate"
+msgstr "Velocitat de transferència del porta-retalls"
+
+msgid "Video quality"
+msgstr "Qualitat de vídeo"
+
+msgid "Bitrate"
+msgstr "Taxa de bits"
+
+msgid "Input & audio"
+msgstr "Entrada i àudio"
+
+msgid "Mouse mode"
+msgstr "Mode del ratolí"
+
+msgid "Absolute"
+msgstr "Absolut"
+
+msgid "Relative"
+msgstr "Relatiu"
+
+msgid "Muted"
+msgstr "Silenciat"
+
+msgid "Open"
+msgstr "Obre"
+
+msgid "Privacy mode"
+msgstr "Mode de privadesa"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Amaga la pantalla de l'amfitrió · entrada local permesa"
+
+msgid "Hide host screen · block local input"
+msgstr "Amaga la pantalla de l'amfitrió · bloqueja l'entrada local"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Alliberament local: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Compartició de fitxers del porta-retalls"
+
+msgid "Send clipboard files"
+msgstr "Envia els fitxers del porta-retalls"
+
+msgid "File transfer list"
+msgstr "Llista de transferències"
+
+msgid "File transfer rate"
+msgstr "Velocitat de transferència de fitxers"
+
+msgid "Capture & statistics"
+msgstr "Captura i estadístiques"
+
+msgid "Stop recording"
+msgstr "Atura l'enregistrament"
+
+msgid "Record screen"
+msgstr "Enregistra la pantalla"
+
+msgid "Copy screen"
+msgstr "Copia la pantalla"
+
+msgid "Capture screen"
+msgstr "Captura la pantalla"
+
+msgid "Hide statistics"
+msgstr "Amaga les estadístiques"
+
+msgid "Show statistics"
+msgstr "Mostra les estadístiques"
+
+msgid "More tools · statistics fields"
+msgstr "Més eines · camps d'estadístiques"
+
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+msgid "Disconnect"
+msgstr "Desconnecta"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Desactivat"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Cal una subscripció Pro per a resolucions superiors a 1080p, freqüències superiors a 60 FPS i 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "No s'ha pogut obrir el navegador. Torna a provar el botó de comprovació de seguretat."
+
+msgid "Could not open browser. URL: "
+msgstr "No s'ha pogut obrir el navegador. URL: "
+
+msgid "Connected computer"
+msgstr "Ordinador connectat"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Explorador de fitxers"
+
+msgid "Remote automation"
+msgstr "Automatització remota"
+
+msgid "Remote tools"
+msgstr "Eines remotes"
+
+msgid "Default display"
+msgstr "Pantalla predeterminada"
+
+msgid "Display "
+msgstr "Pantalla "
+
+msgid " · Connected"
+msgstr " · Connectat"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "S'està esperant que el servei d'amfitrió de Windows registri aquest ordinador."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "No s'ha pogut desar la configuració de compartició d'aquest ordinador."
+
+msgid "Could not save debug mode."
+msgstr "No s'ha pogut desar el mode de depuració."
+
+msgid "Could not save the app language. Please try again."
+msgstr "No s'ha pogut desar l'idioma de l'aplicació. Torna-ho a provar."
+
+msgid "Auto (account)"
+msgstr "Automàtic (compte)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Les dreceres de l'amfitrió no estan disponibles. Utilitza Deixa de compartir per finalitzar les connexions remotes entrants."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Les dreceres de l'amfitrió no estan disponibles. Prova una altra combinació de tecles o comprova els permisos del sistema."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "No s'ha pogut iniciar la captura de la drecera. Torna-ho a provar."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Ja hi ha una transferència de fitxers en curs. Torna-ho a provar quan acabi."
+
+msgid "Failed stage: "
+msgstr "Fase que ha fallat: "
+
+msgid "Reason: "
+msgstr "Motiu: "
+
+msgid "The process did not report a detailed reason."
+msgstr "El procés no ha indicat cap motiu detallat."
+
+msgid "Next step: "
+msgstr "Pas següent: "
+
+msgid "Error code: "
+msgstr "Codi d'error: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Aquest ordinador està en mode de només amfitrió després de 30 dies sense ús remot sortint. Torna a iniciar la sessió aquí per connectar-te a altres ordinadors. Les connexions entrants continuen disponibles."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "No s'ha pogut obrir la carpeta d'enregistraments: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "La configuració remota no és vàlida"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "No s'ha pogut enviar el canvi de configuració a algunes finestres remotes"
+
+msgid "Remote window settings match: {counts}"
+msgstr "La configuració de les finestres remotes coincideix: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "S'ha rebutjat la configuració de les finestres remotes: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "No s'ha pogut confirmar si s'ha aplicat la taxa de bits de les finestres remotes: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "L'amfitrió ha aplicat un límit de taxa de bits diferent: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "S'està confirmant la configuració de les finestres remotes: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "La configuració de les finestres remotes coincideix: {counts} — les finestres que no coincideixen estan en espera, s'han rebutjat o s'han de tornar a connectar. Cada barra d'eines mostra els seus valors actuals"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Les connexions de monitor doble estan disponibles amb plans Pro o superiors"
+
+msgid "Could not read network adapters."
+msgstr "No s'han pogut llegir els adaptadors de xarxa."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Cal permís d'administrador. Torna a provar Permet."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Arrencada remota a punt · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Pot caldre activar també Wake on LAN / activació per PCIe a la BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "S'ha enviat l'enllaç d'instal·lació al correu del teu compte."
+
+msgid "Could not send the install link. Try again later."
+msgstr "No s'ha pogut enviar l'enllaç d'instal·lació. Torna-ho a provar més tard."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "No s'ha pogut desar la teva elecció. No s'han activat els informes. Torna-ho a provar."
+
+msgid "Could not open browser: {url}"
+msgstr "No s'ha pogut obrir el navegador: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Permet l'accés d'Accessibilitat d'AirDesk a la Configuració de macOS per utilitzar les dreceres de l'amfitrió."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Les dreceres de l'amfitrió a macOS admeten les tecles de funció F1 a F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "No s'han pogut registrar les dreceres de l'amfitrió. Comprova els permisos del sistema operatiu i torna-ho a provar."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Aquesta drecera ja està en ús. Tria una altra combinació de tecles."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "El sistema operatiu reserva aquesta drecera. Tria una altra combinació de tecles."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "No s'ha pogut desar la configuració de les dreceres. Torna-ho a provar."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Inclou Ctrl, Alt o Meta amb la tecla."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "No s'ha pogut aplicar aquesta drecera. Tria una altra combinació de tecles."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "La neteja de la pantalla anterior s'ha encallat. Les connexions de pantalla noves no estan disponibles temporalment; les sessions d'entrada i de terminal continuen disponibles."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "No s'ha pogut completar l'acció. Comprova la connexió i els permisos del sistema i torna-ho a provar."
+
+msgid "Authenticated user"
+msgstr "Usuari autenticat"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Connexió remota"
+
+msgid "AirDesk remote access has started."
+msgstr "S'ha iniciat l'accés remot d'AirDesk."
+
+msgid "A remote connection has started."
+msgstr "S'ha iniciat una connexió remota."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Prem {shortcut} en aquest PC per finalitzar totes les connexions remotes."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Ordinador: {computer}\nUsuari: {account}"
+
+msgid "Dismiss"
+msgstr "D'acord"
+
+msgid "Restart"
+msgstr "Reinicia"
+
+msgid "Start when the computer starts"
+msgstr "Inicia quan s'engega l'ordinador"
+
+msgid "Quit"
+msgstr "Surt"
+
+msgid "Turn off host service"
+msgstr "Desactiva el servei d'amfitrió"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Amfitrió en execució"
+
+msgid "Choose up to 16 files per send."
+msgstr "Tria fins a 16 fitxers per enviament."
+
+msgid "Loading…"
+msgstr "S'està carregant…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Utilitza un nom vàlid sense / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Obre primer una carpeta."
+
+msgid "There is nothing to send here."
+msgstr "Aquí no hi ha res per enviar."
+
+msgid "Created"
+msgstr "S'ha creat"
+
+msgid "Renamed"
+msgstr "S'ha canviat el nom"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "No s'ha pogut carregar aquesta ubicació. Comprova el camí i els permisos de l'amfitrió."
+
+msgid "Preparing files…"
+msgstr "S'estan preparant els fitxers…"
+
+msgid "Preparing download…"
+msgstr "S'està preparant la baixada…"
+
+msgid "Downloading…"
+msgstr "S'està baixant…"
+
+msgid "File sent"
+msgstr "S'ha enviat el fitxer"
+
+msgid "Transfer skipped"
+msgstr "S'ha omès la transferència"
+
+msgid "The source and destination are the same item."
+msgstr "L'origen i la destinació són el mateix element."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Les metadades de la carpeta superen els 16 MiB. Envia grups més petits."
+
+msgid "There is not enough free space at the destination."
+msgstr "No hi ha prou espai lliure a la destinació."
+
+msgid "Available space unknown"
+msgstr "Espai disponible desconegut"
+
+msgid "free"
+msgstr "lliures"
+
+msgid "Download complete"
+msgstr "S'ha completat la baixada"
+
+msgid "Cancelling…"
+msgstr "S'està cancel·lant…"
+
+msgid "Transfer cancelled"
+msgstr "S'ha cancel·lat la transferència"
+
+msgid "Connection ended"
+msgstr "S'ha finalitzat la connexió"
+
+msgid "Folder"
+msgstr "Carpeta"
+
+msgid "File"
+msgstr "Fitxer"
+
+msgid "Quick access"
+msgstr "Accés ràpid"
+
+msgid "Use a shorter file name filter."
+msgstr "Utilitza un filtre de nom de fitxer més curt."
+
+msgid "Home"
+msgstr "Inici"
+
+msgid "Desktop"
+msgstr "Escriptori"
+
+msgid "Documents"
+msgstr "Documents"
+
+msgid "Downloads"
+msgstr "Baixades"
+
+msgid "Pictures"
+msgstr "Imatges"
+
+msgid "Music"
+msgstr "Música"
+
+msgid "Videos"
+msgstr "Vídeos"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Ja existeix un fitxer amb aquest nom. Tria'n un altre."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "L'accés als fitxers no està disponible. Comprova els permisos de l'amfitrió i torna a obrir la sessió."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "S'ha denegat l'accés a aquesta carpeta. Permet l'accés als fitxers a l'amfitrió i torna-ho a provar."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "L'origen ha canviat durant la transferència. Torna'l a enviar."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Actualitza AirDesk als dos dispositius per verificar les transferències de fitxers."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Ha fallat la verificació del fitxer. No s'ha substituït el de destinació; torna-ho a provar."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "No s'ha pogut llegir el fitxer per verificar-lo. Comprova l'accés i torna-ho a provar."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "L'amfitrió no ha confirmat l'accés als fitxers. Actualitza els dos ordinadors i comprova els permisos de l'amfitrió."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Els enllaços simbòlics no són compatibles. Tria la carpeta original."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Ha fallat la transferència. Comprova la ubicació, els permisos i l'espai disponible."
+
+msgid "Original preserved at: {detail}"
+msgstr "Original conservat a: {detail}"
+
+msgid "Sending {name}"
+msgstr "S'està enviant {name}"
+
+msgid "Attention"
+msgstr "Atenció"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "L'entrada supera els 16 KiB i no s'ha enviat."
+
+msgid "Closing"
+msgstr "S'està tancant"
+
+msgid "Unable to initialize the terminal window."
+msgstr "No s'ha pogut inicialitzar la finestra del terminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "L'entrada no s'ha posat a la cua. Tanca i torna a obrir la sessió."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "No s'ha pogut enviar la mida del terminal. Tanca i torna a obrir la sessió."
+
+msgid "Unable to send terminal response."
+msgstr "No s'ha pogut enviar la resposta del terminal."
+
+msgid "Unable to process terminal output."
+msgstr "No s'ha pogut processar la sortida del terminal."
+
+msgid "Too many terminal responses."
+msgstr "Massa respostes del terminal."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Activa el Terminal remot a la configuració de l'amfitrió."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Aquesta connexió no té permís per accedir al terminal remot."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "L'ús del terminal remot s'ha desactivat a l'amfitrió. Comprova'n la configuració."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "El terminal de l'amfitrió ha finalitzat. Tanca i torna a obrir aquesta finestra."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Pot ser que l'entrada s'hagi lliurat parcialment. Comprova la sortida i torna a obrir la sessió; no reenviïs l'ordre a cegues."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Error del terminal. Tanca i torna a obrir la sessió."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "S'ha perdut la sortida del terminal. Tanca i torna a obrir la sessió."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "No s'ha pogut confirmar el canvi de mida del terminal."
+
+msgid "Connection ended."
+msgstr "S'ha finalitzat la connexió."
+
+msgid "Terminal closed."
+msgstr "S'ha tancat el terminal."
+
+msgid "Terminal communication error."
+msgstr "Error de comunicació del terminal."
+
+msgid "Terminal connection was lost."
+msgstr "S'ha perdut la connexió del terminal."
+
+msgid "Switch windows"
+msgstr "Canvia de finestra"
+
+msgid "Privacy"
+msgstr "Privadesa"
+
+msgid "Two-way file transfer rate"
+msgstr "Velocitat de transferència de fitxers bidireccional"
+
+msgid "Toolbar command"
+msgstr "Ordre de la barra d'eines"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "No s'ha pogut confirmar l'estat de la coberta de privadesa. Prova de desactivar-la una altra vegada."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privadesa activada: la pantalla de l'amfitrió està amagada. L'entrada local està permesa"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privadesa desactivada: s'ha restaurat la pantalla de l'amfitrió"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privadesa activada: la pantalla i l'entrada local de l'amfitrió estan protegides"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privadesa desactivada: s'han restaurat la pantalla i l'entrada de l'amfitrió"
+
+msgid "{action} applied"
+msgstr "{action} aplicat"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: sol·licitud enviada al servei de Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Una altra connexió remota està utilitzant la privadesa o s'està alliberant"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: encara s'està processant l'ordre anterior. Torna-ho a provar d'aquí a poc"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "El mode de privadesa està disponible amb un compte Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: l'amfitrió no ho admet en l'entorn actual"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ha fallat Ctrl+Alt+Del: comprova l'AirdeskService de l'amfitrió i la política SAS de programari de Windows que permet els serveis"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: no s'ha pogut aplicar a l'amfitrió (comprova el registre de l'amfitrió)"
+
+msgid "Privacy mode is on"
+msgstr "El mode de privadesa està activat"
+
+msgid "Privacy mode is off"
+msgstr "El mode de privadesa està desactivat"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: no s'ha pogut enviar l'ordre"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: s'està esperant l'amfitrió"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: sense resposta de l'amfitrió. Comprova l'actualització i la connexió de l'amfitrió (no s'ha confirmat que s'hagi aplicat)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "No s'ha pogut aplicar el mode de pantalla desat; s'obre la pantalla en el mode actual"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Ha fallat el canvi de mode de pantalla de l'amfitrió: comprova les resolucions i freqüències d'actualització compatibles"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "En una ruta per Internet, la transmissió és de {fps} FPS, que es mostren a 240 FPS amb interpolació 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS només està disponible en una connexió de xarxa local (LAN); es transmet a {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Aquesta pantalla funciona a {hz} Hz; es transmet a {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "El canvi de pantalla no ha rebut resposta i s'ha cancel·lat el canvi de resolució. Torna-la a seleccionar"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Tria el color de 8 bits i espera la confirmació abans de canviar el còdec, 4:4:4 o el descodificador."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "El descodificador per programari no està disponible amb aquest renderitzador"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Els canvis de renderitzador s'apliquen després de tornar a connectar"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "El canvi de renderitzador {renderer} s'aplica després de tornar a connectar"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "La codificació per maquinari no està disponible i s'ha canviat la codificació a la CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "No s'ha pogut activar la pantalla virtual. Selecciona Afegeix una pantalla a Configuració > Pantalles."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD no està instal·lat a l'ordinador remot. Es mostra la seva pantalla amb captura GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "L'AirDeskVDD de l'ordinador remot no està disponible. Es mostra la seva pantalla amb captura GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD no està instal·lat a l'ordinador remot"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "L'ordinador remot no admet pantalles virtuals"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "No s'ha pogut canviar la pantalla virtual de l'ordinador remot"
+
+msgid "Relative mouse mode"
+msgstr "Mode de ratolí relatiu"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: canvia al mode absolut"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (no disponible)"
+
+msgid "Custom {size}"
+msgstr "Personalitzat {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automàtic"
+
+msgid "Default"
+msgstr "Predeterminat"
+
+msgid "Display {index}"
+msgstr "Pantalla {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "S'està enviant el porta-retalls... {percent}%"
+
+msgid "No video signal"
+msgstr "No hi ha senyal de vídeo"
+
+msgid "Unlimited"
+msgstr "Sense límit"
+
+msgid "Connecting..."
+msgstr "S'està connectant..."
+
+msgid "Host blocked this screen"
+msgstr "L'amfitrió ha bloquejat aquesta pantalla"
+
+msgid "The current capture path does not support local privacy"
+msgstr "La ruta de captura actual no admet la privadesa local"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "S'està alliberant la privadesa. Torna-ho a provar d'aquí a poc"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "L'aplicació de la privadesa ha esgotat el temps o s'ha cancel·lat"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nom de fitxer no compatible: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "No s'ha pogut crear un identificador de transferència"
+
+msgid "File transfer encryption is not supported"
+msgstr "El xifratge de la transferència de fitxers no és compatible"
+
+msgid "SHA-256 initialization failed"
+msgstr "Ha fallat la inicialització de SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 no és compatible"
+
+msgid "SHA-256 calculation failed"
+msgstr "Ha fallat el càlcul de SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "No és un camí de fitxer absolut vàlid"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Els enllaços simbòlics i les carpetes enllaçades no es poden transferir"
+
+msgid "Could not read the file"
+msgstr "No s'ha pogut llegir el fitxer"
+
+msgid "The file changed during the transfer"
+msgstr "El fitxer ha canviat durant la transferència"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "La mateixa transferència està en curs en una altra connexió"
+
+msgid "The file list is too large or empty"
+msgstr "La llista de fitxers és massa gran o és buida"
+
+msgid "Invalid file size"
+msgstr "Mida de fitxer no vàlida"
+
+msgid "The file is too large"
+msgstr "El fitxer és massa gran"
+
+msgid "Invalid file information"
+msgstr "Informació de fitxer no vàlida"
+
+msgid "The total file size is too large"
+msgstr "La mida total dels fitxers és massa gran"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Noms de fitxer duplicats, o noms que només difereixen en majúscules i minúscules"
+
+msgid "Invalid folder structure"
+msgstr "Estructura de carpetes no vàlida"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "S'ha tancat la connexió o la transferència de fitxers no està permesa"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "S'ha cancel·lat la transferència. Torna a enviar per reprendre-la"
+
+msgid "Could not create a file transfer packet"
+msgstr "No s'ha pogut crear un paquet de transferència de fitxers"
+
+msgid "No file transfer path is available"
+msgstr "No hi ha cap ruta de transferència de fitxers disponible"
+
+msgid "The file transfer path is not responding"
+msgstr "La ruta de transferència de fitxers no respon"
+
+msgid "File reception cancelled"
+msgstr "S'ha cancel·lat la recepció de fitxers"
+
+msgid "The other PC could not save the file"
+msgstr "L'altre PC no ha pogut desar el fitxer"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "S'ha deixat d'esperar que l'altre PC confirmi la recepció. Torna a enviar per reprendre"
+
+msgid "Could not save the received file to disk"
+msgstr "No s'ha pogut desar al disc el fitxer rebut"
+
+msgid "The file list is nested too deeply"
+msgstr "La llista de fitxers té massa nivells"
+
+msgid "Invalid recovery identifier"
+msgstr "Identificador de recuperació no vàlid"
+
+msgid "The saved transfer information does not match"
+msgstr "La informació de transferència desada no coincideix"
+
+msgid "Could not save the resume information"
+msgstr "No s'ha pogut desar la informació per reprendre"
+
+msgid "Invalid partial file"
+msgstr "Fitxer parcial no vàlid"
+
+msgid "Invalid file index"
+msgstr "Índex de fitxer no vàlid"
+
+msgid "The file receive position does not match"
+msgstr "La posició de recepció del fitxer no coincideix"
+
+msgid "Could not open the partial file"
+msgstr "No s'ha pogut obrir el fitxer parcial"
+
+msgid "Could not save the received file"
+msgstr "No s'ha pogut desar el fitxer rebut"
+
+msgid "Could not save an empty file"
+msgstr "No s'ha pogut desar un fitxer buit"
+
+msgid "The file did not arrive completely"
+msgstr "El fitxer no ha arribat complet"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Ha fallat la verificació del fitxer. Torna a enviar per recuperar-lo"
+
+msgid "The file list has not been verified yet"
+msgstr "La llista de fitxers encara no s'ha verificat"
+
+msgid "Some files are incomplete"
+msgstr "Alguns fitxers estan incomplets"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "En aquest PC ja existeix un fitxer que correspon al mateix nom"
+
+msgid "Could not create the received folder"
+msgstr "No s'ha pogut crear la carpeta de rebuts"
+
+msgid "Could not publish the received file"
+msgstr "No s'ha pogut publicar el fitxer rebut"
+
+msgid "Could not deliver the received files"
+msgstr "No s'han pogut lliurar els fitxers rebuts"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "No s'han pogut posar els fitxers rebuts al porta-retalls"
+
+msgid "Another file transfer is in progress"
+msgstr "Hi ha una altra transferència de fitxers en curs"
+
+msgid "The file list size or order is invalid"
+msgstr "La mida o l'ordre de la llista de fitxers no són vàlids"
+
+msgid "Duplicate file list"
+msgstr "Llista de fitxers duplicada"
+
+msgid "Invalid restart request"
+msgstr "Sol·licitud de reinici no vàlida"
+
+msgid "Could not reset the partial file"
+msgstr "No s'ha pogut restablir el fitxer parcial"
+
+msgid "Invalid save confirmation position"
+msgstr "Posició de confirmació de desament no vàlida"
+
+msgid "Unsupported file transfer request"
+msgstr "Sol·licitud de transferència de fitxers no compatible"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "La cua de recepció de fitxers és plena. Torna a enviar per reprendre"
+
+msgid "Could not save the recovery identifier"
+msgstr "No s'ha pogut desar l'identificador de recuperació"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "L'identificador de recuperació desat no és vàlid"
+
+msgid "A file transfer is already in progress"
+msgstr "Ja hi ha una transferència de fitxers en curs"
+
+msgid "The file list is too large"
+msgstr "La llista de fitxers és massa gran"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Només es poden transferir fitxers i carpetes normals"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Es poden transferir fins a 10.000 fitxers i carpetes"
+
+msgid "The source folder path changed"
+msgstr "El camí de la carpeta d'origen ha canviat"
+
+msgid "Unsupported source name"
+msgstr "Nom d'origen no compatible"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "L'altre PC ha indicat una posició de represa no vàlida"
+
+msgid "Could not open the file to send"
+msgstr "No s'ha pogut obrir el fitxer que s'ha d'enviar"
+
+msgid "Invalid save confirmation response"
+msgstr "Resposta de confirmació de desament no vàlida"
+
+msgid "File transfer cancelled"
+msgstr "S'ha cancel·lat la transferència de fitxers"
+
+msgid "Invalid file save confirmation response"
+msgstr "Resposta de confirmació de desament del fitxer no vàlida"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Actualitza l'aplicació als dos PC a la versió més recent per transferir carpetes"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Més de 10 fitxers. Es recomana comprimir-los en un ZIP abans d'enviar-los. Seleccionats: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "S'han desat {count} fitxers o carpetes · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "S'estan enviant fitxers…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "S'han enviat els fitxers. Els equips antics potser no confirmen el desament · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "No s'ha iniciat cap transferència. Comprova que els fitxers estiguin copiats a l'amfitrió."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "No s'han trobat fitxers. Copia els fitxers a l'amfitrió i torna-ho a provar."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "No s'ha pogut llegir el porta-retalls de l'amfitrió. Torna a copiar els fitxers i torna-ho a provar."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "L'amfitrió no ha pogut accedir als fitxers copiats. Comprova els permisos dels fitxers."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Selecciona com a màxim 256 fitxers o carpetes per transferència."
+
+msgid "Sign in on the host and try again."
+msgstr "Inicia la sessió a l'amfitrió i torna-ho a provar."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "L'amfitrió no ha pogut iniciar la transferència de fitxers. Torna-ho a provar."
+
+msgid "Requested clipboard files from the host"
+msgstr "S'han sol·licitat fitxers del porta-retalls a l'amfitrió"
+
+msgid "Could not request clipboard files"
+msgstr "No s'han pogut sol·licitar els fitxers del porta-retalls"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "El porta-retalls només es pot enviar a un PC remot connectat"
+
+msgid "The file transfer connection was closed"
+msgstr "S'ha tancat la connexió de transferència de fitxers"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "L'altre PC no admet la transferència de carpetes. Tria Envia com a ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "S'han rebut els fitxers. A punt per enganxar"
+
+msgid "Verifying received files…"
+msgstr "S'estan verificant els fitxers rebuts…"
+
+msgid "Receiving files…"
+msgstr "S'estan rebent fitxers…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "S'està confirmant el desament al PC remot… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Obre la carpeta"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "L'enregistrament de pantalla requereix Pro o superior"
+
+msgid "Timed out checking the privacy connection"
+msgstr "S'ha esgotat el temps en comprovar la connexió de privadesa"
+
+msgid "Privacy mode was turned off locally"
+msgstr "El mode de privadesa s'ha desactivat localment"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "No s'ha pogut aplicar la coberta de privadesa. Error de Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "No s'ha pogut confirmar que s'hagi eliminat la coberta de privadesa"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "No s'ha pogut confirmar que s'hagi eliminat la coberta de privadesa: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "El mode de privadesa està disponible quan es comparteix mitjançant el servei de Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Aquest sistema operatiu amfitrió no admet la privadesa de pantalla local"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "La connexió de privadesa ha caducat i s'ha eliminat la coberta de pantalla"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "La privadesa s'ha desactivat perquè la coberta de pantalla no s'ha pogut excloure de la captura"
+
+msgid "No monitor is available for the screen cover"
+msgstr "No hi ha cap monitor disponible per a la coberta de pantalla"
+
+msgid "Could not create the screen cover window"
+msgstr "No s'ha pogut crear la finestra de la coberta de pantalla"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "La sessió d'inici ha canviat i s'ha eliminat la coberta de pantalla"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "La configuració de monitors ha canviat i s'ha eliminat la coberta de pantalla"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Mode de privadesa d'AirDesk\nNomés s'amaga la pantalla · teclat i ratolí permesos\nPer desactivar-lo: desactiva el mode de privadesa a la barra d'eines remota"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del només està disponible en amfitrions que gestiona AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: la política SAS de programari de Windows ha de permetre els serveis"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del només és compatible amb amfitrions amb servei de Windows"
+
+msgid "Allow remote file access"
+msgstr "Permet l'accés remot als fitxers"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk no ha pogut accedir a: {folders}. Permet aquestes carpetes a Configuració del sistema → Privacitat i seguretat → Fitxers i carpetes. L'accés de terminal continua activat; l'exploració de fitxers i les ordres només poden utilitzar les ubicacions que permetis. L'accés complet al disc és opcional per a altres ubicacions protegides i l'has d'activar tu a Configuració del sistema."
+
+msgid "Files & Folders settings"
+msgstr "Configuració de Fitxers i carpetes"
+
+msgid "Later"
+msgstr "Més tard"
+
+msgid "Full Disk Access settings"
+msgstr "Configuració de l'accés complet al disc"
+
+msgid "Permission needed for file transfer"
+msgstr "Cal permís per transferir fitxers"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk envia i rep fitxers a través de la carpeta Baixades (Downloads/AirDesk). Permet Baixades per a AirDesk a Configuració del sistema → Privacitat i seguretat → Fitxers i carpetes."
+
+msgid "Open settings"
+msgstr "Obre la configuració"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Informa d'aquest codi, la fase que ha fallat i el motiu detallat."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Comprova les dades d'inici de sessió i torna a iniciar la sessió."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Comprova amb el propietari l'accés, el nivell i la configuració d'aprovació de l'amfitrió."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Comprova la resposta de l'API i la connectivitat amb el servidor d'AirDesk i torna-ho a provar."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Actualitza la llista d'ordinadors i comprova que l'amfitrió estigui en línia i compartint."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Demana al propietari de l'amfitrió que comprovi la sol·licitud de connexió i torna-ho a provar."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Torna-ho a provar mentre el propietari de l'amfitrió està disponible per aprovar la sol·licitud."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Anota el motiu de la resposta i comprova que les versions de l'aplicació i el servidor siguin compatibles."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Obre l'enllaç de verificació del correu en aquest ordinador amb la mateixa xarxa i torna a iniciar la sessió. L'enllaç és vàlid durant 15 minuts."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "No s'ha pogut enviar el correu de verificació. Espera un moment i torna a iniciar la sessió."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Torna a iniciar la sessió en aquest ordinador per connectar-te a altres ordinadors. Les connexions entrants continuen disponibles."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "La sessió ha caducat. Torna a iniciar-la."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Comprova la data i l'hora d'aquest ordinador, sincronitza el rellotge del sistema i torna-ho a provar."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Comprova el descobriment LAN i les observacions STUN/NAT als dos PC. Un error de STUN per si sol no demostra que UDP estigui bloquejat."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Comprova l'amfitrió, la ruta i les regles de tallafoc UDP específiques de l'aplicació als dos PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "L'intent de connexió UDP directa ha esgotat el temps després de les proves de perforació. Torna-ho a provar i compara els registres de connexió i la configuració de xarxa dels dos dispositius. L'esgotament del temps no n'identifica la causa ni el dispositiu responsable."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Comprova els registres d'encaixada i d'identitat dels dos extrems i torna-ho a provar."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Verifica la identitat de l'amfitrió i l'autorització de la sessió. No ometis la verificació del certificat."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Comprova quin procés local té el port UDP sol·licitat i torna-ho a provar amb un port disponible."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Comprova si l'amfitrió s'ha aturat o si alguna xarxa ha canviat i torna a connectar-te."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "L'autorització de la sessió remota ha caducat o s'ha revocat. Torna a connectar-te per verificar l'accés de nou."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Comprova el controlador de la GPU del client i el sistema de renderització al motiu detallat."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Comprova l'entorn d'execució de còdecs del client i la compatibilitat de la GPU; prova un còdec i un format de píxel compatibles."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "A l'amfitrió, comprova la pantalla seleccionada, el permís de captura de pantalla i el sistema de captura."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Comprova l'entorn d'execució i el controlador del codificador de l'amfitrió; torna-ho a provar amb una resolució, un còdec i una configuració HDR compatibles."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Comprova el controlador VDD de l'amfitrió, la topologia de pantalles i la confirmació d'ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Compara els comptadors de captura, codificació i enviament de l'amfitrió amb els de recepció del client."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Comprova la pèrdua de paquets, el muntatge de fotogrames i els comptadors de fotogrames obsolets al client."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Compara els comptadors de fotogrames muntats i descodificats i revisa l'error del descodificador."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Comprova els comptadors de fotogrames renderitzats, la finestra del client i els errors de presentació de la GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Comprova la selecció del dispositiu d'àudio, els permisos i l'error de captura o reproducció."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Comprova els permisos d'entrada i l'auxiliar d'entrada interactiva de l'amfitrió."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Comprova el controlador ViGEmBus de l'amfitrió i el resultat de la connexió del controlador virtual."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Concedeix el permís indicat al motiu a la configuració del sistema operatiu i torna-ho a provar."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Comprova que l'executable instal·lat i els fitxers d'execució estiguin disponibles."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Recull el registre del procés fill i l'informe d'error; l'última fase només és una observació."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Revisa l'última fase i els seus comptadors; comprova el procés fill abans de tornar-ho a provar."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Comprova el valor de la configuració, la compatibilitat del dispositiu i la confirmació de l'amfitrió."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Comprova l'espai d'emmagatzematge i l'accés al directori d'estat d'AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Comprova el registre del servei o procés d'amfitrió i el component d'inici que ha fallat."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Fase no indicada"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Obertura de la finestra remota"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Verificació de l'inici de sessió"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Cerca de l'amfitrió"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Descobriment de la ruta de xarxa"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Autorització de la sessió al servidor"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Aprovació de l'amfitrió"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Verificació de la identitat de l'amfitrió"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Connexió UDP directa / encaixada segura"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Inicialització de la finestra remota"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Inicialització del descodificador de vídeo"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Inicialització d'àudio"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Inicialització de l'entrada"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Selecció de la pantalla virtual"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Primer paquet de vídeo"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Reassemblatge de fotogrames de vídeo"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Primer fotograma descodificat"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Presentació del primer fotograma"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Transmissió"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Per enviar registres cal una adreça d'API HTTPS. Comprova la configuració del servidor."
+
+msgid "Check your sign-in and try again."
+msgstr "Comprova l'inici de sessió i torna-ho a provar."
+
+msgid "Too many reports. Please try again later."
+msgstr "Massa informes. Torna-ho a provar més tard."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "La càrrega és massa gran. Tanca aquest quadre de diàleg i prepara un informe nou."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "El servidor no ha pogut validar aquest informe o la versió del consentiment. Actualitza l'aplicació i torna-ho a provar."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "L'enviament de registres no està disponible en aquest servidor. Torna-ho a provar més tard."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "No s'ha pogut confirmar el lliurament. Comprova la connexió i torna-ho a provar. L'informe pot haver arribat ja."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "No s'han trobat registres de l'aplicació. Reprodueix el problema i torna a obrir aquest quadre de diàleg."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "No s'han pogut preparar els registres. Tanca aquest quadre de diàleg i torna-ho a provar."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "No s'ha pogut obrir el navegador. Visita {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "La descripció no pot superar els 1.000 bytes UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Els registres superen el límit de càrrega."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "No s'han pogut desar les dades d'assistència.\n\nMou el fitxer portàtil a una carpeta normal amb permís d'escriptura, com ara l'Escriptori, i torna a executar-lo. Si el problema persisteix, dona a l'assistència el codi de sortida de sota."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support ja s'està executant des d'aquesta carpeta.\n\nTorna a la finestra oberta. Per reiniciar-lo, surt del programa existent des d'aquella finestra abans de tornar a executar-lo."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ha trobat un error inesperat.\n\nTanca aquesta finestra i torna a executar AirDesk Support. Si el problema persisteix, dona a l'assistència el codi de sortida de sota."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "No s'ha pogut iniciar AirDesk Support.\n\nTanca aquesta finestra, torna a baixar el fitxer portàtil del lloc web oficial i executa'l. Si el problema persisteix, dona a l'assistència el codi de sortida de sota."
+
+msgid "Exit code: {code}"
+msgstr "Codi de sortida: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "La connexió amb l'amfitrió ha finalitzat"
+
+msgid "Product feature approval is turned off."
+msgstr "L'aprovació de funcions del producte està desactivada."
+
+msgid "Ad · {sponsor}"
+msgstr "Anunci · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Més informació  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Anunci"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Introdueix el número d'AirDesk de 9 dígits."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "No s'ha trobat el número o no tens permís per connectar-te."
+
+msgid "Computer not found."
+msgstr "No s'ha trobat l'ordinador."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "L'amfitrió no pot enviar vídeo amb aquesta freqüència de fotogrames; es manté l'actual"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "L'amfitrió no pot enviar vídeo amb la freqüència sol·licitada; se n'utilitza una d'inferior"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Aquesta freqüència de fotogrames requereix Pro per a tots els visors; es manté l'actual"
+
+msgid "Allow AirDesk"
+msgstr "Permet AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Arrossega AirDesk a la llista"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Deixa la icona a la llista d'aplicacions de Configuració del sistema i activa'n l'interruptor."
+
+msgid "More options"
+msgstr "Més opcions"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "El mode automàtic tria un còdec que ambdós dispositius admetin per maquinari: HEVC, després AV1 i després H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automàtic"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Desactivat: la freqüència de la pantalla ha de ser almenys 2x els FPS de transmissió"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Desactivat: el vídeo és més gran que 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Desactivat: necessita vídeo SDR de 8 bits"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Desactivat: els FPS de transmissió han de ser de 30 a 120"
+
+msgid "Off: display clock unavailable"
+msgstr "Desactivat: el rellotge de la pantalla no està disponible"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "El PC remot està canviant a l'escriptori amb sessió iniciada. S'està tornant a connectar..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Fins a 4× els FPS de transmissió"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K o inferior · SDR de 8 bits"
+
+msgid "Off: video is larger than 4K"
+msgstr "Desactivat: el vídeo és més gran que 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Utilitza LS1 fins que el controlador l'accepti"
+
+msgid "Not allowed on this computer:"
+msgstr "No permès en aquest ordinador:"
+
+msgid "keyboard and mouse"
+msgstr "teclat i ratolí"
+
+msgid "audio"
+msgstr "àudio"
+
+msgid "clipboard"
+msgstr "porta-retalls"
+
+msgid "file transfer"
+msgstr "transferència de fitxers"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "No s'han pogut suprimir alguns elements. Actualitza per veure què queda."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "No s'ha pogut suprimir l'element. Pot estar obert en un altre programa."
+
+msgid "This folder has too many items for this action."
+msgstr "Aquesta carpeta té massa elements per a aquesta acció."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Actualitza AirDesk a l'amfitrió per utilitzar aquesta acció."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Aquest fitxer no és de text i no es pot editar."
+
+msgid "This file's text encoding is not supported."
+msgstr "La codificació de text d'aquest fitxer no és compatible."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Els fitxers de més de 64 MiB no es poden editar."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Alguns caràcters no es poden desar amb la codificació d'aquest fitxer."
+
+msgid "Choose a file."
+msgstr "Tria un fitxer."
+
+msgid "Deleting…"
+msgstr "S'està suprimint…"
+
+msgid "Deleted"
+msgstr "S'ha suprimit"
+
+msgid "Deleted {count} items"
+msgstr "S'han suprimit {count} elements"
+
+msgid "Duplicating…"
+msgstr "S'està duplicant…"
+
+msgid "Duplicated as {name}"
+msgstr "Duplicat com a {name}"
+
+msgid "Opening…"
+msgstr "S'està obrint…"
+
+msgid "Saving…"
+msgstr "S'està desant…"
+
+msgid "Saved"
+msgstr "S'ha desat"
+
+msgid "Another file operation is running."
+msgstr "S'està executant una altra operació de fitxers."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Línia {line}/{lines}, columna {column}"
+
+msgid "The cut buffer is empty"
+msgstr "La memòria intermèdia de retall és buida"
+
+msgid "Nothing to undo"
+msgstr "No hi ha res per desfer"
+
+msgid "Nothing to redo"
+msgstr "No hi ha res per refer"
+
+msgid "Not found"
+msgstr "No s'ha trobat"
+
+msgid "Replaced {count} occurrences"
+msgstr "S'han substituït {count} aparicions"
+
+msgid "Enter a line number"
+msgstr "Introdueix un número de línia"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Deixa anar fitxers al panell de l'ordinador remot per enviar-los."
+
+msgid "Remote computer"
+msgstr "Ordinador remot"
+
+msgid "This computer"
+msgstr "Aquest ordinador"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "S'ha rebutjat el permís d'administrador. La configuració d'activació no ha canviat."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows encara està aplicant la configuració d'activació. Torna-ho a comprovar d'aquí a un moment."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "No s'ha pogut canviar la configuració d'activació. Torna-ho a provar o activa-la a l'Administrador de dispositius."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "S'ha rebutjat el permís d'administrador. El servei no ha canviat."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "S'ha denegat el permís. L'inici amb la sessió no ha canviat."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "No s'ha pogut instal·lar el servei d'AirDesk. Torna-ho a provar o torna a instal·lar AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "No s'ha pogut eliminar el servei d'AirDesk. Torna-ho a provar."
+
+msgid "Could not change start on login."
+msgstr "No s'ha pogut canviar l'inici amb la sessió."
+
+msgid "AirDesk service installed"
+msgstr "S'ha instal·lat el servei d'AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "S'ha eliminat el servei d'AirDesk"
+
+msgid "Start on login turned on"
+msgstr "S'ha activat l'inici amb la sessió"
+
+msgid "Start on login turned off"
+msgstr "S'ha desactivat l'inici amb la sessió"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "S'ha rebutjat el permís d'administrador de Windows i no s'ha instal·lat l'actualització. AirDesk no ho tornarà a demanar fins que triïs Torna-ho a provar o reiniciïs AirDesk."
+
+msgid "This computer is already online."
+msgstr "Aquest ordinador ja està en línia."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "S'ha lliurat la sol·licitud d'activació a un dispositiu AirDesk. Comprova l'estat de l'ordinador quan s'hagi engegat."
+
+msgid "Last device activity"
+msgstr "Última activitat del dispositiu"
+
+msgid "Remote boot"
+msgstr "Arrencada remota"
+
+msgid "Unknown"
+msgstr "Desconegut"
+
+msgid "{ext} file"
+msgstr "Fitxer {ext}"
+
+msgid "{count} items"
+msgstr "{count} elements"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} fitxers i {folders} carpetes. Mida total: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "L'ordinador remot ha bloquejat l'accés a aquesta carpeta. En un Mac, permet AirDesk a Configuració del sistema → Privacitat i seguretat → Fitxers i carpetes (o Accés complet al disc) en aquell ordinador."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS ha bloquejat l'accés a aquesta carpeta. Permet AirDesk a Configuració del sistema → Privacitat i seguretat → Fitxers i carpetes (o Accés complet al disc) i actualitza."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "S'ha denegat l'accés a aquesta carpeta en aquest ordinador."
+
+msgid "CCTV view"
+msgstr "Vista CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Surt de la vista CCTV"
+
+msgid "{count} computers"
+msgstr "{count} ordinadors"
+
+msgid "USB sharing service unavailable."
+msgstr "El servei de compartició USB no està disponible."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Comprova l'exportador USB/IP en aquest PC."
+
+msgid "No USB devices are shared on this PC."
+msgstr "No hi ha cap dispositiu USB compartit en aquest PC."
+
+msgid "Share a device, then search again."
+msgstr "Comparteix un dispositiu i torna a cercar."
+
+msgid "Shared on this PC"
+msgstr "Compartit en aquest PC"
+
+msgid "Shared on the remote PC"
+msgstr "Compartit al PC remot"
+
+msgid "Send to remote"
+msgstr "Envia al remot"
+
+msgid "Use on this PC"
+msgstr "Utilitza en aquest PC"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "La recepció d'USB remot no està disponible."
+
+msgid "Searching the remote PC…"
+msgstr "S'està cercant al PC remot…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "La compartició d'USB remot no està disponible."
+
+msgid "Search to check the remote PC."
+msgstr "Cerca per comprovar el PC remot."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "No hi ha cap dispositiu USB compartit al PC remot."
+
+msgid "Other USB devices on this PC"
+msgstr "Altres dispositius USB d'aquest PC"
+
+msgid "This PC"
+msgstr "Aquest PC"
+
+msgid "Remote PC"
+msgstr "PC remot"
+
+msgid "Searching this PC…"
+msgstr "S'està cercant en aquest PC…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Altres dispositius USB del PC remot"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Desbloqueja l'escriptori de Windows al PC remot."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "L'USB remot requereix permisos d'entrada i de transferència de fitxers."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "El PC remot no admet el descobriment de dispositius USB."
+
+msgid "Remote USB search timed out."
+msgstr "La cerca d'USB remot ha esgotat el temps."
+
+msgid "Remote USB search failed."
+msgstr "Ha fallat la cerca d'USB remot."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Els dispositius connectats requereixen un AirDesk més nou al PC remot."
+
+msgid "Share a device locally to send it."
+msgstr "Comparteix un dispositiu localment per enviar-lo."
+
+msgid "{count} more USB devices"
+msgstr "{count} dispositius USB més"
+
+msgid "USB devices"
+msgstr "Dispositius USB"
+
+msgid "USB device"
+msgstr "Dispositiu USB"
+
+msgid "Refresh"
+msgstr "Actualitza"
+
+msgid "Forwarding"
+msgstr "S'està reenviant"
+
+msgid "Release device"
+msgstr "Allibera el dispositiu"
+
+msgid "This PC → Remote PC"
+msgstr "Aquest PC → PC remot"
+
+msgid "Remote PC → This PC"
+msgstr "PC remot → Aquest PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Actualitza per comprovar els dispositius USB d'aquest PC."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Actualitza per comprovar els dispositius USB del PC remot."
+
+msgid "Share a device, then refresh."
+msgstr "Comparteix un dispositiu i actualitza."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Si falta, instal·la USB/IP en aquest PC."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Si falta, instal·la USB/IP al PC remot."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Configuració → Amfitrió → Instal·la USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "En aquest PC, comprova USB/IP a Configuració → Amfitrió per activar la compartició temporal."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "El PC receptor necessita USB/IP."
+
+msgid "Share and send"
+msgstr "Comparteix i envia"
+
+msgid "Not shared"
+msgstr "No compartit"
+
+msgid "Preparing USB device…"
+msgstr "S'està preparant el dispositiu USB…"
+
+msgid "Reconnect this session"
+msgstr "Torna a connectar aquesta sessió"
+
+msgid "Reconnecting"
+msgstr "S'està tornant a connectar"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Demana al propietari que comparteixi al PC remot."
+
+msgid "USB permissions required."
+msgstr "Calen permisos USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Entrada, teclat, ratolí i transferència de fitxers"
+
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgid "Send as mic"
+msgstr "Envia com a micròfon"
+
+msgid "The whole USB device moves."
+msgstr "Es mou tot el dispositiu USB."
+
+msgid "Sets the remote default input."
+msgstr "Estableix l'entrada predeterminada remota."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "El micròfon USB s'ha connectat com a entrada predeterminada remota."
+
+msgid "Share microphone"
+msgstr "Comparteix el micròfon"
+
+msgid "Stop sharing microphone"
+msgstr "Deixa de compartir el micròfon"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "S'està compartint aquest micròfon amb el PC remot."
+
+msgid "Microphone sharing stopped."
+msgstr "S'ha aturat la compartició del micròfon."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Comprova la recepció del micròfon a l'amfitrió. Windows necessita AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Actualitza AirDesk a l'amfitrió per compartir el micròfon."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "La compartició del micròfon requereix el permís d'àudio."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Comprova el micròfon i els seus permisos de privadesa."
+
+msgid "Checking the remote microphone…"
+msgstr "S'està comprovant el micròfon remot…"
+
+msgid "Host microphone unavailable"
+msgstr "El micròfon de l'amfitrió no està disponible"
+
+msgid "Host microphone ready"
+msgstr "El micròfon de l'amfitrió està a punt"
+
+msgid "USB audio"
+msgstr "Àudio USB"
+
+msgid "USB/IP setup required"
+msgstr "Cal configurar USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Selecciona un dispositiu per configurar USB/IP en aquest PC."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Vols configurar USB/IP i compartir aquest dispositiu?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk obrirà la configuració d'USB/IP amb aprovació d'administrador i després compartirà aquest dispositiu. La configuració pot reiniciar concentradors USB i canviar el servei de compartició perquè s'iniciï sota demanda."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Totes les funcions d'àudio es mouen juntes. Si el micròfon no se selecciona automàticament, selecciona'l a So → Entrada al PC remot."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "La compartició USB finalitza quan aquesta sessió es desconnecta. El dispositiu no està disponible localment mentre s'utilitza remotament."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "S'ha connectat l'àudio USB. Selecciona el micròfon a So → Entrada al PC remot."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk no ha pogut verificar usbipd-win 5.3.0. Comprova'n la versió, la signatura i la carpeta d'instal·lació."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Reinicia Windows per acabar la configuració d'USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "El control d'aplicacions de Windows ha bloquejat la configuració d'USB/IP. Contacta amb l'administrador."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Ha fallat la configuració d'USB/IP. Comprova USB/IP a Configuració → Amfitrió."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "La compartició USB temporal continua desactivada. Tanca les altres connexions USB/IP i comprova la configuració del servei i del tallafoc."
+
+msgid "Device"
+msgstr "Dispositiu"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Aquest dispositiu continuarà compartit quan finalitzi la sessió. Altres ordinadors que puguin accedir al servei USB/IP també hi podran accedir. El dispositiu no està disponible localment mentre s'utilitza remotament."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Per deixar de compartir-lo, verifica l'ID de bus amb usbipd list i executa aquesta ordre com a administrador:"
+
+msgid "USB sharing was cancelled."
+msgstr "S'ha cancel·lat la compartició USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "El dispositiu USB ha canviat. Actualitza la llista i torna-ho a provar."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Ha fallat la compartició USB. Comprova el servei USB/IP i actualitza la llista."
+
+msgid "This USB device is already in use"
+msgstr "Aquest dispositiu USB ja està en ús"
+
+msgid "The host USB connection limit was reached"
+msgstr "S'ha assolit el límit de connexions USB de l'amfitrió"
+
+msgid "This USB session is already open"
+msgstr "Aquesta sessió USB ja està oberta"
+
+msgid "The USB device check timed out"
+msgstr "La comprovació del dispositiu USB ha esgotat el temps"
+
+msgid "USB/IP device check could not start"
+msgstr "No s'ha pogut iniciar la comprovació del dispositiu USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Comprova USB/IP al PC receptor i actualitza la llista."
+
+msgid "USB device connection stopped"
+msgstr "S'ha aturat la connexió del dispositiu USB"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "No s'ha pogut tornar a connectar el dispositiu USB. Actualitza la llista i torna-ho a provar."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Sol·licitud de compartició USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Revisa la sol·licitud a la finestra principal d'AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Cal configurar el micròfon"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Instal·la el controlador USB/IP des de la finestra principal d'AirDesk per rebre l'àudio del micròfon."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Falta el controlador de recepció USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Obre la finestra principal d'AirDesk i instal·la el controlador per rebre dispositius USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Compartició USB"
+
+msgid "The USB share request was not approved."
+msgstr "No s'ha aprovat la sol·licitud de compartició USB."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "No s'ha pogut connectar el dispositiu USB remot. Consulta el menú USB d'AirDesk."
+
+msgid "USB device connection requested"
+msgstr "S'ha sol·licitat la connexió d'un dispositiu USB"
+
+msgid "USB device disconnected"
+msgstr "S'ha desconnectat el dispositiu USB"
+
+msgid "USB device connected"
+msgstr "S'ha connectat el dispositiu USB"
+
+msgid "USB device connection timed out"
+msgstr "La connexió del dispositiu USB ha esgotat el temps"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Desconnecta un dispositiu USB existent per connectar-ne un altre"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Torna a cercar; aquest dispositiu USB ja no es comparteix amb aquest ID"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP requereix una subscripció Pro i els permisos de teclat, ratolí i transferència de fitxers activats"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "L'exportació USB/IP requereix l'escriptori de Windows actiu"
+
+msgid "USB/IP export is no longer available"
+msgstr "L'exportació USB/IP ja no està disponible"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP no està a punt"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Aquest dispositiu USB ja està connectat o s'està connectant"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Espera que el dispositiu USB anterior acabi de desconnectar-se"
+
+msgid "Administrator permission was declined."
+msgstr "S'ha rebutjat el permís d'administrador."
+
+msgid "Unable to identify the receiving PC."
+msgstr "No s'ha pogut identificar el PC receptor."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "La compartició pot continuar activada. Comprova la llista de dispositius USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "S'ha cancel·lat el reenviament. Comprova si la compartició USB continua activada."
+
+msgid "Remote volume"
+msgstr "Volum remot"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Desplaça amunt"
+
+msgid "Scroll down"
+msgstr "Desplaça avall"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Show"
+msgstr "Mostra"
+
+msgid "Absolute mouse mode"
+msgstr "Mode de ratolí absolut"
+
+msgid "Automatic"
+msgstr "Automàtic"
+
+msgid "Exit fullscreen"
+msgstr "Surt de la pantalla completa"
+
+msgid "Hide log"
+msgstr "Amaga el registre"
+
+msgid "Hide toolbar"
+msgstr "Amaga la barra d'eines"
+
+msgid "Keyboard and navigation"
+msgstr "Teclat i navegació"
+
+msgid "Next"
+msgstr "Següent"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Recent apps"
+msgstr "Aplicacions recents"
+
+msgid "Refresh Android screen"
+msgstr "Actualitza la pantalla d'Android"
+
+msgid "Show all windows"
+msgstr "Mostra totes les finestres"
+
+msgid "Source size"
+msgstr "Mida d'origen"
+
+msgid "Stream resolution"
+msgstr "Resolució de transmissió"
+
+msgid "Host video total"
+msgstr "Total de vídeo de l'amfitrió"
+
+msgid "Host capture"
+msgstr "Captura de l'amfitrió"
+
+msgid "Host encode"
+msgstr "Codificació de l'amfitrió"
+
+msgid "Host video frame time"
+msgstr "Temps de fotograma de vídeo de l'amfitrió"
+
+msgid "Client video total"
+msgstr "Total de vídeo del client"
+
+msgid "Client decode"
+msgstr "Descodificació del client"
+
+msgid "Client video frame time"
+msgstr "Temps de fotograma de vídeo del client"
+
+msgid "Network latency"
+msgstr "Latència de xarxa"
+
+msgid "Host audio total"
+msgstr "Total d'àudio de l'amfitrió"
+
+msgid "Host audio encode"
+msgstr "Codificació d'àudio de l'amfitrió"
+
+msgid "Host audio frame time"
+msgstr "Temps de fotograma d'àudio de l'amfitrió"
+
+msgid "Client audio total"
+msgstr "Total d'àudio del client"
+
+msgid "Client audio decode"
+msgstr "Descodificació d'àudio del client"
+
+msgid "Client audio frame time"
+msgstr "Temps de fotograma d'àudio del client"
+
+msgid "AirDesk packet metrics"
+msgstr "Mètriques de paquets d'AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Sol·licita impressió PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Selecciona un PDF per imprimir a {host}"
+
+msgid "Send to remote printer"
+msgstr "Envia a la impressora remota"
+
+msgid "PDF documents"
+msgstr "Documents PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF no vàlid o modificat. Selecciona un PDF local de fins a 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Ja hi ha un treball d'impressió PDF en curs."
+
+msgid "Could not open the PDF chooser."
+msgstr "No s'ha pogut obrir el selector de PDF."
+
+msgid "PDF print request queued."
+msgstr "La sol·licitud d'impressió PDF s'ha posat a la cua."
+
+msgid "PDF print request failed."
+msgstr "Ha fallat la sol·licitud d'impressió PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "La impressió remota no està disponible en aquesta sessió."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF remot"
+
+msgid "PDF submitted to the host print portal."
+msgstr "S'ha enviat el PDF al portal d'impressió de l'amfitrió."
+
+msgid "Printing was cancelled on the host."
+msgstr "La impressió s'ha cancel·lat a l'amfitrió."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Enviament d'impressió PDF sense confirmar. Comprova la cua d'impressió de l'amfitrió abans de tornar-ho a provar."
+
+msgid "PDF handed to the host print handler."
+msgstr "S'ha lliurat el PDF al gestor d'impressió de l'amfitrió."
+
+msgid "No PDF was selected."
+msgstr "No s'ha seleccionat cap PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "S'ha desat el PDF a l'amfitrió. La impressió no s'ha iniciat."
+
+msgid "Screenshot saved: {filename}"
+msgstr "S'ha desat la captura de pantalla: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Ha fallat la captura: no s'ha pogut capturar el fotograma actual"
+
+msgid "Could not save the screenshot."
+msgstr "No s'ha pogut desar la captura de pantalla."
+
+msgid "Could not verify the saved screenshot."
+msgstr "No s'ha pogut verificar la captura desada."
+
+msgid "Could not save the screenshot details."
+msgstr "No s'han pogut desar els detalls de la captura de pantalla."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "No s'ha pogut copiar la captura al porta-retalls."
+
+msgid "Screenshot copied to clipboard"
+msgstr "S'ha copiat la captura de pantalla al porta-retalls"
+
+msgid "Could not open the captures folder."
+msgstr "No s'ha pogut obrir la carpeta de captures."
+
+msgid "Captures folder opened"
+msgstr "S'ha obert la carpeta de captures"
+
+msgid "Recording started: {folder}"
+msgstr "S'ha iniciat l'enregistrament: {folder}"
+
+msgid "Recording stopped"
+msgstr "S'ha aturat l'enregistrament"
+
+msgid "Recording disabled by host policy"
+msgstr "La política de l'amfitrió ha desactivat l'enregistrament"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Enregistrament aturat: s'ha superat el pressupost de disc"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Enregistrament aturat: no s'ha pogut desar un fotograma"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Enregistrament aturat: no s'ha pogut escriure el fitxer de vídeo"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "L'entrada remota no està disponible. Comprova l'accés d'aquest compte a /dev/uinput. AirDesk ho torna a provar cada 5 segons."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "L'entrada remota no està disponible. Comprova que el mòdul uinput estigui carregat. AirDesk ho torna a provar cada 5 segons."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "L'entrada remota no està disponible. Comprova l'accés a la pantalla X11. AirDesk ho torna a provar cada 5 segons."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "L'entrada remota no està disponible. AirDesk ho torna a provar cada 5 segons."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Aquest mètode d'entrada remota no està disponible. Comprova la configuració d'entrada i la versió instal·lada."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "No es pot enviar el que has deixat anar: selecciona fins a 256 fitxers amb camins vàlids."
+
+msgid "Unable to read the dropped file path."
+msgstr "No es pot llegir el camí del fitxer deixat anar."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "la vista general de monitors necessita una sessió d'escriptori Pro connectada"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "l'amfitrió no ha confirmat les capacitats de la vista general de monitors"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "La mida d'origen de la vista general de monitors no està disponible"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Espera que la vista general de monitors anterior restauri la transmissió"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Espera que acabi el canvi de pantalla actual abans d'obrir la vista general de monitors"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "La restauració de la transmissió de la vista general ha esgotat el temps; la configuració desada s'ha conservat"
+
+msgid "Monitor overview source request timed out"
+msgstr "La sol·licitud d'origen de la vista general ha esgotat el temps"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Ha fallat la restauració de la transmissió de la vista general: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "La vista general no ha pogut restaurar la transmissió; la configuració desada s'ha conservat"
+
+msgid "Monitor overview window is not ready"
+msgstr "La finestra de la vista general de monitors no està a punt"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Espera el primer fotograma de vídeo abans d'obrir la vista general de monitors"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "No s'ha pogut inicialitzar l'entrada de la vista general de monitors"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Ha fallat la transmissió de la vista general: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "La vista general espera que l'amfitrió restauri la transmissió"
+
+msgid "No video"
+msgstr "Sense vídeo"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "No s'ha aprovat la compartició de pantalla. Desconnecta totes les sessions remotes, torna a connectar-te i permet la compartició en aquest ordinador."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "La compartició de pantalla ha finalitzat. Desconnecta totes les sessions remotes i torna a connectar-te per tornar-la a sol·licitar."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "La sol·licitud de compartició de pantalla ha esgotat el temps. Desconnecta totes les sessions remotes i torna a connectar-te per tornar-ho a provar."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "La compartició de finestres no està disponible. Comprova que el teu escriptori admeti compartir una sola finestra."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "La compartició de pantalla no està disponible. Comprova el servei de compartició d'escriptori, desconnecta totes les sessions remotes i torna a connectar-te."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Desat a Downloads/AirDesk. El porta-retalls no ha canviat."
+
+msgid "Client GPU display"
+msgstr "Pantalla de la GPU del client"
+
+msgid "Current / limit"
+msgstr "Actual / límit"
+
+msgid "Pending data"
+msgstr "Dades pendents"
+
+msgid "In flight"
+msgstr "En trànsit"
+
+msgid "Packet loss"
+msgstr "Pèrdua de paquets"
+
+msgid "Sent / received"
+msgstr "Enviat / rebut"
+
+msgid "Save logs here"
+msgstr "Desa els registres aquí"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "No s'han pogut desar els registres. Tria una carpeta privada que sigui teva."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Ha arribat un PDF de l'ordinador remot."
+
+msgid "Print on this computer…"
+msgstr "Imprimeix en aquest ordinador…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "S'ha enviat el PDF al portal d'impressió local."
+
+msgid "Local printing was cancelled."
+msgstr "S'ha cancel·lat la impressió local."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Enviament d'impressió sense confirmar. Comprova la cua d'impressió local abans de tornar-ho a provar."
+
+msgid "USB forwarding unavailable"
+msgstr "El reenviament USB no està disponible"
+
+msgid "USB list unavailable"
+msgstr "La llista USB no està disponible"
+
+msgid "No local USB devices"
+msgstr "No hi ha dispositius USB locals"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Configuració → USB/IP → Instal·la USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "En aquest PC, obre Configuració → USB/IP per activar la compartició temporal."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Ha fallat la configuració d'USB/IP. Comprova l'estat a Configuració → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "No s'ha pogut confirmar el lliurament"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Comprova Downloads/AirDesk al PC remot abans de tornar a enviar."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Pant"
+
+msgid "Screen"
+msgstr "Pantalla"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "F"
+
+msgid "Front"
+msgstr "Frontal"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "P"
+
+msgid "Rear"
+msgstr "Posterior"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Enrere"
+
+msgid "Refresh video"
+msgstr "Actualitza el vídeo"
+
+msgid "View only"
+msgstr "Només visualització"
+
+msgid "Select a text field before typing."
+msgstr "Selecciona un camp de text abans d'escriure."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "El text s'envia quan el confirmes al Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Límit de transferència bidireccional"
+
+msgid "File transfer limit"
+msgstr "Límit de transferència de fitxers"
+
+msgid "Remote printing for this session"
+msgstr "Impressió remota per a aquesta sessió"
+
+msgid "Allow automatic local printing"
+msgstr "Permet la impressió local automàtica"
+
+msgid "Video source"
+msgstr "Font de vídeo"
+
+msgid "Front camera"
+msgstr "Càmera frontal"
+
+msgid "Rear camera"
+msgstr "Càmera posterior"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "L'entrada remota està en pausa. Torna a l'escriptori del Windows a l'amfitrió."
+
+msgid "The Windows desktop is active again."
+msgstr "L'escriptori del Windows torna a estar actiu."
+
+msgid "The stream resolution change got no response."
+msgstr "El canvi de resolució de la transmissió no ha rebut resposta."
+
+msgid "Could not change the stream resolution."
+msgstr "No s'ha pogut canviar la resolució de la transmissió."
+
+msgid "Gamepad mouse mode is on"
+msgstr "El mode de ratolí amb comandament està activat"
+
+msgid "Gamepad mouse mode is off"
+msgstr "El mode de ratolí amb comandament està desactivat"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "No s'ha pogut canviar el vídeo. Comprova el permís i la disponibilitat de la càmera del telèfon."
+
+msgid "Reboot PC"
+msgstr "Reinicia l'ordinador"
+
+msgid "Restart remote PC"
+msgstr "Reinicia l'ordinador remot"
+
+msgid "Running tasks will be closed."
+msgstr "Les tasques en execució es tancaran."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "El temps d'ús continua comptant mentre es reinicia."
+
+msgid "Restart and reconnect"
+msgstr "Reinicia i torna a connectar"
+
+msgid "Re:PC remote screen"
+msgstr "Pantalla remota de Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Vols permetre que l'usuari remot executi ordres d'administrador en aquesta sessió?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Fes clic a Permet en aquest ordinador o prem F8 al seu teclat. El Windows demanarà l'aprovació d'administrador."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Si continua fallant, potser una de les xarxes no permet connexions directes: prova una altra xarxa, com ara el punt d'accés d'un telèfon, o activa IPv6 o UPnP al router."

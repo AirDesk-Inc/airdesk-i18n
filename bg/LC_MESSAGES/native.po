@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Потвърждаване на изхода"
+
+msgid "10-bit applied"
+msgstr "Приложен е 10-битов цвят"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Актуализирайте приложението на хоста, за да използвате 10-бита."
+
+msgid "Checking both devices"
+msgstr "Проверяват се и двете устройства"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Първо изберете HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Това устройство не може да декодира/извежда 10-бита"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Хостът не може да кодира 10-бита"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-бита не са налични при тази връзка."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-бита не са приложени · изберете за нов опит."
+
+msgid "Current output: 8-bit"
+msgstr "Текущ изход: 8-битов"
+
+msgid "Waiting for video output"
+msgstr "Изчаква се видеоизход"
+
+msgid "Active"
+msgstr "Активно"
+
+msgid "Waiting"
+msgstr "Изчакване"
+
+msgid "Experimental"
+msgstr "Експериментално"
+
+msgid "Upscaling"
+msgstr "Мащабиране на резолюцията"
+
+msgid "Only when window > video size"
+msgstr "Само когато прозорецът е по-голям от видеото"
+
+msgid "Frame interpolation"
+msgstr "Интерполация на кадри"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Честотата на дисплея трябва да надвишава FPS на потока"
+
+msgid "Up to 2× stream FPS"
+msgstr "До 2× FPS на потока"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Изисква източник с 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Изчаква при почти статичен екран"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p или по-ниско · 8-битов SDR"
+
+msgid "May add display latency."
+msgstr "Може да добави латентност на показване."
+
+msgid "Color format"
+msgstr "Цветови формат"
+
+msgid "Unavailable"
+msgstr "Не е налично"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 изисква хардуерна поддръжка от двете страни."
+
+msgid "Color depth"
+msgstr "Дълбочина на цвета"
+
+msgid "8-bit color"
+msgstr "8-битов цвят"
+
+msgid "10-bit color (SDR)"
+msgstr "10-битов цвят (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Този дисплей не можа да използва предпочитания цветови формат. Превключено е към 8-битов 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Този дисплей се предава в 8-битов 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Не можа да се превключи към този дисплей в 8-битов 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Не можа да се превключи към този дисплей."
+
+msgid "Pending"
+msgstr "Изчакване"
+
+msgid "Applied"
+msgstr "Приложено"
+
+msgid "Requested"
+msgstr "Заявено"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Двете устройства · само HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Изберете 8-бита, преди да смените кодека или 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Получаване на файлове от клипборда"
+
+msgid "Connected team members"
+msgstr "Свързани членове на екипа"
+
+msgid "This connection has no team context"
+msgstr "Тази връзка няма екипен контекст"
+
+msgid "No other team members are connected"
+msgstr "Няма други свързани членове на екипа"
+
+msgid " · Overview"
+msgstr " · Общ преглед"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Auto"
+msgstr "Автоматично"
+
+msgid "Fit"
+msgstr "Побиране"
+
+msgid "Fit to view"
+msgstr "Побиране в изгледа"
+
+msgid "Close"
+msgstr "Затваряне"
+
+msgid "Close overview"
+msgstr "Затваряне на общия преглед"
+
+msgid "Display"
+msgstr "Дисплей"
+
+msgid " · Waiting"
+msgstr " · Изчакване"
+
+msgid " · View only"
+msgstr " · Само гледане"
+
+msgid " · Active"
+msgstr " · Активно"
+
+msgid "Focus  ↗"
+msgstr "Фокус  ↗"
+
+msgid "Mute remote audio"
+msgstr "Заглушаване на отдалечения звук"
+
+msgid "Unmute remote audio"
+msgstr "Включване на отдалечения звук"
+
+msgid "Hide stats"
+msgstr "Скриване на статистиката"
+
+msgid "Native resolution"
+msgstr "Оригинална разделителна способност"
+
+msgid "Resolution"
+msgstr "Разделителна способност"
+
+msgid "Frame rate"
+msgstr "Кадрова честота"
+
+msgid "Displays"
+msgstr "Дисплеи"
+
+msgid " online"
+msgstr " онлайн"
+
+msgid "Switch here · new window on the right"
+msgstr "Превключване тук · нов прозорец отдясно"
+
+msgid "Select a display in this window."
+msgstr "Изберете дисплей в този прозорец."
+
+msgid "Monitor overview"
+msgstr "Общ преглед на мониторите"
+
+msgid "Add virtual display"
+msgstr "Добавяне на виртуален дисплей"
+
+msgid "Add only"
+msgstr "Само добавяне"
+
+msgid "Add VDD in new window"
+msgstr "Добавяне на VDD в нов прозорец"
+
+msgid "New window"
+msgstr "Нов прозорец"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Изберете ID на виртуален дисплей, добавен от тази връзка."
+
+msgid "Remove virtual display"
+msgstr "Премахване на виртуален дисплей"
+
+msgid "Refresh displays"
+msgstr "Опресняване на дисплеите"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Допълнителни прозорци за дисплеи са достъпни с Pro."
+
+msgid "Organization & contract"
+msgstr "Организация и договор"
+
+msgid "Devices & team"
+msgstr "Устройства и екип"
+
+msgid "My account"
+msgstr "Моят акаунт"
+
+msgid "Find USB devices"
+msgstr "Търсене на USB устройства"
+
+msgid "Exported on this PC"
+msgstr "Експортирано на този компютър"
+
+msgid "Not available yet"
+msgstr "Все още не е налично"
+
+msgid "Connected"
+msgstr "Свързано"
+
+msgid "Connecting"
+msgstr "Свързване"
+
+msgid "Connect"
+msgstr "Свързване"
+
+msgid "Disconnect USB device"
+msgstr "Прекъсване на USB устройството"
+
+msgid "Organization"
+msgstr "Организация"
+
+msgid "My computers"
+msgstr "Моите компютри"
+
+msgid "Team computers · members · roles"
+msgstr "Компютри на екипа · членове · роли"
+
+msgid "Seats · plan · billing"
+msgstr "Места · план · фактуриране"
+
+msgid "Plan & billing"
+msgstr "План и фактуриране"
+
+msgid "Available with Pro"
+msgstr "Достъпно с Pro"
+
+msgid "Multiple display windows"
+msgstr "Няколко прозореца за дисплеи"
+
+msgid "4:4:4 color"
+msgstr "Цвят 4:4:4"
+
+msgid "Screen recording"
+msgstr "Запис на екрана"
+
+msgid "Explore Pro"
+msgstr "Разгледайте Pro"
+
+msgid "Available with Teams"
+msgstr "Достъпно с Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · управление на екипа"
+
+msgid "Contract support"
+msgstr "Поддръжка по договор"
+
+msgid "Deployment & support"
+msgstr "Внедряване и поддръжка"
+
+msgid "Support is subject to your contract."
+msgstr "Поддръжката е според вашия договор."
+
+msgid "Send shortcut"
+msgstr "Изпращане на комбинация"
+
+msgid "Task Manager"
+msgstr "Диспечер на задачите"
+
+msgid "More tools"
+msgstr "Още инструменти"
+
+msgid "Show log"
+msgstr "Показване на дневника"
+
+msgid "Open captures folder"
+msgstr "Отваряне на папката със заснемания"
+
+msgid "Video codec"
+msgstr "Видеокодек"
+
+msgid "Statistics fields"
+msgstr "Полета на статистиката"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Off"
+msgstr "Изкл."
+
+msgid "Quick settings"
+msgstr "Бързи настройки"
+
+msgid "2× interpolated"
+msgstr "2× интерполирано"
+
+msgid "Custom"
+msgstr "По избор"
+
+msgid "Native sends the display's original pixels."
+msgstr "„Оригинална“ изпраща оригиналните пиксели на дисплея."
+
+msgid "Bitrate limit"
+msgstr "Ограничение на битрейта"
+
+msgid "Clipboard transfer rate"
+msgstr "Скорост на прехвърляне през клипборда"
+
+msgid "Video quality"
+msgstr "Качество на видеото"
+
+msgid "Bitrate"
+msgstr "Битрейт"
+
+msgid "Input & audio"
+msgstr "Въвеждане и звук"
+
+msgid "Mouse mode"
+msgstr "Режим на мишката"
+
+msgid "Absolute"
+msgstr "Абсолютен"
+
+msgid "Relative"
+msgstr "Относителен"
+
+msgid "Muted"
+msgstr "Заглушено"
+
+msgid "Open"
+msgstr "Отваряне"
+
+msgid "Privacy mode"
+msgstr "Режим на поверителност"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Скриване на екрана на хоста · местното въвеждане е разрешено"
+
+msgid "Hide host screen · block local input"
+msgstr "Скриване на екрана на хоста · блокиране на местното въвеждане"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Местно освобождаване: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Споделяне на файлове чрез клипборда"
+
+msgid "Send clipboard files"
+msgstr "Изпращане на файлове от клипборда"
+
+msgid "File transfer list"
+msgstr "Списък с прехвърляния"
+
+msgid "File transfer rate"
+msgstr "Скорост на прехвърляне на файлове"
+
+msgid "Capture & statistics"
+msgstr "Заснемане и статистика"
+
+msgid "Stop recording"
+msgstr "Спиране на записа"
+
+msgid "Record screen"
+msgstr "Запис на екрана"
+
+msgid "Copy screen"
+msgstr "Копиране на екрана"
+
+msgid "Capture screen"
+msgstr "Заснемане на екрана"
+
+msgid "Hide statistics"
+msgstr "Скриване на статистиката"
+
+msgid "Show statistics"
+msgstr "Показване на статистиката"
+
+msgid "More tools · statistics fields"
+msgstr "Още инструменти · полета на статистиката"
+
+msgid "Fullscreen"
+msgstr "Цял екран"
+
+msgid "Disconnect"
+msgstr "Прекъсване"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Изкл."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Необходимо е членство Pro за разделителна способност над 1080p, кадрова честота над 60 FPS и 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Браузърът не можа да бъде отворен. Опитайте отново бутона за проверка за сигурност."
+
+msgid "Could not open browser. URL: "
+msgstr "Браузърът не можа да бъде отворен. URL: "
+
+msgid "Connected computer"
+msgstr "Свързан компютър"
+
+msgid "Terminal"
+msgstr "Терминал"
+
+msgid "File explorer"
+msgstr "Файлов мениджър"
+
+msgid "Remote automation"
+msgstr "Отдалечена автоматизация"
+
+msgid "Remote tools"
+msgstr "Отдалечени инструменти"
+
+msgid "Default display"
+msgstr "Дисплей по подразбиране"
+
+msgid "Display "
+msgstr "Дисплей "
+
+msgid " · Connected"
+msgstr " · Свързано"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Изчаква се хост услугата на Windows да регистрира този компютър."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Настройката за споделяне на този компютър не можа да бъде запазена."
+
+msgid "Could not save debug mode."
+msgstr "Режимът за отстраняване на грешки не можа да бъде запазен."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Езикът на приложението не можа да бъде запазен. Опитайте отново."
+
+msgid "Auto (account)"
+msgstr "Автоматично (акаунт)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Клавишните комбинации на хоста не са налични. Използвайте „Спиране на споделянето“, за да прекратите входящите отдалечени връзки."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Клавишните комбинации на хоста не са налични. Опитайте друга комбинация или проверете системните разрешения."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Прихващането на комбинации не можа да бъде стартирано. Опитайте отново."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Вече се изпълнява прехвърляне на файлове. Опитайте отново, когато приключи."
+
+msgid "Failed stage: "
+msgstr "Неуспешен етап: "
+
+msgid "Reason: "
+msgstr "Причина: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Процесът не съобщи подробна причина."
+
+msgid "Next step: "
+msgstr "Следваща стъпка: "
+
+msgid "Error code: "
+msgstr "Код за грешка: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Този компютър е в режим само на хост след 30 дни без изходящо отдалечено използване. Влезте отново тук, за да се свързвате с други компютри. Входящите връзки остават достъпни."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Папката със записи не можа да бъде отворена: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Отдалечените настройки са невалидни"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Промяната на настройките не можа да бъде изпратена до някои отдалечени прозорци"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Настройките на отдалечените прозорци съвпадат: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Настройките на отдалечените прозорци са отхвърлени: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Не можа да се потвърди дали битрейтът на отдалечените прозорци е приложен: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Хостът приложи различно ограничение на битрейта: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Потвърждаване на настройките на отдалечените прозорци: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Настройките на отдалечените прозорци съвпадат: {counts} — несъвпадащите прозорци изчакват, отхвърлени са или трябва да се свържат отново. Всяка лента с инструменти показва текущите си стойности"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Връзките с два монитора са достъпни с план Pro или по-висок"
+
+msgid "Could not read network adapters."
+msgstr "Мрежовите адаптери не можаха да бъдат прочетени."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Необходимо е администраторско разрешение. Опитайте „Разрешаване“ отново."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Отдалеченото включване е готово · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Може да се наложи да включите Wake on LAN / PCIe wake и в BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Линкът за инсталиране е изпратен на имейла на акаунта ви."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Линкът за инсталиране не можа да бъде изпратен. Опитайте отново по-късно."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Изборът ви не можа да бъде запазен. Докладването не е включено. Опитайте отново."
+
+msgid "Could not open browser: {url}"
+msgstr "Браузърът не можа да бъде отворен: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "За да използвате клавишните комбинации на хоста, разрешете на AirDesk достъп в „Достъпност“ в настройките на macOS."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Клавишните комбинации на хоста в macOS поддържат функционалните клавиши F1 до F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Клавишните комбинации на хоста не можаха да бъдат регистрирани. Проверете разрешенията на операционната система и опитайте отново."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Тази комбинация вече се използва. Изберете друга."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Операционната система пази тази комбинация за себе си. Изберете друга."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Настройките на комбинациите не можаха да бъдат запазени. Опитайте отново."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Включете Ctrl, Alt или Meta заедно с клавиша."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Тази комбинация не можа да бъде приложена. Изберете друга."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Почистването на предишния екран е в застой. Новите връзки за екран временно не са достъпни; сесиите за въвеждане и терминал остават достъпни."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Действието не можа да бъде изпълнено. Проверете връзката и системните разрешения и опитайте отново."
+
+msgid "Authenticated user"
+msgstr "Удостоверен потребител"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Отдалечена връзка"
+
+msgid "AirDesk remote access has started."
+msgstr "Отдалеченият достъп чрез AirDesk започна."
+
+msgid "A remote connection has started."
+msgstr "Започна отдалечена връзка."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Натиснете {shortcut} на този компютър, за да прекратите всички отдалечени връзки."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Компютър: {computer}\nПотребител: {account}"
+
+msgid "Dismiss"
+msgstr "Отхвърляне"
+
+msgid "Restart"
+msgstr "Рестартиране"
+
+msgid "Start when the computer starts"
+msgstr "Стартиране при включване на компютъра"
+
+msgid "Quit"
+msgstr "Изход"
+
+msgid "Turn off host service"
+msgstr "Изключване на хост услугата"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Хостът работи"
+
+msgid "Choose up to 16 files per send."
+msgstr "Изберете до 16 файла на едно изпращане."
+
+msgid "Loading…"
+msgstr "Зареждане…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Използвайте валидно име без / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Първо отворете папка."
+
+msgid "There is nothing to send here."
+msgstr "Тук няма нищо за изпращане."
+
+msgid "Created"
+msgstr "Създадено"
+
+msgid "Renamed"
+msgstr "Преименувано"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Това местоположение не можа да бъде заредено. Проверете пътя и разрешенията на хоста."
+
+msgid "Preparing files…"
+msgstr "Подготвяне на файловете…"
+
+msgid "Preparing download…"
+msgstr "Подготвяне на изтеглянето…"
+
+msgid "Downloading…"
+msgstr "Изтегляне…"
+
+msgid "File sent"
+msgstr "Файлът е изпратен"
+
+msgid "Transfer skipped"
+msgstr "Прехвърлянето е пропуснато"
+
+msgid "The source and destination are the same item."
+msgstr "Източникът и местоназначението са един и същ елемент."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Метаданните на папката надхвърлят 16 MiB. Изпращайте на по-малки групи."
+
+msgid "There is not enough free space at the destination."
+msgstr "В местоназначението няма достатъчно свободно място."
+
+msgid "Available space unknown"
+msgstr "Свободното място е неизвестно"
+
+msgid "free"
+msgstr "свободни"
+
+msgid "Download complete"
+msgstr "Изтеглянето завърши"
+
+msgid "Cancelling…"
+msgstr "Отменяне…"
+
+msgid "Transfer cancelled"
+msgstr "Прехвърлянето е отменено"
+
+msgid "Connection ended"
+msgstr "Връзката приключи"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Quick access"
+msgstr "Бърз достъп"
+
+msgid "Use a shorter file name filter."
+msgstr "Използвайте по-кратък филтър по име на файл."
+
+msgid "Home"
+msgstr "Начало"
+
+msgid "Desktop"
+msgstr "Работен плот"
+
+msgid "Documents"
+msgstr "Документи"
+
+msgid "Downloads"
+msgstr "Изтегляния"
+
+msgid "Pictures"
+msgstr "Картини"
+
+msgid "Music"
+msgstr "Музика"
+
+msgid "Videos"
+msgstr "Видеоклипове"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Вече има файл с това име. Изберете друго."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Достъпът до файлове не е наличен. Проверете разрешенията на хоста и отворете сесията отново."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Достъпът до тази папка е отказан. Разрешете достъпа до файлове на хоста и опитайте отново."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Източникът се промени по време на прехвърлянето. Изпратете го отново."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Актуализирайте AirDesk и на двете устройства, за да се проверяват прехвърлените файлове."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Проверката на файла е неуспешна. Целевият файл не е заменен; опитайте отново."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Файлът не можа да бъде прочетен за проверка. Проверете достъпа и опитайте отново."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Хостът не потвърди достъпа до файлове. Актуализирайте и двата компютъра и проверете разрешенията на хоста."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Символните връзки не се поддържат. Изберете оригиналната папка."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Прехвърлянето на файла е неуспешно. Проверете местоположението, разрешенията и свободното място."
+
+msgid "Original preserved at: {detail}"
+msgstr "Оригиналът е запазен в: {detail}"
+
+msgid "Sending {name}"
+msgstr "Изпращане на {name}"
+
+msgid "Attention"
+msgstr "Внимание"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Въведеното надхвърля 16 KiB и не беше изпратено."
+
+msgid "Closing"
+msgstr "Затваряне"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Прозорецът на терминала не можа да бъде инициализиран."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Въведеното не беше добавено в опашката. Затворете и отворете отново сесията."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Размерът на терминала не можа да бъде изпратен. Затворете и отворете отново сесията."
+
+msgid "Unable to send terminal response."
+msgstr "Отговорът на терминала не можа да бъде изпратен."
+
+msgid "Unable to process terminal output."
+msgstr "Изходът на терминала не можа да бъде обработен."
+
+msgid "Too many terminal responses."
+msgstr "Твърде много отговори от терминала."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Включете „Отдалечен терминал“ в настройките на хоста."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Тази връзка няма разрешение за достъп до отдалечения терминал."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Използването на отдалечен терминал беше изключено на хоста. Проверете настройките му."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Терминалът на хоста приключи. Затворете и отворете отново този прозорец."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Въведеното може да е доставено частично. Проверете изхода и отворете сесията отново; не изпращайте командата повторно, без да проверите."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Грешка в терминала. Затворете и отворете отново сесията."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Част от изхода на терминала беше изгубена. Затворете и отворете отново сесията."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Преоразмеряването на терминала не можа да бъде потвърдено."
+
+msgid "Connection ended."
+msgstr "Връзката приключи."
+
+msgid "Terminal closed."
+msgstr "Терминалът е затворен."
+
+msgid "Terminal communication error."
+msgstr "Грешка в комуникацията с терминала."
+
+msgid "Terminal connection was lost."
+msgstr "Връзката с терминала беше загубена."
+
+msgid "Switch windows"
+msgstr "Смяна на прозореца"
+
+msgid "Privacy"
+msgstr "Поверителност"
+
+msgid "Two-way file transfer rate"
+msgstr "Скорост на двупосочно прехвърляне на файлове"
+
+msgid "Toolbar command"
+msgstr "Команда от лентата"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Състоянието на закриването за поверителност не можа да бъде потвърдено. Опитайте да го изключите отново."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Поверителността е включена: екранът на хоста е скрит. Местното въвеждане е разрешено"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Поверителността е изключена: екранът на хоста е възстановен"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Поверителността е включена: екранът на хоста и местното въвеждане са защитени"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Поверителността е изключена: екранът на хоста и въвеждането са възстановени"
+
+msgid "{action} applied"
+msgstr "{action}: приложено"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: заявката е изпратена до услугата на Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Поверителността се използва от друга отдалечена връзка или се освобождава"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: предишната команда все още се обработва. Опитайте отново след малко"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Режимът на поверителност е достъпен с акаунт Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: хостът не поддържа това в текущата си среда"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del е неуспешно: проверете AirdeskService на хоста и софтуерната SAS политика на Windows, която разрешава услугите"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: прилагането на хоста е неуспешно (проверете дневника на хоста)"
+
+msgid "Privacy mode is on"
+msgstr "Режимът на поверителност е включен"
+
+msgid "Privacy mode is off"
+msgstr "Режимът на поверителност е изключен"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: командата не можа да бъде изпратена"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: изчаква се хостът"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: няма отговор от хоста. Проверете актуализацията/връзката на хоста (не е потвърдено, че е приложено)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Запазеният режим на дисплея не можа да бъде приложен; дисплеят се отваря в текущия си режим"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Смяната на режима на дисплея на хоста е неуспешна: проверете поддържаните разделителни способности и честоти на опресняване"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "По интернет маршрут потокът е {fps} FPS и се показва при 240 FPS с 2x интерполация."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS са достъпни само при връзка в локална мрежа (LAN); предаване при {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Този дисплей работи при {hz} Hz; предаване при {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Смяната на дисплея не получи отговор, затова промяната на разделителната способност е отменена. Изберете я отново"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Изберете 8-битов цвят и изчакайте потвърждение, преди да смените кодека, 4:4:4 или декодера."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Софтуерният декодер не е наличен с този рендер"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Промените в рендера се прилагат след повторно свързване"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Промяната на рендера на {renderer} се прилага след повторно свързване"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Хардуерното кодиране не е налично, затова кодирането е превключено към CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Виртуалният дисплей не можа да бъде активиран. Изберете „Добавяне на дисплей“ в „Настройки > Дисплеи“."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD не е инсталиран на отдалечения компютър. Екранът му се показва чрез GDI прихващане."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD на отдалечения компютър не е наличен. Екранът му се показва чрез GDI прихващане."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD не е инсталиран на отдалечения компютър"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Отдалеченият компютър не поддържа виртуални дисплеи"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Виртуалният дисплей на отдалечения компютър не можа да бъде променен"
+
+msgid "Relative mouse mode"
+msgstr "Режим на относителна мишка"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: превключване към абсолютен режим"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (не е налично)"
+
+msgid "Custom {size}"
+msgstr "По избор {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Автоматично"
+
+msgid "Default"
+msgstr "По подразбиране"
+
+msgid "Display {index}"
+msgstr "Дисплей {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Изпращане на клипборда... {percent}%"
+
+msgid "No video signal"
+msgstr "Няма видеосигнал"
+
+msgid "Unlimited"
+msgstr "Без ограничение"
+
+msgid "Connecting..."
+msgstr "Свързване..."
+
+msgid "Host blocked this screen"
+msgstr "Хостът блокира този екран"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Текущият метод на прихващане не поддържа местна поверителност"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Поверителността се освобождава. Опитайте отново след малко"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Времето за прилагане на поверителността изтече или то беше отменено"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Неподдържано име на файл: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Идентификаторът за прехвърляне не можа да бъде създаден"
+
+msgid "File transfer encryption is not supported"
+msgstr "Криптирането при прехвърляне на файлове не се поддържа"
+
+msgid "SHA-256 initialization failed"
+msgstr "Инициализирането на SHA-256 е неуспешно"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 не се поддържа"
+
+msgid "SHA-256 calculation failed"
+msgstr "Изчислението на SHA-256 е неуспешно"
+
+msgid "Not a valid absolute file path"
+msgstr "Невалиден абсолютен път до файл"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Символни връзки и свързани папки не може да се прехвърлят"
+
+msgid "Could not read the file"
+msgstr "Файлът не можа да бъде прочетен"
+
+msgid "The file changed during the transfer"
+msgstr "Файлът се промени по време на прехвърлянето"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Същото прехвърляне се изпълнява по друга връзка"
+
+msgid "The file list is too large or empty"
+msgstr "Списъкът с файлове е твърде голям или е празен"
+
+msgid "Invalid file size"
+msgstr "Невалиден размер на файла"
+
+msgid "The file is too large"
+msgstr "Файлът е твърде голям"
+
+msgid "Invalid file information"
+msgstr "Невалидна информация за файла"
+
+msgid "The total file size is too large"
+msgstr "Общият размер на файловете е твърде голям"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Дублирани имена на файлове или имена, различаващи се само по главни и малки букви"
+
+msgid "Invalid folder structure"
+msgstr "Невалидна структура на папките"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Връзката е затворена или прехвърлянето на файлове не е разрешено"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Прехвърлянето на файлове е отменено. Изпратете отново, за да продължи"
+
+msgid "Could not create a file transfer packet"
+msgstr "Пакетът за прехвърляне на файлове не можа да бъде създаден"
+
+msgid "No file transfer path is available"
+msgstr "Няма наличен път за прехвърляне на файлове"
+
+msgid "The file transfer path is not responding"
+msgstr "Пътят за прехвърляне на файлове не отговаря"
+
+msgid "File reception cancelled"
+msgstr "Получаването на файлове е отменено"
+
+msgid "The other PC could not save the file"
+msgstr "Другият компютър не можа да запази файла"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Изчакването на потвърждение за получаване от другия компютър е спряно. Изпратете отново, за да продължи"
+
+msgid "Could not save the received file to disk"
+msgstr "Полученият файл не можа да бъде запазен на диска"
+
+msgid "The file list is nested too deeply"
+msgstr "Списъкът с файлове е с твърде дълбоко вложени нива"
+
+msgid "Invalid recovery identifier"
+msgstr "Невалиден идентификатор за възстановяване"
+
+msgid "The saved transfer information does not match"
+msgstr "Запазената информация за прехвърлянето не съвпада"
+
+msgid "Could not save the resume information"
+msgstr "Информацията за продължаване не можа да бъде запазена"
+
+msgid "Invalid partial file"
+msgstr "Невалиден частичен файл"
+
+msgid "Invalid file index"
+msgstr "Невалиден индекс на файл"
+
+msgid "The file receive position does not match"
+msgstr "Позицията за получаване на файла не съвпада"
+
+msgid "Could not open the partial file"
+msgstr "Частичният файл не можа да бъде отворен"
+
+msgid "Could not save the received file"
+msgstr "Полученият файл не можа да бъде запазен"
+
+msgid "Could not save an empty file"
+msgstr "Празен файл не можа да бъде запазен"
+
+msgid "The file did not arrive completely"
+msgstr "Файлът не пристигна напълно"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Проверката на файла е неуспешна. Изпратете отново, за да го възстановите"
+
+msgid "The file list has not been verified yet"
+msgstr "Списъкът с файлове все още не е проверен"
+
+msgid "Some files are incomplete"
+msgstr "Някои файлове са непълни"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "На този компютър вече има файл, чието име съвпада с това"
+
+msgid "Could not create the received folder"
+msgstr "Папката за получени файлове не можа да бъде създадена"
+
+msgid "Could not publish the received file"
+msgstr "Полученият файл не можа да бъде публикуван"
+
+msgid "Could not deliver the received files"
+msgstr "Получените файлове не можаха да бъдат доставени"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Получените файлове не можаха да бъдат поставени в клипборда"
+
+msgid "Another file transfer is in progress"
+msgstr "Изпълнява се друго прехвърляне на файлове"
+
+msgid "The file list size or order is invalid"
+msgstr "Размерът или редът на списъка с файлове е невалиден"
+
+msgid "Duplicate file list"
+msgstr "Дублиран списък с файлове"
+
+msgid "Invalid restart request"
+msgstr "Невалидна заявка за рестартиране"
+
+msgid "Could not reset the partial file"
+msgstr "Частичният файл не можа да бъде нулиран"
+
+msgid "Invalid save confirmation position"
+msgstr "Невалидна позиция за потвърждаване на записа"
+
+msgid "Unsupported file transfer request"
+msgstr "Неподдържана заявка за прехвърляне на файлове"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Опашката за получаване на файлове е пълна. Изпратете отново, за да продължи"
+
+msgid "Could not save the recovery identifier"
+msgstr "Идентификаторът за възстановяване не можа да бъде запазен"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Запазеният идентификатор за възстановяване е невалиден"
+
+msgid "A file transfer is already in progress"
+msgstr "Вече се изпълнява прехвърляне на файлове"
+
+msgid "The file list is too large"
+msgstr "Списъкът с файлове е твърде голям"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Може да се прехвърлят само обикновени файлове и папки"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Може да се прехвърлят до 10 000 файла и папки"
+
+msgid "The source folder path changed"
+msgstr "Пътят до изходната папка се промени"
+
+msgid "Unsupported source name"
+msgstr "Неподдържано име на източника"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Другият компютър съобщи невалидна позиция за продължаване"
+
+msgid "Could not open the file to send"
+msgstr "Файлът за изпращане не можа да бъде отворен"
+
+msgid "Invalid save confirmation response"
+msgstr "Невалиден отговор за потвърждаване на записа"
+
+msgid "File transfer cancelled"
+msgstr "Прехвърлянето на файлове е отменено"
+
+msgid "Invalid file save confirmation response"
+msgstr "Невалиден отговор за потвърждаване на записа на файла"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "За прехвърляне на папки актуализирайте приложението и на двата компютъра до най-новата версия"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Над 10 файла. Препоръчва се да ги компресирате в ZIP преди изпращане. Избрани: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Запазени {count} файла/папки · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Файловете се изпращат…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Файловете са изпратени. По-старите версии може да не потвърдят записа · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Не е започнало прехвърляне на файлове. Проверете дали файловете са копирани на хоста."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Не са намерени файлове. Копирайте файловете на хоста и опитайте отново."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Клипбордът на хоста не можа да бъде прочетен. Копирайте файловете отново и опитайте пак."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Хостът няма достъп до копираните файлове. Проверете разрешенията за файловете."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Изберете най-много 256 файла или папки на едно прехвърляне."
+
+msgid "Sign in on the host and try again."
+msgstr "Влезте на хоста и опитайте отново."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Хостът не можа да започне прехвърлянето на файлове. Опитайте отново."
+
+msgid "Requested clipboard files from the host"
+msgstr "Файловете от клипборда са заявени от хоста"
+
+msgid "Could not request clipboard files"
+msgstr "Файловете от клипборда не можаха да бъдат заявени"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Клипбордът може да се изпрати само до свързан отдалечен компютър"
+
+msgid "The file transfer connection was closed"
+msgstr "Връзката за прехвърляне на файлове беше затворена"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Другият компютър не поддържа прехвърляне на папки. Изберете „Изпращане като ZIP“."
+
+msgid "Files received. Ready to paste"
+msgstr "Файловете са получени. Готови за поставяне"
+
+msgid "Verifying received files…"
+msgstr "Проверяват се получените файлове…"
+
+msgid "Receiving files…"
+msgstr "Файловете се получават…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Потвърждаване на записа на отдалечения компютър… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Отваряне на папката"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Записът на екрана изисква Pro или по-висок план"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Времето за проверка на връзката за поверителност изтече"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Режимът на поверителност беше изключен локално"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Закриването на екрана за поверителност не можа да бъде приложено. Грешка на Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Не можа да се потвърди, че закриването на екрана за поверителност е премахнато"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Не можа да се потвърди, че закриването на екрана за поверителност е премахнато: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Режимът на поверителност е достъпен при споделяне чрез услугата на Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Операционната система на този хост не поддържа местна поверителност на екрана"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Връзката за поверителност изтече, затова закриването на екрана беше премахнато"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Поверителността беше изключена, защото закриването на екрана не можа да бъде изключено от прихващането"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Няма монитор за закриване на екрана"
+
+msgid "Could not create the screen cover window"
+msgstr "Прозорецът за закриване на екрана не можа да бъде създаден"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Сесията за вход се промени, затова закриването на екрана беше премахнато"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Конфигурацията на мониторите се промени, затова закриването на екрана беше премахнато"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Режим на поверителност на AirDesk\nСамо екранът е скрит · въвеждането с клавиатура и мишка е разрешено\nЗа изключване: изключете режима на поверителност в отдалечената лента с инструменти"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del е достъпно само на хостове, управлявани от AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: софтуерната SAS политика на Windows трябва да разрешава услугите"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del се поддържа само на хостове с услуга на Windows"
+
+msgid "Allow remote file access"
+msgstr "Разрешаване на отдалечен достъп до файлове"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk няма достъп до: {folders}. Разрешете тези папки в „Системни настройки → Поверителност и сигурност → Файлове и папки“. Терминалният достъп остава включен; разглеждането на файлове и командите може да използват само разрешените от вас места. „Пълен достъп до диска“ не е задължителен, служи за други защитени места и трябва да го включите сами в „Системни настройки“."
+
+msgid "Files & Folders settings"
+msgstr "Настройки за „Файлове и папки“"
+
+msgid "Later"
+msgstr "По-късно"
+
+msgid "Full Disk Access settings"
+msgstr "Настройки за „Пълен достъп до диска“"
+
+msgid "Permission needed for file transfer"
+msgstr "Нужно е разрешение за прехвърляне на файлове"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk изпраща и получава файлове чрез папката ви „Изтегляния“ (Downloads/AirDesk). Разрешете „Изтегляния“ за AirDesk в „Системни настройки → Поверителност и сигурност → Файлове и папки“."
+
+msgid "Open settings"
+msgstr "Отваряне на настройките"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Съобщете този код, неуспешния етап и подробната причина."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Проверете данните си за вход и влезте отново."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Проверете със собственика на хоста настройките за достъп, ниво и одобрение."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Проверете отговора на API и свързаността със сървъра на AirDesk, след което опитайте отново."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Опреснете списъка с компютри и проверете дали хостът е онлайн и споделя."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Помолете собственика на хоста да провери заявката за връзка и опитайте отново."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Опитайте отново, когато собственикът на хоста е на разположение да одобри заявката."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Запишете причината от отговора и проверете дали версиите на приложението и сървъра са съвместими."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Отворете линка за потвърждение от имейла на този компютър, докато сте в същата мрежа, след което влезте отново. Линкът е валиден 15 минути."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Имейлът за потвърждение не можа да бъде изпратен. Изчакайте малко и влезте отново."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Влезте отново на този компютър, за да се свързвате с други компютри. Входящите връзки остават достъпни."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Влизането ви е изтекло. Влезте отново."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Проверете датата и часа на този компютър, синхронизирайте системния часовник и опитайте отново."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Проверете откриването в LAN и резултатите от STUN/NAT на двата компютъра. Само неуспех на STUN не доказва, че UDP е блокиран."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Проверете хоста, маршрута и правилата на защитната стена за UDP на приложението на двата компютъра."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Времето за опита за директна UDP връзка изтече след сондите за пробиване. Опитайте отново и сравнете дневниците за връзката и мрежовите настройки на двете устройства. Изтичането на времето не показва причината, нито кое устройство е отговорно."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Проверете дневниците за ръкостискането и самоличността на двете страни, след което опитайте отново."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Проверете самоличността на хоста и упълномощаването на сесията. Не заобикаляйте проверката на сертификата."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Проверете кой местен процес заема заявения UDP порт и опитайте отново със свободен порт."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Проверете дали хостът е спрял или някоя от мрежите се е променила, след което се свържете отново."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Упълномощаването на отдалечената сесия е изтекло или е отменено. Свържете се отново, за да потвърдите достъпа."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Проверете драйвера на GPU на клиента и бекенда на рендера в подробната причина."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Проверете средата за изпълнение на кодека и поддръжката от GPU на клиента; опитайте поддържан кодек и пикселен формат."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "На хоста проверете избрания дисплей, разрешението за прихващане на екрана и метода на прихващане."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Проверете средата за изпълнение и драйвера на енкодера на хоста; опитайте с поддържани разделителна способност, кодек и HDR настройки."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Проверете VDD драйвера на хоста, топологията на дисплеите и потвърждението на ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Сравнете броячите за прихващане/кодиране/изпращане на хоста с броячите за получаване на клиента."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Проверете загубата на пакети, сглобяването на кадри и броячите на остарели кадри на клиента."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Сравнете броячите на сглобени и декодирани кадри и прегледайте грешката на декодера."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Проверете броячите на изобразени кадри, прозореца на клиента и грешките при извеждане чрез GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Проверете избора на аудиоустройство, разрешенията и грешката при прихващане/възпроизвеждане."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Проверете разрешенията за въвеждане и интерактивния помощник за въвеждане на хоста."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Проверете драйвера ViGEmBus на хоста и резултата от свързването на виртуалния контролер."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Дайте посоченото в причината разрешение в настройките на операционната система и опитайте отново."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Проверете дали инсталираният изпълним файл и файловете за изпълнение са налични."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Съберете дневника на дъщерния процес и отчета за срива; последният етап е само наблюдение."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Прегледайте последния етап и броячите му; проверете дъщерния процес, преди да опитате отново."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Проверете стойността на настройката, поддръжката от устройството и потвърждението от хоста."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Проверете свободното място и достъпа до папката със състоянието на AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Проверете дневника на услугата/процеса на хоста и компонента, който не се е стартирал."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Етапът не е съобщен"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Стартиране на отдалечен прозорец"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Проверка на влизането"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Търсене на хоста"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Откриване на мрежов маршрут"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Упълномощаване на сесията от сървъра"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Одобрение от хоста"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Проверка на самоличността на хоста"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Директна UDP връзка / защитено ръкостискане"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Инициализиране на отдалечения прозорец"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Инициализиране на видеодекодера"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Инициализиране на звука"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Инициализиране на въвеждането"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Избор на виртуален дисплей"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Първи видеопакет"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Сглобяване на видеокадрите"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Първи декодиран кадър"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Показване на първия кадър"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Поточно предаване"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Изпращането на дневници изисква HTTPS адрес на API. Проверете конфигурацията на сървъра."
+
+msgid "Check your sign-in and try again."
+msgstr "Проверете влизането си и опитайте отново."
+
+msgid "Too many reports. Please try again later."
+msgstr "Твърде много доклади. Опитайте отново по-късно."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Качването е твърде голямо. Затворете този диалогов прозорец и подгответе нов доклад."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Сървърът не можа да валидира този доклад или версията на съгласието. Актуализирайте приложението и опитайте отново."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Изпращането на дневници не е налично на този сървър. Опитайте по-късно."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Доставянето не можа да бъде потвърдено. Проверете връзката си и опитайте отново. Възможно е докладът вече да е пристигнал."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Не са намерени дневници на приложението. Възпроизведете проблема и отворете отново този диалогов прозорец."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Дневниците не можаха да бъдат подготвени. Затворете този диалогов прозорец и опитайте отново."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Браузърът не можа да бъде отворен. Посетете {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Описанието трябва да е до 1000 байта в UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Дневниците надхвърлят ограничението за качване."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Данните за поддръжка не можаха да бъдат запазени.\n\nПреместете преносимия файл в обикновена папка с права за запис, например на работния плот, и го стартирайте отново. Ако проблемът продължи, дайте на поддръжката кода за изход по-долу."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support вече работи от тази папка.\n\nВърнете се към отворения му прозорец. За да го рестартирате, излезте от работещата програма през този прозорец, преди да я стартирате отново."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support срещна неочаквана грешка.\n\nЗатворете този прозорец и стартирайте AirDesk Support отново. Ако проблемът продължи, дайте на поддръжката кода за изход по-долу."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support не можа да се стартира.\n\nЗатворете този прозорец, изтеглете отново преносимия файл от официалния уебсайт и го стартирайте. Ако проблемът продължи, дайте на поддръжката кода за изход по-долу."
+
+msgid "Exit code: {code}"
+msgstr "Код за изход: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Връзката с хоста приключи"
+
+msgid "Product feature approval is turned off."
+msgstr "Одобряването на продуктови функции е изключено."
+
+msgid "Ad · {sponsor}"
+msgstr "Реклама · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Научете повече  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Реклама"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Въведете 9-цифрения номер в AirDesk."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Номерът не е намерен или нямате разрешение за свързване."
+
+msgid "Computer not found."
+msgstr "Компютърът не е намерен."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Хостът не може да изпраща видео с тази кадрова честота; запазва се текущата"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Хостът не може да изпраща видео със заявената кадрова честота; използва се по-ниска"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Тази кадрова честота изисква Pro за всеки зрител; запазва се текущата"
+
+msgid "Allow AirDesk"
+msgstr "Разрешете AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Плъзнете AirDesk в списъка"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Пуснете иконата върху списъка с приложения в „Системни настройки“, след което включете превключвателя ѝ."
+
+msgid "More options"
+msgstr "Още опции"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "„Автоматично“ избира кодек, който и двете устройства поддържат хардуерно: HEVC, после AV1, после H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Автоматично"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Изкл.: честотата на дисплея трябва да е поне 2 пъти FPS на потока"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Изкл.: видеото е по-голямо от 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Изкл.: изисква 8-битово SDR видео"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Изкл.: FPS на потока трябва да е 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "Изкл.: часовникът на дисплея не е наличен"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Отдалеченият компютър превключва към работния плот на влезлия потребител. Повторно свързване..."
+
+msgid "Up to 4× stream FPS"
+msgstr "До 4× FPS на потока"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K или по-ниско · 8-битов SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Изкл.: видеото е по-голямо от 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Използва LS1, докато драйверът го приеме"
+
+msgid "Not allowed on this computer:"
+msgstr "Не е разрешено на този компютър:"
+
+msgid "keyboard and mouse"
+msgstr "клавиатура и мишка"
+
+msgid "audio"
+msgstr "звук"
+
+msgid "clipboard"
+msgstr "клипборд"
+
+msgid "file transfer"
+msgstr "прехвърляне на файлове"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Някои елементи не можаха да бъдат изтрити. Опреснете, за да видите какво остава."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Елементът не можа да бъде изтрит. Възможно е да е отворен в друга програма."
+
+msgid "This folder has too many items for this action."
+msgstr "В тази папка има твърде много елементи за това действие."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Актуализирайте AirDesk на хоста, за да използвате това действие."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Този файл не е текстов и не може да се редактира."
+
+msgid "This file's text encoding is not supported."
+msgstr "Кодирането на текста в този файл не се поддържа."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Файлове над 64 MiB не може да се редактират."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Някои знаци не може да се запазят в кодирането на този файл."
+
+msgid "Choose a file."
+msgstr "Изберете файл."
+
+msgid "Deleting…"
+msgstr "Изтриване…"
+
+msgid "Deleted"
+msgstr "Изтрито"
+
+msgid "Deleted {count} items"
+msgstr "Изтрити елементи: {count}"
+
+msgid "Duplicating…"
+msgstr "Дублиране…"
+
+msgid "Duplicated as {name}"
+msgstr "Дублирано като {name}"
+
+msgid "Opening…"
+msgstr "Отваряне…"
+
+msgid "Saving…"
+msgstr "Запазване…"
+
+msgid "Saved"
+msgstr "Запазено"
+
+msgid "Another file operation is running."
+msgstr "Изпълнява се друга файлова операция."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Ред {line}/{lines}, колона {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Буферът за изрязване е празен"
+
+msgid "Nothing to undo"
+msgstr "Няма нищо за отмяна"
+
+msgid "Nothing to redo"
+msgstr "Няма нищо за повторение"
+
+msgid "Not found"
+msgstr "Не е намерено"
+
+msgid "Replaced {count} occurrences"
+msgstr "Заменени срещания: {count}"
+
+msgid "Enter a line number"
+msgstr "Въведете номер на ред"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Пуснете файлове върху панела на отдалечения компютър, за да ги изпратите."
+
+msgid "Remote computer"
+msgstr "Отдалечен компютър"
+
+msgid "This computer"
+msgstr "Този компютър"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Администраторското разрешение беше отказано. Настройките за събуждане не са променени."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows все още прилага настройките за събуждане. Проверете отново след малко."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Настройките за събуждане не можаха да бъдат променени. Опитайте отново или ги включете в „Диспечер на устройствата“."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Администраторското разрешение беше отказано. Услугата не е променена."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Разрешението беше отказано. Стартирането при влизане не е променено."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Услугата AirDesk не можа да бъде инсталирана. Опитайте отново или преинсталирайте AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Услугата AirDesk не можа да бъде премахната. Опитайте отново."
+
+msgid "Could not change start on login."
+msgstr "Стартирането при влизане не можа да бъде променено."
+
+msgid "AirDesk service installed"
+msgstr "Услугата AirDesk е инсталирана"
+
+msgid "AirDesk service removed"
+msgstr "Услугата AirDesk е премахната"
+
+msgid "Start on login turned on"
+msgstr "Стартирането при влизане е включено"
+
+msgid "Start on login turned off"
+msgstr "Стартирането при влизане е изключено"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Администраторското разрешение на Windows беше отказано, затова актуализацията не е инсталирана. AirDesk няма да пита отново, докато не изберете „Нов опит“ или не рестартирате AirDesk."
+
+msgid "This computer is already online."
+msgstr "Този компютър вече е онлайн."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Заявката за събуждане е доставена до устройство с AirDesk. Проверете състоянието на компютъра, след като се стартира."
+
+msgid "Last device activity"
+msgstr "Последна активност на устройството"
+
+msgid "Remote boot"
+msgstr "Отдалечено включване"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "{ext} file"
+msgstr "Файл {ext}"
+
+msgid "{count} items"
+msgstr "{count} елемента"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} файла и {folders} папки. Общ размер: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Отдалеченият компютър блокира достъпа до тази папка. При Mac разрешете AirDesk на този компютър в „Системни настройки → Поверителност и сигурност → Файлове и папки“ (или „Пълен достъп до диска“)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS блокира достъпа до тази папка. Разрешете AirDesk в „Системни настройки → Поверителност и сигурност → Файлове и папки“ (или „Пълен достъп до диска“), след което опреснете."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Достъпът до тази папка на този компютър е отказан."
+
+msgid "CCTV view"
+msgstr "Изглед като видеонаблюдение"
+
+msgid "Exit CCTV view"
+msgstr "Изход от изгледа за видеонаблюдение"
+
+msgid "{count} computers"
+msgstr "{count} компютъра"
+
+msgid "USB sharing service unavailable."
+msgstr "Услугата за USB споделяне не е налична."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Проверете USB/IP експортера на този компютър."
+
+msgid "No USB devices are shared on this PC."
+msgstr "На този компютър няма споделени USB устройства."
+
+msgid "Share a device, then search again."
+msgstr "Споделете устройство, след което потърсете отново."
+
+msgid "Shared on this PC"
+msgstr "Споделени на този компютър"
+
+msgid "Shared on the remote PC"
+msgstr "Споделени на отдалечения компютър"
+
+msgid "Send to remote"
+msgstr "Изпращане към отдалечения"
+
+msgid "Use on this PC"
+msgstr "Използване на този компютър"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Получаването на отдалечени USB устройства не е налично."
+
+msgid "Searching the remote PC…"
+msgstr "Търсене на отдалечения компютър…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Отдалеченото USB споделяне не е налично."
+
+msgid "Search to check the remote PC."
+msgstr "Потърсете, за да проверите отдалечения компютър."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "На отдалечения компютър няма споделени USB устройства."
+
+msgid "Other USB devices on this PC"
+msgstr "Други USB устройства на този компютър"
+
+msgid "This PC"
+msgstr "Този компютър"
+
+msgid "Remote PC"
+msgstr "Отдалечен компютър"
+
+msgid "Searching this PC…"
+msgstr "Търсене на този компютър…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Други USB устройства на отдалечения компютър"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Отключете работния плот на Windows на отдалечения компютър."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Отдалеченото USB изисква разрешения за въвеждане и прехвърляне на файлове."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Отдалеченият компютър не поддържа откриване на USB устройства."
+
+msgid "Remote USB search timed out."
+msgstr "Времето за търсене на отдалечени USB устройства изтече."
+
+msgid "Remote USB search failed."
+msgstr "Търсенето на отдалечени USB устройства е неуспешно."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Свързаните устройства изискват по-нова версия на AirDesk на отдалечения компютър."
+
+msgid "Share a device locally to send it."
+msgstr "Споделете устройство локално, за да го изпратите."
+
+msgid "{count} more USB devices"
+msgstr "Още USB устройства: {count}"
+
+msgid "USB devices"
+msgstr "USB устройства"
+
+msgid "USB device"
+msgstr "USB устройство"
+
+msgid "Refresh"
+msgstr "Опресняване"
+
+msgid "Forwarding"
+msgstr "Пренасочване"
+
+msgid "Release device"
+msgstr "Освобождаване на устройството"
+
+msgid "This PC → Remote PC"
+msgstr "Този компютър → Отдалечен компютър"
+
+msgid "Remote PC → This PC"
+msgstr "Отдалечен компютър → Този компютър"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Опреснете, за да проверите USB устройствата на този компютър."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Опреснете, за да проверите USB устройствата на отдалечения компютър."
+
+msgid "Share a device, then refresh."
+msgstr "Споделете устройство, след което опреснете."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Ако липсва, инсталирайте USB/IP на този компютър."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Ако липсва, инсталирайте USB/IP на отдалечения компютър."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Настройки → Хостване → Инсталиране на USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "На този компютър проверете USB/IP в „Настройки → Хостване“, за да включите временно споделяне."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Получаващият компютър се нуждае от USB/IP."
+
+msgid "Share and send"
+msgstr "Споделяне и изпращане"
+
+msgid "Not shared"
+msgstr "Не е споделено"
+
+msgid "Preparing USB device…"
+msgstr "Подготвяне на USB устройството…"
+
+msgid "Reconnect this session"
+msgstr "Свържете тази сесия отново"
+
+msgid "Reconnecting"
+msgstr "Повторно свързване"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Помолете собственика да го сподели на отдалечения компютър."
+
+msgid "USB permissions required."
+msgstr "Необходими са разрешения за USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Въвеждане, клавиатура, мишка и прехвърляне на файлове"
+
+msgid "Cancel"
+msgstr "Отказ"
+
+msgid "Send as mic"
+msgstr "Изпращане като микрофон"
+
+msgid "The whole USB device moves."
+msgstr "Прехвърля се цялото USB устройство."
+
+msgid "Sets the remote default input."
+msgstr "Задава отдалечения вход по подразбиране."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB микрофонът е свързан като отдалечен вход по подразбиране."
+
+msgid "Share microphone"
+msgstr "Споделяне на микрофона"
+
+msgid "Stop sharing microphone"
+msgstr "Спиране на споделянето на микрофона"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Този микрофон се споделя с отдалечения компютър."
+
+msgid "Microphone sharing stopped."
+msgstr "Споделянето на микрофона спря."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Проверете приемането на микрофона на хоста. Windows изисква AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Актуализирайте AirDesk на хоста, за да споделите микрофона си."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Споделянето на микрофона изисква разрешение за звук."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Проверете микрофона си и разрешенията му за поверителност."
+
+msgid "Checking the remote microphone…"
+msgstr "Проверка на отдалечения микрофон…"
+
+msgid "Host microphone unavailable"
+msgstr "Микрофонът на хоста не е наличен"
+
+msgid "Host microphone ready"
+msgstr "Микрофонът на хоста е готов"
+
+msgid "USB audio"
+msgstr "USB звук"
+
+msgid "USB/IP setup required"
+msgstr "Необходима е настройка на USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Изберете устройство, за да настроите USB/IP на този компютър."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Да се настрои ли USB/IP и да се сподели ли това устройство?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk ще отвори настройката на USB/IP с одобрение от администратор, след което ще сподели това устройство. Настройката може да рестартира USB хъбовете и да превключи услугата за споделяне към стартиране при поискване."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Всички аудиофункции се прехвърлят заедно. Ако микрофонът не бъде избран автоматично, изберете го в „Звук → Вход“ на отдалечения компютър."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB споделянето приключва при прекъсване на тази сесия. Устройството не е достъпно локално, докато се използва отдалечено."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB звукът е свързан. Изберете микрофона в „Звук → Вход“ на отдалечения компютър."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk не можа да провери usbipd-win 5.3.0. Проверете версията, подписа и папката на инсталацията."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Рестартирайте Windows, за да завършите настройката на USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control блокира настройката на USB/IP. Свържете се с администратора си."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Настройката на USB/IP е неуспешна. Проверете USB/IP в „Настройки → Хостване“."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Временното USB споделяне все още е изключено. Затворете другите USB/IP връзки и проверете настройките на услугата и защитната стена."
+
+msgid "Device"
+msgstr "Устройство"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Това устройство ще остане споделено след края на сесията. Други компютри с достъп до услугата USB/IP също може да го използват. Устройството не е достъпно локално, докато се използва отдалечено."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "За да спрете споделянето, проверете идентификатора на шината с usbipd list и изпълнете тази команда като администратор:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB споделянето беше отменено."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB устройството се промени. Опреснете списъка и опитайте отново."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB споделянето е неуспешно. Проверете услугата USB/IP и опреснете списъка."
+
+msgid "This USB device is already in use"
+msgstr "Това USB устройство вече се използва"
+
+msgid "The host USB connection limit was reached"
+msgstr "Достигнато е ограничението за USB връзки на хоста"
+
+msgid "This USB session is already open"
+msgstr "Тази USB сесия вече е отворена"
+
+msgid "The USB device check timed out"
+msgstr "Времето за проверка на USB устройството изтече"
+
+msgid "USB/IP device check could not start"
+msgstr "Проверката на USB/IP устройството не можа да започне"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Проверете USB/IP на получаващия компютър и опреснете списъка."
+
+msgid "USB device connection stopped"
+msgstr "Връзката с USB устройството спря"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB устройството не можа да бъде свързано отново. Опреснете списъка и опитайте пак."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Заявка за споделяне на USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Прегледайте заявката в главния прозорец на AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Необходима е настройка на микрофона"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Инсталирайте драйвера USB/IP от главния прозорец на AirDesk, за да получавате звук от микрофона."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Липсва драйверът за получаване по USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Отворете главния прозорец на AirDesk и инсталирайте драйвера, за да получавате USB устройства."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB споделяне"
+
+msgid "The USB share request was not approved."
+msgstr "Заявката за споделяне на USB не беше одобрена."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Отдалеченото USB устройство не можа да бъде свързано. Проверете менюто USB в AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Заявено е свързване на USB устройство"
+
+msgid "USB device disconnected"
+msgstr "USB устройството е изключено"
+
+msgid "USB device connected"
+msgstr "USB устройството е свързано"
+
+msgid "USB device connection timed out"
+msgstr "Времето за свързване на USB устройството изтече"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Изключете съществуващо USB устройство, за да свържете друго"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Потърсете отново; това USB устройство вече не се споделя с този идентификатор"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP изисква членство Pro и включени разрешения за клавиатура, мишка и прехвърляне на файлове"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Експортирането по USB/IP изисква активен работен плот на Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "Експортирането по USB/IP вече не е налично"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP не е готово"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Това USB устройство вече е свързано или се свързва"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Изчакайте предишното USB устройство да приключи изключването си"
+
+msgid "Administrator permission was declined."
+msgstr "Администраторското разрешение беше отказано."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Получаващият компютър не може да бъде идентифициран."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Споделянето може все още да е включено. Проверете списъка с USB устройства."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Пренасочването е отменено. Проверете дали USB споделянето все още е включено."
+
+msgid "Remote volume"
+msgstr "Сила на звука на отдалечения компютър"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Превъртане нагоре"
+
+msgid "Scroll down"
+msgstr "Превъртане надолу"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Show"
+msgstr "Показване"
+
+msgid "Absolute mouse mode"
+msgstr "Режим на абсолютна мишка"
+
+msgid "Automatic"
+msgstr "Автоматично"
+
+msgid "Exit fullscreen"
+msgstr "Изход от цял екран"
+
+msgid "Hide log"
+msgstr "Скриване на дневника"
+
+msgid "Hide toolbar"
+msgstr "Скриване на лентата с инструменти"
+
+msgid "Keyboard and navigation"
+msgstr "Клавиатура и навигация"
+
+msgid "Next"
+msgstr "Следващ"
+
+msgid "Previous"
+msgstr "Предишен"
+
+msgid "Recent apps"
+msgstr "Скорошни приложения"
+
+msgid "Refresh Android screen"
+msgstr "Опресняване на екрана на Android"
+
+msgid "Show all windows"
+msgstr "Показване на всички прозорци"
+
+msgid "Source size"
+msgstr "Размер на източника"
+
+msgid "Stream resolution"
+msgstr "Разделителна способност на потока"
+
+msgid "Host video total"
+msgstr "Общо за видеото на хоста"
+
+msgid "Host capture"
+msgstr "Прихващане на хоста"
+
+msgid "Host encode"
+msgstr "Кодиране на хоста"
+
+msgid "Host video frame time"
+msgstr "Време за видеокадър на хоста"
+
+msgid "Client video total"
+msgstr "Общо за видеото на клиента"
+
+msgid "Client decode"
+msgstr "Декодиране на клиента"
+
+msgid "Client video frame time"
+msgstr "Време за видеокадър на клиента"
+
+msgid "Network latency"
+msgstr "Мрежова латентност"
+
+msgid "Host audio total"
+msgstr "Общо за звука на хоста"
+
+msgid "Host audio encode"
+msgstr "Кодиране на звук на хоста"
+
+msgid "Host audio frame time"
+msgstr "Време за аудиокадър на хоста"
+
+msgid "Client audio total"
+msgstr "Общо за звука на клиента"
+
+msgid "Client audio decode"
+msgstr "Декодиране на звук на клиента"
+
+msgid "Client audio frame time"
+msgstr "Време за аудиокадър на клиента"
+
+msgid "AirDesk packet metrics"
+msgstr "Пакетни показатели на AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Заявка за печат на PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Изберете PDF за печат на {host}"
+
+msgid "Send to remote printer"
+msgstr "Изпращане към отдалечения принтер"
+
+msgid "PDF documents"
+msgstr "PDF документи"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Невалиден или променен PDF. Изберете местен PDF до 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Вече се изпълнява задание за печат на PDF."
+
+msgid "Could not open the PDF chooser."
+msgstr "Прозорецът за избор на PDF не можа да бъде отворен."
+
+msgid "PDF print request queued."
+msgstr "Заявката за печат на PDF е на опашка."
+
+msgid "PDF print request failed."
+msgstr "Заявката за печат на PDF е неуспешна."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Отдалеченият печат не е наличен за тази сесия."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Отдалечен PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF файлът е подаден към портала за печат на хоста."
+
+msgid "Printing was cancelled on the host."
+msgstr "Печатът беше отменен на хоста."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Подаването на PDF за печат не е потвърдено. Проверете опашката за печат на хоста, преди да опитате отново."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF файлът е предаден на обработчика за печат на хоста."
+
+msgid "No PDF was selected."
+msgstr "Не е избран PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF файлът е запазен на хоста. Печатът не е започнал."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Екранната снимка е запазена: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Екранната снимка е неуспешна: текущият кадър не можа да бъде заснет"
+
+msgid "Could not save the screenshot."
+msgstr "Екранната снимка не можа да бъде запазена."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Запазената екранна снимка не можа да бъде проверена."
+
+msgid "Could not save the screenshot details."
+msgstr "Данните за екранната снимка не можаха да бъдат запазени."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Екранната снимка не можа да бъде копирана в клипборда."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Екранната снимка е копирана в клипборда"
+
+msgid "Could not open the captures folder."
+msgstr "Папката със заснемания не можа да бъде отворена."
+
+msgid "Captures folder opened"
+msgstr "Папката със заснемания е отворена"
+
+msgid "Recording started: {folder}"
+msgstr "Записът започна: {folder}"
+
+msgid "Recording stopped"
+msgstr "Записът е спрян"
+
+msgid "Recording disabled by host policy"
+msgstr "Записът е забранен от правилата на хоста"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Записът спря: надвишена е квотата на диска"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Записът спря: кадър не можа да бъде запазен"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Записът спря: видеофайлът не можа да бъде записан"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Отдалеченото въвеждане не е налично. Проверете достъпа на този акаунт до /dev/uinput. AirDesk опитва отново на всеки 5 секунди."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Отдалеченото въвеждане не е налично. Проверете дали модулът uinput е зареден. AirDesk опитва отново на всеки 5 секунди."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Отдалеченото въвеждане не е налично. Проверете достъпа до дисплея на X11. AirDesk опитва отново на всеки 5 секунди."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Отдалеченото въвеждане не е налично. AirDesk опитва отново на всеки 5 секунди."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Този метод за отдалечено въвеждане не е наличен. Проверете настройките за въвеждане и инсталираната версия."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Пуснатото не може да бъде изпратено: изберете до 256 файла с валидни пътища."
+
+msgid "Unable to read the dropped file path."
+msgstr "Пътят на пуснатия файл не може да бъде прочетен."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "за общия преглед на мониторите е необходима свързана настолна сесия с Pro"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "хостът не е потвърдил възможностите за общ преглед на мониторите"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Размерът на източника за общия преглед на мониторите не е наличен"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Изчакайте предишният общ преглед на мониторите да възстанови потока си"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Изчакайте текущата смяна на дисплея, преди да отворите общия преглед на мониторите"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Времето за възстановяване на потока след общия преглед изтече; запазените настройки са непокътнати"
+
+msgid "Monitor overview source request timed out"
+msgstr "Времето за заявката за източник на общия преглед на мониторите изтече"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Възстановяването на потока след общия преглед е неуспешно: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Потокът не можа да бъде възстановен след общия преглед; запазените настройки са непокътнати"
+
+msgid "Monitor overview window is not ready"
+msgstr "Прозорецът за общ преглед на мониторите не е готов"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Изчакайте първия видеокадър, преди да отворите общия преглед на мониторите"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Въвеждането в общия преглед на мониторите не можа да бъде инициализирано"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Потокът за общия преглед на мониторите е неуспешен: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Общият преглед на мониторите изчаква хостът да възстанови потока"
+
+msgid "No video"
+msgstr "Няма видео"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Споделянето на екрана не беше одобрено. Прекъснете всички отдалечени сесии, свържете се отново и разрешете споделянето на този компютър."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Споделянето на екрана приключи. Прекъснете всички отдалечени сесии и се свържете отново, за да заявите споделяне пак."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Времето за заявката за споделяне на екрана изтече. Прекъснете всички отдалечени сесии и се свържете, за да опитате отново."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Споделянето на прозорец не е налично. Проверете дали работната ви среда поддържа споделяне на единичен прозорец."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Споделянето на екрана не е налично. Проверете услугата за споделяне на работния плот, след което прекъснете всички отдалечени сесии и се свържете отново."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Запазено в Downloads/AirDesk. Клипбордът не е променен."
+
+msgid "Client GPU display"
+msgstr "Дисплей на GPU на клиента"
+
+msgid "Current / limit"
+msgstr "Текущо / ограничение"
+
+msgid "Pending data"
+msgstr "Чакащи данни"
+
+msgid "In flight"
+msgstr "В процес на изпращане"
+
+msgid "Packet loss"
+msgstr "Загуба на пакети"
+
+msgid "Sent / received"
+msgstr "Изпратени / получени"
+
+msgid "Save logs here"
+msgstr "Запазване на дневниците тук"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Дневниците не можаха да бъдат запазени. Изберете лична папка, чийто собственик сте вие."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Пристигна PDF от отдалечения компютър."
+
+msgid "Print on this computer…"
+msgstr "Печат на този компютър…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF файлът е подаден към местния портал за печат."
+
+msgid "Local printing was cancelled."
+msgstr "Местният печат беше отменен."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Подаването за печат не е потвърдено. Проверете местната опашка за печат, преди да опитате отново."
+
+msgid "USB forwarding unavailable"
+msgstr "Пренасочването на USB не е налично"
+
+msgid "USB list unavailable"
+msgstr "Списъкът с USB устройства не е наличен"
+
+msgid "No local USB devices"
+msgstr "Няма местни USB устройства"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Настройки → USB/IP → Инсталиране на USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "На този компютър отворете „Настройки → USB/IP“, за да включите временно споделяне."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Настройката на USB/IP е неуспешна. Проверете състоянието в „Настройки → USB/IP“."
+
+msgid "Could not confirm delivery"
+msgstr "Доставянето не можа да бъде потвърдено"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Проверете Downloads/AirDesk на отдалечения компютър, преди да изпратите отново."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Екр"
+
+msgid "Screen"
+msgstr "Екран"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "П"
+
+msgid "Front"
+msgstr "Предна"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "З"
+
+msgid "Rear"
+msgstr "Задна"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Назад"
+
+msgid "Refresh video"
+msgstr "Опресняване на видеото"
+
+msgid "View only"
+msgstr "Само преглед"
+
+msgid "Select a text field before typing."
+msgstr "Изберете текстово поле, преди да пишете."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Текстът се изпраща, когато бъде потвърден на вашия Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Ограничение за прехвърляне в двете посоки"
+
+msgid "File transfer limit"
+msgstr "Ограничение за прехвърляне на файлове"
+
+msgid "Remote printing for this session"
+msgstr "Отдалечен печат за тази сесия"
+
+msgid "Allow automatic local printing"
+msgstr "Разрешаване на автоматичен местен печат"
+
+msgid "Video source"
+msgstr "Видеоизточник"
+
+msgid "Front camera"
+msgstr "Предна камера"
+
+msgid "Rear camera"
+msgstr "Задна камера"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Отдалеченото въвеждане е на пауза. Върнете се на работния плот на Windows на хоста."
+
+msgid "The Windows desktop is active again."
+msgstr "Работният плот на Windows отново е активен."
+
+msgid "The stream resolution change got no response."
+msgstr "Няма отговор на промяната на резолюцията на потока."
+
+msgid "Could not change the stream resolution."
+msgstr "Резолюцията на потока не можа да бъде променена."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Режимът на мишка с геймпад е включен"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Режимът на мишка с геймпад е изключен"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Видеото не можа да бъде превключено. Проверете разрешението за камерата на телефона и дали тя е достъпна."
+
+msgid "Reboot PC"
+msgstr "Рестартиране на компютъра"
+
+msgid "Restart remote PC"
+msgstr "Рестартиране на отдалечения компютър"
+
+msgid "Running tasks will be closed."
+msgstr "Изпълняващите се задачи ще бъдат затворени."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Времето за използване продължава да се отчита по време на рестартирането."
+
+msgid "Restart and reconnect"
+msgstr "Рестартиране и повторно свързване"
+
+msgid "Re:PC remote screen"
+msgstr "Отдалечен екран на Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Да се разреши ли на отдалечения потребител да изпълнява администраторски команди за тази сесия?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Щракнете върху „Разрешаване“ на този компютър или натиснете F8 на клавиатурата му. Windows ще поиска администраторско одобрение."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Ако продължава да е неуспешно, някоя от мрежите може да не позволява директни връзки: опитайте друга мрежа, например хотспот от телефон, или включете IPv6 или UPnP на рутера."

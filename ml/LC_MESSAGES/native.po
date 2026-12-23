@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "ഔട്ട്‌പുട്ട് സ്ഥിരീകരിക്കുന്നു"
+
+msgid "10-bit applied"
+msgstr "10-bit പ്രയോഗിച്ചു"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-bit ഉപയോഗിക്കാൻ ഹോസ്റ്റ് ആപ്പ് അപ്‌ഡേറ്റ് ചെയ്യുക."
+
+msgid "Checking both devices"
+msgstr "രണ്ട് ഉപകരണങ്ങളും പരിശോധിക്കുന്നു"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ആദ്യം HEVC · 4:2:0 · SDR തിരഞ്ഞെടുക്കുക."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "ഈ ഉപകരണത്തിന് 10-bit ഡീകോഡ്/ഔട്ട്‌പുട്ട് ചെയ്യാനാവില്ല"
+
+msgid "Host cannot encode 10-bit"
+msgstr "ഹോസ്റ്റിന് 10-bit എൻകോഡ് ചെയ്യാനാവില്ല"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "ഈ കണക്ഷനിൽ 10-bit ലഭ്യമല്ല."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit പ്രയോഗിച്ചില്ല · വീണ്ടും ശ്രമിക്കാൻ തിരഞ്ഞെടുക്കുക."
+
+msgid "Current output: 8-bit"
+msgstr "നിലവിലെ ഔട്ട്‌പുട്ട്: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "വീഡിയോ ഔട്ട്‌പുട്ടിനായി കാത്തിരിക്കുന്നു"
+
+msgid "Active"
+msgstr "സജീവം"
+
+msgid "Waiting"
+msgstr "കാത്തിരിക്കുന്നു"
+
+msgid "Experimental"
+msgstr "പരീക്ഷണാത്മകം"
+
+msgid "Upscaling"
+msgstr "അപ്‌സ്കെയിലിംഗ്"
+
+msgid "Only when window > video size"
+msgstr "വിൻഡോ > വീഡിയോ വലുപ്പം ആകുമ്പോൾ മാത്രം"
+
+msgid "Frame interpolation"
+msgstr "ഫ്രെയിം ഇന്റർപൊളേഷൻ"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "ഡിസ്പ്ലേ റിഫ്രഷ് സ്ട്രീം FPS-നേക്കാൾ കൂടുതലാകണം"
+
+msgid "Up to 2× stream FPS"
+msgstr "സ്ട്രീം FPS-ന്റെ 2× വരെ"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS ഉറവിടം ആവശ്യമാണ്"
+
+msgid "Waits on a mostly static screen"
+msgstr "മിക്കവാറും നിശ്ചലമായ സ്ക്രീനിൽ കാത്തിരിക്കുന്നു"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p അല്ലെങ്കിൽ താഴെ · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "ഡിസ്പ്ലേ ലേറ്റൻസി കൂട്ടിയേക്കാം."
+
+msgid "Color format"
+msgstr "നിറ ഫോർമാറ്റ്"
+
+msgid "Unavailable"
+msgstr "ലഭ്യമല്ല"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4-ന് ഇരുവശത്തും ഹാർഡ്‌വെയർ പിന്തുണ ആവശ്യമാണ്."
+
+msgid "Color depth"
+msgstr "കളർ ഡെപ്ത്"
+
+msgid "8-bit color"
+msgstr "8-bit നിറം"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bit നിറം (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "ഈ ഡിസ്പ്ലേയ്ക്ക് നിങ്ങൾ തിരഞ്ഞെടുത്ത നിറ ഫോർമാറ്റ് ഉപയോഗിക്കാനായില്ല. 8-bit 4:2:0-ലേക്ക് മാറി."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "ഈ ഡിസ്പ്ലേ 8-bit 4:2:0-ൽ സ്ട്രീം ചെയ്യുന്നു."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "8-bit 4:2:0-ൽ ഈ ഡിസ്പ്ലേയിലേക്ക് മാറാനായില്ല."
+
+msgid "Could not switch to this display."
+msgstr "ഈ ഡിസ്പ്ലേയിലേക്ക് മാറാനായില്ല."
+
+msgid "Pending"
+msgstr "തീർപ്പാക്കാനുണ്ട്"
+
+msgid "Applied"
+msgstr "പ്രയോഗിച്ചു"
+
+msgid "Requested"
+msgstr "അഭ്യർത്ഥിച്ചു"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "രണ്ട് ഉപകരണങ്ങളും · HEVC 4:2:0 SDR മാത്രം"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "കോഡെക്കോ 4:4:4-ഓ മാറ്റുന്നതിന് മുമ്പ് 8-bit തിരഞ്ഞെടുക്കുക."
+
+msgid "Receive clipboard files"
+msgstr "ക്ലിപ്പ്ബോർഡ് ഫയലുകൾ സ്വീകരിക്കുക"
+
+msgid "Connected team members"
+msgstr "കണക്റ്റ് ചെയ്ത ടീം അംഗങ്ങൾ"
+
+msgid "This connection has no team context"
+msgstr "ഈ കണക്ഷന് ടീം പശ്ചാത്തലമില്ല"
+
+msgid "No other team members are connected"
+msgstr "മറ്റ് ടീം അംഗങ്ങളാരും കണക്റ്റ് ചെയ്തിട്ടില്ല"
+
+msgid " · Overview"
+msgstr " · അവലോകനം"
+
+msgid "Back"
+msgstr "പിന്നോട്ട്"
+
+msgid "Auto"
+msgstr "ഓട്ടോ"
+
+msgid "Fit"
+msgstr "ഫിറ്റ്"
+
+msgid "Fit to view"
+msgstr "കാഴ്ചയ്ക്കൊത്ത് ഫിറ്റ് ചെയ്യുക"
+
+msgid "Close"
+msgstr "അടയ്ക്കുക"
+
+msgid "Close overview"
+msgstr "അവലോകനം അടയ്ക്കുക"
+
+msgid "Display"
+msgstr "ഡിസ്പ്ലേ"
+
+msgid " · Waiting"
+msgstr " · കാത്തിരിക്കുന്നു"
+
+msgid " · View only"
+msgstr " · കാണൽ മാത്രം"
+
+msgid " · Active"
+msgstr " · സജീവം"
+
+msgid "Focus  ↗"
+msgstr "ഫോക്കസ്  ↗"
+
+msgid "Mute remote audio"
+msgstr "റിമോട്ട് ഓഡിയോ മ്യൂട്ട് ചെയ്യുക"
+
+msgid "Unmute remote audio"
+msgstr "റിമോട്ട് ഓഡിയോ അൺമ്യൂട്ട് ചെയ്യുക"
+
+msgid "Hide stats"
+msgstr "സ്ഥിതിവിവരം മറയ്ക്കുക"
+
+msgid "Native resolution"
+msgstr "നേറ്റീവ് റെസല്യൂഷൻ"
+
+msgid "Resolution"
+msgstr "റെസല്യൂഷൻ"
+
+msgid "Frame rate"
+msgstr "ഫ്രെയിം നിരക്ക്"
+
+msgid "Displays"
+msgstr "ഡിസ്പ്ലേകൾ"
+
+msgid " online"
+msgstr " ഓൺലൈൻ"
+
+msgid "Switch here · new window on the right"
+msgstr "ഇവിടേക്ക് മാറുക · വലതുവശത്ത് പുതിയ വിൻഡോ"
+
+msgid "Select a display in this window."
+msgstr "ഈ വിൻഡോയിൽ ഒരു ഡിസ്പ്ലേ തിരഞ്ഞെടുക്കുക."
+
+msgid "Monitor overview"
+msgstr "മോണിറ്റർ അവലോകനം"
+
+msgid "Add virtual display"
+msgstr "വെർച്വൽ ഡിസ്പ്ലേ ചേർക്കുക"
+
+msgid "Add only"
+msgstr "ചേർക്കുക മാത്രം"
+
+msgid "Add VDD in new window"
+msgstr "പുതിയ വിൻഡോയിൽ VDD ചേർക്കുക"
+
+msgid "New window"
+msgstr "പുതിയ വിൻഡോ"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "ഈ കണക്ഷൻ ചേർത്ത ഒരു വെർച്വൽ ഡിസ്പ്ലേയുടെ ID തിരഞ്ഞെടുക്കുക."
+
+msgid "Remove virtual display"
+msgstr "വെർച്വൽ ഡിസ്പ്ലേ നീക്കം ചെയ്യുക"
+
+msgid "Refresh displays"
+msgstr "ഡിസ്പ്ലേകൾ പുതുക്കുക"
+
+msgid "Extra display windows are available with Pro."
+msgstr "അധിക ഡിസ്പ്ലേ വിൻഡോകൾ Pro-യിൽ ലഭ്യമാണ്."
+
+msgid "Organization & contract"
+msgstr "സ്ഥാപനവും കരാറും"
+
+msgid "Devices & team"
+msgstr "ഉപകരണങ്ങളും ടീമും"
+
+msgid "My account"
+msgstr "എന്റെ അക്കൗണ്ട്"
+
+msgid "Find USB devices"
+msgstr "USB ഉപകരണങ്ങൾ കണ്ടെത്തുക"
+
+msgid "Exported on this PC"
+msgstr "ഈ PC-യിൽ എക്സ്പോർട്ട് ചെയ്തു"
+
+msgid "Not available yet"
+msgstr "ഇതുവരെ ലഭ്യമല്ല"
+
+msgid "Connected"
+msgstr "കണക്റ്റ് ചെയ്തു"
+
+msgid "Connecting"
+msgstr "കണക്റ്റ് ചെയ്യുന്നു"
+
+msgid "Connect"
+msgstr "കണക്റ്റ് ചെയ്യുക"
+
+msgid "Disconnect USB device"
+msgstr "USB ഉപകരണം വിച്ഛേദിക്കുക"
+
+msgid "Organization"
+msgstr "സ്ഥാപനം"
+
+msgid "My computers"
+msgstr "എന്റെ കമ്പ്യൂട്ടറുകൾ"
+
+msgid "Team computers · members · roles"
+msgstr "ടീം കമ്പ്യൂട്ടറുകൾ · അംഗങ്ങൾ · റോളുകൾ"
+
+msgid "Seats · plan · billing"
+msgstr "സീറ്റുകൾ · പ്ലാൻ · ബില്ലിംഗ്"
+
+msgid "Plan & billing"
+msgstr "പ്ലാനും ബില്ലിംഗും"
+
+msgid "Available with Pro"
+msgstr "Pro-യിൽ ലഭ്യം"
+
+msgid "Multiple display windows"
+msgstr "ഒന്നിലധികം ഡിസ്പ്ലേ വിൻഡോകൾ"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 നിറം"
+
+msgid "Screen recording"
+msgstr "സ്ക്രീൻ റെക്കോർഡിംഗ്"
+
+msgid "Explore Pro"
+msgstr "Pro പരിചയപ്പെടുക"
+
+msgid "Available with Teams"
+msgstr "Teams-ൽ ലഭ്യം"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ടീം മാനേജ്മെന്റ്"
+
+msgid "Contract support"
+msgstr "കരാർ പിന്തുണ"
+
+msgid "Deployment & support"
+msgstr "വിന്യാസവും പിന്തുണയും"
+
+msgid "Support is subject to your contract."
+msgstr "പിന്തുണ നിങ്ങളുടെ കരാറിന് വിധേയമാണ്."
+
+msgid "Send shortcut"
+msgstr "കുറുക്കുവഴി അയയ്ക്കുക"
+
+msgid "Task Manager"
+msgstr "ടാസ്ക് മാനേജർ"
+
+msgid "More tools"
+msgstr "കൂടുതൽ ടൂളുകൾ"
+
+msgid "Show log"
+msgstr "ലോഗ് കാണിക്കുക"
+
+msgid "Open captures folder"
+msgstr "ക്യാപ്ചർ ഫോൾഡർ തുറക്കുക"
+
+msgid "Video codec"
+msgstr "വീഡിയോ കോഡെക്"
+
+msgid "Statistics fields"
+msgstr "സ്ഥിതിവിവര ഫീൽഡുകൾ"
+
+msgid "On"
+msgstr "ഓൺ"
+
+msgid "Off"
+msgstr "ഓഫ്"
+
+msgid "Quick settings"
+msgstr "ദ്രുത ക്രമീകരണം"
+
+msgid "2× interpolated"
+msgstr "2× ഇന്റർപൊളേറ്റ് ചെയ്തു"
+
+msgid "Custom"
+msgstr "ഇഷ്ടാനുസൃതം"
+
+msgid "Native sends the display's original pixels."
+msgstr "നേറ്റീവ് ഡിസ്പ്ലേയുടെ യഥാർത്ഥ പിക്സലുകൾ അയയ്ക്കുന്നു."
+
+msgid "Bitrate limit"
+msgstr "ബിറ്റ്റേറ്റ് പരിധി"
+
+msgid "Clipboard transfer rate"
+msgstr "ക്ലിപ്പ്ബോർഡ് കൈമാറ്റ വേഗത"
+
+msgid "Video quality"
+msgstr "വീഡിയോ നിലവാരം"
+
+msgid "Bitrate"
+msgstr "ബിറ്റ്റേറ്റ്"
+
+msgid "Input & audio"
+msgstr "ഇൻപുട്ടും ഓഡിയോയും"
+
+msgid "Mouse mode"
+msgstr "മൗസ് മോഡ്"
+
+msgid "Absolute"
+msgstr "അബ്സൊല്യൂട്ട്"
+
+msgid "Relative"
+msgstr "റിലേറ്റീവ്"
+
+msgid "Muted"
+msgstr "മ്യൂട്ട് ചെയ്തു"
+
+msgid "Open"
+msgstr "തുറക്കുക"
+
+msgid "Privacy mode"
+msgstr "സ്വകാര്യതാ മോഡ്"
+
+msgid "Hide host screen · local input allowed"
+msgstr "ഹോസ്റ്റ് സ്ക്രീൻ മറയ്ക്കുക · ലോക്കൽ ഇൻപുട്ട് അനുവദനീയം"
+
+msgid "Hide host screen · block local input"
+msgstr "ഹോസ്റ്റ് സ്ക്രീൻ മറയ്ക്കുക · ലോക്കൽ ഇൻപുട്ട് തടയുക"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ലോക്കലായി വിടുവിക്കാൻ: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "ക്ലിപ്പ്ബോർഡ് ഫയൽ പങ്കിടൽ"
+
+msgid "Send clipboard files"
+msgstr "ക്ലിപ്പ്ബോർഡ് ഫയലുകൾ അയയ്ക്കുക"
+
+msgid "File transfer list"
+msgstr "ഫയൽ കൈമാറ്റ ലിസ്റ്റ്"
+
+msgid "File transfer rate"
+msgstr "ഫയൽ കൈമാറ്റ വേഗത"
+
+msgid "Capture & statistics"
+msgstr "ക്യാപ്ചറും സ്ഥിതിവിവരവും"
+
+msgid "Stop recording"
+msgstr "റെക്കോർഡിംഗ് നിർത്തുക"
+
+msgid "Record screen"
+msgstr "സ്ക്രീൻ റെക്കോർഡ് ചെയ്യുക"
+
+msgid "Copy screen"
+msgstr "സ്ക്രീൻ പകർത്തുക"
+
+msgid "Capture screen"
+msgstr "സ്ക്രീൻ ക്യാപ്ചർ ചെയ്യുക"
+
+msgid "Hide statistics"
+msgstr "സ്ഥിതിവിവരം മറയ്ക്കുക"
+
+msgid "Show statistics"
+msgstr "സ്ഥിതിവിവരം കാണിക്കുക"
+
+msgid "More tools · statistics fields"
+msgstr "കൂടുതൽ ടൂളുകൾ · സ്ഥിതിവിവര ഫീൽഡുകൾ"
+
+msgid "Fullscreen"
+msgstr "ഫുൾസ്ക്രീൻ"
+
+msgid "Disconnect"
+msgstr "വിച്ഛേദിക്കുക"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "ഓഫ്"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p-യിൽ കൂടിയ റെസല്യൂഷൻ, 60 FPS-ൽ കൂടിയ ഫ്രെയിം നിരക്ക്, 4:4:4 എന്നിവയ്ക്ക് Pro അംഗത്വം ആവശ്യമാണ്"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "ബ്രൗസർ തുറക്കാനായില്ല. സുരക്ഷാ പരിശോധന ബട്ടൺ വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not open browser. URL: "
+msgstr "ബ്രൗസർ തുറക്കാനായില്ല. URL: "
+
+msgid "Connected computer"
+msgstr "കണക്റ്റ് ചെയ്ത കമ്പ്യൂട്ടർ"
+
+msgid "Terminal"
+msgstr "ടെർമിനൽ"
+
+msgid "File explorer"
+msgstr "ഫയൽ എക്സ്പ്ലോറർ"
+
+msgid "Remote automation"
+msgstr "റിമോട്ട് ഓട്ടോമേഷൻ"
+
+msgid "Remote tools"
+msgstr "റിമോട്ട് ടൂളുകൾ"
+
+msgid "Default display"
+msgstr "ഡിഫോൾട്ട് ഡിസ്പ്ലേ"
+
+msgid "Display "
+msgstr "ഡിസ്പ്ലേ "
+
+msgid " · Connected"
+msgstr " · കണക്റ്റ് ചെയ്തു"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "ഈ കമ്പ്യൂട്ടർ രജിസ്റ്റർ ചെയ്യാൻ Windows ഹോസ്റ്റ് സേവനത്തിനായി കാത്തിരിക്കുന്നു."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ഈ കമ്പ്യൂട്ടറിന്റെ പങ്കിടൽ ക്രമീകരണം സംരക്ഷിക്കാനായില്ല."
+
+msgid "Could not save debug mode."
+msgstr "ഡീബഗ് മോഡ് സംരക്ഷിക്കാനായില്ല."
+
+msgid "Could not save the app language. Please try again."
+msgstr "ആപ്പ് ഭാഷ സംരക്ഷിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Auto (account)"
+msgstr "ഓട്ടോ (അക്കൗണ്ട്)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "ഹോസ്റ്റ് കുറുക്കുവഴികൾ ലഭ്യമല്ല. അകത്തേക്കുള്ള റിമോട്ട് കണക്ഷനുകൾ അവസാനിപ്പിക്കാൻ 'പങ്കിടൽ നിർത്തുക' ഉപയോഗിക്കുക."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "ഹോസ്റ്റ് കുറുക്കുവഴികൾ ലഭ്യമല്ല. മറ്റൊരു കീ കോമ്പിനേഷൻ ശ്രമിക്കുക അല്ലെങ്കിൽ സിസ്റ്റം അനുമതികൾ പരിശോധിക്കുക."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "കുറുക്കുവഴി ക്യാപ്ചർ ആരംഭിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "ഒരു ഫയൽ കൈമാറ്റം ഇതിനകം നടക്കുന്നു. അത് പൂർത്തിയാകുമ്പോൾ വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Failed stage: "
+msgstr "പരാജയപ്പെട്ട ഘട്ടം: "
+
+msgid "Reason: "
+msgstr "കാരണം: "
+
+msgid "The process did not report a detailed reason."
+msgstr "പ്രോസസ്സ് വിശദമായ കാരണം റിപ്പോർട്ട് ചെയ്തില്ല."
+
+msgid "Next step: "
+msgstr "അടുത്ത ഘട്ടം: "
+
+msgid "Error code: "
+msgstr "പിശക് കോഡ്: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 ദിവസം പുറത്തേക്കുള്ള റിമോട്ട് ഉപയോഗം ഇല്ലാത്തതിനാൽ ഈ കമ്പ്യൂട്ടർ ഹോസ്റ്റ്-മാത്രം മോഡിലാണ്. മറ്റ് കമ്പ്യൂട്ടറുകളിലേക്ക് കണക്റ്റ് ചെയ്യാൻ ഇവിടെ വീണ്ടും സൈൻ ഇൻ ചെയ്യുക. അകത്തേക്കുള്ള കണക്ഷനുകൾ ലഭ്യമായി തുടരും."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "റെക്കോർഡിംഗ് ഫോൾഡർ തുറക്കാനായില്ല: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "റിമോട്ട് ക്രമീകരണം അസാധുവാണ്"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "ചില റിമോട്ട് വിൻഡോകളിലേക്ക് ക്രമീകരണ മാറ്റം അയയ്ക്കാനായില്ല"
+
+msgid "Remote window settings match: {counts}"
+msgstr "റിമോട്ട് വിൻഡോ ക്രമീകരണം പൊരുത്തപ്പെടുന്നു: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "റിമോട്ട് വിൻഡോ ക്രമീകരണം നിരസിച്ചു: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "റിമോട്ട് വിൻഡോ ബിറ്റ്റേറ്റ് പ്രയോഗിച്ചോ എന്ന് സ്ഥിരീകരിക്കാനായില്ല: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "ഹോസ്റ്റ് മറ്റൊരു ബിറ്റ്റേറ്റ് പരിധി പ്രയോഗിച്ചു: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "റിമോട്ട് വിൻഡോ ക്രമീകരണം സ്ഥിരീകരിക്കുന്നു: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "റിമോട്ട് വിൻഡോ ക്രമീകരണം പൊരുത്തപ്പെടുന്നു: {counts} — പൊരുത്തപ്പെടാത്ത വിൻഡോകൾ കാത്തിരിക്കുകയോ നിരസിക്കപ്പെടുകയോ വീണ്ടും കണക്റ്റ് ചെയ്യേണ്ടിവരികയോ ആണ്. ഓരോ ടൂൾബാറും അതിന്റെ നിലവിലെ മൂല്യങ്ങൾ കാണിക്കുന്നു"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "ഇരട്ട മോണിറ്റർ കണക്ഷനുകൾ Pro അല്ലെങ്കിൽ അതിനു മുകളിലുള്ള പ്ലാനുകളിൽ ലഭ്യമാണ്"
+
+msgid "Could not read network adapters."
+msgstr "നെറ്റ്‌വർക്ക് അഡാപ്റ്ററുകൾ വായിക്കാനായില്ല."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "അഡ്മിനിസ്ട്രേറ്റർ അനുമതി ആവശ്യമാണ്. 'അനുവദിക്കുക' വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "റിമോട്ട് ബൂട്ട് തയ്യാർ · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI-യിൽ Wake on LAN / PCIe wake പ്രവർത്തനക്ഷമമാക്കേണ്ടതും ആയേക്കാം."
+
+msgid "Install link sent to your account email."
+msgstr "ഇൻസ്റ്റാൾ ലിങ്ക് നിങ്ങളുടെ അക്കൗണ്ട് ഇമെയിലിലേക്ക് അയച്ചു."
+
+msgid "Could not send the install link. Try again later."
+msgstr "ഇൻസ്റ്റാൾ ലിങ്ക് അയയ്ക്കാനായില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "നിങ്ങളുടെ തിരഞ്ഞെടുപ്പ് സംരക്ഷിക്കാനായില്ല. റിപ്പോർട്ടിംഗ് പ്രവർത്തനക്ഷമമാക്കിയില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not open browser: {url}"
+msgstr "ബ്രൗസർ തുറക്കാനായില്ല: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "ഹോസ്റ്റ് കുറുക്കുവഴികൾ ഉപയോഗിക്കാൻ macOS ക്രമീകരണത്തിൽ AirDesk-ന് ആക്‌സസിബിലിറ്റി ആക്‌സസ് അനുവദിക്കുക."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS ഹോസ്റ്റ് കുറുക്കുവഴികൾ F1 മുതൽ F20 വരെയുള്ള ഫംഗ്‌ഷൻ കീകൾ പിന്തുണയ്ക്കുന്നു."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "ഹോസ്റ്റ് കുറുക്കുവഴികൾ രജിസ്റ്റർ ചെയ്യാനായില്ല. ഓപ്പറേറ്റിംഗ് സിസ്റ്റം അനുമതികൾ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ഈ കുറുക്കുവഴി ഇതിനകം ഉപയോഗത്തിലാണ്. മറ്റൊരു കീ കോമ്പിനേഷൻ തിരഞ്ഞെടുക്കുക."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "ഓപ്പറേറ്റിംഗ് സിസ്റ്റം ഈ കുറുക്കുവഴി റിസർവ് ചെയ്തിരിക്കുന്നു. മറ്റൊരു കീ കോമ്പിനേഷൻ തിരഞ്ഞെടുക്കുക."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "കുറുക്കുവഴി ക്രമീകരണം സംരക്ഷിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "കീയോടൊപ്പം Ctrl, Alt അല്ലെങ്കിൽ Meta ഉൾപ്പെടുത്തുക."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ഈ കുറുക്കുവഴി പ്രയോഗിക്കാനായില്ല. മറ്റൊരു കീ കോമ്പിനേഷൻ തിരഞ്ഞെടുക്കുക."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "മുമ്പത്തെ സ്ക്രീൻ വൃത്തിയാക്കൽ സ്തംഭിച്ചിരിക്കുന്നു. പുതിയ സ്ക്രീൻ കണക്ഷനുകൾ താൽക്കാലികമായി ലഭ്യമല്ല; ഇൻപുട്ട്, ടെർമിനൽ സെഷനുകൾ ലഭ്യമാണ്."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "പ്രവർത്തനം പൂർത്തിയാക്കാനായില്ല. കണക്ഷനും സിസ്റ്റം അനുമതികളും പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Authenticated user"
+msgstr "പ്രാമാണീകരിച്ച ഉപയോക്താവ്"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · റിമോട്ട് കണക്ഷൻ"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk റിമോട്ട് ആക്‌സസ് ആരംഭിച്ചു."
+
+msgid "A remote connection has started."
+msgstr "ഒരു റിമോട്ട് കണക്ഷൻ ആരംഭിച്ചു."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "എല്ലാ റിമോട്ട് കണക്ഷനുകളും അവസാനിപ്പിക്കാൻ ഈ PC-യിൽ {shortcut} അമർത്തുക."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "കമ്പ്യൂട്ടർ: {computer}\nഉപയോക്താവ്: {account}"
+
+msgid "Dismiss"
+msgstr "അടയ്ക്കുക"
+
+msgid "Restart"
+msgstr "പുനരാരംഭിക്കുക"
+
+msgid "Start when the computer starts"
+msgstr "കമ്പ്യൂട്ടർ ആരംഭിക്കുമ്പോൾ ആരംഭിക്കുക"
+
+msgid "Quit"
+msgstr "പുറത്തുകടക്കുക"
+
+msgid "Turn off host service"
+msgstr "ഹോസ്റ്റ് സേവനം ഓഫാക്കുക"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — ഹോസ്റ്റ് പ്രവർത്തിക്കുന്നു"
+
+msgid "Choose up to 16 files per send."
+msgstr "ഓരോ തവണയും 16 ഫയലുകൾ വരെ തിരഞ്ഞെടുക്കാം."
+
+msgid "Loading…"
+msgstr "ലോഡ് ചെയ്യുന്നു…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | ഇല്ലാത്ത സാധുവായ പേര് ഉപയോഗിക്കുക"
+
+msgid "Open a folder first."
+msgstr "ആദ്യം ഒരു ഫോൾഡർ തുറക്കുക."
+
+msgid "There is nothing to send here."
+msgstr "ഇവിടെ അയയ്ക്കാൻ ഒന്നുമില്ല."
+
+msgid "Created"
+msgstr "സൃഷ്ടിച്ചു"
+
+msgid "Renamed"
+msgstr "പേരുമാറ്റി"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ഈ സ്ഥാനം ലോഡ് ചെയ്യാനായില്ല. പാത്തും ഹോസ്റ്റ് അനുമതികളും പരിശോധിക്കുക."
+
+msgid "Preparing files…"
+msgstr "ഫയലുകൾ തയ്യാറാക്കുന്നു…"
+
+msgid "Preparing download…"
+msgstr "ഡൗൺലോഡ് തയ്യാറാക്കുന്നു…"
+
+msgid "Downloading…"
+msgstr "ഡൗൺലോഡ് ചെയ്യുന്നു…"
+
+msgid "File sent"
+msgstr "ഫയൽ അയച്ചു"
+
+msgid "Transfer skipped"
+msgstr "കൈമാറ്റം ഒഴിവാക്കി"
+
+msgid "The source and destination are the same item."
+msgstr "ഉറവിടവും ലക്ഷ്യസ്ഥാനവും ഒരേ ഇനമാണ്."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "ഫോൾഡർ മെറ്റാഡാറ്റ 16 MiB കവിയുന്നു. ചെറിയ കൂട്ടങ്ങളായി അയയ്ക്കുക."
+
+msgid "There is not enough free space at the destination."
+msgstr "ലക്ഷ്യസ്ഥാനത്ത് മതിയായ ഒഴിഞ്ഞ ഇടമില്ല."
+
+msgid "Available space unknown"
+msgstr "ലഭ്യമായ ഇടം അജ്ഞാതം"
+
+msgid "free"
+msgstr "ഒഴിവ്"
+
+msgid "Download complete"
+msgstr "ഡൗൺലോഡ് പൂർത്തിയായി"
+
+msgid "Cancelling…"
+msgstr "റദ്ദാക്കുന്നു…"
+
+msgid "Transfer cancelled"
+msgstr "കൈമാറ്റം റദ്ദാക്കി"
+
+msgid "Connection ended"
+msgstr "കണക്ഷൻ അവസാനിച്ചു"
+
+msgid "Folder"
+msgstr "ഫോൾഡർ"
+
+msgid "File"
+msgstr "ഫയൽ"
+
+msgid "Quick access"
+msgstr "ദ്രുത ആക്‌സസ്"
+
+msgid "Use a shorter file name filter."
+msgstr "ചെറിയ ഫയൽ പേര് ഫിൽട്ടർ ഉപയോഗിക്കുക."
+
+msgid "Home"
+msgstr "ഹോം"
+
+msgid "Desktop"
+msgstr "ഡെസ്ക്ടോപ്പ്"
+
+msgid "Documents"
+msgstr "ഡോക്യുമെന്റുകൾ"
+
+msgid "Downloads"
+msgstr "ഡൗൺലോഡുകൾ"
+
+msgid "Pictures"
+msgstr "ചിത്രങ്ങൾ"
+
+msgid "Music"
+msgstr "സംഗീതം"
+
+msgid "Videos"
+msgstr "വീഡിയോകൾ"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "ഈ പേരിൽ ഒരു ഫയൽ ഇതിനകം ഉണ്ട്. മറ്റൊരു പേര് തിരഞ്ഞെടുക്കുക."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "ഫയൽ ആക്‌സസ് ലഭ്യമല്ല. ഹോസ്റ്റ് അനുമതികൾ പരിശോധിച്ച് സെഷൻ വീണ്ടും തുറക്കുക."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ഈ ഫോൾഡറിലേക്കുള്ള ആക്‌സസ് നിഷേധിച്ചു. ഹോസ്റ്റിൽ ഫയൽ ആക്‌സസ് അനുവദിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "കൈമാറ്റത്തിനിടെ ഉറവിടം മാറി. വീണ്ടും അയയ്ക്കുക."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "ഫയൽ കൈമാറ്റങ്ങൾ പരിശോധിക്കാൻ രണ്ട് ഉപകരണങ്ങളിലും AirDesk അപ്‌ഡേറ്റ് ചെയ്യുക."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "ഫയൽ പരിശോധന പരാജയപ്പെട്ടു. ലക്ഷ്യസ്ഥാനം മാറ്റിസ്ഥാപിച്ചില്ല; വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "പരിശോധനയ്ക്കായി ഫയൽ വായിക്കാനായില്ല. ആക്‌സസ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "ഹോസ്റ്റ് ഫയൽ ആക്‌സസ് സ്ഥിരീകരിച്ചില്ല. രണ്ട് കമ്പ്യൂട്ടറുകളും അപ്‌ഡേറ്റ് ചെയ്ത് ഹോസ്റ്റ് അനുമതികൾ പരിശോധിക്കുക."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "സിംബോളിക് ലിങ്കുകൾ പിന്തുണയ്ക്കുന്നില്ല. യഥാർത്ഥ ഫോൾഡർ തിരഞ്ഞെടുക്കുക."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "ഫയൽ കൈമാറ്റം പരാജയപ്പെട്ടു. സ്ഥാനം, അനുമതികൾ, ലഭ്യമായ ഇടം എന്നിവ പരിശോധിക്കുക."
+
+msgid "Original preserved at: {detail}"
+msgstr "യഥാർത്ഥമായത് ഇവിടെ സംരക്ഷിച്ചിരിക്കുന്നു: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} അയയ്ക്കുന്നു"
+
+msgid "Attention"
+msgstr "ശ്രദ്ധിക്കുക"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ഇൻപുട്ട് 16 KiB കവിയുന്നതിനാൽ അയച്ചില്ല."
+
+msgid "Closing"
+msgstr "അടയ്ക്കുന്നു"
+
+msgid "Unable to initialize the terminal window."
+msgstr "ടെർമിനൽ വിൻഡോ ആരംഭിക്കാനാവുന്നില്ല."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ഇൻപുട്ട് ക്യൂവിൽ ചേർത്തില്ല. സെഷൻ അടച്ച് വീണ്ടും തുറക്കുക."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "ടെർമിനൽ വലുപ്പം അയയ്ക്കാനാവുന്നില്ല. സെഷൻ അടച്ച് വീണ്ടും തുറക്കുക."
+
+msgid "Unable to send terminal response."
+msgstr "ടെർമിനൽ പ്രതികരണം അയയ്ക്കാനാവുന്നില്ല."
+
+msgid "Unable to process terminal output."
+msgstr "ടെർമിനൽ ഔട്ട്‌പുട്ട് പ്രോസസ്സ് ചെയ്യാനാവുന്നില്ല."
+
+msgid "Too many terminal responses."
+msgstr "വളരെയധികം ടെർമിനൽ പ്രതികരണങ്ങൾ."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "ഹോസ്റ്റ് ക്രമീകരണത്തിൽ റിമോട്ട് ടെർമിനൽ പ്രവർത്തനക്ഷമമാക്കുക."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "ഈ കണക്ഷന് റിമോട്ട് ടെർമിനൽ ആക്‌സസ് ചെയ്യാൻ അനുമതിയില്ല."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "ഹോസ്റ്റിൽ റിമോട്ട് ടെർമിനൽ ഉപയോഗം പ്രവർത്തനരഹിതമാക്കി. അതിന്റെ ക്രമീകരണം പരിശോധിക്കുക."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "ഹോസ്റ്റ് ടെർമിനൽ അവസാനിച്ചു. ഈ വിൻഡോ അടച്ച് വീണ്ടും തുറക്കുക."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ഇൻപുട്ട് ഭാഗികമായി എത്തിയിരിക്കാം. ഔട്ട്‌പുട്ട് പരിശോധിച്ച് സെഷൻ വീണ്ടും തുറക്കുക; പരിശോധിക്കാതെ കമാൻഡ് വീണ്ടും അയയ്ക്കരുത്."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "ടെർമിനൽ പിശക്. സെഷൻ അടച്ച് വീണ്ടും തുറക്കുക."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "ടെർമിനൽ ഔട്ട്‌പുട്ട് നഷ്ടപ്പെട്ടു. സെഷൻ അടച്ച് വീണ്ടും തുറക്കുക."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "ടെർമിനൽ വലുപ്പം മാറ്റൽ സ്ഥിരീകരിക്കാനായില്ല."
+
+msgid "Connection ended."
+msgstr "കണക്ഷൻ അവസാനിച്ചു."
+
+msgid "Terminal closed."
+msgstr "ടെർമിനൽ അടഞ്ഞു."
+
+msgid "Terminal communication error."
+msgstr "ടെർമിനൽ ആശയവിനിമയ പിശക്."
+
+msgid "Terminal connection was lost."
+msgstr "ടെർമിനൽ കണക്ഷൻ നഷ്ടപ്പെട്ടു."
+
+msgid "Switch windows"
+msgstr "വിൻഡോകൾ മാറുക"
+
+msgid "Privacy"
+msgstr "സ്വകാര്യത"
+
+msgid "Two-way file transfer rate"
+msgstr "ഇരുദിശാ ഫയൽ കൈമാറ്റ വേഗത"
+
+msgid "Toolbar command"
+msgstr "ടൂൾബാർ കമാൻഡ്"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "സ്വകാര്യതാ സ്ക്രീൻ കവർ നില സ്ഥിരീകരിക്കാനായില്ല. വീണ്ടും ഓഫാക്കാൻ ശ്രമിക്കുക."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "സ്വകാര്യത ഓൺ: ഹോസ്റ്റ് സ്ക്രീൻ മറച്ചു. ലോക്കൽ ഇൻപുട്ട് അനുവദനീയം"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "സ്വകാര്യത ഓഫ്: ഹോസ്റ്റ് സ്ക്രീൻ പുനഃസ്ഥാപിച്ചു"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "സ്വകാര്യത ഓൺ: ഹോസ്റ്റ് സ്ക്രീനും ലോക്കൽ ഇൻപുട്ടും സംരക്ഷിച്ചിരിക്കുന്നു"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "സ്വകാര്യത ഓഫ്: ഹോസ്റ്റ് സ്ക്രീനും ഇൻപുട്ടും പുനഃസ്ഥാപിച്ചു"
+
+msgid "{action} applied"
+msgstr "{action} പ്രയോഗിച്ചു"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: Windows സേവനത്തിലേക്ക് അഭ്യർത്ഥന അയച്ചു"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "സ്വകാര്യതാ മോഡ് മറ്റൊരു റിമോട്ട് കണക്ഷൻ ഉപയോഗിക്കുന്നു അല്ലെങ്കിൽ വിടുവിക്കുന്നു"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: മുമ്പത്തെ കമാൻഡ് ഇപ്പോഴും പ്രോസസ്സ് ചെയ്യുന്നു. അൽപ്പം കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "സ്വകാര്യതാ മോഡ് Pro അക്കൗണ്ടിൽ ലഭ്യമാണ്"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: നിലവിലെ പരിതസ്ഥിതിയിൽ ഹോസ്റ്റ് ഇത് പിന്തുണയ്ക്കുന്നില്ല"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del പരാജയപ്പെട്ടു: ഹോസ്റ്റ് AirdeskService-ഉം Services അനുവദിക്കുന്ന Windows സോഫ്റ്റ്‌വെയർ SAS നയവും പരിശോധിക്കുക"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ഹോസ്റ്റിൽ പ്രയോഗിക്കാനായില്ല (ഹോസ്റ്റ് ലോഗ് പരിശോധിക്കുക)"
+
+msgid "Privacy mode is on"
+msgstr "സ്വകാര്യതാ മോഡ് ഓണാണ്"
+
+msgid "Privacy mode is off"
+msgstr "സ്വകാര്യതാ മോഡ് ഓഫാണ്"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: കമാൻഡ് അയയ്ക്കാനായില്ല"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ഹോസ്റ്റിനായി കാത്തിരിക്കുന്നു"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ഹോസ്റ്റിൽ നിന്ന് പ്രതികരണമില്ല. ഹോസ്റ്റ് അപ്‌ഡേറ്റ്/കണക്ഷൻ പരിശോധിക്കുക (പ്രയോഗിച്ചതായി സ്ഥിരീകരിച്ചിട്ടില്ല)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "സംരക്ഷിച്ച ഡിസ്പ്ലേ മോഡ് പ്രയോഗിക്കാനായില്ല; ഡിസ്പ്ലേ നിലവിലെ മോഡിൽ തുറക്കുന്നു"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "ഹോസ്റ്റ് ഡിസ്പ്ലേ മോഡ് മാറ്റം പരാജയപ്പെട്ടു: പിന്തുണയ്ക്കുന്ന റെസല്യൂഷനുകളും റിഫ്രഷ് നിരക്കുകളും പരിശോധിക്കുക"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "ഇന്റർനെറ്റ് റൂട്ടിൽ സ്ട്രീം {fps} FPS ആണ്; 2x ഇന്റർപൊളേഷനോടെ 240 FPS-ൽ കാണിക്കുന്നു."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ലോക്കൽ നെറ്റ്‌വർക്ക് (LAN) കണക്ഷനിൽ മാത്രം ലഭ്യമാണ്; {fps} FPS-ൽ സ്ട്രീം ചെയ്യുന്നു."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "ഈ ഡിസ്പ്ലേ {hz} Hz-ൽ പ്രവർത്തിക്കുന്നു; {fps} FPS-ൽ സ്ട്രീം ചെയ്യുന്നു."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "ഡിസ്പ്ലേ മാറ്റത്തിന് പ്രതികരണം ലഭിക്കാത്തതിനാൽ റെസല്യൂഷൻ മാറ്റം റദ്ദാക്കി. വീണ്ടും തിരഞ്ഞെടുക്കുക"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "കോഡെക്, 4:4:4 അല്ലെങ്കിൽ ഡീകോഡർ മാറ്റുന്നതിന് മുമ്പ് 8-bit നിറം തിരഞ്ഞെടുത്ത് സ്ഥിരീകരണത്തിനായി കാത്തിരിക്കുക."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "ഈ റെൻഡററിൽ സോഫ്റ്റ്‌വെയർ ഡീകോഡർ ലഭ്യമല്ല"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "വീണ്ടും കണക്റ്റ് ചെയ്ത ശേഷം റെൻഡറർ മാറ്റങ്ങൾ ബാധകമാകും"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "{renderer} റെൻഡറർ മാറ്റം വീണ്ടും കണക്റ്റ് ചെയ്ത ശേഷം ബാധകമാകും"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "ഹാർഡ്‌വെയർ എൻകോഡിംഗ് ലഭ്യമല്ലാത്തതിനാൽ എൻകോഡിംഗ് CPU-വിലേക്ക് മാറി."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "വെർച്വൽ ഡിസ്പ്ലേ സജീവമാക്കാനായില്ല. ക്രമീകരണം > ഡിസ്പ്ലേകൾ എന്നതിൽ 'ഡിസ്പ്ലേ ചേർക്കുക' തിരഞ്ഞെടുക്കുക."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടറിൽ AirDeskVDD ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല. GDI ക്യാപ്ചർ ഉപയോഗിച്ച് അതിന്റെ സ്ക്രീൻ കാണിക്കുന്നു."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടറിലെ AirDeskVDD ലഭ്യമല്ല. GDI ക്യാപ്ചർ ഉപയോഗിച്ച് അതിന്റെ സ്ക്രീൻ കാണിക്കുന്നു."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടറിൽ AirDeskVDD ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടർ വെർച്വൽ ഡിസ്പ്ലേകളെ പിന്തുണയ്ക്കുന്നില്ല"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടറിലെ വെർച്വൽ ഡിസ്പ്ലേ മാറ്റാനായില്ല"
+
+msgid "Relative mouse mode"
+msgstr "റിലേറ്റീവ് മൗസ് മോഡ്"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: അബ്സൊല്യൂട്ട് മോഡിലേക്ക് മാറുക"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ലഭ്യമല്ല)"
+
+msgid "Custom {size}"
+msgstr "ഇഷ്ടാനുസൃതം {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "ഓട്ടോ"
+
+msgid "Default"
+msgstr "ഡിഫോൾട്ട്"
+
+msgid "Display {index}"
+msgstr "ഡിസ്പ്ലേ {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "ക്ലിപ്പ്ബോർഡ് അയയ്ക്കുന്നു... {percent}%"
+
+msgid "No video signal"
+msgstr "വീഡിയോ സിഗ്നലില്ല"
+
+msgid "Unlimited"
+msgstr "പരിധിയില്ല"
+
+msgid "Connecting..."
+msgstr "കണക്റ്റ് ചെയ്യുന്നു..."
+
+msgid "Host blocked this screen"
+msgstr "ഹോസ്റ്റ് ഈ സ്ക്രീൻ തടഞ്ഞു"
+
+msgid "The current capture path does not support local privacy"
+msgstr "നിലവിലെ ക്യാപ്ചർ പാത്ത് ലോക്കൽ സ്വകാര്യത പിന്തുണയ്ക്കുന്നില്ല"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "സ്വകാര്യതാ മോഡ് വിടുവിക്കുന്നു. അൽപ്പം കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "സ്വകാര്യതാ പ്രയോഗം സമയം കഴിഞ്ഞു അല്ലെങ്കിൽ റദ്ദാക്കി"
+
+msgid "Unsupported file name: {detail}"
+msgstr "പിന്തുണയ്ക്കാത്ത ഫയൽ പേര്: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "കൈമാറ്റ ഐഡന്റിഫയർ സൃഷ്ടിക്കാനായില്ല"
+
+msgid "File transfer encryption is not supported"
+msgstr "ഫയൽ കൈമാറ്റ എൻക്രിപ്ഷൻ പിന്തുണയ്ക്കുന്നില്ല"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 ആരംഭിക്കൽ പരാജയപ്പെട്ടു"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 പിന്തുണയ്ക്കുന്നില്ല"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 കണക്കാക്കൽ പരാജയപ്പെട്ടു"
+
+msgid "Not a valid absolute file path"
+msgstr "സാധുവായ പൂർണ്ണ ഫയൽ പാത്ത് അല്ല"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "സിംബോളിക് ലിങ്കുകളും ലിങ്ക് ചെയ്ത ഫോൾഡറുകളും കൈമാറാനാവില്ല"
+
+msgid "Could not read the file"
+msgstr "ഫയൽ വായിക്കാനായില്ല"
+
+msgid "The file changed during the transfer"
+msgstr "കൈമാറ്റത്തിനിടെ ഫയൽ മാറി"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "അതേ കൈമാറ്റം മറ്റൊരു കണക്ഷനിൽ നടക്കുന്നു"
+
+msgid "The file list is too large or empty"
+msgstr "ഫയൽ ലിസ്റ്റ് വളരെ വലുതോ ശൂന്യമോ ആണ്"
+
+msgid "Invalid file size"
+msgstr "അസാധുവായ ഫയൽ വലുപ്പം"
+
+msgid "The file is too large"
+msgstr "ഫയൽ വളരെ വലുതാണ്"
+
+msgid "Invalid file information"
+msgstr "അസാധുവായ ഫയൽ വിവരങ്ങൾ"
+
+msgid "The total file size is too large"
+msgstr "ആകെ ഫയൽ വലുപ്പം വളരെ വലുതാണ്"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "ഇരട്ട ഫയൽ പേരുകൾ, അല്ലെങ്കിൽ അക്ഷരങ്ങളുടെ വലുപ്പത്തിൽ മാത്രം വ്യത്യാസമുള്ള പേരുകൾ"
+
+msgid "Invalid folder structure"
+msgstr "അസാധുവായ ഫോൾഡർ ഘടന"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "കണക്ഷൻ അടഞ്ഞു അല്ലെങ്കിൽ ഫയൽ കൈമാറ്റത്തിന് അനുമതിയില്ല"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ഫയൽ കൈമാറ്റം റദ്ദാക്കി. പുനരാരംഭിക്കാൻ വീണ്ടും അയയ്ക്കുക"
+
+msgid "Could not create a file transfer packet"
+msgstr "ഫയൽ കൈമാറ്റ പാക്കറ്റ് സൃഷ്ടിക്കാനായില്ല"
+
+msgid "No file transfer path is available"
+msgstr "ഫയൽ കൈമാറ്റ പാത്ത് ലഭ്യമല്ല"
+
+msgid "The file transfer path is not responding"
+msgstr "ഫയൽ കൈമാറ്റ പാത്ത് പ്രതികരിക്കുന്നില്ല"
+
+msgid "File reception cancelled"
+msgstr "ഫയൽ സ്വീകരണം റദ്ദാക്കി"
+
+msgid "The other PC could not save the file"
+msgstr "മറ്റേ PC-ക്ക് ഫയൽ സംരക്ഷിക്കാനായില്ല"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "മറ്റേ PC-യുടെ രസീത് സ്ഥിരീകരണത്തിനായി കാത്തിരിക്കുന്നത് നിർത്തി. പുനരാരംഭിക്കാൻ വീണ്ടും അയയ്ക്കുക"
+
+msgid "Could not save the received file to disk"
+msgstr "ലഭിച്ച ഫയൽ ഡിസ്കിൽ സംരക്ഷിക്കാനായില്ല"
+
+msgid "The file list is nested too deeply"
+msgstr "ഫയൽ ലിസ്റ്റിലെ നെസ്റ്റിംഗ് വളരെ ആഴത്തിലാണ്"
+
+msgid "Invalid recovery identifier"
+msgstr "അസാധുവായ വീണ്ടെടുക്കൽ ഐഡന്റിഫയർ"
+
+msgid "The saved transfer information does not match"
+msgstr "സംരക്ഷിച്ച കൈമാറ്റ വിവരങ്ങൾ പൊരുത്തപ്പെടുന്നില്ല"
+
+msgid "Could not save the resume information"
+msgstr "പുനരാരംഭ വിവരങ്ങൾ സംരക്ഷിക്കാനായില്ല"
+
+msgid "Invalid partial file"
+msgstr "അസാധുവായ ഭാഗിക ഫയൽ"
+
+msgid "Invalid file index"
+msgstr "അസാധുവായ ഫയൽ സൂചിക"
+
+msgid "The file receive position does not match"
+msgstr "ഫയൽ സ്വീകരണ സ്ഥാനം പൊരുത്തപ്പെടുന്നില്ല"
+
+msgid "Could not open the partial file"
+msgstr "ഭാഗിക ഫയൽ തുറക്കാനായില്ല"
+
+msgid "Could not save the received file"
+msgstr "ലഭിച്ച ഫയൽ സംരക്ഷിക്കാനായില്ല"
+
+msgid "Could not save an empty file"
+msgstr "ശൂന്യ ഫയൽ സംരക്ഷിക്കാനായില്ല"
+
+msgid "The file did not arrive completely"
+msgstr "ഫയൽ പൂർണ്ണമായി എത്തിയില്ല"
+
+msgid "File verification failed. Send again to recover"
+msgstr "ഫയൽ പരിശോധന പരാജയപ്പെട്ടു. വീണ്ടെടുക്കാൻ വീണ്ടും അയയ്ക്കുക"
+
+msgid "The file list has not been verified yet"
+msgstr "ഫയൽ ലിസ്റ്റ് ഇതുവരെ പരിശോധിച്ചിട്ടില്ല"
+
+msgid "Some files are incomplete"
+msgstr "ചില ഫയലുകൾ അപൂർണ്ണമാണ്"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "അതേ പേരായി മാറുന്ന ഒരു ഫയൽ ഈ PC-യിൽ ഇതിനകം ഉണ്ട്"
+
+msgid "Could not create the received folder"
+msgstr "ലഭിച്ച ഫോൾഡർ സൃഷ്ടിക്കാനായില്ല"
+
+msgid "Could not publish the received file"
+msgstr "ലഭിച്ച ഫയൽ പ്രസിദ്ധീകരിക്കാനായില്ല"
+
+msgid "Could not deliver the received files"
+msgstr "ലഭിച്ച ഫയലുകൾ എത്തിക്കാനായില്ല"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "ലഭിച്ച ഫയലുകൾ ക്ലിപ്പ്ബോർഡിൽ വയ്ക്കാനായില്ല"
+
+msgid "Another file transfer is in progress"
+msgstr "മറ്റൊരു ഫയൽ കൈമാറ്റം നടക്കുന്നു"
+
+msgid "The file list size or order is invalid"
+msgstr "ഫയൽ ലിസ്റ്റിന്റെ വലുപ്പമോ ക്രമമോ അസാധുവാണ്"
+
+msgid "Duplicate file list"
+msgstr "ഇരട്ട ഫയൽ ലിസ്റ്റ്"
+
+msgid "Invalid restart request"
+msgstr "അസാധുവായ പുനരാരംഭ അഭ്യർത്ഥന"
+
+msgid "Could not reset the partial file"
+msgstr "ഭാഗിക ഫയൽ പുനഃസജ്ജമാക്കാനായില്ല"
+
+msgid "Invalid save confirmation position"
+msgstr "അസാധുവായ സംരക്ഷണ സ്ഥിരീകരണ സ്ഥാനം"
+
+msgid "Unsupported file transfer request"
+msgstr "പിന്തുണയ്ക്കാത്ത ഫയൽ കൈമാറ്റ അഭ്യർത്ഥന"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "ഫയൽ സ്വീകരണ ക്യൂ നിറഞ്ഞു. പുനരാരംഭിക്കാൻ വീണ്ടും അയയ്ക്കുക"
+
+msgid "Could not save the recovery identifier"
+msgstr "വീണ്ടെടുക്കൽ ഐഡന്റിഫയർ സംരക്ഷിക്കാനായില്ല"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "സംരക്ഷിച്ച വീണ്ടെടുക്കൽ ഐഡന്റിഫയർ അസാധുവാണ്"
+
+msgid "A file transfer is already in progress"
+msgstr "ഒരു ഫയൽ കൈമാറ്റം ഇതിനകം നടക്കുന്നു"
+
+msgid "The file list is too large"
+msgstr "ഫയൽ ലിസ്റ്റ് വളരെ വലുതാണ്"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "സാധാരണ ഫയലുകളും ഫോൾഡറുകളും മാത്രമേ കൈമാറാനാകൂ"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "10,000 ഫയലുകളും ഫോൾഡറുകളും വരെ കൈമാറാം"
+
+msgid "The source folder path changed"
+msgstr "ഉറവിട ഫോൾഡർ പാത്ത് മാറി"
+
+msgid "Unsupported source name"
+msgstr "പിന്തുണയ്ക്കാത്ത ഉറവിട പേര്"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "മറ്റേ PC അസാധുവായ പുനരാരംഭ സ്ഥാനം റിപ്പോർട്ട് ചെയ്തു"
+
+msgid "Could not open the file to send"
+msgstr "അയയ്ക്കാനുള്ള ഫയൽ തുറക്കാനായില്ല"
+
+msgid "Invalid save confirmation response"
+msgstr "അസാധുവായ സംരക്ഷണ സ്ഥിരീകരണ പ്രതികരണം"
+
+msgid "File transfer cancelled"
+msgstr "ഫയൽ കൈമാറ്റം റദ്ദാക്കി"
+
+msgid "Invalid file save confirmation response"
+msgstr "അസാധുവായ ഫയൽ സംരക്ഷണ സ്ഥിരീകരണ പ്രതികരണം"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "ഫോൾഡറുകൾ കൈമാറാൻ രണ്ട് PC-കളിലും ആപ്പ് ഏറ്റവും പുതിയ പതിപ്പിലേക്ക് അപ്‌ഡേറ്റ് ചെയ്യുക"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10-ൽ കൂടുതൽ ഫയലുകൾ. അയയ്ക്കുന്നതിന് മുമ്പ് ഒരു ZIP ആയി കംപ്രസ്സ് ചെയ്യാൻ ശുപാർശ ചെയ്യുന്നു. തിരഞ്ഞെടുത്തത്: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} ഫയൽ/ഫോൾഡർ സംരക്ഷിച്ചു · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "ഫയലുകൾ അയയ്ക്കുന്നു…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ഫയലുകൾ അയച്ചു. പഴയ പിയറുകൾ സംരക്ഷണം സ്ഥിരീകരിക്കണമെന്നില്ല · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ഫയൽ കൈമാറ്റമൊന്നും ആരംഭിച്ചില്ല. ഹോസ്റ്റിൽ ഫയലുകൾ പകർത്തിയിട്ടുണ്ടെന്ന് പരിശോധിക്കുക."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ഫയലുകളൊന്നും കണ്ടെത്തിയില്ല. ഹോസ്റ്റിൽ ഫയലുകൾ പകർത്തി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ഹോസ്റ്റ് ക്ലിപ്പ്ബോർഡ് വായിക്കാനായില്ല. ഫയലുകൾ വീണ്ടും പകർത്തി ശ്രമിക്കുക."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "പകർത്തിയ ഫയലുകൾ ഹോസ്റ്റിന് ആക്‌സസ് ചെയ്യാനായില്ല. ഫയൽ അനുമതികൾ പരിശോധിക്കുക."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "ഓരോ കൈമാറ്റത്തിലും പരമാവധി 256 ഫയലുകളോ ഫോൾഡറുകളോ തിരഞ്ഞെടുക്കുക."
+
+msgid "Sign in on the host and try again."
+msgstr "ഹോസ്റ്റിൽ സൈൻ ഇൻ ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "ഹോസ്റ്റിന് ഫയൽ കൈമാറ്റം ആരംഭിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Requested clipboard files from the host"
+msgstr "ഹോസ്റ്റിൽ നിന്ന് ക്ലിപ്പ്ബോർഡ് ഫയലുകൾ അഭ്യർത്ഥിച്ചു"
+
+msgid "Could not request clipboard files"
+msgstr "ക്ലിപ്പ്ബോർഡ് ഫയലുകൾ അഭ്യർത്ഥിക്കാനായില്ല"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "കണക്റ്റ് ചെയ്ത റിമോട്ട് PC-യിലേക്ക് മാത്രമേ ക്ലിപ്പ്ബോർഡ് അയയ്ക്കാനാകൂ"
+
+msgid "The file transfer connection was closed"
+msgstr "ഫയൽ കൈമാറ്റ കണക്ഷൻ അടഞ്ഞു"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "മറ്റേ PC ഫോൾഡർ കൈമാറ്റങ്ങൾ പിന്തുണയ്ക്കുന്നില്ല. 'ZIP ആയി അയയ്ക്കുക' തിരഞ്ഞെടുക്കുക."
+
+msgid "Files received. Ready to paste"
+msgstr "ഫയലുകൾ ലഭിച്ചു. ഒട്ടിക്കാൻ തയ്യാർ"
+
+msgid "Verifying received files…"
+msgstr "ലഭിച്ച ഫയലുകൾ പരിശോധിക്കുന്നു…"
+
+msgid "Receiving files…"
+msgstr "ഫയലുകൾ സ്വീകരിക്കുന്നു…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "റിമോട്ട് PC-യിലെ സംരക്ഷണം സ്ഥിരീകരിക്കുന്നു… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "ഫോൾഡർ തുറക്കുക"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "സ്ക്രീൻ റെക്കോർഡിംഗിന് Pro അല്ലെങ്കിൽ അതിനു മുകളിലുള്ളത് ആവശ്യമാണ്"
+
+msgid "Timed out checking the privacy connection"
+msgstr "സ്വകാര്യതാ കണക്ഷൻ പരിശോധന സമയം കഴിഞ്ഞു"
+
+msgid "Privacy mode was turned off locally"
+msgstr "സ്വകാര്യതാ മോഡ് ലോക്കലായി ഓഫാക്കി"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "സ്വകാര്യതാ സ്ക്രീൻ കവർ പ്രയോഗിക്കാനായില്ല. Windows പിശക്: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "സ്വകാര്യതാ സ്ക്രീൻ കവർ നീക്കം ചെയ്തെന്ന് സ്ഥിരീകരിക്കാനായില്ല"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "സ്വകാര്യതാ സ്ക്രീൻ കവർ നീക്കം ചെയ്തെന്ന് സ്ഥിരീകരിക്കാനായില്ല: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Windows സേവനം വഴി പങ്കിടുമ്പോൾ സ്വകാര്യതാ മോഡ് ലഭ്യമാണ്"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ഈ ഹോസ്റ്റ് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം ലോക്കൽ സ്ക്രീൻ സ്വകാര്യത പിന്തുണയ്ക്കുന്നില്ല"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "സ്വകാര്യതാ കണക്ഷൻ കാലഹരണപ്പെട്ടതിനാൽ സ്ക്രീൻ കവർ നീക്കം ചെയ്തു"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "സ്ക്രീൻ കവർ ക്യാപ്ചറിൽ നിന്ന് ഒഴിവാക്കാനാകാത്തതിനാൽ സ്വകാര്യത ഓഫാക്കി"
+
+msgid "No monitor is available for the screen cover"
+msgstr "സ്ക്രീൻ കവറിന് മോണിറ്റർ ലഭ്യമല്ല"
+
+msgid "Could not create the screen cover window"
+msgstr "സ്ക്രീൻ കവർ വിൻഡോ സൃഷ്ടിക്കാനായില്ല"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "ലോഗിൻ സെഷൻ മാറിയതിനാൽ സ്ക്രീൻ കവർ നീക്കം ചെയ്തു"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "മോണിറ്റർ ക്രമീകരണം മാറിയതിനാൽ സ്ക്രീൻ കവർ നീക്കം ചെയ്തു"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk സ്വകാര്യതാ മോഡ്\nസ്ക്രീൻ മാത്രം മറച്ചു · കീബോർഡ്, മൗസ് ഇൻപുട്ട് അനുവദനീയം\nഓഫാക്കാൻ: റിമോട്ട് ടൂൾബാറിൽ സ്വകാര്യതാ മോഡ് ഓഫാക്കുക"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del AirdeskService ഉടമസ്ഥതയിലുള്ള ഹോസ്റ്റുകളിൽ മാത്രം ലഭ്യമാണ്"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows സോഫ്റ്റ്‌വെയർ SAS നയം Services അനുവദിക്കണം"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del Windows സേവന ഹോസ്റ്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു"
+
+msgid "Allow remote file access"
+msgstr "റിമോട്ട് ഫയൽ ആക്‌സസ് അനുവദിക്കുക"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk-ന് ആക്‌സസ് ചെയ്യാനായില്ല: {folders}. System Settings → Privacy & Security → Files & Folders-ൽ ഈ ഫോൾഡറുകൾ അനുവദിക്കുക. ടെർമിനൽ ആക്‌സസ് പ്രവർത്തനക്ഷമമായി തുടരും; ഫയൽ ബ്രൗസിംഗിനും കമാൻഡുകൾക്കും നിങ്ങൾ അനുവദിക്കുന്ന സ്ഥാനങ്ങൾ മാത്രമേ ഉപയോഗിക്കാനാകൂ. മറ്റ് സംരക്ഷിത സ്ഥാനങ്ങൾക്ക് Full Disk Access ഓപ്ഷണലാണ്; അത് നിങ്ങൾ തന്നെ System Settings-ൽ പ്രവർത്തനക്ഷമമാക്കണം."
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders ക്രമീകരണം"
+
+msgid "Later"
+msgstr "പിന്നീട്"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access ക്രമീകരണം"
+
+msgid "Permission needed for file transfer"
+msgstr "ഫയൽ കൈമാറ്റത്തിന് അനുമതി ആവശ്യമാണ്"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk നിങ്ങളുടെ Downloads ഫോൾഡർ (Downloads/AirDesk) വഴി ഫയലുകൾ അയയ്ക്കുകയും സ്വീകരിക്കുകയും ചെയ്യുന്നു. System Settings → Privacy & Security → Files & Folders-ൽ AirDesk-ന് Downloads അനുവദിക്കുക."
+
+msgid "Open settings"
+msgstr "ക്രമീകരണം തുറക്കുക"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "ഈ കോഡ്, പരാജയപ്പെട്ട ഘട്ടം, വിശദമായ കാരണം എന്നിവ റിപ്പോർട്ട് ചെയ്യുക."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "സൈൻ-ഇൻ വിവരങ്ങൾ പരിശോധിച്ച് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "ഹോസ്റ്റിന്റെ ആക്‌സസ്, ടിയർ, അംഗീകാര ക്രമീകരണങ്ങൾ അതിന്റെ ഉടമയുമായി പരിശോധിക്കുക."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API പ്രതികരണവും AirDesk സെർവറിലേക്കുള്ള കണക്റ്റിവിറ്റിയും പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "കമ്പ്യൂട്ടർ ലിസ്റ്റ് പുതുക്കി ഹോസ്റ്റ് ഓൺലൈനാണെന്നും പങ്കിടുന്നുണ്ടെന്നും പരിശോധിക്കുക."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "കണക്ഷൻ അഭ്യർത്ഥന പരിശോധിക്കാൻ ഹോസ്റ്റ് ഉടമയോട് ആവശ്യപ്പെട്ട് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "അഭ്യർത്ഥന അംഗീകരിക്കാൻ ഹോസ്റ്റ് ഉടമ ലഭ്യമായിരിക്കുമ്പോൾ വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "പ്രതികരണ കാരണം രേഖപ്പെടുത്തി ആപ്പ്, സെർവർ പതിപ്പുകൾ അനുയോജ്യമാണോ എന്ന് പരിശോധിക്കുക."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "ഇതേ നെറ്റ്‌വർക്ക് ഉപയോഗിച്ച് ഈ കമ്പ്യൂട്ടറിൽ ഇമെയിൽ സ്ഥിരീകരണ ലിങ്ക് തുറന്ന ശേഷം വീണ്ടും സൈൻ ഇൻ ചെയ്യുക. ലിങ്കിന് 15 മിനിറ്റ് സാധുതയുണ്ട്."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "സ്ഥിരീകരണ ഇമെയിൽ അയയ്ക്കാനായില്ല. അൽപ്പനേരം കാത്ത് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "മറ്റ് കമ്പ്യൂട്ടറുകളിലേക്ക് കണക്റ്റ് ചെയ്യാൻ ഈ കമ്പ്യൂട്ടറിൽ വീണ്ടും സൈൻ ഇൻ ചെയ്യുക. അകത്തേക്കുള്ള കണക്ഷനുകൾ ലഭ്യമായി തുടരും."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "നിങ്ങളുടെ ലോഗിൻ കാലഹരണപ്പെട്ടു. വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "ഈ കമ്പ്യൂട്ടറിലെ തീയതിയും സമയവും പരിശോധിച്ച്, സിസ്റ്റം ക്ലോക്ക് സമന്വയിപ്പിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "രണ്ട് PC-കളിലും LAN കണ്ടെത്തലും STUN/NAT നിരീക്ഷണങ്ങളും പരിശോധിക്കുക. STUN പരാജയം മാത്രം UDP തടഞ്ഞിരിക്കുന്നു എന്ന് തെളിയിക്കുന്നില്ല."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "രണ്ട് PC-കളിലും ഹോസ്റ്റ്, റൂട്ട്, ആപ്പ്-നിർദ്ദിഷ്ട UDP ഫയർവാൾ നിയമങ്ങൾ പരിശോധിക്കുക."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "പഞ്ച് പ്രോബുകൾക്ക് ശേഷം നേരിട്ടുള്ള UDP കണക്ഷൻ ശ്രമത്തിന്റെ സമയം കഴിഞ്ഞു. വീണ്ടും ശ്രമിച്ച് രണ്ട് ഉപകരണങ്ങളുടെയും കണക്ഷൻ ലോഗുകളും നെറ്റ്‌വർക്ക് ക്രമീകരണങ്ങളും താരതമ്യം ചെയ്യുക. സമയം കഴിഞ്ഞതുകൊണ്ട് മാത്രം അതിന്റെ കാരണമോ ഉത്തരവാദിയായ ഉപകരണമോ തിരിച്ചറിയാനാവില്ല."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "ഇരു പിയറുകളുടെയും ഹാൻഡ്ഷേക്ക്, ഐഡന്റിറ്റി ലോഗുകൾ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "ഹോസ്റ്റ് ഐഡന്റിറ്റിയും സെഷൻ അംഗീകാരവും സ്ഥിരീകരിക്കുക. സർട്ടിഫിക്കറ്റ് പരിശോധന മറികടക്കരുത്."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "ആവശ്യപ്പെട്ട UDP പോർട്ട് ഏത് ലോക്കൽ പ്രോസസ്സിന്റെ കൈവശമാണെന്ന് പരിശോധിച്ച്, ലഭ്യമായ പോർട്ട് ഉപയോഗിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "ഹോസ്റ്റ് നിന്നോ അല്ലെങ്കിൽ ഏതെങ്കിലും നെറ്റ്‌വർക്ക് മാറിയോ എന്ന് പരിശോധിച്ച് വീണ്ടും കണക്റ്റ് ചെയ്യുക."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "റിമോട്ട് സെഷൻ അംഗീകാരം കാലഹരണപ്പെടുകയോ പിൻവലിക്കുകയോ ചെയ്തു. ആക്‌സസ് വീണ്ടും സ്ഥിരീകരിക്കാൻ വീണ്ടും കണക്റ്റ് ചെയ്യുക."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "വിശദമായ കാരണത്തിലെ ക്ലയന്റ് GPU ഡ്രൈവറും റെൻഡറർ ബാക്കെൻഡും പരിശോധിക്കുക."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "ക്ലയന്റ് കോഡെക് റൺടൈമും GPU പിന്തുണയും പരിശോധിക്കുക; പിന്തുണയുള്ള കോഡെക്കും പിക്സൽ ഫോർമാറ്റും ശ്രമിക്കുക."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "ഹോസ്റ്റിൽ, തിരഞ്ഞെടുത്ത ഡിസ്പ്ലേ, സ്ക്രീൻ ക്യാപ്ചർ അനുമതി, ക്യാപ്ചർ ബാക്കെൻഡ് എന്നിവ പരിശോധിക്കുക."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "ഹോസ്റ്റ് എൻകോഡർ റൺടൈമും ഡ്രൈവറും പരിശോധിക്കുക; പിന്തുണയുള്ള റെസല്യൂഷൻ, കോഡെക്, HDR ക്രമീകരണം എന്നിവ ഉപയോഗിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "ഹോസ്റ്റ് VDD ഡ്രൈവർ, ഡിസ്പ്ലേ ടോപ്പോളജി, ADD/SELECT അക്‌നോളജ്‌മെന്റ് എന്നിവ പരിശോധിക്കുക."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "ഹോസ്റ്റിലെ ക്യാപ്ചർ/എൻകോഡ്/അയയ്ക്കൽ കൗണ്ടറുകൾ ക്ലയന്റിലെ സ്വീകരണ കൗണ്ടറുകളുമായി താരതമ്യം ചെയ്യുക."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "ക്ലയന്റിലെ പാക്കറ്റ് നഷ്ടം, ഫ്രെയിം അസംബ്ലി, പഴകിയ ഫ്രെയിം കൗണ്ടറുകൾ എന്നിവ പരിശോധിക്കുക."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "അസംബിൾ ചെയ്തതും ഡീകോഡ് ചെയ്തതുമായ ഫ്രെയിം കൗണ്ടറുകൾ താരതമ്യം ചെയ്ത് ഡീകോഡർ പിശക് പരിശോധിക്കുക."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "റെൻഡർ ചെയ്ത ഫ്രെയിം കൗണ്ടറുകൾ, ക്ലയന്റ് വിൻഡോ, GPU അവതരണ പിശകുകൾ എന്നിവ പരിശോധിക്കുക."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "ഓഡിയോ ഉപകരണ തിരഞ്ഞെടുപ്പ്, അനുമതികൾ, ക്യാപ്ചർ/പ്ലേബാക്ക് പിശക് എന്നിവ പരിശോധിക്കുക."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "ഇൻപുട്ട് അനുമതികളും ഹോസ്റ്റ് ഇന്ററാക്ടീവ് ഇൻപുട്ട് ഹെൽപ്പറും പരിശോധിക്കുക."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "ഹോസ്റ്റ് ViGEmBus ഡ്രൈവറും വെർച്വൽ കൺട്രോളർ കണക്ഷൻ ഫലവും പരിശോധിക്കുക."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "കാരണത്തിൽ പറഞ്ഞിരിക്കുന്ന അനുമതി OS ക്രമീകരണത്തിൽ നൽകി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "ഇൻസ്റ്റാൾ ചെയ്ത എക്സിക്യൂട്ടബിളും റൺടൈം ഫയലുകളും ലഭ്യമാണെന്ന് പരിശോധിക്കുക."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "ചൈൽഡ് പ്രോസസ്സ് ലോഗും ക്രാഷ് റിപ്പോർട്ടും ശേഖരിക്കുക; അവസാന ഘട്ടം ഒരു നിരീക്ഷണം മാത്രമാണ്."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "അവസാന ഘട്ടവും അതിന്റെ കൗണ്ടറുകളും പരിശോധിക്കുക; വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് ചൈൽഡ് പ്രോസസ്സ് പരിശോധിക്കുക."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "ക്രമീകരണ മൂല്യം, ഉപകരണ പിന്തുണ, ഹോസ്റ്റ് അക്‌നോളജ്‌മെന്റ് എന്നിവ പരിശോധിക്കുക."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "സംഭരണ ഇടവും AirDesk സ്റ്റേറ്റ് ഡയറക്ടറിയിലേക്കുള്ള ആക്‌സസും പരിശോധിക്കുക."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "ഹോസ്റ്റ് സേവന/പ്രോസസ്സ് ലോഗും ആരംഭിക്കാനാകാത്ത ഘടകവും പരിശോധിക്കുക."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "ഘട്ടം റിപ്പോർട്ട് ചെയ്തിട്ടില്ല"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "റിമോട്ട് വിൻഡോ ലോഞ്ച്"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "സൈൻ-ഇൻ സ്ഥിരീകരണം"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "ഹോസ്റ്റ് കണ്ടെത്തൽ"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "നെറ്റ്‌വർക്ക് റൂട്ട് കണ്ടെത്തൽ"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "സെർവർ സെഷൻ അംഗീകാരം"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "ഹോസ്റ്റ് അംഗീകാരം"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "ഹോസ്റ്റ് ഐഡന്റിറ്റി സ്ഥിരീകരണം"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "നേരിട്ടുള്ള UDP കണക്ഷൻ / സുരക്ഷിത ഹാൻഡ്ഷേക്ക്"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "റിമോട്ട് വിൻഡോ ആരംഭിക്കൽ"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "വീഡിയോ ഡീകോഡർ ആരംഭിക്കൽ"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "ഓഡിയോ ആരംഭിക്കൽ"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "ഇൻപുട്ട് ആരംഭിക്കൽ"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "വെർച്വൽ ഡിസ്പ്ലേ തിരഞ്ഞെടുപ്പ്"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "ആദ്യ വീഡിയോ പാക്കറ്റ്"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "വീഡിയോ ഫ്രെയിം പുനഃസംയോജനം"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "ആദ്യ ഡീകോഡ് ചെയ്ത ഫ്രെയിം"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "ആദ്യ ഫ്രെയിം അവതരണം"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "സ്ട്രീമിംഗ്"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "ലോഗുകൾ അയയ്ക്കാൻ HTTPS API വിലാസം ആവശ്യമാണ്. സെർവർ ക്രമീകരണം പരിശോധിക്കുക."
+
+msgid "Check your sign-in and try again."
+msgstr "സൈൻ-ഇൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Too many reports. Please try again later."
+msgstr "വളരെയധികം റിപ്പോർട്ടുകൾ. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "അപ്‌ലോഡ് വളരെ വലുതാണ്. ഈ ഡയലോഗ് അടച്ച് പുതിയ റിപ്പോർട്ട് തയ്യാറാക്കുക."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "സെർവറിന് ഈ റിപ്പോർട്ടോ സമ്മത പതിപ്പോ സാധൂകരിക്കാനായില്ല. ആപ്പ് അപ്‌ഡേറ്റ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ഈ സെർവറിൽ ലോഗ് സമർപ്പണം ലഭ്യമല്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "ഡെലിവറി സ്ഥിരീകരിക്കാനായില്ല. കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക. റിപ്പോർട്ട് ഇതിനകം എത്തിയിരിക്കാം."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "ആപ്പ് ലോഗുകളൊന്നും കണ്ടെത്തിയില്ല. പ്രശ്നം പുനഃസൃഷ്ടിച്ച് ഈ ഡയലോഗ് വീണ്ടും തുറക്കുക."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "ലോഗുകൾ തയ്യാറാക്കാനായില്ല. ഈ ഡയലോഗ് അടച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "ബ്രൗസർ തുറക്കാനായില്ല. {url} സന്ദർശിക്കുക."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "വിവരണം 1,000 UTF-8 ബൈറ്റിനുള്ളിൽ നിർത്തുക."
+
+msgid "Logs exceed the upload limit."
+msgstr "ലോഗുകൾ അപ്‌ലോഡ് പരിധി കവിയുന്നു."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "പിന്തുണ ഡാറ്റ സംരക്ഷിക്കാനായില്ല.\n\nപോർട്ടബിൾ ഫയൽ ഡെസ്ക്ടോപ്പ് പോലുള്ള, എഴുതാനാകുന്ന സാധാരണ ഫോൾഡറിലേക്ക് നീക്കി വീണ്ടും പ്രവർത്തിപ്പിക്കുക. പ്രശ്നം തുടർന്നാൽ, താഴെയുള്ള എക്സിറ്റ് കോഡ് പിന്തുണയ്ക്ക് നൽകുക."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support ഇതിനകം ഈ ഫോൾഡറിൽ നിന്ന് പ്രവർത്തിക്കുന്നു.\n\nഅതിന്റെ തുറന്ന വിൻഡോയിലേക്ക് മടങ്ങുക. പുനരാരംഭിക്കാൻ, വീണ്ടും പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് ആ വിൻഡോയിൽ നിന്ന് നിലവിലുള്ള പ്രോഗ്രാം അടയ്ക്കുക."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support-ൽ അപ്രതീക്ഷിത പിശക് സംഭവിച്ചു.\n\nഈ വിൻഡോ അടച്ച് AirDesk Support വീണ്ടും പ്രവർത്തിപ്പിക്കുക. പ്രശ്നം തുടർന്നാൽ, താഴെയുള്ള എക്സിറ്റ് കോഡ് പിന്തുണയ്ക്ക് നൽകുക."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ആരംഭിക്കാനായില്ല.\n\nഈ വിൻഡോ അടച്ച്, ഔദ്യോഗിക വെബ്സൈറ്റിൽ നിന്ന് പോർട്ടബിൾ ഫയൽ വീണ്ടും ഡൗൺലോഡ് ചെയ്ത് പ്രവർത്തിപ്പിക്കുക. പ്രശ്നം തുടർന്നാൽ, താഴെയുള്ള എക്സിറ്റ് കോഡ് പിന്തുണയ്ക്ക് നൽകുക."
+
+msgid "Exit code: {code}"
+msgstr "എക്സിറ്റ് കോഡ്: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "ഹോസ്റ്റിലേക്കുള്ള കണക്ഷൻ അവസാനിച്ചു"
+
+msgid "Product feature approval is turned off."
+msgstr "ഉൽപ്പന്ന ഫീച്ചർ അംഗീകാരം ഓഫാക്കിയിരിക്കുന്നു."
+
+msgid "Ad · {sponsor}"
+msgstr "പരസ്യം · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "കൂടുതലറിയുക  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · പരസ്യം"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9 അക്ക AirDesk നമ്പർ നൽകുക."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "നമ്പർ കണ്ടെത്തിയില്ല അല്ലെങ്കിൽ നിങ്ങൾക്ക് കണക്റ്റ് ചെയ്യാൻ അനുമതിയില്ല."
+
+msgid "Computer not found."
+msgstr "കമ്പ്യൂട്ടർ കണ്ടെത്തിയില്ല."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "ഹോസ്റ്റിന് ഈ ഫ്രെയിം നിരക്കിൽ വീഡിയോ അയയ്ക്കാനാവില്ല; നിലവിലെ ഫ്രെയിം നിരക്ക് നിലനിർത്തുന്നു"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "ഹോസ്റ്റിന് ആവശ്യപ്പെട്ട ഫ്രെയിം നിരക്കിൽ വീഡിയോ അയയ്ക്കാനാവില്ല; കുറഞ്ഞ ഫ്രെയിം നിരക്ക് ഉപയോഗിക്കുന്നു"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "ഈ ഫ്രെയിം നിരക്കിന് എല്ലാ വ്യൂവർമാർക്കും Pro ആവശ്യമാണ്; നിലവിലെ ഫ്രെയിം നിരക്ക് നിലനിർത്തുന്നു"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk അനുവദിക്കുക"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk ലിസ്റ്റിലേക്ക് വലിച്ചിടുക"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "System Settings-ലെ ആപ്പ് ലിസ്റ്റിൽ ഐക്കൺ ഇട്ട ശേഷം അതിന്റെ സ്വിച്ച് ഓണാക്കുക."
+
+msgid "More options"
+msgstr "കൂടുതൽ ഓപ്ഷനുകൾ"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "ഇരു ഉപകരണങ്ങളും ഹാർഡ്‌വെയറിൽ പിന്തുണയ്ക്കുന്ന കോഡെക് ഓട്ടോ തിരഞ്ഞെടുക്കുന്നു: HEVC, പിന്നെ AV1, പിന്നെ H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "ഓട്ടോ"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "ഓഫ്: ഡിസ്പ്ലേ റിഫ്രഷ് സ്ട്രീം FPS-ന്റെ കുറഞ്ഞത് 2x ആകണം"
+
+msgid "Off: video is larger than 1080p"
+msgstr "ഓഫ്: വീഡിയോ 1080p-യേക്കാൾ വലുതാണ്"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "ഓഫ്: 8-bit SDR വീഡിയോ ആവശ്യമാണ്"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "ഓഫ്: സ്ട്രീം FPS 30-120 ആകണം"
+
+msgid "Off: display clock unavailable"
+msgstr "ഓഫ്: ഡിസ്പ്ലേ ക്ലോക്ക് ലഭ്യമല്ല"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "റിമോട്ട് PC സൈൻ ഇൻ ചെയ്ത ഡെസ്ക്ടോപ്പിലേക്ക് മാറുന്നു. വീണ്ടും കണക്റ്റ് ചെയ്യുന്നു..."
+
+msgid "Up to 4× stream FPS"
+msgstr "സ്ട്രീം FPS-ന്റെ 4× വരെ"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K അല്ലെങ്കിൽ താഴെ · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "ഓഫ്: വീഡിയോ 4K-യേക്കാൾ വലുതാണ്"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "ഡ്രൈവർ സ്വീകരിക്കുന്നതുവരെ LS1 ഉപയോഗിക്കുന്നു"
+
+msgid "Not allowed on this computer:"
+msgstr "ഈ കമ്പ്യൂട്ടറിൽ അനുവദിച്ചിട്ടില്ല:"
+
+msgid "keyboard and mouse"
+msgstr "കീബോർഡും മൗസും"
+
+msgid "audio"
+msgstr "ഓഡിയോ"
+
+msgid "clipboard"
+msgstr "ക്ലിപ്പ്ബോർഡ്"
+
+msgid "file transfer"
+msgstr "ഫയൽ കൈമാറ്റം"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ചില ഇനങ്ങൾ ഇല്ലാതാക്കാനായില്ല. ശേഷിക്കുന്നവ കാണാൻ പുതുക്കുക."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "ഇനം ഇല്ലാതാക്കാനായില്ല. അത് മറ്റൊരു പ്രോഗ്രാമിൽ തുറന്നിരിക്കാം."
+
+msgid "This folder has too many items for this action."
+msgstr "ഈ പ്രവർത്തനത്തിന് ഈ ഫോൾഡറിൽ വളരെയധികം ഇനങ്ങളുണ്ട്."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "ഈ പ്രവർത്തനം ഉപയോഗിക്കാൻ ഹോസ്റ്റിൽ AirDesk അപ്‌ഡേറ്റ് ചെയ്യുക."
+
+msgid "This file is not text and cannot be edited."
+msgstr "ഈ ഫയൽ ടെക്സ്റ്റ് അല്ല, എഡിറ്റ് ചെയ്യാനാവില്ല."
+
+msgid "This file's text encoding is not supported."
+msgstr "ഈ ഫയലിന്റെ ടെക്സ്റ്റ് എൻകോഡിംഗ് പിന്തുണയ്ക്കുന്നില്ല."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB-യിൽ കൂടിയ ഫയലുകൾ എഡിറ്റ് ചെയ്യാനാവില്ല."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "ചില പ്രതീകങ്ങൾ ഈ ഫയലിന്റെ എൻകോഡിംഗിൽ സംരക്ഷിക്കാനാവില്ല."
+
+msgid "Choose a file."
+msgstr "ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക."
+
+msgid "Deleting…"
+msgstr "ഇല്ലാതാക്കുന്നു…"
+
+msgid "Deleted"
+msgstr "ഇല്ലാതാക്കി"
+
+msgid "Deleted {count} items"
+msgstr "{count} ഇനങ്ങൾ ഇല്ലാതാക്കി"
+
+msgid "Duplicating…"
+msgstr "തനിപ്പകർപ്പാക്കുന്നു…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} ആയി തനിപ്പകർപ്പാക്കി"
+
+msgid "Opening…"
+msgstr "തുറക്കുന്നു…"
+
+msgid "Saving…"
+msgstr "സംരക്ഷിക്കുന്നു…"
+
+msgid "Saved"
+msgstr "സംരക്ഷിച്ചു"
+
+msgid "Another file operation is running."
+msgstr "മറ്റൊരു ഫയൽ പ്രവർത്തനം നടക്കുന്നു."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "വരി {line}/{lines}, കോളം {column}"
+
+msgid "The cut buffer is empty"
+msgstr "കട്ട് ബഫർ ശൂന്യമാണ്"
+
+msgid "Nothing to undo"
+msgstr "പഴയപടിയാക്കാൻ ഒന്നുമില്ല"
+
+msgid "Nothing to redo"
+msgstr "വീണ്ടും ചെയ്യാൻ ഒന്നുമില്ല"
+
+msgid "Not found"
+msgstr "കണ്ടെത്തിയില്ല"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} എണ്ണം മാറ്റിസ്ഥാപിച്ചു"
+
+msgid "Enter a line number"
+msgstr "ഒരു വരി നമ്പർ നൽകുക"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "ഫയലുകൾ അയയ്ക്കാൻ റിമോട്ട് കമ്പ്യൂട്ടർ പാളിയിൽ ഇടുക."
+
+msgid "Remote computer"
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടർ"
+
+msgid "This computer"
+msgstr "ഈ കമ്പ്യൂട്ടർ"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "അഡ്മിനിസ്ട്രേറ്റർ അനുമതി നിരസിച്ചു. വേക്ക് ക്രമീകരണങ്ങൾ മാറ്റിയില്ല."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ഇപ്പോഴും വേക്ക് ക്രമീകരണങ്ങൾ പ്രയോഗിക്കുന്നു. അൽപ്പം കഴിഞ്ഞ് വീണ്ടും പരിശോധിക്കുക."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "വേക്ക് ക്രമീകരണങ്ങൾ മാറ്റാനായില്ല. വീണ്ടും ശ്രമിക്കുക അല്ലെങ്കിൽ Device Manager-ൽ പ്രവർത്തനക്ഷമമാക്കുക."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "അഡ്മിനിസ്ട്രേറ്റർ അനുമതി നിരസിച്ചു. സേവനം മാറ്റിയില്ല."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "അനുമതി നിരസിച്ചു. ലോഗിനിൽ ആരംഭിക്കൽ മാറ്റിയില്ല."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk സേവനം ഇൻസ്റ്റാൾ ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക അല്ലെങ്കിൽ AirDesk വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk സേവനം നീക്കം ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not change start on login."
+msgstr "ലോഗിനിൽ ആരംഭിക്കൽ മാറ്റാനായില്ല."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk സേവനം ഇൻസ്റ്റാൾ ചെയ്തു"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk സേവനം നീക്കം ചെയ്തു"
+
+msgid "Start on login turned on"
+msgstr "ലോഗിനിൽ ആരംഭിക്കൽ ഓണാക്കി"
+
+msgid "Start on login turned off"
+msgstr "ലോഗിനിൽ ആരംഭിക്കൽ ഓഫാക്കി"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows അഡ്മിനിസ്ട്രേറ്റർ അനുമതി നിരസിച്ചതിനാൽ അപ്‌ഡേറ്റ് ഇൻസ്റ്റാൾ ചെയ്തില്ല. നിങ്ങൾ 'വീണ്ടും ശ്രമിക്കുക' തിരഞ്ഞെടുക്കുകയോ AirDesk പുനരാരംഭിക്കുകയോ ചെയ്യുന്നതുവരെ AirDesk വീണ്ടും ചോദിക്കില്ല."
+
+msgid "This computer is already online."
+msgstr "ഈ കമ്പ്യൂട്ടർ ഇതിനകം ഓൺലൈനിലാണ്."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "വേക്ക് അഭ്യർത്ഥന ഒരു AirDesk ഉപകരണത്തിൽ എത്തി. കമ്പ്യൂട്ടർ ആരംഭിച്ച ശേഷം അതിന്റെ നില പരിശോധിക്കുക."
+
+msgid "Last device activity"
+msgstr "ഉപകരണത്തിന്റെ അവസാന പ്രവർത്തനം"
+
+msgid "Remote boot"
+msgstr "റിമോട്ട് ബൂട്ട്"
+
+msgid "Unknown"
+msgstr "അജ്ഞാതം"
+
+msgid "{ext} file"
+msgstr "{ext} ഫയൽ"
+
+msgid "{count} items"
+msgstr "{count} ഇനങ്ങൾ"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ഫയലുകളും {folders} ഫോൾഡറുകളും. ആകെ വലുപ്പം: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടർ ഈ ഫോൾഡറിലേക്കുള്ള ആക്‌സസ് തടഞ്ഞു. Mac ആണെങ്കിൽ, ആ കമ്പ്യൂട്ടറിൽ System Settings → Privacy & Security → Files & Folders (അല്ലെങ്കിൽ Full Disk Access) എന്നതിൽ AirDesk അനുവദിക്കുക."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS ഈ ഫോൾഡറിലേക്കുള്ള ആക്‌സസ് തടഞ്ഞു. System Settings → Privacy & Security → Files & Folders (അല്ലെങ്കിൽ Full Disk Access) എന്നതിൽ AirDesk അനുവദിച്ച ശേഷം പുതുക്കുക."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ഈ കമ്പ്യൂട്ടറിൽ ഈ ഫോൾഡറിലേക്കുള്ള ആക്‌സസ് നിഷേധിച്ചു."
+
+msgid "CCTV view"
+msgstr "CCTV വ്യൂ"
+
+msgid "Exit CCTV view"
+msgstr "CCTV വ്യൂവിൽ നിന്ന് പുറത്തുകടക്കുക"
+
+msgid "{count} computers"
+msgstr "{count} കമ്പ്യൂട്ടറുകൾ"
+
+msgid "USB sharing service unavailable."
+msgstr "USB പങ്കിടൽ സേവനം ലഭ്യമല്ല."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "ഈ PC-യിലെ USB/IP എക്സ്പോർട്ടർ പരിശോധിക്കുക."
+
+msgid "No USB devices are shared on this PC."
+msgstr "ഈ PC-യിൽ USB ഉപകരണങ്ങളൊന്നും പങ്കിട്ടിട്ടില്ല."
+
+msgid "Share a device, then search again."
+msgstr "ഒരു ഉപകരണം പങ്കിട്ട ശേഷം വീണ്ടും തിരയുക."
+
+msgid "Shared on this PC"
+msgstr "ഈ PC-യിൽ പങ്കിട്ടത്"
+
+msgid "Shared on the remote PC"
+msgstr "റിമോട്ട് PC-യിൽ പങ്കിട്ടത്"
+
+msgid "Send to remote"
+msgstr "റിമോട്ടിലേക്ക് അയയ്ക്കുക"
+
+msgid "Use on this PC"
+msgstr "ഈ PC-യിൽ ഉപയോഗിക്കുക"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "റിമോട്ട് USB സ്വീകരണം ലഭ്യമല്ല."
+
+msgid "Searching the remote PC…"
+msgstr "റിമോട്ട് PC-യിൽ തിരയുന്നു…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "റിമോട്ട് USB പങ്കിടൽ ലഭ്യമല്ല."
+
+msgid "Search to check the remote PC."
+msgstr "റിമോട്ട് PC പരിശോധിക്കാൻ തിരയുക."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "റിമോട്ട് PC-യിൽ USB ഉപകരണങ്ങളൊന്നും പങ്കിട്ടിട്ടില്ല."
+
+msgid "Other USB devices on this PC"
+msgstr "ഈ PC-യിലെ മറ്റ് USB ഉപകരണങ്ങൾ"
+
+msgid "This PC"
+msgstr "ഈ PC"
+
+msgid "Remote PC"
+msgstr "റിമോട്ട് PC"
+
+msgid "Searching this PC…"
+msgstr "ഈ PC-യിൽ തിരയുന്നു…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "റിമോട്ട് PC-യിലെ മറ്റ് USB ഉപകരണങ്ങൾ"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "റിമോട്ട് PC-യിലെ Windows ഡെസ്ക്ടോപ്പ് അൺലോക്ക് ചെയ്യുക."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "റിമോട്ട് USB-ക്ക് ഇൻപുട്ട്, ഫയൽ കൈമാറ്റ അനുമതികൾ ആവശ്യമാണ്."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "റിമോട്ട് PC USB ഉപകരണം കണ്ടെത്തൽ പിന്തുണയ്ക്കുന്നില്ല."
+
+msgid "Remote USB search timed out."
+msgstr "റിമോട്ട് USB തിരയൽ സമയം കഴിഞ്ഞു."
+
+msgid "Remote USB search failed."
+msgstr "റിമോട്ട് USB തിരയൽ പരാജയപ്പെട്ടു."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "ബന്ധിപ്പിച്ച ഉപകരണങ്ങൾക്ക് റിമോട്ട് PC-യിൽ പുതിയ AirDesk ആവശ്യമാണ്."
+
+msgid "Share a device locally to send it."
+msgstr "അയയ്ക്കാൻ ഒരു ഉപകരണം ലോക്കലായി പങ്കിടുക."
+
+msgid "{count} more USB devices"
+msgstr "{count} USB ഉപകരണങ്ങൾ കൂടി"
+
+msgid "USB devices"
+msgstr "USB ഉപകരണങ്ങൾ"
+
+msgid "USB device"
+msgstr "USB ഉപകരണം"
+
+msgid "Refresh"
+msgstr "പുതുക്കുക"
+
+msgid "Forwarding"
+msgstr "ഫോർവേഡ് ചെയ്യുന്നു"
+
+msgid "Release device"
+msgstr "ഉപകരണം വിടുവിക്കുക"
+
+msgid "This PC → Remote PC"
+msgstr "ഈ PC → റിമോട്ട് PC"
+
+msgid "Remote PC → This PC"
+msgstr "റിമോട്ട് PC → ഈ PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "ഈ PC-യിലെ USB ഉപകരണങ്ങൾ പരിശോധിക്കാൻ പുതുക്കുക."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "റിമോട്ട് PC-യിലെ USB ഉപകരണങ്ങൾ പരിശോധിക്കാൻ പുതുക്കുക."
+
+msgid "Share a device, then refresh."
+msgstr "ഒരു ഉപകരണം പങ്കിട്ട ശേഷം പുതുക്കുക."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "ഇല്ലെങ്കിൽ, ഈ PC-യിൽ USB/IP ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "ഇല്ലെങ്കിൽ, റിമോട്ട് PC-യിൽ USB/IP ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "ക്രമീകരണം → ഹോസ്റ്റിംഗ് → USB/IP ഇൻസ്റ്റാൾ ചെയ്യുക"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "താൽക്കാലിക പങ്കിടൽ പ്രവർത്തനക്ഷമമാക്കാൻ, ഈ PC-യിൽ ക്രമീകരണം → ഹോസ്റ്റിംഗ് എന്നതിൽ USB/IP പരിശോധിക്കുക."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "സ്വീകരിക്കുന്ന PC-ക്ക് USB/IP ആവശ്യമാണ്."
+
+msgid "Share and send"
+msgstr "പങ്കിട്ട് അയയ്ക്കുക"
+
+msgid "Not shared"
+msgstr "പങ്കിട്ടിട്ടില്ല"
+
+msgid "Preparing USB device…"
+msgstr "USB ഉപകരണം തയ്യാറാക്കുന്നു…"
+
+msgid "Reconnect this session"
+msgstr "ഈ സെഷൻ വീണ്ടും കണക്റ്റ് ചെയ്യുക"
+
+msgid "Reconnecting"
+msgstr "വീണ്ടും കണക്റ്റ് ചെയ്യുന്നു"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "റിമോട്ട് PC-യിൽ പങ്കിടാൻ ഉടമയോട് ആവശ്യപ്പെടുക."
+
+msgid "USB permissions required."
+msgstr "USB അനുമതികൾ ആവശ്യമാണ്."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ഇൻപുട്ട്, കീബോർഡ്, മൗസ്, ഫയൽ കൈമാറ്റം"
+
+msgid "Cancel"
+msgstr "റദ്ദാക്കുക"
+
+msgid "Send as mic"
+msgstr "മൈക്കായി അയയ്ക്കുക"
+
+msgid "The whole USB device moves."
+msgstr "USB ഉപകരണം മുഴുവനായി നീങ്ങുന്നു."
+
+msgid "Sets the remote default input."
+msgstr "റിമോട്ട് ഡിഫോൾട്ട് ഇൻപുട്ട് സജ്ജമാക്കുന്നു."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB മൈക്രോഫോൺ റിമോട്ട് ഡിഫോൾട്ട് ഇൻപുട്ടായി ബന്ധിപ്പിച്ചു."
+
+msgid "Share microphone"
+msgstr "മൈക്രോഫോൺ പങ്കിടുക"
+
+msgid "Stop sharing microphone"
+msgstr "മൈക്രോഫോൺ പങ്കിടൽ നിർത്തുക"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "ഈ മൈക്രോഫോൺ റിമോട്ട് PC-യുമായി പങ്കിടുന്നു."
+
+msgid "Microphone sharing stopped."
+msgstr "മൈക്രോഫോൺ പങ്കിടൽ നിർത്തി."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "ഹോസ്റ്റിൽ മൈക്രോഫോൺ സ്വീകരണം പരിശോധിക്കുക. Windows-ന് AirDesk USB/IP ആവശ്യമാണ്."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "നിങ്ങളുടെ മൈക്രോഫോൺ പങ്കിടാൻ ഹോസ്റ്റിൽ AirDesk അപ്‌ഡേറ്റ് ചെയ്യുക."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "മൈക്രോഫോൺ പങ്കിടലിന് ഓഡിയോ അനുമതി ആവശ്യമാണ്."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "നിങ്ങളുടെ മൈക്രോഫോണും അതിന്റെ സ്വകാര്യതാ അനുമതികളും പരിശോധിക്കുക."
+
+msgid "Checking the remote microphone…"
+msgstr "റിമോട്ട് മൈക്രോഫോൺ പരിശോധിക്കുന്നു…"
+
+msgid "Host microphone unavailable"
+msgstr "ഹോസ്റ്റ് മൈക്രോഫോൺ ലഭ്യമല്ല"
+
+msgid "Host microphone ready"
+msgstr "ഹോസ്റ്റ് മൈക്രോഫോൺ തയ്യാറാണ്"
+
+msgid "USB audio"
+msgstr "USB ഓഡിയോ"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP സജ്ജീകരണം ആവശ്യമാണ്"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "ഈ PC-യിൽ USB/IP സജ്ജീകരിക്കാൻ ഒരു ഉപകരണം തിരഞ്ഞെടുക്കുക."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP സജ്ജീകരിച്ച് ഈ ഉപകരണം പങ്കിടണോ?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk അഡ്മിനിസ്ട്രേറ്റർ അംഗീകാരത്തോടെ USB/IP സജ്ജീകരണം തുറന്ന ശേഷം ഈ ഉപകരണം പങ്കിടും. സജ്ജീകരണം USB ഹബ്ബുകൾ പുനരാരംഭിക്കുകയും പങ്കിടൽ സേവനം ആവശ്യാനുസരണം ആരംഭിക്കുന്ന രീതിയിലേക്ക് മാറ്റുകയും ചെയ്തേക്കാം."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "എല്ലാ ഓഡിയോ ഫംഗ്‌ഷനുകളും ഒരുമിച്ച് നീങ്ങുന്നു. മൈക്രോഫോൺ സ്വയമേവ തിരഞ്ഞെടുക്കപ്പെടുന്നില്ലെങ്കിൽ, റിമോട്ട് PC-യിലെ Sound → Input-ൽ തിരഞ്ഞെടുക്കുക."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "ഈ സെഷൻ വിച്ഛേദിക്കുമ്പോൾ USB പങ്കിടൽ അവസാനിക്കും. വിദൂരമായി ഉപയോഗത്തിലിരിക്കുമ്പോൾ ഉപകരണം ലോക്കലായി ലഭ്യമല്ല."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB ഓഡിയോ ബന്ധിപ്പിച്ചു. റിമോട്ട് PC-യിലെ Sound → Input-ൽ മൈക്രോഫോൺ തിരഞ്ഞെടുക്കുക."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk-ന് usbipd-win 5.3.0 സ്ഥിരീകരിക്കാനായില്ല. അതിന്റെ പതിപ്പ്, ഒപ്പ്, ഇൻസ്റ്റലേഷൻ ഫോൾഡർ എന്നിവ പരിശോധിക്കുക."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP സജ്ജീകരണം പൂർത്തിയാക്കാൻ Windows പുനരാരംഭിക്കുക."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control USB/IP സജ്ജീകരണം തടഞ്ഞു. നിങ്ങളുടെ അഡ്മിനിസ്ട്രേറ്ററെ ബന്ധപ്പെടുക."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP സജ്ജീകരണം പരാജയപ്പെട്ടു. ക്രമീകരണം → ഹോസ്റ്റിംഗ് എന്നതിൽ USB/IP പരിശോധിക്കുക."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "താൽക്കാലിക USB പങ്കിടൽ ഇപ്പോഴും ഓഫാണ്. മറ്റ് USB/IP കണക്ഷനുകൾ അടച്ച് സേവനവും ഫയർവാൾ ക്രമീകരണങ്ങളും പരിശോധിക്കുക."
+
+msgid "Device"
+msgstr "ഉപകരണം"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "സെഷൻ അവസാനിച്ചതിന് ശേഷവും ഈ ഉപകരണം പങ്കിട്ട നിലയിൽ തുടരും. USB/IP സേവനത്തിൽ എത്താനാകുന്ന മറ്റ് കമ്പ്യൂട്ടറുകൾക്കും ഇത് ആക്‌സസ് ചെയ്യാം. വിദൂരമായി ഉപയോഗത്തിലിരിക്കുമ്പോൾ ഉപകരണം ലോക്കലായി ലഭ്യമല്ല."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "പങ്കിടൽ നിർത്താൻ, usbipd list ഉപയോഗിച്ച് ബസ് ID പരിശോധിച്ച് ഈ കമാൻഡ് അഡ്മിനിസ്ട്രേറ്ററായി പ്രവർത്തിപ്പിക്കുക:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB പങ്കിടൽ റദ്ദാക്കി."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB ഉപകരണം മാറി. ലിസ്റ്റ് പുതുക്കി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB പങ്കിടൽ പരാജയപ്പെട്ടു. USB/IP സേവനം പരിശോധിച്ച് ലിസ്റ്റ് പുതുക്കുക."
+
+msgid "This USB device is already in use"
+msgstr "ഈ USB ഉപകരണം ഇതിനകം ഉപയോഗത്തിലാണ്"
+
+msgid "The host USB connection limit was reached"
+msgstr "ഹോസ്റ്റ് USB കണക്ഷൻ പരിധി എത്തി"
+
+msgid "This USB session is already open"
+msgstr "ഈ USB സെഷൻ ഇതിനകം തുറന്നിട്ടുണ്ട്"
+
+msgid "The USB device check timed out"
+msgstr "USB ഉപകരണ പരിശോധന സമയം കഴിഞ്ഞു"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP ഉപകരണ പരിശോധന ആരംഭിക്കാനായില്ല"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "സ്വീകരിക്കുന്ന PC-യിൽ USB/IP പരിശോധിച്ച് ലിസ്റ്റ് പുതുക്കുക."
+
+msgid "USB device connection stopped"
+msgstr "USB ഉപകരണ കണക്ഷൻ നിന്നു"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB ഉപകരണം വീണ്ടും കണക്റ്റ് ചെയ്യാനായില്ല. ലിസ്റ്റ് പുതുക്കി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB പങ്കിടൽ അഭ്യർത്ഥന"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "AirDesk പ്രധാന വിൻഡോയിൽ അഭ്യർത്ഥന അവലോകനം ചെയ്യുക."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · മൈക്രോഫോൺ സജ്ജീകരണം ആവശ്യമാണ്"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "മൈക്രോഫോൺ ഓഡിയോ സ്വീകരിക്കാൻ AirDesk പ്രധാന വിൻഡോയിൽ നിന്ന് USB/IP ഡ്രൈവർ ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP സ്വീകരണ ഡ്രൈവർ ഇല്ല"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB ഉപകരണങ്ങൾ സ്വീകരിക്കാൻ AirDesk പ്രധാന വിൻഡോ തുറന്ന് ഡ്രൈവർ ഇൻസ്റ്റാൾ ചെയ്യുക."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB പങ്കിടൽ"
+
+msgid "The USB share request was not approved."
+msgstr "USB പങ്കിടൽ അഭ്യർത്ഥന അംഗീകരിച്ചില്ല."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "റിമോട്ട് USB ഉപകരണം ബന്ധിപ്പിക്കാനായില്ല. AirDesk-ലെ USB മെനു പരിശോധിക്കുക."
+
+msgid "USB device connection requested"
+msgstr "USB ഉപകരണ കണക്ഷൻ അഭ്യർത്ഥിച്ചു"
+
+msgid "USB device disconnected"
+msgstr "USB ഉപകരണം വിച്ഛേദിച്ചു"
+
+msgid "USB device connected"
+msgstr "USB ഉപകരണം ബന്ധിപ്പിച്ചു"
+
+msgid "USB device connection timed out"
+msgstr "USB ഉപകരണ കണക്ഷൻ സമയം കഴിഞ്ഞു"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "മറ്റൊന്ന് ബന്ധിപ്പിക്കാൻ നിലവിലുള്ള ഒരു USB ഉപകരണം വിച്ഛേദിക്കുക"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "വീണ്ടും തിരയുക; ഈ USB ഉപകരണം ആ ID-യിൽ ഇനി പങ്കിട്ടിട്ടില്ല"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP-ക്ക് Pro അംഗത്വവും പ്രവർത്തനക്ഷമമാക്കിയ കീബോർഡ്, മൗസ്, ഫയൽ കൈമാറ്റ അനുമതികളും ആവശ്യമാണ്"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP എക്സ്പോർട്ടിന് സജീവമായ Windows ഡെസ്ക്ടോപ്പ് ആവശ്യമാണ്"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP എക്സ്പോർട്ട് ഇനി ലഭ്യമല്ല"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP തയ്യാറല്ല"
+
+msgid "This USB device is already connected or connecting"
+msgstr "ഈ USB ഉപകരണം ഇതിനകം ബന്ധിപ്പിച്ചിട്ടുണ്ട് അല്ലെങ്കിൽ ബന്ധിപ്പിക്കുന്നു"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "മുമ്പത്തെ USB ഉപകരണം വിച്ഛേദിക്കൽ പൂർത്തിയാകാൻ കാത്തിരിക്കുക"
+
+msgid "Administrator permission was declined."
+msgstr "അഡ്മിനിസ്ട്രേറ്റർ അനുമതി നിരസിച്ചു."
+
+msgid "Unable to identify the receiving PC."
+msgstr "സ്വീകരിക്കുന്ന PC തിരിച്ചറിയാനാവുന്നില്ല."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "പങ്കിടൽ ഇപ്പോഴും പ്രവർത്തനക്ഷമമായിരിക്കാം. USB ഉപകരണ ലിസ്റ്റ് പരിശോധിക്കുക."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ഫോർവേഡിംഗ് റദ്ദാക്കി. USB പങ്കിടൽ ഇപ്പോഴും പ്രവർത്തനക്ഷമമാണോ എന്ന് പരിശോധിക്കുക."
+
+msgid "Remote volume"
+msgstr "റിമോട്ട് വോളിയം"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "മുകളിലേക്ക് സ്ക്രോൾ"
+
+msgid "Scroll down"
+msgstr "താഴേക്ക് സ്ക്രോൾ"
+
+msgid "Menu"
+msgstr "മെനു"
+
+msgid "Show"
+msgstr "കാണിക്കുക"
+
+msgid "Absolute mouse mode"
+msgstr "അബ്സൊല്യൂട്ട് മൗസ് മോഡ്"
+
+msgid "Automatic"
+msgstr "ഓട്ടോമാറ്റിക്"
+
+msgid "Exit fullscreen"
+msgstr "ഫുൾസ്ക്രീനിൽ നിന്ന് പുറത്തുകടക്കുക"
+
+msgid "Hide log"
+msgstr "ലോഗ് മറയ്ക്കുക"
+
+msgid "Hide toolbar"
+msgstr "ടൂൾബാർ മറയ്ക്കുക"
+
+msgid "Keyboard and navigation"
+msgstr "കീബോർഡും നാവിഗേഷനും"
+
+msgid "Next"
+msgstr "അടുത്തത്"
+
+msgid "Previous"
+msgstr "മുമ്പത്തേത്"
+
+msgid "Recent apps"
+msgstr "സമീപകാല ആപ്പുകൾ"
+
+msgid "Refresh Android screen"
+msgstr "Android സ്ക്രീൻ പുതുക്കുക"
+
+msgid "Show all windows"
+msgstr "എല്ലാ വിൻഡോകളും കാണിക്കുക"
+
+msgid "Source size"
+msgstr "ഉറവിട വലുപ്പം"
+
+msgid "Stream resolution"
+msgstr "സ്ട്രീം റെസല്യൂഷൻ"
+
+msgid "Host video total"
+msgstr "ഹോസ്റ്റ് വീഡിയോ ആകെ"
+
+msgid "Host capture"
+msgstr "ഹോസ്റ്റ് ക്യാപ്ചർ"
+
+msgid "Host encode"
+msgstr "ഹോസ്റ്റ് എൻകോഡ്"
+
+msgid "Host video frame time"
+msgstr "ഹോസ്റ്റ് വീഡിയോ ഫ്രെയിം സമയം"
+
+msgid "Client video total"
+msgstr "ക്ലയന്റ് വീഡിയോ ആകെ"
+
+msgid "Client decode"
+msgstr "ക്ലയന്റ് ഡീകോഡ്"
+
+msgid "Client video frame time"
+msgstr "ക്ലയന്റ് വീഡിയോ ഫ്രെയിം സമയം"
+
+msgid "Network latency"
+msgstr "നെറ്റ്‌വർക്ക് ലേറ്റൻസി"
+
+msgid "Host audio total"
+msgstr "ഹോസ്റ്റ് ഓഡിയോ ആകെ"
+
+msgid "Host audio encode"
+msgstr "ഹോസ്റ്റ് ഓഡിയോ എൻകോഡ്"
+
+msgid "Host audio frame time"
+msgstr "ഹോസ്റ്റ് ഓഡിയോ ഫ്രെയിം സമയം"
+
+msgid "Client audio total"
+msgstr "ക്ലയന്റ് ഓഡിയോ ആകെ"
+
+msgid "Client audio decode"
+msgstr "ക്ലയന്റ് ഓഡിയോ ഡീകോഡ്"
+
+msgid "Client audio frame time"
+msgstr "ക്ലയന്റ് ഓഡിയോ ഫ്രെയിം സമയം"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk പാക്കറ്റ് മെട്രിക്സ്"
+
+msgid "Request PDF printing"
+msgstr "PDF പ്രിന്റിംഗ് അഭ്യർത്ഥിക്കുക"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host}-ൽ പ്രിന്റ് ചെയ്യാൻ ഒരു PDF തിരഞ്ഞെടുക്കുക"
+
+msgid "Send to remote printer"
+msgstr "റിമോട്ട് പ്രിന്ററിലേക്ക് അയയ്ക്കുക"
+
+msgid "PDF documents"
+msgstr "PDF പ്രമാണങ്ങൾ"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "അസാധുവായതോ മാറിയതോ ആയ PDF. 256 MiB വരെയുള്ള ഒരു ലോക്കൽ PDF തിരഞ്ഞെടുക്കുക."
+
+msgid "A PDF print job is already in progress."
+msgstr "ഒരു PDF പ്രിന്റ് ജോലി ഇതിനകം നടക്കുന്നു."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF ചൂസർ തുറക്കാനായില്ല."
+
+msgid "PDF print request queued."
+msgstr "PDF പ്രിന്റ് അഭ്യർത്ഥന ക്യൂവിൽ ചേർത്തു."
+
+msgid "PDF print request failed."
+msgstr "PDF പ്രിന്റ് അഭ്യർത്ഥന പരാജയപ്പെട്ടു."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "ഈ സെഷനിൽ റിമോട്ട് പ്രിന്റിംഗ് ലഭ്യമല്ല."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — റിമോട്ട് PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF ഹോസ്റ്റ് പ്രിന്റ് പോർട്ടലിലേക്ക് സമർപ്പിച്ചു."
+
+msgid "Printing was cancelled on the host."
+msgstr "ഹോസ്റ്റിൽ പ്രിന്റിംഗ് റദ്ദാക്കി."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF പ്രിന്റ് സമർപ്പണം സ്ഥിരീകരിച്ചിട്ടില്ല. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് ഹോസ്റ്റ് പ്രിന്റ് ക്യൂ പരിശോധിക്കുക."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF ഹോസ്റ്റ് പ്രിന്റ് ഹാൻഡ്‌ലറിന് കൈമാറി."
+
+msgid "No PDF was selected."
+msgstr "PDF തിരഞ്ഞെടുത്തിട്ടില്ല."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF ഹോസ്റ്റിൽ സംരക്ഷിച്ചു. പ്രിന്റിംഗ് ആരംഭിച്ചില്ല."
+
+msgid "Screenshot saved: {filename}"
+msgstr "സ്ക്രീൻഷോട്ട് സംരക്ഷിച്ചു: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "സ്ക്രീൻഷോട്ട് പരാജയപ്പെട്ടു: നിലവിലെ ഫ്രെയിം ക്യാപ്ചർ ചെയ്യാനായില്ല"
+
+msgid "Could not save the screenshot."
+msgstr "സ്ക്രീൻഷോട്ട് സംരക്ഷിക്കാനായില്ല."
+
+msgid "Could not verify the saved screenshot."
+msgstr "സംരക്ഷിച്ച സ്ക്രീൻഷോട്ട് പരിശോധിക്കാനായില്ല."
+
+msgid "Could not save the screenshot details."
+msgstr "സ്ക്രീൻഷോട്ട് വിശദാംശങ്ങൾ സംരക്ഷിക്കാനായില്ല."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "സ്ക്രീൻഷോട്ട് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്താനായില്ല."
+
+msgid "Screenshot copied to clipboard"
+msgstr "സ്ക്രീൻഷോട്ട് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+
+msgid "Could not open the captures folder."
+msgstr "ക്യാപ്ചർ ഫോൾഡർ തുറക്കാനായില്ല."
+
+msgid "Captures folder opened"
+msgstr "ക്യാപ്ചർ ഫോൾഡർ തുറന്നു"
+
+msgid "Recording started: {folder}"
+msgstr "റെക്കോർഡിംഗ് ആരംഭിച്ചു: {folder}"
+
+msgid "Recording stopped"
+msgstr "റെക്കോർഡിംഗ് നിർത്തി"
+
+msgid "Recording disabled by host policy"
+msgstr "ഹോസ്റ്റ് നയം റെക്കോർഡിംഗ് പ്രവർത്തനരഹിതമാക്കി"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "റെക്കോർഡിംഗ് നിർത്തി: ഡിസ്ക് ബജറ്റ് കവിഞ്ഞു"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "റെക്കോർഡിംഗ് നിർത്തി: ഒരു ഫ്രെയിം സംരക്ഷിക്കാനായില്ല"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "റെക്കോർഡിംഗ് നിർത്തി: വീഡിയോ ഫയൽ എഴുതാനായില്ല"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "റിമോട്ട് ഇൻപുട്ട് ലഭ്യമല്ല. ഈ അക്കൗണ്ടിന് /dev/uinput-ലേക്കുള്ള ആക്‌സസ് പരിശോധിക്കുക. AirDesk ഓരോ 5 സെക്കൻഡിലും വീണ്ടും ശ്രമിക്കും."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "റിമോട്ട് ഇൻപുട്ട് ലഭ്യമല്ല. uinput മൊഡ്യൂൾ ലോഡ് ചെയ്തിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക. AirDesk ഓരോ 5 സെക്കൻഡിലും വീണ്ടും ശ്രമിക്കും."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "റിമോട്ട് ഇൻപുട്ട് ലഭ്യമല്ല. X11 ഡിസ്പ്ലേയിലേക്കുള്ള ആക്‌സസ് പരിശോധിക്കുക. AirDesk ഓരോ 5 സെക്കൻഡിലും വീണ്ടും ശ്രമിക്കും."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "റിമോട്ട് ഇൻപുട്ട് ലഭ്യമല്ല. AirDesk ഓരോ 5 സെക്കൻഡിലും വീണ്ടും ശ്രമിക്കും."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "ഈ റിമോട്ട് ഇൻപുട്ട് രീതി ലഭ്യമല്ല. ഇൻപുട്ട് ക്രമീകരണവും ഇൻസ്റ്റാൾ ചെയ്ത ബിൽഡും പരിശോധിക്കുക."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ഈ ഡ്രോപ്പ് അയയ്ക്കാനാവുന്നില്ല: സാധുവായ പാത്തുകളുള്ള 256 ഫയലുകൾ വരെ തിരഞ്ഞെടുക്കുക."
+
+msgid "Unable to read the dropped file path."
+msgstr "ഇട്ട ഫയലിന്റെ പാത്ത് വായിക്കാനാവുന്നില്ല."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "മോണിറ്റർ അവലോകനത്തിന് കണക്റ്റ് ചെയ്ത Pro ഡെസ്ക്ടോപ്പ് സെഷൻ ആവശ്യമാണ്"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "മോണിറ്റർ അവലോകന ശേഷികൾ ഹോസ്റ്റ് സ്ഥിരീകരിച്ചിട്ടില്ല"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "മോണിറ്റർ അവലോകന ഉറവിട വലുപ്പം ലഭ്യമല്ല"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "മുമ്പത്തെ മോണിറ്റർ അവലോകനം അതിന്റെ സ്ട്രീം പുനഃസ്ഥാപിക്കാൻ കാത്തിരിക്കുക"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "മോണിറ്റർ അവലോകനം തുറക്കുന്നതിന് മുമ്പ് നിലവിലെ ഡിസ്പ്ലേ മാറ്റത്തിനായി കാത്തിരിക്കുക"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "മോണിറ്റർ അവലോകന സ്ട്രീം പുനഃസ്ഥാപനം സമയം കഴിഞ്ഞു; സംരക്ഷിച്ച ക്രമീകരണങ്ങൾ നിലനിർത്തി"
+
+msgid "Monitor overview source request timed out"
+msgstr "മോണിറ്റർ അവലോകന ഉറവിട അഭ്യർത്ഥനയുടെ സമയം കഴിഞ്ഞു"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "മോണിറ്റർ അവലോകന സ്ട്രീം പുനഃസ്ഥാപനം പരാജയപ്പെട്ടു: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "മോണിറ്റർ അവലോകനത്തിന് സ്ട്രീം പുനഃസ്ഥാപിക്കാനായില്ല; സംരക്ഷിച്ച ക്രമീകരണങ്ങൾ നിലനിർത്തി"
+
+msgid "Monitor overview window is not ready"
+msgstr "മോണിറ്റർ അവലോകന വിൻഡോ തയ്യാറല്ല"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "മോണിറ്റർ അവലോകനം തുറക്കുന്നതിന് മുമ്പ് ആദ്യ വീഡിയോ ഫ്രെയിമിനായി കാത്തിരിക്കുക"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "മോണിറ്റർ അവലോകന ഇൻപുട്ട് ആരംഭിക്കാനായില്ല"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "മോണിറ്റർ അവലോകന സ്ട്രീം പരാജയപ്പെട്ടു: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ഹോസ്റ്റ് സ്ട്രീം പുനഃസ്ഥാപിക്കാൻ മോണിറ്റർ അവലോകനം കാത്തിരിക്കുന്നു"
+
+msgid "No video"
+msgstr "വീഡിയോ ഇല്ല"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "സ്ക്രീൻ പങ്കിടൽ അംഗീകരിച്ചില്ല. എല്ലാ റിമോട്ട് സെഷനുകളും വിച്ഛേദിച്ച ശേഷം വീണ്ടും കണക്റ്റ് ചെയ്ത് ഈ കമ്പ്യൂട്ടറിൽ പങ്കിടൽ അനുവദിക്കുക."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "സ്ക്രീൻ പങ്കിടൽ അവസാനിച്ചു. വീണ്ടും പങ്കിടൽ അഭ്യർത്ഥിക്കാൻ എല്ലാ റിമോട്ട് സെഷനുകളും വിച്ഛേദിച്ച് വീണ്ടും കണക്റ്റ് ചെയ്യുക."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "സ്ക്രീൻ പങ്കിടൽ അഭ്യർത്ഥനയുടെ സമയം കഴിഞ്ഞു. വീണ്ടും ശ്രമിക്കാൻ എല്ലാ റിമോട്ട് സെഷനുകളും വിച്ഛേദിച്ച് വീണ്ടും കണക്റ്റ് ചെയ്യുക."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "വിൻഡോ പങ്കിടൽ ലഭ്യമല്ല. നിങ്ങളുടെ ഡെസ്ക്ടോപ്പ് ഒറ്റ വിൻഡോ പങ്കിടൽ പിന്തുണയ്ക്കുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "സ്ക്രീൻ പങ്കിടൽ ലഭ്യമല്ല. ഡെസ്ക്ടോപ്പ് പങ്കിടൽ സേവനം പരിശോധിച്ച ശേഷം എല്ലാ റിമോട്ട് സെഷനുകളും വിച്ഛേദിച്ച് വീണ്ടും കണക്റ്റ് ചെയ്യുക."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk-ൽ സംരക്ഷിച്ചു. ക്ലിപ്പ്ബോർഡിൽ മാറ്റമില്ല."
+
+msgid "Client GPU display"
+msgstr "ക്ലയന്റ് GPU പ്രദർശനം"
+
+msgid "Current / limit"
+msgstr "നിലവിൽ / പരിധി"
+
+msgid "Pending data"
+msgstr "തീർപ്പാക്കാനുള്ള ഡാറ്റ"
+
+msgid "In flight"
+msgstr "അയച്ചുകൊണ്ടിരിക്കുന്നത്"
+
+msgid "Packet loss"
+msgstr "പാക്കറ്റ് നഷ്ടം"
+
+msgid "Sent / received"
+msgstr "അയച്ചത് / ലഭിച്ചത്"
+
+msgid "Save logs here"
+msgstr "ലോഗുകൾ ഇവിടെ സംരക്ഷിക്കുക"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ലോഗുകൾ സംരക്ഷിക്കാനായില്ല. നിങ്ങളുടെ ഉടമസ്ഥതയിലുള്ള ഒരു സ്വകാര്യ ഫോൾഡർ തിരഞ്ഞെടുക്കുക."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "റിമോട്ട് കമ്പ്യൂട്ടറിൽ നിന്ന് ഒരു PDF എത്തി."
+
+msgid "Print on this computer…"
+msgstr "ഈ കമ്പ്യൂട്ടറിൽ പ്രിന്റ് ചെയ്യുക…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF ലോക്കൽ പ്രിന്റ് പോർട്ടലിലേക്ക് സമർപ്പിച്ചു."
+
+msgid "Local printing was cancelled."
+msgstr "ലോക്കൽ പ്രിന്റിംഗ് റദ്ദാക്കി."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "പ്രിന്റ് സമർപ്പണം സ്ഥിരീകരിച്ചിട്ടില്ല. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് ലോക്കൽ പ്രിന്റ് ക്യൂ പരിശോധിക്കുക."
+
+msgid "USB forwarding unavailable"
+msgstr "USB ഫോർവേഡിംഗ് ലഭ്യമല്ല"
+
+msgid "USB list unavailable"
+msgstr "USB ലിസ്റ്റ് ലഭ്യമല്ല"
+
+msgid "No local USB devices"
+msgstr "ലോക്കൽ USB ഉപകരണങ്ങളില്ല"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "ക്രമീകരണം → USB/IP → USB/IP ഇൻസ്റ്റാൾ ചെയ്യുക"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "താൽക്കാലിക പങ്കിടൽ പ്രവർത്തനക്ഷമമാക്കാൻ ഈ PC-യിൽ ക്രമീകരണം → USB/IP തുറക്കുക."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP സജ്ജീകരണം പരാജയപ്പെട്ടു. ക്രമീകരണം → USB/IP എന്നതിൽ നില പരിശോധിക്കുക."
+
+msgid "Could not confirm delivery"
+msgstr "ഡെലിവറി സ്ഥിരീകരിക്കാനായില്ല"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "വീണ്ടും അയയ്ക്കുന്നതിന് മുമ്പ് റിമോട്ട് PC-യിലെ Downloads/AirDesk പരിശോധിക്കുക."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "സ്ക്രീൻ"
+
+msgid "Screen"
+msgstr "സ്ക്രീൻ"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "മുൻ"
+
+msgid "Front"
+msgstr "മുൻവശം"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "പിൻ"
+
+msgid "Rear"
+msgstr "പിൻവശം"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "പിന്നോട്ട്"
+
+msgid "Refresh video"
+msgstr "വീഡിയോ പുതുക്കുക"
+
+msgid "View only"
+msgstr "കാണാൻ മാത്രം"
+
+msgid "Select a text field before typing."
+msgstr "ടൈപ്പ് ചെയ്യുന്നതിന് മുമ്പ് ഒരു ടെക്സ്റ്റ് ഫീൽഡ് തിരഞ്ഞെടുക്കുക."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "നിങ്ങളുടെ Mac-ൽ സ്ഥിരീകരിക്കുമ്പോൾ ടെക്സ്റ്റ് അയയ്ക്കുന്നു."
+
+msgid "Two-way transfer limit"
+msgstr "ഇരുദിശ കൈമാറ്റ പരിധി"
+
+msgid "File transfer limit"
+msgstr "ഫയൽ കൈമാറ്റ പരിധി"
+
+msgid "Remote printing for this session"
+msgstr "ഈ സെഷനുള്ള റിമോട്ട് പ്രിന്റിംഗ്"
+
+msgid "Allow automatic local printing"
+msgstr "സ്വയമേവയുള്ള ലോക്കൽ പ്രിന്റിംഗ് അനുവദിക്കുക"
+
+msgid "Video source"
+msgstr "വീഡിയോ ഉറവിടം"
+
+msgid "Front camera"
+msgstr "മുൻ ക്യാമറ"
+
+msgid "Rear camera"
+msgstr "പിൻ ക്യാമറ"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "റിമോട്ട് ഇൻപുട്ട് താൽക്കാലികമായി നിർത്തി. ഹോസ്റ്റിലെ Windows ഡെസ്ക്ടോപ്പിലേക്ക് മടങ്ങുക."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows ഡെസ്ക്ടോപ്പ് വീണ്ടും സജീവമാണ്."
+
+msgid "The stream resolution change got no response."
+msgstr "സ്ട്രീം റെസല്യൂഷൻ മാറ്റത്തിന് പ്രതികരണമൊന്നും ലഭിച്ചില്ല."
+
+msgid "Could not change the stream resolution."
+msgstr "സ്ട്രീം റെസല്യൂഷൻ മാറ്റാനായില്ല."
+
+msgid "Gamepad mouse mode is on"
+msgstr "ഗെയിംപാഡ് മൗസ് മോഡ് ഓണാണ്"
+
+msgid "Gamepad mouse mode is off"
+msgstr "ഗെയിംപാഡ് മൗസ് മോഡ് ഓഫാണ്"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "വീഡിയോ മാറ്റാനായില്ല. ഫോണിന്റെ ക്യാമറ അനുമതിയും ലഭ്യതയും പരിശോധിക്കുക."
+
+msgid "Reboot PC"
+msgstr "PC റീബൂട്ട് ചെയ്യുക"
+
+msgid "Restart remote PC"
+msgstr "റിമോട്ട് PC പുനരാരംഭിക്കുക"
+
+msgid "Running tasks will be closed."
+msgstr "പ്രവർത്തിക്കുന്ന ടാസ്ക്കുകൾ അടയ്ക്കും."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "പുനരാരംഭിക്കുമ്പോഴും ഉപയോഗ സമയം കണക്കാക്കിക്കൊണ്ടിരിക്കും."
+
+msgid "Restart and reconnect"
+msgstr "പുനരാരംഭിച്ച് വീണ്ടും കണക്റ്റ് ചെയ്യുക"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC റിമോട്ട് സ്ക്രീൻ"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "ഈ സെഷനിൽ അഡ്മിനിസ്ട്രേറ്റർ കമാൻഡുകൾ പ്രവർത്തിപ്പിക്കാൻ റിമോട്ട് ഉപയോക്താവിനെ അനുവദിക്കണോ?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "ഈ PC-യിൽ 'അനുവദിക്കുക' ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ അതിന്റെ കീബോർഡിൽ F8 അമർത്തുക. Windows അഡ്മിനിസ്ട്രേറ്റർ അംഗീകാരം ആവശ്യപ്പെടും."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "തുടർന്നും പരാജയപ്പെട്ടാൽ, ഏതെങ്കിലും ഒരു നെറ്റ്‌വർക്ക് നേരിട്ടുള്ള കണക്ഷനുകൾ അനുവദിക്കുന്നില്ലായിരിക്കാം: ഫോൺ ഹോട്ട്സ്പോട്ട് പോലുള്ള മറ്റൊരു നെറ്റ്‌വർക്ക് ശ്രമിക്കുക, അല്ലെങ്കിൽ റൂട്ടറിൽ IPv6 അല്ലെങ്കിൽ UPnP ഓണാക്കുക."

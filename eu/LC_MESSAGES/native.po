@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Irteera berresten"
+
+msgid "10-bit applied"
+msgstr "10 bit aplikatuta"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Eguneratu ostalariaren aplikazioa 10 bit erabiltzeko."
+
+msgid "Checking both devices"
+msgstr "Bi gailuak egiaztatzen"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Hautatu HEVC · 4:2:0 · SDR lehenik."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Gailu honek ezin du 10 bit deskodetu/atera"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Ostalariak ezin du 10 bit kodetu"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 bit ez dago erabilgarri konexio honetan."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bit ez da aplikatu · hautatu berriro saiatzeko."
+
+msgid "Current output: 8-bit"
+msgstr "Uneko irteera: 8 bit"
+
+msgid "Waiting for video output"
+msgstr "Bideo-irteeraren zain"
+
+msgid "Active"
+msgstr "Aktibo"
+
+msgid "Waiting"
+msgstr "Zain"
+
+msgid "Experimental"
+msgstr "Esperimentala"
+
+msgid "Upscaling"
+msgstr "Eskalatzea"
+
+msgid "Only when window > video size"
+msgstr "Leihoa bideoaren tamaina baino handiagoa denean soilik"
+
+msgid "Frame interpolation"
+msgstr "Fotograma-interpolazioa"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Pantailaren freskatze-maiztasunak igorpenaren FPSa gainditu behar du"
+
+msgid "Up to 2× stream FPS"
+msgstr "Gehienez igorpenaren FPS halako 2"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30 FPS edo gehiagoko iturburua behar du"
+
+msgid "Waits on a mostly static screen"
+msgstr "Pantaila ia estatikoan itxaroten du"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p edo txikiagoa · 8 biteko SDR"
+
+msgid "May add display latency."
+msgstr "Baliteke pantailaren latentzia gehitzea."
+
+msgid "Color format"
+msgstr "Kolore-formatua"
+
+msgid "Unavailable"
+msgstr "Ez dago erabilgarri"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4-k bi aldeetan hardware-euskarria behar du."
+
+msgid "Color depth"
+msgstr "Kolore-sakonera"
+
+msgid "8-bit color"
+msgstr "8 biteko kolorea"
+
+msgid "10-bit color (SDR)"
+msgstr "10 biteko kolorea (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Pantaila honek ezin izan du zure kolore-formatu hobetsia erabili. 8 biteko 4:2:0 formatura aldatu da."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Pantaila hau 8 biteko 4:2:0 formatuan igortzen ari da."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Ezin izan da pantaila honetara aldatu 8 biteko 4:2:0 formatuan."
+
+msgid "Could not switch to this display."
+msgstr "Ezin izan da pantaila honetara aldatu."
+
+msgid "Pending"
+msgstr "Berretsi gabe"
+
+msgid "Applied"
+msgstr "Aplikatuta"
+
+msgid "Requested"
+msgstr "Eskatuta"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Bi gailuak · HEVC 4:2:0 SDR soilik"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Aukeratu 8 bit kodeka edo 4:4:4 aldatu aurretik."
+
+msgid "Receive clipboard files"
+msgstr "Jaso arbeleko fitxategiak"
+
+msgid "Connected team members"
+msgstr "Konektatutako taldekideak"
+
+msgid "This connection has no team context"
+msgstr "Konexio honek ez du taldearen testuingururik"
+
+msgid "No other team members are connected"
+msgstr "Ez dago beste taldekiderik konektatuta"
+
+msgid " · Overview"
+msgstr " · Ikuspegi orokorra"
+
+msgid "Back"
+msgstr "Atzera"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Doitu"
+
+msgid "Fit to view"
+msgstr "Doitu ikuspegira"
+
+msgid "Close"
+msgstr "Itxi"
+
+msgid "Close overview"
+msgstr "Itxi ikuspegi orokorra"
+
+msgid "Display"
+msgstr "Pantaila"
+
+msgid " · Waiting"
+msgstr " · Zain"
+
+msgid " · View only"
+msgstr " · Ikusteko soilik"
+
+msgid " · Active"
+msgstr " · Aktibo"
+
+msgid "Focus  ↗"
+msgstr "Fokuratu  ↗"
+
+msgid "Mute remote audio"
+msgstr "Mututu urruneko audioa"
+
+msgid "Unmute remote audio"
+msgstr "Aktibatu urruneko audioa"
+
+msgid "Hide stats"
+msgstr "Ezkutatu estatistikak"
+
+msgid "Native resolution"
+msgstr "Jatorrizko bereizmena"
+
+msgid "Resolution"
+msgstr "Bereizmena"
+
+msgid "Frame rate"
+msgstr "Fotograma-abiadura"
+
+msgid "Displays"
+msgstr "Pantailak"
+
+msgid " online"
+msgstr " linean"
+
+msgid "Switch here · new window on the right"
+msgstr "Aldatu hemen · leiho berria eskuinean"
+
+msgid "Select a display in this window."
+msgstr "Hautatu pantaila bat leiho honetan."
+
+msgid "Monitor overview"
+msgstr "Monitoreen ikuspegi orokorra"
+
+msgid "Add virtual display"
+msgstr "Gehitu pantaila birtuala"
+
+msgid "Add only"
+msgstr "Gehitu soilik"
+
+msgid "Add VDD in new window"
+msgstr "Gehitu VDD leiho berrian"
+
+msgid "New window"
+msgstr "Leiho berria"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Hautatu konexio honek gehitutako pantaila birtual baten IDa."
+
+msgid "Remove virtual display"
+msgstr "Kendu pantaila birtuala"
+
+msgid "Refresh displays"
+msgstr "Freskatu pantailak"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Pantaila-leiho gehigarriak Pro planarekin daude erabilgarri."
+
+msgid "Organization & contract"
+msgstr "Erakundea eta kontratua"
+
+msgid "Devices & team"
+msgstr "Gailuak eta taldea"
+
+msgid "My account"
+msgstr "Nire kontua"
+
+msgid "Find USB devices"
+msgstr "Bilatu USB gailuak"
+
+msgid "Exported on this PC"
+msgstr "PC honetan esportatuta"
+
+msgid "Not available yet"
+msgstr "Oraindik ez dago erabilgarri"
+
+msgid "Connected"
+msgstr "Konektatuta"
+
+msgid "Connecting"
+msgstr "Konektatzen"
+
+msgid "Connect"
+msgstr "Konektatu"
+
+msgid "Disconnect USB device"
+msgstr "Deskonektatu USB gailua"
+
+msgid "Organization"
+msgstr "Erakundea"
+
+msgid "My computers"
+msgstr "Nire ordenagailuak"
+
+msgid "Team computers · members · roles"
+msgstr "Taldeko ordenagailuak · kideak · rolak"
+
+msgid "Seats · plan · billing"
+msgstr "Lizentzia-lekuak · plana · fakturazioa"
+
+msgid "Plan & billing"
+msgstr "Plana eta fakturazioa"
+
+msgid "Available with Pro"
+msgstr "Pro planarekin erabilgarri"
+
+msgid "Multiple display windows"
+msgstr "Hainbat pantaila-leiho"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 kolorea"
+
+msgid "Screen recording"
+msgstr "Pantaila-grabaketa"
+
+msgid "Explore Pro"
+msgstr "Ezagutu Pro"
+
+msgid "Available with Teams"
+msgstr "Teams planarekin erabilgarri"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · taldearen kudeaketa"
+
+msgid "Contract support"
+msgstr "Kontratuaren laguntza"
+
+msgid "Deployment & support"
+msgstr "Hedapena eta laguntza"
+
+msgid "Support is subject to your contract."
+msgstr "Laguntza zure kontratuaren araberakoa da."
+
+msgid "Send shortcut"
+msgstr "Bidali lasterbidea"
+
+msgid "Task Manager"
+msgstr "Ataza-kudeatzailea"
+
+msgid "More tools"
+msgstr "Tresna gehiago"
+
+msgid "Show log"
+msgstr "Erakutsi erregistroa"
+
+msgid "Open captures folder"
+msgstr "Ireki kapturen karpeta"
+
+msgid "Video codec"
+msgstr "Bideo-kodeka"
+
+msgid "Statistics fields"
+msgstr "Estatistiken eremuak"
+
+msgid "On"
+msgstr "Aktibatuta"
+
+msgid "Off"
+msgstr "Desaktibatuta"
+
+msgid "Quick settings"
+msgstr "Ezarpen azkarrak"
+
+msgid "2× interpolated"
+msgstr "2× interpolatuta"
+
+msgid "Custom"
+msgstr "Pertsonalizatua"
+
+msgid "Native sends the display's original pixels."
+msgstr "Jatorrizkoak pantailaren jatorrizko pixelak bidaltzen ditu."
+
+msgid "Bitrate limit"
+msgstr "Bit-emariaren muga"
+
+msgid "Clipboard transfer rate"
+msgstr "Arbeleko transferentzia-abiadura"
+
+msgid "Video quality"
+msgstr "Bideo-kalitatea"
+
+msgid "Bitrate"
+msgstr "Bit-emaria"
+
+msgid "Input & audio"
+msgstr "Sarrera eta audioa"
+
+msgid "Mouse mode"
+msgstr "Sagu modua"
+
+msgid "Absolute"
+msgstr "Absolutua"
+
+msgid "Relative"
+msgstr "Erlatiboa"
+
+msgid "Muted"
+msgstr "Mutututa"
+
+msgid "Open"
+msgstr "Ireki"
+
+msgid "Privacy mode"
+msgstr "Pribatutasun modua"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Ezkutatu ostalariaren pantaila · sarrera lokala baimenduta"
+
+msgid "Hide host screen · block local input"
+msgstr "Ezkutatu ostalariaren pantaila · blokeatu sarrera lokala"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Askatze lokala: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Arbeleko fitxategien partekatzea"
+
+msgid "Send clipboard files"
+msgstr "Bidali arbeleko fitxategiak"
+
+msgid "File transfer list"
+msgstr "Fitxategi-transferentzien zerrenda"
+
+msgid "File transfer rate"
+msgstr "Fitxategi-transferentziaren abiadura"
+
+msgid "Capture & statistics"
+msgstr "Kaptura eta estatistikak"
+
+msgid "Stop recording"
+msgstr "Gelditu grabaketa"
+
+msgid "Record screen"
+msgstr "Grabatu pantaila"
+
+msgid "Copy screen"
+msgstr "Kopiatu pantaila"
+
+msgid "Capture screen"
+msgstr "Kapturatu pantaila"
+
+msgid "Hide statistics"
+msgstr "Ezkutatu estatistikak"
+
+msgid "Show statistics"
+msgstr "Erakutsi estatistikak"
+
+msgid "More tools · statistics fields"
+msgstr "Tresna gehiago · estatistiken eremuak"
+
+msgid "Fullscreen"
+msgstr "Pantaila osoa"
+
+msgid "Disconnect"
+msgstr "Deskonektatu"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Desakt."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Pro kidetza behar da 1080p baino bereizmen handiagoetarako, 60 FPS baino fotograma-abiadura handiagoetarako eta 4:4:4rako"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Ezin izan da arakatzailea ireki. Saiatu berriro segurtasun-egiaztapenaren botoiarekin."
+
+msgid "Could not open browser. URL: "
+msgstr "Ezin izan da arakatzailea ireki. URLa: "
+
+msgid "Connected computer"
+msgstr "Konektatutako ordenagailua"
+
+msgid "Terminal"
+msgstr "Terminala"
+
+msgid "File explorer"
+msgstr "Fitxategi-arakatzailea"
+
+msgid "Remote automation"
+msgstr "Urruneko automatizazioa"
+
+msgid "Remote tools"
+msgstr "Urruneko tresnak"
+
+msgid "Default display"
+msgstr "Pantaila lehenetsia"
+
+msgid "Display "
+msgstr "Pantaila "
+
+msgid " · Connected"
+msgstr " · Konektatuta"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows ostalari-zerbitzuak ordenagailu hau erregistratu arte itxaroten."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Ezin izan da ordenagailu honen partekatze-ezarpena gorde."
+
+msgid "Could not save debug mode."
+msgstr "Ezin izan da arazketa modua gorde."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Ezin izan da aplikazioaren hizkuntza gorde. Saiatu berriro."
+
+msgid "Auto (account)"
+msgstr "Auto (kontua)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Ostalariaren lasterbideak ez daude erabilgarri. Erabili Utzi partekatzeari sarrerako urruneko konexioak amaitzeko."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Ostalariaren lasterbideak ez daude erabilgarri. Saiatu beste tekla-konbinazio batekin edo egiaztatu sistemaren baimenak."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Ezin izan da lasterbide-kaptura hasi. Saiatu berriro."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Fitxategi-transferentzia bat martxan dago jada. Saiatu berriro amaitzen denean."
+
+msgid "Failed stage: "
+msgstr "Huts egin duen urratsa: "
+
+msgid "Reason: "
+msgstr "Arrazoia: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Prozesuak ez du arrazoi zehatzik jakinarazi."
+
+msgid "Next step: "
+msgstr "Hurrengo urratsa: "
+
+msgid "Error code: "
+msgstr "Errore-kodea: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Ordenagailu hau ostalari-moduan soilik dago, 30 egunez urrunera konektatzeko erabili ez delako. Hasi saioa berriro hemen beste ordenagailu batzuetara konektatzeko. Sarrerako konexioak erabilgarri daude oraindik."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Ezin izan da grabaketen karpeta ireki: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Urruneko ezarpenak ez dira baliozkoak"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Ezin izan da ezarpen-aldaketa urruneko leiho batzuetara bidali"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Urruneko leihoen ezarpenak bat datoz: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Urruneko leihoen ezarpenak baztertu dira: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Ezin izan da berretsi urruneko leihoen bit-emaria aplikatu den: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Ostalariak beste bit-emari muga bat aplikatu du: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Urruneko leihoen ezarpenak berresten: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Urruneko leihoen ezarpenak bat datoz: {counts} — bat ez datozen leihoak zain daude, baztertu dira edo berriro konektatu behar dira. Tresna-barra bakoitzak bere uneko balioak erakusten ditu"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Bi monitoreko konexioak Pro edo goragoko planekin daude erabilgarri"
+
+msgid "Could not read network adapters."
+msgstr "Ezin izan dira sare-egokigailuak irakurri."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Administratzaile-baimena behar da. Saiatu berriro Baimendu erabiliz."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Urruneko abioa prest · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Baliteke Wake on LAN / PCIe esnatzea BIOS/UEFI-n ere gaitu behar izatea."
+
+msgid "Install link sent to your account email."
+msgstr "Instalazio-esteka zure kontuko helbide elektronikora bidali da."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Ezin izan da instalazio-esteka bidali. Saiatu berriro geroago."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Ezin izan da zure aukera gorde. Jakinarazpena ez da gaitu. Saiatu berriro."
+
+msgid "Could not open browser: {url}"
+msgstr "Ezin izan da arakatzailea ireki: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Baimendu AirDesk-en irisgarritasun-sarbidea macOS ezarpenetan ostalariaren lasterbideak erabiltzeko."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS ostalariaren lasterbideek F1etik F20ra arteko funtzio-teklak onartzen dituzte."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Ezin izan dira ostalariaren lasterbideak erregistratu. Egiaztatu sistema eragilearen baimenak eta saiatu berriro."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Lasterbide hau erabilita dago jada. Aukeratu beste tekla-konbinazio bat."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Sistema eragileak lasterbide hau gordetzen du. Aukeratu beste tekla-konbinazio bat."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Ezin izan dira lasterbide-ezarpenak gorde. Saiatu berriro."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Gehitu Ctrl, Alt edo Meta teklarekin batera."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Ezin izan da lasterbide hau aplikatu. Aukeratu beste tekla-konbinazio bat."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Aurreko pantailaren garbiketa trabatuta dago. Pantaila-konexio berriak aldi baterako ez daude erabilgarri; sarrera eta terminal-saioak erabilgarri daude oraindik."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Ezin izan da ekintza osatu. Egiaztatu konexioa eta sistemaren baimenak, eta saiatu berriro."
+
+msgid "Authenticated user"
+msgstr "Autentifikatutako erabiltzailea"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Urruneko konexioa"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk urruneko sarbidea hasi da."
+
+msgid "A remote connection has started."
+msgstr "Urruneko konexio bat hasi da."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Sakatu {shortcut} PC honetan urruneko konexio guztiak amaitzeko."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Ordenagailua: {computer}\nErabiltzailea: {account}"
+
+msgid "Dismiss"
+msgstr "Baztertu"
+
+msgid "Restart"
+msgstr "Berrabiarazi"
+
+msgid "Start when the computer starts"
+msgstr "Abiarazi ordenagailua piztean"
+
+msgid "Quit"
+msgstr "Irten"
+
+msgid "Turn off host service"
+msgstr "Desaktibatu ostalari-zerbitzua"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Ostalaria martxan"
+
+msgid "Choose up to 16 files per send."
+msgstr "Aukeratu gehienez 16 fitxategi bidalketa bakoitzeko."
+
+msgid "Loading…"
+msgstr "Kargatzen…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Erabili baliozko izen bat, / \\ : * ? \" < > | gabe"
+
+msgid "Open a folder first."
+msgstr "Ireki karpeta bat lehenik."
+
+msgid "There is nothing to send here."
+msgstr "Ez dago ezer bidaltzeko hemen."
+
+msgid "Created"
+msgstr "Sortu da"
+
+msgid "Renamed"
+msgstr "Izena aldatu da"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Ezin izan da kokapen hau kargatu. Egiaztatu bidea eta ostalariaren baimenak."
+
+msgid "Preparing files…"
+msgstr "Fitxategiak prestatzen…"
+
+msgid "Preparing download…"
+msgstr "Deskarga prestatzen…"
+
+msgid "Downloading…"
+msgstr "Deskargatzen…"
+
+msgid "File sent"
+msgstr "Fitxategia bidali da"
+
+msgid "Transfer skipped"
+msgstr "Transferentzia saltatu da"
+
+msgid "The source and destination are the same item."
+msgstr "Iturburua eta helburua elementu bera dira."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Karpetaren metadatuek 16 MiB gainditzen dute. Bidali talde txikiagoak."
+
+msgid "There is not enough free space at the destination."
+msgstr "Ez dago leku libre nahikorik helburuan."
+
+msgid "Available space unknown"
+msgstr "Leku erabilgarria ezezaguna"
+
+msgid "free"
+msgstr "libre"
+
+msgid "Download complete"
+msgstr "Deskarga osatu da"
+
+msgid "Cancelling…"
+msgstr "Bertan behera uzten…"
+
+msgid "Transfer cancelled"
+msgstr "Transferentzia bertan behera utzi da"
+
+msgid "Connection ended"
+msgstr "Konexioa amaitu da"
+
+msgid "Folder"
+msgstr "Karpeta"
+
+msgid "File"
+msgstr "Fitxategia"
+
+msgid "Quick access"
+msgstr "Sarbide azkarra"
+
+msgid "Use a shorter file name filter."
+msgstr "Erabili fitxategi-izenaren iragazki laburragoa."
+
+msgid "Home"
+msgstr "Hasiera"
+
+msgid "Desktop"
+msgstr "Mahaigaina"
+
+msgid "Documents"
+msgstr "Dokumentuak"
+
+msgid "Downloads"
+msgstr "Deskargak"
+
+msgid "Pictures"
+msgstr "Irudiak"
+
+msgid "Music"
+msgstr "Musika"
+
+msgid "Videos"
+msgstr "Bideoak"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Badago izen hori duen fitxategi bat lehendik. Aukeratu beste izen bat."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Fitxategi-sarbidea ez dago erabilgarri. Egiaztatu ostalariaren baimenak eta ireki saioa berriro."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Karpeta honetarako sarbidea ukatu da. Baimendu fitxategi-sarbidea ostalarian eta saiatu berriro."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Iturburua aldatu egin da transferentzian zehar. Bidali berriro."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Eguneratu AirDesk bi gailuetan fitxategi-transferentziak egiaztatzeko."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Fitxategiaren egiaztapenak huts egin du. Helburua ez da ordeztu; saiatu berriro."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Ezin izan da fitxategia egiaztatzeko irakurri. Egiaztatu sarbidea eta saiatu berriro."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Ostalariak ez du fitxategi-sarbidea berretsi. Eguneratu bi ordenagailuak eta egiaztatu ostalariaren baimenak."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Esteka sinbolikoak ez dira onartzen. Aukeratu jatorrizko karpeta."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Fitxategi-transferentziak huts egin du. Egiaztatu kokapena, baimenak eta leku erabilgarria."
+
+msgid "Original preserved at: {detail}"
+msgstr "Jatorrizkoa hemen gorde da: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} bidaltzen"
+
+msgid "Attention"
+msgstr "Arreta behar du"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Sarrerak 16 KiB gainditzen du eta ez da bidali."
+
+msgid "Closing"
+msgstr "Ixten"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Ezin izan da terminal-leihoa hasieratu."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Sarrera ez da ilaran jarri. Itxi eta ireki berriro saioa."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Ezin izan da terminalaren tamaina bidali. Itxi eta ireki berriro saioa."
+
+msgid "Unable to send terminal response."
+msgstr "Ezin izan da terminalaren erantzuna bidali."
+
+msgid "Unable to process terminal output."
+msgstr "Ezin izan da terminalaren irteera prozesatu."
+
+msgid "Too many terminal responses."
+msgstr "Terminal-erantzun gehiegi."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Gaitu Urruneko terminala ostalariaren ezarpenetan."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Konexio honek ez du urruneko terminalera sartzeko baimenik."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Urruneko terminalaren erabilera desgaitu da ostalarian. Egiaztatu haren ezarpenak."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Ostalariaren terminala amaitu da. Itxi eta ireki berriro leiho hau."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Baliteke sarrera partzialki entregatu izana. Egiaztatu irteera eta ireki berriro saioa; ez bidali komandoa itsu-itsuan berriro."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminalaren errorea. Itxi eta ireki berriro saioa."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminalaren irteera galdu da. Itxi eta ireki berriro saioa."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Ezin izan da terminalaren tamaina-aldaketa berretsi."
+
+msgid "Connection ended."
+msgstr "Konexioa amaitu da."
+
+msgid "Terminal closed."
+msgstr "Terminala itxi da."
+
+msgid "Terminal communication error."
+msgstr "Terminalaren komunikazio-errorea."
+
+msgid "Terminal connection was lost."
+msgstr "Terminalaren konexioa galdu da."
+
+msgid "Switch windows"
+msgstr "Aldatu leihoa"
+
+msgid "Privacy"
+msgstr "Pribatutasuna"
+
+msgid "Two-way file transfer rate"
+msgstr "Bi noranzkoko fitxategi-transferentziaren abiadura"
+
+msgid "Toolbar command"
+msgstr "Tresna-barrako komandoa"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Ezin izan da pribatutasun-pantailaren estalkiaren egoera berretsi. Saiatu berriro desaktibatzen."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Pribatutasuna aktibatuta: ostalariaren pantaila ezkutatuta dago. Sarrera lokala baimenduta dago"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Pribatutasuna desaktibatuta: ostalariaren pantaila leheneratu da"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Pribatutasuna aktibatuta: ostalariaren pantaila eta sarrera lokala babestuta daude"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Pribatutasuna desaktibatuta: ostalariaren pantaila eta sarrera leheneratu dira"
+
+msgid "{action} applied"
+msgstr "{action} aplikatu da"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: eskaera Windows zerbitzura bidali da"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Pribatutasun modua beste urruneko konexio bat erabiltzen ari da edo askatzen ari da"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: aurreko komandoa prozesatzen ari da oraindik. Saiatu berriro laster"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Pribatutasun modua Pro kontu batekin dago erabilgarri"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ostalariak ez du onartzen uneko ingurunean"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del-ek huts egin du: egiaztatu ostalariaren AirdeskService eta Services baimentzen duen Windows software SAS politika"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ezin izan da ostalarian aplikatu (egiaztatu ostalariaren erregistroa)"
+
+msgid "Privacy mode is on"
+msgstr "Pribatutasun modua aktibatuta dago"
+
+msgid "Privacy mode is off"
+msgstr "Pribatutasun modua desaktibatuta dago"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ezin izan da komandoa bidali"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ostalariaren zain"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ostalariaren erantzunik ez. Egiaztatu ostalariaren eguneratzea/konexioa (ez da aplikatu denik berretsi)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Ezin izan da gordetako pantaila-modua aplikatu; pantaila uneko moduan irekitzen"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Ostalariaren pantaila-moduaren aldaketak huts egin du: egiaztatu onartutako bereizmenak eta freskatze-maiztasunak"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Internet bidezko ibilbidean igorpena {fps} FPS da, eta 240 FPS-n erakusten da 2x interpolazioarekin."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS sare lokaleko (LAN) konexioan soilik daude erabilgarri; {fps} FPS-n igortzen."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Pantaila hau {hz} Hz-ra dabil; {fps} FPS-n igortzen."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Pantaila-aldaketak ez du erantzunik jaso; beraz, bereizmen-aldaketa bertan behera utzi da. Hautatu berriro"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Aukeratu 8 biteko kolorea eta itxaron berrespena kodeka, 4:4:4 edo deskodetzailea aldatu aurretik."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Software-deskodetzailea ez dago erabilgarri errendatzaile honekin"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Errendatzailearen aldaketak berriro konektatu ondoren aplikatzen dira"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "{renderer} errendatzailearen aldaketa berriro konektatu ondoren aplikatzen da"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Hardware bidezko kodetzea ez dago erabilgarri; beraz, kodetzea CPUra aldatu da."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Ezin izan da pantaila birtuala aktibatu. Hautatu Gehitu pantaila Ezarpenak > Pantailak atalean."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD ez dago instalatuta urruneko ordenagailuan. Pantaila GDI kapturarekin erakusten."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Urruneko ordenagailuko AirDeskVDD ez dago erabilgarri. Pantaila GDI kapturarekin erakusten."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD ez dago instalatuta urruneko ordenagailuan"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Urruneko ordenagailuak ez du pantaila birtualik onartzen"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Ezin izan da urruneko ordenagailuko pantaila birtuala aldatu"
+
+msgid "Relative mouse mode"
+msgstr "Sagu erlatiboaren modua"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: aldatu modu absolutura"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ez dago erabilgarri)"
+
+msgid "Custom {size}"
+msgstr "Pertsonalizatua {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Lehenetsia"
+
+msgid "Display {index}"
+msgstr "{index}. pantaila"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Arbela bidaltzen... {percent}%"
+
+msgid "No video signal"
+msgstr "Ez dago bideo-seinalerik"
+
+msgid "Unlimited"
+msgstr "Mugarik gabe"
+
+msgid "Connecting..."
+msgstr "Konektatzen..."
+
+msgid "Host blocked this screen"
+msgstr "Ostalariak pantaila hau blokeatu du"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Uneko kaptura-bideak ez du pribatutasun lokala onartzen"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Pribatutasuna askatzen ari da. Saiatu berriro laster"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Pribatutasuna aplikatzeko denbora agortu da edo bertan behera utzi da"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Onartu gabeko fitxategi-izena: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Ezin izan da transferentzia-identifikatzaile bat sortu"
+
+msgid "File transfer encryption is not supported"
+msgstr "Fitxategi-transferentziaren enkriptatzea ez da onartzen"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 hasieratzeak huts egin du"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 ez da onartzen"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 kalkuluak huts egin du"
+
+msgid "Not a valid absolute file path"
+msgstr "Ez da baliozko fitxategi-bide absolutua"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Ezin dira transferitu esteka sinbolikoak eta estekatutako karpetak"
+
+msgid "Could not read the file"
+msgstr "Ezin izan da fitxategia irakurri"
+
+msgid "The file changed during the transfer"
+msgstr "Fitxategia aldatu egin da transferentzian zehar"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Transferentzia bera martxan dago beste konexio batean"
+
+msgid "The file list is too large or empty"
+msgstr "Fitxategi-zerrenda handiegia da edo hutsik dago"
+
+msgid "Invalid file size"
+msgstr "Fitxategi-tamaina baliogabea"
+
+msgid "The file is too large"
+msgstr "Fitxategia handiegia da"
+
+msgid "Invalid file information"
+msgstr "Fitxategiaren informazio baliogabea"
+
+msgid "The total file size is too large"
+msgstr "Fitxategien guztizko tamaina handiegia da"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Fitxategi-izen bikoiztuak, edo maiuskulak eta minuskulak soilik bereizten dituzten izenak"
+
+msgid "Invalid folder structure"
+msgstr "Karpeta-egitura baliogabea"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Konexioa itxi da edo fitxategi-transferentzia ez dago baimenduta"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Fitxategi-transferentzia bertan behera utzi da. Bidali berriro berrekiteko"
+
+msgid "Could not create a file transfer packet"
+msgstr "Ezin izan da fitxategi-transferentziarako pakete bat sortu"
+
+msgid "No file transfer path is available"
+msgstr "Ez dago fitxategi-transferentziarako biderik erabilgarri"
+
+msgid "The file transfer path is not responding"
+msgstr "Fitxategi-transferentziarako bideak ez du erantzuten"
+
+msgid "File reception cancelled"
+msgstr "Fitxategien harrera bertan behera utzi da"
+
+msgid "The other PC could not save the file"
+msgstr "Beste PCak ezin izan du fitxategia gorde"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Beste PCak harrera berresteko itxaroteari utzi zaio. Bidali berriro berrekiteko"
+
+msgid "Could not save the received file to disk"
+msgstr "Ezin izan da jasotako fitxategia diskoan gorde"
+
+msgid "The file list is nested too deeply"
+msgstr "Fitxategi-zerrenda sakonegi habiaratuta dago"
+
+msgid "Invalid recovery identifier"
+msgstr "Berreskuratze-identifikatzaile baliogabea"
+
+msgid "The saved transfer information does not match"
+msgstr "Gordetako transferentzia-informazioa ez dator bat"
+
+msgid "Could not save the resume information"
+msgstr "Ezin izan da berrekiteko informazioa gorde"
+
+msgid "Invalid partial file"
+msgstr "Fitxategi partzial baliogabea"
+
+msgid "Invalid file index"
+msgstr "Fitxategi-indize baliogabea"
+
+msgid "The file receive position does not match"
+msgstr "Fitxategiaren harrera-posizioa ez dator bat"
+
+msgid "Could not open the partial file"
+msgstr "Ezin izan da fitxategi partziala ireki"
+
+msgid "Could not save the received file"
+msgstr "Ezin izan da jasotako fitxategia gorde"
+
+msgid "Could not save an empty file"
+msgstr "Ezin izan da fitxategi hutsa gorde"
+
+msgid "The file did not arrive completely"
+msgstr "Fitxategia ez da osorik iritsi"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Fitxategiaren egiaztapenak huts egin du. Bidali berriro berreskuratzeko"
+
+msgid "The file list has not been verified yet"
+msgstr "Fitxategi-zerrenda ez da egiaztatu oraindik"
+
+msgid "Some files are incomplete"
+msgstr "Fitxategi batzuk osatu gabe daude"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "PC honetan badago jada izen bera bihurtzen den fitxategi bat"
+
+msgid "Could not create the received folder"
+msgstr "Ezin izan da jasotakoen karpeta sortu"
+
+msgid "Could not publish the received file"
+msgstr "Ezin izan da jasotako fitxategia argitaratu"
+
+msgid "Could not deliver the received files"
+msgstr "Ezin izan dira jasotako fitxategiak entregatu"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Ezin izan dira jasotako fitxategiak arbelean jarri"
+
+msgid "Another file transfer is in progress"
+msgstr "Beste fitxategi-transferentzia bat martxan dago"
+
+msgid "The file list size or order is invalid"
+msgstr "Fitxategi-zerrendaren tamaina edo ordena baliogabea da"
+
+msgid "Duplicate file list"
+msgstr "Fitxategi-zerrenda bikoiztua"
+
+msgid "Invalid restart request"
+msgstr "Berrabiarazte-eskaera baliogabea"
+
+msgid "Could not reset the partial file"
+msgstr "Ezin izan da fitxategi partziala berrezarri"
+
+msgid "Invalid save confirmation position"
+msgstr "Gordetze-berrespenaren posizio baliogabea"
+
+msgid "Unsupported file transfer request"
+msgstr "Onartu gabeko fitxategi-transferentzia eskaera"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Fitxategien harrera-ilara beteta dago. Bidali berriro berrekiteko"
+
+msgid "Could not save the recovery identifier"
+msgstr "Ezin izan da berreskuratze-identifikatzailea gorde"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Gordetako berreskuratze-identifikatzailea ez da baliozkoa"
+
+msgid "A file transfer is already in progress"
+msgstr "Fitxategi-transferentzia bat martxan dago jada"
+
+msgid "The file list is too large"
+msgstr "Fitxategi-zerrenda handiegia da"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Fitxategi arruntak eta karpetak soilik transferi daitezke"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Gehienez 10,000 fitxategi eta karpeta transferi daitezke"
+
+msgid "The source folder path changed"
+msgstr "Iturburu-karpetaren bidea aldatu da"
+
+msgid "Unsupported source name"
+msgstr "Onartu gabeko iturburu-izena"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Beste PCak berrekite-posizio baliogabea jakinarazi du"
+
+msgid "Could not open the file to send"
+msgstr "Ezin izan da bidaltzeko fitxategia ireki"
+
+msgid "Invalid save confirmation response"
+msgstr "Gordetze-berrespenaren erantzun baliogabea"
+
+msgid "File transfer cancelled"
+msgstr "Fitxategi-transferentzia bertan behera utzi da"
+
+msgid "Invalid file save confirmation response"
+msgstr "Fitxategia gordetzearen berrespen-erantzun baliogabea"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Eguneratu aplikazioa bi PCetan azken bertsiora karpetak transferitzeko"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10 fitxategi baino gehiago. Gomendagarria da bidali aurretik ZIP batean konprimatzea. Hautatuta: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} fitxategi/karpeta gorde dira · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Fitxategiak bidaltzen…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Fitxategiak bidali dira. Baliteke bertsio zaharragoek gordetzea ez berrestea · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Ez da fitxategi-transferentziarik hasi. Egiaztatu fitxategiak ostalarian kopiatuta daudela."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Ez da fitxategirik aurkitu. Kopiatu fitxategiak ostalarian eta saiatu berriro."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Ezin izan da ostalariaren arbela irakurri. Kopiatu fitxategiak berriro eta saiatu berriro."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Ostalariak ezin izan ditu kopiatutako fitxategiak atzitu. Egiaztatu fitxategi-baimenak."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Hautatu gehienez 256 fitxategi edo karpeta transferentzia bakoitzeko."
+
+msgid "Sign in on the host and try again."
+msgstr "Hasi saioa ostalarian eta saiatu berriro."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Ostalariak ezin izan du fitxategi-transferentzia hasi. Saiatu berriro."
+
+msgid "Requested clipboard files from the host"
+msgstr "Ostalariari arbeleko fitxategiak eskatu zaizkio"
+
+msgid "Could not request clipboard files"
+msgstr "Ezin izan dira arbeleko fitxategiak eskatu"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Arbela konektatutako urruneko PC batera soilik bidal daiteke"
+
+msgid "The file transfer connection was closed"
+msgstr "Fitxategi-transferentziaren konexioa itxi da"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Beste PCak ez du karpeta-transferentziarik onartzen. Aukeratu Bidali ZIP gisa."
+
+msgid "Files received. Ready to paste"
+msgstr "Fitxategiak jaso dira. Itsasteko prest"
+
+msgid "Verifying received files…"
+msgstr "Jasotako fitxategiak egiaztatzen…"
+
+msgid "Receiving files…"
+msgstr "Fitxategiak jasotzen…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Gordetzea urruneko PCan berresten… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Ireki karpeta"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Pantaila-grabaketak Pro edo goragokoa behar du"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Pribatutasun-konexioa egiaztatzeko denbora agortu da"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Pribatutasun modua lokalki desaktibatu da"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Ezin izan da pribatutasun-pantailaren estalkia aplikatu. Windows errorea: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Ezin izan da berretsi pribatutasun-pantailaren estalkia kendu dela"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Ezin izan da berretsi pribatutasun-pantailaren estalkia kendu dela: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Pribatutasun modua Windows zerbitzuaren bidez partekatzean dago erabilgarri"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Ostalariaren sistema eragile honek ez du pantailaren pribatutasun lokala onartzen"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Pribatutasun-konexioa iraungi da; beraz, pantailaren estalkia kendu da"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Pribatutasuna desaktibatu da, pantailaren estalkia ezin zelako kapturatik kanpo utzi"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ez dago monitorerik pantailaren estalkirako"
+
+msgid "Could not create the screen cover window"
+msgstr "Ezin izan da pantailaren estalkiaren leihoa sortu"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Saio-hasiera aldatu da; beraz, pantailaren estalkia kendu da"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Monitoreen konfigurazioa aldatu da; beraz, pantailaren estalkia kendu da"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk pribatutasun modua\nPantaila ezkutatuta soilik · teklatu eta sagu sarrera baimenduta\nDesaktibatzeko: desaktibatu pribatutasun modua urruneko tresna-barran"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del AirdeskService-ren jabetzako ostalarietan soilik dago erabilgarri"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows software SAS politikak Services baimendu behar du"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del Windows zerbitzuko ostalarietan soilik onartzen da"
+
+msgid "Allow remote file access"
+msgstr "Baimendu urruneko fitxategi-sarbidea"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk-ek ezin izan ditu atzitu: {folders}. Baimendu karpeta hauek Sistemaren ezarpenak → Pribatutasuna eta segurtasuna → Fitxategiak eta karpetak atalean. Terminal-sarbideak gaituta jarraitzen du; fitxategi-arakatzeak eta komandoek baimentzen dituzun kokapenak soilik erabil ditzakete. Diskorako sarbide osoa aukerakoa da babestutako beste kokapenetarako, eta zuk gaitu behar duzu Sistemaren ezarpenetan."
+
+msgid "Files & Folders settings"
+msgstr "Fitxategiak eta karpetak ezarpenak"
+
+msgid "Later"
+msgstr "Geroago"
+
+msgid "Full Disk Access settings"
+msgstr "Diskorako sarbide osoaren ezarpenak"
+
+msgid "Permission needed for file transfer"
+msgstr "Baimena behar da fitxategiak transferitzeko"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk-ek zure Deskargak karpetaren bidez bidaltzen eta jasotzen ditu fitxategiak (Downloads/AirDesk). Baimendu Deskargak AirDesk-entzat Sistemaren ezarpenak → Pribatutasuna eta segurtasuna → Fitxategiak eta karpetak atalean."
+
+msgid "Open settings"
+msgstr "Ireki ezarpenak"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Jakinarazi kode hau, huts egin duen urratsa eta arrazoi zehatza."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Egiaztatu saioa hasteko datuak eta hasi saioa berriro."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Egiaztatu ostalariaren sarbide-, maila- eta onarpen-ezarpenak haren jabearekin."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Egiaztatu APIaren erantzuna eta AirDesk zerbitzariarekiko konexioa, eta saiatu berriro."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Freskatu ordenagailuen zerrenda eta egiaztatu ostalaria linean dagoela eta partekatzen ari dela."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Eskatu ostalariaren jabeari konexio-eskaera egiaztatzeko eta saiatu berriro."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Saiatu berriro ostalariaren jabea eskaera onartzeko erabilgarri dagoenean."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Idatzi erantzunaren arrazoia eta egiaztatu aplikazioaren eta zerbitzariaren bertsioak bateragarriak direla."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Ireki posta bidezko egiaztapen-esteka ordenagailu honetan sare bera erabiliz, eta hasi saioa berriro. Estekak 15 minutuz balio du."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Ezin izan da egiaztapen-mezua bidali. Itxaron une bat eta hasi saioa berriro."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Hasi saioa berriro ordenagailu honetan beste ordenagailu batzuetara konektatzeko. Sarrerako konexioak erabilgarri daude oraindik."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Zure saioa iraungi da. Hasi saioa berriro."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Egiaztatu ordenagailu honen data eta ordua, sinkronizatu sistemaren erlojua, eta saiatu berriro."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Egiaztatu LAN bilaketa eta STUN/NAT behaketak bi PCetan. STUN hutsegite batek bakarrik ez du frogatzen UDP blokeatuta dagoenik."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Egiaztatu ostalariaren, bideratzailearen eta aplikazioaren UDP suebaki-arauak bi PCetan."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "UDP konexio zuzeneko saiakeraren denbora agortu da punch zunden ondoren. Saiatu berriro eta alderatu bi gailuen konexio-erregistroak eta sare-ezarpenak. Denbora agortzeak ez du haren kausa edo erantzule den gailua identifikatzen."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Egiaztatu bi aldeen handshake- eta identitate-erregistroak, eta saiatu berriro."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Egiaztatu ostalariaren identitatea eta saioaren baimena. Ez saihestu ziurtagiriaren egiaztapena."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Egiaztatu zein prozesu lokalek duen eskatutako UDP ataka eta saiatu berriro ataka libre batekin."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Egiaztatu ostalaria gelditu den edo sareetako bat aldatu den, eta konektatu berriro."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Urruneko saioaren baimena iraungi da edo ezeztatu egin da. Konektatu berriro sarbidea egiaztatzeko."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Egiaztatu arrazoi zehatzean bezeroaren GPU kontrolatzailea eta errendatzailearen backenda."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Egiaztatu bezeroaren kodek-exekuzio ingurunea eta GPU euskarria; saiatu onartutako kodek eta pixel-formatu batekin."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Ostalarian, egiaztatu hautatutako pantaila, pantaila-kapturaren baimena eta kaptura-backenda."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Egiaztatu ostalariaren kodetzailearen exekuzio-ingurunea eta kontrolatzailea; saiatu berriro onartutako bereizmen, kodek eta HDR ezarpenekin."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Egiaztatu ostalariaren VDD kontrolatzailea, pantailen topologia eta ADD/SELECT berrespena."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Alderatu ostalariaren kaptura/kodetze/bidalketa kontagailuak bezeroaren harrera-kontagailuekin."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Egiaztatu bezeroko pakete-galera, fotograma-muntaketa eta fotograma zaharkituen kontagailuak."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Alderatu muntatutako eta deskodetutako fotogramen kontagailuak eta ikuskatu deskodetzailearen errorea."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Egiaztatu errendatutako fotogramen kontagailuak, bezeroaren leihoa eta GPU aurkezpen-erroreak."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Egiaztatu audio-gailuaren hautaketa, baimenak eta kaptura/erreprodukzio errorea."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Egiaztatu sarrera-baimenak eta ostalariaren sarrera interaktiboaren laguntzailea."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Egiaztatu ostalariaren ViGEmBus kontrolatzailea eta kontrolagailu birtualaren konexio-emaitza."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Eman sistema eragilearen ezarpenetan arrazoian aipatutako baimena, eta saiatu berriro."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Egiaztatu instalatutako exekutagarria eta exekuzio-fitxategiak eskuragarri daudela."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Bildu prozesu umearen erregistroa eta hutsegite-txostena; azken urratsa behaketa bat besterik ez da."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Ikuskatu azken urratsa eta haren kontagailuak; egiaztatu prozesu umea berriro saiatu aurretik."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Egiaztatu ezarpenaren balioa, gailuaren euskarria eta ostalariaren berrespena."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Egiaztatu biltegiratze-lekua eta AirDesk egoera-direktorioaren sarbidea."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Egiaztatu ostalari-zerbitzuaren/prozesuaren erregistroa eta huts egin duen abiarazte-osagaia."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Urratsa ez da jakinarazi"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Urruneko leihoaren abiaraztea"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Saio-hasieraren egiaztapena"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Ostalariaren bilaketa"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Sare-ibilbidearen aurkikuntza"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Zerbitzariaren saio-baimena"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Ostalariaren onarpena"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Ostalariaren identitatearen egiaztapena"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "UDP konexio zuzena / handshake segurua"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Urruneko leihoaren hasieratzea"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Bideo-deskodetzailearen hasieratzea"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Audioaren hasieratzea"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Sarreraren hasieratzea"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Pantaila birtualaren hautaketa"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Lehen bideo-paketea"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Bideo-fotogramen birmuntaketa"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Lehen fotograma deskodetua"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Lehen fotogramaren aurkezpena"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Streaming-a"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Erregistroak bidaltzeko HTTPS API helbide bat behar da. Egiaztatu zerbitzariaren konfigurazioa."
+
+msgid "Check your sign-in and try again."
+msgstr "Egiaztatu zure saioa eta saiatu berriro."
+
+msgid "Too many reports. Please try again later."
+msgstr "Txosten gehiegi. Saiatu berriro geroago."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Karga handiegia da. Itxi elkarrizketa-koadro hau eta prestatu txosten berri bat."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Zerbitzariak ezin izan du txosten hau edo baimenaren bertsioa baliozkotu. Eguneratu aplikazioa eta saiatu berriro."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Erregistroak bidaltzea ez dago erabilgarri zerbitzari honetan. Saiatu berriro geroago."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Ezin izan da entrega berretsi. Egiaztatu konexioa eta saiatu berriro. Baliteke txostena dagoeneko iritsi izana."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Ez da aplikazioaren erregistrorik aurkitu. Erreproduzitu arazoa eta ireki berriro elkarrizketa-koadro hau."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Ezin izan dira erregistroak prestatu. Itxi elkarrizketa-koadro hau eta saiatu berriro."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Ezin izan da arakatzailea ireki. Bisitatu {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Mantendu deskribapena 1,000 UTF-8 byteren barruan."
+
+msgid "Logs exceed the upload limit."
+msgstr "Erregistroek karga-muga gainditzen dute."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Ezin izan dira laguntza-datuak gorde.\n\nEraman fitxategi eramangarria idazteko moduko karpeta arrunt batera, adibidez Mahaigainera, eta exekutatu berriro. Arazoak jarraitzen badu, eman laguntza-zerbitzuari beheko irteera-kodea."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support dagoeneko martxan dago karpeta honetatik.\n\nItzuli irekita dagoen leihora. Berrabiarazteko, irten lehendik dagoen programatik leiho horretan, berriro exekutatu aurretik."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support-ek ustekabeko errore bat izan du.\n\nItxi leiho hau eta exekutatu AirDesk Support berriro. Arazoak jarraitzen badu, eman laguntza-zerbitzuari beheko irteera-kodea."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Ezin izan da AirDesk Support abiarazi.\n\nItxi leiho hau, deskargatu fitxategi eramangarria berriro webgune ofizialetik eta exekutatu. Arazoak jarraitzen badu, eman laguntza-zerbitzuari beheko irteera-kodea."
+
+msgid "Exit code: {code}"
+msgstr "Irteera-kodea: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Ostalariarekiko konexioa amaitu da"
+
+msgid "Product feature approval is turned off."
+msgstr "Produktuaren eginbide-onarpena desaktibatuta dago."
+
+msgid "Ad · {sponsor}"
+msgstr "Iragarkia · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Informazio gehiago  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Iragarkia"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Idatzi 9 digituko AirDesk zenbakia."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Ez da zenbakia aurkitu edo ez duzu konektatzeko baimenik."
+
+msgid "Computer not found."
+msgstr "Ez da ordenagailua aurkitu."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Ostalariak ezin du bideorik bidali fotograma-abiadura honetan; uneko fotograma-abiadura mantentzen da"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Ostalariak ezin du bideorik bidali eskatutako fotograma-abiaduran; abiadura txikiagoa erabiltzen da"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Fotograma-abiadura honek Pro behar du ikustaile guztientzat; uneko fotograma-abiadura mantentzen da"
+
+msgid "Allow AirDesk"
+msgstr "Baimendu AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Arrastatu AirDesk zerrendara"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Askatu ikonoa Sistemaren ezarpenetako aplikazioen zerrendan, eta aktibatu haren etengailua."
+
+msgid "More options"
+msgstr "Aukera gehiago"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto aukerak bi gailuek hardware bidez onartzen duten kodek bat hautatzen du: HEVC, gero AV1, eta gero H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Desakt.: pantailaren freskatze-maiztasunak igorpenaren FPS halako 2 izan behar du gutxienez"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Desakt.: bideoa 1080p baino handiagoa da"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Desakt.: 8 biteko SDR bideoa behar da"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Desakt.: igorpenaren FPSak 30-120 izan behar du"
+
+msgid "Off: display clock unavailable"
+msgstr "Desakt.: pantailaren erlojua ez dago erabilgarri"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Urruneko PCa saioa hasita duen mahaigainera aldatzen ari da. Berriro konektatzen..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Gehienez igorpenaren FPS halako 4"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K edo txikiagoa · 8 biteko SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Desakt.: bideoa 4K baino handiagoa da"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "LS1 erabiltzen du kontrolatzaileak onartu arte"
+
+msgid "Not allowed on this computer:"
+msgstr "Ordenagailu honetan baimendu gabe:"
+
+msgid "keyboard and mouse"
+msgstr "teklatua eta sagua"
+
+msgid "audio"
+msgstr "audioa"
+
+msgid "clipboard"
+msgstr "arbela"
+
+msgid "file transfer"
+msgstr "fitxategi-transferentzia"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Elementu batzuk ezin izan dira ezabatu. Freskatu zer geratzen den ikusteko."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Ezin izan da elementua ezabatu. Baliteke beste programa batean irekita egotea."
+
+msgid "This folder has too many items for this action."
+msgstr "Karpeta honek elementu gehiegi ditu ekintza honetarako."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Eguneratu AirDesk ostalarian ekintza hau erabiltzeko."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Fitxategi hau ez da testua eta ezin da editatu."
+
+msgid "This file's text encoding is not supported."
+msgstr "Fitxategi honen testu-kodeketa ez da onartzen."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Ezin dira editatu 64 MiB baino handiagoak diren fitxategiak."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Karaktere batzuk ezin dira gorde fitxategi honen kodeketan."
+
+msgid "Choose a file."
+msgstr "Aukeratu fitxategi bat."
+
+msgid "Deleting…"
+msgstr "Ezabatzen…"
+
+msgid "Deleted"
+msgstr "Ezabatu da"
+
+msgid "Deleted {count} items"
+msgstr "{count} elementu ezabatu dira"
+
+msgid "Duplicating…"
+msgstr "Bikoizten…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} izenarekin bikoiztu da"
+
+msgid "Opening…"
+msgstr "Irekitzen…"
+
+msgid "Saving…"
+msgstr "Gordetzen…"
+
+msgid "Saved"
+msgstr "Gorde da"
+
+msgid "Another file operation is running."
+msgstr "Beste fitxategi-eragiketa bat martxan dago."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "{line}/{lines} lerroa, {column} zutabea"
+
+msgid "The cut buffer is empty"
+msgstr "Ebakitzeko bufferra hutsik dago"
+
+msgid "Nothing to undo"
+msgstr "Ez dago zer desegin"
+
+msgid "Nothing to redo"
+msgstr "Ez dago zer berregin"
+
+msgid "Not found"
+msgstr "Ez da aurkitu"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} agerraldi ordeztu dira"
+
+msgid "Enter a line number"
+msgstr "Idatzi lerro-zenbaki bat"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Askatu fitxategiak urruneko ordenagailuaren panelean bidaltzeko."
+
+msgid "Remote computer"
+msgstr "Urruneko ordenagailua"
+
+msgid "This computer"
+msgstr "Ordenagailu hau"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administratzaile-baimena ukatu da. Ez dira esnatze-ezarpenak aldatu."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows esnatze-ezarpenak aplikatzen ari da oraindik. Egiaztatu berriro une batean."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Ezin izan dira esnatze-ezarpenak aldatu. Saiatu berriro edo gaitu Gailuen kudeatzailean."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administratzaile-baimena ukatu da. Ez da zerbitzua aldatu."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Baimena ukatu da. Ez da saio-hasieran abiaraztea aldatu."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Ezin izan da AirDesk zerbitzua instalatu. Saiatu berriro edo berrinstalatu AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Ezin izan da AirDesk zerbitzua kendu. Saiatu berriro."
+
+msgid "Could not change start on login."
+msgstr "Ezin izan da saio-hasieran abiaraztea aldatu."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk zerbitzua instalatu da"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk zerbitzua kendu da"
+
+msgid "Start on login turned on"
+msgstr "Saio-hasieran abiaraztea aktibatu da"
+
+msgid "Start on login turned off"
+msgstr "Saio-hasieran abiaraztea desaktibatu da"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administratzaile-baimena ukatu da; beraz, ez da eguneratzea instalatu. AirDesk-ek ez du berriro eskatuko Saiatu berriro aukeratu edo AirDesk berrabiarazi arte."
+
+msgid "This computer is already online."
+msgstr "Ordenagailu hau linean dago jada."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Esnatze-eskaera AirDesk gailu bati entregatu zaio. Egiaztatu ordenagailuaren egoera abiarazi ondoren."
+
+msgid "Last device activity"
+msgstr "Gailuaren azken jarduera"
+
+msgid "Remote boot"
+msgstr "Urruneko abioa"
+
+msgid "Unknown"
+msgstr "Ezezaguna"
+
+msgid "{ext} file"
+msgstr "{ext} fitxategia"
+
+msgid "{count} items"
+msgstr "{count} elementu"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} fitxategi eta {folders} karpeta. Guztizko tamaina: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Urruneko ordenagailuak karpeta honetarako sarbidea blokeatu du. Mac batean, baimendu AirDesk ordenagailu horretako Sistemaren ezarpenak → Pribatutasuna eta segurtasuna → Fitxategiak eta karpetak (edo Diskorako sarbide osoa) atalean."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS-ek karpeta honetarako sarbidea blokeatu du. Baimendu AirDesk Sistemaren ezarpenak → Pribatutasuna eta segurtasuna → Fitxategiak eta karpetak (edo Diskorako sarbide osoa) atalean, eta freskatu."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Ordenagailu honetan karpeta honetarako sarbidea ukatu da."
+
+msgid "CCTV view"
+msgstr "CCTV ikuspegia"
+
+msgid "Exit CCTV view"
+msgstr "Irten CCTV ikuspegitik"
+
+msgid "{count} computers"
+msgstr "{count} ordenagailu"
+
+msgid "USB sharing service unavailable."
+msgstr "USB partekatze-zerbitzua ez dago erabilgarri."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Egiaztatu PC honetako USB/IP esportatzailea."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Ez dago USB gailurik partekatuta PC honetan."
+
+msgid "Share a device, then search again."
+msgstr "Partekatu gailu bat eta bilatu berriro."
+
+msgid "Shared on this PC"
+msgstr "PC honetan partekatuta"
+
+msgid "Shared on the remote PC"
+msgstr "Urruneko PCan partekatuta"
+
+msgid "Send to remote"
+msgstr "Bidali urrunera"
+
+msgid "Use on this PC"
+msgstr "Erabili PC honetan"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Urruneko USB harrera ez dago erabilgarri."
+
+msgid "Searching the remote PC…"
+msgstr "Urruneko PCan bilatzen…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Urruneko USB partekatzea ez dago erabilgarri."
+
+msgid "Search to check the remote PC."
+msgstr "Bilatu urruneko PCa egiaztatzeko."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Ez dago USB gailurik partekatuta urruneko PCan."
+
+msgid "Other USB devices on this PC"
+msgstr "PC honetako beste USB gailuak"
+
+msgid "This PC"
+msgstr "PC hau"
+
+msgid "Remote PC"
+msgstr "Urruneko PCa"
+
+msgid "Searching this PC…"
+msgstr "PC honetan bilatzen…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Urruneko PCko beste USB gailuak"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Desblokeatu Windows mahaigaina urruneko PCan."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Urruneko USBak sarrera- eta fitxategi-transferentzia baimenak behar ditu."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Urruneko PCak ez du USB gailuen aurkikuntza onartzen."
+
+msgid "Remote USB search timed out."
+msgstr "Urruneko USB bilaketaren denbora agortu da."
+
+msgid "Remote USB search failed."
+msgstr "Urruneko USB bilaketak huts egin du."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Konektatutako gailuek AirDesk berriagoa behar dute urruneko PCan."
+
+msgid "Share a device locally to send it."
+msgstr "Partekatu gailu bat lokalki bidaltzeko."
+
+msgid "{count} more USB devices"
+msgstr "Beste {count} USB gailu"
+
+msgid "USB devices"
+msgstr "USB gailuak"
+
+msgid "USB device"
+msgstr "USB gailua"
+
+msgid "Refresh"
+msgstr "Freskatu"
+
+msgid "Forwarding"
+msgstr "Birbidaltzen"
+
+msgid "Release device"
+msgstr "Askatu gailua"
+
+msgid "This PC → Remote PC"
+msgstr "PC hau → Urruneko PCa"
+
+msgid "Remote PC → This PC"
+msgstr "Urruneko PCa → PC hau"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Freskatu PC honetako USB gailuak egiaztatzeko."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Freskatu urruneko PCko USB gailuak egiaztatzeko."
+
+msgid "Share a device, then refresh."
+msgstr "Partekatu gailu bat eta freskatu."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Falta bada, instalatu USB/IP PC honetan."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Falta bada, instalatu USB/IP urruneko PCan."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Ezarpenak → Ostalari-zerbitzua → Instalatu USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "PC honetan, egiaztatu USB/IP Ezarpenak → Ostalari-zerbitzua atalean aldi baterako partekatzea gaitzeko."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Hartzen duen PCak USB/IP behar du."
+
+msgid "Share and send"
+msgstr "Partekatu eta bidali"
+
+msgid "Not shared"
+msgstr "Partekatu gabe"
+
+msgid "Preparing USB device…"
+msgstr "USB gailua prestatzen…"
+
+msgid "Reconnect this session"
+msgstr "Konektatu berriro saio hau"
+
+msgid "Reconnecting"
+msgstr "Berriro konektatzen"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Eskatu jabeari urruneko PCan partekatzeko."
+
+msgid "USB permissions required."
+msgstr "USB baimenak behar dira."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Sarrera, teklatua, sagua eta fitxategi-transferentzia"
+
+msgid "Cancel"
+msgstr "Utzi"
+
+msgid "Send as mic"
+msgstr "Bidali mikrofono gisa"
+
+msgid "The whole USB device moves."
+msgstr "USB gailu osoa mugitzen da."
+
+msgid "Sets the remote default input."
+msgstr "Urruneko sarrera lehenetsia ezartzen du."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofonoa urruneko sarrera lehenetsi gisa konektatu da."
+
+msgid "Share microphone"
+msgstr "Partekatu mikrofonoa"
+
+msgid "Stop sharing microphone"
+msgstr "Utzi mikrofonoa partekatzeari"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Mikrofono hau urruneko PCarekin partekatzen."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofonoaren partekatzea gelditu da."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Egiaztatu ostalariaren mikrofono-harrera. Windows-ek AirDesk USB/IP behar du."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Eguneratu AirDesk ostalarian mikrofonoa partekatzeko."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofonoa partekatzeko audio-baimena behar da."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Egiaztatu mikrofonoa eta haren pribatutasun-baimenak."
+
+msgid "Checking the remote microphone…"
+msgstr "Urruneko mikrofonoa egiaztatzen…"
+
+msgid "Host microphone unavailable"
+msgstr "Ostalariaren mikrofonoa ez dago erabilgarri"
+
+msgid "Host microphone ready"
+msgstr "Ostalariaren mikrofonoa prest"
+
+msgid "USB audio"
+msgstr "USB audioa"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP konfiguratu behar da"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Hautatu gailu bat PC honetan USB/IP konfiguratzeko."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP konfiguratu eta gailu hau partekatu?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk-ek USB/IP konfigurazioa irekiko du administratzaile-onarpenarekin, eta gero gailu hau partekatuko du. Konfigurazioak USB hub-ak berrabiarazi eta partekatze-zerbitzua eskatu ahala abiarazteko moduan jar dezake."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Audio-funtzio guztiak batera mugitzen dira. Mikrofonoa ez bada automatikoki hautatzen, hautatu urruneko PCko Soinua → Sarrera atalean."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB partekatzea saio hau deskonektatzean amaitzen da. Gailua ez dago lokalki erabilgarri urrunetik erabiltzen den bitartean."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB audioa konektatuta. Hautatu mikrofonoa urruneko PCko Soinua → Sarrera atalean."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk-ek ezin izan du usbipd-win 5.3.0 egiaztatu. Egiaztatu bertsioa, sinadura eta instalazio-karpeta."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Berrabiarazi Windows USB/IP konfigurazioa amaitzeko."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control-ek USB/IP konfigurazioa blokeatu du. Jarri harremanetan administratzailearekin."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP konfigurazioak huts egin du. Egiaztatu USB/IP Ezarpenak → Ostalari-zerbitzua atalean."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Aldi baterako USB partekatzea desaktibatuta dago oraindik. Itxi beste USB/IP konexioak eta egiaztatu zerbitzuaren eta suebakiaren ezarpenak."
+
+msgid "Device"
+msgstr "Gailua"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Gailu hau partekatuta geratuko da saioa amaitu ondoren. Baliteke USB/IP zerbitzura iritsi daitezkeen beste ordenagailuek ere atzitzea. Gailua ez dago lokalki erabilgarri urrunetik erabiltzen den bitartean."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Partekatzeari uzteko, egiaztatu bus IDa usbipd list erabiliz eta exekutatu komando hau administratzaile gisa:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB partekatzea bertan behera utzi da."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB gailua aldatu da. Freskatu zerrenda eta saiatu berriro."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB partekatzeak huts egin du. Egiaztatu USB/IP zerbitzua eta freskatu zerrenda."
+
+msgid "This USB device is already in use"
+msgstr "USB gailu hau erabilita dago jada"
+
+msgid "The host USB connection limit was reached"
+msgstr "Ostalariaren USB konexio-mugara iritsi da"
+
+msgid "This USB session is already open"
+msgstr "USB saio hau irekita dago jada"
+
+msgid "The USB device check timed out"
+msgstr "USB gailuaren egiaztapenaren denbora agortu da"
+
+msgid "USB/IP device check could not start"
+msgstr "Ezin izan da USB/IP gailuaren egiaztapena hasi"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Egiaztatu USB/IP hartzen duen PCan eta freskatu zerrenda."
+
+msgid "USB device connection stopped"
+msgstr "USB gailuaren konexioa gelditu da"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Ezin izan da USB gailua berriro konektatu. Freskatu zerrenda eta saiatu berriro."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB partekatze-eskaera"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Berrikusi eskaera AirDesk leiho nagusian."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofonoa konfiguratu behar da"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Instalatu USB/IP kontrolatzailea AirDesk leiho nagusitik mikrofonoaren audioa jasotzeko."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP harrera-kontrolatzailea falta da"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Ireki AirDesk leiho nagusia eta instalatu kontrolatzailea USB gailuak jasotzeko."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB partekatzea"
+
+msgid "The USB share request was not approved."
+msgstr "USB partekatze-eskaera ez da onartu."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Ezin izan da urruneko USB gailua konektatu. Egiaztatu AirDesk-en USB menua."
+
+msgid "USB device connection requested"
+msgstr "USB gailuaren konexioa eskatu da"
+
+msgid "USB device disconnected"
+msgstr "USB gailua deskonektatu da"
+
+msgid "USB device connected"
+msgstr "USB gailua konektatu da"
+
+msgid "USB device connection timed out"
+msgstr "USB gailuaren konexio-denbora agortu da"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Deskonektatu lehendik dagoen USB gailu bat beste bat konektatzeko"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Bilatu berriro; USB gailu hau jada ez dago ID horrekin partekatuta"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP-k Pro kidetza eta teklatu, sagu eta fitxategi-transferentzia baimenak gaituta behar ditu"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP esportazioak Windows mahaigain aktiboa behar du"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP esportazioa jada ez dago erabilgarri"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ez dago prest"
+
+msgid "This USB device is already connected or connecting"
+msgstr "USB gailu hau konektatuta dago jada edo konektatzen ari da"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Itxaron aurreko USB gailua deskonektatzen amaitu arte"
+
+msgid "Administrator permission was declined."
+msgstr "Administratzaile-baimena ukatu da."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Ezin izan da hartzen duen PCa identifikatu."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Baliteke partekatzea oraindik gaituta egotea. Egiaztatu USB gailuen zerrenda."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Birbidalketa bertan behera utzi da. Egiaztatu USB partekatzea oraindik gaituta dagoen."
+
+msgid "Remote volume"
+msgstr "Urruneko bolumena"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Korritu gora"
+
+msgid "Scroll down"
+msgstr "Korritu behera"
+
+msgid "Menu"
+msgstr "Menua"
+
+msgid "Show"
+msgstr "Erakutsi"
+
+msgid "Absolute mouse mode"
+msgstr "Sagu absolutuaren modua"
+
+msgid "Automatic"
+msgstr "Automatikoa"
+
+msgid "Exit fullscreen"
+msgstr "Irten pantaila osotik"
+
+msgid "Hide log"
+msgstr "Ezkutatu erregistroa"
+
+msgid "Hide toolbar"
+msgstr "Ezkutatu tresna-barra"
+
+msgid "Keyboard and navigation"
+msgstr "Teklatua eta nabigazioa"
+
+msgid "Next"
+msgstr "Hurrengoa"
+
+msgid "Previous"
+msgstr "Aurrekoa"
+
+msgid "Recent apps"
+msgstr "Azken aplikazioak"
+
+msgid "Refresh Android screen"
+msgstr "Freskatu Android pantaila"
+
+msgid "Show all windows"
+msgstr "Erakutsi leiho guztiak"
+
+msgid "Source size"
+msgstr "Iturburuaren tamaina"
+
+msgid "Stream resolution"
+msgstr "Igorpenaren bereizmena"
+
+msgid "Host video total"
+msgstr "Ostalariaren bideoa guztira"
+
+msgid "Host capture"
+msgstr "Ostalariaren kaptura"
+
+msgid "Host encode"
+msgstr "Ostalariaren kodetzea"
+
+msgid "Host video frame time"
+msgstr "Ostalariaren bideo-fotogramaren denbora"
+
+msgid "Client video total"
+msgstr "Bezeroaren bideoa guztira"
+
+msgid "Client decode"
+msgstr "Bezeroaren deskodetzea"
+
+msgid "Client video frame time"
+msgstr "Bezeroaren bideo-fotogramaren denbora"
+
+msgid "Network latency"
+msgstr "Sarearen latentzia"
+
+msgid "Host audio total"
+msgstr "Ostalariaren audioa guztira"
+
+msgid "Host audio encode"
+msgstr "Ostalariaren audio-kodetzea"
+
+msgid "Host audio frame time"
+msgstr "Ostalariaren audio-fotogramaren denbora"
+
+msgid "Client audio total"
+msgstr "Bezeroaren audioa guztira"
+
+msgid "Client audio decode"
+msgstr "Bezeroaren audio-deskodetzea"
+
+msgid "Client audio frame time"
+msgstr "Bezeroaren audio-fotogramaren denbora"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk paketeen neurriak"
+
+msgid "Request PDF printing"
+msgstr "Eskatu PDF inprimatzea"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Hautatu PDF bat {host} ostalarian inprimatzeko"
+
+msgid "Send to remote printer"
+msgstr "Bidali urruneko inprimagailura"
+
+msgid "PDF documents"
+msgstr "PDF dokumentuak"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF baliogabea edo aldatua. Hautatu 256 MiB-ko edo txikiagoko PDF lokal bat."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF inprimatze-lan bat martxan dago jada."
+
+msgid "Could not open the PDF chooser."
+msgstr "Ezin izan da PDF hautatzailea ireki."
+
+msgid "PDF print request queued."
+msgstr "PDF inprimatze-eskaera ilaran jarri da."
+
+msgid "PDF print request failed."
+msgstr "PDF inprimatze-eskaerak huts egin du."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Urruneko inprimaketa ez dago erabilgarri saio honetarako."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Urruneko PDFa"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDFa ostalariaren inprimatze-atarira bidali da."
+
+msgid "Printing was cancelled on the host."
+msgstr "Inprimaketa bertan behera utzi da ostalarian."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF inprimatze-bidalketa berretsi gabe. Egiaztatu ostalariaren inprimatze-ilara berriro saiatu aurretik."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDFa ostalariaren inprimatze-kudeatzaileari eman zaio."
+
+msgid "No PDF was selected."
+msgstr "Ez da PDFrik hautatu."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDFa ostalarian gorde da. Ez da inprimatzen hasi."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Pantaila-argazkia gorde da: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Pantaila-argazkiak huts egin du: ezin izan da uneko fotograma kapturatu"
+
+msgid "Could not save the screenshot."
+msgstr "Ezin izan da pantaila-argazkia gorde."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Ezin izan da gordetako pantaila-argazkia egiaztatu."
+
+msgid "Could not save the screenshot details."
+msgstr "Ezin izan dira pantaila-argazkiaren xehetasunak gorde."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Ezin izan da pantaila-argazkia arbelera kopiatu."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Pantaila-argazkia arbelera kopiatu da"
+
+msgid "Could not open the captures folder."
+msgstr "Ezin izan da kapturen karpeta ireki."
+
+msgid "Captures folder opened"
+msgstr "Kapturen karpeta ireki da"
+
+msgid "Recording started: {folder}"
+msgstr "Grabaketa hasi da: {folder}"
+
+msgid "Recording stopped"
+msgstr "Grabaketa gelditu da"
+
+msgid "Recording disabled by host policy"
+msgstr "Ostalariaren politikak grabaketa desgaitu du"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Grabaketa gelditu da: diskoko aurrekontua gainditu da"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Grabaketa gelditu da: ezin izan da fotograma bat gorde"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Grabaketa gelditu da: ezin izan da bideo-fitxategia idatzi"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Urruneko sarrera ez dago erabilgarri. Egiaztatu kontu honen /dev/uinput sarbidea. AirDesk 5 segundoz behin saiatzen da berriro."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Urruneko sarrera ez dago erabilgarri. Egiaztatu uinput modulua kargatuta dagoela. AirDesk 5 segundoz behin saiatzen da berriro."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Urruneko sarrera ez dago erabilgarri. Egiaztatu X11 pantailarako sarbidea. AirDesk 5 segundoz behin saiatzen da berriro."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Urruneko sarrera ez dago erabilgarri. AirDesk 5 segundoz behin saiatzen da berriro."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Urruneko sarrera-metodo hau ez dago erabilgarri. Egiaztatu sarrera-ezarpenak eta instalatutako bertsioa."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Ezin izan da askatutakoa bidali: hautatu gehienez 256 fitxategi, bide baliozkoekin."
+
+msgid "Unable to read the dropped file path."
+msgstr "Ezin izan da askatutako fitxategiaren bidea irakurri."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitoreen ikuspegi orokorrak Pro mahaigain-saio konektatu bat behar du"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ostalariak ez ditu monitoreen ikuspegi orokorraren gaitasunak berretsi"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitoreen ikuspegi orokorraren iturburu-tamaina ez dago erabilgarri"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Itxaron aurreko monitoreen ikuspegi orokorrak bere igorpena leheneratu arte"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Itxaron uneko pantaila-aldaketa amaitu arte monitoreen ikuspegi orokorra ireki aurretik"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Monitoreen ikuspegi orokorraren igorpena leheneratzeko denbora agortu da; gordetako ezarpenak mantendu dira"
+
+msgid "Monitor overview source request timed out"
+msgstr "Monitoreen ikuspegi orokorraren iturburu-eskaeraren denbora agortu da"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Monitoreen ikuspegi orokorraren igorpena leheneratzeak huts egin du: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitoreen ikuspegi orokorrak ezin izan du igorpena leheneratu; gordetako ezarpenak mantendu dira"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitoreen ikuspegi orokorraren leihoa ez dago prest"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Itxaron lehen bideo-fotograma monitoreen ikuspegi orokorra ireki aurretik"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Ezin izan da monitoreen ikuspegi orokorraren sarrera hasieratu"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitoreen ikuspegi orokorraren igorpenak huts egin du: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitoreen ikuspegi orokorra ostalariak igorpena leheneratu zain dago"
+
+msgid "No video"
+msgstr "Bideorik ez"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Pantaila-partekatzea ez da onartu. Deskonektatu urruneko saio guztiak, eta konektatu berriro eta baimendu partekatzea ordenagailu honetan."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Pantaila-partekatzea amaitu da. Deskonektatu urruneko saio guztiak eta konektatu berriro partekatzea berriro eskatzeko."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Pantaila-partekatze eskaeraren denbora agortu da. Deskonektatu urruneko saio guztiak eta konektatu berriro saiatzeko."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Leiho-partekatzea ez dago erabilgarri. Egiaztatu zure mahaigainak leiho bakarra partekatzea onartzen duela."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Pantaila-partekatzea ez dago erabilgarri. Egiaztatu mahaigainaren partekatze-zerbitzua, eta deskonektatu urruneko saio guztiak eta konektatu berriro."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk karpetan gordeta. Arbela ez da aldatu."
+
+msgid "Client GPU display"
+msgstr "Bezeroaren GPU pantaila"
+
+msgid "Current / limit"
+msgstr "Unekoa / muga"
+
+msgid "Pending data"
+msgstr "Zain dauden datuak"
+
+msgid "In flight"
+msgstr "Bidean"
+
+msgid "Packet loss"
+msgstr "Pakete-galera"
+
+msgid "Sent / received"
+msgstr "Bidalita / jasota"
+
+msgid "Save logs here"
+msgstr "Gorde erregistroak hemen"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Ezin izan dira erregistroak gorde. Aukeratu zure jabetzako karpeta pribatu bat."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF bat iritsi da urruneko ordenagailutik."
+
+msgid "Print on this computer…"
+msgstr "Inprimatu ordenagailu honetan…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDFa inprimatze-atari lokalera bidali da."
+
+msgid "Local printing was cancelled."
+msgstr "Inprimaketa lokala bertan behera utzi da."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Inprimatze-bidalketa berretsi gabe. Egiaztatu inprimatze-ilara lokala berriro saiatu aurretik."
+
+msgid "USB forwarding unavailable"
+msgstr "USB birbidalketa ez dago erabilgarri"
+
+msgid "USB list unavailable"
+msgstr "USB zerrenda ez dago erabilgarri"
+
+msgid "No local USB devices"
+msgstr "Ez dago USB gailu lokalik"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Ezarpenak → USB/IP → Instalatu USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "PC honetan, ireki Ezarpenak → USB/IP aldi baterako partekatzea gaitzeko."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP konfigurazioak huts egin du. Egiaztatu egoera Ezarpenak → USB/IP atalean."
+
+msgid "Could not confirm delivery"
+msgstr "Ezin izan da entrega berretsi"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Egiaztatu urruneko PCko Downloads/AirDesk karpeta berriro bidali aurretik."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Pant"
+
+msgid "Screen"
+msgstr "Pantaila"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "A"
+
+msgid "Front"
+msgstr "Aurrekoa"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Z"
+
+msgid "Rear"
+msgstr "Atzekoa"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Atzera"
+
+msgid "Refresh video"
+msgstr "Freskatu bideoa"
+
+msgid "View only"
+msgstr "Ikusi soilik"
+
+msgid "Select a text field before typing."
+msgstr "Hautatu testu-eremu bat idatzi aurretik."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Testua Mac-ean berresten denean bidaltzen da."
+
+msgid "Two-way transfer limit"
+msgstr "Bi noranzkoko transferentzia-muga"
+
+msgid "File transfer limit"
+msgstr "Fitxategi-transferentziaren muga"
+
+msgid "Remote printing for this session"
+msgstr "Urruneko inprimaketa saio honetarako"
+
+msgid "Allow automatic local printing"
+msgstr "Baimendu inprimaketa lokal automatikoa"
+
+msgid "Video source"
+msgstr "Bideo-iturburua"
+
+msgid "Front camera"
+msgstr "Aurreko kamera"
+
+msgid "Rear camera"
+msgstr "Atzeko kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Urruneko sarrera pausatuta dago. Itzuli Windows mahaigainera ostalarian."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows mahaigaina berriro aktibo dago."
+
+msgid "The stream resolution change got no response."
+msgstr "Igorpenaren bereizmen-aldaketak ez du erantzunik jaso."
+
+msgid "Could not change the stream resolution."
+msgstr "Ezin izan da igorpenaren bereizmena aldatu."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Joko-kontrolagailuaren sagu modua aktibatuta dago"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Joko-kontrolagailuaren sagu modua desaktibatuta dago"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Ezin izan da bideoa aldatu. Egiaztatu telefonoaren kamera-baimena eta erabilgarritasuna."
+
+msgid "Reboot PC"
+msgstr "Berrabiarazi PCa"
+
+msgid "Restart remote PC"
+msgstr "Berrabiarazi urruneko PCa"
+
+msgid "Running tasks will be closed."
+msgstr "Martxan dauden atazak itxi egingo dira."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Erabilera-denborak zenbatzen jarraitzen du berrabiarazten den bitartean."
+
+msgid "Restart and reconnect"
+msgstr "Berrabiarazi eta konektatu berriro"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC urruneko pantaila"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Urruneko erabiltzaileari administratzaile-komandoak exekutatzeko baimena eman saio honetan?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Sakatu Baimendu PC honetan edo sakatu F8 bere teklatuan. Windows-ek administratzailearen onarpena eskatuko du."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Huts egiten jarraitzen badu, baliteke sareetako batek konexio zuzenak ez baimentzea: probatu beste sare bat, adibidez telefonoaren konexio partekatua, edo aktibatu IPv6 edo UPnP bideratzailean."

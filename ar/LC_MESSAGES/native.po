@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "جارٍ تأكيد الإخراج"
+
+msgid "10-bit applied"
+msgstr "تم تطبيق 10-bit"
+
+msgid "Update the host app to use 10-bit."
+msgstr "حدّث تطبيق المضيف لاستخدام 10-bit."
+
+msgid "Checking both devices"
+msgstr "جارٍ التحقق من الجهازين"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "اختر HEVC · 4:2:0 · SDR أولًا."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "لا يستطيع هذا الجهاز فك ترميز 10-bit أو إخراجه"
+
+msgid "Host cannot encode 10-bit"
+msgstr "لا يستطيع المضيف ترميز 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit غير متاح على هذا الاتصال."
+
+msgid "10-bit not applied · select to retry."
+msgstr "لم يُطبَّق 10-bit · حدّد لإعادة المحاولة."
+
+msgid "Current output: 8-bit"
+msgstr "الإخراج الحالي: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "في انتظار إخراج الفيديو"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Waiting"
+msgstr "في الانتظار"
+
+msgid "Experimental"
+msgstr "تجريبي"
+
+msgid "Upscaling"
+msgstr "رفع الدقة"
+
+msgid "Only when window > video size"
+msgstr "فقط عندما تكون النافذة > حجم الفيديو"
+
+msgid "Frame interpolation"
+msgstr "استيفاء الإطارات"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "يجب أن يتجاوز معدل تحديث الشاشة FPS للبث"
+
+msgid "Up to 2× stream FPS"
+msgstr "حتى ضعف FPS للبث"
+
+msgid "Needs a 30+ FPS source"
+msgstr "يحتاج إلى مصدر بمعدل 30 FPS أو أكثر"
+
+msgid "Waits on a mostly static screen"
+msgstr "ينتظر على شاشة شبه ثابتة"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p أو أقل · SDR بعمق 8 بت"
+
+msgid "May add display latency."
+msgstr "قد يزيد زمن استجابة العرض."
+
+msgid "Color format"
+msgstr "تنسيق الألوان"
+
+msgid "Unavailable"
+msgstr "غير متاح"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "يتطلب 4:4:4 دعم العتاد لدى الطرفين."
+
+msgid "Color depth"
+msgstr "عمق الألوان"
+
+msgid "8-bit color"
+msgstr "ألوان 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "ألوان 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "تعذّر على هذه الشاشة استخدام تنسيق الألوان المفضّل. تم التبديل إلى 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "تبث هذه الشاشة بتنسيق 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "تعذّر التبديل إلى هذه الشاشة بتنسيق 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "تعذّر التبديل إلى هذه الشاشة."
+
+msgid "Pending"
+msgstr "قيد التأكيد"
+
+msgid "Applied"
+msgstr "تم التطبيق"
+
+msgid "Requested"
+msgstr "تم الطلب"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "الجهازان · HEVC 4:2:0 SDR فقط"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "اختر 8-bit قبل تغيير الترميز أو 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "استلام ملفات الحافظة"
+
+msgid "Connected team members"
+msgstr "أعضاء الفريق المتصلون"
+
+msgid "This connection has no team context"
+msgstr "لا يوجد سياق فريق لهذا الاتصال"
+
+msgid "No other team members are connected"
+msgstr "لا يوجد أعضاء فريق آخرون متصلين"
+
+msgid " · Overview"
+msgstr " · نظرة عامة"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Fit"
+msgstr "ملاءمة"
+
+msgid "Fit to view"
+msgstr "ملاءمة العرض"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Close overview"
+msgstr "إغلاق النظرة العامة"
+
+msgid "Display"
+msgstr "الشاشة"
+
+msgid " · Waiting"
+msgstr " · في الانتظار"
+
+msgid " · View only"
+msgstr " · عرض فقط"
+
+msgid " · Active"
+msgstr " · نشط"
+
+msgid "Focus  ↗"
+msgstr "عرض منفرد  ↗"
+
+msgid "Mute remote audio"
+msgstr "كتم الصوت البعيد"
+
+msgid "Unmute remote audio"
+msgstr "إلغاء كتم الصوت البعيد"
+
+msgid "Hide stats"
+msgstr "إخفاء الإحصاءات"
+
+msgid "Native resolution"
+msgstr "الدقة الأصلية"
+
+msgid "Resolution"
+msgstr "الدقة"
+
+msgid "Frame rate"
+msgstr "معدل الإطارات"
+
+msgid "Displays"
+msgstr "الشاشات"
+
+msgid " online"
+msgstr " متصل"
+
+msgid "Switch here · new window on the right"
+msgstr "التبديل هنا · نافذة جديدة على اليمين"
+
+msgid "Select a display in this window."
+msgstr "اختر شاشة في هذه النافذة."
+
+msgid "Monitor overview"
+msgstr "نظرة عامة على الشاشات"
+
+msgid "Add virtual display"
+msgstr "إضافة شاشة افتراضية"
+
+msgid "Add only"
+msgstr "إضافة فقط"
+
+msgid "Add VDD in new window"
+msgstr "إضافة VDD في نافذة جديدة"
+
+msgid "New window"
+msgstr "نافذة جديدة"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "اختر معرّف شاشة افتراضية أضافها هذا الاتصال."
+
+msgid "Remove virtual display"
+msgstr "إزالة الشاشة الافتراضية"
+
+msgid "Refresh displays"
+msgstr "تحديث الشاشات"
+
+msgid "Extra display windows are available with Pro."
+msgstr "نوافذ العرض الإضافية متاحة مع Pro."
+
+msgid "Organization & contract"
+msgstr "المؤسسة والعقد"
+
+msgid "Devices & team"
+msgstr "الأجهزة والفريق"
+
+msgid "My account"
+msgstr "حسابي"
+
+msgid "Find USB devices"
+msgstr "البحث عن أجهزة USB"
+
+msgid "Exported on this PC"
+msgstr "مُصدَّر على هذا الكمبيوتر"
+
+msgid "Not available yet"
+msgstr "غير متاح بعد"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Connecting"
+msgstr "جارٍ الاتصال"
+
+msgid "Connect"
+msgstr "اتصال"
+
+msgid "Disconnect USB device"
+msgstr "فصل جهاز USB"
+
+msgid "Organization"
+msgstr "المؤسسة"
+
+msgid "My computers"
+msgstr "أجهزتي"
+
+msgid "Team computers · members · roles"
+msgstr "أجهزة الفريق · الأعضاء · الأدوار"
+
+msgid "Seats · plan · billing"
+msgstr "المقاعد · الخطة · الفوترة"
+
+msgid "Plan & billing"
+msgstr "الخطة والفوترة"
+
+msgid "Available with Pro"
+msgstr "متاح مع Pro"
+
+msgid "Multiple display windows"
+msgstr "نوافذ عرض متعددة"
+
+msgid "4:4:4 color"
+msgstr "ألوان 4:4:4"
+
+msgid "Screen recording"
+msgstr "تسجيل الشاشة"
+
+msgid "Explore Pro"
+msgstr "استكشاف Pro"
+
+msgid "Available with Teams"
+msgstr "متاح مع Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · إدارة الفريق"
+
+msgid "Contract support"
+msgstr "دعم العقد"
+
+msgid "Deployment & support"
+msgstr "النشر والدعم"
+
+msgid "Support is subject to your contract."
+msgstr "يخضع الدعم لعقدك."
+
+msgid "Send shortcut"
+msgstr "إرسال اختصار"
+
+msgid "Task Manager"
+msgstr "إدارة المهام"
+
+msgid "More tools"
+msgstr "أدوات إضافية"
+
+msgid "Show log"
+msgstr "عرض السجل"
+
+msgid "Open captures folder"
+msgstr "فتح مجلد اللقطات"
+
+msgid "Video codec"
+msgstr "ترميز الفيديو"
+
+msgid "Statistics fields"
+msgstr "حقول الإحصاءات"
+
+msgid "On"
+msgstr "مفعّل"
+
+msgid "Off"
+msgstr "متوقف"
+
+msgid "Quick settings"
+msgstr "الإعدادات السريعة"
+
+msgid "2× interpolated"
+msgstr "استيفاء 2×"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "Native sends the display's original pixels."
+msgstr "يرسل الوضع الأصلي بكسلات الشاشة الأصلية."
+
+msgid "Bitrate limit"
+msgstr "حد معدل البت"
+
+msgid "Clipboard transfer rate"
+msgstr "سرعة نقل الحافظة"
+
+msgid "Video quality"
+msgstr "جودة الفيديو"
+
+msgid "Bitrate"
+msgstr "معدل البت"
+
+msgid "Input & audio"
+msgstr "الإدخال والصوت"
+
+msgid "Mouse mode"
+msgstr "وضع الماوس"
+
+msgid "Absolute"
+msgstr "إحداثيات مطلقة"
+
+msgid "Relative"
+msgstr "إحداثيات نسبية"
+
+msgid "Muted"
+msgstr "مكتوم"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Privacy mode"
+msgstr "وضع الخصوصية"
+
+msgid "Hide host screen · local input allowed"
+msgstr "إخفاء شاشة المضيف · الإدخال المحلي مسموح"
+
+msgid "Hide host screen · block local input"
+msgstr "إخفاء شاشة المضيف · حظر الإدخال المحلي"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "التحرير المحلي: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "مشاركة ملفات الحافظة"
+
+msgid "Send clipboard files"
+msgstr "إرسال ملفات الحافظة"
+
+msgid "File transfer list"
+msgstr "قائمة نقل الملفات"
+
+msgid "File transfer rate"
+msgstr "سرعة نقل الملفات"
+
+msgid "Capture & statistics"
+msgstr "الالتقاط والإحصاءات"
+
+msgid "Stop recording"
+msgstr "إيقاف التسجيل"
+
+msgid "Record screen"
+msgstr "تسجيل الشاشة"
+
+msgid "Copy screen"
+msgstr "نسخ الشاشة"
+
+msgid "Capture screen"
+msgstr "التقاط الشاشة"
+
+msgid "Hide statistics"
+msgstr "إخفاء الإحصاءات"
+
+msgid "Show statistics"
+msgstr "إظهار الإحصاءات"
+
+msgid "More tools · statistics fields"
+msgstr "أدوات إضافية · حقول الإحصاءات"
+
+msgid "Fullscreen"
+msgstr "ملء الشاشة"
+
+msgid "Disconnect"
+msgstr "قطع الاتصال"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "متوقف"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "تلزم عضوية Pro لدقة أعلى من 1080p، ومعدلات إطارات أعلى من 60 FPS، و4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "تعذّر فتح المتصفح. جرّب زر فحص الأمان مجددًا."
+
+msgid "Could not open browser. URL: "
+msgstr "تعذّر فتح المتصفح. URL: "
+
+msgid "Connected computer"
+msgstr "الكمبيوتر المتصل"
+
+msgid "Terminal"
+msgstr "الطرفية"
+
+msgid "File explorer"
+msgstr "مستكشف الملفات"
+
+msgid "Remote automation"
+msgstr "الأتمتة البعيدة"
+
+msgid "Remote tools"
+msgstr "الأدوات البعيدة"
+
+msgid "Default display"
+msgstr "الشاشة الافتراضية للنظام"
+
+msgid "Display "
+msgstr "الشاشة "
+
+msgid " · Connected"
+msgstr " · متصل"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "في انتظار تسجيل خدمة مضيف Windows لهذا الكمبيوتر."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "تعذّر حفظ إعداد مشاركة هذا الكمبيوتر."
+
+msgid "Could not save debug mode."
+msgstr "تعذّر حفظ وضع التصحيح."
+
+msgid "Could not save the app language. Please try again."
+msgstr "تعذّر حفظ لغة التطبيق. يُرجى المحاولة مرة أخرى."
+
+msgid "Auto (account)"
+msgstr "تلقائي (الحساب)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "اختصارات المضيف غير متاحة. استخدم «إيقاف المشاركة» لإنهاء الاتصالات البعيدة الواردة."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "اختصارات المضيف غير متاحة. جرّب تركيبة مفاتيح أخرى أو تحقّق من أذونات النظام."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "تعذّر بدء التقاط الاختصار. يُرجى المحاولة مرة أخرى."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "توجد عملية نقل ملفات جارية بالفعل. حاول مرة أخرى عند انتهائها."
+
+msgid "Failed stage: "
+msgstr "المرحلة الفاشلة: "
+
+msgid "Reason: "
+msgstr "السبب: "
+
+msgid "The process did not report a detailed reason."
+msgstr "لم تُبلغ العملية عن سبب مفصل."
+
+msgid "Next step: "
+msgstr "الخطوة التالية: "
+
+msgid "Error code: "
+msgstr "رمز الخطأ: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "هذا الكمبيوتر في وضع المضيف فقط بعد 30 يومًا دون استخدام بعيد صادر. سجّل الدخول هنا مجددًا للاتصال بأجهزة كمبيوتر أخرى. تبقى الاتصالات الواردة متاحة."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "تعذّر فتح مجلد التسجيلات: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "الإعدادات البعيدة غير صالحة"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "تعذّر إرسال تغيير الإعدادات إلى بعض النوافذ البعيدة"
+
+msgid "Remote window settings match: {counts}"
+msgstr "إعدادات النوافذ البعيدة متطابقة: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "رُفضت إعدادات النوافذ البعيدة: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "تعذّر تأكيد تطبيق معدل بت النافذة البعيدة: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "طبّق المضيف حدًا مختلفًا لمعدل البت: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "جارٍ تأكيد إعدادات النوافذ البعيدة: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "إعدادات النوافذ البعيدة متطابقة: {counts} — النوافذ غير المتطابقة في الانتظار أو مرفوضة أو تحتاج إلى إعادة الاتصال. يعرض كل شريط أدوات قيمه الحالية"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "اتصالات الشاشتين متاحة مع خطة Pro أو أعلى"
+
+msgid "Could not read network adapters."
+msgstr "تعذّرت قراءة محوّلات الشبكة."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "يلزم إذن المسؤول. حاول «السماح» مجددًا."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "الإقلاع عن بُعد جاهز · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "قد يلزم أيضًا تفعيل Wake on LAN / الإيقاظ عبر PCIe من BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "تم إرسال رابط التثبيت إلى بريد حسابك الإلكتروني."
+
+msgid "Could not send the install link. Try again later."
+msgstr "تعذّر إرسال رابط التثبيت. حاول مرة أخرى لاحقًا."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "تعذّر حفظ اختيارك. لم يتم تفعيل الإبلاغ. يُرجى المحاولة مرة أخرى."
+
+msgid "Could not open browser: {url}"
+msgstr "تعذّر فتح المتصفح: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "اسمح لـ AirDesk بالوصول إلى تسهيلات الاستخدام في إعدادات macOS لاستخدام اختصارات المضيف."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "تدعم اختصارات مضيف macOS مفاتيح الوظائف من F1 إلى F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "تعذّر تسجيل اختصارات المضيف. تحقّق من أذونات نظام التشغيل وحاول مرة أخرى."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "هذا الاختصار مستخدم بالفعل. اختر تركيبة مفاتيح أخرى."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "يحجز نظام التشغيل هذا الاختصار. اختر تركيبة مفاتيح أخرى."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "تعذّر حفظ إعدادات الاختصارات. يُرجى المحاولة مرة أخرى."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "أضف Ctrl أو Alt أو Meta إلى المفتاح."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "تعذّر تطبيق هذا الاختصار. اختر تركيبة مفاتيح أخرى."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "تعطّل تنظيف الشاشة السابق. اتصالات الشاشة الجديدة غير متاحة مؤقتًا، وتبقى جلسات الإدخال والطرفية متاحة."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "تعذّر إكمال الإجراء. تحقّق من الاتصال وأذونات النظام، ثم حاول مرة أخرى."
+
+msgid "Authenticated user"
+msgstr "المستخدم المصادق عليه"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · اتصال بعيد"
+
+msgid "AirDesk remote access has started."
+msgstr "بدأ الوصول عن بُعد عبر AirDesk."
+
+msgid "A remote connection has started."
+msgstr "بدأ اتصال بعيد."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "اضغط {shortcut} على هذا الكمبيوتر لإنهاء جميع الاتصالات البعيدة."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "الكمبيوتر: {computer}\nالمستخدم: {account}"
+
+msgid "Dismiss"
+msgstr "موافق"
+
+msgid "Restart"
+msgstr "إعادة التشغيل"
+
+msgid "Start when the computer starts"
+msgstr "البدء عند تشغيل الكمبيوتر"
+
+msgid "Quit"
+msgstr "إنهاء"
+
+msgid "Turn off host service"
+msgstr "إيقاف خدمة المضيف"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — المضيف قيد التشغيل"
+
+msgid "Choose up to 16 files per send."
+msgstr "اختر ما يصل إلى 16 ملفًا في كل إرسال."
+
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "استخدم اسمًا صالحًا بدون / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "افتح مجلدًا أولًا."
+
+msgid "There is nothing to send here."
+msgstr "لا يوجد ما يُرسل هنا."
+
+msgid "Created"
+msgstr "تم الإنشاء"
+
+msgid "Renamed"
+msgstr "تمت إعادة التسمية"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "تعذّر تحميل هذا الموقع. تحقّق من المسار وأذونات المضيف."
+
+msgid "Preparing files…"
+msgstr "جارٍ تجهيز الملفات…"
+
+msgid "Preparing download…"
+msgstr "جارٍ تجهيز التنزيل…"
+
+msgid "Downloading…"
+msgstr "جارٍ التنزيل…"
+
+msgid "File sent"
+msgstr "تم إرسال الملف"
+
+msgid "Transfer skipped"
+msgstr "تم تخطي النقل"
+
+msgid "The source and destination are the same item."
+msgstr "المصدر والوجهة هما العنصر نفسه."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "تتجاوز البيانات الوصفية للمجلد 16 MiB. أرسل مجموعات أصغر."
+
+msgid "There is not enough free space at the destination."
+msgstr "لا توجد مساحة خالية كافية في الوجهة."
+
+msgid "Available space unknown"
+msgstr "المساحة المتاحة غير معروفة"
+
+msgid "free"
+msgstr "خالية"
+
+msgid "Download complete"
+msgstr "اكتمل التنزيل"
+
+msgid "Cancelling…"
+msgstr "جارٍ الإلغاء…"
+
+msgid "Transfer cancelled"
+msgstr "تم إلغاء النقل"
+
+msgid "Connection ended"
+msgstr "انتهى الاتصال"
+
+msgid "Folder"
+msgstr "مجلد"
+
+msgid "File"
+msgstr "ملف"
+
+msgid "Quick access"
+msgstr "الوصول السريع"
+
+msgid "Use a shorter file name filter."
+msgstr "استخدم عامل تصفية أقصر لأسماء الملفات."
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+msgid "Documents"
+msgstr "المستندات"
+
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgid "Pictures"
+msgstr "الصور"
+
+msgid "Music"
+msgstr "الموسيقى"
+
+msgid "Videos"
+msgstr "مقاطع الفيديو"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "يوجد ملف بهذا الاسم بالفعل. اختر اسمًا آخر."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "الوصول إلى الملفات غير متاح. تحقّق من أذونات المضيف وأعد فتح الجلسة."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "رُفض الوصول إلى هذا المجلد. اسمح بالوصول إلى الملفات على المضيف، ثم حاول مرة أخرى."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "تغير المصدر أثناء النقل. أرسله مجددًا."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "حدّث AirDesk على الجهازين للتحقق من عمليات نقل الملفات."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "فشل التحقق من الملف. لم تُستبدل الوجهة، حاول مرة أخرى."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "تعذّرت قراءة الملف للتحقق. تحقّق من الوصول وحاول مرة أخرى."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "لم يؤكد المضيف الوصول إلى الملفات. حدّث الكمبيوترين وتحقّق من أذونات المضيف."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "الروابط الرمزية غير مدعومة. اختر المجلد الأصلي."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "فشل نقل الملف. تحقّق من الموقع والأذونات والمساحة المتاحة."
+
+msgid "Original preserved at: {detail}"
+msgstr "تم الاحتفاظ بالأصل في: {detail}"
+
+msgid "Sending {name}"
+msgstr "جارٍ إرسال {name}"
+
+msgid "Attention"
+msgstr "تنبيه"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "يتجاوز الإدخال 16 KiB ولم يُرسل."
+
+msgid "Closing"
+msgstr "جارٍ الإغلاق"
+
+msgid "Unable to initialize the terminal window."
+msgstr "تعذّرت تهيئة نافذة الطرفية."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "لم يُضف الإدخال إلى قائمة الانتظار. أغلق الجلسة وأعد فتحها."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "تعذّر إرسال حجم الطرفية. أغلق الجلسة وأعد فتحها."
+
+msgid "Unable to send terminal response."
+msgstr "تعذّر إرسال استجابة الطرفية."
+
+msgid "Unable to process terminal output."
+msgstr "تعذّرت معالجة مخرجات الطرفية."
+
+msgid "Too many terminal responses."
+msgstr "استجابات طرفية كثيرة جدًا."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "فعّل الطرفية البعيدة في إعدادات المضيف."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "لا يُسمح لهذا الاتصال بالوصول إلى الطرفية البعيدة."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "عُطّل استخدام الطرفية البعيدة على المضيف. تحقّق من إعداداته."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "انتهت طرفية المضيف. أغلق هذه النافذة وأعد فتحها."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ربما سُلّم الإدخال جزئيًا. تحقّق من المخرجات وأعد فتح الجلسة، ولا تعد إرسال الأمر دون تحقق."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "خطأ في الطرفية. أغلق الجلسة وأعد فتحها."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "فُقدت مخرجات الطرفية. أغلق الجلسة وأعد فتحها."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "تعذّر تأكيد تغيير حجم الطرفية."
+
+msgid "Connection ended."
+msgstr "انتهى الاتصال."
+
+msgid "Terminal closed."
+msgstr "أُغلقت الطرفية."
+
+msgid "Terminal communication error."
+msgstr "خطأ في اتصال الطرفية."
+
+msgid "Terminal connection was lost."
+msgstr "فُقد اتصال الطرفية."
+
+msgid "Switch windows"
+msgstr "تبديل النوافذ"
+
+msgid "Privacy"
+msgstr "الخصوصية"
+
+msgid "Two-way file transfer rate"
+msgstr "سرعة نقل الملفات في الاتجاهين"
+
+msgid "Toolbar command"
+msgstr "أمر شريط الأدوات"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "تعذّر تأكيد حالة غطاء شاشة الخصوصية. حاول إيقافه مجددًا."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "الخصوصية مفعّلة: شاشة المضيف مخفية. الإدخال المحلي مسموح"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "الخصوصية متوقفة: تمت استعادة شاشة المضيف"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "الخصوصية مفعّلة: شاشة المضيف والإدخال المحلي محميان"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "الخصوصية متوقفة: تمت استعادة شاشة المضيف والإدخال"
+
+msgid "{action} applied"
+msgstr "تم تطبيق {action}"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: أُرسل الطلب إلى خدمة Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "الخصوصية مستخدمة من اتصال بعيد آخر أو يجري تحريرها"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: لا يزال الأمر السابق قيد المعالجة. حاول مجددًا بعد قليل"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "وضع الخصوصية متاح مع حساب Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: لا يدعمه المضيف في بيئته الحالية"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "فشل Ctrl+Alt+Del: تحقّق من AirdeskService على المضيف ومن سياسة SAS البرمجية في Windows التي تسمح للخدمات"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: فشل التطبيق على المضيف (تحقّق من سجل المضيف)"
+
+msgid "Privacy mode is on"
+msgstr "وضع الخصوصية مفعّل"
+
+msgid "Privacy mode is off"
+msgstr "وضع الخصوصية متوقف"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: فشل إرسال الأمر"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: في انتظار المضيف"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: لا استجابة من المضيف. تحقّق من تحديث المضيف واتصاله (لم يتأكد تطبيقه)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "تعذّر تطبيق وضع العرض المحفوظ، يُفتح العرض بوضعه الحالي"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "فشل تغيير وضع عرض المضيف: تحقّق من الدقة ومعدلات التحديث المدعومة"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "على مسار الإنترنت يكون البث {fps} FPS، ويُعرض بمعدل 240 FPS باستيفاء 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "يتوفر 240 FPS على اتصال الشبكة المحلية (LAN) فقط، ويجري البث بمعدل {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "تعمل هذه الشاشة بتردد {hz} Hz، ويجري البث بمعدل {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "لم يتلقَّ تبديل الشاشة أي استجابة، لذا أُلغي تغيير الدقة. يُرجى اختيارها مجددًا"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "اختر ألوان 8-bit وانتظر التأكيد قبل تغيير الترميز أو 4:4:4 أو مفكك الترميز."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "مفكك الترميز البرمجي غير متاح مع محرك العرض هذا"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "تسري تغييرات محرك العرض بعد إعادة الاتصال"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "يسري تغيير محرك العرض {renderer} بعد إعادة الاتصال"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "الترميز بالعتاد غير متاح، لذا تحوّل الترميز إلى CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "تعذّر تنشيط الشاشة الافتراضية. اختر «إضافة شاشة» من الإعدادات > الشاشات."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD غير مثبّت على الكمبيوتر البعيد. تُعرض شاشته بالتقاط GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD على الكمبيوتر البعيد غير متاح. تُعرض شاشته بالتقاط GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD غير مثبّت على الكمبيوتر البعيد"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "لا يدعم الكمبيوتر البعيد الشاشات الافتراضية"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "تعذّر تغيير الشاشة الافتراضية على الكمبيوتر البعيد"
+
+msgid "Relative mouse mode"
+msgstr "وضع الماوس النسبي"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: التبديل إلى الوضع المطلق"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (غير متاح)"
+
+msgid "Custom {size}"
+msgstr "مخصص {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Default"
+msgstr "افتراضي"
+
+msgid "Display {index}"
+msgstr "الشاشة {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "جارٍ إرسال الحافظة... {percent}%"
+
+msgid "No video signal"
+msgstr "لا توجد إشارة فيديو"
+
+msgid "Unlimited"
+msgstr "غير محدود"
+
+msgid "Connecting..."
+msgstr "جارٍ الاتصال..."
+
+msgid "Host blocked this screen"
+msgstr "حظر المضيف هذه الشاشة"
+
+msgid "The current capture path does not support local privacy"
+msgstr "لا يدعم مسار الالتقاط الحالي الخصوصية المحلية"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "يجري تحرير الخصوصية. حاول مجددًا بعد قليل"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "انتهت مهلة تطبيق الخصوصية أو أُلغي"
+
+msgid "Unsupported file name: {detail}"
+msgstr "اسم ملف غير مدعوم: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "تعذّر إنشاء معرّف للنقل"
+
+msgid "File transfer encryption is not supported"
+msgstr "تشفير نقل الملفات غير مدعوم"
+
+msgid "SHA-256 initialization failed"
+msgstr "فشلت تهيئة SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 غير مدعوم"
+
+msgid "SHA-256 calculation failed"
+msgstr "فشل حساب SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "ليس مسار ملف مطلقًا صالحًا"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "لا يمكن نقل الروابط الرمزية والمجلدات المرتبطة"
+
+msgid "Could not read the file"
+msgstr "تعذّرت قراءة الملف"
+
+msgid "The file changed during the transfer"
+msgstr "تغير الملف أثناء النقل"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "عملية النقل نفسها جارية على اتصال آخر"
+
+msgid "The file list is too large or empty"
+msgstr "قائمة الملفات كبيرة جدًا أو فارغة"
+
+msgid "Invalid file size"
+msgstr "حجم ملف غير صالح"
+
+msgid "The file is too large"
+msgstr "الملف كبير جدًا"
+
+msgid "Invalid file information"
+msgstr "معلومات ملف غير صالحة"
+
+msgid "The total file size is too large"
+msgstr "الحجم الإجمالي للملفات كبير جدًا"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "أسماء ملفات مكررة، أو أسماء لا تختلف إلا في حالة الأحرف"
+
+msgid "Invalid folder structure"
+msgstr "بنية مجلدات غير صالحة"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "أُغلق الاتصال أو نقل الملفات غير مسموح"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "أُلغي نقل الملفات. أرسل مجددًا للاستئناف"
+
+msgid "Could not create a file transfer packet"
+msgstr "تعذّر إنشاء حزمة نقل ملفات"
+
+msgid "No file transfer path is available"
+msgstr "لا يتوفر مسار لنقل الملفات"
+
+msgid "The file transfer path is not responding"
+msgstr "مسار نقل الملفات لا يستجيب"
+
+msgid "File reception cancelled"
+msgstr "أُلغي استلام الملفات"
+
+msgid "The other PC could not save the file"
+msgstr "تعذّر على الكمبيوتر الآخر حفظ الملف"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "توقف انتظار تأكيد الاستلام من الكمبيوتر الآخر. أرسل مجددًا للاستئناف"
+
+msgid "Could not save the received file to disk"
+msgstr "تعذّر حفظ الملف المستلم على القرص"
+
+msgid "The file list is nested too deeply"
+msgstr "قائمة الملفات متداخلة بعمق شديد"
+
+msgid "Invalid recovery identifier"
+msgstr "معرّف استرداد غير صالح"
+
+msgid "The saved transfer information does not match"
+msgstr "معلومات النقل المحفوظة غير متطابقة"
+
+msgid "Could not save the resume information"
+msgstr "تعذّر حفظ معلومات الاستئناف"
+
+msgid "Invalid partial file"
+msgstr "ملف جزئي غير صالح"
+
+msgid "Invalid file index"
+msgstr "فهرس ملف غير صالح"
+
+msgid "The file receive position does not match"
+msgstr "موضع استلام الملف غير متطابق"
+
+msgid "Could not open the partial file"
+msgstr "تعذّر فتح الملف الجزئي"
+
+msgid "Could not save the received file"
+msgstr "تعذّر حفظ الملف المستلم"
+
+msgid "Could not save an empty file"
+msgstr "تعذّر حفظ ملف فارغ"
+
+msgid "The file did not arrive completely"
+msgstr "لم يصل الملف كاملًا"
+
+msgid "File verification failed. Send again to recover"
+msgstr "فشل التحقق من الملف. أرسل مجددًا للاسترداد"
+
+msgid "The file list has not been verified yet"
+msgstr "لم يتم التحقق من قائمة الملفات بعد"
+
+msgid "Some files are incomplete"
+msgstr "بعض الملفات غير مكتملة"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "يوجد بالفعل على هذا الكمبيوتر ملف يُحلَّل إلى الاسم نفسه"
+
+msgid "Could not create the received folder"
+msgstr "تعذّر إنشاء مجلد الاستلام"
+
+msgid "Could not publish the received file"
+msgstr "تعذّر نشر الملف المستلم"
+
+msgid "Could not deliver the received files"
+msgstr "تعذّر تسليم الملفات المستلمة"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "تعذّر وضع الملفات المستلمة في الحافظة"
+
+msgid "Another file transfer is in progress"
+msgstr "توجد عملية نقل ملفات أخرى جارية"
+
+msgid "The file list size or order is invalid"
+msgstr "حجم قائمة الملفات أو ترتيبها غير صالح"
+
+msgid "Duplicate file list"
+msgstr "قائمة ملفات مكررة"
+
+msgid "Invalid restart request"
+msgstr "طلب إعادة بدء غير صالح"
+
+msgid "Could not reset the partial file"
+msgstr "تعذّرت إعادة تعيين الملف الجزئي"
+
+msgid "Invalid save confirmation position"
+msgstr "موضع تأكيد حفظ غير صالح"
+
+msgid "Unsupported file transfer request"
+msgstr "طلب نقل ملفات غير مدعوم"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "قائمة انتظار استلام الملفات ممتلئة. أرسل مجددًا للاستئناف"
+
+msgid "Could not save the recovery identifier"
+msgstr "تعذّر حفظ معرّف الاسترداد"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "معرّف الاسترداد المحفوظ غير صالح"
+
+msgid "A file transfer is already in progress"
+msgstr "توجد عملية نقل ملفات جارية بالفعل"
+
+msgid "The file list is too large"
+msgstr "قائمة الملفات كبيرة جدًا"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "لا يمكن نقل إلا الملفات العادية والمجلدات"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "يمكن نقل ما يصل إلى 10,000 ملف ومجلد"
+
+msgid "The source folder path changed"
+msgstr "تغير مسار المجلد المصدر"
+
+msgid "Unsupported source name"
+msgstr "اسم مصدر غير مدعوم"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "أبلغ الكمبيوتر الآخر عن موضع استئناف غير صالح"
+
+msgid "Could not open the file to send"
+msgstr "تعذّر فتح الملف المراد إرساله"
+
+msgid "Invalid save confirmation response"
+msgstr "استجابة تأكيد حفظ غير صالحة"
+
+msgid "File transfer cancelled"
+msgstr "أُلغي نقل الملفات"
+
+msgid "Invalid file save confirmation response"
+msgstr "استجابة تأكيد حفظ ملف غير صالحة"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "حدّث التطبيق على الكمبيوترين إلى أحدث إصدار لنقل المجلدات"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "أكثر من 10 ملفات. يُوصى بضغطها في ملف ZIP قبل الإرسال. المحدد: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "تم حفظ {count} من الملفات/المجلدات · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "جارٍ إرسال الملفات…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "أُرسلت الملفات. قد لا تؤكد الأجهزة ذات الإصدارات الأقدم الحفظ · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "لم يبدأ أي نقل ملفات. تأكد من نسخ الملفات على المضيف."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "لم يتم العثور على ملفات. انسخ الملفات على المضيف وحاول مرة أخرى."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "تعذّرت قراءة حافظة المضيف. انسخ الملفات مجددًا وأعد المحاولة."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "تعذّر على المضيف الوصول إلى الملفات المنسوخة. تحقّق من أذونات الملفات."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "حدّد 256 ملفًا أو مجلدًا كحد أقصى لكل عملية نقل."
+
+msgid "Sign in on the host and try again."
+msgstr "سجّل الدخول على المضيف وحاول مرة أخرى."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "تعذّر على المضيف بدء نقل الملفات. حاول مرة أخرى."
+
+msgid "Requested clipboard files from the host"
+msgstr "تم طلب ملفات الحافظة من المضيف"
+
+msgid "Could not request clipboard files"
+msgstr "تعذّر طلب ملفات الحافظة"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "لا يمكن إرسال الحافظة إلا إلى كمبيوتر بعيد متصل"
+
+msgid "The file transfer connection was closed"
+msgstr "أُغلق اتصال نقل الملفات"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "لا يدعم الكمبيوتر الآخر نقل المجلدات. اختر «إرسال كملف ZIP»."
+
+msgid "Files received. Ready to paste"
+msgstr "تم استلام الملفات. جاهزة للصق"
+
+msgid "Verifying received files…"
+msgstr "جارٍ التحقق من الملفات المستلمة…"
+
+msgid "Receiving files…"
+msgstr "جارٍ استلام الملفات…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "جارٍ تأكيد الحفظ على الكمبيوتر البعيد… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "فتح المجلد"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "يتطلب تسجيل الشاشة Pro أو أعلى"
+
+msgid "Timed out checking the privacy connection"
+msgstr "انتهت مهلة التحقق من اتصال الخصوصية"
+
+msgid "Privacy mode was turned off locally"
+msgstr "أُوقف وضع الخصوصية محليًا"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "تعذّر تطبيق غطاء شاشة الخصوصية. خطأ Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "تعذّر تأكيد إزالة غطاء شاشة الخصوصية"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "تعذّر تأكيد إزالة غطاء شاشة الخصوصية: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "وضع الخصوصية متاح عند المشاركة عبر خدمة Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "لا يدعم نظام تشغيل هذا المضيف خصوصية الشاشة المحلية"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "انتهت صلاحية اتصال الخصوصية، لذا أُزيل غطاء الشاشة"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "أُوقفت الخصوصية لتعذّر استثناء غطاء الشاشة من الالتقاط"
+
+msgid "No monitor is available for the screen cover"
+msgstr "لا تتوفر أي شاشة لغطاء الشاشة"
+
+msgid "Could not create the screen cover window"
+msgstr "تعذّر إنشاء نافذة غطاء الشاشة"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "تغيرت جلسة تسجيل الدخول، لذا أُزيل غطاء الشاشة"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "تغير إعداد الشاشات، لذا أُزيل غطاء الشاشة"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "وضع الخصوصية في AirDesk\nالشاشة مخفية فقط · إدخال لوحة المفاتيح والماوس مسموح\nللإيقاف: أوقف وضع الخصوصية من شريط الأدوات البعيد"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "لا يتوفر Ctrl+Alt+Del إلا على المضيفين التابعين لـ AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: يجب أن تسمح سياسة SAS البرمجية في Windows للخدمات"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "لا يُدعم Ctrl+Alt+Del إلا على مضيفي خدمة Windows"
+
+msgid "Allow remote file access"
+msgstr "السماح بالوصول عن بُعد إلى الملفات"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "تعذّر على AirDesk الوصول إلى: {folders}. اسمح بهذه المجلدات من إعدادات النظام ← الخصوصية والأمان ← الملفات والمجلدات. يبقى الوصول إلى الطرفية مفعّلًا، ولا يمكن لتصفح الملفات والأوامر إلا استخدام المواقع التي تسمح بها. «الوصول الكامل إلى القرص» اختياري لمواقع محمية أخرى، وعليك تفعيله بنفسك من إعدادات النظام."
+
+msgid "Files & Folders settings"
+msgstr "إعدادات «الملفات والمجلدات»"
+
+msgid "Later"
+msgstr "لاحقًا"
+
+msgid "Full Disk Access settings"
+msgstr "إعدادات «الوصول الكامل إلى القرص»"
+
+msgid "Permission needed for file transfer"
+msgstr "يلزم إذن لنقل الملفات"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "يرسل AirDesk الملفات ويستقبلها عبر مجلد التنزيلات (Downloads/AirDesk). اسمح لـ AirDesk بمجلد التنزيلات من إعدادات النظام ← الخصوصية والأمان ← الملفات والمجلدات."
+
+msgid "Open settings"
+msgstr "فتح الإعدادات"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "أبلغ عن هذا الرمز والمرحلة الفاشلة والسبب المفصل."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "تحقّق من بيانات تسجيل الدخول وسجّل الدخول مجددًا."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "تحقّق مع مالك المضيف من إعدادات الوصول والفئة والموافقة."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "تحقّق من استجابة API والاتصال بخادم AirDesk، ثم أعد المحاولة."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "حدّث قائمة أجهزة الكمبيوتر وتأكد من أن المضيف متصل بالإنترنت ويشارك."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "اطلب من مالك المضيف مراجعة طلب الاتصال ثم أعد المحاولة."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "أعد المحاولة عندما يكون مالك المضيف متاحًا للموافقة على الطلب."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "سجّل سبب الاستجابة وتحقّق من توافق إصداري التطبيق والخادم."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "افتح رابط التحقق المرسل بالبريد الإلكتروني على هذا الكمبيوتر باستخدام الشبكة نفسها، ثم سجّل الدخول مجددًا. الرابط صالح لمدة 15 دقيقة."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "تعذّر إرسال رسالة التحقق. انتظر قليلًا وسجّل الدخول مجددًا."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "سجّل الدخول مجددًا على هذا الكمبيوتر للاتصال بأجهزة كمبيوتر أخرى. تبقى الاتصالات الواردة متاحة."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "انتهت صلاحية تسجيل دخولك. يُرجى تسجيل الدخول مجددًا."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "تحقّق من تاريخ هذا الكمبيوتر ووقته، وزامن ساعة النظام، ثم حاول مرة أخرى."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "تحقّق من اكتشاف الشبكة المحلية وملاحظات STUN/NAT على الكمبيوترين. فشل STUN وحده لا يثبت حظر UDP."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "تحقّق من قواعد جدار الحماية لـ UDP للمضيف والمسار والتطبيق على الكمبيوترين."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "انتهت مهلة محاولة الاتصال المباشر عبر UDP بعد مجسات الاختراق. أعد المحاولة وقارن سجلات الاتصال وإعدادات الشبكة على الجهازين. لا تحدد المهلة سببها أو الجهاز المسؤول عنها."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "تحقّق من سجلات المصافحة والهوية لدى الطرفين، ثم أعد المحاولة."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "تحقّق من هوية المضيف وتفويض الجلسة. لا تتجاوز التحقق من الشهادة."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "تحقّق من العملية المحلية التي تشغل منفذ UDP المطلوب وأعد المحاولة بمنفذ متاح."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "تحقّق مما إذا كان المضيف قد توقف أو تغيرت أي من الشبكتين، ثم أعد الاتصال."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "انتهت صلاحية تفويض الجلسة البعيدة أو تم إبطاله. أعد الاتصال للتحقق من الوصول مجددًا."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "تحقّق من برنامج تشغيل GPU للعميل ومن الواجهة الخلفية لمحرك العرض المذكورة في السبب المفصل."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "تحقّق من بيئة تشغيل الترميز لدى العميل ودعم GPU، وجرّب ترميزًا وتنسيق بكسل مدعومين."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "على المضيف، تحقّق من الشاشة المحددة وإذن التقاط الشاشة وواجهة الالتقاط."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "تحقّق من بيئة تشغيل مرمِّز المضيف وبرنامج تشغيله، وأعد المحاولة بدقة وترميز وإعدادات HDR مدعومة."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "تحقّق من برنامج تشغيل VDD على المضيف وبنية الشاشات وتأكيد ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "قارن عدادات الالتقاط والترميز والإرسال لدى المضيف بعدادات الاستقبال لدى العميل."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "تحقّق من فقدان الحزم وتجميع الإطارات وعدادات الإطارات القديمة لدى العميل."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "قارن عدادات الإطارات المجمَّعة والمفكوكة وافحص خطأ مفكك الترميز."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "تحقّق من عدادات الإطارات المعروضة ونافذة العميل وأخطاء العرض عبر GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "تحقّق من اختيار جهاز الصوت والأذونات وخطأ الالتقاط أو التشغيل."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "تحقّق من أذونات الإدخال ومساعد الإدخال التفاعلي على المضيف."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "تحقّق من برنامج التشغيل ViGEmBus على المضيف ونتيجة اتصال وحدة التحكم الافتراضية."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "امنح الإذن المذكور في السبب من إعدادات نظام التشغيل، ثم أعد المحاولة."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "تأكد من توفر الملف التنفيذي المثبّت وملفات التشغيل."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "اجمع سجل العملية الفرعية وتقرير الأعطال، فالمرحلة الأخيرة مجرد ملاحظة."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "افحص المرحلة الأخيرة وعداداتها، وتحقّق من العملية الفرعية قبل إعادة المحاولة."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "تحقّق من قيمة الإعداد ودعم الجهاز وتأكيد المضيف."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "تحقّق من مساحة التخزين والوصول إلى مجلد حالة AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "تحقّق من سجل خدمة المضيف أو العملية ومن مكون البدء الذي فشل."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "لم يتم الإبلاغ عن المرحلة"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "بدء تشغيل النافذة البعيدة"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "التحقق من تسجيل الدخول"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "البحث عن المضيف"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "اكتشاف مسار الشبكة"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "تفويض جلسة الخادم"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "موافقة المضيف"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "التحقق من هوية المضيف"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "اتصال UDP مباشر / مصافحة آمنة"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "تهيئة النافذة البعيدة"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "تهيئة مفكك ترميز الفيديو"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "تهيئة الصوت"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "تهيئة الإدخال"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "اختيار الشاشة الافتراضية"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "أول حزمة فيديو"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "إعادة تجميع إطارات الفيديو"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "أول إطار مفكوك الترميز"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "عرض أول إطار"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "البث"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "يتطلب إرسال السجلات عنوان API بـ HTTPS. تحقّق من إعداد الخادم."
+
+msgid "Check your sign-in and try again."
+msgstr "تحقّق من تسجيل دخولك وحاول مرة أخرى."
+
+msgid "Too many reports. Please try again later."
+msgstr "بلاغات كثيرة جدًا. يُرجى المحاولة لاحقًا."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "حجم الرفع كبير جدًا. أغلق مربع الحوار هذا وجهّز بلاغًا جديدًا."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "تعذّر على الخادم التحقق من صحة هذا البلاغ أو إصدار الموافقة. حدّث التطبيق وأعد المحاولة."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "إرسال السجلات غير متاح على هذا الخادم. حاول مرة أخرى لاحقًا."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "تعذّر تأكيد التسليم. تحقّق من اتصالك وأعد المحاولة. قد يكون البلاغ قد وصل بالفعل."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "لم يتم العثور على سجلات للتطبيق. أعد إنتاج المشكلة وأعد فتح مربع الحوار هذا."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "تعذّر تجهيز السجلات. أغلق مربع الحوار هذا وحاول مرة أخرى."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "تعذّر فتح المتصفح. تفضل بزيارة {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "اجعل الوصف ضمن 1,000 بايت UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "تتجاوز السجلات حد الرفع."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "تعذّر حفظ بيانات الدعم.\n\nانقل الملف المحمول إلى مجلد عادي قابل للكتابة، مثل سطح المكتب، وشغّله مجددًا. إذا استمرت المشكلة، فزوّد الدعم برمز الخروج أدناه."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "‏AirDesk Support قيد التشغيل بالفعل من هذا المجلد.\n\nعُد إلى نافذته المفتوحة. لإعادة التشغيل، أنهِ البرنامج الحالي من تلك النافذة قبل تشغيله مجددًا."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "واجه AirDesk Support خطأً غير متوقع.\n\nأغلق هذه النافذة وشغّل AirDesk Support مجددًا. إذا استمرت المشكلة، فزوّد الدعم برمز الخروج أدناه."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "تعذّر بدء AirDesk Support.\n\nأغلق هذه النافذة، ونزّل الملف المحمول مجددًا من الموقع الرسمي، وشغّله. إذا استمرت المشكلة، فزوّد الدعم برمز الخروج أدناه."
+
+msgid "Exit code: {code}"
+msgstr "رمز الخروج: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "انتهى الاتصال بالمضيف"
+
+msgid "Product feature approval is turned off."
+msgstr "الموافقة على ميزات المنتج متوقفة."
+
+msgid "Ad · {sponsor}"
+msgstr "إعلان · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "معرفة المزيد  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · إعلان"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "أدخِل رقم AirDesk المكوّن من 9 أرقام."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "لم يتم العثور على الرقم أو ليس لديك إذن للاتصال."
+
+msgid "Computer not found."
+msgstr "لم يتم العثور على الكمبيوتر."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "لا يستطيع المضيف إرسال الفيديو بمعدل الإطارات هذا، سيبقى معدل الإطارات الحالي"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "لا يستطيع المضيف إرسال الفيديو بمعدل الإطارات المطلوب، سيُستخدم معدل أقل"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "يتطلب معدل الإطارات هذا Pro لكل مشاهد، سيبقى معدل الإطارات الحالي"
+
+msgid "Allow AirDesk"
+msgstr "السماح لـ AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "اسحب AirDesk إلى القائمة"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "أفلت الأيقونة على قائمة التطبيقات في إعدادات النظام، ثم شغّل مفتاحها."
+
+msgid "More options"
+msgstr "خيارات إضافية"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "يختار الوضع التلقائي ترميزًا يدعمه الجهازان بالعتاد: HEVC ثم AV1 ثم H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "متوقف: يجب أن يكون معدل تحديث الشاشة ضعف FPS للبث على الأقل"
+
+msgid "Off: video is larger than 1080p"
+msgstr "متوقف: الفيديو أكبر من 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "متوقف: يحتاج إلى فيديو SDR بعمق 8 بت"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "متوقف: يجب أن يكون FPS للبث بين 30 و120"
+
+msgid "Off: display clock unavailable"
+msgstr "متوقف: ساعة الشاشة غير متاحة"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "يتحول الكمبيوتر البعيد إلى سطح المكتب المسجَّل دخوله. جارٍ إعادة الاتصال..."
+
+msgid "Up to 4× stream FPS"
+msgstr "حتى 4 أضعاف FPS للبث"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K أو أقل · SDR بعمق 8 بت"
+
+msgid "Off: video is larger than 4K"
+msgstr "متوقف: الفيديو أكبر من 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "يستخدم LS1 حتى يقبله برنامج التشغيل"
+
+msgid "Not allowed on this computer:"
+msgstr "غير مسموح على هذا الكمبيوتر:"
+
+msgid "keyboard and mouse"
+msgstr "لوحة المفاتيح والماوس"
+
+msgid "audio"
+msgstr "الصوت"
+
+msgid "clipboard"
+msgstr "الحافظة"
+
+msgid "file transfer"
+msgstr "نقل الملفات"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "تعذّر حذف بعض العناصر. حدّث لرؤية ما تبقى."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "تعذّر حذف العنصر. قد يكون مفتوحًا في برنامج آخر."
+
+msgid "This folder has too many items for this action."
+msgstr "يحتوي هذا المجلد على عناصر كثيرة جدًا لهذا الإجراء."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "حدّث AirDesk على المضيف لاستخدام هذا الإجراء."
+
+msgid "This file is not text and cannot be edited."
+msgstr "هذا الملف ليس نصيًا ولا يمكن تعديله."
+
+msgid "This file's text encoding is not supported."
+msgstr "ترميز النص في هذا الملف غير مدعوم."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "لا يمكن تعديل الملفات الأكبر من 64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "لا يمكن حفظ بعض الأحرف بترميز هذا الملف."
+
+msgid "Choose a file."
+msgstr "اختر ملفًا."
+
+msgid "Deleting…"
+msgstr "جارٍ الحذف…"
+
+msgid "Deleted"
+msgstr "تم الحذف"
+
+msgid "Deleted {count} items"
+msgstr "تم حذف {count} من العناصر"
+
+msgid "Duplicating…"
+msgstr "جارٍ التكرار…"
+
+msgid "Duplicated as {name}"
+msgstr "تم التكرار باسم {name}"
+
+msgid "Opening…"
+msgstr "جارٍ الفتح…"
+
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+msgid "Saved"
+msgstr "تم الحفظ"
+
+msgid "Another file operation is running."
+msgstr "توجد عملية ملفات أخرى قيد التشغيل."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "السطر {line}/{lines}، العمود {column}"
+
+msgid "The cut buffer is empty"
+msgstr "مخزن القص فارغ"
+
+msgid "Nothing to undo"
+msgstr "لا يوجد ما يمكن التراجع عنه"
+
+msgid "Nothing to redo"
+msgstr "لا يوجد ما يمكن إعادته"
+
+msgid "Not found"
+msgstr "لم يتم العثور عليه"
+
+msgid "Replaced {count} occurrences"
+msgstr "تم استبدال {count} من المواضع"
+
+msgid "Enter a line number"
+msgstr "أدخِل رقم سطر"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "أفلت الملفات على جزء الكمبيوتر البعيد لإرسالها."
+
+msgid "Remote computer"
+msgstr "الكمبيوتر البعيد"
+
+msgid "This computer"
+msgstr "هذا الكمبيوتر"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "رُفض إذن المسؤول. لم تتغير إعدادات الإيقاظ."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "لا يزال Windows يطبّق إعدادات الإيقاظ. تحقّق مجددًا بعد قليل."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "تعذّر تغيير إعدادات الإيقاظ. حاول مرة أخرى أو فعّلها من «إدارة الأجهزة»."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "رُفض إذن المسؤول. لم تتغير الخدمة."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "رُفض الإذن. لم يتغير البدء عند تسجيل الدخول."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "تعذّر تثبيت خدمة AirDesk. حاول مرة أخرى أو أعد تثبيت AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "تعذّرت إزالة خدمة AirDesk. حاول مرة أخرى."
+
+msgid "Could not change start on login."
+msgstr "تعذّر تغيير البدء عند تسجيل الدخول."
+
+msgid "AirDesk service installed"
+msgstr "تم تثبيت خدمة AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "تمت إزالة خدمة AirDesk"
+
+msgid "Start on login turned on"
+msgstr "تم تشغيل البدء عند تسجيل الدخول"
+
+msgid "Start on login turned off"
+msgstr "تم إيقاف البدء عند تسجيل الدخول"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "رُفض إذن مسؤول Windows، لذا لم يُثبَّت التحديث. لن يسأل AirDesk مجددًا حتى تختار «إعادة المحاولة» أو تعيد تشغيله."
+
+msgid "This computer is already online."
+msgstr "هذا الكمبيوتر متصل بالإنترنت بالفعل."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "سُلّم طلب الإيقاظ إلى جهاز AirDesk. تحقّق من حالة الكمبيوتر بعد بدئه."
+
+msgid "Last device activity"
+msgstr "آخر نشاط للجهاز"
+
+msgid "Remote boot"
+msgstr "الإقلاع عن بُعد"
+
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgid "{ext} file"
+msgstr "ملف {ext}"
+
+msgid "{count} items"
+msgstr "عدد العناصر: {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} من الملفات و{folders} من المجلدات. الحجم الإجمالي: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "حظر الكمبيوتر البعيد الوصول إلى هذا المجلد. على Mac، اسمح لـ AirDesk من إعدادات النظام ← الخصوصية والأمان ← الملفات والمجلدات (أو «الوصول الكامل إلى القرص») على ذلك الكمبيوتر."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "حظر macOS الوصول إلى هذا المجلد. اسمح لـ AirDesk من إعدادات النظام ← الخصوصية والأمان ← الملفات والمجلدات (أو «الوصول الكامل إلى القرص»)، ثم حدّث."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "رُفض الوصول إلى هذا المجلد على هذا الكمبيوتر."
+
+msgid "CCTV view"
+msgstr "عرض بنمط CCTV"
+
+msgid "Exit CCTV view"
+msgstr "الخروج من عرض CCTV"
+
+msgid "{count} computers"
+msgstr "عدد أجهزة الكمبيوتر: {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "خدمة مشاركة USB غير متاحة."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "تحقّق من مُصدِّر USB/IP على هذا الكمبيوتر."
+
+msgid "No USB devices are shared on this PC."
+msgstr "لا توجد أجهزة USB مشتركة على هذا الكمبيوتر."
+
+msgid "Share a device, then search again."
+msgstr "شارك جهازًا، ثم ابحث مجددًا."
+
+msgid "Shared on this PC"
+msgstr "مشترك على هذا الكمبيوتر"
+
+msgid "Shared on the remote PC"
+msgstr "مشترك على الكمبيوتر البعيد"
+
+msgid "Send to remote"
+msgstr "إرسال إلى البعيد"
+
+msgid "Use on this PC"
+msgstr "استخدام على هذا الكمبيوتر"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "استقبال USB البعيد غير متاح."
+
+msgid "Searching the remote PC…"
+msgstr "جارٍ البحث في الكمبيوتر البعيد…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "مشاركة USB البعيدة غير متاحة."
+
+msgid "Search to check the remote PC."
+msgstr "ابحث للتحقق من الكمبيوتر البعيد."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "لا توجد أجهزة USB مشتركة على الكمبيوتر البعيد."
+
+msgid "Other USB devices on this PC"
+msgstr "أجهزة USB أخرى على هذا الكمبيوتر"
+
+msgid "This PC"
+msgstr "هذا الكمبيوتر"
+
+msgid "Remote PC"
+msgstr "الكمبيوتر البعيد"
+
+msgid "Searching this PC…"
+msgstr "جارٍ البحث في هذا الكمبيوتر…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "أجهزة USB أخرى على الكمبيوتر البعيد"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "ألغِ قفل سطح مكتب Windows على الكمبيوتر البعيد."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "يتطلب USB البعيد إذني الإدخال ونقل الملفات."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "لا يدعم الكمبيوتر البعيد اكتشاف أجهزة USB."
+
+msgid "Remote USB search timed out."
+msgstr "انتهت مهلة البحث عن USB البعيد."
+
+msgid "Remote USB search failed."
+msgstr "فشل البحث عن USB البعيد."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "تتطلب الأجهزة المتصلة إصدارًا أحدث من AirDesk على الكمبيوتر البعيد."
+
+msgid "Share a device locally to send it."
+msgstr "شارك جهازًا محليًا لإرساله."
+
+msgid "{count} more USB devices"
+msgstr "{count} من أجهزة USB الإضافية"
+
+msgid "USB devices"
+msgstr "أجهزة USB"
+
+msgid "USB device"
+msgstr "جهاز USB"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Forwarding"
+msgstr "جارٍ إعادة التوجيه"
+
+msgid "Release device"
+msgstr "تحرير الجهاز"
+
+msgid "This PC → Remote PC"
+msgstr "هذا الكمبيوتر ← الكمبيوتر البعيد"
+
+msgid "Remote PC → This PC"
+msgstr "الكمبيوتر البعيد ← هذا الكمبيوتر"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "حدّث للتحقق من أجهزة USB على هذا الكمبيوتر."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "حدّث للتحقق من أجهزة USB على الكمبيوتر البعيد."
+
+msgid "Share a device, then refresh."
+msgstr "شارك جهازًا، ثم حدّث."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "إذا كان غير موجود، فثبّت USB/IP على هذا الكمبيوتر."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "إذا كان غير موجود، فثبّت USB/IP على الكمبيوتر البعيد."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "الإعدادات ← الاستضافة ← تثبيت USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "على هذا الكمبيوتر، تحقّق من USB/IP في الإعدادات ← الاستضافة لتفعيل المشاركة المؤقتة."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "يحتاج الكمبيوتر المستقبِل إلى USB/IP."
+
+msgid "Share and send"
+msgstr "مشاركة وإرسال"
+
+msgid "Not shared"
+msgstr "غير مشترك"
+
+msgid "Preparing USB device…"
+msgstr "جارٍ تجهيز جهاز USB…"
+
+msgid "Reconnect this session"
+msgstr "إعادة الاتصال بهذه الجلسة"
+
+msgid "Reconnecting"
+msgstr "جارٍ إعادة الاتصال"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "اطلب من المالك المشاركة على الكمبيوتر البعيد."
+
+msgid "USB permissions required."
+msgstr "يلزم أذونات USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "الإدخال ولوحة المفاتيح والماوس ونقل الملفات"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Send as mic"
+msgstr "إرسال كميكروفون"
+
+msgid "The whole USB device moves."
+msgstr "ينتقل جهاز USB كاملًا."
+
+msgid "Sets the remote default input."
+msgstr "يضبط المُدخل الافتراضي البعيد."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "تم توصيل ميكروفون USB كمُدخل افتراضي بعيد."
+
+msgid "Share microphone"
+msgstr "مشاركة الميكروفون"
+
+msgid "Stop sharing microphone"
+msgstr "إيقاف مشاركة الميكروفون"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "تجري مشاركة هذا الميكروفون مع الكمبيوتر البعيد."
+
+msgid "Microphone sharing stopped."
+msgstr "توقفت مشاركة الميكروفون."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "تحقّق من استقبال الميكروفون على المضيف. يحتاج Windows إلى AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "حدّث AirDesk على المضيف لمشاركة ميكروفونك."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "تتطلب مشاركة الميكروفون إذن الصوت."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "تحقّق من ميكروفونك وأذونات خصوصيته."
+
+msgid "Checking the remote microphone…"
+msgstr "جارٍ التحقق من الميكروفون البعيد…"
+
+msgid "Host microphone unavailable"
+msgstr "ميكروفون المضيف غير متاح"
+
+msgid "Host microphone ready"
+msgstr "ميكروفون المضيف جاهز"
+
+msgid "USB audio"
+msgstr "صوت USB"
+
+msgid "USB/IP setup required"
+msgstr "يلزم إعداد USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "اختر جهازًا لإعداد USB/IP على هذا الكمبيوتر."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "هل تريد إعداد USB/IP ومشاركة هذا الجهاز؟"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "سيفتح AirDesk إعداد USB/IP بموافقة المسؤول، ثم يشارك هذا الجهاز. قد يعيد الإعداد تشغيل موزعات USB ويحوّل خدمة المشاركة إلى البدء عند الطلب."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "تنتقل جميع وظائف الصوت معًا. إذا لم يُحدد الميكروفون تلقائيًا، فاختره من الصوت ← الإدخال على الكمبيوتر البعيد."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "تنتهي مشاركة USB عند قطع هذه الجلسة. الجهاز غير متاح محليًا أثناء استخدامه عن بُعد."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "تم توصيل صوت USB. اختر الميكروفون من الصوت ← الإدخال على الكمبيوتر البعيد."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "تعذّر على AirDesk التحقق من usbipd-win 5.3.0. تحقّق من إصداره وتوقيعه ومجلد تثبيته."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "أعد تشغيل Windows لإكمال إعداد USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "حظر «التحكم في تطبيقات Windows» إعداد USB/IP. تواصل مع المسؤول."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "فشل إعداد USB/IP. تحقّق من USB/IP في الإعدادات ← الاستضافة."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "لا تزال مشاركة USB المؤقتة متوقفة. أغلق اتصالات USB/IP الأخرى وتحقّق من إعدادات الخدمة وجدار الحماية."
+
+msgid "Device"
+msgstr "الجهاز"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "سيبقى هذا الجهاز مشتركًا بعد انتهاء الجلسة. وقد تصل إليه أيضًا أجهزة كمبيوتر أخرى يمكنها الوصول إلى خدمة USB/IP. الجهاز غير متاح محليًا أثناء استخدامه عن بُعد."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "لإيقاف المشاركة، تحقّق من معرّف الناقل باستخدام usbipd list وشغّل هذا الأمر كمسؤول:"
+
+msgid "USB sharing was cancelled."
+msgstr "تم إلغاء مشاركة USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "تغير جهاز USB. حدّث القائمة وحاول مرة أخرى."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "فشلت مشاركة USB. تحقّق من خدمة USB/IP وحدّث القائمة."
+
+msgid "This USB device is already in use"
+msgstr "جهاز USB هذا مستخدم بالفعل"
+
+msgid "The host USB connection limit was reached"
+msgstr "تم بلوغ حد اتصالات USB على المضيف"
+
+msgid "This USB session is already open"
+msgstr "جلسة USB هذه مفتوحة بالفعل"
+
+msgid "The USB device check timed out"
+msgstr "انتهت مهلة فحص جهاز USB"
+
+msgid "USB/IP device check could not start"
+msgstr "تعذّر بدء فحص جهاز USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "تحقّق من USB/IP على الكمبيوتر المستقبِل وحدّث القائمة."
+
+msgid "USB device connection stopped"
+msgstr "توقف اتصال جهاز USB"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "تعذّرت إعادة توصيل جهاز USB. حدّث القائمة وحاول مرة أخرى."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · طلب مشاركة USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "راجع الطلب في نافذة AirDesk الرئيسية."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · يلزم إعداد الميكروفون"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "ثبّت برنامج تشغيل USB/IP من نافذة AirDesk الرئيسية لاستقبال صوت الميكروفون."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · برنامج تشغيل استقبال USB/IP غير موجود"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "افتح نافذة AirDesk الرئيسية وثبّت برنامج التشغيل لاستقبال أجهزة USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · مشاركة USB"
+
+msgid "The USB share request was not approved."
+msgstr "لم تتم الموافقة على طلب مشاركة USB."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "تعذّر توصيل جهاز USB البعيد. تحقّق من قائمة USB في AirDesk."
+
+msgid "USB device connection requested"
+msgstr "تم طلب توصيل جهاز USB"
+
+msgid "USB device disconnected"
+msgstr "انقطع اتصال جهاز USB"
+
+msgid "USB device connected"
+msgstr "تم توصيل جهاز USB"
+
+msgid "USB device connection timed out"
+msgstr "انتهت مهلة توصيل جهاز USB"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "افصل جهاز USB موجودًا لتوصيل آخر"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ابحث مجددًا، لم يعد جهاز USB هذا مشتركًا بهذا المعرّف"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "يتطلب USB/IP عضوية Pro وتفعيل أذونات لوحة المفاتيح والماوس ونقل الملفات"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "يتطلب تصدير USB/IP سطح مكتب Windows نشطًا"
+
+msgid "USB/IP export is no longer available"
+msgstr "لم يعد تصدير USB/IP متاحًا"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP غير جاهز"
+
+msgid "This USB device is already connected or connecting"
+msgstr "جهاز USB هذا متصل بالفعل أو يجري توصيله"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "انتظر حتى يكتمل فصل جهاز USB السابق"
+
+msgid "Administrator permission was declined."
+msgstr "رُفض إذن المسؤول."
+
+msgid "Unable to identify the receiving PC."
+msgstr "تعذّر التعرف على الكمبيوتر المستقبِل."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "قد تكون المشاركة لا تزال مفعّلة. تحقّق من قائمة أجهزة USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "أُلغيت إعادة التوجيه. تحقّق مما إذا كانت مشاركة USB لا تزال مفعّلة."
+
+msgid "Remote volume"
+msgstr "مستوى صوت الكمبيوتر البعيد"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "التمرير لأعلى"
+
+msgid "Scroll down"
+msgstr "التمرير لأسفل"
+
+msgid "Menu"
+msgstr "القائمة"
+
+msgid "Show"
+msgstr "إظهار"
+
+msgid "Absolute mouse mode"
+msgstr "وضع الماوس المطلق"
+
+msgid "Automatic"
+msgstr "تلقائي"
+
+msgid "Exit fullscreen"
+msgstr "الخروج من ملء الشاشة"
+
+msgid "Hide log"
+msgstr "إخفاء السجل"
+
+msgid "Hide toolbar"
+msgstr "إخفاء شريط الأدوات"
+
+msgid "Keyboard and navigation"
+msgstr "لوحة المفاتيح والتنقل"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Recent apps"
+msgstr "التطبيقات الأخيرة"
+
+msgid "Refresh Android screen"
+msgstr "تحديث شاشة Android"
+
+msgid "Show all windows"
+msgstr "إظهار كل النوافذ"
+
+msgid "Source size"
+msgstr "حجم المصدر"
+
+msgid "Stream resolution"
+msgstr "دقة البث"
+
+msgid "Host video total"
+msgstr "إجمالي فيديو المضيف"
+
+msgid "Host capture"
+msgstr "التقاط المضيف"
+
+msgid "Host encode"
+msgstr "ترميز المضيف"
+
+msgid "Host video frame time"
+msgstr "زمن إطار فيديو المضيف"
+
+msgid "Client video total"
+msgstr "إجمالي فيديو العميل"
+
+msgid "Client decode"
+msgstr "فك ترميز العميل"
+
+msgid "Client video frame time"
+msgstr "زمن إطار فيديو العميل"
+
+msgid "Network latency"
+msgstr "زمن استجابة الشبكة"
+
+msgid "Host audio total"
+msgstr "إجمالي صوت المضيف"
+
+msgid "Host audio encode"
+msgstr "ترميز صوت المضيف"
+
+msgid "Host audio frame time"
+msgstr "زمن إطار صوت المضيف"
+
+msgid "Client audio total"
+msgstr "إجمالي صوت العميل"
+
+msgid "Client audio decode"
+msgstr "فك ترميز صوت العميل"
+
+msgid "Client audio frame time"
+msgstr "زمن إطار صوت العميل"
+
+msgid "AirDesk packet metrics"
+msgstr "مقاييس حزم AirDesk"
+
+msgid "Request PDF printing"
+msgstr "طلب طباعة PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "اختر ملف PDF للطباعة على {host}"
+
+msgid "Send to remote printer"
+msgstr "إرسال إلى الطابعة البعيدة"
+
+msgid "PDF documents"
+msgstr "مستندات PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "ملف PDF غير صالح أو تغير. اختر ملف PDF محليًا بحجم يصل إلى 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "توجد مهمة طباعة PDF جارية بالفعل."
+
+msgid "Could not open the PDF chooser."
+msgstr "تعذّر فتح أداة اختيار PDF."
+
+msgid "PDF print request queued."
+msgstr "أُضيف طلب طباعة PDF إلى قائمة الانتظار."
+
+msgid "PDF print request failed."
+msgstr "فشل طلب طباعة PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "الطباعة عن بُعد غير متاحة لهذه الجلسة."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — ملف PDF بعيد"
+
+msgid "PDF submitted to the host print portal."
+msgstr "أُرسل PDF إلى بوابة الطباعة على المضيف."
+
+msgid "Printing was cancelled on the host."
+msgstr "أُلغيت الطباعة على المضيف."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "إرسال طباعة PDF غير مؤكد. تحقّق من قائمة انتظار الطباعة على المضيف قبل إعادة المحاولة."
+
+msgid "PDF handed to the host print handler."
+msgstr "سُلّم PDF إلى معالج الطباعة على المضيف."
+
+msgid "No PDF was selected."
+msgstr "لم يتم تحديد أي ملف PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "تم حفظ PDF على المضيف. لم تبدأ الطباعة."
+
+msgid "Screenshot saved: {filename}"
+msgstr "تم حفظ لقطة الشاشة: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "فشلت لقطة الشاشة: تعذّر التقاط الإطار الحالي"
+
+msgid "Could not save the screenshot."
+msgstr "تعذّر حفظ لقطة الشاشة."
+
+msgid "Could not verify the saved screenshot."
+msgstr "تعذّر التحقق من لقطة الشاشة المحفوظة."
+
+msgid "Could not save the screenshot details."
+msgstr "تعذّر حفظ تفاصيل لقطة الشاشة."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "تعذّر نسخ لقطة الشاشة إلى الحافظة."
+
+msgid "Screenshot copied to clipboard"
+msgstr "تم نسخ لقطة الشاشة إلى الحافظة"
+
+msgid "Could not open the captures folder."
+msgstr "تعذّر فتح مجلد اللقطات."
+
+msgid "Captures folder opened"
+msgstr "تم فتح مجلد اللقطات"
+
+msgid "Recording started: {folder}"
+msgstr "بدأ التسجيل: {folder}"
+
+msgid "Recording stopped"
+msgstr "توقف التسجيل"
+
+msgid "Recording disabled by host policy"
+msgstr "التسجيل معطّل بسياسة المضيف"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "توقف التسجيل: تم تجاوز حصة القرص"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "توقف التسجيل: تعذّر حفظ إطار"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "توقف التسجيل: تعذّرت كتابة ملف الفيديو"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "الإدخال البعيد غير متاح. تحقّق من وصول هذا الحساب إلى /dev/uinput. يعيد AirDesk المحاولة كل 5 ثوانٍ."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "الإدخال البعيد غير متاح. تأكد من تحميل وحدة uinput. يعيد AirDesk المحاولة كل 5 ثوانٍ."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "الإدخال البعيد غير متاح. تحقّق من الوصول إلى شاشة X11. يعيد AirDesk المحاولة كل 5 ثوانٍ."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "الإدخال البعيد غير متاح. يعيد AirDesk المحاولة كل 5 ثوانٍ."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "طريقة الإدخال البعيد هذه غير متاحة. تحقّق من إعدادات الإدخال والإصدار المثبّت."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "تعذّر إرسال العناصر المفلتة: حدّد ما يصل إلى 256 ملفًا بمسارات صالحة."
+
+msgid "Unable to read the dropped file path."
+msgstr "تعذّرت قراءة مسار الملف المفلت."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "تلزم جلسة سطح مكتب Pro متصلة لنظرة عامة على الشاشات"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "لم يؤكد المضيف إمكانات نظرة عامة على الشاشات"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "حجم مصدر نظرة عامة على الشاشات غير متاح"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "انتظر حتى تستعيد نظرة عامة الشاشات السابقة بثها"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "انتظر تغيير العرض الحالي قبل فتح نظرة عامة على الشاشات"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "انتهت مهلة استعادة بث نظرة عامة على الشاشات، وتم الاحتفاظ بالإعدادات المحفوظة"
+
+msgid "Monitor overview source request timed out"
+msgstr "انتهت مهلة طلب مصدر نظرة عامة على الشاشات"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "فشلت استعادة بث نظرة عامة على الشاشات: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "تعذّر على نظرة عامة الشاشات استعادة البث، وتم الاحتفاظ بالإعدادات المحفوظة"
+
+msgid "Monitor overview window is not ready"
+msgstr "نافذة نظرة عامة على الشاشات غير جاهزة"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "انتظر أول إطار فيديو قبل فتح نظرة عامة على الشاشات"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "تعذّرت تهيئة الإدخال لنظرة عامة على الشاشات"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "فشل بث نظرة عامة على الشاشات: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "تنتظر نظرة عامة الشاشات أن يستعيد المضيف البث"
+
+msgid "No video"
+msgstr "لا يوجد فيديو"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "لم تتم الموافقة على مشاركة الشاشة. اقطع جميع الجلسات البعيدة، ثم أعد الاتصال واسمح بالمشاركة على هذا الكمبيوتر."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "انتهت مشاركة الشاشة. اقطع جميع الجلسات البعيدة وأعد الاتصال لطلب المشاركة مجددًا."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "انتهت مهلة طلب مشاركة الشاشة. اقطع جميع الجلسات البعيدة وأعد الاتصال للمحاولة مجددًا."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "مشاركة النافذة غير متاحة. تأكد من أن سطح مكتبك يدعم مشاركة نافذة واحدة."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "مشاركة الشاشة غير متاحة. تحقّق من خدمة مشاركة سطح المكتب، ثم اقطع جميع الجلسات البعيدة وأعد الاتصال."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "تم الحفظ في Downloads/AirDesk. لم تتغير الحافظة."
+
+msgid "Client GPU display"
+msgstr "عرض GPU لدى العميل"
+
+msgid "Current / limit"
+msgstr "الحالي / الحد"
+
+msgid "Pending data"
+msgstr "البيانات المعلّقة"
+
+msgid "In flight"
+msgstr "قيد الإرسال"
+
+msgid "Packet loss"
+msgstr "فقدان الحزم"
+
+msgid "Sent / received"
+msgstr "المرسلة / المستلمة"
+
+msgid "Save logs here"
+msgstr "حفظ السجلات هنا"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "تعذّر حفظ السجلات. اختر مجلدًا خاصًا تملكه."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "وصل ملف PDF من الكمبيوتر البعيد."
+
+msgid "Print on this computer…"
+msgstr "طباعة على هذا الكمبيوتر…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "أُرسل PDF إلى بوابة الطباعة المحلية."
+
+msgid "Local printing was cancelled."
+msgstr "أُلغيت الطباعة المحلية."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "إرسال الطباعة غير مؤكد. تحقّق من قائمة انتظار الطباعة المحلية قبل إعادة المحاولة."
+
+msgid "USB forwarding unavailable"
+msgstr "إعادة توجيه USB غير متاحة"
+
+msgid "USB list unavailable"
+msgstr "قائمة USB غير متاحة"
+
+msgid "No local USB devices"
+msgstr "لا توجد أجهزة USB محلية"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "الإعدادات ← USB/IP ← تثبيت USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "على هذا الكمبيوتر، افتح الإعدادات ← USB/IP لتفعيل المشاركة المؤقتة."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "فشل إعداد USB/IP. تحقّق من الحالة في الإعدادات ← USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "تعذّر تأكيد التسليم"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "تحقّق من Downloads/AirDesk على الكمبيوتر البعيد قبل الإرسال مجددًا."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "شاشة"
+
+msgid "Screen"
+msgstr "الشاشة"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "أمام"
+
+msgid "Front"
+msgstr "الأمامية"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "خلف"
+
+msgid "Rear"
+msgstr "الخلفية"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Refresh video"
+msgstr "تحديث الفيديو"
+
+msgid "View only"
+msgstr "عرض فقط"
+
+msgid "Select a text field before typing."
+msgstr "حدّد حقل نص قبل الكتابة."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "يُرسل النص عند اعتماده على جهاز Mac."
+
+msgid "Two-way transfer limit"
+msgstr "حد النقل في الاتجاهين"
+
+msgid "File transfer limit"
+msgstr "حد نقل الملفات"
+
+msgid "Remote printing for this session"
+msgstr "الطباعة عن بُعد لهذه الجلسة"
+
+msgid "Allow automatic local printing"
+msgstr "السماح بالطباعة المحلية التلقائية"
+
+msgid "Video source"
+msgstr "مصدر الفيديو"
+
+msgid "Front camera"
+msgstr "الكاميرا الأمامية"
+
+msgid "Rear camera"
+msgstr "الكاميرا الخلفية"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "الإدخال البعيد متوقف مؤقتًا. ارجع إلى سطح مكتب Windows على المضيف."
+
+msgid "The Windows desktop is active again."
+msgstr "عاد سطح مكتب Windows نشطًا."
+
+msgid "The stream resolution change got no response."
+msgstr "لم يصل أي رد على تغيير دقة البث."
+
+msgid "Could not change the stream resolution."
+msgstr "تعذّر تغيير دقة البث."
+
+msgid "Gamepad mouse mode is on"
+msgstr "وضع الماوس بذراع التحكم مفعّل"
+
+msgid "Gamepad mouse mode is off"
+msgstr "وضع الماوس بذراع التحكم متوقف"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "تعذّر تبديل الفيديو. تحقّق من إذن كاميرا الهاتف ومن توفرها."
+
+msgid "Reboot PC"
+msgstr "إعادة تشغيل الكمبيوتر"
+
+msgid "Restart remote PC"
+msgstr "إعادة تشغيل الكمبيوتر البعيد"
+
+msgid "Running tasks will be closed."
+msgstr "سيتم إغلاق المهام قيد التشغيل."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "يستمر احتساب وقت الاستخدام أثناء إعادة التشغيل."
+
+msgid "Restart and reconnect"
+msgstr "إعادة التشغيل وإعادة الاتصال"
+
+msgid "Re:PC remote screen"
+msgstr "شاشة Re:PC البعيدة"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "هل تريد السماح للمستخدم البعيد بتشغيل أوامر المسؤول في هذه الجلسة؟"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "انقر على «سماح» على هذا الكمبيوتر أو اضغط F8 على لوحة مفاتيحه. سيطلب Windows موافقة المسؤول."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "إذا استمر الفشل، فقد لا تسمح إحدى الشبكتين بالاتصالات المباشرة: جرّب شبكة أخرى مثل نقطة اتصال الهاتف، أو فعّل IPv6 أو UPnP على جهاز التوجيه."

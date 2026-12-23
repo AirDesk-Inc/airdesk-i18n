@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: zh-Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "正在確認輸出"
+
+msgid "10-bit applied"
+msgstr "已套用 10 位元"
+
+msgid "Update the host app to use 10-bit."
+msgstr "請更新主機應用程式以使用 10 位元。"
+
+msgid "Checking both devices"
+msgstr "正在檢查兩部裝置"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "請先選取 HEVC · 4:2:0 · SDR。"
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "此裝置無法解碼／輸出 10 位元"
+
+msgid "Host cannot encode 10-bit"
+msgstr "主機無法編碼 10 位元"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "此連線無法使用 10 位元。"
+
+msgid "10-bit not applied · select to retry."
+msgstr "未套用 10 位元 · 選取以重試。"
+
+msgid "Current output: 8-bit"
+msgstr "目前輸出：8 位元"
+
+msgid "Waiting for video output"
+msgstr "正在等待影片輸出"
+
+msgid "Active"
+msgstr "使用中"
+
+msgid "Waiting"
+msgstr "等待中"
+
+msgid "Experimental"
+msgstr "實驗性功能"
+
+msgid "Upscaling"
+msgstr "升頻"
+
+msgid "Only when window > video size"
+msgstr "僅當視窗大於影片尺寸時"
+
+msgid "Frame interpolation"
+msgstr "影格插補"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "顯示器更新率必須高於串流 FPS"
+
+msgid "Up to 2× stream FPS"
+msgstr "最高為串流 FPS 的 2 倍"
+
+msgid "Needs a 30+ FPS source"
+msgstr "需要 30 FPS 以上的來源"
+
+msgid "Waits on a mostly static screen"
+msgstr "畫面大多靜止時等待"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p 或更低 · 8 位元 SDR"
+
+msgid "May add display latency."
+msgstr "可能增加顯示延遲。"
+
+msgid "Color format"
+msgstr "色彩格式"
+
+msgid "Unavailable"
+msgstr "不支援"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 需要雙方硬體支援。"
+
+msgid "Color depth"
+msgstr "色彩深度"
+
+msgid "8-bit color"
+msgstr "8 位元色彩"
+
+msgid "10-bit color (SDR)"
+msgstr "10 位元色彩 (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "此顯示器無法使用您偏好的色彩格式。已切換為 8 位元 4:2:0。"
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "此顯示器目前以 8 位元 4:2:0 串流。"
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "無法以 8 位元 4:2:0 切換到此顯示器。"
+
+msgid "Could not switch to this display."
+msgstr "無法切換到此顯示器。"
+
+msgid "Pending"
+msgstr "確認中"
+
+msgid "Applied"
+msgstr "已套用"
+
+msgid "Requested"
+msgstr "已要求"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "兩部裝置 · 僅 HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "變更轉碼器或 4:4:4 前，請先選擇 8 位元。"
+
+msgid "Receive clipboard files"
+msgstr "接收剪貼簿檔案"
+
+msgid "Connected team members"
+msgstr "已連線的團隊成員"
+
+msgid "This connection has no team context"
+msgstr "此連線沒有團隊情境"
+
+msgid "No other team members are connected"
+msgstr "沒有其他團隊成員連線"
+
+msgid " · Overview"
+msgstr " · 總覽"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Auto"
+msgstr "自動排列"
+
+msgid "Fit"
+msgstr "符合"
+
+msgid "Fit to view"
+msgstr "縮放至適合檢視"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Close overview"
+msgstr "關閉總覽"
+
+msgid "Display"
+msgstr "顯示器"
+
+msgid " · Waiting"
+msgstr " · 等待中"
+
+msgid " · View only"
+msgstr " · 僅供檢視"
+
+msgid " · Active"
+msgstr " · 輸入中"
+
+msgid "Focus  ↗"
+msgstr "單獨檢視  ↗"
+
+msgid "Mute remote audio"
+msgstr "將遠端音訊靜音"
+
+msgid "Unmute remote audio"
+msgstr "取消遠端音訊靜音"
+
+msgid "Hide stats"
+msgstr "隱藏統計資料"
+
+msgid "Native resolution"
+msgstr "原生解析度"
+
+msgid "Resolution"
+msgstr "解析度"
+
+msgid "Frame rate"
+msgstr "影格率"
+
+msgid "Displays"
+msgstr "顯示器"
+
+msgid " online"
+msgstr " 個上線"
+
+msgid "Switch here · new window on the right"
+msgstr "切換至此 · 右側開新視窗"
+
+msgid "Select a display in this window."
+msgstr "請在此視窗中選取顯示器。"
+
+msgid "Monitor overview"
+msgstr "螢幕總覽"
+
+msgid "Add virtual display"
+msgstr "新增虛擬顯示器"
+
+msgid "Add only"
+msgstr "僅新增"
+
+msgid "Add VDD in new window"
+msgstr "在新視窗中新增 VDD"
+
+msgid "New window"
+msgstr "新視窗"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "選取此連線新增的虛擬顯示器 ID。"
+
+msgid "Remove virtual display"
+msgstr "移除虛擬顯示器"
+
+msgid "Refresh displays"
+msgstr "重新整理顯示器"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Pro 方案可使用額外的顯示器視窗。"
+
+msgid "Organization & contract"
+msgstr "組織與合約"
+
+msgid "Devices & team"
+msgstr "裝置與團隊"
+
+msgid "My account"
+msgstr "我的帳戶"
+
+msgid "Find USB devices"
+msgstr "尋找 USB 裝置"
+
+msgid "Exported on this PC"
+msgstr "已從此電腦匯出"
+
+msgid "Not available yet"
+msgstr "尚未提供"
+
+msgid "Connected"
+msgstr "已連線"
+
+msgid "Connecting"
+msgstr "連線中"
+
+msgid "Connect"
+msgstr "連線"
+
+msgid "Disconnect USB device"
+msgstr "中斷 USB 裝置"
+
+msgid "Organization"
+msgstr "組織"
+
+msgid "My computers"
+msgstr "我的電腦"
+
+msgid "Team computers · members · roles"
+msgstr "團隊電腦 · 成員 · 角色"
+
+msgid "Seats · plan · billing"
+msgstr "席位 · 方案 · 帳單"
+
+msgid "Plan & billing"
+msgstr "方案與帳單"
+
+msgid "Available with Pro"
+msgstr "Pro 方案可用"
+
+msgid "Multiple display windows"
+msgstr "多個顯示器視窗"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 色彩"
+
+msgid "Screen recording"
+msgstr "螢幕錄製"
+
+msgid "Explore Pro"
+msgstr "探索 Pro"
+
+msgid "Available with Teams"
+msgstr "Teams 方案可用"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · 團隊管理"
+
+msgid "Contract support"
+msgstr "合約支援"
+
+msgid "Deployment & support"
+msgstr "部署與支援"
+
+msgid "Support is subject to your contract."
+msgstr "支援內容依您的合約而定。"
+
+msgid "Send shortcut"
+msgstr "傳送快速鍵"
+
+msgid "Task Manager"
+msgstr "工作管理員"
+
+msgid "More tools"
+msgstr "更多工具"
+
+msgid "Show log"
+msgstr "顯示記錄"
+
+msgid "Open captures folder"
+msgstr "開啟擷取資料夾"
+
+msgid "Video codec"
+msgstr "影片轉碼器"
+
+msgid "Statistics fields"
+msgstr "統計資料欄位"
+
+msgid "On"
+msgstr "開啟"
+
+msgid "Off"
+msgstr "關閉"
+
+msgid "Quick settings"
+msgstr "快速設定"
+
+msgid "2× interpolated"
+msgstr "2× 插補"
+
+msgid "Custom"
+msgstr "自訂"
+
+msgid "Native sends the display's original pixels."
+msgstr "原生模式會傳送顯示器的原始像素。"
+
+msgid "Bitrate limit"
+msgstr "位元率上限"
+
+msgid "Clipboard transfer rate"
+msgstr "剪貼簿傳輸速率"
+
+msgid "Video quality"
+msgstr "畫面品質"
+
+msgid "Bitrate"
+msgstr "位元率"
+
+msgid "Input & audio"
+msgstr "輸入與音訊"
+
+msgid "Mouse mode"
+msgstr "滑鼠模式"
+
+msgid "Absolute"
+msgstr "絕對座標"
+
+msgid "Relative"
+msgstr "相對座標"
+
+msgid "Muted"
+msgstr "已靜音"
+
+msgid "Open"
+msgstr "開啟"
+
+msgid "Privacy mode"
+msgstr "隱私模式"
+
+msgid "Hide host screen · local input allowed"
+msgstr "隱藏主機畫面 · 允許本機輸入"
+
+msgid "Hide host screen · block local input"
+msgstr "隱藏主機畫面 · 封鎖本機輸入"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "本機解除：Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "剪貼簿檔案分享"
+
+msgid "Send clipboard files"
+msgstr "傳送剪貼簿檔案"
+
+msgid "File transfer list"
+msgstr "檔案傳輸清單"
+
+msgid "File transfer rate"
+msgstr "檔案傳輸速率"
+
+msgid "Capture & statistics"
+msgstr "擷取與統計資料"
+
+msgid "Stop recording"
+msgstr "停止錄製"
+
+msgid "Record screen"
+msgstr "錄製螢幕"
+
+msgid "Copy screen"
+msgstr "複製畫面"
+
+msgid "Capture screen"
+msgstr "擷取畫面"
+
+msgid "Hide statistics"
+msgstr "隱藏統計資料"
+
+msgid "Show statistics"
+msgstr "顯示統計資料"
+
+msgid "More tools · statistics fields"
+msgstr "更多工具 · 統計資料欄位"
+
+msgid "Fullscreen"
+msgstr "全螢幕"
+
+msgid "Disconnect"
+msgstr "中斷連線"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "關"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count} 個"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "超過 1080p 的解析度、超過 60 FPS 的影格率和 4:4:4 需要 Pro 成員資格"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "無法開啟瀏覽器。請再次點按安全檢查按鈕。"
+
+msgid "Could not open browser. URL: "
+msgstr "無法開啟瀏覽器。網址： "
+
+msgid "Connected computer"
+msgstr "已連入的電腦"
+
+msgid "Terminal"
+msgstr "終端機"
+
+msgid "File explorer"
+msgstr "檔案總管"
+
+msgid "Remote automation"
+msgstr "遠端自動化"
+
+msgid "Remote tools"
+msgstr "遠端工具"
+
+msgid "Default display"
+msgstr "預設顯示器"
+
+msgid "Display "
+msgstr "顯示器 "
+
+msgid " · Connected"
+msgstr " · 已連線"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "正在等待 Windows 主機服務註冊這部電腦。"
+
+msgid "Could not save this computer's sharing setting."
+msgstr "無法儲存這部電腦的分享設定。"
+
+msgid "Could not save debug mode."
+msgstr "無法儲存偵錯模式。"
+
+msgid "Could not save the app language. Please try again."
+msgstr "無法儲存應用程式語言。請再試一次。"
+
+msgid "Auto (account)"
+msgstr "自動（帳戶）"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "主機快速鍵無法使用。請使用「停止分享」結束傳入的遠端連線。"
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "主機快速鍵無法使用。請嘗試其他按鍵組合或檢查系統權限。"
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "無法開始擷取快速鍵。請再試一次。"
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "已有檔案傳輸正在進行。請在完成後再試一次。"
+
+msgid "Failed stage: "
+msgstr "失敗階段： "
+
+msgid "Reason: "
+msgstr "原因： "
+
+msgid "The process did not report a detailed reason."
+msgstr "處理程序未回報詳細原因。"
+
+msgid "Next step: "
+msgstr "下一步： "
+
+msgid "Error code: "
+msgstr "錯誤代碼： "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "這部電腦超過 30 天未發起遠端連線，目前處於僅限主機模式。請在此重新登入，以連線到其他電腦。傳入連線仍可使用。"
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "無法開啟錄影資料夾：{detail}"
+
+msgid "The remote settings are invalid"
+msgstr "遠端設定無效"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "無法將設定變更傳送到部分遠端視窗"
+
+msgid "Remote window settings match: {counts}"
+msgstr "遠端視窗設定一致：{counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "遠端視窗設定遭拒：{counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "無法確認遠端視窗位元率是否已套用：{counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "主機套用了不同的位元率上限：{counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "正在確認遠端視窗設定：{counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "遠端視窗設定一致：{counts} — 不一致的視窗正在等待、已遭拒或需要重新連線。各工具列顯示其目前值"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "雙螢幕連線需要 Pro 或以上方案"
+
+msgid "Could not read network adapters."
+msgstr "無法讀取網路介面卡。"
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "需要系統管理員權限。請再次嘗試「允許」。"
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "遠端開機已就緒 · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN／PCIe 喚醒可能還需要在 BIOS/UEFI 中啟用。"
+
+msgid "Install link sent to your account email."
+msgstr "安裝連結已傳送到您的帳戶電子郵件。"
+
+msgid "Could not send the install link. Try again later."
+msgstr "無法傳送安裝連結。請稍後再試。"
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "無法儲存您的選擇。回報功能未啟用。請再試一次。"
+
+msgid "Could not open browser: {url}"
+msgstr "無法開啟瀏覽器：{url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "請在 macOS 設定中允許 AirDesk 的輔助使用權限，才能使用主機快速鍵。"
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS 主機快速鍵支援功能鍵 F1 到 F20。"
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "無法註冊主機快速鍵。請檢查作業系統權限後再試一次。"
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "此快速鍵已被使用。請選擇其他按鍵組合。"
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "作業系統保留此快速鍵。請選擇其他按鍵組合。"
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "無法儲存快速鍵設定。請再試一次。"
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "按鍵需搭配 Ctrl、Alt 或 Meta。"
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "無法套用此快速鍵。請選擇其他按鍵組合。"
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "先前的畫面清理停滯。暫時無法建立新的畫面連線；輸入和終端機工作階段仍可使用。"
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "無法完成操作。請檢查連線和系統權限後再試一次。"
+
+msgid "Authenticated user"
+msgstr "已驗證的使用者"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · 遠端連線"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk 遠端存取已開始。"
+
+msgid "A remote connection has started."
+msgstr "遠端連線已開始。"
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "在此電腦上按 {shortcut} 即可結束所有遠端連線。"
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "電腦：{computer}\n使用者：{account}"
+
+msgid "Dismiss"
+msgstr "確定"
+
+msgid "Restart"
+msgstr "重新啟動"
+
+msgid "Start when the computer starts"
+msgstr "電腦啟動時執行"
+
+msgid "Quit"
+msgstr "結束"
+
+msgid "Turn off host service"
+msgstr "關閉主機服務"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — 主機執行中"
+
+msgid "Choose up to 16 files per send."
+msgstr "每次最多選擇傳送 16 個檔案。"
+
+msgid "Loading…"
+msgstr "載入中…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "請使用不含 / \\ : * ? \" < > | 的有效名稱"
+
+msgid "Open a folder first."
+msgstr "請先開啟資料夾。"
+
+msgid "There is nothing to send here."
+msgstr "此處沒有可傳送的項目。"
+
+msgid "Created"
+msgstr "已建立"
+
+msgid "Renamed"
+msgstr "已重新命名"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "無法載入此位置。請檢查路徑和主機權限。"
+
+msgid "Preparing files…"
+msgstr "正在準備檔案…"
+
+msgid "Preparing download…"
+msgstr "正在準備下載…"
+
+msgid "Downloading…"
+msgstr "下載中…"
+
+msgid "File sent"
+msgstr "檔案傳送完成"
+
+msgid "Transfer skipped"
+msgstr "已略過同名項目"
+
+msgid "The source and destination are the same item."
+msgstr "來源和目的地是同一個項目。"
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "資料夾中繼資料超過 16 MiB。請分批傳送。"
+
+msgid "There is not enough free space at the destination."
+msgstr "目的地可用空間不足。"
+
+msgid "Available space unknown"
+msgstr "可用空間不明"
+
+msgid "free"
+msgstr "可用"
+
+msgid "Download complete"
+msgstr "下載完成"
+
+msgid "Cancelling…"
+msgstr "正在取消…"
+
+msgid "Transfer cancelled"
+msgstr "已取消傳輸"
+
+msgid "Connection ended"
+msgstr "連線已結束"
+
+msgid "Folder"
+msgstr "資料夾"
+
+msgid "File"
+msgstr "檔案"
+
+msgid "Quick access"
+msgstr "快速存取"
+
+msgid "Use a shorter file name filter."
+msgstr "請使用較短的檔案名稱篩選條件。"
+
+msgid "Home"
+msgstr "首頁"
+
+msgid "Desktop"
+msgstr "桌面"
+
+msgid "Documents"
+msgstr "文件"
+
+msgid "Downloads"
+msgstr "下載"
+
+msgid "Pictures"
+msgstr "圖片"
+
+msgid "Music"
+msgstr "音樂"
+
+msgid "Videos"
+msgstr "影片"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "已有同名檔案。請選擇其他名稱。"
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "無法存取檔案。請檢查主機權限並重新開啟工作階段。"
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "存取此資料夾遭拒。請在主機上允許檔案存取後再試一次。"
+
+msgid "The source changed during transfer. Send it again."
+msgstr "傳輸期間來源已變更。請重新傳送。"
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "請在兩部裝置上更新 AirDesk，才能驗證檔案傳輸。"
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "檔案驗證失敗。目的地檔案未被取代；請再試一次。"
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "無法讀取檔案以進行驗證。請檢查存取權後再試一次。"
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "主機未確認檔案存取。請更新兩部電腦並檢查主機權限。"
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "不支援符號連結。請選擇原始資料夾。"
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "檔案傳輸失敗。請檢查位置、權限和可用空間。"
+
+msgid "Original preserved at: {detail}"
+msgstr "原檔保留於：{detail}"
+
+msgid "Sending {name}"
+msgstr "正在傳送 {name}"
+
+msgid "Attention"
+msgstr "請注意"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "輸入超過 16 KiB，未傳送。"
+
+msgid "Closing"
+msgstr "正在關閉"
+
+msgid "Unable to initialize the terminal window."
+msgstr "無法初始化終端機視窗。"
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "輸入未排入佇列。請關閉並重新開啟工作階段。"
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "無法傳送終端機大小。請關閉並重新開啟工作階段。"
+
+msgid "Unable to send terminal response."
+msgstr "無法傳送終端機回應。"
+
+msgid "Unable to process terminal output."
+msgstr "無法處理終端機輸出。"
+
+msgid "Too many terminal responses."
+msgstr "終端機回應過多。"
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "請在主機設定中啟用遠端終端機。"
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "此連線無權存取遠端終端機。"
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "主機已停用遠端終端機功能。請檢查其設定。"
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "主機終端機已結束。請關閉並重新開啟此視窗。"
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "輸入可能僅部分送達。請檢查輸出並重新開啟工作階段；請勿未經確認就重送命令。"
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "終端機錯誤。請關閉並重新開啟工作階段。"
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "終端機輸出已遺失。請關閉並重新開啟工作階段。"
+
+msgid "Terminal resize could not be confirmed."
+msgstr "無法確認終端機大小調整。"
+
+msgid "Connection ended."
+msgstr "連線已結束。"
+
+msgid "Terminal closed."
+msgstr "終端機已關閉。"
+
+msgid "Terminal communication error."
+msgstr "終端機通訊錯誤。"
+
+msgid "Terminal connection was lost."
+msgstr "終端機連線中斷。"
+
+msgid "Switch windows"
+msgstr "切換視窗"
+
+msgid "Privacy"
+msgstr "隱私"
+
+msgid "Two-way file transfer rate"
+msgstr "雙向檔案傳輸速率"
+
+msgid "Toolbar command"
+msgstr "工具列命令"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "無法確認隱私畫面遮蔽狀態。請再次嘗試關閉。"
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "隱私模式開啟：主機畫面已隱藏。允許本機輸入"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "隱私模式關閉：主機畫面已還原"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "隱私模式開啟：主機畫面和本機輸入受保護"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "隱私模式關閉：主機畫面和輸入已還原"
+
+msgid "{action} applied"
+msgstr "已套用{action}"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}：要求已傳送至 Windows 服務"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "隱私模式正由另一個遠端連線使用或正在解除中"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}：上一個命令仍在處理中。請稍後再試"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "隱私模式需要 Pro 帳戶"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}：主機目前的環境不支援此功能"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del 失敗：請檢查主機 AirdeskService，以及允許「服務」的 Windows 軟體 SAS 原則"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}：在主機上套用失敗（請查看主機記錄）"
+
+msgid "Privacy mode is on"
+msgstr "隱私模式已開啟"
+
+msgid "Privacy mode is off"
+msgstr "隱私模式已關閉"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}：無法傳送命令"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}：正在等待主機"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}：主機沒有回應。請檢查主機更新／連線（未確認已套用）"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "無法套用儲存的顯示模式；以目前模式開啟顯示器"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "主機顯示模式變更失敗：請確認支援的解析度和更新率"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "在網際網路路由上，串流為 {fps} FPS，以 2 倍插補顯示為 240 FPS。"
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "僅區域網路 (LAN) 連線可使用 240 FPS；目前以 {fps} FPS 串流。"
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "此顯示器以 {hz} Hz 運作；以 {fps} FPS 串流。"
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "顯示器切換沒有回應，因此已取消解析度變更。請重新選取"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "變更轉碼器、4:4:4 或解碼器前，請先選擇 8 位元色彩並等待確認。"
+
+msgid "The software decoder is not available with this renderer"
+msgstr "此轉譯器無法使用軟體解碼器"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "轉譯器變更會在重新連線後套用"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "轉譯器 {renderer} 的變更會在重新連線後套用"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "硬體編碼無法使用，因此已改用 CPU 編碼。"
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "無法啟用虛擬顯示器。請在「設定」>「顯示器」下選取「新增顯示器」。"
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "遠端電腦未安裝 AirDeskVDD。以 GDI 擷取顯示其畫面。"
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "遠端電腦上的 AirDeskVDD 無法使用。以 GDI 擷取顯示其畫面。"
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "遠端電腦未安裝 AirDeskVDD"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "遠端電腦不支援虛擬顯示器"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "無法變更遠端電腦上的虛擬顯示器"
+
+msgid "Relative mouse mode"
+msgstr "相對滑鼠模式"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}：切換為絕對座標模式"
+
+msgid "{label} (unavailable)"
+msgstr "{label}（無法使用）"
+
+msgid "Custom {size}"
+msgstr "自訂 {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "自動"
+
+msgid "Default"
+msgstr "預設"
+
+msgid "Display {index}"
+msgstr "顯示器 {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "正在傳送剪貼簿… {percent}%"
+
+msgid "No video signal"
+msgstr "沒有影片訊號"
+
+msgid "Unlimited"
+msgstr "無限制"
+
+msgid "Connecting..."
+msgstr "連線中…"
+
+msgid "Host blocked this screen"
+msgstr "主機已封鎖此畫面"
+
+msgid "The current capture path does not support local privacy"
+msgstr "目前的擷取路徑不支援本機隱私"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "隱私模式正在解除中。請稍後再試"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "隱私模式套用逾時或已取消"
+
+msgid "Unsupported file name: {detail}"
+msgstr "不支援的檔案名稱：{detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "無法建立傳輸識別碼"
+
+msgid "File transfer encryption is not supported"
+msgstr "不支援檔案傳輸加密"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 初始化失敗"
+
+msgid "SHA-256 is not supported"
+msgstr "不支援 SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 計算失敗"
+
+msgid "Not a valid absolute file path"
+msgstr "不是有效的絕對檔案路徑"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "無法傳輸符號連結和連結資料夾"
+
+msgid "Could not read the file"
+msgstr "無法讀取檔案"
+
+msgid "The file changed during the transfer"
+msgstr "傳輸期間檔案已變更"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "相同的傳輸正在另一個連線上進行中"
+
+msgid "The file list is too large or empty"
+msgstr "檔案清單過大或為空"
+
+msgid "Invalid file size"
+msgstr "檔案大小無效"
+
+msgid "The file is too large"
+msgstr "檔案太大"
+
+msgid "Invalid file information"
+msgstr "檔案資訊無效"
+
+msgid "The total file size is too large"
+msgstr "檔案總大小太大"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "檔案名稱重複，或僅大小寫不同"
+
+msgid "Invalid folder structure"
+msgstr "資料夾結構無效"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "連線已關閉或不允許檔案傳輸"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "檔案傳輸已取消。重新傳送即可續傳"
+
+msgid "Could not create a file transfer packet"
+msgstr "無法建立檔案傳輸封包"
+
+msgid "No file transfer path is available"
+msgstr "沒有可用的檔案傳輸路徑"
+
+msgid "The file transfer path is not responding"
+msgstr "檔案傳輸路徑沒有回應"
+
+msgid "File reception cancelled"
+msgstr "已取消檔案接收"
+
+msgid "The other PC could not save the file"
+msgstr "另一部電腦無法儲存檔案"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "已停止等待另一部電腦確認接收。重新傳送即可續傳"
+
+msgid "Could not save the received file to disk"
+msgstr "無法將接收的檔案儲存到磁碟"
+
+msgid "The file list is nested too deeply"
+msgstr "檔案清單的巢狀層級過深"
+
+msgid "Invalid recovery identifier"
+msgstr "復原識別碼無效"
+
+msgid "The saved transfer information does not match"
+msgstr "儲存的傳輸資訊不相符"
+
+msgid "Could not save the resume information"
+msgstr "無法儲存續傳資訊"
+
+msgid "Invalid partial file"
+msgstr "部分檔案無效"
+
+msgid "Invalid file index"
+msgstr "檔案索引無效"
+
+msgid "The file receive position does not match"
+msgstr "檔案接收位置不相符"
+
+msgid "Could not open the partial file"
+msgstr "無法開啟部分檔案"
+
+msgid "Could not save the received file"
+msgstr "無法儲存接收的檔案"
+
+msgid "Could not save an empty file"
+msgstr "無法儲存空白檔案"
+
+msgid "The file did not arrive completely"
+msgstr "檔案未完整送達"
+
+msgid "File verification failed. Send again to recover"
+msgstr "檔案驗證失敗。重新傳送即可復原"
+
+msgid "The file list has not been verified yet"
+msgstr "檔案清單尚未驗證"
+
+msgid "Some files are incomplete"
+msgstr "部分檔案不完整"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "此電腦上已有解析為相同名稱的檔案"
+
+msgid "Could not create the received folder"
+msgstr "無法建立接收資料夾"
+
+msgid "Could not publish the received file"
+msgstr "無法發佈接收的檔案"
+
+msgid "Could not deliver the received files"
+msgstr "無法遞送接收的檔案"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "無法將接收的檔案放到剪貼簿"
+
+msgid "Another file transfer is in progress"
+msgstr "另一個檔案傳輸正在進行中"
+
+msgid "The file list size or order is invalid"
+msgstr "檔案清單的大小或順序無效"
+
+msgid "Duplicate file list"
+msgstr "檔案清單重複"
+
+msgid "Invalid restart request"
+msgstr "重新啟動要求無效"
+
+msgid "Could not reset the partial file"
+msgstr "無法重設部分檔案"
+
+msgid "Invalid save confirmation position"
+msgstr "儲存確認位置無效"
+
+msgid "Unsupported file transfer request"
+msgstr "不支援的檔案傳輸要求"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "檔案接收佇列已滿。重新傳送即可續傳"
+
+msgid "Could not save the recovery identifier"
+msgstr "無法儲存復原識別碼"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "儲存的復原識別碼無效"
+
+msgid "A file transfer is already in progress"
+msgstr "已有檔案傳輸正在進行"
+
+msgid "The file list is too large"
+msgstr "檔案清單過大"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "僅能傳輸一般檔案和資料夾"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "最多可傳輸 10,000 個檔案和資料夾"
+
+msgid "The source folder path changed"
+msgstr "來源資料夾路徑已變更"
+
+msgid "Unsupported source name"
+msgstr "不支援的來源名稱"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "另一部電腦回報的續傳位置無效"
+
+msgid "Could not open the file to send"
+msgstr "無法開啟要傳送的檔案"
+
+msgid "Invalid save confirmation response"
+msgstr "儲存確認回應無效"
+
+msgid "File transfer cancelled"
+msgstr "檔案傳輸已取消"
+
+msgid "Invalid file save confirmation response"
+msgstr "檔案儲存確認回應無效"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "請將兩部電腦上的應用程式更新到最新版本，才能傳輸資料夾"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "超過 10 個檔案。建議先壓縮為 ZIP 再傳送。已選取：{detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "已儲存 {count} 個檔案／資料夾 · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "正在傳送檔案…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "檔案已傳送。較舊的對端可能不會確認儲存 · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "未開始任何檔案傳輸。請確認主機上已複製檔案。"
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "找不到檔案。請在主機上複製檔案後再試一次。"
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "無法讀取主機剪貼簿。請重新複製檔案後重試。"
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "主機無法存取複製的檔案。請檢查檔案權限。"
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "每次傳輸最多選取 256 個檔案或資料夾。"
+
+msgid "Sign in on the host and try again."
+msgstr "請在主機上登入後再試一次。"
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "主機無法開始檔案傳輸。請再試一次。"
+
+msgid "Requested clipboard files from the host"
+msgstr "已向主機要求剪貼簿檔案"
+
+msgid "Could not request clipboard files"
+msgstr "無法要求剪貼簿檔案"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "剪貼簿只能傳送到已連線的遠端電腦"
+
+msgid "The file transfer connection was closed"
+msgstr "檔案傳輸連線已關閉"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "另一部電腦不支援資料夾傳輸。請選擇「以 ZIP 傳送」。"
+
+msgid "Files received. Ready to paste"
+msgstr "檔案已接收。可以貼上"
+
+msgid "Verifying received files…"
+msgstr "正在驗證接收的檔案…"
+
+msgid "Receiving files…"
+msgstr "正在接收檔案…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "正在確認遠端電腦上的儲存… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "開啟資料夾"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "螢幕錄製需要 Pro 或更高方案"
+
+msgid "Timed out checking the privacy connection"
+msgstr "檢查隱私連線逾時"
+
+msgid "Privacy mode was turned off locally"
+msgstr "隱私模式已在本機關閉"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "無法套用隱私畫面遮蔽。Windows 錯誤：{detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "無法確認隱私畫面遮蔽已移除"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "無法確認隱私畫面遮蔽已移除：{detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "透過 Windows 服務分享時可使用隱私模式"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "此主機作業系統不支援本機畫面隱私"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "隱私連線已過期，因此已移除畫面遮蔽"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "由於無法將畫面遮蔽排除於擷取之外，隱私模式已關閉"
+
+msgid "No monitor is available for the screen cover"
+msgstr "沒有可用於畫面遮蔽的螢幕"
+
+msgid "Could not create the screen cover window"
+msgstr "無法建立畫面遮蔽視窗"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "登入工作階段已變更，因此已移除畫面遮蔽"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "螢幕配置已變更，因此已移除畫面遮蔽"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk 隱私模式\n僅隱藏畫面 · 允許鍵盤和滑鼠輸入\n若要關閉：在遠端工具列中關閉隱私模式"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del 僅適用於由 AirdeskService 擁有的主機"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del：Windows 軟體 SAS 原則必須允許「服務」"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del 僅支援 Windows 服務主機"
+
+msgid "Allow remote file access"
+msgstr "允許遠端檔案存取"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk 無法存取：{folders}。請在「系統設定」→「隱私權與安全性」→「檔案和檔案夾」中允許這些資料夾。終端機存取仍保持啟用；檔案瀏覽和命令僅能使用您允許的位置。其他受保護位置可選擇授予「完整磁碟取用權限」，且須由您在系統設定中啟用。"
+
+msgid "Files & Folders settings"
+msgstr "「檔案和檔案夾」設定"
+
+msgid "Later"
+msgstr "稍後"
+
+msgid "Full Disk Access settings"
+msgstr "「完整磁碟取用權限」設定"
+
+msgid "Permission needed for file transfer"
+msgstr "檔案傳輸需要權限"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk 透過您的「下載項目」檔案夾 (Downloads/AirDesk) 傳送和接收檔案。請在「系統設定」→「隱私權與安全性」→「檔案和檔案夾」中允許 AirDesk 存取「下載項目」。"
+
+msgid "Open settings"
+msgstr "開啟設定"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "請回報此代碼、失敗階段和詳細原因。"
+
+msgid "Check your sign-in details and sign in again."
+msgstr "請檢查您的登入資訊並重新登入。"
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "請向主機擁有者確認存取權、層級和核准設定。"
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "請檢查 API 回應和與 AirDesk 伺服器的連線，然後重試。"
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "請重新整理電腦清單，並確認主機已上線且正在分享。"
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "請主機擁有者查看連線要求後重試。"
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "請在主機擁有者能核准要求時重試。"
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "請記錄回應原因，並確認應用程式與伺服器版本相容。"
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "請在這部電腦上使用同一網路開啟電子郵件驗證連結，然後重新登入。連結有效期限為 15 分鐘。"
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "無法傳送驗證電子郵件。請稍候再重新登入。"
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "請在這部電腦上重新登入以連線到其他電腦。傳入連線仍可使用。"
+
+msgid "Your login has expired. Please sign in again."
+msgstr "您的登入已過期。請重新登入。"
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "請檢查這部電腦的日期和時間，同步系統時鐘後再試一次。"
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "請檢查兩部電腦上的 LAN 探索和 STUN/NAT 觀測結果。單憑 STUN 失敗無法證明 UDP 遭封鎖。"
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "請檢查兩部電腦上的主機、路由和應用程式專屬 UDP 防火牆規則。"
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "直接 UDP 連線嘗試在打洞探測後逾時。請重試，並比較兩部裝置的連線記錄和網路設定。逾時無法指出原因或責任裝置。"
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "請檢查雙方的交握和身分識別記錄，然後重試。"
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "請驗證主機身分和工作階段授權。請勿略過憑證驗證。"
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "請檢查哪個本機處理程序占用了要求的 UDP 連接埠，並改用可用的連接埠重試。"
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "請檢查主機是否已停止或任一網路是否變更，然後重新連線。"
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "遠端工作階段授權已過期或遭撤銷。請重新連線以再次驗證存取權。"
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "請依詳細原因檢查用戶端 GPU 驅動程式和轉譯器後端。"
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "請檢查用戶端轉碼器執行階段和 GPU 支援；嘗試使用支援的轉碼器和像素格式。"
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "請在主機上檢查所選的顯示器、螢幕擷取權限和擷取後端。"
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "請檢查主機編碼器執行階段和驅動程式；使用支援的解析度、轉碼器和 HDR 設定重試。"
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "請檢查主機 VDD 驅動程式、顯示器拓撲和 ADD/SELECT 確認回應。"
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "請比較主機的擷取／編碼／傳送計數器與用戶端的接收計數器。"
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "請檢查用戶端的封包遺失、影格組合和過時影格計數器。"
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "請比較已組合和已解碼的影格計數器，並檢查解碼器錯誤。"
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "請檢查已轉譯影格計數器、用戶端視窗和 GPU 呈現錯誤。"
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "請檢查音訊裝置選取、權限和擷取／播放錯誤。"
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "請檢查輸入權限和主機互動式輸入輔助程式。"
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "請檢查主機 ViGEmBus 驅動程式和虛擬控制器連線結果。"
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "請在作業系統設定中授予原因中列出的權限，然後重試。"
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "請確認已安裝的執行檔和執行階段檔案可用。"
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "請收集子處理程序記錄和當機報告；最後階段僅為觀測結果。"
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "請檢查最後階段及其計數器；重試前請檢查子處理程序。"
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "請檢查設定值、裝置支援和主機確認回應。"
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "請檢查儲存空間和 AirDesk 狀態目錄的存取權。"
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "請檢查主機服務／處理程序記錄和啟動失敗的元件。"
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "未回報階段"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "啟動遠端視窗"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "登入驗證"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "查詢主機"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "網路路由探索"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "伺服器工作階段授權"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "主機核准"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "主機身分驗證"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "直接 UDP 連線／安全交握"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "遠端視窗初始化"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "影片解碼器初始化"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "音訊初始化"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "輸入初始化"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "虛擬顯示器選取"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "第一個影片封包"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "影片影格重組"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "第一個解碼影格"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "第一個影格呈現"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "串流連線"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "傳送記錄需要 HTTPS API 位址。請檢查伺服器設定。"
+
+msgid "Check your sign-in and try again."
+msgstr "請檢查登入狀態後再試一次。"
+
+msgid "Too many reports. Please try again later."
+msgstr "回報次數過多。請稍後再試。"
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "上傳檔案過大。請關閉此對話方塊並準備新的回報。"
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "伺服器無法驗證此回報或同意版本。請更新應用程式後重試。"
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "此伺服器目前無法提交記錄。請稍後再試。"
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "無法確認傳送結果。請檢查連線後重試。回報可能已送達。"
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "找不到應用程式記錄。請重現問題後重新開啟此對話方塊。"
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "無法準備記錄。請關閉此對話方塊後再試一次。"
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "無法開啟瀏覽器。請造訪 {url}。"
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "說明請勿超過 1,000 個 UTF-8 位元組。"
+
+msgid "Logs exceed the upload limit."
+msgstr "記錄超過上傳限制。"
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "無法儲存支援資料。\n\n請將可攜式檔案移到一般可寫入的資料夾（例如桌面），然後重新執行。若問題持續，請將下方的結束代碼提供給支援人員。"
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk 支援已從此資料夾執行中。\n\n請返回已開啟的視窗。若要重新啟動，請先從該視窗結束現有程式，再重新執行。"
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk 支援發生非預期的錯誤。\n\n請關閉此視窗並重新執行 AirDesk 支援。若問題持續，請將下方的結束代碼提供給支援人員。"
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "無法啟動 AirDesk 支援。\n\n請關閉此視窗，從官方網站重新下載可攜式檔案並執行。若問題持續，請將下方的結束代碼提供給支援人員。"
+
+msgid "Exit code: {code}"
+msgstr "結束代碼：{code}"
+
+msgid "The connection to the host has ended"
+msgstr "與主機的連線已結束"
+
+msgid "Product feature approval is turned off."
+msgstr "產品功能核准已關閉。"
+
+msgid "Ad · {sponsor}"
+msgstr "廣告 · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "深入瞭解  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · 廣告"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "輸入 9 位數的 AirDesk 號碼。"
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "找不到該號碼，或您沒有連線權限。"
+
+msgid "Computer not found."
+msgstr "找不到電腦。"
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "主機無法以此影格率傳送影片；維持目前影格率"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "主機無法以要求的影格率傳送影片；改用較低的影格率"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "此影格率需要所有檢視者皆為 Pro；維持目前影格率"
+
+msgid "Allow AirDesk"
+msgstr "允許 AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "將 AirDesk 拖入清單"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "將圖示拖放到系統設定中的應用程式清單，然後開啟其開關。"
+
+msgid "More options"
+msgstr "更多選項"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "「自動」會依 HEVC → AV1 → H.264 的順序，選擇兩部裝置皆支援硬體處理的轉碼器。"
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "自動"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "關閉：顯示器更新率必須至少為串流 FPS 的 2 倍"
+
+msgid "Off: video is larger than 1080p"
+msgstr "關閉：影片大於 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "關閉：需要 8 位元 SDR 影片"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "關閉：串流 FPS 必須為 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "關閉：無法取得顯示器時脈"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "遠端電腦正在切換到已登入的桌面。正在重新連線…"
+
+msgid "Up to 4× stream FPS"
+msgstr "最高為串流 FPS 的 4 倍"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K 或更低 · 8 位元 SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "關閉：影片大於 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "在驅動程式接受之前使用 LS1"
+
+msgid "Not allowed on this computer:"
+msgstr "這部電腦上不允許："
+
+msgid "keyboard and mouse"
+msgstr "鍵盤和滑鼠"
+
+msgid "audio"
+msgstr "音訊"
+
+msgid "clipboard"
+msgstr "剪貼簿"
+
+msgid "file transfer"
+msgstr "檔案傳輸"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "部分項目無法刪除。請重新整理查看剩餘項目。"
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "無法刪除該項目。它可能在其他程式中開啟。"
+
+msgid "This folder has too many items for this action."
+msgstr "此資料夾中的項目過多，無法執行此動作。"
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "請更新主機上的 AirDesk 以使用此動作。"
+
+msgid "This file is not text and cannot be edited."
+msgstr "此檔案不是文字檔，無法編輯。"
+
+msgid "This file's text encoding is not supported."
+msgstr "不支援此檔案的文字編碼。"
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "無法編輯大於 64 MiB 的檔案。"
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "部分字元無法以此檔案的編碼儲存。"
+
+msgid "Choose a file."
+msgstr "請選擇檔案。"
+
+msgid "Deleting…"
+msgstr "刪除中…"
+
+msgid "Deleted"
+msgstr "已刪除"
+
+msgid "Deleted {count} items"
+msgstr "已刪除 {count} 個項目"
+
+msgid "Duplicating…"
+msgstr "正在建立副本…"
+
+msgid "Duplicated as {name}"
+msgstr "已建立副本 {name}"
+
+msgid "Opening…"
+msgstr "開啟中…"
+
+msgid "Saving…"
+msgstr "儲存中…"
+
+msgid "Saved"
+msgstr "已儲存"
+
+msgid "Another file operation is running."
+msgstr "另一項檔案作業正在執行中。"
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "第 {line}/{lines} 行，第 {column} 欄"
+
+msgid "The cut buffer is empty"
+msgstr "剪下緩衝區是空的"
+
+msgid "Nothing to undo"
+msgstr "沒有可復原的項目"
+
+msgid "Nothing to redo"
+msgstr "沒有可重做的項目"
+
+msgid "Not found"
+msgstr "找不到"
+
+msgid "Replaced {count} occurrences"
+msgstr "已取代 {count} 處"
+
+msgid "Enter a line number"
+msgstr "請輸入行號"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "將檔案拖放到遠端電腦窗格即可傳送。"
+
+msgid "Remote computer"
+msgstr "遠端電腦"
+
+msgid "This computer"
+msgstr "這部電腦"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "系統管理員權限遭拒。喚醒設定未變更。"
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows 仍在套用喚醒設定。請稍後再檢查一次。"
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "無法變更喚醒設定。請再試一次，或在裝置管理員中啟用。"
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "系統管理員權限遭拒。服務未變更。"
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "權限遭拒。登入時啟動設定未變更。"
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "無法安裝 AirDesk 服務。請再試一次或重新安裝 AirDesk。"
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "無法移除 AirDesk 服務。請再試一次。"
+
+msgid "Could not change start on login."
+msgstr "無法變更登入時啟動設定。"
+
+msgid "AirDesk service installed"
+msgstr "已安裝 AirDesk 服務"
+
+msgid "AirDesk service removed"
+msgstr "已移除 AirDesk 服務"
+
+msgid "Start on login turned on"
+msgstr "已開啟登入時啟動"
+
+msgid "Start on login turned off"
+msgstr "已關閉登入時啟動"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows 系統管理員權限遭拒，因此未安裝更新。在您選擇「再試一次」或重新啟動 AirDesk 之前，AirDesk 不會再次詢問。"
+
+msgid "This computer is already online."
+msgstr "這部電腦已經上線。"
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "喚醒要求已傳送到一部 AirDesk 裝置。請在電腦啟動後檢查其狀態。"
+
+msgid "Last device activity"
+msgstr "最後裝置活動"
+
+msgid "Remote boot"
+msgstr "遠端開機"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "{ext} file"
+msgstr "{ext} 檔案"
+
+msgid "{count} items"
+msgstr "{count} 個項目"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} 個檔案和 {folders} 個資料夾。總大小：{size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "遠端電腦封鎖了此資料夾的存取。在 Mac 上，請於該電腦的「系統設定」→「隱私權與安全性」→「檔案和檔案夾」（或「完整磁碟取用權限」）中允許 AirDesk。"
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS 封鎖了此資料夾的存取。請在「系統設定」→「隱私權與安全性」→「檔案和檔案夾」（或「完整磁碟取用權限」）中允許 AirDesk，然後重新整理。"
+
+msgid "Access to this folder was denied on this computer."
+msgstr "此電腦上存取該資料夾遭拒。"
+
+msgid "CCTV view"
+msgstr "CCTV 檢視"
+
+msgid "Exit CCTV view"
+msgstr "結束 CCTV 檢視"
+
+msgid "{count} computers"
+msgstr "{count} 部電腦"
+
+msgid "USB sharing service unavailable."
+msgstr "USB 分享服務無法使用。"
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "請檢查此電腦上的 USB/IP 匯出程式。"
+
+msgid "No USB devices are shared on this PC."
+msgstr "此電腦上沒有分享中的 USB 裝置。"
+
+msgid "Share a device, then search again."
+msgstr "請分享裝置，然後重新搜尋。"
+
+msgid "Shared on this PC"
+msgstr "此電腦上分享的"
+
+msgid "Shared on the remote PC"
+msgstr "遠端電腦上分享的"
+
+msgid "Send to remote"
+msgstr "傳送到遠端"
+
+msgid "Use on this PC"
+msgstr "在此電腦上使用"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "無法接收遠端 USB。"
+
+msgid "Searching the remote PC…"
+msgstr "正在搜尋遠端電腦…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "無法使用遠端 USB 分享。"
+
+msgid "Search to check the remote PC."
+msgstr "請搜尋以檢查遠端電腦。"
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "遠端電腦上沒有分享中的 USB 裝置。"
+
+msgid "Other USB devices on this PC"
+msgstr "此電腦上的其他 USB 裝置"
+
+msgid "This PC"
+msgstr "此電腦"
+
+msgid "Remote PC"
+msgstr "遠端電腦"
+
+msgid "Searching this PC…"
+msgstr "正在搜尋此電腦…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "遠端電腦上的其他 USB 裝置"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "請解鎖遠端電腦上的 Windows 桌面。"
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "遠端 USB 需要輸入和檔案傳輸權限。"
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "遠端電腦不支援 USB 裝置探索。"
+
+msgid "Remote USB search timed out."
+msgstr "遠端 USB 搜尋逾時。"
+
+msgid "Remote USB search failed."
+msgstr "遠端 USB 搜尋失敗。"
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "已連接的裝置需要遠端電腦上有較新版的 AirDesk。"
+
+msgid "Share a device locally to send it."
+msgstr "請先在本機分享裝置再傳送。"
+
+msgid "{count} more USB devices"
+msgstr "另有 {count} 個 USB 裝置"
+
+msgid "USB devices"
+msgstr "USB 裝置"
+
+msgid "USB device"
+msgstr "USB 裝置"
+
+msgid "Refresh"
+msgstr "重新整理"
+
+msgid "Forwarding"
+msgstr "轉送中"
+
+msgid "Release device"
+msgstr "解除裝置"
+
+msgid "This PC → Remote PC"
+msgstr "此電腦 → 遠端電腦"
+
+msgid "Remote PC → This PC"
+msgstr "遠端電腦 → 此電腦"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "重新整理以檢查此電腦上的 USB 裝置。"
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "重新整理以檢查遠端電腦上的 USB 裝置。"
+
+msgid "Share a device, then refresh."
+msgstr "請分享裝置，然後重新整理。"
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "若缺少，請在此電腦上安裝 USB/IP。"
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "若缺少，請在遠端電腦上安裝 USB/IP。"
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "設定 → 託管 → 安裝 USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "在此電腦上，請於「設定」→「託管」中檢查 USB/IP 以啟用暫時分享。"
+
+msgid "The receiving PC needs USB/IP."
+msgstr "接收端電腦需要 USB/IP。"
+
+msgid "Share and send"
+msgstr "分享並傳送"
+
+msgid "Not shared"
+msgstr "未分享"
+
+msgid "Preparing USB device…"
+msgstr "正在準備 USB 裝置…"
+
+msgid "Reconnect this session"
+msgstr "重新連線此工作階段"
+
+msgid "Reconnecting"
+msgstr "重新連線中"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "請要求擁有者在遠端電腦上分享。"
+
+msgid "USB permissions required."
+msgstr "需要 USB 權限。"
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "輸入、鍵盤、滑鼠和檔案傳輸"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Send as mic"
+msgstr "作為麥克風傳送"
+
+msgid "The whole USB device moves."
+msgstr "整個 USB 裝置會移轉。"
+
+msgid "Sets the remote default input."
+msgstr "設定遠端預設輸入。"
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB 麥克風已連接為遠端預設輸入。"
+
+msgid "Share microphone"
+msgstr "分享麥克風"
+
+msgid "Stop sharing microphone"
+msgstr "停止分享麥克風"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "正在與遠端電腦分享此麥克風。"
+
+msgid "Microphone sharing stopped."
+msgstr "麥克風分享已停止。"
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "請檢查主機上的麥克風接收。Windows 需要 AirDesk USB/IP。"
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "請更新主機上的 AirDesk 以分享麥克風。"
+
+msgid "Microphone sharing requires audio permission."
+msgstr "麥克風分享需要音訊權限。"
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "請檢查麥克風及其隱私權限。"
+
+msgid "Checking the remote microphone…"
+msgstr "正在檢查遠端麥克風…"
+
+msgid "Host microphone unavailable"
+msgstr "主機麥克風無法使用"
+
+msgid "Host microphone ready"
+msgstr "主機麥克風已就緒"
+
+msgid "USB audio"
+msgstr "USB 音訊"
+
+msgid "USB/IP setup required"
+msgstr "需要設定 USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "選取裝置以在此電腦上設定 USB/IP。"
+
+msgid "Set up USB/IP and share this device?"
+msgstr "要設定 USB/IP 並分享此裝置嗎？"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk 會在系統管理員核准後開啟 USB/IP 設定，然後分享此裝置。設定過程可能重新啟動 USB 集線器，並將分享服務改為依需求啟動。"
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "所有音訊功能會一起移轉。若未自動選取麥克風，請在遠端電腦的「音效」→「輸入」中選取。"
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "此工作階段中斷連線時 USB 分享即結束。裝置在遠端使用期間，本機無法使用。"
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB 音訊已連接。請在遠端電腦的「音效」→「輸入」中選取麥克風。"
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk 無法驗證 usbipd-win 5.3.0。請檢查其版本、簽章和安裝資料夾。"
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "請重新啟動 Windows 以完成 USB/IP 設定。"
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows 應用程式控制封鎖了 USB/IP 設定。請聯絡系統管理員。"
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP 設定失敗。請在「設定」→「託管」中檢查 USB/IP。"
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "暫時 USB 分享仍為關閉。請關閉其他 USB/IP 連線，並檢查服務和防火牆設定。"
+
+msgid "Device"
+msgstr "裝置"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "工作階段結束後，此裝置仍會保持分享。其他可連到 USB/IP 服務的電腦也可能存取它。裝置在遠端使用期間，本機無法使用。"
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "若要停止分享，請使用 usbipd list 確認匯流排 ID，並以系統管理員身分執行此命令："
+
+msgid "USB sharing was cancelled."
+msgstr "USB 分享已取消。"
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB 裝置已變更。請重新整理清單後再試一次。"
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB 分享失敗。請檢查 USB/IP 服務並重新整理清單。"
+
+msgid "This USB device is already in use"
+msgstr "此 USB 裝置已在使用中"
+
+msgid "The host USB connection limit was reached"
+msgstr "已達主機 USB 連線上限"
+
+msgid "This USB session is already open"
+msgstr "此 USB 工作階段已開啟"
+
+msgid "The USB device check timed out"
+msgstr "USB 裝置檢查逾時"
+
+msgid "USB/IP device check could not start"
+msgstr "無法開始 USB/IP 裝置檢查"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "請檢查接收端電腦上的 USB/IP 並重新整理清單。"
+
+msgid "USB device connection stopped"
+msgstr "USB 裝置連線已停止"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "無法重新連接 USB 裝置。請重新整理清單後再試一次。"
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB 分享要求"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "請在 AirDesk 主視窗中查看要求。"
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · 需要設定麥克風"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "請從 AirDesk 主視窗安裝 USB/IP 驅動程式以接收麥克風音訊。"
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · 缺少 USB/IP 接收驅動程式"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "請開啟 AirDesk 主視窗並安裝驅動程式以接收 USB 裝置。"
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB 分享"
+
+msgid "The USB share request was not approved."
+msgstr "USB 分享要求未獲核准。"
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "無法連接遠端 USB 裝置。請查看 AirDesk 中的 USB 選單。"
+
+msgid "USB device connection requested"
+msgstr "已要求連接 USB 裝置"
+
+msgid "USB device disconnected"
+msgstr "USB 裝置已中斷連接"
+
+msgid "USB device connected"
+msgstr "USB 裝置已連接"
+
+msgid "USB device connection timed out"
+msgstr "USB 裝置連接逾時"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "請中斷一個現有的 USB 裝置再連接另一個"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "請重新搜尋；此 USB 裝置已不再以該 ID 分享"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP 需要 Pro 成員資格，並啟用鍵盤、滑鼠和檔案傳輸權限"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP 匯出需要使用中的 Windows 桌面"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP 匯出已無法使用"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP 尚未就緒"
+
+msgid "This USB device is already connected or connecting"
+msgstr "此 USB 裝置已連接或正在連接"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "請等待前一個 USB 裝置完成中斷連接"
+
+msgid "Administrator permission was declined."
+msgstr "系統管理員權限遭拒。"
+
+msgid "Unable to identify the receiving PC."
+msgstr "無法識別接收端電腦。"
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "分享可能仍在啟用中。請查看 USB 裝置清單。"
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "轉送已取消。請確認 USB 分享是否仍啟用。"
+
+msgid "Remote volume"
+msgstr "遠端音量"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "向上捲動"
+
+msgid "Scroll down"
+msgstr "向下捲動"
+
+msgid "Menu"
+msgstr "選單"
+
+msgid "Show"
+msgstr "顯示"
+
+msgid "Absolute mouse mode"
+msgstr "絕對座標滑鼠"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Exit fullscreen"
+msgstr "結束全螢幕"
+
+msgid "Hide log"
+msgstr "隱藏記錄"
+
+msgid "Hide toolbar"
+msgstr "隱藏工具列"
+
+msgid "Keyboard and navigation"
+msgstr "鍵盤和導覽"
+
+msgid "Next"
+msgstr "下一步"
+
+msgid "Previous"
+msgstr "上一步"
+
+msgid "Recent apps"
+msgstr "最近使用的應用程式"
+
+msgid "Refresh Android screen"
+msgstr "重新整理 Android 畫面"
+
+msgid "Show all windows"
+msgstr "顯示所有視窗"
+
+msgid "Source size"
+msgstr "來源大小"
+
+msgid "Stream resolution"
+msgstr "串流解析度"
+
+msgid "Host video total"
+msgstr "主機影片總計"
+
+msgid "Host capture"
+msgstr "主機擷取"
+
+msgid "Host encode"
+msgstr "主機編碼"
+
+msgid "Host video frame time"
+msgstr "主機影片影格時間"
+
+msgid "Client video total"
+msgstr "用戶端影片總計"
+
+msgid "Client decode"
+msgstr "用戶端解碼"
+
+msgid "Client video frame time"
+msgstr "用戶端影片影格時間"
+
+msgid "Network latency"
+msgstr "網路延遲"
+
+msgid "Host audio total"
+msgstr "主機音訊總計"
+
+msgid "Host audio encode"
+msgstr "主機音訊編碼"
+
+msgid "Host audio frame time"
+msgstr "主機音訊影格時間"
+
+msgid "Client audio total"
+msgstr "用戶端音訊總計"
+
+msgid "Client audio decode"
+msgstr "用戶端音訊解碼"
+
+msgid "Client audio frame time"
+msgstr "用戶端音訊影格時間"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk 封包指標"
+
+msgid "Request PDF printing"
+msgstr "要求 PDF 列印"
+
+msgid "Select a PDF to print on {host}"
+msgstr "選取要在 {host} 上列印的 PDF"
+
+msgid "Send to remote printer"
+msgstr "傳送到遠端印表機"
+
+msgid "PDF documents"
+msgstr "PDF 文件"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF 無效或已變更。請選取不超過 256 MiB 的本機 PDF。"
+
+msgid "A PDF print job is already in progress."
+msgstr "已有 PDF 列印工作正在進行。"
+
+msgid "Could not open the PDF chooser."
+msgstr "無法開啟 PDF 選擇器。"
+
+msgid "PDF print request queued."
+msgstr "PDF 列印要求已排入佇列。"
+
+msgid "PDF print request failed."
+msgstr "PDF 列印要求失敗。"
+
+msgid "Remote printing is unavailable for this session."
+msgstr "此工作階段無法使用遠端列印。"
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — 遠端 PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF 已提交到主機列印入口網站。"
+
+msgid "Printing was cancelled on the host."
+msgstr "主機上已取消列印。"
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF 列印提交結果未確認。重試前請檢查主機列印佇列。"
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF 已交給主機列印處理常式。"
+
+msgid "No PDF was selected."
+msgstr "未選取任何 PDF。"
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF 已儲存在主機上。列印尚未開始。"
+
+msgid "Screenshot saved: {filename}"
+msgstr "螢幕截圖已儲存：{filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "螢幕截圖失敗：無法擷取目前影格"
+
+msgid "Could not save the screenshot."
+msgstr "無法儲存螢幕截圖。"
+
+msgid "Could not verify the saved screenshot."
+msgstr "無法驗證已儲存的螢幕截圖。"
+
+msgid "Could not save the screenshot details."
+msgstr "無法儲存螢幕截圖詳細資料。"
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "無法將螢幕截圖複製到剪貼簿。"
+
+msgid "Screenshot copied to clipboard"
+msgstr "螢幕截圖已複製到剪貼簿"
+
+msgid "Could not open the captures folder."
+msgstr "無法開啟擷取資料夾。"
+
+msgid "Captures folder opened"
+msgstr "已開啟擷取資料夾"
+
+msgid "Recording started: {folder}"
+msgstr "已開始錄製：{folder}"
+
+msgid "Recording stopped"
+msgstr "已停止錄製"
+
+msgid "Recording disabled by host policy"
+msgstr "主機原則已停用錄製"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "錄製已停止：超過磁碟額度"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "錄製已停止：無法儲存影格"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "錄製已停止：無法寫入影片檔案"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "遠端輸入無法使用。請檢查此帳戶對 /dev/uinput 的存取權。AirDesk 每 5 秒重試一次。"
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "遠端輸入無法使用。請確認已載入 uinput 模組。AirDesk 每 5 秒重試一次。"
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "遠端輸入無法使用。請檢查對 X11 顯示器的存取權。AirDesk 每 5 秒重試一次。"
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "遠端輸入無法使用。AirDesk 每 5 秒重試一次。"
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "此遠端輸入方式無法使用。請檢查輸入設定和已安裝的版本。"
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "無法傳送此拖放項目：最多選取 256 個路徑有效的檔案。"
+
+msgid "Unable to read the dropped file path."
+msgstr "無法讀取拖放的檔案路徑。"
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "螢幕總覽需要已連線的 Pro 桌面工作階段"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "主機尚未確認螢幕總覽功能"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "無法取得螢幕總覽來源大小"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "請等待先前的螢幕總覽還原其串流"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "請等待目前的顯示器變更完成，再開啟螢幕總覽"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "螢幕總覽串流還原逾時；已保留儲存的設定"
+
+msgid "Monitor overview source request timed out"
+msgstr "螢幕總覽來源要求逾時"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "螢幕總覽串流還原失敗：{detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "螢幕總覽無法還原串流；已保留儲存的設定"
+
+msgid "Monitor overview window is not ready"
+msgstr "螢幕總覽視窗尚未就緒"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "請等待第一個影片影格後再開啟螢幕總覽"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "無法初始化螢幕總覽輸入"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "螢幕總覽串流失敗：{detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "螢幕總覽正在等待主機還原串流"
+
+msgid "No video"
+msgstr "沒有畫面分享"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "畫面分享未獲核准。請中斷所有遠端工作階段，然後重新連線並在這部電腦上允許分享。"
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "畫面分享已結束。請中斷所有遠端工作階段並重新連線，以再次要求分享。"
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "畫面分享要求逾時。請中斷所有遠端工作階段並重新連線後再試一次。"
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "無法使用視窗分享。請確認您的桌面支援分享單一視窗。"
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "無法使用畫面分享。請檢查桌面分享服務，然後中斷所有遠端工作階段並重新連線。"
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "已儲存到 Downloads/AirDesk。剪貼簿未變更。"
+
+msgid "Client GPU display"
+msgstr "用戶端 GPU 顯示"
+
+msgid "Current / limit"
+msgstr "目前／上限"
+
+msgid "Pending data"
+msgstr "待傳送資料"
+
+msgid "In flight"
+msgstr "傳送中"
+
+msgid "Packet loss"
+msgstr "封包遺失"
+
+msgid "Sent / received"
+msgstr "已傳送／已接收"
+
+msgid "Save logs here"
+msgstr "將記錄儲存到這裡"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "無法儲存記錄。請選擇您擁有的私人資料夾。"
+
+msgid "A PDF arrived from the remote computer."
+msgstr "已從遠端電腦收到 PDF。"
+
+msgid "Print on this computer…"
+msgstr "在此電腦上列印…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF 已提交到本機列印入口網站。"
+
+msgid "Local printing was cancelled."
+msgstr "本機列印已取消。"
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "列印提交結果未確認。重試前請檢查本機列印佇列。"
+
+msgid "USB forwarding unavailable"
+msgstr "無法使用 USB 轉送"
+
+msgid "USB list unavailable"
+msgstr "無法取得 USB 清單"
+
+msgid "No local USB devices"
+msgstr "沒有本機 USB 裝置"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "設定 → USB/IP → 安裝 USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "在此電腦上開啟「設定」→「USB/IP」以啟用暫時分享。"
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP 設定失敗。請在「設定」→「USB/IP」中查看狀態。"
+
+msgid "Could not confirm delivery"
+msgstr "無法確認傳送結果"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "再次傳送前，請先檢查遠端電腦的 Downloads/AirDesk。"
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "畫面"
+
+msgid "Screen"
+msgstr "螢幕"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "前"
+
+msgid "Front"
+msgstr "前置"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "後"
+
+msgid "Rear"
+msgstr "後置"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "返回"
+
+msgid "Refresh video"
+msgstr "重新整理影像"
+
+msgid "View only"
+msgstr "僅供檢視"
+
+msgid "Select a text field before typing."
+msgstr "輸入前請先選取文字欄位。"
+
+msgid "Text is sent when committed on your Mac."
+msgstr "文字會在 Mac 上確定後傳送。"
+
+msgid "Two-way transfer limit"
+msgstr "雙向傳輸限制"
+
+msgid "File transfer limit"
+msgstr "檔案傳輸限制"
+
+msgid "Remote printing for this session"
+msgstr "此工作階段的遠端列印"
+
+msgid "Allow automatic local printing"
+msgstr "允許自動本機列印"
+
+msgid "Video source"
+msgstr "影片來源"
+
+msgid "Front camera"
+msgstr "前鏡頭"
+
+msgid "Rear camera"
+msgstr "後鏡頭"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "遠端輸入已暫停。請在主機上返回 Windows 桌面。"
+
+msgid "The Windows desktop is active again."
+msgstr "Windows 桌面已恢復使用中狀態。"
+
+msgid "The stream resolution change got no response."
+msgstr "變更串流解析度的要求沒有回應。"
+
+msgid "Could not change the stream resolution."
+msgstr "無法變更串流解析度。"
+
+msgid "Gamepad mouse mode is on"
+msgstr "遊戲手把滑鼠模式已開啟"
+
+msgid "Gamepad mouse mode is off"
+msgstr "遊戲手把滑鼠模式已關閉"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "無法切換影像。請檢查手機的相機權限與可用性。"
+
+msgid "Reboot PC"
+msgstr "重新開機"
+
+msgid "Restart remote PC"
+msgstr "重新啟動遠端電腦"
+
+msgid "Running tasks will be closed."
+msgstr "執行中的工作將會關閉。"
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "重新啟動期間使用時間仍會持續計算。"
+
+msgid "Restart and reconnect"
+msgstr "重新啟動並重新連線"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC 遠端螢幕"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "要允許遠端使用者在本次工作階段中執行系統管理員命令嗎？"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "請在這部電腦上按一下「允許」，或在其鍵盤上按 F8。Windows 會要求系統管理員核准。"
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "若持續失敗，可能是其中一方的網路不允許直接連線：請嘗試其他網路（例如手機熱點），或在路由器上開啟 IPv6 或 UPnP。"

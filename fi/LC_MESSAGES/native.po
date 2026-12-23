@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Vahvistetaan lähtöä"
+
+msgid "10-bit applied"
+msgstr "10-bittinen käytössä"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Päivitä isäntäsovellus, niin voit käyttää 10-bittistä."
+
+msgid "Checking both devices"
+msgstr "Tarkistetaan molempia laitteita"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Valitse ensin HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Tämä laite ei voi purkaa tai näyttää 10-bittistä kuvaa"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Isäntä ei voi koodata 10-bittistä kuvaa"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bittinen ei ole käytettävissä tässä yhteydessä."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bittistä ei otettu käyttöön · yritä uudelleen valitsemalla."
+
+msgid "Current output: 8-bit"
+msgstr "Nykyinen lähtö: 8-bittinen"
+
+msgid "Waiting for video output"
+msgstr "Odotetaan videolähtöä"
+
+msgid "Active"
+msgstr "Aktiivinen"
+
+msgid "Waiting"
+msgstr "Odotetaan"
+
+msgid "Experimental"
+msgstr "Kokeellinen"
+
+msgid "Upscaling"
+msgstr "Skaalaus"
+
+msgid "Only when window > video size"
+msgstr "Vain kun ikkuna > videon koko"
+
+msgid "Frame interpolation"
+msgstr "Kuvien interpolointi"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Näytön virkistystaajuuden on ylitettävä lähetyksen FPS"
+
+msgid "Up to 2× stream FPS"
+msgstr "Enintään 2× lähetyksen FPS"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Vaatii lähteen, jossa on vähintään 30 FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Odottaa lähes paikallaan pysyvällä näytöllä"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p tai pienempi · 8-bittinen SDR"
+
+msgid "May add display latency."
+msgstr "Voi lisätä näytön viivettä."
+
+msgid "Color format"
+msgstr "Värimuoto"
+
+msgid "Unavailable"
+msgstr "Ei käytettävissä"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 edellyttää laitteistotukea molemmissa päissä."
+
+msgid "Color depth"
+msgstr "Värisyvyys"
+
+msgid "8-bit color"
+msgstr "8-bittinen väri"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bittinen väri (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Tämä näyttö ei voinut käyttää haluamaasi värimuotoa. Vaihdettiin 8-bittiseen 4:2:0-muotoon."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Tämä näyttö suoratoistaa 8-bittisessä 4:2:0-muodossa."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Tähän näyttöön ei voitu vaihtaa 8-bittisessä 4:2:0-muodossa."
+
+msgid "Could not switch to this display."
+msgstr "Tähän näyttöön ei voitu vaihtaa."
+
+msgid "Pending"
+msgstr "Odottaa"
+
+msgid "Applied"
+msgstr "Käytössä"
+
+msgid "Requested"
+msgstr "Pyydetty"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Molemmat laitteet · vain HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Valitse 8-bittinen ennen koodekin tai 4:4:4-asetuksen vaihtamista."
+
+msgid "Receive clipboard files"
+msgstr "Vastaanota leikepöydän tiedostot"
+
+msgid "Connected team members"
+msgstr "Yhdistetyt tiimin jäsenet"
+
+msgid "This connection has no team context"
+msgstr "Tällä yhteydellä ei ole tiimikontekstia"
+
+msgid "No other team members are connected"
+msgstr "Muita tiimin jäseniä ei ole yhdistettynä"
+
+msgid " · Overview"
+msgstr " · Yleiskuva"
+
+msgid "Back"
+msgstr "Takaisin"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Sovita"
+
+msgid "Fit to view"
+msgstr "Sovita näkymään"
+
+msgid "Close"
+msgstr "Sulje"
+
+msgid "Close overview"
+msgstr "Sulje yleiskuva"
+
+msgid "Display"
+msgstr "Näyttö"
+
+msgid " · Waiting"
+msgstr " · Odottaa"
+
+msgid " · View only"
+msgstr " · Vain katselu"
+
+msgid " · Active"
+msgstr " · Aktiivinen"
+
+msgid "Focus  ↗"
+msgstr "Kohdista  ↗"
+
+msgid "Mute remote audio"
+msgstr "Mykistä etä-ääni"
+
+msgid "Unmute remote audio"
+msgstr "Poista etä-äänen mykistys"
+
+msgid "Hide stats"
+msgstr "Piilota tilastot"
+
+msgid "Native resolution"
+msgstr "Natiivitarkkuus"
+
+msgid "Resolution"
+msgstr "Tarkkuus"
+
+msgid "Frame rate"
+msgstr "Kuvataajuus"
+
+msgid "Displays"
+msgstr "Näytöt"
+
+msgid " online"
+msgstr " online"
+
+msgid "Switch here · new window on the right"
+msgstr "Vaihda tähän · uusi ikkuna oikealle"
+
+msgid "Select a display in this window."
+msgstr "Valitse näyttö tähän ikkunaan."
+
+msgid "Monitor overview"
+msgstr "Näyttöjen yleiskuva"
+
+msgid "Add virtual display"
+msgstr "Lisää virtuaalinäyttö"
+
+msgid "Add only"
+msgstr "Vain lisää"
+
+msgid "Add VDD in new window"
+msgstr "Lisää VDD uuteen ikkunaan"
+
+msgid "New window"
+msgstr "Uusi ikkuna"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Valitse tämän yhteyden lisäämän virtuaalinäytön tunnus."
+
+msgid "Remove virtual display"
+msgstr "Poista virtuaalinäyttö"
+
+msgid "Refresh displays"
+msgstr "Päivitä näytöt"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Ylimääräiset näyttöikkunat ovat käytettävissä Prolla."
+
+msgid "Organization & contract"
+msgstr "Organisaatio ja sopimus"
+
+msgid "Devices & team"
+msgstr "Laitteet ja tiimi"
+
+msgid "My account"
+msgstr "Oma tili"
+
+msgid "Find USB devices"
+msgstr "Etsi USB-laitteita"
+
+msgid "Exported on this PC"
+msgstr "Viety tällä tietokoneella"
+
+msgid "Not available yet"
+msgstr "Ei vielä saatavilla"
+
+msgid "Connected"
+msgstr "Yhdistetty"
+
+msgid "Connecting"
+msgstr "Yhdistetään"
+
+msgid "Connect"
+msgstr "Yhdistä"
+
+msgid "Disconnect USB device"
+msgstr "Katkaise USB-laitteen yhteys"
+
+msgid "Organization"
+msgstr "Organisaatio"
+
+msgid "My computers"
+msgstr "Omat tietokoneet"
+
+msgid "Team computers · members · roles"
+msgstr "Tiimin tietokoneet · jäsenet · roolit"
+
+msgid "Seats · plan · billing"
+msgstr "Paikat · paketti · laskutus"
+
+msgid "Plan & billing"
+msgstr "Paketti ja laskutus"
+
+msgid "Available with Pro"
+msgstr "Käytettävissä Prolla"
+
+msgid "Multiple display windows"
+msgstr "Useita näyttöikkunoita"
+
+msgid "4:4:4 color"
+msgstr "4:4:4-väri"
+
+msgid "Screen recording"
+msgstr "Näytön tallennus"
+
+msgid "Explore Pro"
+msgstr "Tutustu Prohon"
+
+msgid "Available with Teams"
+msgstr "Käytettävissä Teamsillä"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · tiimin hallinta"
+
+msgid "Contract support"
+msgstr "Sopimustuki"
+
+msgid "Deployment & support"
+msgstr "Käyttöönotto ja tuki"
+
+msgid "Support is subject to your contract."
+msgstr "Tuki määräytyy sopimuksesi mukaan."
+
+msgid "Send shortcut"
+msgstr "Lähetä pikanäppäin"
+
+msgid "Task Manager"
+msgstr "Tehtävienhallinta"
+
+msgid "More tools"
+msgstr "Lisää työkaluja"
+
+msgid "Show log"
+msgstr "Näytä loki"
+
+msgid "Open captures folder"
+msgstr "Avaa kaappauskansio"
+
+msgid "Video codec"
+msgstr "Videokoodekki"
+
+msgid "Statistics fields"
+msgstr "Tilastokentät"
+
+msgid "On"
+msgstr "Päällä"
+
+msgid "Off"
+msgstr "Pois"
+
+msgid "Quick settings"
+msgstr "Pika-asetukset"
+
+msgid "2× interpolated"
+msgstr "2× interpoloitu"
+
+msgid "Custom"
+msgstr "Mukautettu"
+
+msgid "Native sends the display's original pixels."
+msgstr "Natiivi lähettää näytön alkuperäiset pikselit."
+
+msgid "Bitrate limit"
+msgstr "Bittinopeuden yläraja"
+
+msgid "Clipboard transfer rate"
+msgstr "Leikepöydän siirtonopeus"
+
+msgid "Video quality"
+msgstr "Videon laatu"
+
+msgid "Bitrate"
+msgstr "Bittinopeus"
+
+msgid "Input & audio"
+msgstr "Syöte ja ääni"
+
+msgid "Mouse mode"
+msgstr "Hiiritila"
+
+msgid "Absolute"
+msgstr "Absoluuttinen"
+
+msgid "Relative"
+msgstr "Suhteellinen"
+
+msgid "Muted"
+msgstr "Mykistetty"
+
+msgid "Open"
+msgstr "Avaa"
+
+msgid "Privacy mode"
+msgstr "Yksityisyystila"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Piilota isännän näyttö · paikallinen syöte sallittu"
+
+msgid "Hide host screen · block local input"
+msgstr "Piilota isännän näyttö · estä paikallinen syöte"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Paikallinen vapautus: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Leikepöydän tiedostojen jakaminen"
+
+msgid "Send clipboard files"
+msgstr "Lähetä leikepöydän tiedostot"
+
+msgid "File transfer list"
+msgstr "Tiedostonsiirtoluettelo"
+
+msgid "File transfer rate"
+msgstr "Tiedostojen siirtonopeus"
+
+msgid "Capture & statistics"
+msgstr "Kaappaus ja tilastot"
+
+msgid "Stop recording"
+msgstr "Lopeta tallennus"
+
+msgid "Record screen"
+msgstr "Tallenna näyttö"
+
+msgid "Copy screen"
+msgstr "Kopioi näyttö"
+
+msgid "Capture screen"
+msgstr "Kaappaa näyttö"
+
+msgid "Hide statistics"
+msgstr "Piilota tilastot"
+
+msgid "Show statistics"
+msgstr "Näytä tilastot"
+
+msgid "More tools · statistics fields"
+msgstr "Lisää työkaluja · tilastokentät"
+
+msgid "Fullscreen"
+msgstr "Koko näyttö"
+
+msgid "Disconnect"
+msgstr "Katkaise yhteys"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Pois"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Pro-jäsenyys vaaditaan yli 1080p:n tarkkuuksiin, yli 60 FPS:n kuvataajuuksiin ja 4:4:4-muotoon"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Selainta ei voitu avata. Yritä turvallisuustarkistuspainiketta uudelleen."
+
+msgid "Could not open browser. URL: "
+msgstr "Selainta ei voitu avata. URL: "
+
+msgid "Connected computer"
+msgstr "Yhdistetty tietokone"
+
+msgid "Terminal"
+msgstr "Pääte"
+
+msgid "File explorer"
+msgstr "Resurssienhallinta"
+
+msgid "Remote automation"
+msgstr "Etäautomaatio"
+
+msgid "Remote tools"
+msgstr "Etätyökalut"
+
+msgid "Default display"
+msgstr "Oletusnäyttö"
+
+msgid "Display "
+msgstr "Näyttö "
+
+msgid " · Connected"
+msgstr " · Yhdistetty"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Odotetaan, että Windowsin isäntäpalvelu rekisteröi tämän tietokoneen."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Tämän tietokoneen jakoasetusta ei voitu tallentaa."
+
+msgid "Could not save debug mode."
+msgstr "Virheenkorjaustilaa ei voitu tallentaa."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Sovelluksen kieltä ei voitu tallentaa. Yritä uudelleen."
+
+msgid "Auto (account)"
+msgstr "Auto (tili)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Isännän pikanäppäimet eivät ole käytettävissä. Katkaise saapuvat etäyhteydet valitsemalla Lopeta jakaminen."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Isännän pikanäppäimet eivät ole käytettävissä. Kokeile toista näppäinyhdistelmää tai tarkista järjestelmän käyttöoikeudet."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Pikanäppäimen kaappausta ei voitu aloittaa. Yritä uudelleen."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Tiedostonsiirto on jo käynnissä. Yritä uudelleen, kun se on valmis."
+
+msgid "Failed stage: "
+msgstr "Epäonnistunut vaihe: "
+
+msgid "Reason: "
+msgstr "Syy: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Prosessi ei ilmoittanut tarkempaa syytä."
+
+msgid "Next step: "
+msgstr "Seuraava vaihe: "
+
+msgid "Error code: "
+msgstr "Virhekoodi: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Tämä tietokone on vain isäntänä -tilassa, koska lähtevää etäkäyttöä ei ole ollut 30 päivään. Kirjaudu tässä uudelleen, niin voit yhdistää muihin tietokoneisiin. Saapuvat yhteydet ovat edelleen käytettävissä."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Tallennekansiota ei voitu avata: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Etäasetukset ovat virheelliset"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Asetusmuutosta ei voitu lähettää joihinkin etäikkunoihin"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Etäikkunoiden asetukset täsmäävät: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Etäikkunoiden asetukset hylättiin: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Etäikkunan bittinopeuden käyttöönottoa ei voitu vahvistaa: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Isäntä otti käyttöön eri bittinopeusrajan: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Vahvistetaan etäikkunoiden asetuksia: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Etäikkunoiden asetukset täsmäävät: {counts} — täsmäämättömät ikkunat odottavat, ne on hylätty tai ne on yhdistettävä uudelleen. Kunkin työkalurivi näyttää sen nykyiset arvot"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Kahden näytön yhteydet ovat käytettävissä Pro-paketissa tai korkeammassa"
+
+msgid "Could not read network adapters."
+msgstr "Verkkosovittimia ei voitu lukea."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Järjestelmänvalvojan lupa vaaditaan. Yritä Salli-toimintoa uudelleen."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Etäkäynnistys valmis · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe wake voi olla otettava käyttöön myös BIOS/UEFI-asetuksissa."
+
+msgid "Install link sent to your account email."
+msgstr "Asennuslinkki lähetetty tilisi sähköpostiin."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Asennuslinkkiä ei voitu lähettää. Yritä myöhemmin uudelleen."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Valintaasi ei voitu tallentaa. Raportointia ei otettu käyttöön. Yritä uudelleen."
+
+msgid "Could not open browser: {url}"
+msgstr "Selainta ei voitu avata: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Salli AirDeskille Käyttöapu-käyttöoikeus macOS:n Asetuksissa, niin voit käyttää isännän pikanäppäimiä."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS-isännän pikanäppäimet tukevat toimintonäppäimiä F1–F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Isännän pikanäppäimiä ei voitu rekisteröidä. Tarkista käyttöjärjestelmän käyttöoikeudet ja yritä uudelleen."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Tämä pikanäppäin on jo käytössä. Valitse toinen näppäinyhdistelmä."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Käyttöjärjestelmä varaa tämän pikanäppäimen. Valitse toinen näppäinyhdistelmä."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Pikanäppäinasetuksia ei voitu tallentaa. Yritä uudelleen."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Käytä näppäimen kanssa Ctrl-, Alt- tai Meta-näppäintä."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Tätä pikanäppäintä ei voitu ottaa käyttöön. Valitse toinen näppäinyhdistelmä."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Edellisen näytön siivous on jumissa. Uudet näyttöyhteydet eivät ole tilapäisesti käytettävissä; syöte- ja pääteistunnot ovat edelleen käytettävissä."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Toimintoa ei voitu suorittaa. Tarkista yhteys ja järjestelmän käyttöoikeudet ja yritä uudelleen."
+
+msgid "Authenticated user"
+msgstr "Todennettu käyttäjä"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Etäyhteys"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk-etäkäyttö on alkanut."
+
+msgid "A remote connection has started."
+msgstr "Etäyhteys on alkanut."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Voit lopettaa kaikki etäyhteydet painamalla tällä tietokoneella {shortcut}."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Tietokone: {computer}\nKäyttäjä: {account}"
+
+msgid "Dismiss"
+msgstr "Sulje"
+
+msgid "Restart"
+msgstr "Käynnistä uudelleen"
+
+msgid "Start when the computer starts"
+msgstr "Käynnistä tietokoneen käynnistyessä"
+
+msgid "Quit"
+msgstr "Lopeta"
+
+msgid "Turn off host service"
+msgstr "Poista isäntäpalvelu käytöstä"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Isäntä käynnissä"
+
+msgid "Choose up to 16 files per send."
+msgstr "Valitse enintään 16 tiedostoa lähetystä kohti."
+
+msgid "Loading…"
+msgstr "Ladataan…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Käytä kelvollista nimeä, jossa ei ole merkkejä / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Avaa ensin kansio."
+
+msgid "There is nothing to send here."
+msgstr "Täällä ei ole mitään lähetettävää."
+
+msgid "Created"
+msgstr "Luotu"
+
+msgid "Renamed"
+msgstr "Nimetty uudelleen"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Tätä sijaintia ei voitu ladata. Tarkista polku ja isännän käyttöoikeudet."
+
+msgid "Preparing files…"
+msgstr "Valmistellaan tiedostoja…"
+
+msgid "Preparing download…"
+msgstr "Valmistellaan latausta…"
+
+msgid "Downloading…"
+msgstr "Ladataan…"
+
+msgid "File sent"
+msgstr "Tiedosto lähetetty"
+
+msgid "Transfer skipped"
+msgstr "Siirto ohitettu"
+
+msgid "The source and destination are the same item."
+msgstr "Lähde ja kohde ovat sama kohde."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Kansion metatiedot ylittävät 16 MiB. Lähetä pienempinä ryhminä."
+
+msgid "There is not enough free space at the destination."
+msgstr "Kohteessa ei ole tarpeeksi vapaata tilaa."
+
+msgid "Available space unknown"
+msgstr "Vapaa tila ei tiedossa"
+
+msgid "free"
+msgstr "vapaana"
+
+msgid "Download complete"
+msgstr "Lataus valmis"
+
+msgid "Cancelling…"
+msgstr "Peruutetaan…"
+
+msgid "Transfer cancelled"
+msgstr "Siirto peruutettu"
+
+msgid "Connection ended"
+msgstr "Yhteys päättyi"
+
+msgid "Folder"
+msgstr "Kansio"
+
+msgid "File"
+msgstr "Tiedosto"
+
+msgid "Quick access"
+msgstr "Pikakäyttö"
+
+msgid "Use a shorter file name filter."
+msgstr "Käytä lyhyempää tiedostonimen suodatinta."
+
+msgid "Home"
+msgstr "Etusivu"
+
+msgid "Desktop"
+msgstr "Työpöytä"
+
+msgid "Documents"
+msgstr "Tiedostot"
+
+msgid "Downloads"
+msgstr "Ladatut tiedostot"
+
+msgid "Pictures"
+msgstr "Kuvat"
+
+msgid "Music"
+msgstr "Musiikki"
+
+msgid "Videos"
+msgstr "Videot"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Samanniminen tiedosto on jo olemassa. Valitse toinen nimi."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Tiedostojen käyttö ei ole mahdollista. Tarkista isännän käyttöoikeudet ja avaa istunto uudelleen."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Tämän kansion käyttö estettiin. Salli tiedostojen käyttö isännällä ja yritä uudelleen."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Lähde muuttui siirron aikana. Lähetä se uudelleen."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Päivitä AirDesk molemmissa laitteissa, niin tiedostonsiirrot voidaan vahvistaa."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Tiedoston vahvistus epäonnistui. Kohdetta ei korvattu; yritä uudelleen."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Tiedostoa ei voitu lukea vahvistusta varten. Tarkista käyttöoikeus ja yritä uudelleen."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Isäntä ei vahvistanut tiedostojen käyttöä. Päivitä molemmat tietokoneet ja tarkista isännän käyttöoikeudet."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Symbolisia linkkejä ei tueta. Valitse alkuperäinen kansio."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Tiedostonsiirto epäonnistui. Tarkista sijainti, käyttöoikeudet ja vapaa tila."
+
+msgid "Original preserved at: {detail}"
+msgstr "Alkuperäinen säilytetty sijainnissa: {detail}"
+
+msgid "Sending {name}"
+msgstr "Lähetetään: {name}"
+
+msgid "Attention"
+msgstr "Huomio"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Syöte ylittää 16 KiB, eikä sitä lähetetty."
+
+msgid "Closing"
+msgstr "Suljetaan"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Pääteikkunaa ei voitu alustaa."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Syötettä ei lisätty jonoon. Sulje istunto ja avaa se uudelleen."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Päätteen kokoa ei voitu lähettää. Sulje istunto ja avaa se uudelleen."
+
+msgid "Unable to send terminal response."
+msgstr "Päätteen vastausta ei voitu lähettää."
+
+msgid "Unable to process terminal output."
+msgstr "Päätteen tulostetta ei voitu käsitellä."
+
+msgid "Too many terminal responses."
+msgstr "Liian monta päätteen vastausta."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Ota etäpääte käyttöön isännän asetuksissa."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Tällä yhteydellä ei ole oikeutta käyttää etäpäätettä."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Etäpäätteen käyttö poistettiin käytöstä isännällä. Tarkista sen asetukset."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Isäntäpääte päättyi. Sulje tämä ikkuna ja avaa se uudelleen."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Syöte on voitu toimittaa osittain. Tarkista tuloste ja avaa istunto uudelleen; älä lähetä komentoa sokeasti uudelleen."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Päätevirhe. Sulje istunto ja avaa se uudelleen."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Päätteen tulostetta katosi. Sulje istunto ja avaa se uudelleen."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Päätteen koon muutosta ei voitu vahvistaa."
+
+msgid "Connection ended."
+msgstr "Yhteys päättyi."
+
+msgid "Terminal closed."
+msgstr "Pääte suljettu."
+
+msgid "Terminal communication error."
+msgstr "Päätteen tiedonsiirtovirhe."
+
+msgid "Terminal connection was lost."
+msgstr "Päätteen yhteys katkesi."
+
+msgid "Switch windows"
+msgstr "Vaihda ikkunaa"
+
+msgid "Privacy"
+msgstr "Yksityisyys"
+
+msgid "Two-way file transfer rate"
+msgstr "Kaksisuuntainen tiedostojen siirtonopeus"
+
+msgid "Toolbar command"
+msgstr "Työkalurivin komento"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Yksityisyysnäytön peiton tilaa ei voitu vahvistaa. Yritä poistaa se käytöstä uudelleen."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Yksityisyystila päällä: isännän näyttö on piilotettu. Paikallinen syöte on sallittu"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Yksityisyystila pois: isännän näyttö on palautettu"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Yksityisyystila päällä: isännän näyttö ja paikallinen syöte on suojattu"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Yksityisyystila pois: isännän näyttö ja syöte on palautettu"
+
+msgid "{action} applied"
+msgstr "{action} otettu käyttöön"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: pyyntö lähetetty Windows-palveluun"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Yksityisyystila on toisen etäyhteyden käytössä tai sitä ollaan vapauttamassa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: edellistä komentoa käsitellään vielä. Yritä hetken kuluttua uudelleen"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Yksityisyystila on käytettävissä Pro-tilillä"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: isäntä ei tue tätä nykyisessä ympäristössään"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del epäonnistui: tarkista isännän AirdeskService ja Windowsin ohjelmallisen SAS:n käytäntö, joka sallii palvelut"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: käyttöönotto isännällä epäonnistui (tarkista isännän loki)"
+
+msgid "Privacy mode is on"
+msgstr "Yksityisyystila on päällä"
+
+msgid "Privacy mode is off"
+msgstr "Yksityisyystila on pois"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: komennon lähettäminen epäonnistui"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: odotetaan isäntää"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ei vastausta isännältä. Tarkista isännän päivitys ja yhteys (käyttöönottoa ei ole vahvistettu)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Tallennettua näyttötilaa ei voitu ottaa käyttöön; näyttö avataan sen nykyisessä tilassa"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Isännän näyttötilan muutos epäonnistui: tarkista tuetut tarkkuudet ja virkistystaajuudet"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Internet-reitillä lähetyksen nopeus on {fps} FPS, ja se näytetään 240 FPS:nä 2x-interpoloinnilla."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS on käytettävissä vain paikallisverkon (LAN) yhteydessä; lähetyksen nopeus on {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Tämän näytön taajuus on {hz} Hz; lähetyksen nopeus on {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Näytön vaihtoon ei saatu vastausta, joten tarkkuuden muutos peruutettiin. Valitse se uudelleen"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Valitse 8-bittinen väri ja odota vahvistusta ennen koodekin, 4:4:4-asetuksen tai dekooderin vaihtamista."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Ohjelmistodekooderi ei ole käytettävissä tämän renderöijän kanssa"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Renderöijän muutokset otetaan käyttöön uudelleenyhdistämisen jälkeen"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Renderöijän {renderer} muutos otetaan käyttöön uudelleenyhdistämisen jälkeen"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Laitteistokoodaus ei ole käytettävissä, joten koodaus siirrettiin suorittimelle."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Virtuaalinäyttöä ei voitu aktivoida. Valitse kohdassa Asetukset > Näytöt Lisää näyttö."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD:tä ei ole asennettu etätietokoneelle. Sen näyttö näytetään GDI-kaappauksella."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Etätietokoneen AirDeskVDD ei ole käytettävissä. Sen näyttö näytetään GDI-kaappauksella."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD:tä ei ole asennettu etätietokoneelle"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Etätietokone ei tue virtuaalinäyttöjä"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Etätietokoneen virtuaalinäyttöä ei voitu muuttaa"
+
+msgid "Relative mouse mode"
+msgstr "Suhteellinen hiiritila"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: vaihda absoluuttiseen tilaan"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ei käytettävissä)"
+
+msgid "Custom {size}"
+msgstr "Mukautettu {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Oletus"
+
+msgid "Display {index}"
+msgstr "Näyttö {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Lähetetään leikepöytää... {percent} %"
+
+msgid "No video signal"
+msgstr "Ei videosignaalia"
+
+msgid "Unlimited"
+msgstr "Rajoittamaton"
+
+msgid "Connecting..."
+msgstr "Yhdistetään..."
+
+msgid "Host blocked this screen"
+msgstr "Isäntä esti tämän näytön"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Nykyinen kaappauspolku ei tue paikallista yksityisyystilaa"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Yksityisyystilaa vapautetaan. Yritä hetken kuluttua uudelleen"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Yksityisyystilan käyttöönotto aikakatkaistiin tai peruutettiin"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Ei-tuettu tiedostonimi: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Siirtotunnistetta ei voitu luoda"
+
+msgid "File transfer encryption is not supported"
+msgstr "Tiedostonsiirron salausta ei tueta"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256:n alustus epäonnistui"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256:ta ei tueta"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256-laskenta epäonnistui"
+
+msgid "Not a valid absolute file path"
+msgstr "Ei kelvollinen absoluuttinen tiedostopolku"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Symbolisia linkkejä ja linkitettyjä kansioita ei voi siirtää"
+
+msgid "Could not read the file"
+msgstr "Tiedostoa ei voitu lukea"
+
+msgid "The file changed during the transfer"
+msgstr "Tiedosto muuttui siirron aikana"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Sama siirto on käynnissä toisessa yhteydessä"
+
+msgid "The file list is too large or empty"
+msgstr "Tiedostoluettelo on liian suuri tai tyhjä"
+
+msgid "Invalid file size"
+msgstr "Virheellinen tiedostokoko"
+
+msgid "The file is too large"
+msgstr "Tiedosto on liian suuri"
+
+msgid "Invalid file information"
+msgstr "Virheelliset tiedostotiedot"
+
+msgid "The total file size is too large"
+msgstr "Tiedostojen kokonaiskoko on liian suuri"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Päällekkäisiä tiedostonimiä tai vain kirjainkooltaan eroavia nimiä"
+
+msgid "Invalid folder structure"
+msgstr "Virheellinen kansiorakenne"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Yhteys suljettiin tai tiedostonsiirto ei ole sallittu"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Tiedostonsiirto peruutettu. Jatka lähettämällä uudelleen"
+
+msgid "Could not create a file transfer packet"
+msgstr "Tiedostonsiirtopakettia ei voitu luoda"
+
+msgid "No file transfer path is available"
+msgstr "Tiedostonsiirtopolkua ei ole käytettävissä"
+
+msgid "The file transfer path is not responding"
+msgstr "Tiedostonsiirtopolku ei vastaa"
+
+msgid "File reception cancelled"
+msgstr "Tiedoston vastaanotto peruutettu"
+
+msgid "The other PC could not save the file"
+msgstr "Toinen tietokone ei voinut tallentaa tiedostoa"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Vastaanoton vahvistuksen odottaminen toiselta tietokoneelta lopetettiin. Jatka lähettämällä uudelleen"
+
+msgid "Could not save the received file to disk"
+msgstr "Vastaanotettua tiedostoa ei voitu tallentaa levylle"
+
+msgid "The file list is nested too deeply"
+msgstr "Tiedostoluettelossa on liian monta sisäkkäistä tasoa"
+
+msgid "Invalid recovery identifier"
+msgstr "Virheellinen palautustunniste"
+
+msgid "The saved transfer information does not match"
+msgstr "Tallennetut siirtotiedot eivät täsmää"
+
+msgid "Could not save the resume information"
+msgstr "Jatkamistietoja ei voitu tallentaa"
+
+msgid "Invalid partial file"
+msgstr "Virheellinen osittainen tiedosto"
+
+msgid "Invalid file index"
+msgstr "Virheellinen tiedostoindeksi"
+
+msgid "The file receive position does not match"
+msgstr "Tiedoston vastaanottokohta ei täsmää"
+
+msgid "Could not open the partial file"
+msgstr "Osittaista tiedostoa ei voitu avata"
+
+msgid "Could not save the received file"
+msgstr "Vastaanotettua tiedostoa ei voitu tallentaa"
+
+msgid "Could not save an empty file"
+msgstr "Tyhjää tiedostoa ei voitu tallentaa"
+
+msgid "The file did not arrive completely"
+msgstr "Tiedosto ei saapunut kokonaan"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Tiedoston vahvistus epäonnistui. Palauta lähettämällä uudelleen"
+
+msgid "The file list has not been verified yet"
+msgstr "Tiedostoluetteloa ei ole vielä vahvistettu"
+
+msgid "Some files are incomplete"
+msgstr "Osa tiedostoista on keskeneräisiä"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Tällä tietokoneella on jo tiedosto, jonka nimi tulkitaan samaksi"
+
+msgid "Could not create the received folder"
+msgstr "Vastaanotettujen kansiota ei voitu luoda"
+
+msgid "Could not publish the received file"
+msgstr "Vastaanotettua tiedostoa ei voitu julkaista"
+
+msgid "Could not deliver the received files"
+msgstr "Vastaanotettuja tiedostoja ei voitu toimittaa"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Vastaanotettuja tiedostoja ei voitu asettaa leikepöydälle"
+
+msgid "Another file transfer is in progress"
+msgstr "Toinen tiedostonsiirto on käynnissä"
+
+msgid "The file list size or order is invalid"
+msgstr "Tiedostoluettelon koko tai järjestys on virheellinen"
+
+msgid "Duplicate file list"
+msgstr "Päällekkäinen tiedostoluettelo"
+
+msgid "Invalid restart request"
+msgstr "Virheellinen uudelleenaloituspyyntö"
+
+msgid "Could not reset the partial file"
+msgstr "Osittaista tiedostoa ei voitu nollata"
+
+msgid "Invalid save confirmation position"
+msgstr "Virheellinen tallennuksen vahvistuskohta"
+
+msgid "Unsupported file transfer request"
+msgstr "Ei-tuettu tiedostonsiirtopyyntö"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Tiedostojen vastaanottojono on täynnä. Jatka lähettämällä uudelleen"
+
+msgid "Could not save the recovery identifier"
+msgstr "Palautustunnistetta ei voitu tallentaa"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Tallennettu palautustunniste on virheellinen"
+
+msgid "A file transfer is already in progress"
+msgstr "Tiedostonsiirto on jo käynnissä"
+
+msgid "The file list is too large"
+msgstr "Tiedostoluettelo on liian suuri"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Vain tavallisia tiedostoja ja kansioita voi siirtää"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Enintään 10 000 tiedostoa ja kansiota voi siirtää"
+
+msgid "The source folder path changed"
+msgstr "Lähdekansion polku muuttui"
+
+msgid "Unsupported source name"
+msgstr "Ei-tuettu lähteen nimi"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Toinen tietokone ilmoitti virheellisen jatkamiskohdan"
+
+msgid "Could not open the file to send"
+msgstr "Lähetettävää tiedostoa ei voitu avata"
+
+msgid "Invalid save confirmation response"
+msgstr "Virheellinen tallennuksen vahvistusvastaus"
+
+msgid "File transfer cancelled"
+msgstr "Tiedostonsiirto peruutettiin"
+
+msgid "Invalid file save confirmation response"
+msgstr "Virheellinen tiedoston tallennuksen vahvistusvastaus"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Päivitä sovellus uusimpaan versioon molemmissa tietokoneissa, niin voit siirtää kansioita"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Yli 10 tiedostoa. Ne kannattaa pakata ZIP-tiedostoksi ennen lähettämistä. Valittu: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Tallennettu {count} tiedostoa/kansiota · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Lähetetään tiedostoja…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Tiedostot lähetetty. Vanhemmat vastapäät eivät ehkä vahvista tallennusta · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Tiedostonsiirtoa ei aloitettu. Tarkista, että tiedostot on kopioitu isännällä."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Tiedostoja ei löytynyt. Kopioi tiedostot isännällä ja yritä uudelleen."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Isännän leikepöytää ei voitu lukea. Kopioi tiedostot uudelleen ja yritä uudelleen."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Isäntä ei päässyt käsiksi kopioituihin tiedostoihin. Tarkista tiedostojen käyttöoikeudet."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Valitse enintään 256 tiedostoa tai kansiota siirtoa kohti."
+
+msgid "Sign in on the host and try again."
+msgstr "Kirjaudu sisään isännällä ja yritä uudelleen."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Isäntä ei voinut aloittaa tiedostonsiirtoa. Yritä uudelleen."
+
+msgid "Requested clipboard files from the host"
+msgstr "Leikepöydän tiedostoja pyydetty isännältä"
+
+msgid "Could not request clipboard files"
+msgstr "Leikepöydän tiedostoja ei voitu pyytää"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Leikepöydän voi lähettää vain yhdistettyyn etätietokoneeseen"
+
+msgid "The file transfer connection was closed"
+msgstr "Tiedostonsiirtoyhteys suljettiin"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Toinen tietokone ei tue kansioiden siirtoa. Valitse Lähetä ZIP-tiedostona."
+
+msgid "Files received. Ready to paste"
+msgstr "Tiedostot vastaanotettu. Valmiina liitettäväksi"
+
+msgid "Verifying received files…"
+msgstr "Vahvistetaan vastaanotettuja tiedostoja…"
+
+msgid "Receiving files…"
+msgstr "Vastaanotetaan tiedostoja…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Vahvistetaan tallennusta etätietokoneella… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Avaa kansio"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Näytön tallennus edellyttää Prota tai korkeampaa"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Yksityisyysyhteyden tarkistus aikakatkaistiin"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Yksityisyystila poistettiin käytöstä paikallisesti"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Yksityisyysnäytön peittoa ei voitu ottaa käyttöön. Windows-virhe: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Yksityisyysnäytön peiton poistamista ei voitu vahvistaa"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Yksityisyysnäytön peiton poistamista ei voitu vahvistaa: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Yksityisyystila on käytettävissä, kun jaetaan Windows-palvelun kautta"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Tämä isännän käyttöjärjestelmä ei tue paikallisen näytön yksityisyystilaa"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Yksityisyysyhteys vanheni, joten näytön peitto poistettiin"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Yksityisyystila poistettiin käytöstä, koska näytön peittoa ei voitu jättää kaappauksen ulkopuolelle"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Näytön peitolle ei ole käytettävissä näyttöä"
+
+msgid "Could not create the screen cover window"
+msgstr "Näytön peittoikkunaa ei voitu luoda"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Kirjautumisistunto muuttui, joten näytön peitto poistettiin"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Näyttökokoonpano muuttui, joten näytön peitto poistettiin"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk-yksityisyystila\nVain näyttö piilotettu · näppäimistö- ja hiirisyöte sallittu\nPoista käytöstä kytkemällä yksityisyystila pois etätyökaluriviltä"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del on käytettävissä vain AirdeskServicen omistamilla isännillä"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windowsin ohjelmallisen SAS:n käytännön on sallittava palvelut"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del on tuettu vain Windows-palveluisännillä"
+
+msgid "Allow remote file access"
+msgstr "Salli tiedostojen etäkäyttö"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ei päässyt näihin: {folders}. Salli nämä kansiot kohdassa Järjestelmäasetukset → Tietosuoja ja turvallisuus → Tiedostot ja kansiot. Pääteyhteys pysyy käytössä; tiedostojen selaus ja komennot voivat käyttää vain sallimiasi sijainteja. Täysi levyn käyttöoikeus on valinnainen muita suojattuja sijainteja varten, ja sinun on otettava se itse käyttöön Järjestelmäasetuksissa."
+
+msgid "Files & Folders settings"
+msgstr "Tiedostot ja kansiot -asetukset"
+
+msgid "Later"
+msgstr "Myöhemmin"
+
+msgid "Full Disk Access settings"
+msgstr "Täyden levyn käyttöoikeuden asetukset"
+
+msgid "Permission needed for file transfer"
+msgstr "Tiedostonsiirto tarvitsee käyttöoikeuden"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk lähettää ja vastaanottaa tiedostoja Ladatut tiedostot -kansion (Downloads/AirDesk) kautta. Salli AirDeskille Ladatut tiedostot kohdassa Järjestelmäasetukset → Tietosuoja ja turvallisuus → Tiedostot ja kansiot."
+
+msgid "Open settings"
+msgstr "Avaa asetukset"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Ilmoita tämä koodi, epäonnistunut vaihe ja tarkempi syy."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Tarkista kirjautumistietosi ja kirjaudu uudelleen."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Tarkista isännän käyttöoikeus-, taso- ja hyväksyntäasetukset sen omistajan kanssa."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Tarkista API-vastaus ja yhteys AirDesk-palvelimeen ja yritä uudelleen."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Päivitä tietokoneluettelo ja tarkista, että isäntä on online-tilassa ja jakaa."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Pyydä isännän omistajaa tarkistamaan yhteyspyyntö ja yritä uudelleen."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Yritä uudelleen, kun isännän omistaja on paikalla hyväksymässä pyynnön."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Kirjaa vastauksen syy ja tarkista, että sovelluksen ja palvelimen versiot ovat yhteensopivat."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Avaa sähköpostiin tullut vahvistuslinkki tällä tietokoneella samassa verkossa ja kirjaudu sitten uudelleen. Linkki on voimassa 15 minuuttia."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Vahvistusviestiä ei voitu lähettää. Odota hetki ja kirjaudu uudelleen."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Kirjaudu tällä tietokoneella uudelleen, niin voit yhdistää muihin tietokoneisiin. Saapuvat yhteydet ovat edelleen käytettävissä."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Kirjautumisesi on vanhentunut. Kirjaudu uudelleen."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Tarkista tämän tietokoneen päivämäärä ja aika, synkronoi järjestelmän kello ja yritä sitten uudelleen."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Tarkista LAN-etsintä ja STUN/NAT-havainnot molemmilla tietokoneilla. Pelkkä STUN-virhe ei todista, että UDP on estetty."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Tarkista isäntä, reitti ja sovelluskohtaiset UDP-palomuurisäännöt molemmilla tietokoneilla."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Suora UDP-yhteysyritys aikakatkaistiin punch-koettimien jälkeen. Yritä uudelleen ja vertaa molempien laitteiden yhteyslokeja ja verkkoasetuksia. Aikakatkaisu ei kerro sen syytä eikä siitä vastaavaa laitetta."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Tarkista molempien osapuolten kättely- ja identiteettilokit ja yritä uudelleen."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Varmista isännän identiteetti ja istunnon valtuutus. Älä ohita varmenteen tarkistusta."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Tarkista, mikä paikallinen prosessi käyttää pyydettyä UDP-porttia, ja yritä uudelleen vapaalla portilla."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Tarkista, pysähtyikö isäntä tai muuttuiko jompikumpi verkko, ja yhdistä sitten uudelleen."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Etäistunnon valtuutus vanheni tai peruttiin. Yhdistä uudelleen, niin käyttöoikeus vahvistetaan."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Tarkista asiakkaan GPU-ajuri ja renderöinnin tausta tarkemmasta syystä."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Tarkista asiakkaan koodekkiympäristö ja GPU-tuki; kokeile tuettua koodekkia ja pikselimuotoa."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Tarkista isännällä valittu näyttö, näytönkaappauksen käyttöoikeus ja kaappaustausta."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Tarkista isännän enkooderiympäristö ja ajuri; yritä uudelleen tuetulla tarkkuudella, koodekilla ja HDR-asetuksilla."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Tarkista isännän VDD-ajuri, näyttötopologia ja ADD/SELECT-kuittaus."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Vertaa isännän kaappaus-, koodaus- ja lähetyslaskureita asiakkaan vastaanottolaskureihin."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Tarkista pakettihävikki sekä ruutujen kokoamisen ja vanhentuneiden ruutujen laskurit asiakkaalla."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Vertaa koottujen ja purettujen ruutujen laskureita ja tutki dekooderin virhe."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Tarkista renderöityjen ruutujen laskurit, asiakasikkuna ja GPU-kuvanesityksen virheet."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Tarkista äänilaitteen valinta, käyttöoikeudet ja kaappaus- tai toistovirhe."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Tarkista syötteen käyttöoikeudet ja isännän vuorovaikutteinen syöteapuohjelma."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Tarkista isännän ViGEmBus-ajuri ja virtuaaliohjaimen yhteyden tulos."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Myönnä syyssä mainittu käyttöoikeus käyttöjärjestelmän asetuksissa ja yritä uudelleen."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Tarkista, että asennettu suoritettava tiedosto ja ajonaikaiset tiedostot ovat käytettävissä."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Kerää lapsiprosessin loki ja kaatumisraportti; viimeisin vaihe on vain havainto."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Tutki viimeisin vaihe ja sen laskurit; tarkista lapsiprosessi ennen uutta yritystä."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Tarkista asetuksen arvo, laitteen tuki ja isännän kuittaus."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Tarkista tallennustila ja AirDeskin tilahakemiston käyttöoikeus."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Tarkista isäntäpalvelun tai -prosessin loki ja epäonnistunut käynnistysosa."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Vaihetta ei ilmoitettu"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Etäikkunan käynnistys"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Kirjautumisen vahvistus"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Isännän haku"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Verkkoreitin etsintä"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Palvelinistunnon valtuutus"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Isännän hyväksyntä"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Isännän identiteetin vahvistus"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Suora UDP-yhteys / suojattu kättely"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Etäikkunan alustus"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Videodekooderin alustus"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Äänen alustus"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Syötteen alustus"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtuaalinäytön valinta"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Ensimmäinen videopaketti"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Videoruudun kokoaminen"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Ensimmäinen purettu ruutu"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Ensimmäisen ruudun esitys"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Suoratoisto"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Lokien lähettäminen edellyttää HTTPS-muotoista API-osoitetta. Tarkista palvelimen määritykset."
+
+msgid "Check your sign-in and try again."
+msgstr "Tarkista kirjautumisesi ja yritä uudelleen."
+
+msgid "Too many reports. Please try again later."
+msgstr "Liian monta raporttia. Yritä myöhemmin uudelleen."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Lähetettävä tiedosto on liian suuri. Sulje tämä ikkuna ja valmistele uusi raportti."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Palvelin ei voinut vahvistaa tätä raporttia tai suostumusversiota. Päivitä sovellus ja yritä uudelleen."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Lokien lähetys ei ole käytettävissä tällä palvelimella. Yritä myöhemmin uudelleen."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Toimitusta ei voitu vahvistaa. Tarkista yhteys ja yritä uudelleen. Raportti on voinut jo saapua."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Sovelluslokeja ei löytynyt. Toista ongelma ja avaa tämä ikkuna uudelleen."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Lokeja ei voitu valmistella. Sulje tämä ikkuna ja yritä uudelleen."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Selainta ei voitu avata. Siirry osoitteeseen {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Pidä kuvaus enintään 1 000 UTF-8-tavun mittaisena."
+
+msgid "Logs exceed the upload limit."
+msgstr "Lokit ylittävät lähetysrajan."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Tukitietoja ei voitu tallentaa.\n\nSiirrä siirrettävä tiedosto tavalliseen kirjoitettavaan kansioon, kuten Työpöydälle, ja suorita se uudelleen. Jos ongelma jatkuu, ilmoita tuelle alla oleva lopetuskoodi."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support on jo käynnissä tästä kansiosta.\n\nPalaa sen avoimeen ikkunaan. Jos haluat käynnistää sen uudelleen, lopeta nykyinen ohjelma kyseisestä ikkunasta ennen kuin suoritat sen uudelleen."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Supportissa tapahtui odottamaton virhe.\n\nSulje tämä ikkuna ja suorita AirDesk Support uudelleen. Jos ongelma jatkuu, ilmoita tuelle alla oleva lopetuskoodi."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Supportia ei voitu käynnistää.\n\nSulje tämä ikkuna, lataa siirrettävä tiedosto uudelleen viralliselta verkkosivustolta ja suorita se. Jos ongelma jatkuu, ilmoita tuelle alla oleva lopetuskoodi."
+
+msgid "Exit code: {code}"
+msgstr "Lopetuskoodi: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Yhteys isäntään on päättynyt"
+
+msgid "Product feature approval is turned off."
+msgstr "Tuoteominaisuuksien hyväksyntä on pois käytöstä."
+
+msgid "Ad · {sponsor}"
+msgstr "Mainos · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Lisätietoja  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Mainos"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Anna 9-numeroinen AirDesk-numero."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numeroa ei löytynyt tai sinulla ei ole oikeutta yhdistää."
+
+msgid "Computer not found."
+msgstr "Tietokonetta ei löytynyt."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Isäntä ei voi lähettää videota tällä kuvataajuudella; nykyinen kuvataajuus säilytetään"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Isäntä ei voi lähettää videota pyydetyllä kuvataajuudella; käytetään matalampaa kuvataajuutta"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Tämä kuvataajuus edellyttää Prota jokaiselta katselijalta; nykyinen kuvataajuus säilytetään"
+
+msgid "Allow AirDesk"
+msgstr "Salli AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Vedä AirDesk luetteloon"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Pudota kuvake Järjestelmäasetusten sovellusluetteloon ja kytke sitten sen kytkin päälle."
+
+msgid "More options"
+msgstr "Lisää valintoja"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto valitsee koodekin, jota molemmat laitteet tukevat laitteistotasolla: HEVC, sitten AV1, sitten H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Pois: näytön virkistystaajuuden on oltava vähintään 2x lähetyksen FPS"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Pois: video on suurempi kuin 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Pois: vaatii 8-bittisen SDR-videon"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Pois: lähetyksen FPS:n on oltava 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "Pois: näytön kello ei ole käytettävissä"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Etätietokone vaihtaa kirjautuneen käyttäjän työpöytään. Yhdistetään uudelleen..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Enintään 4× lähetyksen FPS"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K tai pienempi · 8-bittinen SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Pois: video on suurempi kuin 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Käyttää LS1:tä, kunnes ajuri hyväksyy sen"
+
+msgid "Not allowed on this computer:"
+msgstr "Ei sallittu tällä tietokoneella:"
+
+msgid "keyboard and mouse"
+msgstr "näppäimistö ja hiiri"
+
+msgid "audio"
+msgstr "ääni"
+
+msgid "clipboard"
+msgstr "leikepöytä"
+
+msgid "file transfer"
+msgstr "tiedostonsiirto"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Joitakin kohteita ei voitu poistaa. Päivitä, niin näet, mitä jäi jäljelle."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Kohdetta ei voitu poistaa. Se voi olla avoinna toisessa ohjelmassa."
+
+msgid "This folder has too many items for this action."
+msgstr "Tässä kansiossa on liian monta kohdetta tähän toimintoon."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Päivitä isännän AirDesk, niin voit käyttää tätä toimintoa."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Tämä tiedosto ei ole tekstiä, eikä sitä voi muokata."
+
+msgid "This file's text encoding is not supported."
+msgstr "Tämän tiedoston tekstin koodausta ei tueta."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Yli 64 MiB:n tiedostoja ei voi muokata."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Joitakin merkkejä ei voi tallentaa tämän tiedoston koodauksella."
+
+msgid "Choose a file."
+msgstr "Valitse tiedosto."
+
+msgid "Deleting…"
+msgstr "Poistetaan…"
+
+msgid "Deleted"
+msgstr "Poistettu"
+
+msgid "Deleted {count} items"
+msgstr "Poistettu {count} kohdetta"
+
+msgid "Duplicating…"
+msgstr "Monistetaan…"
+
+msgid "Duplicated as {name}"
+msgstr "Monistettu nimellä {name}"
+
+msgid "Opening…"
+msgstr "Avataan…"
+
+msgid "Saving…"
+msgstr "Tallennetaan…"
+
+msgid "Saved"
+msgstr "Tallennettu"
+
+msgid "Another file operation is running."
+msgstr "Toinen tiedostotoiminto on käynnissä."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Rivi {line}/{lines}, sarake {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Leikkauspuskuri on tyhjä"
+
+msgid "Nothing to undo"
+msgstr "Ei kumottavaa"
+
+msgid "Nothing to redo"
+msgstr "Ei uudelleen tehtävää"
+
+msgid "Not found"
+msgstr "Ei löytynyt"
+
+msgid "Replaced {count} occurrences"
+msgstr "Korvattiin {count} esiintymää"
+
+msgid "Enter a line number"
+msgstr "Anna rivinumero"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Lähetä tiedostoja pudottamalla ne etätietokoneen ruutuun."
+
+msgid "Remote computer"
+msgstr "Etätietokone"
+
+msgid "This computer"
+msgstr "Tämä tietokone"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Järjestelmänvalvojan lupa evättiin. Herätysasetuksia ei muutettu."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ottaa herätysasetuksia vielä käyttöön. Tarkista hetken kuluttua uudelleen."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Herätysasetuksia ei voitu muuttaa. Yritä uudelleen tai ota ne käyttöön Laitehallinnassa."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Järjestelmänvalvojan lupa evättiin. Palvelua ei muutettu."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Lupa evättiin. Käynnistystä kirjautumisen yhteydessä ei muutettu."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk-palvelua ei voitu asentaa. Yritä uudelleen tai asenna AirDesk uudelleen."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk-palvelua ei voitu poistaa. Yritä uudelleen."
+
+msgid "Could not change start on login."
+msgstr "Käynnistystä kirjautumisen yhteydessä ei voitu muuttaa."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk-palvelu asennettu"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk-palvelu poistettu"
+
+msgid "Start on login turned on"
+msgstr "Käynnistys kirjautumisen yhteydessä otettu käyttöön"
+
+msgid "Start on login turned off"
+msgstr "Käynnistys kirjautumisen yhteydessä poistettu käytöstä"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windowsin järjestelmänvalvojan lupa evättiin, joten päivitystä ei asennettu. AirDesk ei kysy uudelleen ennen kuin valitset Yritä uudelleen tai käynnistät AirDeskin uudelleen."
+
+msgid "This computer is already online."
+msgstr "Tämä tietokone on jo online-tilassa."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Herätyspyyntö toimitettu AirDesk-laitteelle. Tarkista tietokoneen tila, kun se on käynnistynyt."
+
+msgid "Last device activity"
+msgstr "Laitteen viimeisin toiminta"
+
+msgid "Remote boot"
+msgstr "Etäkäynnistys"
+
+msgid "Unknown"
+msgstr "Tuntematon"
+
+msgid "{ext} file"
+msgstr "{ext}-tiedosto"
+
+msgid "{count} items"
+msgstr "{count} kohdetta"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} tiedostoa ja {folders} kansiota. Kokonaiskoko: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Etätietokone esti tämän kansion käytön. Salli Macissa AirDesk kyseisellä tietokoneella kohdassa Järjestelmäasetukset → Tietosuoja ja turvallisuus → Tiedostot ja kansiot (tai Täysi levyn käyttöoikeus)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS esti tämän kansion käytön. Salli AirDesk kohdassa Järjestelmäasetukset → Tietosuoja ja turvallisuus → Tiedostot ja kansiot (tai Täysi levyn käyttöoikeus) ja päivitä sitten."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Tämän kansion käyttö estettiin tällä tietokoneella."
+
+msgid "CCTV view"
+msgstr "Valvontakameranäkymä"
+
+msgid "Exit CCTV view"
+msgstr "Poistu valvontakameranäkymästä"
+
+msgid "{count} computers"
+msgstr "{count} tietokonetta"
+
+msgid "USB sharing service unavailable."
+msgstr "USB-jakopalvelu ei ole käytettävissä."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Tarkista tämän tietokoneen USB/IP-viejä."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Tällä tietokoneella ei ole jaettuja USB-laitteita."
+
+msgid "Share a device, then search again."
+msgstr "Jaa laite ja hae sitten uudelleen."
+
+msgid "Shared on this PC"
+msgstr "Jaettu tällä tietokoneella"
+
+msgid "Shared on the remote PC"
+msgstr "Jaettu etätietokoneella"
+
+msgid "Send to remote"
+msgstr "Lähetä etätietokoneelle"
+
+msgid "Use on this PC"
+msgstr "Käytä tällä tietokoneella"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Etä-USB:n vastaanotto ei ole käytettävissä."
+
+msgid "Searching the remote PC…"
+msgstr "Haetaan etätietokoneelta…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Etä-USB-jako ei ole käytettävissä."
+
+msgid "Search to check the remote PC."
+msgstr "Tarkista etätietokone hakemalla."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Etätietokoneella ei ole jaettuja USB-laitteita."
+
+msgid "Other USB devices on this PC"
+msgstr "Tämän tietokoneen muut USB-laitteet"
+
+msgid "This PC"
+msgstr "Tämä tietokone"
+
+msgid "Remote PC"
+msgstr "Etätietokone"
+
+msgid "Searching this PC…"
+msgstr "Haetaan tältä tietokoneelta…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Etätietokoneen muut USB-laitteet"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Avaa etätietokoneen Windows-työpöydän lukitus."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Etä-USB edellyttää syöte- ja tiedostonsiirto-oikeuksia."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Etätietokone ei tue USB-laitteiden etsintää."
+
+msgid "Remote USB search timed out."
+msgstr "Etä-USB-haku aikakatkaistiin."
+
+msgid "Remote USB search failed."
+msgstr "Etä-USB-haku epäonnistui."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Yhdistetyt laitteet edellyttävät uudempaa AirDeskiä etätietokoneella."
+
+msgid "Share a device locally to send it."
+msgstr "Jaa laite paikallisesti, niin voit lähettää sen."
+
+msgid "{count} more USB devices"
+msgstr "{count} muuta USB-laitetta"
+
+msgid "USB devices"
+msgstr "USB-laitteet"
+
+msgid "USB device"
+msgstr "USB-laite"
+
+msgid "Refresh"
+msgstr "Päivitä"
+
+msgid "Forwarding"
+msgstr "Välitetään"
+
+msgid "Release device"
+msgstr "Vapauta laite"
+
+msgid "This PC → Remote PC"
+msgstr "Tämä tietokone → Etätietokone"
+
+msgid "Remote PC → This PC"
+msgstr "Etätietokone → Tämä tietokone"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Tarkista tämän tietokoneen USB-laitteet päivittämällä."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Tarkista etätietokoneen USB-laitteet päivittämällä."
+
+msgid "Share a device, then refresh."
+msgstr "Jaa laite ja päivitä sitten."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Jos se puuttuu, asenna USB/IP tälle tietokoneelle."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Jos se puuttuu, asenna USB/IP etätietokoneelle."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Asetukset → Isännöinti → Asenna USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Ota väliaikainen jakaminen käyttöön tarkistamalla tällä tietokoneella USB/IP kohdassa Asetukset → Isännöinti."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Vastaanottava tietokone tarvitsee USB/IP:n."
+
+msgid "Share and send"
+msgstr "Jaa ja lähetä"
+
+msgid "Not shared"
+msgstr "Ei jaettu"
+
+msgid "Preparing USB device…"
+msgstr "Valmistellaan USB-laitetta…"
+
+msgid "Reconnect this session"
+msgstr "Yhdistä tämä istunto uudelleen"
+
+msgid "Reconnecting"
+msgstr "Yhdistetään uudelleen"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Pyydä omistajaa jakamaan etätietokoneella."
+
+msgid "USB permissions required."
+msgstr "USB-käyttöoikeudet vaaditaan."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Syöte, näppäimistö, hiiri ja tiedostonsiirto"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "Send as mic"
+msgstr "Lähetä mikrofonina"
+
+msgid "The whole USB device moves."
+msgstr "Koko USB-laite siirtyy."
+
+msgid "Sets the remote default input."
+msgstr "Asettaa etätietokoneen oletustulon."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB-mikrofoni yhdistetty etätietokoneen oletustuloksi."
+
+msgid "Share microphone"
+msgstr "Jaa mikrofoni"
+
+msgid "Stop sharing microphone"
+msgstr "Lopeta mikrofonin jakaminen"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Tätä mikrofonia jaetaan etätietokoneelle."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofonin jakaminen lopetettu."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Tarkista mikrofonin vastaanotto isännällä. Windows tarvitsee AirDesk USB/IP:n."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Päivitä isännän AirDesk, niin voit jakaa mikrofonisi."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofonin jakaminen edellyttää äänioikeutta."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Tarkista mikrofonisi ja sen tietosuojaoikeudet."
+
+msgid "Checking the remote microphone…"
+msgstr "Tarkistetaan etämikrofonia…"
+
+msgid "Host microphone unavailable"
+msgstr "Isännän mikrofoni ei ole käytettävissä"
+
+msgid "Host microphone ready"
+msgstr "Isännän mikrofoni valmis"
+
+msgid "USB audio"
+msgstr "USB-ääni"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP:n asennus vaaditaan"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Valitse laite, niin USB/IP voidaan asentaa tälle tietokoneelle."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Asennetaanko USB/IP ja jaetaan tämä laite?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk avaa USB/IP:n asennuksen järjestelmänvalvojan hyväksynnällä ja jakaa sitten tämän laitteen. Asennus saattaa käynnistää USB-keskittimet uudelleen ja muuttaa jakopalvelun käynnistymään tarvittaessa."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Kaikki äänitoiminnot siirtyvät yhdessä. Jos mikrofonia ei valita automaattisesti, valitse se etätietokoneella kohdassa Ääni → Syöttö."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB-jako päättyy, kun tämä istunto katkaistaan. Laite ei ole paikallisesti käytettävissä etäkäytön aikana."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB-ääni yhdistetty. Valitse mikrofoni etätietokoneella kohdassa Ääni → Syöttö."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk ei voinut vahvistaa usbipd-win 5.3.0:aa. Tarkista sen versio, allekirjoitus ja asennuskansio."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Viimeistele USB/IP:n asennus käynnistämällä Windows uudelleen."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windowsin sovellusten hallinta esti USB/IP:n asennuksen. Ota yhteyttä järjestelmänvalvojaan."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP:n asennus epäonnistui. Tarkista USB/IP kohdassa Asetukset → Isännöinti."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Väliaikainen USB-jako on edelleen pois käytöstä. Sulje muut USB/IP-yhteydet ja tarkista palvelun ja palomuurin asetukset."
+
+msgid "Device"
+msgstr "Laite"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Tämä laite pysyy jaettuna istunnon päätyttyä. Muutkin tietokoneet, jotka tavoittavat USB/IP-palvelun, voivat käyttää sitä. Laite ei ole paikallisesti käytettävissä etäkäytön aikana."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Lopeta jakaminen tarkistamalla väylätunnus komennolla usbipd list ja suorittamalla tämä komento järjestelmänvalvojana:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB-jako peruutettiin."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB-laite muuttui. Päivitä luettelo ja yritä uudelleen."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB-jako epäonnistui. Tarkista USB/IP-palvelu ja päivitä luettelo."
+
+msgid "This USB device is already in use"
+msgstr "Tämä USB-laite on jo käytössä"
+
+msgid "The host USB connection limit was reached"
+msgstr "Isännän USB-yhteysraja saavutettiin"
+
+msgid "This USB session is already open"
+msgstr "Tämä USB-istunto on jo auki"
+
+msgid "The USB device check timed out"
+msgstr "USB-laitteen tarkistus aikakatkaistiin"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP-laitetarkistusta ei voitu aloittaa"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Tarkista USB/IP vastaanottavalla tietokoneella ja päivitä luettelo."
+
+msgid "USB device connection stopped"
+msgstr "USB-laiteyhteys pysähtyi"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB-laitetta ei voitu yhdistää uudelleen. Päivitä luettelo ja yritä uudelleen."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB-jakopyyntö"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Tarkista pyyntö AirDeskin pääikkunassa."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofonin asennus vaaditaan"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Asenna USB/IP-ajuri AirDeskin pääikkunasta, niin voit vastaanottaa mikrofonin ääntä."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP-vastaanottoajuri puuttuu"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Avaa AirDeskin pääikkuna ja asenna ajuri, niin voit vastaanottaa USB-laitteita."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB-jako"
+
+msgid "The USB share request was not approved."
+msgstr "USB-jakopyyntöä ei hyväksytty."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Etä-USB-laitetta ei voitu yhdistää. Tarkista AirDeskin USB-valikko."
+
+msgid "USB device connection requested"
+msgstr "USB-laitteen yhdistämistä pyydetty"
+
+msgid "USB device disconnected"
+msgstr "USB-laitteen yhteys katkaistu"
+
+msgid "USB device connected"
+msgstr "USB-laite yhdistetty"
+
+msgid "USB device connection timed out"
+msgstr "USB-laitteen yhdistäminen aikakatkaistiin"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Katkaise jonkin USB-laitteen yhteys, niin voit yhdistää toisen"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Hae uudelleen; tätä USB-laitetta ei enää jaeta kyseisellä tunnuksella"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP edellyttää Pro-jäsenyyttä sekä käytössä olevia näppäimistön, hiiren ja tiedostonsiirron käyttöoikeuksia"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP-vienti edellyttää aktiivista Windows-työpöytää"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP-vienti ei ole enää käytettävissä"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ei ole valmis"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Tämä USB-laite on jo yhdistetty tai sitä yhdistetään"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Odota, että edellisen USB-laitteen yhteyden katkaisu valmistuu"
+
+msgid "Administrator permission was declined."
+msgstr "Järjestelmänvalvojan lupa evättiin."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Vastaanottavaa tietokonetta ei voitu tunnistaa."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Jakaminen voi yhä olla käytössä. Tarkista USB-laiteluettelo."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Välitys peruutettu. Tarkista, onko USB-jako edelleen käytössä."
+
+msgid "Remote volume"
+msgstr "Etä-äänenvoimakkuus"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Vieritä ylös"
+
+msgid "Scroll down"
+msgstr "Vieritä alas"
+
+msgid "Menu"
+msgstr "Valikko"
+
+msgid "Show"
+msgstr "Näytä"
+
+msgid "Absolute mouse mode"
+msgstr "Absoluuttinen hiiritila"
+
+msgid "Automatic"
+msgstr "Automaattinen"
+
+msgid "Exit fullscreen"
+msgstr "Poistu koko näytöstä"
+
+msgid "Hide log"
+msgstr "Piilota loki"
+
+msgid "Hide toolbar"
+msgstr "Piilota työkalurivi"
+
+msgid "Keyboard and navigation"
+msgstr "Näppäimistö ja siirtyminen"
+
+msgid "Next"
+msgstr "Seuraava"
+
+msgid "Previous"
+msgstr "Edellinen"
+
+msgid "Recent apps"
+msgstr "Viimeaikaiset sovellukset"
+
+msgid "Refresh Android screen"
+msgstr "Päivitä Android-näyttö"
+
+msgid "Show all windows"
+msgstr "Näytä kaikki ikkunat"
+
+msgid "Source size"
+msgstr "Lähdekoko"
+
+msgid "Stream resolution"
+msgstr "Lähetyksen tarkkuus"
+
+msgid "Host video total"
+msgstr "Isännän video yhteensä"
+
+msgid "Host capture"
+msgstr "Isännän kaappaus"
+
+msgid "Host encode"
+msgstr "Isännän koodaus"
+
+msgid "Host video frame time"
+msgstr "Isännän videoruudun aika"
+
+msgid "Client video total"
+msgstr "Asiakkaan video yhteensä"
+
+msgid "Client decode"
+msgstr "Asiakkaan purku"
+
+msgid "Client video frame time"
+msgstr "Asiakkaan videoruudun aika"
+
+msgid "Network latency"
+msgstr "Verkkoviive"
+
+msgid "Host audio total"
+msgstr "Isännän ääni yhteensä"
+
+msgid "Host audio encode"
+msgstr "Isännän äänen koodaus"
+
+msgid "Host audio frame time"
+msgstr "Isännän äänikehyksen aika"
+
+msgid "Client audio total"
+msgstr "Asiakkaan ääni yhteensä"
+
+msgid "Client audio decode"
+msgstr "Asiakkaan äänen purku"
+
+msgid "Client audio frame time"
+msgstr "Asiakkaan äänikehyksen aika"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDeskin pakettimittarit"
+
+msgid "Request PDF printing"
+msgstr "Pyydä PDF-tulostusta"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Valitse PDF, joka tulostetaan isännällä {host}"
+
+msgid "Send to remote printer"
+msgstr "Lähetä etätulostimelle"
+
+msgid "PDF documents"
+msgstr "PDF-asiakirjat"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Virheellinen tai muuttunut PDF. Valitse enintään 256 MiB:n paikallinen PDF."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF-tulostustyö on jo käynnissä."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF-valitsinta ei voitu avata."
+
+msgid "PDF print request queued."
+msgstr "PDF-tulostuspyyntö lisätty jonoon."
+
+msgid "PDF print request failed."
+msgstr "PDF-tulostuspyyntö epäonnistui."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Etätulostus ei ole käytettävissä tässä istunnossa."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Etä-PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF lähetetty isännän tulostusportaaliin."
+
+msgid "Printing was cancelled on the host."
+msgstr "Tulostus peruutettiin isännällä."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF-tulostustyön lähetystä ei vahvistettu. Tarkista isännän tulostusjono ennen uutta yritystä."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF luovutettu isännän tulostuskäsittelijälle."
+
+msgid "No PDF was selected."
+msgstr "PDF-tiedostoa ei valittu."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF tallennettu isännälle. Tulostus ei alkanut."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Näyttökuva tallennettu: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Näyttökuva epäonnistui: nykyistä ruutua ei voitu kaapata"
+
+msgid "Could not save the screenshot."
+msgstr "Näyttökuvaa ei voitu tallentaa."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Tallennettua näyttökuvaa ei voitu vahvistaa."
+
+msgid "Could not save the screenshot details."
+msgstr "Näyttökuvan tietoja ei voitu tallentaa."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Näyttökuvaa ei voitu kopioida leikepöydälle."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Näyttökuva kopioitu leikepöydälle"
+
+msgid "Could not open the captures folder."
+msgstr "Kaappauskansiota ei voitu avata."
+
+msgid "Captures folder opened"
+msgstr "Kaappauskansio avattu"
+
+msgid "Recording started: {folder}"
+msgstr "Tallennus aloitettu: {folder}"
+
+msgid "Recording stopped"
+msgstr "Tallennus lopetettu"
+
+msgid "Recording disabled by host policy"
+msgstr "Isännän käytäntö on estänyt tallennuksen"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Tallennus lopetettu: levytilabudjetti ylittyi"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Tallennus lopetettu: ruutua ei voitu tallentaa"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Tallennus lopetettu: videotiedostoa ei voitu kirjoittaa"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Etäsyöte ei ole käytettävissä. Tarkista tämän tilin käyttöoikeus kohteeseen /dev/uinput. AirDesk yrittää uudelleen 5 sekunnin välein."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Etäsyöte ei ole käytettävissä. Tarkista, että uinput-moduuli on ladattu. AirDesk yrittää uudelleen 5 sekunnin välein."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Etäsyöte ei ole käytettävissä. Tarkista X11-näytön käyttöoikeus. AirDesk yrittää uudelleen 5 sekunnin välein."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Etäsyöte ei ole käytettävissä. AirDesk yrittää uudelleen 5 sekunnin välein."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Tämä etäsyöttötapa ei ole käytettävissä. Tarkista syöteasetukset ja asennettu versio."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Pudotusta ei voitu lähettää: valitse enintään 256 tiedostoa, joiden polut ovat kelvollisia."
+
+msgid "Unable to read the dropped file path."
+msgstr "Pudotetun tiedoston polkua ei voitu lukea."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "näyttöjen yleiskuva edellyttää yhdistettyä Pro-työpöytäistuntoa"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "isäntä ei ole vahvistanut näyttöjen yleiskuvan ominaisuuksia"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Näyttöjen yleiskuvan lähdekoko ei ole saatavilla"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Odota, että edellinen näyttöjen yleiskuva palauttaa lähetyksensä"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Odota nykyisen näytön vaihdon valmistumista ennen näyttöjen yleiskuvan avaamista"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Näyttöjen yleiskuvan lähetyksen palautus aikakatkaistiin; tallennetut asetukset säilytettiin"
+
+msgid "Monitor overview source request timed out"
+msgstr "Näyttöjen yleiskuvan lähdepyyntö aikakatkaistiin"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Näyttöjen yleiskuvan lähetyksen palautus epäonnistui: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Näyttöjen yleiskuva ei voinut palauttaa lähetystä; tallennetut asetukset säilytettiin"
+
+msgid "Monitor overview window is not ready"
+msgstr "Näyttöjen yleiskuvan ikkuna ei ole valmis"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Odota ensimmäistä videoruutua ennen näyttöjen yleiskuvan avaamista"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Näyttöjen yleiskuvan syötettä ei voitu alustaa"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Näyttöjen yleiskuvan lähetys epäonnistui: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Näyttöjen yleiskuva odottaa, että isäntä palauttaa lähetyksen"
+
+msgid "No video"
+msgstr "Ei videota"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Näytön jakamista ei hyväksytty. Katkaise kaikki etäistunnot, yhdistä sitten uudelleen ja salli jakaminen tällä tietokoneella."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Näytön jakaminen päättyi. Pyydä jakamista uudelleen katkaisemalla kaikki etäistunnot ja yhdistämällä uudelleen."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Näytönjakopyyntö aikakatkaistiin. Katkaise kaikki etäistunnot ja yritä uudelleen yhdistämällä."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Ikkunan jakaminen ei ole käytettävissä. Tarkista, että työpöytäsi tukee yksittäisen ikkunan jakamista."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Näytön jakaminen ei ole käytettävissä. Tarkista työpöydän jakopalvelu, katkaise sitten kaikki etäistunnot ja yhdistä uudelleen."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Tallennettu kansioon Downloads/AirDesk. Leikepöytää ei muutettu."
+
+msgid "Client GPU display"
+msgstr "Asiakkaan GPU-näyttö"
+
+msgid "Current / limit"
+msgstr "Nykyinen / raja"
+
+msgid "Pending data"
+msgstr "Odottava data"
+
+msgid "In flight"
+msgstr "Matkalla"
+
+msgid "Packet loss"
+msgstr "Pakettihävikki"
+
+msgid "Sent / received"
+msgstr "Lähetetty / vastaanotettu"
+
+msgid "Save logs here"
+msgstr "Tallenna lokit tänne"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Lokeja ei voitu tallentaa. Valitse omistamasi yksityinen kansio."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Etätietokoneelta saapui PDF."
+
+msgid "Print on this computer…"
+msgstr "Tulosta tällä tietokoneella…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF lähetetty paikalliseen tulostusportaaliin."
+
+msgid "Local printing was cancelled."
+msgstr "Paikallinen tulostus peruutettiin."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Tulostustyön lähetystä ei vahvistettu. Tarkista paikallinen tulostusjono ennen uutta yritystä."
+
+msgid "USB forwarding unavailable"
+msgstr "USB-välitys ei ole käytettävissä"
+
+msgid "USB list unavailable"
+msgstr "USB-luettelo ei ole saatavilla"
+
+msgid "No local USB devices"
+msgstr "Ei paikallisia USB-laitteita"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Asetukset → USB/IP → Asenna USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Ota väliaikainen jakaminen käyttöön avaamalla tällä tietokoneella Asetukset → USB/IP."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP:n asennus epäonnistui. Tarkista tila kohdassa Asetukset → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Toimitusta ei voitu vahvistaa"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Tarkista etätietokoneen kansio Downloads/AirDesk ennen kuin lähetät uudelleen."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Näy"
+
+msgid "Screen"
+msgstr "Näyttö"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "E"
+
+msgid "Front"
+msgstr "Etu"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "T"
+
+msgid "Rear"
+msgstr "Taka"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Takaisin"
+
+msgid "Refresh video"
+msgstr "Päivitä video"
+
+msgid "View only"
+msgstr "Vain katselu"
+
+msgid "Select a text field before typing."
+msgstr "Valitse tekstikenttä ennen kirjoittamista."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Teksti lähetetään, kun se vahvistetaan Macillasi."
+
+msgid "Two-way transfer limit"
+msgstr "Kaksisuuntaisen siirron raja"
+
+msgid "File transfer limit"
+msgstr "Tiedostonsiirron raja"
+
+msgid "Remote printing for this session"
+msgstr "Etätulostus tässä istunnossa"
+
+msgid "Allow automatic local printing"
+msgstr "Salli automaattinen paikallinen tulostus"
+
+msgid "Video source"
+msgstr "Videolähde"
+
+msgid "Front camera"
+msgstr "Etukamera"
+
+msgid "Rear camera"
+msgstr "Takakamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Etäsyöte on keskeytetty. Palaa isännän Windows-työpöydälle."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows-työpöytä on taas aktiivinen."
+
+msgid "The stream resolution change got no response."
+msgstr "Suoratoiston tarkkuuden muutokseen ei saatu vastausta."
+
+msgid "Could not change the stream resolution."
+msgstr "Suoratoiston tarkkuutta ei voitu muuttaa."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Peliohjaimen hiiritila on käytössä"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Peliohjaimen hiiritila on pois käytöstä"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Videota ei voitu vaihtaa. Tarkista puhelimen kameran käyttöoikeus ja saatavuus."
+
+msgid "Reboot PC"
+msgstr "Käynnistä PC uudelleen"
+
+msgid "Restart remote PC"
+msgstr "Käynnistä etä-PC uudelleen"
+
+msgid "Running tasks will be closed."
+msgstr "Käynnissä olevat tehtävät suljetaan."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Käyttöaika kertyy myös uudelleenkäynnistyksen aikana."
+
+msgid "Restart and reconnect"
+msgstr "Käynnistä uudelleen ja yhdistä uudelleen"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC-etänäyttö"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Sallitaanko etäkäyttäjän suorittaa järjestelmänvalvojan komentoja tässä istunnossa?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Napsauta tällä PC:llä Salli tai paina sen näppäimistöllä F8. Windows pyytää järjestelmänvalvojan hyväksyntää."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Jos yhteys epäonnistuu jatkuvasti, jokin verkoista ei ehkä salli suoria yhteyksiä: kokeile toista verkkoa, kuten puhelimen yhteyspistettä, tai ota reitittimestä käyttöön IPv6 tai UPnP."

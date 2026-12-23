@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: fil\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Kinukumpirma ang output"
+
+msgid "10-bit applied"
+msgstr "Nailapat ang 10-bit"
+
+msgid "Update the host app to use 10-bit."
+msgstr "I-update ang app ng host para magamit ang 10-bit."
+
+msgid "Checking both devices"
+msgstr "Sinusuri ang parehong device"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Piliin muna ang HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Hindi kayang mag-decode/mag-output ng 10-bit ang device na ito"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Hindi kayang mag-encode ng 10-bit ng host"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Hindi available ang 10-bit sa koneksyong ito."
+
+msgid "10-bit not applied · select to retry."
+msgstr "Hindi nailapat ang 10-bit · piliin para subukan ulit."
+
+msgid "Current output: 8-bit"
+msgstr "Kasalukuyang output: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Naghihintay ng video output"
+
+msgid "Active"
+msgstr "Aktibo"
+
+msgid "Waiting"
+msgstr "Naghihintay"
+
+msgid "Experimental"
+msgstr "Eksperimental"
+
+msgid "Upscaling"
+msgstr "Pag-upscale"
+
+msgid "Only when window > video size"
+msgstr "Kapag mas malaki lang ang window kaysa sa video"
+
+msgid "Frame interpolation"
+msgstr "Interpolation ng frame"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Dapat lumampas sa FPS ng stream ang refresh ng display"
+
+msgid "Up to 2× stream FPS"
+msgstr "Hanggang 2× ng FPS ng stream"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Kailangan ng source na 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Naghihintay sa halos hindi gumagalaw na screen"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p o mas mababa · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Maaaring magdagdag ng latency sa display."
+
+msgid "Color format"
+msgstr "Format ng kulay"
+
+msgid "Unavailable"
+msgstr "Hindi available"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "Kailangan ng 4:4:4 ng suporta ng hardware sa parehong panig."
+
+msgid "Color depth"
+msgstr "Lalim ng kulay"
+
+msgid "8-bit color"
+msgstr "8-bit na kulay"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bit na kulay (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Hindi magamit ng display na ito ang gusto mong format ng kulay. Lumipat sa 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Nag-i-stream ang display na ito sa 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Hindi makalipat sa display na ito sa 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Hindi makalipat sa display na ito."
+
+msgid "Pending"
+msgstr "Nakabinbin"
+
+msgid "Applied"
+msgstr "Nailapat"
+
+msgid "Requested"
+msgstr "Hiniling"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Parehong device · HEVC 4:2:0 SDR lang"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Piliin ang 8-bit bago baguhin ang codec o 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Tumanggap ng mga file sa clipboard"
+
+msgid "Connected team members"
+msgstr "Mga nakakonektang miyembro ng team"
+
+msgid "This connection has no team context"
+msgstr "Walang konteksto ng team ang koneksyong ito"
+
+msgid "No other team members are connected"
+msgstr "Walang ibang nakakonektang miyembro ng team"
+
+msgid " · Overview"
+msgstr " · Pangkalahatang tanaw"
+
+msgid "Back"
+msgstr "Bumalik"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Fit"
+
+msgid "Fit to view"
+msgstr "Iakma sa view"
+
+msgid "Close"
+msgstr "Isara"
+
+msgid "Close overview"
+msgstr "Isara ang pangkalahatang tanaw"
+
+msgid "Display"
+msgstr "Display"
+
+msgid " · Waiting"
+msgstr " · Naghihintay"
+
+msgid " · View only"
+msgstr " · Pagtingin lang"
+
+msgid " · Active"
+msgstr " · Aktibo"
+
+msgid "Focus  ↗"
+msgstr "Tutukan  ↗"
+
+msgid "Mute remote audio"
+msgstr "I-mute ang remote audio"
+
+msgid "Unmute remote audio"
+msgstr "I-unmute ang remote audio"
+
+msgid "Hide stats"
+msgstr "Itago ang stats"
+
+msgid "Native resolution"
+msgstr "Native na resolution"
+
+msgid "Resolution"
+msgstr "Resolution"
+
+msgid "Frame rate"
+msgstr "Frame rate"
+
+msgid "Displays"
+msgstr "Mga display"
+
+msgid " online"
+msgstr " online"
+
+msgid "Switch here · new window on the right"
+msgstr "Lumipat dito · bagong window sa kanan"
+
+msgid "Select a display in this window."
+msgstr "Pumili ng display sa window na ito."
+
+msgid "Monitor overview"
+msgstr "Tanaw ng mga monitor"
+
+msgid "Add virtual display"
+msgstr "Magdagdag ng virtual display"
+
+msgid "Add only"
+msgstr "Magdagdag lang"
+
+msgid "Add VDD in new window"
+msgstr "Magdagdag ng VDD sa bagong window"
+
+msgid "New window"
+msgstr "Bagong window"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Piliin ang ID ng virtual display na idinagdag ng koneksyong ito."
+
+msgid "Remove virtual display"
+msgstr "Alisin ang virtual display"
+
+msgid "Refresh displays"
+msgstr "I-refresh ang mga display"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Available sa Pro ang mga dagdag na display window."
+
+msgid "Organization & contract"
+msgstr "Organisasyon at kontrata"
+
+msgid "Devices & team"
+msgstr "Mga device at team"
+
+msgid "My account"
+msgstr "Aking account"
+
+msgid "Find USB devices"
+msgstr "Maghanap ng USB device"
+
+msgid "Exported on this PC"
+msgstr "Na-export sa PC na ito"
+
+msgid "Not available yet"
+msgstr "Hindi pa available"
+
+msgid "Connected"
+msgstr "Nakakonekta"
+
+msgid "Connecting"
+msgstr "Kumokonekta"
+
+msgid "Connect"
+msgstr "Kumonekta"
+
+msgid "Disconnect USB device"
+msgstr "Idiskonekta ang USB device"
+
+msgid "Organization"
+msgstr "Organisasyon"
+
+msgid "My computers"
+msgstr "Mga computer ko"
+
+msgid "Team computers · members · roles"
+msgstr "Mga computer ng team · miyembro · tungkulin"
+
+msgid "Seats · plan · billing"
+msgstr "Mga seat · plan · pagsingil"
+
+msgid "Plan & billing"
+msgstr "Plan at pagsingil"
+
+msgid "Available with Pro"
+msgstr "Available sa Pro"
+
+msgid "Multiple display windows"
+msgstr "Maraming display window"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 na kulay"
+
+msgid "Screen recording"
+msgstr "Pag-record ng screen"
+
+msgid "Explore Pro"
+msgstr "Tuklasin ang Pro"
+
+msgid "Available with Teams"
+msgstr "Available sa Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · pamamahala ng team"
+
+msgid "Contract support"
+msgstr "Suporta sa kontrata"
+
+msgid "Deployment & support"
+msgstr "Deployment at suporta"
+
+msgid "Support is subject to your contract."
+msgstr "Ang suporta ay ayon sa iyong kontrata."
+
+msgid "Send shortcut"
+msgstr "Magpadala ng shortcut"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "Higit pang tool"
+
+msgid "Show log"
+msgstr "Ipakita ang log"
+
+msgid "Open captures folder"
+msgstr "Buksan ang folder ng mga capture"
+
+msgid "Video codec"
+msgstr "Video codec"
+
+msgid "Statistics fields"
+msgstr "Mga field ng statistics"
+
+msgid "On"
+msgstr "Naka-on"
+
+msgid "Off"
+msgstr "Naka-off"
+
+msgid "Quick settings"
+msgstr "Mabilis na setting"
+
+msgid "2× interpolated"
+msgstr "2× interpolated"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Native sends the display's original pixels."
+msgstr "Ipinapadala ng Native ang orihinal na pixel ng display."
+
+msgid "Bitrate limit"
+msgstr "Limitasyon ng bitrate"
+
+msgid "Clipboard transfer rate"
+msgstr "Bilis ng paglipat ng clipboard"
+
+msgid "Video quality"
+msgstr "Kalidad ng video"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Input & audio"
+msgstr "Input at audio"
+
+msgid "Mouse mode"
+msgstr "Mode ng mouse"
+
+msgid "Absolute"
+msgstr "Absolute"
+
+msgid "Relative"
+msgstr "Relative"
+
+msgid "Muted"
+msgstr "Naka-mute"
+
+msgid "Open"
+msgstr "Buksan"
+
+msgid "Privacy mode"
+msgstr "Privacy mode"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Itago ang screen ng host · pinapayagan ang lokal na input"
+
+msgid "Hide host screen · block local input"
+msgstr "Itago ang screen ng host · i-block ang lokal na input"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Lokal na pag-release: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Pagbabahagi ng file sa clipboard"
+
+msgid "Send clipboard files"
+msgstr "Magpadala ng file sa clipboard"
+
+msgid "File transfer list"
+msgstr "Listahan ng paglipat ng file"
+
+msgid "File transfer rate"
+msgstr "Bilis ng paglipat ng file"
+
+msgid "Capture & statistics"
+msgstr "Capture at statistics"
+
+msgid "Stop recording"
+msgstr "Ihinto ang pag-record"
+
+msgid "Record screen"
+msgstr "I-record ang screen"
+
+msgid "Copy screen"
+msgstr "Kopyahin ang screen"
+
+msgid "Capture screen"
+msgstr "I-capture ang screen"
+
+msgid "Hide statistics"
+msgstr "Itago ang statistics"
+
+msgid "Show statistics"
+msgstr "Ipakita ang statistics"
+
+msgid "More tools · statistics fields"
+msgstr "Higit pang tool · mga field ng statistics"
+
+msgid "Fullscreen"
+msgstr "Fullscreen"
+
+msgid "Disconnect"
+msgstr "Idiskonekta"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Off"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Kailangan ng Pro membership para sa resolution na higit sa 1080p, frame rate na higit sa 60 FPS at 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Hindi mabuksan ang browser. Subukan ulit ang button ng security check."
+
+msgid "Could not open browser. URL: "
+msgstr "Hindi mabuksan ang browser. URL: "
+
+msgid "Connected computer"
+msgstr "Nakakonektang computer"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "File explorer"
+
+msgid "Remote automation"
+msgstr "Remote na automation"
+
+msgid "Remote tools"
+msgstr "Mga remote tool"
+
+msgid "Default display"
+msgstr "Default na display"
+
+msgid "Display "
+msgstr "Display "
+
+msgid " · Connected"
+msgstr " · Nakakonekta"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Hinihintay ang Windows host service na irehistro ang computer na ito."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Hindi ma-save ang setting ng pagbabahagi ng computer na ito."
+
+msgid "Could not save debug mode."
+msgstr "Hindi ma-save ang debug mode."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Hindi ma-save ang wika ng app. Pakisubukan ulit."
+
+msgid "Auto (account)"
+msgstr "Auto (account)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Hindi available ang mga shortcut ng host. Gamitin ang Ihinto ang pagbabahagi para tapusin ang mga papasok na remote na koneksyon."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Hindi available ang mga shortcut ng host. Sumubok ng ibang kombinasyon ng key o suriin ang mga pahintulot ng system."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Hindi masimulan ang pag-capture ng shortcut. Pakisubukan ulit."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "May isinasagawa nang paglipat ng file. Subukan ulit kapag natapos ito."
+
+msgid "Failed stage: "
+msgstr "Nabigong yugto: "
+
+msgid "Reason: "
+msgstr "Dahilan: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Hindi nag-ulat ang proseso ng detalyadong dahilan."
+
+msgid "Next step: "
+msgstr "Susunod na hakbang: "
+
+msgid "Error code: "
+msgstr "Error code: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Nasa host-only mode ang computer na ito pagkalipas ng 30 araw na walang papalabas na remote na paggamit. Mag-sign in ulit dito para kumonekta sa ibang computer. Nananatiling available ang mga papasok na koneksyon."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Hindi mabuksan ang folder ng mga recording: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Di-valid ang mga remote na setting"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Hindi maipadala ang pagbabago ng setting sa ilang remote window"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Magkatugma ang mga setting ng remote window: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Tinanggihan ang mga setting ng remote window: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Hindi makumpirma kung nailapat ang bitrate ng remote window: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Naglapat ang host ng ibang limitasyon sa bitrate: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Kinukumpirma ang mga setting ng remote window: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Magkatugma ang mga setting ng remote window: {counts} — ang mga window na hindi tugma ay naghihintay, tinanggihan o kailangang kumonekta ulit. Ipinapakita ng bawat toolbar ang kasalukuyang mga value nito"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Available sa Pro o mas mataas na plan ang koneksyon sa dalawang monitor"
+
+msgid "Could not read network adapters."
+msgstr "Hindi mabasa ang mga network adapter."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Kailangan ng pahintulot ng administrator. Subukan ulit ang Payagan."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Handa na ang remote boot · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Maaaring kailanganin ding i-enable ang Wake on LAN / PCIe wake sa BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Naipadala ang link ng pag-install sa email ng account mo."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Hindi maipadala ang link ng pag-install. Subukan ulit mamaya."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Hindi ma-save ang pinili mo. Hindi na-enable ang pag-uulat. Pakisubukan ulit."
+
+msgid "Could not open browser: {url}"
+msgstr "Hindi mabuksan ang browser: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Payagan ang Accessibility access ng AirDesk sa Mga Setting ng macOS para magamit ang mga shortcut ng host."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Sinusuportahan ng mga shortcut ng macOS host ang mga function key na F1 hanggang F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Hindi mairehistro ang mga shortcut ng host. Suriin ang mga pahintulot ng operating system at subukan ulit."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Ginagamit na ang shortcut na ito. Pumili ng ibang kombinasyon ng key."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Nakareserba sa operating system ang shortcut na ito. Pumili ng ibang kombinasyon ng key."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Hindi ma-save ang mga setting ng shortcut. Pakisubukan ulit."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Isama ang Ctrl, Alt o Meta sa key."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Hindi mailapat ang shortcut na ito. Pumili ng ibang kombinasyon ng key."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Natigil ang paglilinis ng nakaraang screen. Pansamantalang hindi available ang mga bagong koneksyon sa screen; available pa rin ang input at mga session ng terminal."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Hindi makumpleto ang aksyon. Suriin ang koneksyon at mga pahintulot ng system, saka subukan ulit."
+
+msgid "Authenticated user"
+msgstr "Na-authenticate na user"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Remote na koneksyon"
+
+msgid "AirDesk remote access has started."
+msgstr "Nagsimula na ang remote access ng AirDesk."
+
+msgid "A remote connection has started."
+msgstr "Nagsimula ang isang remote na koneksyon."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Pindutin ang {shortcut} sa PC na ito para tapusin ang lahat ng remote na koneksyon."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Computer: {computer}\nUser: {account}"
+
+msgid "Dismiss"
+msgstr "I-dismiss"
+
+msgid "Restart"
+msgstr "I-restart"
+
+msgid "Start when the computer starts"
+msgstr "Magsimula kapag nag-start ang computer"
+
+msgid "Quit"
+msgstr "Lumabas"
+
+msgid "Turn off host service"
+msgstr "I-off ang serbisyo ng host"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Tumatakbo ang host"
+
+msgid "Choose up to 16 files per send."
+msgstr "Pumili ng hanggang 16 na file bawat pagpapadala."
+
+msgid "Loading…"
+msgstr "Nilo-load…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Gumamit ng valid na pangalang walang / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Magbukas muna ng folder."
+
+msgid "There is nothing to send here."
+msgstr "Walang maipapadala rito."
+
+msgid "Created"
+msgstr "Nagawa"
+
+msgid "Renamed"
+msgstr "Napalitan ang pangalan"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Hindi ma-load ang lokasyong ito. Suriin ang path at mga pahintulot ng host."
+
+msgid "Preparing files…"
+msgstr "Inihahanda ang mga file…"
+
+msgid "Preparing download…"
+msgstr "Inihahanda ang download…"
+
+msgid "Downloading…"
+msgstr "Dina-download…"
+
+msgid "File sent"
+msgstr "Naipadala ang file"
+
+msgid "Transfer skipped"
+msgstr "Nilaktawan ang paglipat"
+
+msgid "The source and destination are the same item."
+msgstr "Iisang item ang source at destinasyon."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Lampas sa 16 MiB ang metadata ng folder. Magpadala nang mas maliliit na grupo."
+
+msgid "There is not enough free space at the destination."
+msgstr "Kulang ang libreng espasyo sa destinasyon."
+
+msgid "Available space unknown"
+msgstr "Hindi alam ang available na espasyo"
+
+msgid "free"
+msgstr "libre"
+
+msgid "Download complete"
+msgstr "Kumpleto ang download"
+
+msgid "Cancelling…"
+msgstr "Kinakansela…"
+
+msgid "Transfer cancelled"
+msgstr "Kinansela ang paglipat"
+
+msgid "Connection ended"
+msgstr "Natapos ang koneksyon"
+
+msgid "Folder"
+msgstr "Folder"
+
+msgid "File"
+msgstr "File"
+
+msgid "Quick access"
+msgstr "Mabilis na access"
+
+msgid "Use a shorter file name filter."
+msgstr "Gumamit ng mas maikling filter sa pangalan ng file."
+
+msgid "Home"
+msgstr "Home"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Documents"
+msgstr "Mga Dokumento"
+
+msgid "Downloads"
+msgstr "Mga Download"
+
+msgid "Pictures"
+msgstr "Mga Larawan"
+
+msgid "Music"
+msgstr "Musika"
+
+msgid "Videos"
+msgstr "Mga Video"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "May file nang ganito ang pangalan. Pumili ng ibang pangalan."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Hindi available ang access sa file. Suriin ang mga pahintulot ng host at buksan ulit ang session."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Tinanggihan ang access sa folder na ito. Payagan ang access sa file sa host, saka subukan ulit."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Nagbago ang source habang naglilipat. Ipadala ulit."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "I-update ang AirDesk sa parehong device para ma-verify ang mga paglipat ng file."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Nabigo ang pag-verify ng file. Hindi pinalitan ang destinasyon; subukan ulit."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Hindi mabasa ang file para sa pag-verify. Suriin ang access at subukan ulit."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Hindi kinumpirma ng host ang access sa file. I-update ang parehong computer at suriin ang mga pahintulot ng host."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Hindi sinusuportahan ang mga symbolic link. Piliin ang orihinal na folder."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Nabigo ang paglipat ng file. Suriin ang lokasyon, mga pahintulot at available na espasyo."
+
+msgid "Original preserved at: {detail}"
+msgstr "Napanatili ang orihinal sa: {detail}"
+
+msgid "Sending {name}"
+msgstr "Ipinapadala ang {name}"
+
+msgid "Attention"
+msgstr "Bigyang-pansin"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Lampas sa 16 KiB ang input at hindi ipinadala."
+
+msgid "Closing"
+msgstr "Isinasara"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Hindi ma-initialize ang window ng terminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Hindi naipila ang input. Isara at buksan ulit ang session."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Hindi maipadala ang laki ng terminal. Isara at buksan ulit ang session."
+
+msgid "Unable to send terminal response."
+msgstr "Hindi maipadala ang tugon ng terminal."
+
+msgid "Unable to process terminal output."
+msgstr "Hindi maproseso ang output ng terminal."
+
+msgid "Too many terminal responses."
+msgstr "Masyadong maraming tugon ng terminal."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "I-enable ang Remote Terminal sa mga setting ng host."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Hindi pinapayagan ang koneksyong ito na ma-access ang Remote Terminal."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Na-disable sa host ang paggamit ng Remote Terminal. Suriin ang mga setting nito."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Natapos ang terminal ng host. Isara at buksan ulit ang window na ito."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Maaaring bahagi lang ng input ang naihatid. Suriin ang output at buksan ulit ang session; huwag basta ipadala ulit ang command."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Error sa terminal. Isara at buksan ulit ang session."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Nawala ang output ng terminal. Isara at buksan ulit ang session."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Hindi makumpirma ang pag-resize ng terminal."
+
+msgid "Connection ended."
+msgstr "Natapos ang koneksyon."
+
+msgid "Terminal closed."
+msgstr "Sarado na ang terminal."
+
+msgid "Terminal communication error."
+msgstr "Error sa komunikasyon ng terminal."
+
+msgid "Terminal connection was lost."
+msgstr "Nawala ang koneksyon ng terminal."
+
+msgid "Switch windows"
+msgstr "Magpalit ng window"
+
+msgid "Privacy"
+msgstr "Privacy"
+
+msgid "Two-way file transfer rate"
+msgstr "Bilis ng two-way na paglipat ng file"
+
+msgid "Toolbar command"
+msgstr "Command sa toolbar"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Hindi makumpirma ang lagay ng takip sa privacy screen. Subukang i-off ulit."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Naka-on ang privacy: nakatago ang screen ng host. Pinapayagan ang lokal na input"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Naka-off ang privacy: naibalik ang screen ng host"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Naka-on ang privacy: protektado ang screen ng host at lokal na input"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Naka-off ang privacy: naibalik ang screen ng host at input"
+
+msgid "{action} applied"
+msgstr "Nailapat ang {action}"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: naipadala ang kahilingan sa serbisyo ng Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Ginagamit ang privacy ng ibang remote na koneksyon o inire-release pa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: pinoproseso pa ang nakaraang command. Subukan ulit sa ilang sandali"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Available ang privacy mode sa Pro account"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: hindi ito sinusuportahan ng host sa kasalukuyang environment nito"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Nabigo ang Ctrl+Alt+Del: suriin ang AirdeskService ng host at ang software SAS policy ng Windows na nagpapahintulot sa Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: nabigong ilapat sa host (tingnan ang log ng host)"
+
+msgid "Privacy mode is on"
+msgstr "Naka-on ang privacy mode"
+
+msgid "Privacy mode is off"
+msgstr "Naka-off ang privacy mode"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: nabigong ipadala ang command"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: naghihintay sa host"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: walang tugon mula sa host. Suriin ang update/koneksyon ng host (hindi kumpirmadong nailapat)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Hindi mailapat ang naka-save na display mode; binubuksan ang display sa kasalukuyang mode nito"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Nabigo ang pagbabago ng display mode ng host: suriin ang mga sinusuportahang resolution at refresh rate"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Sa ruta sa internet, {fps} FPS ang stream, ipinapakita sa 240 FPS na may 2x interpolation."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "Sa koneksyon sa lokal na network (LAN) lang available ang 240 FPS; nag-i-stream sa {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Tumatakbo ang display na ito sa {hz} Hz; nag-i-stream sa {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Walang tugon sa paglipat ng display, kaya kinansela ang pagbabago ng resolution. Pakipili ulit"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Piliin ang 8-bit na kulay at hintayin ang kumpirmasyon bago baguhin ang codec, 4:4:4, o decoder."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Hindi available ang software decoder sa renderer na ito"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Ilalapat ang pagbabago sa renderer pagkatapos kumonekta ulit"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Ilalapat ang pagbabago sa renderer na {renderer} pagkatapos kumonekta ulit"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Hindi available ang hardware encoding, kaya lumipat sa CPU ang pag-encode."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Hindi ma-activate ang virtual display. Piliin ang Magdagdag ng display sa Mga Setting > Mga Display."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Hindi naka-install ang AirDeskVDD sa remote na computer. Ipinapakita ang screen nito gamit ang GDI capture."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Hindi available ang AirDeskVDD sa remote na computer. Ipinapakita ang screen nito gamit ang GDI capture."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Hindi naka-install ang AirDeskVDD sa remote na computer"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Hindi sinusuportahan ng remote na computer ang mga virtual display"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Hindi mabago ang virtual display sa remote na computer"
+
+msgid "Relative mouse mode"
+msgstr "Relative mouse mode"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: lumipat sa absolute mode"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (hindi available)"
+
+msgid "Custom {size}"
+msgstr "Custom {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Default"
+
+msgid "Display {index}"
+msgstr "Display {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Ipinapadala ang clipboard... {percent}%"
+
+msgid "No video signal"
+msgstr "Walang signal ng video"
+
+msgid "Unlimited"
+msgstr "Walang limitasyon"
+
+msgid "Connecting..."
+msgstr "Kumokonekta..."
+
+msgid "Host blocked this screen"
+msgstr "Hinarang ng host ang screen na ito"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Hindi sinusuportahan ng kasalukuyang capture path ang lokal na privacy"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Inire-release ang privacy. Subukan ulit sa ilang sandali"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Nag-time out o kinansela ang paglalapat ng privacy"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Hindi sinusuportahang pangalan ng file: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Hindi makagawa ng transfer identifier"
+
+msgid "File transfer encryption is not supported"
+msgstr "Hindi sinusuportahan ang encryption sa paglipat ng file"
+
+msgid "SHA-256 initialization failed"
+msgstr "Nabigo ang pag-initialize ng SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "Hindi sinusuportahan ang SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "Nabigo ang pagkalkula ng SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "Hindi valid na absolute na path ng file"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Hindi maililipat ang mga symbolic link at naka-link na folder"
+
+msgid "Could not read the file"
+msgstr "Hindi mabasa ang file"
+
+msgid "The file changed during the transfer"
+msgstr "Nagbago ang file habang inililipat"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "May parehong paglipat na isinasagawa sa ibang koneksyon"
+
+msgid "The file list is too large or empty"
+msgstr "Masyadong malaki o walang laman ang listahan ng file"
+
+msgid "Invalid file size"
+msgstr "Di-valid na laki ng file"
+
+msgid "The file is too large"
+msgstr "Masyadong malaki ang file"
+
+msgid "Invalid file information"
+msgstr "Di-valid na impormasyon ng file"
+
+msgid "The total file size is too large"
+msgstr "Masyadong malaki ang kabuuang laki ng file"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "May magkaparehong pangalan ng file, o mga pangalang sa malaki/maliit na letra lang nagkaiba"
+
+msgid "Invalid folder structure"
+msgstr "Di-valid na istruktura ng folder"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Sarado na ang koneksyon o hindi pinapayagan ang paglipat ng file"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Kinansela ang paglipat ng file. Ipadala ulit para ituloy"
+
+msgid "Could not create a file transfer packet"
+msgstr "Hindi makagawa ng packet sa paglipat ng file"
+
+msgid "No file transfer path is available"
+msgstr "Walang available na path sa paglipat ng file"
+
+msgid "The file transfer path is not responding"
+msgstr "Hindi tumutugon ang path ng paglipat ng file"
+
+msgid "File reception cancelled"
+msgstr "Kinansela ang pagtanggap ng file"
+
+msgid "The other PC could not save the file"
+msgstr "Hindi ma-save ng kabilang PC ang file"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Itinigil ang paghihintay sa kumpirmasyon ng pagtanggap ng kabilang PC. Ipadala ulit para ituloy"
+
+msgid "Could not save the received file to disk"
+msgstr "Hindi ma-save sa disk ang natanggap na file"
+
+msgid "The file list is nested too deeply"
+msgstr "Masyadong malalim ang pagkakapatong-patong ng listahan ng file"
+
+msgid "Invalid recovery identifier"
+msgstr "Di-valid na recovery identifier"
+
+msgid "The saved transfer information does not match"
+msgstr "Hindi tumutugma ang naka-save na impormasyon ng paglipat"
+
+msgid "Could not save the resume information"
+msgstr "Hindi ma-save ang impormasyon sa pagtuloy"
+
+msgid "Invalid partial file"
+msgstr "Di-valid na partial file"
+
+msgid "Invalid file index"
+msgstr "Di-valid na index ng file"
+
+msgid "The file receive position does not match"
+msgstr "Hindi tumutugma ang posisyon ng pagtanggap ng file"
+
+msgid "Could not open the partial file"
+msgstr "Hindi mabuksan ang partial file"
+
+msgid "Could not save the received file"
+msgstr "Hindi ma-save ang natanggap na file"
+
+msgid "Could not save an empty file"
+msgstr "Hindi ma-save ang walang lamang file"
+
+msgid "The file did not arrive completely"
+msgstr "Hindi dumating nang buo ang file"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Nabigo ang pag-verify ng file. Ipadala ulit para ma-recover"
+
+msgid "The file list has not been verified yet"
+msgstr "Hindi pa na-verify ang listahan ng file"
+
+msgid "Some files are incomplete"
+msgstr "May ilang file na hindi kumpleto"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "May file na sa PC na ito na nauuwi sa parehong pangalan"
+
+msgid "Could not create the received folder"
+msgstr "Hindi magawa ang folder ng mga natanggap"
+
+msgid "Could not publish the received file"
+msgstr "Hindi mai-publish ang natanggap na file"
+
+msgid "Could not deliver the received files"
+msgstr "Hindi maihatid ang mga natanggap na file"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Hindi mailagay sa clipboard ang mga natanggap na file"
+
+msgid "Another file transfer is in progress"
+msgstr "May isinasagawang ibang paglipat ng file"
+
+msgid "The file list size or order is invalid"
+msgstr "Di-valid ang laki o ayos ng listahan ng file"
+
+msgid "Duplicate file list"
+msgstr "Dobleng listahan ng file"
+
+msgid "Invalid restart request"
+msgstr "Di-valid na kahilingan sa pag-restart"
+
+msgid "Could not reset the partial file"
+msgstr "Hindi ma-reset ang partial file"
+
+msgid "Invalid save confirmation position"
+msgstr "Di-valid na posisyon ng kumpirmasyon ng pag-save"
+
+msgid "Unsupported file transfer request"
+msgstr "Hindi sinusuportahang kahilingan sa paglipat ng file"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Puno ang queue ng pagtanggap ng file. Ipadala ulit para ituloy"
+
+msgid "Could not save the recovery identifier"
+msgstr "Hindi ma-save ang recovery identifier"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Di-valid ang naka-save na recovery identifier"
+
+msgid "A file transfer is already in progress"
+msgstr "May isinasagawa nang paglipat ng file"
+
+msgid "The file list is too large"
+msgstr "Masyadong malaki ang listahan ng file"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Mga karaniwang file at folder lang ang maililipat"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Hanggang 10,000 file at folder ang maililipat"
+
+msgid "The source folder path changed"
+msgstr "Nagbago ang path ng source folder"
+
+msgid "Unsupported source name"
+msgstr "Hindi sinusuportahang pangalan ng source"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Nag-ulat ang kabilang PC ng di-valid na posisyon sa pagtuloy"
+
+msgid "Could not open the file to send"
+msgstr "Hindi mabuksan ang file na ipapadala"
+
+msgid "Invalid save confirmation response"
+msgstr "Di-valid na tugon sa kumpirmasyon ng pag-save"
+
+msgid "File transfer cancelled"
+msgstr "Kinansela ang paglipat ng file"
+
+msgid "Invalid file save confirmation response"
+msgstr "Di-valid na tugon sa kumpirmasyon ng pag-save ng file"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "I-update ang app sa parehong PC sa pinakabagong bersyon para makapaglipat ng folder"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Higit sa 10 file. Inirerekomendang i-compress muna sa ZIP bago ipadala. Napili: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Na-save ang {count} file/folder · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Ipinapadala ang mga file…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Naipadala ang mga file. Maaaring hindi kumpirmahin ng mas lumang peer ang pag-save · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Walang nasimulang paglipat ng file. Tiyaking nakopya ang mga file sa host."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Walang nakitang file. Kopyahin ang mga file sa host at subukan ulit."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Hindi mabasa ang clipboard ng host. Kopyahin ulit ang mga file at subukan muli."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Hindi ma-access ng host ang mga kinopyang file. Suriin ang mga pahintulot sa file."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Pumili ng hanggang 256 na file o folder bawat paglipat."
+
+msgid "Sign in on the host and try again."
+msgstr "Mag-sign in sa host at subukan ulit."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Hindi masimulan ng host ang paglipat ng file. Subukan ulit."
+
+msgid "Requested clipboard files from the host"
+msgstr "Hiniling ang mga file sa clipboard mula sa host"
+
+msgid "Could not request clipboard files"
+msgstr "Hindi makahiling ng mga file sa clipboard"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Sa nakakonektang remote na PC lang maipapadala ang clipboard"
+
+msgid "The file transfer connection was closed"
+msgstr "Sarado na ang koneksyon sa paglipat ng file"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Hindi sinusuportahan ng kabilang PC ang paglipat ng folder. Piliin ang Ipadala bilang ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Natanggap ang mga file. Handa nang i-paste"
+
+msgid "Verifying received files…"
+msgstr "Vine-verify ang mga natanggap na file…"
+
+msgid "Receiving files…"
+msgstr "Tinatanggap ang mga file…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Kinukumpirma ang pag-save sa remote na PC… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Buksan ang folder"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Kailangan ng Pro o mas mataas para mag-record ng screen"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Nag-time out ang pagsusuri sa koneksyon ng privacy"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Na-off nang lokal ang privacy mode"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Hindi mailapat ang takip sa privacy screen. Error ng Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Hindi makumpirma na naalis ang takip sa privacy screen"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Hindi makumpirma na naalis ang takip sa privacy screen: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Available ang privacy mode kapag nagbabahagi sa pamamagitan ng serbisyo ng Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Hindi sinusuportahan ng operating system ng host na ito ang lokal na privacy ng screen"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Nag-expire ang koneksyon ng privacy, kaya inalis ang takip sa screen"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Na-off ang privacy dahil hindi maibukod sa capture ang takip sa screen"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Walang available na monitor para sa takip sa screen"
+
+msgid "Could not create the screen cover window"
+msgstr "Hindi magawa ang window ng takip sa screen"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Nagbago ang login session, kaya inalis ang takip sa screen"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Nagbago ang configuration ng monitor, kaya inalis ang takip sa screen"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk privacy mode\nScreen lang ang nakatago · pinapayagan ang input ng keyboard at mouse\nPara i-off: i-off ang privacy mode sa remote toolbar"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Available lang ang Ctrl+Alt+Del sa mga host na pag-aari ng AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Dapat pahintulutan ng software SAS policy ng Windows ang Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Sa mga Windows service host lang sinusuportahan ang Ctrl+Alt+Del"
+
+msgid "Allow remote file access"
+msgstr "Payagan ang remote file access"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "Hindi ma-access ng AirDesk ang: {folders}. Payagan ang mga folder na ito sa System Settings → Privacy & Security → Files & Folders. Naka-enable pa rin ang terminal access; mga lokasyong pinayagan mo lang ang magagamit ng pag-browse ng file at mga command. Opsyonal ang Full Disk Access para sa iba pang protektadong lokasyon at ikaw mismo ang dapat mag-enable nito sa System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Mga setting ng Files & Folders"
+
+msgid "Later"
+msgstr "Mamaya na"
+
+msgid "Full Disk Access settings"
+msgstr "Mga setting ng Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Kailangan ng pahintulot para sa paglipat ng file"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "Nagpapadala at tumatanggap ng file ang AirDesk sa pamamagitan ng iyong Downloads folder (Downloads/AirDesk). Payagan ang Downloads para sa AirDesk sa System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Buksan ang mga setting"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Iulat ang code na ito, ang nabigong yugto at ang detalyadong dahilan."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Suriin ang mga detalye ng pag-sign in mo at mag-sign in ulit."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Alamin sa may-ari ng host ang mga setting nito sa access, tier at pag-apruba."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Suriin ang tugon ng API at koneksyon sa AirDesk server, saka subukan ulit."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "I-refresh ang listahan ng computer at tiyaking online at nagbabahagi ang host."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Hilingin sa may-ari ng host na tingnan ang kahilingan sa koneksyon at subukan ulit."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Subukan ulit habang available ang may-ari ng host para aprubahan ang kahilingan."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Itala ang dahilan ng tugon at tiyaking compatible ang mga bersyon ng app at server."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Buksan ang link ng pag-verify sa email sa computer na ito gamit ang parehong network, saka mag-sign in ulit. Valid ang link sa loob ng 15 minuto."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Hindi maipadala ang email ng pag-verify. Maghintay sandali at mag-sign in ulit."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Mag-sign in ulit sa computer na ito para kumonekta sa ibang computer. Nananatiling available ang mga papasok na koneksyon."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Nag-expire ang login mo. Mag-sign in ulit."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Suriin ang petsa at oras ng computer na ito, i-sync ang orasan ng system, saka subukan ulit."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Suriin ang LAN discovery at mga obserbasyon ng STUN/NAT sa parehong PC. Hindi sapat ang pagpalya ng STUN para patunayang naka-block ang UDP."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Suriin ang host, ruta at mga panuntunan ng UDP firewall para sa app sa parehong PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Nag-time out ang pagsubok sa direktang koneksyong UDP pagkatapos ng mga punch probe. Subukan ulit at ihambing ang mga log ng koneksyon at setting ng network ng parehong device. Hindi tinutukoy ng timeout ang dahilan nito o ang device na may sanhi."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Suriin ang mga log ng handshake at identity ng parehong peer, saka subukan ulit."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "I-verify ang pagkakakilanlan ng host at awtorisasyon ng session. Huwag lampasan ang pag-verify ng certificate."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Alamin kung aling lokal na proseso ang may-ari ng hiniling na UDP port at subukan ulit gamit ang available na port."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Suriin kung huminto ang host o nagbago ang alinmang network, saka kumonekta ulit."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Nag-expire o binawi ang awtorisasyon ng remote na session. Kumonekta ulit para ma-verify muli ang access."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Suriin ang GPU driver ng client at renderer backend sa detalyadong dahilan."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Suriin ang codec runtime at suporta ng GPU ng client; sumubok ng sinusuportahang codec at pixel format."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Sa host, suriin ang napiling display, pahintulot sa screen capture at capture backend."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Suriin ang encoder runtime at driver ng host; subukan ulit gamit ang sinusuportahang resolution, codec at mga setting ng HDR."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Suriin ang VDD driver ng host, display topology at pagkilala sa ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Ihambing ang mga counter ng capture/encode/send ng host sa mga counter ng pagtanggap ng client."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Suriin ang packet loss, pagbuo ng frame at mga counter ng lumang frame sa client."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Ihambing ang mga counter ng nabuo at na-decode na frame at suriin ang error ng decoder."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Suriin ang mga counter ng na-render na frame, window ng client at mga error sa pagpapakita ng GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Suriin ang pagpili ng audio device, mga pahintulot at error sa capture/playback."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Suriin ang mga pahintulot sa input at ang interactive input helper ng host."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Suriin ang ViGEmBus driver ng host at resulta ng koneksyon ng virtual controller."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Ibigay ang pahintulot na binanggit sa dahilan sa mga setting ng OS, saka subukan ulit."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Tiyaking available ang naka-install na executable at mga runtime file."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Kolektahin ang log ng child process at crash report; obserbasyon lang ang huling yugto."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Siyasatin ang huling yugto at mga counter nito; suriin ang child process bago subukan ulit."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Suriin ang value ng setting, suporta ng device at pagkilala ng host."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Suriin ang espasyo sa storage at access sa state directory ng AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Suriin ang log ng serbisyo/proseso ng host at ang nabigong component sa pag-start."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Hindi naiulat ang yugto"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Pagbubukas ng remote window"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Pag-verify ng pag-sign in"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Paghahanap ng host"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Pagtuklas ng ruta sa network"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Awtorisasyon ng session ng server"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Pag-apruba ng host"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Pag-verify ng pagkakakilanlan ng host"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Direktang koneksyong UDP / ligtas na handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Pag-initialize ng remote window"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Pag-initialize ng video decoder"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Pag-initialize ng audio"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Pag-initialize ng input"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Pagpili ng virtual display"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Unang video packet"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Muling pagbuo ng video frame"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Unang na-decode na frame"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Pagpapakita ng unang frame"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Streaming"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Kailangan ng HTTPS API address para magpadala ng log. Suriin ang configuration ng server."
+
+msgid "Check your sign-in and try again."
+msgstr "Suriin ang pag-sign in mo at subukan ulit."
+
+msgid "Too many reports. Please try again later."
+msgstr "Masyadong maraming ulat. Subukan ulit mamaya."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Masyadong malaki ang upload. Isara ang dialog na ito at maghanda ng bagong ulat."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Hindi ma-validate ng server ang ulat o bersyon ng pahintulot na ito. I-update ang app at subukan ulit."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Hindi available ang pagsusumite ng log sa server na ito. Subukan ulit mamaya."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Hindi makumpirma ang paghahatid. Suriin ang koneksyon at subukan ulit. Maaaring dumating na ang ulat."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Walang nakitang log ng app. Ulitin ang isyu at buksan muli ang dialog na ito."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Hindi maihanda ang mga log. Isara ang dialog na ito at subukan ulit."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Hindi mabuksan ang browser. Bisitahin ang {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Panatilihing hindi lalampas sa 1,000 UTF-8 byte ang paglalarawan."
+
+msgid "Logs exceed the upload limit."
+msgstr "Lampas sa limitasyon sa upload ang mga log."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Hindi ma-save ang data ng suporta.\n\nIlipat ang portable file sa karaniwang folder na masusulatan, gaya ng Desktop, at patakbuhin ulit. Kung magpatuloy ang problema, ibigay sa suporta ang exit code sa ibaba."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Tumatakbo na ang AirDesk Support mula sa folder na ito.\n\nBumalik sa bukas nitong window. Para mag-restart, isara muna ang kasalukuyang program mula sa window na iyon bago ito patakbuhin ulit."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Nagkaroon ng hindi inaasahang error ang AirDesk Support.\n\nIsara ang window na ito at patakbuhin ulit ang AirDesk Support. Kung magpatuloy ang problema, ibigay sa suporta ang exit code sa ibaba."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Hindi masimulan ang AirDesk Support.\n\nIsara ang window na ito, i-download ulit ang portable file mula sa opisyal na website, at patakbuhin ito. Kung magpatuloy ang problema, ibigay sa suporta ang exit code sa ibaba."
+
+msgid "Exit code: {code}"
+msgstr "Exit code: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Natapos ang koneksyon sa host"
+
+msgid "Product feature approval is turned off."
+msgstr "Naka-off ang pag-apruba sa feature ng produkto."
+
+msgid "Ad · {sponsor}"
+msgstr "Ad · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Matuto pa  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Ad"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Ilagay ang 9-digit na numero ng AirDesk."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Hindi nakita ang numero o wala kang pahintulot na kumonekta."
+
+msgid "Computer not found."
+msgstr "Hindi nakita ang computer."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Hindi makapagpadala ng video ang host sa frame rate na ito; pinananatili ang kasalukuyang frame rate"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Hindi makapagpadala ng video ang host sa hiniling na frame rate; gumagamit ng mas mababang frame rate"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Kailangan ng Pro ng bawat viewer para sa frame rate na ito; pinananatili ang kasalukuyang frame rate"
+
+msgid "Allow AirDesk"
+msgstr "Payagan ang AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "I-drag ang AirDesk sa listahan"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "I-drop ang icon sa listahan ng app sa System Settings, saka i-on ang switch nito."
+
+msgid "More options"
+msgstr "Higit pang opsyon"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Pumipili ang Auto ng codec na parehong sinusuportahan ng dalawang device sa hardware: HEVC, pagkatapos AV1, pagkatapos H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Off: dapat hindi bababa sa 2x ng FPS ng stream ang refresh ng display"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Off: mas malaki sa 1080p ang video"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Off: kailangan ng 8-bit SDR na video"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Off: dapat 30-120 ang FPS ng stream"
+
+msgid "Off: display clock unavailable"
+msgstr "Off: hindi available ang display clock"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Lumilipat ang remote na PC sa naka-sign in na desktop. Kumokonekta ulit..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Hanggang 4× ng FPS ng stream"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K o mas mababa · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Off: mas malaki sa 4K ang video"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Gumagamit ng LS1 hanggang tanggapin ito ng driver"
+
+msgid "Not allowed on this computer:"
+msgstr "Hindi pinapayagan sa computer na ito:"
+
+msgid "keyboard and mouse"
+msgstr "keyboard at mouse"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "clipboard"
+msgstr "clipboard"
+
+msgid "file transfer"
+msgstr "paglipat ng file"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "May ilang item na hindi ma-delete. Mag-refresh para makita ang natira."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Hindi ma-delete ang item. Maaaring bukas ito sa ibang program."
+
+msgid "This folder has too many items for this action."
+msgstr "Masyadong maraming item ang folder na ito para sa aksyong ito."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "I-update ang AirDesk sa host para magamit ang aksyong ito."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Hindi teksto ang file na ito at hindi ma-e-edit."
+
+msgid "This file's text encoding is not supported."
+msgstr "Hindi sinusuportahan ang text encoding ng file na ito."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Hindi ma-e-edit ang mga file na mas malaki sa 64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "May ilang character na hindi ma-save sa encoding ng file na ito."
+
+msgid "Choose a file."
+msgstr "Pumili ng file."
+
+msgid "Deleting…"
+msgstr "Dine-delete…"
+
+msgid "Deleted"
+msgstr "Na-delete"
+
+msgid "Deleted {count} items"
+msgstr "Na-delete ang {count} item"
+
+msgid "Duplicating…"
+msgstr "Dino-duplicate…"
+
+msgid "Duplicated as {name}"
+msgstr "Na-duplicate bilang {name}"
+
+msgid "Opening…"
+msgstr "Binubuksan…"
+
+msgid "Saving…"
+msgstr "Sine-save…"
+
+msgid "Saved"
+msgstr "Na-save"
+
+msgid "Another file operation is running."
+msgstr "May tumatakbong ibang operasyon sa file."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Linya {line}/{lines}, column {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Walang laman ang cut buffer"
+
+msgid "Nothing to undo"
+msgstr "Walang mai-undo"
+
+msgid "Nothing to redo"
+msgstr "Walang mai-redo"
+
+msgid "Not found"
+msgstr "Hindi nakita"
+
+msgid "Replaced {count} occurrences"
+msgstr "Pinalitan ang {count} paglitaw"
+
+msgid "Enter a line number"
+msgstr "Maglagay ng numero ng linya"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Mag-drop ng mga file sa pane ng remote na computer para ipadala."
+
+msgid "Remote computer"
+msgstr "Remote na computer"
+
+msgid "This computer"
+msgstr "Computer na ito"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Tinanggihan ang pahintulot ng administrator. Hindi binago ang mga setting ng wake."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Inilalapat pa ng Windows ang mga setting ng wake. Tingnan ulit sa ilang sandali."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Hindi mabago ang mga setting ng wake. Subukan ulit o i-enable ang mga ito sa Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Tinanggihan ang pahintulot ng administrator. Hindi binago ang serbisyo."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Tinanggihan ang pahintulot. Hindi binago ang pag-start sa pag-login."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Hindi ma-install ang serbisyo ng AirDesk. Subukan ulit o i-reinstall ang AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Hindi maalis ang serbisyo ng AirDesk. Subukan ulit."
+
+msgid "Could not change start on login."
+msgstr "Hindi mabago ang pag-start sa pag-login."
+
+msgid "AirDesk service installed"
+msgstr "Na-install ang serbisyo ng AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "Inalis ang serbisyo ng AirDesk"
+
+msgid "Start on login turned on"
+msgstr "Na-on ang pag-start sa pag-login"
+
+msgid "Start on login turned off"
+msgstr "Na-off ang pag-start sa pag-login"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Tinanggihan ang pahintulot ng administrator ng Windows, kaya hindi na-install ang update. Hindi na magtatanong ulit ang AirDesk hanggang piliin mo ang Subukan ulit o i-restart ang AirDesk."
+
+msgid "This computer is already online."
+msgstr "Online na ang computer na ito."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Naihatid ang wake request sa isang AirDesk device. Tingnan ang status ng computer pagkatapos nitong mag-start."
+
+msgid "Last device activity"
+msgstr "Huling aktibidad ng device"
+
+msgid "Remote boot"
+msgstr "Remote boot"
+
+msgid "Unknown"
+msgstr "Hindi alam"
+
+msgid "{ext} file"
+msgstr "{ext} file"
+
+msgid "{count} items"
+msgstr "{count} item"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} file at {folders} folder. Kabuuang laki: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Hinarang ng remote na computer ang access sa folder na ito. Sa Mac, payagan ang AirDesk sa System Settings → Privacy & Security → Files & Folders (o Full Disk Access) sa computer na iyon."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "Hinarang ng macOS ang access sa folder na ito. Payagan ang AirDesk sa System Settings → Privacy & Security → Files & Folders (o Full Disk Access), saka mag-refresh."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Tinanggihan ang access sa folder na ito sa computer na ito."
+
+msgid "CCTV view"
+msgstr "CCTV view"
+
+msgid "Exit CCTV view"
+msgstr "Lumabas sa CCTV view"
+
+msgid "{count} computers"
+msgstr "{count} computer"
+
+msgid "USB sharing service unavailable."
+msgstr "Hindi available ang serbisyo ng pagbabahagi ng USB."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Suriin ang USB/IP exporter sa PC na ito."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Walang USB device na nakabahagi sa PC na ito."
+
+msgid "Share a device, then search again."
+msgstr "Magbahagi ng device, saka maghanap ulit."
+
+msgid "Shared on this PC"
+msgstr "Nakabahagi sa PC na ito"
+
+msgid "Shared on the remote PC"
+msgstr "Nakabahagi sa remote na PC"
+
+msgid "Send to remote"
+msgstr "Ipadala sa remote"
+
+msgid "Use on this PC"
+msgstr "Gamitin sa PC na ito"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Hindi available ang pagtanggap ng remote USB."
+
+msgid "Searching the remote PC…"
+msgstr "Hinahanap sa remote na PC…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Hindi available ang pagbabahagi ng remote USB."
+
+msgid "Search to check the remote PC."
+msgstr "Maghanap para suriin ang remote na PC."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Walang USB device na nakabahagi sa remote na PC."
+
+msgid "Other USB devices on this PC"
+msgstr "Iba pang USB device sa PC na ito"
+
+msgid "This PC"
+msgstr "PC na ito"
+
+msgid "Remote PC"
+msgstr "Remote na PC"
+
+msgid "Searching this PC…"
+msgstr "Hinahanap sa PC na ito…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Iba pang USB device sa remote na PC"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "I-unlock ang Windows desktop sa remote na PC."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Kailangan ng remote USB ng mga pahintulot sa input at paglipat ng file."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Hindi sinusuportahan ng remote na PC ang pagtuklas ng USB device."
+
+msgid "Remote USB search timed out."
+msgstr "Nag-time out ang paghahanap ng remote USB."
+
+msgid "Remote USB search failed."
+msgstr "Nabigo ang paghahanap ng remote USB."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Kailangan ng mas bagong AirDesk sa remote na PC para sa mga nakakonektang device."
+
+msgid "Share a device locally to send it."
+msgstr "Magbahagi ng device nang lokal para ipadala ito."
+
+msgid "{count} more USB devices"
+msgstr "{count} pang USB device"
+
+msgid "USB devices"
+msgstr "Mga USB device"
+
+msgid "USB device"
+msgstr "USB device"
+
+msgid "Refresh"
+msgstr "I-refresh"
+
+msgid "Forwarding"
+msgstr "Ipinapasa"
+
+msgid "Release device"
+msgstr "I-release ang device"
+
+msgid "This PC → Remote PC"
+msgstr "PC na ito → Remote na PC"
+
+msgid "Remote PC → This PC"
+msgstr "Remote na PC → PC na ito"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Mag-refresh para suriin ang mga USB device sa PC na ito."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Mag-refresh para suriin ang mga USB device sa remote na PC."
+
+msgid "Share a device, then refresh."
+msgstr "Magbahagi ng device, saka mag-refresh."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Kung wala, i-install ang USB/IP sa PC na ito."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Kung wala, i-install ang USB/IP sa remote na PC."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Mga Setting → Pag-host → I-install ang USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Sa PC na ito, tingnan ang USB/IP sa Mga Setting → Pag-host para ma-enable ang pansamantalang pagbabahagi."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Kailangan ng tumatanggap na PC ang USB/IP."
+
+msgid "Share and send"
+msgstr "Ibahagi at ipadala"
+
+msgid "Not shared"
+msgstr "Hindi nakabahagi"
+
+msgid "Preparing USB device…"
+msgstr "Inihahanda ang USB device…"
+
+msgid "Reconnect this session"
+msgstr "Ikonekta ulit ang session na ito"
+
+msgid "Reconnecting"
+msgstr "Kumokonekta ulit"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Hilingin sa may-ari na magbahagi sa remote na PC."
+
+msgid "USB permissions required."
+msgstr "Kailangan ng mga pahintulot sa USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Input, keyboard, mouse at paglipat ng file"
+
+msgid "Cancel"
+msgstr "Kanselahin"
+
+msgid "Send as mic"
+msgstr "Ipadala bilang mic"
+
+msgid "The whole USB device moves."
+msgstr "Lumilipat ang buong USB device."
+
+msgid "Sets the remote default input."
+msgstr "Itinatakda ang remote na default na input."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Nakakonekta ang USB microphone bilang remote na default na input."
+
+msgid "Share microphone"
+msgstr "Ibahagi ang mikropono"
+
+msgid "Stop sharing microphone"
+msgstr "Ihinto ang pagbabahagi ng mikropono"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Ibinabahagi ang mikroponong ito sa remote na PC."
+
+msgid "Microphone sharing stopped."
+msgstr "Huminto ang pagbabahagi ng mikropono."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Suriin ang pagtanggap ng mikropono sa host. Kailangan ng Windows ang AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "I-update ang AirDesk sa host para maibahagi ang iyong mikropono."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Kailangan ng pahintulot sa audio para sa pagbabahagi ng mikropono."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Suriin ang iyong mikropono at mga pahintulot sa privacy nito."
+
+msgid "Checking the remote microphone…"
+msgstr "Sinusuri ang remote na mikropono…"
+
+msgid "Host microphone unavailable"
+msgstr "Hindi available ang mikropono ng host"
+
+msgid "Host microphone ready"
+msgstr "Handa na ang mikropono ng host"
+
+msgid "USB audio"
+msgstr "USB audio"
+
+msgid "USB/IP setup required"
+msgstr "Kailangan ang setup ng USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Pumili ng device para i-set up ang USB/IP sa PC na ito."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "I-set up ang USB/IP at ibahagi ang device na ito?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "Bubuksan ng AirDesk ang setup ng USB/IP na may pag-apruba ng administrator, saka ibabahagi ang device na ito. Maaaring i-restart ng setup ang mga USB hub at gawing on-demand ang pag-start ng serbisyo ng pagbabahagi."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Sabay na lumilipat ang lahat ng function ng audio. Kung hindi awtomatikong napili ang mikropono, piliin ito sa Sound → Input sa remote na PC."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Natatapos ang pagbabahagi ng USB kapag nadiskonekta ang session. Hindi available nang lokal ang device habang ginagamit nang remote."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Nakakonekta ang USB audio. Piliin ang mikropono sa Sound → Input sa remote na PC."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "Hindi ma-verify ng AirDesk ang usbipd-win 5.3.0. Suriin ang bersyon, lagda at folder ng pag-install nito."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "I-restart ang Windows para matapos ang setup ng USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Hinarang ng Windows App Control ang setup ng USB/IP. Makipag-ugnayan sa iyong administrator."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Nabigo ang setup ng USB/IP. Tingnan ang USB/IP sa Mga Setting → Pag-host."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Naka-off pa rin ang pansamantalang pagbabahagi ng USB. Isara ang ibang koneksyon ng USB/IP at suriin ang mga setting ng serbisyo at firewall."
+
+msgid "Device"
+msgstr "Device"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Mananatiling nakabahagi ang device na ito pagkatapos ng session. Maaari rin itong ma-access ng ibang computer na nakakaabot sa serbisyo ng USB/IP. Hindi available nang lokal ang device habang ginagamit nang remote."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Para ihinto ang pagbabahagi, i-verify ang bus ID gamit ang usbipd list at patakbuhin ang command na ito bilang administrator:"
+
+msgid "USB sharing was cancelled."
+msgstr "Kinansela ang pagbabahagi ng USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Nagbago ang USB device. I-refresh ang listahan at subukan ulit."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Nabigo ang pagbabahagi ng USB. Suriin ang serbisyo ng USB/IP at i-refresh ang listahan."
+
+msgid "This USB device is already in use"
+msgstr "Ginagamit na ang USB device na ito"
+
+msgid "The host USB connection limit was reached"
+msgstr "Naabot na ang limitasyon ng koneksyon ng USB ng host"
+
+msgid "This USB session is already open"
+msgstr "Bukas na ang USB session na ito"
+
+msgid "The USB device check timed out"
+msgstr "Nag-time out ang pagsusuri ng USB device"
+
+msgid "USB/IP device check could not start"
+msgstr "Hindi masimulan ang pagsusuri ng USB/IP device"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Suriin ang USB/IP sa tumatanggap na PC at i-refresh ang listahan."
+
+msgid "USB device connection stopped"
+msgstr "Huminto ang koneksyon ng USB device"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Hindi maikonekta ulit ang USB device. I-refresh ang listahan at subukan ulit."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Kahilingan sa pagbabahagi ng USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Suriin ang kahilingan sa pangunahing window ng AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Kailangan ang setup ng mikropono"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "I-install ang USB/IP driver mula sa pangunahing window ng AirDesk para tumanggap ng audio ng mikropono."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Walang USB/IP receive driver"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Buksan ang pangunahing window ng AirDesk at i-install ang driver para tumanggap ng mga USB device."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Pagbabahagi ng USB"
+
+msgid "The USB share request was not approved."
+msgstr "Hindi inaprubahan ang kahilingan sa pagbabahagi ng USB."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Hindi maikonekta ang remote USB device. Tingnan ang USB menu sa AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Hiniling ang koneksyon ng USB device"
+
+msgid "USB device disconnected"
+msgstr "Nadiskonekta ang USB device"
+
+msgid "USB device connected"
+msgstr "Nakakonekta ang USB device"
+
+msgid "USB device connection timed out"
+msgstr "Nag-time out ang koneksyon ng USB device"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Idiskonekta ang isang kasalukuyang USB device para makakonekta ng iba"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Maghanap ulit; hindi na nakabahagi ang USB device na ito sa ilalim ng ID na iyon"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Kailangan ng USB/IP ng Pro membership at naka-enable na mga pahintulot sa keyboard, mouse at paglipat ng file"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Kailangan ng USB/IP export ang aktibong Windows desktop"
+
+msgid "USB/IP export is no longer available"
+msgstr "Hindi na available ang USB/IP export"
+
+msgid "USB/IP is not ready"
+msgstr "Hindi pa handa ang USB/IP"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Nakakonekta na o kumokonekta ang USB device na ito"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Hintaying matapos madiskonekta ang nakaraang USB device"
+
+msgid "Administrator permission was declined."
+msgstr "Tinanggihan ang pahintulot ng administrator."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Hindi matukoy ang tumatanggap na PC."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Maaaring naka-enable pa rin ang pagbabahagi. Tingnan ang listahan ng USB device."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Kinansela ang pagpasa. Tingnan kung naka-enable pa ang pagbabahagi ng USB."
+
+msgid "Remote volume"
+msgstr "Volume ng remote"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Mag-scroll pataas"
+
+msgid "Scroll down"
+msgstr "Mag-scroll pababa"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Show"
+msgstr "Ipakita"
+
+msgid "Absolute mouse mode"
+msgstr "Absolute mouse mode"
+
+msgid "Automatic"
+msgstr "Awtomatiko"
+
+msgid "Exit fullscreen"
+msgstr "Lumabas sa fullscreen"
+
+msgid "Hide log"
+msgstr "Itago ang log"
+
+msgid "Hide toolbar"
+msgstr "Itago ang toolbar"
+
+msgid "Keyboard and navigation"
+msgstr "Keyboard at navigation"
+
+msgid "Next"
+msgstr "Susunod"
+
+msgid "Previous"
+msgstr "Nakaraan"
+
+msgid "Recent apps"
+msgstr "Mga kamakailang app"
+
+msgid "Refresh Android screen"
+msgstr "I-refresh ang screen ng Android"
+
+msgid "Show all windows"
+msgstr "Ipakita ang lahat ng window"
+
+msgid "Source size"
+msgstr "Laki ng source"
+
+msgid "Stream resolution"
+msgstr "Resolution ng stream"
+
+msgid "Host video total"
+msgstr "Kabuuang video ng host"
+
+msgid "Host capture"
+msgstr "Capture ng host"
+
+msgid "Host encode"
+msgstr "Pag-encode ng host"
+
+msgid "Host video frame time"
+msgstr "Oras ng video frame ng host"
+
+msgid "Client video total"
+msgstr "Kabuuang video ng client"
+
+msgid "Client decode"
+msgstr "Pag-decode ng client"
+
+msgid "Client video frame time"
+msgstr "Oras ng video frame ng client"
+
+msgid "Network latency"
+msgstr "Latency ng network"
+
+msgid "Host audio total"
+msgstr "Kabuuang audio ng host"
+
+msgid "Host audio encode"
+msgstr "Pag-encode ng audio ng host"
+
+msgid "Host audio frame time"
+msgstr "Oras ng audio frame ng host"
+
+msgid "Client audio total"
+msgstr "Kabuuang audio ng client"
+
+msgid "Client audio decode"
+msgstr "Pag-decode ng audio ng client"
+
+msgid "Client audio frame time"
+msgstr "Oras ng audio frame ng client"
+
+msgid "AirDesk packet metrics"
+msgstr "Mga sukatan ng packet ng AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Humiling ng pag-print ng PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Pumili ng PDF na ipi-print sa {host}"
+
+msgid "Send to remote printer"
+msgstr "Ipadala sa remote printer"
+
+msgid "PDF documents"
+msgstr "Mga PDF na dokumento"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Di-valid o nagbagong PDF. Pumili ng lokal na PDF na hanggang 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "May isinasagawa nang PDF print job."
+
+msgid "Could not open the PDF chooser."
+msgstr "Hindi mabuksan ang tagapili ng PDF."
+
+msgid "PDF print request queued."
+msgstr "Nakapila ang kahilingan sa pag-print ng PDF."
+
+msgid "PDF print request failed."
+msgstr "Nabigo ang kahilingan sa pag-print ng PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Hindi available ang remote printing para sa session na ito."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Remote PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "Naisumite ang PDF sa print portal ng host."
+
+msgid "Printing was cancelled on the host."
+msgstr "Kinansela ang pag-print sa host."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Hindi kumpirmado ang pagsusumite ng PDF print. Tingnan ang print queue ng host bago subukan ulit."
+
+msgid "PDF handed to the host print handler."
+msgstr "Naibigay ang PDF sa print handler ng host."
+
+msgid "No PDF was selected."
+msgstr "Walang napiling PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "Na-save ang PDF sa host. Hindi nagsimula ang pag-print."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Na-save ang screenshot: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Nabigo ang screenshot: hindi ma-capture ang kasalukuyang frame"
+
+msgid "Could not save the screenshot."
+msgstr "Hindi ma-save ang screenshot."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Hindi ma-verify ang na-save na screenshot."
+
+msgid "Could not save the screenshot details."
+msgstr "Hindi ma-save ang mga detalye ng screenshot."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Hindi makopya ang screenshot sa clipboard."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Nakopya ang screenshot sa clipboard"
+
+msgid "Could not open the captures folder."
+msgstr "Hindi mabuksan ang folder ng mga capture."
+
+msgid "Captures folder opened"
+msgstr "Binuksan ang folder ng mga capture"
+
+msgid "Recording started: {folder}"
+msgstr "Nagsimula ang pag-record: {folder}"
+
+msgid "Recording stopped"
+msgstr "Itinigil ang pag-record"
+
+msgid "Recording disabled by host policy"
+msgstr "Naka-disable ang pag-record ayon sa patakaran ng host"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Huminto ang pag-record: lumampas sa badyet sa disk"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Huminto ang pag-record: hindi ma-save ang isang frame"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Huminto ang pag-record: hindi maisulat ang video file"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Hindi available ang remote input. Suriin ang access ng account na ito sa /dev/uinput. Sumusubok ulit ang AirDesk bawat 5 segundo."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Hindi available ang remote input. Tiyaking naka-load ang uinput module. Sumusubok ulit ang AirDesk bawat 5 segundo."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Hindi available ang remote input. Suriin ang access sa X11 display. Sumusubok ulit ang AirDesk bawat 5 segundo."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Hindi available ang remote input. Sumusubok ulit ang AirDesk bawat 5 segundo."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Hindi available ang paraang ito ng remote input. Suriin ang mga setting ng input at ang naka-install na build."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Hindi maipadala ang drop na ito: pumili ng hanggang 256 na file na may valid na path."
+
+msgid "Unable to read the dropped file path."
+msgstr "Hindi mabasa ang path ng na-drop na file."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "kailangan ng nakakonektang Pro desktop session para sa tanaw ng mga monitor"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "hindi pa kinukumpirma ng host ang mga kakayahan sa tanaw ng mga monitor"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Hindi available ang laki ng source para sa tanaw ng mga monitor"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Hintaying maibalik ng nakaraang tanaw ng mga monitor ang stream nito"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Hintayin ang kasalukuyang pagbabago ng display bago buksan ang tanaw ng mga monitor"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Nag-time out ang pagbabalik ng stream ng tanaw ng mga monitor; napanatili ang mga naka-save na setting"
+
+msgid "Monitor overview source request timed out"
+msgstr "Nag-time out ang kahilingan sa source ng tanaw ng mga monitor"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Nabigo ang pagbabalik ng stream ng tanaw ng mga monitor: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Hindi maibalik ng tanaw ng mga monitor ang stream; napanatili ang mga naka-save na setting"
+
+msgid "Monitor overview window is not ready"
+msgstr "Hindi pa handa ang window ng tanaw ng mga monitor"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Hintayin ang unang video frame bago buksan ang tanaw ng mga monitor"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Hindi ma-initialize ang input ng tanaw ng mga monitor"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Nabigo ang stream ng tanaw ng mga monitor: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Naghihintay ang tanaw ng mga monitor na ibalik ng host ang stream"
+
+msgid "No video"
+msgstr "Walang video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Hindi inaprubahan ang pagbabahagi ng screen. Idiskonekta ang lahat ng remote na session, saka kumonekta ulit at payagan ang pagbabahagi sa computer na ito."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Natapos ang pagbabahagi ng screen. Idiskonekta ang lahat ng remote na session at kumonekta ulit para humiling muli ng pagbabahagi."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Nag-time out ang kahilingan sa pagbabahagi ng screen. Idiskonekta ang lahat ng remote na session at kumonekta ulit para subukan muli."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Hindi available ang pagbabahagi ng window. Tiyaking sinusuportahan ng desktop mo ang pagbabahagi ng iisang window."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Hindi available ang pagbabahagi ng screen. Suriin ang serbisyo ng pagbabahagi ng desktop, saka idiskonekta ang lahat ng remote na session at kumonekta ulit."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Na-save sa Downloads/AirDesk. Hindi nabago ang clipboard."
+
+msgid "Client GPU display"
+msgstr "Pagpapakita ng GPU ng client"
+
+msgid "Current / limit"
+msgstr "Kasalukuyan / limitasyon"
+
+msgid "Pending data"
+msgstr "Nakabinbing data"
+
+msgid "In flight"
+msgstr "Nasa biyahe"
+
+msgid "Packet loss"
+msgstr "Packet loss"
+
+msgid "Sent / received"
+msgstr "Naipadala / natanggap"
+
+msgid "Save logs here"
+msgstr "I-save ang mga log dito"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Hindi ma-save ang mga log. Pumili ng pribadong folder na ikaw ang may-ari."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "May dumating na PDF mula sa remote na computer."
+
+msgid "Print on this computer…"
+msgstr "I-print sa computer na ito…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "Naisumite ang PDF sa lokal na print portal."
+
+msgid "Local printing was cancelled."
+msgstr "Kinansela ang lokal na pag-print."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Hindi kumpirmado ang pagsusumite ng pag-print. Tingnan ang lokal na print queue bago subukan ulit."
+
+msgid "USB forwarding unavailable"
+msgstr "Hindi available ang pagpasa ng USB"
+
+msgid "USB list unavailable"
+msgstr "Hindi available ang listahan ng USB"
+
+msgid "No local USB devices"
+msgstr "Walang lokal na USB device"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Mga Setting → USB/IP → I-install ang USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Sa PC na ito, buksan ang Mga Setting → USB/IP para i-enable ang pansamantalang pagbabahagi."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Nabigo ang setup ng USB/IP. Tingnan ang status sa Mga Setting → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Hindi makumpirma ang paghahatid"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Tingnan ang Downloads/AirDesk sa remote na PC bago magpadala ulit."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Scr"
+
+msgid "Screen"
+msgstr "Screen"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "H"
+
+msgid "Front"
+msgstr "Harap"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "L"
+
+msgid "Rear"
+msgstr "Likod"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Bumalik"
+
+msgid "Refresh video"
+msgstr "I-refresh ang video"
+
+msgid "View only"
+msgstr "Tingin lang"
+
+msgid "Select a text field before typing."
+msgstr "Pumili ng text field bago mag-type."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Ipinapadala ang teksto kapag na-commit sa Mac mo."
+
+msgid "Two-way transfer limit"
+msgstr "Limitasyon ng dalawang-direksyong paglipat"
+
+msgid "File transfer limit"
+msgstr "Limitasyon sa paglipat ng file"
+
+msgid "Remote printing for this session"
+msgstr "Remote na pag-print para sa session na ito"
+
+msgid "Allow automatic local printing"
+msgstr "Payagan ang awtomatikong lokal na pag-print"
+
+msgid "Video source"
+msgstr "Pinagmulan ng video"
+
+msgid "Front camera"
+msgstr "Harap na camera"
+
+msgid "Rear camera"
+msgstr "Likod na camera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Naka-pause ang remote na input. Bumalik sa desktop ng Windows sa host."
+
+msgid "The Windows desktop is active again."
+msgstr "Aktibo na ulit ang desktop ng Windows."
+
+msgid "The stream resolution change got no response."
+msgstr "Walang tugon sa pagbabago ng resolution ng stream."
+
+msgid "Could not change the stream resolution."
+msgstr "Hindi mabago ang resolution ng stream."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Naka-on ang gamepad mouse mode"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Naka-off ang gamepad mouse mode"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Hindi mailipat ang video. Tingnan ang pahintulot at availability ng camera ng telepono."
+
+msgid "Reboot PC"
+msgstr "I-reboot ang PC"
+
+msgid "Restart remote PC"
+msgstr "I-restart ang remote na PC"
+
+msgid "Running tasks will be closed."
+msgstr "Isasara ang mga tumatakbong gawain."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Patuloy na binibilang ang oras ng paggamit habang nagre-restart ito."
+
+msgid "Restart and reconnect"
+msgstr "I-restart at kumonekta ulit"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC remote screen"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Payagan ang remote user na magpatakbo ng mga command bilang administrator para sa session na ito?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "I-click ang Payagan sa PC na ito o pindutin ang F8 sa keyboard nito. Hihingi ang Windows ng pag-apruba ng administrator."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Kung patuloy na nabibigo, maaaring hindi pinapayagan ng isa sa mga network ang direktang koneksyon: sumubok ng ibang network gaya ng hotspot ng telepono, o i-on ang IPv6 o UPnP sa router."

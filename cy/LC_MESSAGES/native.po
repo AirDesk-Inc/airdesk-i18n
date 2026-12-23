@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: cy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Yn cadarnhau'r allbwn"
+
+msgid "10-bit applied"
+msgstr "10-did wedi'i gymhwyso"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Diweddarwch ap y gwesteiwr i ddefnyddio 10-did."
+
+msgid "Checking both devices"
+msgstr "Yn gwirio'r ddwy ddyfais"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Dewiswch HEVC · 4:2:0 · SDR yn gyntaf."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Ni all y ddyfais hon ddatgodio/allbynnu 10-did"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Ni all y gwesteiwr amgodio 10-did"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Nid yw 10-did ar gael ar y cysylltiad hwn."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-did heb ei gymhwyso · dewiswch i roi cynnig arall."
+
+msgid "Current output: 8-bit"
+msgstr "Allbwn presennol: 8-did"
+
+msgid "Waiting for video output"
+msgstr "Yn aros am allbwn fideo"
+
+msgid "Active"
+msgstr "Gweithredol"
+
+msgid "Waiting"
+msgstr "Yn aros"
+
+msgid "Experimental"
+msgstr "Arbrofol"
+
+msgid "Upscaling"
+msgstr "Uwchraddio"
+
+msgid "Only when window > video size"
+msgstr "Dim ond pan fo ffenestr > maint fideo"
+
+msgid "Frame interpolation"
+msgstr "Rhyngosod fframiau"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Rhaid i adnewyddu'r dangosydd fod yn uwch na FPS y ffrwd"
+
+msgid "Up to 2× stream FPS"
+msgstr "Hyd at 2× FPS y ffrwd"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Angen ffynhonnell 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Yn aros ar sgrin lonydd gan fwyaf"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p neu is · SDR 8-did"
+
+msgid "May add display latency."
+msgstr "Gall ychwanegu hwyrni dangos."
+
+msgid "Color format"
+msgstr "Fformat lliw"
+
+msgid "Unavailable"
+msgstr "Ddim ar gael"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "Mae 4:4:4 yn gofyn am gefnogaeth caledwedd ar y ddau ben."
+
+msgid "Color depth"
+msgstr "Dyfnder lliw"
+
+msgid "8-bit color"
+msgstr "Lliw 8-did"
+
+msgid "10-bit color (SDR)"
+msgstr "Lliw 10-did (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Ni allai'r dangosydd hwn ddefnyddio'ch fformat lliw dewisol. Newidiwyd i 8-did 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Mae'r dangosydd hwn yn ffrydio mewn 8-did 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Methu newid i'r dangosydd hwn mewn 8-did 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Methu newid i'r dangosydd hwn."
+
+msgid "Pending"
+msgstr "Yn disgwyl"
+
+msgid "Applied"
+msgstr "Wedi'i gymhwyso"
+
+msgid "Requested"
+msgstr "Wedi gofyn"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Y ddwy ddyfais · HEVC 4:2:0 SDR yn unig"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Dewiswch 8-did cyn newid codec neu 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Derbyn ffeiliau clipfwrdd"
+
+msgid "Connected team members"
+msgstr "Aelodau tîm cysylltiedig"
+
+msgid "This connection has no team context"
+msgstr "Nid oes cyd-destun tîm i'r cysylltiad hwn"
+
+msgid "No other team members are connected"
+msgstr "Nid oes aelodau tîm eraill wedi cysylltu"
+
+msgid " · Overview"
+msgstr " · Trosolwg"
+
+msgid "Back"
+msgstr "Yn ôl"
+
+msgid "Auto"
+msgstr "Awto"
+
+msgid "Fit"
+msgstr "Ffitio"
+
+msgid "Fit to view"
+msgstr "Ffitio i'r olwg"
+
+msgid "Close"
+msgstr "Cau"
+
+msgid "Close overview"
+msgstr "Cau'r trosolwg"
+
+msgid "Display"
+msgstr "Dangosydd"
+
+msgid " · Waiting"
+msgstr " · Yn aros"
+
+msgid " · View only"
+msgstr " · Gweld yn unig"
+
+msgid " · Active"
+msgstr " · Gweithredol"
+
+msgid "Focus  ↗"
+msgstr "Canolbwyntio  ↗"
+
+msgid "Mute remote audio"
+msgstr "Tewi sain o bell"
+
+msgid "Unmute remote audio"
+msgstr "Dad-dewi sain o bell"
+
+msgid "Hide stats"
+msgstr "Cuddio ystadegau"
+
+msgid "Native resolution"
+msgstr "Cydraniad brodorol"
+
+msgid "Resolution"
+msgstr "Cydraniad"
+
+msgid "Frame rate"
+msgstr "Cyfradd fframiau"
+
+msgid "Displays"
+msgstr "Dangosyddion"
+
+msgid " online"
+msgstr " ar-lein"
+
+msgid "Switch here · new window on the right"
+msgstr "Newid yma · ffenestr newydd ar y dde"
+
+msgid "Select a display in this window."
+msgstr "Dewiswch ddangosydd yn y ffenestr hon."
+
+msgid "Monitor overview"
+msgstr "Trosolwg monitorau"
+
+msgid "Add virtual display"
+msgstr "Ychwanegu dangosydd rhithwir"
+
+msgid "Add only"
+msgstr "Ychwanegu yn unig"
+
+msgid "Add VDD in new window"
+msgstr "Ychwanegu VDD mewn ffenestr newydd"
+
+msgid "New window"
+msgstr "Ffenestr newydd"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Dewiswch ID dangosydd rhithwir a ychwanegwyd gan y cysylltiad hwn."
+
+msgid "Remove virtual display"
+msgstr "Tynnu dangosydd rhithwir"
+
+msgid "Refresh displays"
+msgstr "Adnewyddu dangosyddion"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Mae ffenestri dangosydd ychwanegol ar gael gyda Pro."
+
+msgid "Organization & contract"
+msgstr "Sefydliad a chontract"
+
+msgid "Devices & team"
+msgstr "Dyfeisiau a thîm"
+
+msgid "My account"
+msgstr "Fy nghyfrif"
+
+msgid "Find USB devices"
+msgstr "Canfod dyfeisiau USB"
+
+msgid "Exported on this PC"
+msgstr "Wedi'i allforio ar y PC hwn"
+
+msgid "Not available yet"
+msgstr "Ddim ar gael eto"
+
+msgid "Connected"
+msgstr "Wedi cysylltu"
+
+msgid "Connecting"
+msgstr "Yn cysylltu"
+
+msgid "Connect"
+msgstr "Cysylltu"
+
+msgid "Disconnect USB device"
+msgstr "Datgysylltu dyfais USB"
+
+msgid "Organization"
+msgstr "Sefydliad"
+
+msgid "My computers"
+msgstr "Fy nghyfrifiaduron"
+
+msgid "Team computers · members · roles"
+msgstr "Cyfrifiaduron tîm · aelodau · rolau"
+
+msgid "Seats · plan · billing"
+msgstr "Seddi · cynllun · bilio"
+
+msgid "Plan & billing"
+msgstr "Cynllun a bilio"
+
+msgid "Available with Pro"
+msgstr "Ar gael gyda Pro"
+
+msgid "Multiple display windows"
+msgstr "Sawl ffenestr ddangosydd"
+
+msgid "4:4:4 color"
+msgstr "Lliw 4:4:4"
+
+msgid "Screen recording"
+msgstr "Recordio sgrin"
+
+msgid "Explore Pro"
+msgstr "Archwilio Pro"
+
+msgid "Available with Teams"
+msgstr "Ar gael gyda Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · rheoli tîm"
+
+msgid "Contract support"
+msgstr "Cymorth contract"
+
+msgid "Deployment & support"
+msgstr "Defnyddio a chymorth"
+
+msgid "Support is subject to your contract."
+msgstr "Mae cymorth yn amodol ar eich contract."
+
+msgid "Send shortcut"
+msgstr "Anfon llwybr byr"
+
+msgid "Task Manager"
+msgstr "Rheolwr Tasgau"
+
+msgid "More tools"
+msgstr "Rhagor o offer"
+
+msgid "Show log"
+msgstr "Dangos y log"
+
+msgid "Open captures folder"
+msgstr "Agor y ffolder cipiadau"
+
+msgid "Video codec"
+msgstr "Codec fideo"
+
+msgid "Statistics fields"
+msgstr "Meysydd ystadegau"
+
+msgid "On"
+msgstr "Ymlaen"
+
+msgid "Off"
+msgstr "Wedi diffodd"
+
+msgid "Quick settings"
+msgstr "Gosodiadau cyflym"
+
+msgid "2× interpolated"
+msgstr "Rhyngosodwyd 2×"
+
+msgid "Custom"
+msgstr "Personol"
+
+msgid "Native sends the display's original pixels."
+msgstr "Mae Brodorol yn anfon picseli gwreiddiol y dangosydd."
+
+msgid "Bitrate limit"
+msgstr "Terfyn cyfradd didau"
+
+msgid "Clipboard transfer rate"
+msgstr "Cyfradd trosglwyddo clipfwrdd"
+
+msgid "Video quality"
+msgstr "Ansawdd fideo"
+
+msgid "Bitrate"
+msgstr "Cyfradd didau"
+
+msgid "Input & audio"
+msgstr "Mewnbwn a sain"
+
+msgid "Mouse mode"
+msgstr "Modd llygoden"
+
+msgid "Absolute"
+msgstr "Absoliwt"
+
+msgid "Relative"
+msgstr "Cymharol"
+
+msgid "Muted"
+msgstr "Wedi'i dewi"
+
+msgid "Open"
+msgstr "Agor"
+
+msgid "Privacy mode"
+msgstr "Modd preifatrwydd"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Cuddio sgrin y gwesteiwr · caniateir mewnbwn lleol"
+
+msgid "Hide host screen · block local input"
+msgstr "Cuddio sgrin y gwesteiwr · rhwystro mewnbwn lleol"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Rhyddhau'n lleol: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Rhannu ffeiliau clipfwrdd"
+
+msgid "Send clipboard files"
+msgstr "Anfon ffeiliau clipfwrdd"
+
+msgid "File transfer list"
+msgstr "Rhestr trosglwyddo ffeiliau"
+
+msgid "File transfer rate"
+msgstr "Cyfradd trosglwyddo ffeiliau"
+
+msgid "Capture & statistics"
+msgstr "Cipio ac ystadegau"
+
+msgid "Stop recording"
+msgstr "Stopio recordio"
+
+msgid "Record screen"
+msgstr "Recordio'r sgrin"
+
+msgid "Copy screen"
+msgstr "Copïo'r sgrin"
+
+msgid "Capture screen"
+msgstr "Cipio'r sgrin"
+
+msgid "Hide statistics"
+msgstr "Cuddio ystadegau"
+
+msgid "Show statistics"
+msgstr "Dangos ystadegau"
+
+msgid "More tools · statistics fields"
+msgstr "Rhagor o offer · meysydd ystadegau"
+
+msgid "Fullscreen"
+msgstr "Sgrin lawn"
+
+msgid "Disconnect"
+msgstr "Datgysylltu"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Wedi diffodd"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Mae angen aelodaeth Pro ar gyfer cydraniadau uwch na 1080p, cyfraddau fframiau uwch na 60 FPS a 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Methu agor y porwr. Rhowch gynnig arall ar fotwm y gwiriad diogelwch."
+
+msgid "Could not open browser. URL: "
+msgstr "Methu agor y porwr. URL: "
+
+msgid "Connected computer"
+msgstr "Cyfrifiadur cysylltiedig"
+
+msgid "Terminal"
+msgstr "Terfynell"
+
+msgid "File explorer"
+msgstr "Archwiliwr ffeiliau"
+
+msgid "Remote automation"
+msgstr "Awtomeiddio o bell"
+
+msgid "Remote tools"
+msgstr "Offer o bell"
+
+msgid "Default display"
+msgstr "Dangosydd rhagosodedig"
+
+msgid "Display "
+msgstr "Dangosydd "
+
+msgid " · Connected"
+msgstr " · Wedi cysylltu"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Yn aros i wasanaeth gwesteiwr Windows gofrestru'r cyfrifiadur hwn."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Methu cadw gosodiad rhannu'r cyfrifiadur hwn."
+
+msgid "Could not save debug mode."
+msgstr "Methu cadw'r modd dadfygio."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Methu cadw iaith yr ap. Rhowch gynnig arall arni."
+
+msgid "Auto (account)"
+msgstr "Awto (cyfrif)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Nid yw llwybrau byr y gwesteiwr ar gael. Defnyddiwch Stopio rhannu i ddod â chysylltiadau o bell i mewn i ben."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Nid yw llwybrau byr y gwesteiwr ar gael. Rhowch gynnig ar gyfuniad allweddi arall neu gwiriwch ganiatadau'r system."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Methu dechrau cipio llwybr byr. Rhowch gynnig arall arni."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Mae trosglwyddiad ffeil eisoes ar waith. Rhowch gynnig arall pan fydd wedi gorffen."
+
+msgid "Failed stage: "
+msgstr "Y cam a fethodd: "
+
+msgid "Reason: "
+msgstr "Rheswm: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Ni adroddodd y broses reswm manwl."
+
+msgid "Next step: "
+msgstr "Y cam nesaf: "
+
+msgid "Error code: "
+msgstr "Cod gwall: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Mae'r cyfrifiadur hwn yn y modd gwesteiwr yn unig ar ôl 30 diwrnod heb ddefnydd allanol o bell. Mewngofnodwch eto yma i gysylltu â chyfrifiaduron eraill. Mae cysylltiadau i mewn yn dal ar gael."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Methu agor y ffolder recordiadau: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Mae'r gosodiadau o bell yn annilys"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Methu anfon y newid gosodiadau at rai ffenestri pell"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Gosodiadau ffenestri pell yn cyfateb: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Gwrthodwyd gosodiadau ffenestri pell: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Methu cadarnhau a gymhwyswyd cyfradd didau'r ffenestr bell: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Cymhwysodd y gwesteiwr derfyn cyfradd didau gwahanol: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Yn cadarnhau gosodiadau ffenestri pell: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Gosodiadau ffenestri pell yn cyfateb: {counts} — mae ffenestri nad ydynt yn cyfateb yn aros, wedi'u gwrthod neu angen ailgysylltu. Mae pob bar offer yn dangos ei werthoedd presennol"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Mae cysylltiadau monitor dwbl ar gael gyda chynlluniau Pro neu uwch"
+
+msgid "Could not read network adapters."
+msgstr "Methu darllen addaswyr rhwydwaith."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Angen caniatâd gweinyddwr. Rhowch gynnig arall ar Caniatáu."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Cychwyn o bell yn barod · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Efallai y bydd angen galluogi Wake on LAN / deffro PCIe yn BIOS/UEFI hefyd."
+
+msgid "Install link sent to your account email."
+msgstr "Anfonwyd y ddolen osod i e-bost eich cyfrif."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Methu anfon y ddolen osod. Rhowch gynnig arall yn nes ymlaen."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Methu cadw'ch dewis. Ni alluogwyd adrodd. Rhowch gynnig arall arni."
+
+msgid "Could not open browser: {url}"
+msgstr "Methu agor y porwr: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Caniatewch fynediad Hygyrchedd i AirDesk yng ngosodiadau macOS i ddefnyddio llwybrau byr y gwesteiwr."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Mae llwybrau byr gwesteiwr macOS yn cefnogi allweddi ffwythiant F1 i F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Methu cofrestru llwybrau byr y gwesteiwr. Gwiriwch ganiatadau'r system weithredu a rhowch gynnig arall arni."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Mae'r llwybr byr hwn eisoes yn cael ei ddefnyddio. Dewiswch gyfuniad allweddi arall."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Mae'r system weithredu yn cadw'r llwybr byr hwn. Dewiswch gyfuniad allweddi arall."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Methu cadw gosodiadau'r llwybr byr. Rhowch gynnig arall arni."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Cynhwyswch Ctrl, Alt neu Meta gyda'r allwedd."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Methu cymhwyso'r llwybr byr hwn. Dewiswch gyfuniad allweddi arall."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Mae glanhau'r sgrin flaenorol wedi stopio. Nid yw cysylltiadau sgrin newydd ar gael dros dro; mae sesiynau mewnbwn a therfynell yn dal ar gael."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Ni ellid cwblhau'r weithred. Gwiriwch y cysylltiad a chaniatadau'r system, yna rhowch gynnig arall arni."
+
+msgid "Authenticated user"
+msgstr "Defnyddiwr wedi'i ddilysu"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Cysylltiad o bell"
+
+msgid "AirDesk remote access has started."
+msgstr "Mae mynediad o bell AirDesk wedi dechrau."
+
+msgid "A remote connection has started."
+msgstr "Mae cysylltiad o bell wedi dechrau."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Pwyswch {shortcut} ar y PC hwn i ddod â phob cysylltiad o bell i ben."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Cyfrifiadur: {computer}\nDefnyddiwr: {account}"
+
+msgid "Dismiss"
+msgstr "Diystyru"
+
+msgid "Restart"
+msgstr "Ailgychwyn"
+
+msgid "Start when the computer starts"
+msgstr "Cychwyn pan fo'r cyfrifiadur yn cychwyn"
+
+msgid "Quit"
+msgstr "Gadael"
+
+msgid "Turn off host service"
+msgstr "Diffodd y gwasanaeth gwesteiwr"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Gwesteiwr yn rhedeg"
+
+msgid "Choose up to 16 files per send."
+msgstr "Dewiswch hyd at 16 o ffeiliau fesul anfoniad."
+
+msgid "Loading…"
+msgstr "Yn llwytho…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Defnyddiwch enw dilys heb / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Agorwch ffolder yn gyntaf."
+
+msgid "There is nothing to send here."
+msgstr "Nid oes dim i'w anfon yma."
+
+msgid "Created"
+msgstr "Wedi creu"
+
+msgid "Renamed"
+msgstr "Wedi ailenwi"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Methu llwytho'r lleoliad hwn. Gwiriwch y llwybr a chaniatadau'r gwesteiwr."
+
+msgid "Preparing files…"
+msgstr "Yn paratoi ffeiliau…"
+
+msgid "Preparing download…"
+msgstr "Yn paratoi i lawrlwytho…"
+
+msgid "Downloading…"
+msgstr "Yn lawrlwytho…"
+
+msgid "File sent"
+msgstr "Anfonwyd y ffeil"
+
+msgid "Transfer skipped"
+msgstr "Hepgorwyd y trosglwyddiad"
+
+msgid "The source and destination are the same item."
+msgstr "Yr un eitem yw'r ffynhonnell a'r gyrchfan."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Mae metadata'r ffolder yn fwy na 16 MiB. Anfonwch grwpiau llai."
+
+msgid "There is not enough free space at the destination."
+msgstr "Nid oes digon o le rhydd yn y gyrchfan."
+
+msgid "Available space unknown"
+msgstr "Lle rhydd anhysbys"
+
+msgid "free"
+msgstr "yn rhydd"
+
+msgid "Download complete"
+msgstr "Cwblhawyd y lawrlwytho"
+
+msgid "Cancelling…"
+msgstr "Yn canslo…"
+
+msgid "Transfer cancelled"
+msgstr "Canslwyd y trosglwyddo"
+
+msgid "Connection ended"
+msgstr "Daeth y cysylltiad i ben"
+
+msgid "Folder"
+msgstr "Ffolder"
+
+msgid "File"
+msgstr "Ffeil"
+
+msgid "Quick access"
+msgstr "Mynediad cyflym"
+
+msgid "Use a shorter file name filter."
+msgstr "Defnyddiwch hidlydd enw ffeil byrrach."
+
+msgid "Home"
+msgstr "Hafan"
+
+msgid "Desktop"
+msgstr "Bwrdd gwaith"
+
+msgid "Documents"
+msgstr "Dogfennau"
+
+msgid "Downloads"
+msgstr "Lawrlwythiadau"
+
+msgid "Pictures"
+msgstr "Lluniau"
+
+msgid "Music"
+msgstr "Cerddoriaeth"
+
+msgid "Videos"
+msgstr "Fideos"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Mae ffeil â'r enw hwn eisoes yn bodoli. Dewiswch enw arall."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Nid yw mynediad at ffeiliau ar gael. Gwiriwch ganiatadau'r gwesteiwr ac ailagorwch y sesiwn."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Gwrthodwyd mynediad i'r ffolder hwn. Caniatewch fynediad at ffeiliau ar y gwesteiwr, yna rhowch gynnig arall arni."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Newidiodd y ffynhonnell yn ystod y trosglwyddo. Anfonwch hi eto."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Diweddarwch AirDesk ar y ddwy ddyfais i ddilysu trosglwyddiadau ffeiliau."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Methodd dilysu'r ffeil. Ni ddisodlwyd y gyrchfan; rhowch gynnig arall arni."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Methu darllen y ffeil i'w dilysu. Gwiriwch fynediad a rhowch gynnig arall arni."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Ni chadarnhaodd y gwesteiwr fynediad at ffeiliau. Diweddarwch y ddau gyfrifiadur a gwiriwch ganiatadau'r gwesteiwr."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Ni chefnogir dolenni symbolaidd. Dewiswch y ffolder gwreiddiol."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Methodd trosglwyddo'r ffeil. Gwiriwch y lleoliad, y caniatadau a'r lle rhydd."
+
+msgid "Original preserved at: {detail}"
+msgstr "Cadwyd y gwreiddiol yn: {detail}"
+
+msgid "Sending {name}"
+msgstr "Yn anfon {name}"
+
+msgid "Attention"
+msgstr "Sylw"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Mae'r mewnbwn yn fwy na 16 KiB ac ni chafodd ei anfon."
+
+msgid "Closing"
+msgstr "Yn cau"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Methu cychwyn ffenestr y derfynell."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Ni roddwyd y mewnbwn yn y ciw. Caewch ac ailagorwch y sesiwn."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Methu anfon maint y derfynell. Caewch ac ailagorwch y sesiwn."
+
+msgid "Unable to send terminal response."
+msgstr "Methu anfon ymateb y derfynell."
+
+msgid "Unable to process terminal output."
+msgstr "Methu prosesu allbwn y derfynell."
+
+msgid "Too many terminal responses."
+msgstr "Gormod o ymatebion terfynell."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Galluogwch Derfynell bell yng ngosodiadau'r gwesteiwr."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Ni chaniateir i'r cysylltiad hwn gyrchu'r derfynell bell."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Analluogwyd defnyddio terfynell bell ar y gwesteiwr. Gwiriwch ei osodiadau."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Daeth terfynell y gwesteiwr i ben. Caewch ac ailagorwch y ffenestr hon."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Efallai bod y mewnbwn wedi'i ddanfon yn rhannol. Gwiriwch yr allbwn ac ailagorwch y sesiwn; peidiwch ag ailanfon y gorchymyn yn ddall."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Gwall terfynell. Caewch ac ailagorwch y sesiwn."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Collwyd allbwn y derfynell. Caewch ac ailagorwch y sesiwn."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Methu cadarnhau newid maint y derfynell."
+
+msgid "Connection ended."
+msgstr "Daeth y cysylltiad i ben."
+
+msgid "Terminal closed."
+msgstr "Caewyd y derfynell."
+
+msgid "Terminal communication error."
+msgstr "Gwall cyfathrebu'r derfynell."
+
+msgid "Terminal connection was lost."
+msgstr "Collwyd cysylltiad y derfynell."
+
+msgid "Switch windows"
+msgstr "Newid ffenestri"
+
+msgid "Privacy"
+msgstr "Preifatrwydd"
+
+msgid "Two-way file transfer rate"
+msgstr "Cyfradd trosglwyddo ffeiliau ddwyffordd"
+
+msgid "Toolbar command"
+msgstr "Gorchymyn bar offer"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Methu cadarnhau cyflwr gorchudd y sgrin breifatrwydd. Ceisiwch ei ddiffodd eto."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Preifatrwydd ymlaen: mae sgrin y gwesteiwr wedi'i chuddio. Caniateir mewnbwn lleol"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Preifatrwydd wedi diffodd: adferwyd sgrin y gwesteiwr"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Preifatrwydd ymlaen: mae sgrin y gwesteiwr a mewnbwn lleol wedi'u diogelu"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Preifatrwydd wedi diffodd: adferwyd sgrin a mewnbwn y gwesteiwr"
+
+msgid "{action} applied"
+msgstr "{action} wedi'i gymhwyso"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: anfonwyd y cais at wasanaeth Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Mae preifatrwydd yn cael ei ddefnyddio gan gysylltiad o bell arall neu'n cael ei ryddhau"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: mae'r gorchymyn blaenorol yn dal i gael ei brosesu. Rhowch gynnig arall yn fuan"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Mae'r modd preifatrwydd ar gael gyda chyfrif Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: nid yw'r gwesteiwr yn cefnogi hyn yn ei amgylchedd presennol"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Methodd Ctrl+Alt+Del: gwiriwch AirdeskService y gwesteiwr a pholisi SAS meddalwedd Windows sy'n caniatáu Gwasanaethau"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: methwyd â'i gymhwyso ar y gwesteiwr (gwiriwch log y gwesteiwr)"
+
+msgid "Privacy mode is on"
+msgstr "Mae'r modd preifatrwydd ymlaen"
+
+msgid "Privacy mode is off"
+msgstr "Mae'r modd preifatrwydd wedi'i ddiffodd"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: methwyd ag anfon y gorchymyn"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: yn aros am y gwesteiwr"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: dim ymateb gan y gwesteiwr. Gwiriwch ddiweddariad/cysylltiad y gwesteiwr (heb gadarnhad ei fod wedi'i gymhwyso)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Methu cymhwyso'r modd dangosydd a gadwyd; yn agor y dangosydd yn ei fodd presennol"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Methodd newid modd dangosydd y gwesteiwr: gwiriwch y cydraniadau a'r cyfraddau adnewyddu a gefnogir"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Ar lwybr rhyngrwyd mae'r ffrwd yn {fps} FPS, a ddangosir ar 240 FPS gyda rhyngosod 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "Dim ond ar gysylltiad rhwydwaith lleol (LAN) mae 240 FPS ar gael; yn ffrydio ar {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Mae'r dangosydd hwn yn rhedeg ar {hz} Hz; yn ffrydio ar {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ni chafwyd ymateb i'r newid dangosydd, felly canslwyd y newid cydraniad. Dewiswch ef eto"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Dewiswch liw 8-did ac arhoswch am gadarnhad cyn newid codec, 4:4:4, neu ddatgodiwr."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Nid yw'r datgodiwr meddalwedd ar gael gyda'r rendrwr hwn"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Mae newidiadau rendrwr yn berthnasol ar ôl ailgysylltu"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Mae newid rendrwr {renderer} yn berthnasol ar ôl ailgysylltu"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Nid yw amgodio caledwedd ar gael, felly newidiodd amgodio i'r CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Methu actifadu'r dangosydd rhithwir. Dewiswch Ychwanegu dangosydd dan Gosodiadau > Dangosydd."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Nid yw AirDeskVDD wedi'i osod ar y cyfrifiadur o bell. Yn dangos ei sgrin drwy gipio GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Nid yw AirDeskVDD ar y cyfrifiadur o bell ar gael. Yn dangos ei sgrin drwy gipio GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Nid yw AirDeskVDD wedi'i osod ar y cyfrifiadur o bell"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Nid yw'r cyfrifiadur o bell yn cefnogi dangosyddion rhithwir"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Methu newid y dangosydd rhithwir ar y cyfrifiadur o bell"
+
+msgid "Relative mouse mode"
+msgstr "Modd llygoden gymharol"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: newid i'r modd absoliwt"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ddim ar gael)"
+
+msgid "Custom {size}"
+msgstr "Personol {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Awto"
+
+msgid "Default"
+msgstr "Rhagosodiad"
+
+msgid "Display {index}"
+msgstr "Dangosydd {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Yn anfon y clipfwrdd... {percent}%"
+
+msgid "No video signal"
+msgstr "Dim signal fideo"
+
+msgid "Unlimited"
+msgstr "Diderfyn"
+
+msgid "Connecting..."
+msgstr "Yn cysylltu..."
+
+msgid "Host blocked this screen"
+msgstr "Rhwystrodd y gwesteiwr y sgrin hon"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Nid yw'r llwybr cipio presennol yn cefnogi preifatrwydd lleol"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Mae preifatrwydd yn cael ei ryddhau. Rhowch gynnig arall yn fuan"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Terfynodd amser cymhwyso preifatrwydd neu fe'i canslwyd"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Enw ffeil heb ei gefnogi: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Methu creu dynodwr trosglwyddo"
+
+msgid "File transfer encryption is not supported"
+msgstr "Ni chefnogir amgryptio trosglwyddo ffeiliau"
+
+msgid "SHA-256 initialization failed"
+msgstr "Methodd cychwyn SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "Ni chefnogir SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "Methodd cyfrifo SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "Nid yw'n llwybr ffeil absoliwt dilys"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Ni ellir trosglwyddo dolenni symbolaidd na ffolderi cysylltiedig"
+
+msgid "Could not read the file"
+msgstr "Methu darllen y ffeil"
+
+msgid "The file changed during the transfer"
+msgstr "Newidiodd y ffeil yn ystod y trosglwyddo"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Mae'r un trosglwyddiad ar waith ar gysylltiad arall"
+
+msgid "The file list is too large or empty"
+msgstr "Mae'r rhestr ffeiliau yn rhy fawr neu'n wag"
+
+msgid "Invalid file size"
+msgstr "Maint ffeil annilys"
+
+msgid "The file is too large"
+msgstr "Mae'r ffeil yn rhy fawr"
+
+msgid "Invalid file information"
+msgstr "Gwybodaeth ffeil annilys"
+
+msgid "The total file size is too large"
+msgstr "Mae cyfanswm maint y ffeiliau yn rhy fawr"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Enwau ffeiliau dyblyg, neu enwau sy'n gwahaniaethu o ran llythrennau bach a mawr yn unig"
+
+msgid "Invalid folder structure"
+msgstr "Strwythur ffolderi annilys"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Caewyd y cysylltiad neu ni chaniateir trosglwyddo ffeiliau"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Canslwyd trosglwyddo'r ffeil. Anfonwch eto i ailddechrau"
+
+msgid "Could not create a file transfer packet"
+msgstr "Methu creu pecyn trosglwyddo ffeiliau"
+
+msgid "No file transfer path is available"
+msgstr "Nid oes llwybr trosglwyddo ffeiliau ar gael"
+
+msgid "The file transfer path is not responding"
+msgstr "Nid yw'r llwybr trosglwyddo ffeiliau yn ymateb"
+
+msgid "File reception cancelled"
+msgstr "Canslwyd derbyn y ffeil"
+
+msgid "The other PC could not save the file"
+msgstr "Ni allai'r PC arall gadw'r ffeil"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Stopiwyd aros i'r PC arall gadarnhau derbyn. Anfonwch eto i ailddechrau"
+
+msgid "Could not save the received file to disk"
+msgstr "Methu cadw'r ffeil a dderbyniwyd ar y ddisg"
+
+msgid "The file list is nested too deeply"
+msgstr "Mae'r rhestr ffeiliau wedi'i nythu'n rhy ddwfn"
+
+msgid "Invalid recovery identifier"
+msgstr "Dynodwr adfer annilys"
+
+msgid "The saved transfer information does not match"
+msgstr "Nid yw'r wybodaeth drosglwyddo a gadwyd yn cyfateb"
+
+msgid "Could not save the resume information"
+msgstr "Methu cadw'r wybodaeth ailddechrau"
+
+msgid "Invalid partial file"
+msgstr "Ffeil rannol annilys"
+
+msgid "Invalid file index"
+msgstr "Mynegai ffeil annilys"
+
+msgid "The file receive position does not match"
+msgstr "Nid yw safle derbyn y ffeil yn cyfateb"
+
+msgid "Could not open the partial file"
+msgstr "Methu agor y ffeil rannol"
+
+msgid "Could not save the received file"
+msgstr "Methu cadw'r ffeil a dderbyniwyd"
+
+msgid "Could not save an empty file"
+msgstr "Methu cadw ffeil wag"
+
+msgid "The file did not arrive completely"
+msgstr "Ni chyrhaeddodd y ffeil yn llawn"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Methodd dilysu'r ffeil. Anfonwch eto i adfer"
+
+msgid "The file list has not been verified yet"
+msgstr "Nid yw'r rhestr ffeiliau wedi'i dilysu eto"
+
+msgid "Some files are incomplete"
+msgstr "Mae rhai ffeiliau'n anghyflawn"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Mae ffeil sy'n troi'n yr un enw eisoes yn bodoli ar y PC hwn"
+
+msgid "Could not create the received folder"
+msgstr "Methu creu'r ffolder a dderbyniwyd"
+
+msgid "Could not publish the received file"
+msgstr "Methu cyhoeddi'r ffeil a dderbyniwyd"
+
+msgid "Could not deliver the received files"
+msgstr "Methu danfon y ffeiliau a dderbyniwyd"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Methu rhoi'r ffeiliau a dderbyniwyd ar y clipfwrdd"
+
+msgid "Another file transfer is in progress"
+msgstr "Mae trosglwyddiad ffeil arall ar waith"
+
+msgid "The file list size or order is invalid"
+msgstr "Mae maint neu drefn y rhestr ffeiliau yn annilys"
+
+msgid "Duplicate file list"
+msgstr "Rhestr ffeiliau ddyblyg"
+
+msgid "Invalid restart request"
+msgstr "Cais ailddechrau annilys"
+
+msgid "Could not reset the partial file"
+msgstr "Methu ailosod y ffeil rannol"
+
+msgid "Invalid save confirmation position"
+msgstr "Safle cadarnhau cadw annilys"
+
+msgid "Unsupported file transfer request"
+msgstr "Cais trosglwyddo ffeil heb ei gefnogi"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Mae'r ciw derbyn ffeiliau yn llawn. Anfonwch eto i ailddechrau"
+
+msgid "Could not save the recovery identifier"
+msgstr "Methu cadw'r dynodwr adfer"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Mae'r dynodwr adfer a gadwyd yn annilys"
+
+msgid "A file transfer is already in progress"
+msgstr "Mae trosglwyddiad ffeil eisoes ar waith"
+
+msgid "The file list is too large"
+msgstr "Mae'r rhestr ffeiliau yn rhy fawr"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Dim ond ffeiliau a ffolderi arferol y gellir eu trosglwyddo"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Gellir trosglwyddo hyd at 10,000 o ffeiliau a ffolderi"
+
+msgid "The source folder path changed"
+msgstr "Newidiodd llwybr y ffolder ffynhonnell"
+
+msgid "Unsupported source name"
+msgstr "Enw ffynhonnell heb ei gefnogi"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Adroddodd y PC arall safle ailddechrau annilys"
+
+msgid "Could not open the file to send"
+msgstr "Methu agor y ffeil i'w hanfon"
+
+msgid "Invalid save confirmation response"
+msgstr "Ymateb cadarnhau cadw annilys"
+
+msgid "File transfer cancelled"
+msgstr "Canslwyd trosglwyddo'r ffeil"
+
+msgid "Invalid file save confirmation response"
+msgstr "Ymateb cadarnhau cadw ffeil annilys"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Diweddarwch yr ap ar y ddau PC i'r fersiwn ddiweddaraf i drosglwyddo ffolderi"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Mwy na 10 ffeil. Argymhellir eu cywasgu'n ZIP cyn eu hanfon. Dewiswyd: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Cadwyd {count} ffeil/ffolder · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Yn anfon ffeiliau…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Anfonwyd y ffeiliau. Efallai na fydd dyfeisiau hŷn yn cadarnhau cadw · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Ni ddechreuwyd trosglwyddo ffeiliau. Gwiriwch fod ffeiliau wedi'u copïo ar y gwesteiwr."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Ni chanfuwyd ffeiliau. Copïwch y ffeiliau ar y gwesteiwr a rhowch gynnig arall arni."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Methu darllen clipfwrdd y gwesteiwr. Copïwch y ffeiliau eto a rhowch gynnig arall arni."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Ni allai'r gwesteiwr gyrchu'r ffeiliau a gopïwyd. Gwiriwch ganiatadau'r ffeiliau."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Dewiswch ddim mwy na 256 o ffeiliau neu ffolderi fesul trosglwyddiad."
+
+msgid "Sign in on the host and try again."
+msgstr "Mewngofnodwch ar y gwesteiwr a rhowch gynnig arall arni."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Ni allai'r gwesteiwr ddechrau trosglwyddo'r ffeil. Rhowch gynnig arall arni."
+
+msgid "Requested clipboard files from the host"
+msgstr "Gofynnwyd am ffeiliau clipfwrdd gan y gwesteiwr"
+
+msgid "Could not request clipboard files"
+msgstr "Methu gofyn am ffeiliau clipfwrdd"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Dim ond at PC o bell cysylltiedig y gellir anfon y clipfwrdd"
+
+msgid "The file transfer connection was closed"
+msgstr "Caewyd y cysylltiad trosglwyddo ffeiliau"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Nid yw'r PC arall yn cefnogi trosglwyddo ffolderi. Dewiswch Anfon fel ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Derbyniwyd y ffeiliau. Yn barod i'w gludo"
+
+msgid "Verifying received files…"
+msgstr "Yn dilysu'r ffeiliau a dderbyniwyd…"
+
+msgid "Receiving files…"
+msgstr "Yn derbyn ffeiliau…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Yn cadarnhau cadw ar y PC o bell… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Agor y ffolder"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Mae recordio sgrin yn gofyn am Pro neu uwch"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Terfynodd yr amser wrth wirio'r cysylltiad preifatrwydd"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Diffoddwyd y modd preifatrwydd yn lleol"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Methu cymhwyso gorchudd y sgrin breifatrwydd. Gwall Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Methu cadarnhau bod gorchudd y sgrin breifatrwydd wedi'i dynnu"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Methu cadarnhau bod gorchudd y sgrin breifatrwydd wedi'i dynnu: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Mae'r modd preifatrwydd ar gael wrth rannu drwy wasanaeth Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Nid yw system weithredu'r gwesteiwr hwn yn cefnogi preifatrwydd sgrin leol"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Daeth y cysylltiad preifatrwydd i ben, felly tynnwyd gorchudd y sgrin"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Diffoddwyd preifatrwydd oherwydd na ellid eithrio gorchudd y sgrin o'r cipio"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Nid oes monitor ar gael ar gyfer gorchudd y sgrin"
+
+msgid "Could not create the screen cover window"
+msgstr "Methu creu ffenestr gorchudd y sgrin"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Newidiodd y sesiwn fewngofnodi, felly tynnwyd gorchudd y sgrin"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Newidiodd ffurfweddiad y monitor, felly tynnwyd gorchudd y sgrin"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Modd preifatrwydd AirDesk\nSgrin wedi'i chuddio yn unig · caniateir mewnbwn bysellfwrdd a llygoden\nI'w ddiffodd: diffoddwch y modd preifatrwydd yn y bar offer o bell"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Dim ond ar westeiwyr sy'n eiddo i AirdeskService mae Ctrl+Alt+Del ar gael"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Rhaid i bolisi SAS meddalwedd Windows ganiatáu Gwasanaethau"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Dim ond ar westeiwyr gwasanaeth Windows y cefnogir Ctrl+Alt+Del"
+
+msgid "Allow remote file access"
+msgstr "Caniatáu mynediad at ffeiliau o bell"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "Ni allai AirDesk gyrchu: {folders}. Caniatewch y ffolderi hyn yn System Settings → Privacy & Security → Files & Folders. Mae mynediad terfynell yn aros wedi'i alluogi; dim ond lleoliadau a ganiatewch y gall pori ffeiliau a gorchmynion eu defnyddio. Mae Full Disk Access yn ddewisol ar gyfer lleoliadau gwarchodedig eraill a rhaid i chi ei alluogi yn System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Gosodiadau Files & Folders"
+
+msgid "Later"
+msgstr "Yn nes ymlaen"
+
+msgid "Full Disk Access settings"
+msgstr "Gosodiadau Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Angen caniatâd i drosglwyddo ffeiliau"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "Mae AirDesk yn anfon ac yn derbyn ffeiliau drwy eich ffolder Downloads (Downloads/AirDesk). Caniatewch Downloads i AirDesk yn System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Agor y gosodiadau"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Adroddwch y cod hwn, y cam a fethodd a'r rheswm manwl."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Gwiriwch eich manylion mewngofnodi a mewngofnodwch eto."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Gwiriwch osodiadau mynediad, haen a chymeradwyaeth y gwesteiwr gyda'i berchennog."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Gwiriwch ymateb yr API a'r cysylltedd â'r gweinydd AirDesk, yna rhowch gynnig arall arni."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Adnewyddwch y rhestr gyfrifiaduron a gwiriwch fod y gwesteiwr ar-lein ac yn rhannu."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Gofynnwch i berchennog y gwesteiwr wirio'r cais cysylltu a rhoi cynnig arall arni."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Rhowch gynnig arall tra bo perchennog y gwesteiwr ar gael i gymeradwyo'r cais."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Cofnodwch reswm yr ymateb a gwiriwch fod fersiynau'r ap a'r gweinydd yn gydnaws."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Agorwch y ddolen dilysu e-bost ar y cyfrifiadur hwn gan ddefnyddio'r un rhwydwaith, yna mewngofnodwch eto. Mae'r ddolen yn ddilys am 15 munud."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Ni ellid anfon yr e-bost dilysu. Arhoswch ychydig a mewngofnodwch eto."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Mewngofnodwch eto ar y cyfrifiadur hwn i gysylltu â chyfrifiaduron eraill. Mae cysylltiadau i mewn yn dal ar gael."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Mae'ch mewngofnodiad wedi dod i ben. Mewngofnodwch eto."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Gwiriwch ddyddiad ac amser y cyfrifiadur hwn, cydamserwch gloc y system, yna rhowch gynnig arall arni."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Gwiriwch ddarganfod LAN ac arsylwadau STUN/NAT ar y ddau PC. Nid yw methiant STUN yn unig yn profi bod UDP wedi'i rwystro."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Gwiriwch y gwesteiwr, y llwybr a rheolau wal dân UDP penodol i'r ap ar y ddau PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Terfynodd amser yr ymgais cysylltu UDP uniongyrchol ar ôl profion tyllu. Rhowch gynnig arall a chymharwch logiau cysylltu a gosodiadau rhwydwaith y ddwy ddyfais. Nid yw'r terfyniad amser yn nodi ei achos na'r ddyfais sy'n gyfrifol."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Gwiriwch logiau ysgwyd llaw a hunaniaeth y ddau ben, yna rhowch gynnig arall arni."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Dilyswch hunaniaeth y gwesteiwr ac awdurdodiad y sesiwn. Peidiwch ag osgoi dilysu tystysgrif."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Gwiriwch pa broses leol sy'n berchen ar y porth UDP y gofynnwyd amdano a rhowch gynnig arall gyda phorth sydd ar gael."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Gwiriwch a stopiodd y gwesteiwr neu a newidiodd un o'r ddau rwydwaith, yna ailgysylltwch."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Daeth awdurdodiad y sesiwn o bell i ben neu fe'i dirymwyd. Ailgysylltwch i ddilysu mynediad eto."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Gwiriwch yrrwr GPU y cleient a pheirianwaith y rendrwr yn y rheswm manwl."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Gwiriwch amser rhedeg codec a chefnogaeth GPU y cleient; rhowch gynnig ar godec a fformat picsel a gefnogir."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Ar y gwesteiwr, gwiriwch y dangosydd a ddewiswyd, y caniatâd cipio sgrin a'r peirianwaith cipio."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Gwiriwch amser rhedeg a gyrrwr amgodiwr y gwesteiwr; rhowch gynnig arall gyda chydraniad, codec a gosodiadau HDR a gefnogir."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Gwiriwch yrrwr VDD y gwesteiwr, topoleg y dangosyddion a chydnabyddiaeth ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Cymharwch rifyddion cipio/amgodio/anfon y gwesteiwr â rhifyddion derbyn y cleient."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Gwiriwch rifyddion colli pecynnau, cydosod fframiau a fframiau hen ar y cleient."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Cymharwch rifyddion fframiau a gydosodwyd ac a ddatgodiwyd ac archwiliwch wall y datgodiwr."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Gwiriwch rifyddion fframiau a rendrwyd, ffenestr y cleient a gwallau cyflwyno GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Gwiriwch ddewis y ddyfais sain, y caniatadau a'r gwall cipio/chwarae."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Gwiriwch y caniatadau mewnbwn a chynorthwyydd mewnbwn rhyngweithiol y gwesteiwr."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Gwiriwch yrrwr ViGEmBus y gwesteiwr a chanlyniad cysylltu'r rheolydd rhithwir."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Rhowch y caniatâd a enwir yn y rheswm yng ngosodiadau'r system weithredu, yna rhowch gynnig arall arni."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Gwiriwch fod y ffeil weithredadwy a osodwyd a'r ffeiliau amser rhedeg ar gael."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Casglwch log y broses blentyn a'r adroddiad chwalu; dim ond arsylwad yw'r cam olaf."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Archwiliwch y cam olaf a'i rifyddion; gwiriwch y broses blentyn cyn rhoi cynnig arall."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Gwiriwch werth y gosodiad, cefnogaeth y ddyfais a chydnabyddiaeth y gwesteiwr."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Gwiriwch y lle storio a mynediad at gyfeiriadur cyflwr AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Gwiriwch log gwasanaeth/proses y gwesteiwr a'r gydran gychwyn a fethodd."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Cam heb ei adrodd"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Lansio'r ffenestr bell"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Dilysu mewngofnodi"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Chwilio am y gwesteiwr"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Darganfod llwybr rhwydwaith"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Awdurdodi sesiwn gan y gweinydd"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Cymeradwyaeth y gwesteiwr"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Dilysu hunaniaeth y gwesteiwr"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Cysylltiad UDP uniongyrchol / ysgwyd llaw diogel"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Cychwyn y ffenestr bell"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Cychwyn y datgodiwr fideo"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Cychwyn sain"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Cychwyn mewnbwn"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Dewis dangosydd rhithwir"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Pecyn fideo cyntaf"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Ailgydosod fframiau fideo"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Ffrâm gyntaf wedi'i datgodio"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Cyflwyno'r ffrâm gyntaf"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Ffrydio"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Mae anfon logiau yn gofyn am gyfeiriad API HTTPS. Gwiriwch ffurfweddiad y gweinydd."
+
+msgid "Check your sign-in and try again."
+msgstr "Gwiriwch eich mewngofnodiad a rhowch gynnig arall arni."
+
+msgid "Too many reports. Please try again later."
+msgstr "Gormod o adroddiadau. Rhowch gynnig arall yn nes ymlaen."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Mae'r lanlwythiad yn rhy fawr. Caewch y blwch hwn a pharatowch adroddiad newydd."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Ni allai'r gweinydd ddilysu'r adroddiad hwn na fersiwn y caniatâd. Diweddarwch yr ap a rhowch gynnig arall arni."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Nid yw cyflwyno logiau ar gael ar y gweinydd hwn. Rhowch gynnig arall yn nes ymlaen."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Methu cadarnhau danfon. Gwiriwch eich cysylltiad a rhowch gynnig arall arni. Efallai bod yr adroddiad eisoes wedi cyrraedd."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Ni chanfuwyd logiau ap. Atgynhyrchwch y broblem ac ailagorwch y blwch hwn."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Methu paratoi logiau. Caewch y blwch hwn a rhowch gynnig arall arni."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Methu agor y porwr. Ewch i {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Cadwch y disgrifiad o fewn 1,000 o feitiau UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Mae'r logiau yn fwy na'r terfyn lanlwytho."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Ni ellid cadw data cymorth.\n\nSymudwch y ffeil gludadwy i ffolder arferol y gellir ysgrifennu ynddo, fel Desktop, a'i rhedeg eto. Os yw'r broblem yn parhau, rhowch y cod gadael isod i'r tîm cymorth."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Mae AirDesk Support eisoes yn rhedeg o'r ffolder hwn.\n\nEwch yn ôl i'w ffenestr agored. I ailgychwyn, gadewch y rhaglen bresennol o'r ffenestr honno cyn ei rhedeg eto."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Cafodd AirDesk Support wall annisgwyl.\n\nCaewch y ffenestr hon a rhedwch AirDesk Support eto. Os yw'r broblem yn parhau, rhowch y cod gadael isod i'r tîm cymorth."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Ni allai AirDesk Support gychwyn.\n\nCaewch y ffenestr hon, lawrlwythwch y ffeil gludadwy eto o'r wefan swyddogol, a'i rhedeg. Os yw'r broblem yn parhau, rhowch y cod gadael isod i'r tîm cymorth."
+
+msgid "Exit code: {code}"
+msgstr "Cod gadael: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Daeth y cysylltiad â'r gwesteiwr i ben"
+
+msgid "Product feature approval is turned off."
+msgstr "Mae cymeradwyo nodweddion cynnyrch wedi'i ddiffodd."
+
+msgid "Ad · {sponsor}"
+msgstr "Hysbyseb · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Dysgu mwy  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Hysbyseb"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Rhowch y rhif AirDesk 9 digid."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Ni chanfuwyd y rhif neu nid oes gennych ganiatâd i gysylltu."
+
+msgid "Computer not found."
+msgstr "Ni chanfuwyd y cyfrifiadur."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Ni all y gwesteiwr anfon fideo ar y gyfradd fframiau hon; yn cadw'r gyfradd fframiau bresennol"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Ni all y gwesteiwr anfon fideo ar y gyfradd fframiau y gofynnwyd amdani; yn defnyddio cyfradd is"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Mae'r gyfradd fframiau hon yn gofyn am Pro i bob gwyliwr; yn cadw'r gyfradd fframiau bresennol"
+
+msgid "Allow AirDesk"
+msgstr "Caniatáu AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Llusgwch AirDesk i'r rhestr"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Gollyngwch yr eicon ar y rhestr apiau yn System Settings, yna trowch ei switsh ymlaen."
+
+msgid "More options"
+msgstr "Rhagor o ddewisiadau"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Mae Awto yn dewis codec y mae'r ddwy ddyfais yn ei gefnogi mewn caledwedd: HEVC, yna AV1, yna H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Awto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Wedi diffodd: rhaid i adnewyddu'r dangosydd fod o leiaf 2x FPS y ffrwd"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Wedi diffodd: mae'r fideo yn fwy na 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Wedi diffodd: angen fideo SDR 8-did"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Wedi diffodd: rhaid i FPS y ffrwd fod yn 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Wedi diffodd: cloc y dangosydd ddim ar gael"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Mae'r PC o bell yn newid i'r bwrdd gwaith sydd wedi mewngofnodi. Yn ailgysylltu..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Hyd at 4× FPS y ffrwd"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K neu is · SDR 8-did"
+
+msgid "Off: video is larger than 4K"
+msgstr "Wedi diffodd: mae'r fideo yn fwy na 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Yn defnyddio LS1 nes i'r gyrrwr ei dderbyn"
+
+msgid "Not allowed on this computer:"
+msgstr "Ni chaniateir ar y cyfrifiadur hwn:"
+
+msgid "keyboard and mouse"
+msgstr "bysellfwrdd a llygoden"
+
+msgid "audio"
+msgstr "sain"
+
+msgid "clipboard"
+msgstr "clipfwrdd"
+
+msgid "file transfer"
+msgstr "trosglwyddo ffeiliau"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Ni ellid dileu rhai eitemau. Adnewyddwch i weld beth sydd ar ôl."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Ni ellid dileu'r eitem. Efallai ei bod ar agor mewn rhaglen arall."
+
+msgid "This folder has too many items for this action."
+msgstr "Mae gan y ffolder hwn ormod o eitemau ar gyfer y weithred hon."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Diweddarwch AirDesk ar y gwesteiwr i ddefnyddio'r weithred hon."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Nid testun yw'r ffeil hon ac ni ellir ei golygu."
+
+msgid "This file's text encoding is not supported."
+msgstr "Ni chefnogir amgodiad testun y ffeil hon."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Ni ellir golygu ffeiliau sy'n fwy na 64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Ni ellir cadw rhai nodau yn amgodiad y ffeil hon."
+
+msgid "Choose a file."
+msgstr "Dewiswch ffeil."
+
+msgid "Deleting…"
+msgstr "Yn dileu…"
+
+msgid "Deleted"
+msgstr "Wedi dileu"
+
+msgid "Deleted {count} items"
+msgstr "Dilëwyd {count} eitem"
+
+msgid "Duplicating…"
+msgstr "Yn dyblygu…"
+
+msgid "Duplicated as {name}"
+msgstr "Dyblygwyd fel {name}"
+
+msgid "Opening…"
+msgstr "Yn agor…"
+
+msgid "Saving…"
+msgstr "Yn cadw…"
+
+msgid "Saved"
+msgstr "Wedi cadw"
+
+msgid "Another file operation is running."
+msgstr "Mae gweithrediad ffeil arall yn rhedeg."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Llinell {line}/{lines}, colofn {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Mae'r byffer torri yn wag"
+
+msgid "Nothing to undo"
+msgstr "Dim byd i'w ddadwneud"
+
+msgid "Nothing to redo"
+msgstr "Dim byd i'w ailwneud"
+
+msgid "Not found"
+msgstr "Heb ei ganfod"
+
+msgid "Replaced {count} occurrences"
+msgstr "Disodlwyd {count} achos"
+
+msgid "Enter a line number"
+msgstr "Rhowch rif llinell"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Gollyngwch ffeiliau ar gwarel y cyfrifiadur o bell i'w hanfon."
+
+msgid "Remote computer"
+msgstr "Cyfrifiadur o bell"
+
+msgid "This computer"
+msgstr "Y cyfrifiadur hwn"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Gwrthodwyd caniatâd gweinyddwr. Ni newidiwyd y gosodiadau deffro."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Mae Windows yn dal i gymhwyso'r gosodiadau deffro. Gwiriwch eto mewn eiliad."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Methu newid y gosodiadau deffro. Rhowch gynnig arall neu galluogwch nhw yn Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Gwrthodwyd caniatâd gweinyddwr. Ni newidiwyd y gwasanaeth."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Gwrthodwyd y caniatâd. Ni newidiwyd cychwyn wrth fewngofnodi."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Methu gosod y gwasanaeth AirDesk. Rhowch gynnig arall neu ailosodwch AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Methu tynnu'r gwasanaeth AirDesk. Rhowch gynnig arall arni."
+
+msgid "Could not change start on login."
+msgstr "Methu newid cychwyn wrth fewngofnodi."
+
+msgid "AirDesk service installed"
+msgstr "Gosodwyd y gwasanaeth AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "Tynnwyd y gwasanaeth AirDesk"
+
+msgid "Start on login turned on"
+msgstr "Trowyd cychwyn wrth fewngofnodi ymlaen"
+
+msgid "Start on login turned off"
+msgstr "Diffoddwyd cychwyn wrth fewngofnodi"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Gwrthodwyd caniatâd gweinyddwr Windows, felly ni osodwyd y diweddariad. Ni fydd AirDesk yn gofyn eto nes i chi ddewis Rhoi cynnig arall neu ailgychwyn AirDesk."
+
+msgid "This computer is already online."
+msgstr "Mae'r cyfrifiadur hwn eisoes ar-lein."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Danfonwyd y cais deffro at ddyfais AirDesk. Gwiriwch statws y cyfrifiadur ar ôl iddo gychwyn."
+
+msgid "Last device activity"
+msgstr "Gweithgarwch diwethaf y ddyfais"
+
+msgid "Remote boot"
+msgstr "Cychwyn o bell"
+
+msgid "Unknown"
+msgstr "Anhysbys"
+
+msgid "{ext} file"
+msgstr "Ffeil {ext}"
+
+msgid "{count} items"
+msgstr "{count} eitem"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ffeil a {folders} ffolder. Cyfanswm maint: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Rhwystrodd y cyfrifiadur o bell fynediad i'r ffolder hwn. Ar Mac, caniatewch AirDesk yn System Settings → Privacy & Security → Files & Folders (neu Full Disk Access) ar y cyfrifiadur hwnnw."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "Rhwystrodd macOS fynediad i'r ffolder hwn. Caniatewch AirDesk yn System Settings → Privacy & Security → Files & Folders (neu Full Disk Access), yna adnewyddwch."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Gwrthodwyd mynediad i'r ffolder hwn ar y cyfrifiadur hwn."
+
+msgid "CCTV view"
+msgstr "Golwg CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Gadael golwg CCTV"
+
+msgid "{count} computers"
+msgstr "{count} cyfrifiadur"
+
+msgid "USB sharing service unavailable."
+msgstr "Gwasanaeth rhannu USB ddim ar gael."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Gwiriwch yr allforiwr USB/IP ar y PC hwn."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Nid oes dyfeisiau USB wedi'u rhannu ar y PC hwn."
+
+msgid "Share a device, then search again."
+msgstr "Rhannwch ddyfais, yna chwiliwch eto."
+
+msgid "Shared on this PC"
+msgstr "Wedi'i rannu ar y PC hwn"
+
+msgid "Shared on the remote PC"
+msgstr "Wedi'i rannu ar y PC o bell"
+
+msgid "Send to remote"
+msgstr "Anfon i'r PC o bell"
+
+msgid "Use on this PC"
+msgstr "Defnyddio ar y PC hwn"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Nid yw derbyn USB o bell ar gael."
+
+msgid "Searching the remote PC…"
+msgstr "Yn chwilio'r PC o bell…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Nid yw rhannu USB o bell ar gael."
+
+msgid "Search to check the remote PC."
+msgstr "Chwiliwch i wirio'r PC o bell."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Nid oes dyfeisiau USB wedi'u rhannu ar y PC o bell."
+
+msgid "Other USB devices on this PC"
+msgstr "Dyfeisiau USB eraill ar y PC hwn"
+
+msgid "This PC"
+msgstr "Y PC hwn"
+
+msgid "Remote PC"
+msgstr "PC o bell"
+
+msgid "Searching this PC…"
+msgstr "Yn chwilio'r PC hwn…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Dyfeisiau USB eraill ar y PC o bell"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Datglowch fwrdd gwaith Windows ar y PC o bell."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Mae USB o bell yn gofyn am ganiatadau mewnbwn a throsglwyddo ffeiliau."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Nid yw'r PC o bell yn cefnogi darganfod dyfeisiau USB."
+
+msgid "Remote USB search timed out."
+msgstr "Terfynodd amser y chwiliad USB o bell."
+
+msgid "Remote USB search failed."
+msgstr "Methodd y chwiliad USB o bell."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Mae dyfeisiau cysylltiedig yn gofyn am AirDesk mwy diweddar ar y PC o bell."
+
+msgid "Share a device locally to send it."
+msgstr "Rhannwch ddyfais yn lleol i'w hanfon."
+
+msgid "{count} more USB devices"
+msgstr "{count} dyfais USB arall"
+
+msgid "USB devices"
+msgstr "Dyfeisiau USB"
+
+msgid "USB device"
+msgstr "Dyfais USB"
+
+msgid "Refresh"
+msgstr "Adnewyddu"
+
+msgid "Forwarding"
+msgstr "Yn anfon ymlaen"
+
+msgid "Release device"
+msgstr "Rhyddhau'r ddyfais"
+
+msgid "This PC → Remote PC"
+msgstr "Y PC hwn → PC o bell"
+
+msgid "Remote PC → This PC"
+msgstr "PC o bell → Y PC hwn"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Adnewyddwch i wirio dyfeisiau USB ar y PC hwn."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Adnewyddwch i wirio dyfeisiau USB ar y PC o bell."
+
+msgid "Share a device, then refresh."
+msgstr "Rhannwch ddyfais, yna adnewyddwch."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Os yw ar goll, gosodwch USB/IP ar y PC hwn."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Os yw ar goll, gosodwch USB/IP ar y PC o bell."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Gosodiadau → Gwesteio → Gosod USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Ar y PC hwn, gwiriwch USB/IP yn Gosodiadau → Gwesteio i alluogi rhannu dros dro."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Mae angen USB/IP ar y PC derbyn."
+
+msgid "Share and send"
+msgstr "Rhannu ac anfon"
+
+msgid "Not shared"
+msgstr "Heb ei rannu"
+
+msgid "Preparing USB device…"
+msgstr "Yn paratoi'r ddyfais USB…"
+
+msgid "Reconnect this session"
+msgstr "Ailgysylltu'r sesiwn hon"
+
+msgid "Reconnecting"
+msgstr "Yn ailgysylltu"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Gofynnwch i'r perchennog rannu ar y PC o bell."
+
+msgid "USB permissions required."
+msgstr "Angen caniatadau USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Mewnbwn, bysellfwrdd, llygoden a throsglwyddo ffeiliau"
+
+msgid "Cancel"
+msgstr "Canslo"
+
+msgid "Send as mic"
+msgstr "Anfon fel meic"
+
+msgid "The whole USB device moves."
+msgstr "Mae'r ddyfais USB gyfan yn symud."
+
+msgid "Sets the remote default input."
+msgstr "Yn gosod y mewnbwn rhagosodedig o bell."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Cysylltwyd y meicroffon USB fel y mewnbwn rhagosodedig o bell."
+
+msgid "Share microphone"
+msgstr "Rhannu meicroffon"
+
+msgid "Stop sharing microphone"
+msgstr "Stopio rhannu'r meicroffon"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Yn rhannu'r meicroffon hwn â'r PC o bell."
+
+msgid "Microphone sharing stopped."
+msgstr "Stopiodd rhannu'r meicroffon."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Gwiriwch fod y gwesteiwr yn derbyn y meicroffon. Mae angen AirDesk USB/IP ar Windows."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Diweddarwch AirDesk ar y gwesteiwr i rannu'ch meicroffon."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mae rhannu meicroffon yn gofyn am ganiatâd sain."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Gwiriwch eich meicroffon a'i ganiatadau preifatrwydd."
+
+msgid "Checking the remote microphone…"
+msgstr "Yn gwirio'r meicroffon o bell…"
+
+msgid "Host microphone unavailable"
+msgstr "Meicroffon y gwesteiwr ddim ar gael"
+
+msgid "Host microphone ready"
+msgstr "Meicroffon y gwesteiwr yn barod"
+
+msgid "USB audio"
+msgstr "Sain USB"
+
+msgid "USB/IP setup required"
+msgstr "Angen gosod USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Dewiswch ddyfais i osod USB/IP ar y PC hwn."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Gosod USB/IP a rhannu'r ddyfais hon?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "Bydd AirDesk yn agor gosodiad USB/IP gyda chymeradwyaeth gweinyddwr, yna'n rhannu'r ddyfais hon. Gall y gosod ailgychwyn canolfannau USB a newid y gwasanaeth rhannu i gychwyn yn ôl y galw."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Mae'r holl swyddogaethau sain yn symud gyda'i gilydd. Os na ddewisir y meicroffon yn awtomatig, dewiswch ef yn Sound → Input ar y PC o bell."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Daw rhannu USB i ben pan fo'r sesiwn hon yn datgysylltu. Nid yw'r ddyfais ar gael yn lleol tra'i bod yn cael ei defnyddio o bell."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Cysylltwyd sain USB. Dewiswch y meicroffon yn Sound → Input ar y PC o bell."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "Ni allai AirDesk ddilysu usbipd-win 5.3.0. Gwiriwch ei fersiwn, ei lofnod a'i ffolder gosod."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Ailgychwynnwch Windows i orffen gosod USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Rhwystrodd Windows App Control osod USB/IP. Cysylltwch â'ch gweinyddwr."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Methodd gosod USB/IP. Gwiriwch USB/IP yn Gosodiadau → Gwesteio."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Mae rhannu USB dros dro yn dal wedi'i ddiffodd. Caewch gysylltiadau USB/IP eraill a gwiriwch osodiadau'r gwasanaeth a'r wal dân."
+
+msgid "Device"
+msgstr "Dyfais"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Bydd y ddyfais hon yn aros wedi'i rhannu ar ôl i'r sesiwn ddod i ben. Gall cyfrifiaduron eraill sy'n gallu cyrraedd y gwasanaeth USB/IP gael mynediad ati hefyd. Nid yw'r ddyfais ar gael yn lleol tra'i bod yn cael ei defnyddio o bell."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "I stopio rhannu, gwiriwch ID y bws gyda usbipd list a rhedwch y gorchymyn hwn fel gweinyddwr:"
+
+msgid "USB sharing was cancelled."
+msgstr "Canslwyd rhannu USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Newidiodd y ddyfais USB. Adnewyddwch y rhestr a rhowch gynnig arall arni."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Methodd rhannu USB. Gwiriwch y gwasanaeth USB/IP ac adnewyddwch y rhestr."
+
+msgid "This USB device is already in use"
+msgstr "Mae'r ddyfais USB hon eisoes yn cael ei defnyddio"
+
+msgid "The host USB connection limit was reached"
+msgstr "Cyrhaeddwyd terfyn cysylltiadau USB y gwesteiwr"
+
+msgid "This USB session is already open"
+msgstr "Mae'r sesiwn USB hon eisoes ar agor"
+
+msgid "The USB device check timed out"
+msgstr "Terfynodd amser gwirio'r ddyfais USB"
+
+msgid "USB/IP device check could not start"
+msgstr "Ni allai gwiriad dyfais USB/IP gychwyn"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Gwiriwch USB/IP ar y PC derbyn ac adnewyddwch y rhestr."
+
+msgid "USB device connection stopped"
+msgstr "Stopiodd cysylltiad y ddyfais USB"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Methu ailgysylltu'r ddyfais USB. Adnewyddwch y rhestr a rhowch gynnig arall arni."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Cais rhannu USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Adolygwch y cais ym mhrif ffenestr AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Angen gosod meicroffon"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Gosodwch y gyrrwr USB/IP o brif ffenestr AirDesk i dderbyn sain meicroffon."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Gyrrwr derbyn USB/IP ar goll"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Agorwch brif ffenestr AirDesk a gosodwch y gyrrwr i dderbyn dyfeisiau USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Rhannu USB"
+
+msgid "The USB share request was not approved."
+msgstr "Ni chymeradwywyd y cais rhannu USB."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Methu cysylltu'r ddyfais USB o bell. Gwiriwch y ddewislen USB yn AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Gofynnwyd am gysylltu dyfais USB"
+
+msgid "USB device disconnected"
+msgstr "Datgysylltwyd dyfais USB"
+
+msgid "USB device connected"
+msgstr "Cysylltwyd dyfais USB"
+
+msgid "USB device connection timed out"
+msgstr "Terfynodd amser cysylltu'r ddyfais USB"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Datgysylltwch ddyfais USB bresennol i gysylltu un arall"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Chwiliwch eto; ni rennir y ddyfais USB hon dan yr ID hwnnw mwyach"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Mae USB/IP yn gofyn am aelodaeth Pro a chaniatadau bysellfwrdd, llygoden a throsglwyddo ffeiliau wedi'u galluogi"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Mae allforio USB/IP yn gofyn am fwrdd gwaith Windows gweithredol"
+
+msgid "USB/IP export is no longer available"
+msgstr "Nid yw allforio USB/IP ar gael mwyach"
+
+msgid "USB/IP is not ready"
+msgstr "Nid yw USB/IP yn barod"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Mae'r ddyfais USB hon eisoes wedi'i chysylltu neu'n cysylltu"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Arhoswch i'r ddyfais USB flaenorol orffen datgysylltu"
+
+msgid "Administrator permission was declined."
+msgstr "Gwrthodwyd caniatâd gweinyddwr."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Methu adnabod y PC derbyn."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Efallai bod rhannu yn dal wedi'i alluogi. Gwiriwch y rhestr dyfeisiau USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Canslwyd anfon ymlaen. Gwiriwch a yw rhannu USB yn dal wedi'i alluogi."
+
+msgid "Remote volume"
+msgstr "Lefel sain o bell"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Sgrolio i fyny"
+
+msgid "Scroll down"
+msgstr "Sgrolio i lawr"
+
+msgid "Menu"
+msgstr "Dewislen"
+
+msgid "Show"
+msgstr "Dangos"
+
+msgid "Absolute mouse mode"
+msgstr "Modd llygoden absoliwt"
+
+msgid "Automatic"
+msgstr "Awtomatig"
+
+msgid "Exit fullscreen"
+msgstr "Gadael sgrin lawn"
+
+msgid "Hide log"
+msgstr "Cuddio'r log"
+
+msgid "Hide toolbar"
+msgstr "Cuddio'r bar offer"
+
+msgid "Keyboard and navigation"
+msgstr "Bysellfwrdd a llywio"
+
+msgid "Next"
+msgstr "Nesaf"
+
+msgid "Previous"
+msgstr "Blaenorol"
+
+msgid "Recent apps"
+msgstr "Apiau diweddar"
+
+msgid "Refresh Android screen"
+msgstr "Adnewyddu sgrin Android"
+
+msgid "Show all windows"
+msgstr "Dangos pob ffenestr"
+
+msgid "Source size"
+msgstr "Maint y ffynhonnell"
+
+msgid "Stream resolution"
+msgstr "Cydraniad y ffrwd"
+
+msgid "Host video total"
+msgstr "Cyfanswm fideo gwesteiwr"
+
+msgid "Host capture"
+msgstr "Cipio gwesteiwr"
+
+msgid "Host encode"
+msgstr "Amgodio gwesteiwr"
+
+msgid "Host video frame time"
+msgstr "Amser ffrâm fideo gwesteiwr"
+
+msgid "Client video total"
+msgstr "Cyfanswm fideo cleient"
+
+msgid "Client decode"
+msgstr "Datgodio cleient"
+
+msgid "Client video frame time"
+msgstr "Amser ffrâm fideo cleient"
+
+msgid "Network latency"
+msgstr "Hwyrni rhwydwaith"
+
+msgid "Host audio total"
+msgstr "Cyfanswm sain gwesteiwr"
+
+msgid "Host audio encode"
+msgstr "Amgodio sain gwesteiwr"
+
+msgid "Host audio frame time"
+msgstr "Amser ffrâm sain y gwesteiwr"
+
+msgid "Client audio total"
+msgstr "Cyfanswm sain cleient"
+
+msgid "Client audio decode"
+msgstr "Datgodio sain cleient"
+
+msgid "Client audio frame time"
+msgstr "Amser ffrâm sain y cleient"
+
+msgid "AirDesk packet metrics"
+msgstr "Metrigau pecynnau AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Gofyn am argraffu PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Dewiswch PDF i'w argraffu ar {host}"
+
+msgid "Send to remote printer"
+msgstr "Anfon at yr argraffydd o bell"
+
+msgid "PDF documents"
+msgstr "Dogfennau PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF annilys neu wedi newid. Dewiswch PDF lleol hyd at 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Mae gwaith argraffu PDF eisoes ar waith."
+
+msgid "Could not open the PDF chooser."
+msgstr "Methu agor y dewisydd PDF."
+
+msgid "PDF print request queued."
+msgstr "Rhoddwyd y cais argraffu PDF yn y ciw."
+
+msgid "PDF print request failed."
+msgstr "Methodd y cais argraffu PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Nid yw argraffu o bell ar gael ar gyfer y sesiwn hon."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF o bell"
+
+msgid "PDF submitted to the host print portal."
+msgstr "Cyflwynwyd y PDF i borth argraffu'r gwesteiwr."
+
+msgid "Printing was cancelled on the host."
+msgstr "Canslwyd argraffu ar y gwesteiwr."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Heb gadarnhad o gyflwyno'r argraffiad PDF. Gwiriwch giw argraffu'r gwesteiwr cyn rhoi cynnig arall."
+
+msgid "PDF handed to the host print handler."
+msgstr "Trosglwyddwyd y PDF i driniwr argraffu'r gwesteiwr."
+
+msgid "No PDF was selected."
+msgstr "Ni ddewiswyd PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "Cadwyd y PDF ar y gwesteiwr. Ni ddechreuodd argraffu."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Cadwyd y sgrinlun: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Methodd y sgrinlun: methu cipio'r ffrâm bresennol"
+
+msgid "Could not save the screenshot."
+msgstr "Methu cadw'r sgrinlun."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Methu dilysu'r sgrinlun a gadwyd."
+
+msgid "Could not save the screenshot details."
+msgstr "Methu cadw manylion y sgrinlun."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Methu copïo'r sgrinlun i'r clipfwrdd."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Copïwyd y sgrinlun i'r clipfwrdd"
+
+msgid "Could not open the captures folder."
+msgstr "Methu agor y ffolder cipiadau."
+
+msgid "Captures folder opened"
+msgstr "Agorwyd y ffolder cipiadau"
+
+msgid "Recording started: {folder}"
+msgstr "Dechreuwyd recordio: {folder}"
+
+msgid "Recording stopped"
+msgstr "Stopiwyd recordio"
+
+msgid "Recording disabled by host policy"
+msgstr "Recordio wedi'i analluogi gan bolisi'r gwesteiwr"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Stopiwyd recordio: aethpwyd dros y gyllideb ddisg"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Stopiwyd recordio: methu cadw ffrâm"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Stopiwyd recordio: methu ysgrifennu'r ffeil fideo"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Nid yw mewnbwn o bell ar gael. Gwiriwch fynediad y cyfrif hwn i /dev/uinput. Mae AirDesk yn rhoi cynnig arall bob 5 eiliad."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Nid yw mewnbwn o bell ar gael. Gwiriwch fod y modiwl uinput wedi'i lwytho. Mae AirDesk yn rhoi cynnig arall bob 5 eiliad."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Nid yw mewnbwn o bell ar gael. Gwiriwch fynediad i'r dangosydd X11. Mae AirDesk yn rhoi cynnig arall bob 5 eiliad."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Nid yw mewnbwn o bell ar gael. Mae AirDesk yn rhoi cynnig arall bob 5 eiliad."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Nid yw'r dull mewnbwn o bell hwn ar gael. Gwiriwch y gosodiadau mewnbwn a'r fersiwn a osodwyd."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Methu anfon yr hyn a ollyngwyd: dewiswch hyd at 256 o ffeiliau â llwybrau dilys."
+
+msgid "Unable to read the dropped file path."
+msgstr "Methu darllen llwybr y ffeil a ollyngwyd."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "mae angen sesiwn bwrdd gwaith Pro cysylltiedig ar gyfer trosolwg monitorau"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "nid yw'r gwesteiwr wedi cadarnhau galluoedd trosolwg monitorau"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Nid yw maint ffynhonnell y trosolwg monitorau ar gael"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Arhoswch i'r trosolwg monitorau blaenorol adfer ei ffrwd"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Arhoswch am y newid dangosydd presennol cyn agor y trosolwg monitorau"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Terfynodd amser adfer ffrwd y trosolwg monitorau; cadwyd y gosodiadau a gadwyd"
+
+msgid "Monitor overview source request timed out"
+msgstr "Terfynodd amser y cais ffynhonnell trosolwg monitorau"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Methodd adfer ffrwd y trosolwg monitorau: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Ni allai'r trosolwg monitorau adfer y ffrwd; cadwyd y gosodiadau a gadwyd"
+
+msgid "Monitor overview window is not ready"
+msgstr "Nid yw ffenestr y trosolwg monitorau yn barod"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Arhoswch am y ffrâm fideo gyntaf cyn agor y trosolwg monitorau"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Ni ellid cychwyn mewnbwn y trosolwg monitorau"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Methodd ffrwd y trosolwg monitorau: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Mae'r trosolwg monitorau yn aros i'r gwesteiwr adfer y ffrwd"
+
+msgid "No video"
+msgstr "Dim fideo"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ni chymeradwywyd rhannu'r sgrin. Datgysylltwch bob sesiwn o bell, yna ailgysylltwch a chaniatewch rannu ar y cyfrifiadur hwn."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Daeth rhannu'r sgrin i ben. Datgysylltwch bob sesiwn o bell ac ailgysylltwch i ofyn am rannu eto."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Terfynodd amser y cais rhannu sgrin. Datgysylltwch bob sesiwn o bell ac ailgysylltwch i roi cynnig arall."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Nid yw rhannu ffenestr ar gael. Gwiriwch fod eich bwrdd gwaith yn cefnogi rhannu un ffenestr."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Nid yw rhannu sgrin ar gael. Gwiriwch y gwasanaeth rhannu bwrdd gwaith, yna datgysylltwch bob sesiwn o bell ac ailgysylltwch."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Cadwyd yn Downloads/AirDesk. Clipfwrdd heb ei newid."
+
+msgid "Client GPU display"
+msgstr "Dangos GPU y cleient"
+
+msgid "Current / limit"
+msgstr "Presennol / terfyn"
+
+msgid "Pending data"
+msgstr "Data yn disgwyl"
+
+msgid "In flight"
+msgstr "Ar y ffordd"
+
+msgid "Packet loss"
+msgstr "Colli pecynnau"
+
+msgid "Sent / received"
+msgstr "Anfonwyd / derbyniwyd"
+
+msgid "Save logs here"
+msgstr "Cadw logiau yma"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Methu cadw logiau. Dewiswch ffolder preifat rydych yn berchen arno."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Cyrhaeddodd PDF o'r cyfrifiadur o bell."
+
+msgid "Print on this computer…"
+msgstr "Argraffu ar y cyfrifiadur hwn…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "Cyflwynwyd y PDF i'r porth argraffu lleol."
+
+msgid "Local printing was cancelled."
+msgstr "Canslwyd argraffu lleol."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Heb gadarnhad o gyflwyno'r argraffiad. Gwiriwch y ciw argraffu lleol cyn rhoi cynnig arall."
+
+msgid "USB forwarding unavailable"
+msgstr "Anfon USB ymlaen ddim ar gael"
+
+msgid "USB list unavailable"
+msgstr "Rhestr USB ddim ar gael"
+
+msgid "No local USB devices"
+msgstr "Dim dyfeisiau USB lleol"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Gosodiadau → USB/IP → Gosod USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Ar y PC hwn, agorwch Gosodiadau → USB/IP i alluogi rhannu dros dro."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Methodd gosod USB/IP. Gwiriwch y statws yn Gosodiadau → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Methu cadarnhau danfon"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Gwiriwch Downloads/AirDesk ar y PC o bell cyn anfon eto."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Sgrin"
+
+msgid "Screen"
+msgstr "Sgrin"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Bl"
+
+msgid "Front"
+msgstr "Blaen"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Cf"
+
+msgid "Rear"
+msgstr "Cefn"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Yn ôl"
+
+msgid "Refresh video"
+msgstr "Adnewyddu fideo"
+
+msgid "View only"
+msgstr "Gweld yn unig"
+
+msgid "Select a text field before typing."
+msgstr "Dewiswch faes testun cyn teipio."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Anfonir testun pan gaiff ei gyflwyno ar eich Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Terfyn trosglwyddo dwyffordd"
+
+msgid "File transfer limit"
+msgstr "Terfyn trosglwyddo ffeiliau"
+
+msgid "Remote printing for this session"
+msgstr "Argraffu o bell ar gyfer y sesiwn hon"
+
+msgid "Allow automatic local printing"
+msgstr "Caniatáu argraffu lleol awtomatig"
+
+msgid "Video source"
+msgstr "Ffynhonnell fideo"
+
+msgid "Front camera"
+msgstr "Camera blaen"
+
+msgid "Rear camera"
+msgstr "Camera cefn"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Mae mewnbwn o bell wedi'i oedi. Ewch yn ôl i fwrdd gwaith Windows ar y gwesteiwr."
+
+msgid "The Windows desktop is active again."
+msgstr "Mae bwrdd gwaith Windows yn weithredol eto."
+
+msgid "The stream resolution change got no response."
+msgstr "Ni chafwyd ymateb i newid cydraniad y ffrwd."
+
+msgid "Could not change the stream resolution."
+msgstr "Methu newid cydraniad y ffrwd."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Mae modd llygoden pad gemau ymlaen"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Mae modd llygoden pad gemau wedi'i ddiffodd"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Methu newid fideo. Gwiriwch ganiatâd camera'r ffôn ac a yw ar gael."
+
+msgid "Reboot PC"
+msgstr "Ailgychwyn PC"
+
+msgid "Restart remote PC"
+msgstr "Ailgychwyn y PC o bell"
+
+msgid "Running tasks will be closed."
+msgstr "Bydd tasgau sy'n rhedeg yn cael eu cau."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Mae'r amser defnydd yn parhau i gyfrif tra mae'n ailgychwyn."
+
+msgid "Restart and reconnect"
+msgstr "Ailgychwyn ac ailgysylltu"
+
+msgid "Re:PC remote screen"
+msgstr "Sgrin bell Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Caniatáu i'r defnyddiwr o bell redeg gorchmynion gweinyddwr ar gyfer y sesiwn hon?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Cliciwch Allow ar y PC hwn neu pwyswch F8 ar ei fysellfwrdd. Bydd Windows yn gofyn am gymeradwyaeth gweinyddwr."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Os yw'n dal i fethu, efallai nad yw un o'r rhwydweithiau yn caniatáu cysylltiadau uniongyrchol: rhowch gynnig ar rwydwaith arall fel man cychwyn ffôn, neu trowch IPv6 neu UPnP ymlaen ar y llwybrydd."

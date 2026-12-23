@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Çıkış doğrulanıyor"
+
+msgid "10-bit applied"
+msgstr "10 bit uygulandı"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10 bit kullanmak için ana bilgisayar uygulamasını güncelleyin."
+
+msgid "Checking both devices"
+msgstr "İki cihaz da denetleniyor"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Önce HEVC · 4:2:0 · SDR seçin."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Bu cihaz 10 bit kod çözemiyor/gösteremiyor"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Ana bilgisayar 10 bit kodlayamıyor"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 bit bu bağlantıda kullanılamıyor."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bit uygulanmadı · tekrar için seçin."
+
+msgid "Current output: 8-bit"
+msgstr "Geçerli çıkış: 8 bit"
+
+msgid "Waiting for video output"
+msgstr "Video çıkışı bekleniyor"
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "Waiting"
+msgstr "Bekleniyor"
+
+msgid "Experimental"
+msgstr "Deneysel"
+
+msgid "Upscaling"
+msgstr "Ölçek yükseltme"
+
+msgid "Only when window > video size"
+msgstr "Yalnızca pencere > video boyutu ise"
+
+msgid "Frame interpolation"
+msgstr "Kare ara değerleme"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Ekran yenileme hızı yayın FPS'sini aşmalı"
+
+msgid "Up to 2× stream FPS"
+msgstr "Yayın FPS'sinin en fazla 2 katı"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS kaynak gerektirir"
+
+msgid "Waits on a mostly static screen"
+msgstr "Çoğunlukla durağan ekranda bekler"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p veya altı · 8 bit SDR"
+
+msgid "May add display latency."
+msgstr "Görüntü gecikmesi ekleyebilir."
+
+msgid "Color format"
+msgstr "Renk biçimi"
+
+msgid "Unavailable"
+msgstr "Kullanılamıyor"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 için iki tarafta da donanım desteği gerekir."
+
+msgid "Color depth"
+msgstr "Renk derinliği"
+
+msgid "8-bit color"
+msgstr "8 bit renk"
+
+msgid "10-bit color (SDR)"
+msgstr "10 bit renk (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Bu ekran tercih ettiğiniz renk biçimini kullanamadı. 8 bit 4:2:0'a geçildi."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Bu ekran 8 bit 4:2:0 ile aktarılıyor."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Bu ekrana 8 bit 4:2:0 ile geçilemedi."
+
+msgid "Could not switch to this display."
+msgstr "Bu ekrana geçilemedi."
+
+msgid "Pending"
+msgstr "Beklemede"
+
+msgid "Applied"
+msgstr "Uygulandı"
+
+msgid "Requested"
+msgstr "İstendi"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "İki cihazda · yalnızca HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Codec veya 4:4:4 değiştirmeden önce 8 bit seçin."
+
+msgid "Receive clipboard files"
+msgstr "Pano dosyalarını al"
+
+msgid "Connected team members"
+msgstr "Bağlı ekip üyeleri"
+
+msgid "This connection has no team context"
+msgstr "Bu bağlantıda ekip bağlamı yok"
+
+msgid "No other team members are connected"
+msgstr "Bağlı başka ekip üyesi yok"
+
+msgid " · Overview"
+msgstr " · Genel bakış"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Fit"
+msgstr "Sığdır"
+
+msgid "Fit to view"
+msgstr "Görünüme sığdır"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Close overview"
+msgstr "Genel bakışı kapat"
+
+msgid "Display"
+msgstr "Ekran"
+
+msgid " · Waiting"
+msgstr " · Bekliyor"
+
+msgid " · View only"
+msgstr " · Yalnızca görüntüleme"
+
+msgid " · Active"
+msgstr " · Etkin"
+
+msgid "Focus  ↗"
+msgstr "Odaklan  ↗"
+
+msgid "Mute remote audio"
+msgstr "Uzak sesi kapat"
+
+msgid "Unmute remote audio"
+msgstr "Uzak sesi aç"
+
+msgid "Hide stats"
+msgstr "İstatistikleri gizle"
+
+msgid "Native resolution"
+msgstr "Yerel çözünürlük"
+
+msgid "Resolution"
+msgstr "Çözünürlük"
+
+msgid "Frame rate"
+msgstr "Kare hızı"
+
+msgid "Displays"
+msgstr "Ekranlar"
+
+msgid " online"
+msgstr " çevrimiçi"
+
+msgid "Switch here · new window on the right"
+msgstr "Burada geçiş yap · sağda yeni pencere"
+
+msgid "Select a display in this window."
+msgstr "Bu pencerede bir ekran seçin."
+
+msgid "Monitor overview"
+msgstr "Monitör genel bakışı"
+
+msgid "Add virtual display"
+msgstr "Sanal ekran ekle"
+
+msgid "Add only"
+msgstr "Yalnızca ekle"
+
+msgid "Add VDD in new window"
+msgstr "Yeni pencerede VDD ekle"
+
+msgid "New window"
+msgstr "Yeni pencere"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Bu bağlantıyla eklenen sanal ekranın kimliğini seçin."
+
+msgid "Remove virtual display"
+msgstr "Sanal ekranı kaldır"
+
+msgid "Refresh displays"
+msgstr "Ekranları yenile"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Ek ekran pencereleri Pro ile kullanılabilir."
+
+msgid "Organization & contract"
+msgstr "Kuruluş ve sözleşme"
+
+msgid "Devices & team"
+msgstr "Cihazlar ve ekip"
+
+msgid "My account"
+msgstr "Hesabım"
+
+msgid "Find USB devices"
+msgstr "USB aygıtlarını bul"
+
+msgid "Exported on this PC"
+msgstr "Bu bilgisayarda dışa aktarıldı"
+
+msgid "Not available yet"
+msgstr "Henüz kullanılamıyor"
+
+msgid "Connected"
+msgstr "Bağlandı"
+
+msgid "Connecting"
+msgstr "Bağlanıyor"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "Disconnect USB device"
+msgstr "USB aygıtının bağlantısını kes"
+
+msgid "Organization"
+msgstr "Kuruluş"
+
+msgid "My computers"
+msgstr "Bilgisayarlarım"
+
+msgid "Team computers · members · roles"
+msgstr "Ekip bilgisayarları · üyeler · roller"
+
+msgid "Seats · plan · billing"
+msgstr "Lisanslar · plan · faturalandırma"
+
+msgid "Plan & billing"
+msgstr "Plan ve faturalandırma"
+
+msgid "Available with Pro"
+msgstr "Pro ile kullanılabilir"
+
+msgid "Multiple display windows"
+msgstr "Birden fazla ekran penceresi"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 renk"
+
+msgid "Screen recording"
+msgstr "Ekran kaydı"
+
+msgid "Explore Pro"
+msgstr "Pro'yu keşfedin"
+
+msgid "Available with Teams"
+msgstr "Teams ile kullanılabilir"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ekip yönetimi"
+
+msgid "Contract support"
+msgstr "Sözleşmeli destek"
+
+msgid "Deployment & support"
+msgstr "Dağıtım ve destek"
+
+msgid "Support is subject to your contract."
+msgstr "Destek, sözleşmenize tabidir."
+
+msgid "Send shortcut"
+msgstr "Kısayol gönder"
+
+msgid "Task Manager"
+msgstr "Görev Yöneticisi"
+
+msgid "More tools"
+msgstr "Diğer araçlar"
+
+msgid "Show log"
+msgstr "Günlüğü göster"
+
+msgid "Open captures folder"
+msgstr "Yakalama klasörünü aç"
+
+msgid "Video codec"
+msgstr "Video codec'i"
+
+msgid "Statistics fields"
+msgstr "İstatistik alanları"
+
+msgid "On"
+msgstr "Açık"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Quick settings"
+msgstr "Hızlı ayarlar"
+
+msgid "2× interpolated"
+msgstr "2× ara değerlenmiş"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Native sends the display's original pixels."
+msgstr "Yerel seçeneği ekranın özgün piksellerini gönderir."
+
+msgid "Bitrate limit"
+msgstr "Bit hızı sınırı"
+
+msgid "Clipboard transfer rate"
+msgstr "Pano aktarım hızı"
+
+msgid "Video quality"
+msgstr "Video kalitesi"
+
+msgid "Bitrate"
+msgstr "Bit hızı"
+
+msgid "Input & audio"
+msgstr "Giriş ve ses"
+
+msgid "Mouse mode"
+msgstr "Fare modu"
+
+msgid "Absolute"
+msgstr "Mutlak"
+
+msgid "Relative"
+msgstr "Göreli"
+
+msgid "Muted"
+msgstr "Sessiz"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Privacy mode"
+msgstr "Gizlilik modu"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Ana ekranı gizle · yerel girişe izin ver"
+
+msgid "Hide host screen · block local input"
+msgstr "Ana ekranı gizle · yerel girişi engelle"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Yerel serbest bırakma: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Pano dosya paylaşımı"
+
+msgid "Send clipboard files"
+msgstr "Pano dosyalarını gönder"
+
+msgid "File transfer list"
+msgstr "Dosya aktarım listesi"
+
+msgid "File transfer rate"
+msgstr "Dosya aktarım hızı"
+
+msgid "Capture & statistics"
+msgstr "Yakalama ve istatistikler"
+
+msgid "Stop recording"
+msgstr "Kaydı durdur"
+
+msgid "Record screen"
+msgstr "Ekranı kaydet"
+
+msgid "Copy screen"
+msgstr "Ekranı kopyala"
+
+msgid "Capture screen"
+msgstr "Ekran yakala"
+
+msgid "Hide statistics"
+msgstr "İstatistikleri gizle"
+
+msgid "Show statistics"
+msgstr "İstatistikleri göster"
+
+msgid "More tools · statistics fields"
+msgstr "Diğer araçlar · istatistik alanları"
+
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+msgid "Disconnect"
+msgstr "Bağlantıyı kes"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Kapalı"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p üzeri çözünürlükler, 60 FPS üzeri kare hızları ve 4:4:4 için Pro üyeliği gerekir"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Tarayıcı açılamadı. Güvenlik denetimi düğmesini yeniden deneyin."
+
+msgid "Could not open browser. URL: "
+msgstr "Tarayıcı açılamadı. URL: "
+
+msgid "Connected computer"
+msgstr "Bağlı bilgisayar"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Dosya gezgini"
+
+msgid "Remote automation"
+msgstr "Uzak otomasyon"
+
+msgid "Remote tools"
+msgstr "Uzak araçlar"
+
+msgid "Default display"
+msgstr "Varsayılan ekran"
+
+msgid "Display "
+msgstr "Ekran "
+
+msgid " · Connected"
+msgstr " · Bağlı"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows ana bilgisayar hizmetinin bu bilgisayarı kaydetmesi bekleniyor."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Bu bilgisayarın paylaşım ayarı kaydedilemedi."
+
+msgid "Could not save debug mode."
+msgstr "Hata ayıklama modu kaydedilemedi."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Uygulama dili kaydedilemedi. Lütfen tekrar deneyin."
+
+msgid "Auto (account)"
+msgstr "Otomatik (hesap)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Ana bilgisayar kısayolları kullanılamıyor. Gelen uzak bağlantıları sonlandırmak için Paylaşımı durdur'u kullanın."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Ana bilgisayar kısayolları kullanılamıyor. Başka bir tuş bileşimi deneyin veya sistem izinlerini kontrol edin."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Kısayol yakalama başlatılamadı. Lütfen tekrar deneyin."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Bir dosya aktarımı zaten sürüyor. Bitince tekrar deneyin."
+
+msgid "Failed stage: "
+msgstr "Başarısız aşama: "
+
+msgid "Reason: "
+msgstr "Neden: "
+
+msgid "The process did not report a detailed reason."
+msgstr "İşlem ayrıntılı bir neden bildirmedi."
+
+msgid "Next step: "
+msgstr "Sonraki adım: "
+
+msgid "Error code: "
+msgstr "Hata kodu: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Bu bilgisayar, 30 gün boyunca giden uzak kullanım olmadığı için yalnızca ana bilgisayar modunda. Diğer bilgisayarlara bağlanmak için burada yeniden oturum açın. Gelen bağlantılar kullanılabilir kalır."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Kayıt klasörü açılamadı: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Uzak ayarlar geçersiz"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Ayar değişikliği bazı uzak pencerelere gönderilemedi"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Uzak pencere ayarları eşleşiyor: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Uzak pencere ayarları reddedildi: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Uzak pencere bit hızının uygulanıp uygulanmadığı doğrulanamadı: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Ana bilgisayar farklı bir bit hızı sınırı uyguladı: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Uzak pencere ayarları onaylanıyor: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Uzak pencere ayarları eşleşiyor: {counts} — eşleşmeyen pencereler bekliyor, reddedildi veya yeniden bağlanması gerekiyor. Her araç çubuğu geçerli değerlerini gösterir"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Çift monitör bağlantısı Pro veya üstü planlarda kullanılabilir"
+
+msgid "Could not read network adapters."
+msgstr "Ağ bağdaştırıcıları okunamadı."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Yönetici izni gerekli. İzin ver'i tekrar deneyin."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Uzaktan başlatma hazır · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI'de LAN'dan / PCIe'den uyandırmayı da etkinleştirmek gerekebilir."
+
+msgid "Install link sent to your account email."
+msgstr "Kurulum bağlantısı hesap e-postanıza gönderildi."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Kurulum bağlantısı gönderilemedi. Daha sonra tekrar deneyin."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Seçiminiz kaydedilemedi. Raporlama etkinleştirilmedi. Lütfen tekrar deneyin."
+
+msgid "Could not open browser: {url}"
+msgstr "Tarayıcı açılamadı: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Ana bilgisayar kısayollarını kullanmak için macOS Ayarları'nda AirDesk'e Erişilebilirlik izni verin."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS ana bilgisayar kısayolları F1-F20 işlev tuşlarını destekler."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Ana bilgisayar kısayolları kaydedilemedi. İşletim sistemi izinlerini kontrol edip tekrar deneyin."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Bu kısayol zaten kullanımda. Başka bir tuş bileşimi seçin."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "İşletim sistemi bu kısayolu ayırmış. Başka bir tuş bileşimi seçin."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Kısayol ayarları kaydedilemedi. Lütfen tekrar deneyin."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Tuşla birlikte Ctrl, Alt veya Meta kullanın."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Bu kısayol uygulanamadı. Başka bir tuş bileşimi seçin."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Önceki ekranın temizlenmesi takıldı. Yeni ekran bağlantıları geçici olarak kullanılamıyor; giriş ve terminal oturumları kullanılabilir."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "İşlem tamamlanamadı. Bağlantıyı ve sistem izinlerini kontrol edip tekrar deneyin."
+
+msgid "Authenticated user"
+msgstr "Kimliği doğrulanmış kullanıcı"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Uzak bağlantı"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk uzaktan erişimi başladı."
+
+msgid "A remote connection has started."
+msgstr "Uzak bağlantı başladı."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Tüm uzak bağlantıları sonlandırmak için bu bilgisayarda {shortcut} tuşlarına basın."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Bilgisayar: {computer}\nKullanıcı: {account}"
+
+msgid "Dismiss"
+msgstr "Tamam"
+
+msgid "Restart"
+msgstr "Yeniden başlat"
+
+msgid "Start when the computer starts"
+msgstr "Bilgisayar açılınca başlat"
+
+msgid "Quit"
+msgstr "Çık"
+
+msgid "Turn off host service"
+msgstr "Ana bilgisayar hizmetini kapat"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Ana bilgisayar çalışıyor"
+
+msgid "Choose up to 16 files per send."
+msgstr "Gönderim başına en fazla 16 dosya seçin."
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | içermeyen geçerli bir ad kullanın"
+
+msgid "Open a folder first."
+msgstr "Önce bir klasör açın."
+
+msgid "There is nothing to send here."
+msgstr "Burada gönderilecek bir şey yok."
+
+msgid "Created"
+msgstr "Oluşturuldu"
+
+msgid "Renamed"
+msgstr "Yeniden adlandırıldı"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Bu konum yüklenemedi. Yolu ve ana bilgisayar izinlerini kontrol edin."
+
+msgid "Preparing files…"
+msgstr "Dosyalar hazırlanıyor…"
+
+msgid "Preparing download…"
+msgstr "İndirme hazırlanıyor…"
+
+msgid "Downloading…"
+msgstr "İndiriliyor…"
+
+msgid "File sent"
+msgstr "Dosya gönderildi"
+
+msgid "Transfer skipped"
+msgstr "Aktarım atlandı"
+
+msgid "The source and destination are the same item."
+msgstr "Kaynak ve hedef aynı öğe."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Klasör meta verisi 16 MiB'ı aşıyor. Daha küçük gruplar gönderin."
+
+msgid "There is not enough free space at the destination."
+msgstr "Hedefte yeterli boş alan yok."
+
+msgid "Available space unknown"
+msgstr "Kullanılabilir alan bilinmiyor"
+
+msgid "free"
+msgstr "boş"
+
+msgid "Download complete"
+msgstr "İndirme tamamlandı"
+
+msgid "Cancelling…"
+msgstr "İptal ediliyor…"
+
+msgid "Transfer cancelled"
+msgstr "Aktarım iptal edildi"
+
+msgid "Connection ended"
+msgstr "Bağlantı sona erdi"
+
+msgid "Folder"
+msgstr "Klasör"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "Quick access"
+msgstr "Hızlı erişim"
+
+msgid "Use a shorter file name filter."
+msgstr "Daha kısa bir ad filtresi kullanın."
+
+msgid "Home"
+msgstr "Ana sayfa"
+
+msgid "Desktop"
+msgstr "Masaüstü"
+
+msgid "Documents"
+msgstr "Belgeler"
+
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgid "Pictures"
+msgstr "Resimler"
+
+msgid "Music"
+msgstr "Müzik"
+
+msgid "Videos"
+msgstr "Videolar"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Bu adda bir dosya zaten var. Başka bir ad seçin."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Dosya erişimi kullanılamıyor. Ana bilgisayar izinlerini kontrol edip oturumu yeniden açın."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Bu klasöre erişim reddedildi. Ana bilgisayarda dosya erişimine izin verip tekrar deneyin."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Kaynak aktarım sırasında değişti. Yeniden gönderin."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Dosya aktarımlarını doğrulamak için iki cihazda da AirDesk'i güncelleyin."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Dosya doğrulaması başarısız. Hedef değiştirilmedi; tekrar deneyin."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Dosya doğrulama için okunamadı. Erişimi kontrol edip tekrar deneyin."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Ana bilgisayar dosya erişimini onaylamadı. İki bilgisayarı da güncelleyin ve ana bilgisayar izinlerini kontrol edin."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Sembolik bağlantılar desteklenmiyor. Özgün klasörü seçin."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Dosya aktarımı başarısız. Konumu, izinleri ve boş alanı kontrol edin."
+
+msgid "Original preserved at: {detail}"
+msgstr "Özgün dosya şurada korundu: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} gönderiliyor"
+
+msgid "Attention"
+msgstr "Dikkat"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Giriş 16 KiB'ı aşıyor, gönderilmedi."
+
+msgid "Closing"
+msgstr "Kapatılıyor"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Terminal penceresi başlatılamıyor."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Giriş kuyruğa alınamadı. Oturumu kapatıp yeniden açın."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Terminal boyutu gönderilemiyor. Oturumu kapatıp yeniden açın."
+
+msgid "Unable to send terminal response."
+msgstr "Terminal yanıtı gönderilemiyor."
+
+msgid "Unable to process terminal output."
+msgstr "Terminal çıktısı işlenemiyor."
+
+msgid "Too many terminal responses."
+msgstr "Çok fazla terminal yanıtı."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Ana bilgisayar ayarlarından Uzak terminali etkinleştirin."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Bu bağlantının uzak terminale erişim izni yok."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Ana bilgisayarda uzak terminal kullanımı devre dışı. Ayarlarını kontrol edin."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Ana bilgisayar terminali sona erdi. Bu pencereyi kapatıp yeniden açın."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Giriş kısmen iletilmiş olabilir. Çıktıyı kontrol edip oturumu yeniden açın; komutu körlemesine yeniden göndermeyin."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminal hatası. Oturumu kapatıp yeniden açın."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminal çıktısı kayboldu. Oturumu kapatıp yeniden açın."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Terminal yeniden boyutlandırması doğrulanamadı."
+
+msgid "Connection ended."
+msgstr "Bağlantı sona erdi."
+
+msgid "Terminal closed."
+msgstr "Terminal kapatıldı."
+
+msgid "Terminal communication error."
+msgstr "Terminal iletişim hatası."
+
+msgid "Terminal connection was lost."
+msgstr "Terminal bağlantısı kayboldu."
+
+msgid "Switch windows"
+msgstr "Pencere değiştir"
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Two-way file transfer rate"
+msgstr "İki yönlü dosya aktarım hızı"
+
+msgid "Toolbar command"
+msgstr "Araç çubuğu komutu"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Gizlilik ekranı örtüsünün durumu doğrulanamadı. Yeniden kapatmayı deneyin."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Gizlilik açık: ana ekran gizli. Yerel girişe izin veriliyor"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Gizlilik kapalı: ana ekran geri getirildi"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Gizlilik açık: ana ekran ve yerel giriş korunuyor"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Gizlilik kapalı: ana ekran ve giriş geri getirildi"
+
+msgid "{action} applied"
+msgstr "{action} uygulandı"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: istek Windows hizmetine gönderildi"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Gizlilik başka bir uzak bağlantı tarafından kullanılıyor veya serbest bırakılıyor"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: önceki komut hâlâ işleniyor. Kısa süre sonra tekrar deneyin"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Gizlilik modu Pro hesabıyla kullanılabilir"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ana bilgisayar bunu mevcut ortamında desteklemiyor"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del başarısız: ana bilgisayardaki AirdeskService'i ve Hizmetler'e izin veren Windows yazılım SAS ilkesini kontrol edin"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ana bilgisayarda uygulanamadı (ana bilgisayar günlüğüne bakın)"
+
+msgid "Privacy mode is on"
+msgstr "Gizlilik modu açık"
+
+msgid "Privacy mode is off"
+msgstr "Gizlilik modu kapalı"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: komut gönderilemedi"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ana bilgisayar bekleniyor"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ana bilgisayardan yanıt yok. Ana bilgisayarın güncellemesini/bağlantısını kontrol edin (uygulandığı onaylanmadı)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Kayıtlı ekran modu uygulanamadı; ekran geçerli modunda açılıyor"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Ana ekran modu değiştirilemedi: desteklenen çözünürlükleri ve yenileme hızlarını kontrol edin"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "İnternet rotasında yayın {fps} FPS'dir ve 2x ara değerlemeyle 240 FPS'de gösterilir."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS yalnızca yerel ağ (LAN) bağlantısında kullanılabilir; {fps} FPS ile aktarılıyor."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Bu ekran {hz} Hz'de çalışıyor; {fps} FPS ile aktarılıyor."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ekran değiştirme yanıt vermediği için çözünürlük değişikliği iptal edildi. Lütfen yeniden seçin"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Codec, 4:4:4 veya kod çözücüyü değiştirmeden önce 8 bit rengi seçip onaylanmasını bekleyin."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Yazılım kod çözücü bu işleyiciyle kullanılamıyor"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "İşleyici değişiklikleri yeniden bağlandıktan sonra uygulanır"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "{renderer} işleyici değişikliği yeniden bağlandıktan sonra uygulanır"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Donanım kodlama kullanılamadığından kodlama CPU'ya geçirildi."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Sanal ekran etkinleştirilemedi. Ayarlar > Ekranlar bölümünde Ekran ekle'yi seçin."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Uzak bilgisayarda AirDeskVDD yüklü değil. Ekran GDI yakalamayla gösteriliyor."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Uzak bilgisayardaki AirDeskVDD kullanılamıyor. Ekran GDI yakalamayla gösteriliyor."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Uzak bilgisayarda AirDeskVDD yüklü değil"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Uzak bilgisayar sanal ekranları desteklemiyor"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Uzak bilgisayarda sanal ekran değiştirilemedi"
+
+msgid "Relative mouse mode"
+msgstr "Göreli fare modu"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: mutlak moda geç"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (kullanılamıyor)"
+
+msgid "Custom {size}"
+msgstr "Özel {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Display {index}"
+msgstr "Ekran {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Pano gönderiliyor... %{percent}"
+
+msgid "No video signal"
+msgstr "Video sinyali yok"
+
+msgid "Unlimited"
+msgstr "Sınırsız"
+
+msgid "Connecting..."
+msgstr "Bağlanıyor..."
+
+msgid "Host blocked this screen"
+msgstr "Ana bilgisayar bu ekranı engelledi"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Geçerli yakalama yolu yerel gizliliği desteklemiyor"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Gizlilik serbest bırakılıyor. Kısa süre sonra tekrar deneyin"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Gizlilik uygulaması zaman aşımına uğradı veya iptal edildi"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Desteklenmeyen dosya adı: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Aktarım kimliği oluşturulamadı"
+
+msgid "File transfer encryption is not supported"
+msgstr "Dosya aktarımı şifrelemesi desteklenmiyor"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 başlatılamadı"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 desteklenmiyor"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 hesaplaması başarısız"
+
+msgid "Not a valid absolute file path"
+msgstr "Geçerli bir mutlak dosya yolu değil"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Sembolik bağlantılar ve bağlantılı klasörler aktarılamaz"
+
+msgid "Could not read the file"
+msgstr "Dosya okunamadı"
+
+msgid "The file changed during the transfer"
+msgstr "Dosya aktarım sırasında değişti"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Aynı aktarım başka bir bağlantıda sürüyor"
+
+msgid "The file list is too large or empty"
+msgstr "Dosya listesi çok büyük veya boş"
+
+msgid "Invalid file size"
+msgstr "Geçersiz dosya boyutu"
+
+msgid "The file is too large"
+msgstr "Dosya çok büyük"
+
+msgid "Invalid file information"
+msgstr "Geçersiz dosya bilgisi"
+
+msgid "The total file size is too large"
+msgstr "Toplam dosya boyutu çok büyük"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Yinelenen dosya adları veya yalnızca büyük/küçük harfi farklı adlar"
+
+msgid "Invalid folder structure"
+msgstr "Geçersiz klasör yapısı"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Bağlantı kapandı veya dosya aktarımına izin yok"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Dosya aktarımı iptal edildi. Sürdürmek için yeniden gönderin"
+
+msgid "Could not create a file transfer packet"
+msgstr "Dosya aktarım paketi oluşturulamadı"
+
+msgid "No file transfer path is available"
+msgstr "Kullanılabilir dosya aktarım yolu yok"
+
+msgid "The file transfer path is not responding"
+msgstr "Dosya aktarım yolu yanıt vermiyor"
+
+msgid "File reception cancelled"
+msgstr "Dosya alımı iptal edildi"
+
+msgid "The other PC could not save the file"
+msgstr "Diğer bilgisayar dosyayı kaydedemedi"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Diğer bilgisayarın alım onayı beklenirken durduruldu. Sürdürmek için yeniden gönderin"
+
+msgid "Could not save the received file to disk"
+msgstr "Alınan dosya diske kaydedilemedi"
+
+msgid "The file list is nested too deeply"
+msgstr "Dosya listesi çok derin iç içe"
+
+msgid "Invalid recovery identifier"
+msgstr "Geçersiz kurtarma kimliği"
+
+msgid "The saved transfer information does not match"
+msgstr "Kaydedilen aktarım bilgisi eşleşmiyor"
+
+msgid "Could not save the resume information"
+msgstr "Sürdürme bilgisi kaydedilemedi"
+
+msgid "Invalid partial file"
+msgstr "Geçersiz kısmi dosya"
+
+msgid "Invalid file index"
+msgstr "Geçersiz dosya dizini"
+
+msgid "The file receive position does not match"
+msgstr "Dosya alım konumu eşleşmiyor"
+
+msgid "Could not open the partial file"
+msgstr "Kısmi dosya açılamadı"
+
+msgid "Could not save the received file"
+msgstr "Alınan dosya kaydedilemedi"
+
+msgid "Could not save an empty file"
+msgstr "Boş dosya kaydedilemedi"
+
+msgid "The file did not arrive completely"
+msgstr "Dosya eksiksiz ulaşmadı"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Dosya doğrulaması başarısız. Kurtarmak için yeniden gönderin"
+
+msgid "The file list has not been verified yet"
+msgstr "Dosya listesi henüz doğrulanmadı"
+
+msgid "Some files are incomplete"
+msgstr "Bazı dosyalar eksik"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Bu bilgisayarda aynı ada karşılık gelen bir dosya zaten var"
+
+msgid "Could not create the received folder"
+msgstr "Alınan klasör oluşturulamadı"
+
+msgid "Could not publish the received file"
+msgstr "Alınan dosya yayınlanamadı"
+
+msgid "Could not deliver the received files"
+msgstr "Alınan dosyalar teslim edilemedi"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Alınan dosyalar panoya yerleştirilemedi"
+
+msgid "Another file transfer is in progress"
+msgstr "Başka bir dosya aktarımı sürüyor"
+
+msgid "The file list size or order is invalid"
+msgstr "Dosya listesinin boyutu veya sırası geçersiz"
+
+msgid "Duplicate file list"
+msgstr "Yinelenen dosya listesi"
+
+msgid "Invalid restart request"
+msgstr "Geçersiz yeniden başlatma isteği"
+
+msgid "Could not reset the partial file"
+msgstr "Kısmi dosya sıfırlanamadı"
+
+msgid "Invalid save confirmation position"
+msgstr "Geçersiz kayıt onayı konumu"
+
+msgid "Unsupported file transfer request"
+msgstr "Desteklenmeyen dosya aktarım isteği"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Dosya alım kuyruğu dolu. Sürdürmek için yeniden gönderin"
+
+msgid "Could not save the recovery identifier"
+msgstr "Kurtarma kimliği kaydedilemedi"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Kaydedilen kurtarma kimliği geçersiz"
+
+msgid "A file transfer is already in progress"
+msgstr "Bir dosya aktarımı zaten sürüyor"
+
+msgid "The file list is too large"
+msgstr "Dosya listesi çok büyük"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Yalnızca normal dosya ve klasörler aktarılabilir"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "En fazla 10.000 dosya ve klasör aktarılabilir"
+
+msgid "The source folder path changed"
+msgstr "Kaynak klasörün yolu değişti"
+
+msgid "Unsupported source name"
+msgstr "Desteklenmeyen kaynak adı"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Diğer bilgisayar geçersiz bir sürdürme konumu bildirdi"
+
+msgid "Could not open the file to send"
+msgstr "Gönderilecek dosya açılamadı"
+
+msgid "Invalid save confirmation response"
+msgstr "Geçersiz kayıt onayı yanıtı"
+
+msgid "File transfer cancelled"
+msgstr "Dosya aktarımı iptal edildi"
+
+msgid "Invalid file save confirmation response"
+msgstr "Geçersiz dosya kaydı onayı yanıtı"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Klasör aktarmak için iki bilgisayardaki uygulamayı da en son sürüme güncelleyin"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10'dan fazla dosya var. Göndermeden önce ZIP ile sıkıştırmanız önerilir. Seçilen: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} dosya/klasör kaydedildi · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Dosyalar gönderiliyor…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Dosyalar gönderildi. Eski sürümler kaydı onaylamayabilir · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Dosya aktarımı başlamadı. Dosyaların ana bilgisayarda kopyalandığını kontrol edin."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Dosya bulunamadı. Dosyaları ana bilgisayarda kopyalayıp tekrar deneyin."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Ana bilgisayar panosu okunamadı. Dosyaları yeniden kopyalayıp tekrar deneyin."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Ana bilgisayar kopyalanan dosyalara erişemedi. Dosya izinlerini kontrol edin."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Aktarım başına en fazla 256 dosya veya klasör seçin."
+
+msgid "Sign in on the host and try again."
+msgstr "Ana bilgisayarda oturum açıp tekrar deneyin."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Ana bilgisayar dosya aktarımını başlatamadı. Tekrar deneyin."
+
+msgid "Requested clipboard files from the host"
+msgstr "Ana bilgisayardan pano dosyaları istendi"
+
+msgid "Could not request clipboard files"
+msgstr "Pano dosyaları istenemedi"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Pano yalnızca bağlı bir uzak bilgisayara gönderilebilir"
+
+msgid "The file transfer connection was closed"
+msgstr "Dosya aktarım bağlantısı kapandı"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Diğer bilgisayar klasör aktarımını desteklemiyor. ZIP olarak gönder'i seçin."
+
+msgid "Files received. Ready to paste"
+msgstr "Dosyalar alındı. Yapıştırmaya hazır"
+
+msgid "Verifying received files…"
+msgstr "Alınan dosyalar doğrulanıyor…"
+
+msgid "Receiving files…"
+msgstr "Dosyalar alınıyor…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Uzak bilgisayarda kayıt onaylanıyor… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Klasörü aç"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ekran kaydı Pro veya üstü gerektirir"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Gizlilik bağlantısı denetlenirken zaman aşımı oldu"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Gizlilik modu yerel olarak kapatıldı"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Gizlilik ekran örtüsü uygulanamadı. Windows hatası: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Gizlilik ekran örtüsünün kaldırıldığı doğrulanamadı"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Gizlilik ekran örtüsünün kaldırıldığı doğrulanamadı: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Gizlilik modu, Windows hizmeti üzerinden paylaşırken kullanılabilir"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Bu ana bilgisayar işletim sistemi yerel ekran gizliliğini desteklemiyor"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Gizlilik bağlantısının süresi dolduğu için ekran örtüsü kaldırıldı"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Ekran örtüsü yakalamadan hariç tutulamadığı için gizlilik kapatıldı"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ekran örtüsü için monitör yok"
+
+msgid "Could not create the screen cover window"
+msgstr "Ekran örtüsü penceresi oluşturulamadı"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Oturum açma oturumu değiştiği için ekran örtüsü kaldırıldı"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Monitör yapılandırması değiştiği için ekran örtüsü kaldırıldı"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk gizlilik modu\nYalnızca ekran gizli · klavye ve fare girişine izin veriliyor\nKapatmak için: uzak araç çubuğunda gizlilik modunu kapatın"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del yalnızca AirdeskService'e ait ana bilgisayarlarda kullanılabilir"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows yazılım SAS ilkesi Hizmetler'e izin vermelidir"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del yalnızca Windows hizmeti ana bilgisayarlarında desteklenir"
+
+msgid "Allow remote file access"
+msgstr "Uzak dosya erişimine izin ver"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk şunlara erişemedi: {folders}. Bu klasörlere Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünden izin verin. Terminal erişimi etkin kalır; dosya gezinme ve komutlar yalnızca izin verdiğiniz konumları kullanabilir. Diğer korumalı konumlar için Tam Disk Erişimi isteğe bağlıdır ve Sistem Ayarları'ndan sizin etkinleştirmeniz gerekir."
+
+msgid "Files & Folders settings"
+msgstr "Dosyalar ve Klasörler ayarları"
+
+msgid "Later"
+msgstr "Daha sonra"
+
+msgid "Full Disk Access settings"
+msgstr "Tam Disk Erişimi ayarları"
+
+msgid "Permission needed for file transfer"
+msgstr "Dosya aktarımı için izin gerekli"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk dosyaları İndirilenler klasörünüz (Downloads/AirDesk) üzerinden gönderip alır. Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler bölümünde AirDesk için İndirilenler'e izin verin."
+
+msgid "Open settings"
+msgstr "Ayarları aç"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Bu kodu, başarısız aşamayı ve ayrıntılı nedeni bildirin."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Oturum bilgilerinizi kontrol edip yeniden oturum açın."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Ana bilgisayarın erişim, kademe ve onay ayarlarını sahibiyle kontrol edin."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API yanıtını ve AirDesk sunucusuyla bağlantıyı kontrol edip tekrar deneyin."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Bilgisayar listesini yenileyin ve ana bilgisayarın çevrimiçi ve paylaşımda olduğunu kontrol edin."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Ana bilgisayar sahibinden bağlantı isteğini kontrol etmesini isteyip tekrar deneyin."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Ana bilgisayar sahibi isteği onaylayabilecek durumdayken tekrar deneyin."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Yanıt nedenini kaydedin ve uygulama ile sunucu sürümlerinin uyumlu olduğunu kontrol edin."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "E-postadaki doğrulama bağlantısını bu bilgisayarda aynı ağı kullanarak açın, ardından yeniden oturum açın. Bağlantı 15 dakika geçerlidir."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Doğrulama e-postası gönderilemedi. Biraz bekleyip yeniden oturum açın."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Diğer bilgisayarlara bağlanmak için bu bilgisayarda yeniden oturum açın. Gelen bağlantılar kullanılabilir kalır."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Oturumunuzun süresi doldu. Lütfen yeniden oturum açın."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Bu bilgisayarın tarih ve saatini kontrol edin, sistem saatini eşitleyip yeniden deneyin."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "İki bilgisayarda da LAN keşfini ve STUN/NAT gözlemlerini kontrol edin. STUN hatası tek başına UDP'nin engellendiğini kanıtlamaz."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "İki bilgisayarda da ana bilgisayarı, rotayı ve uygulamaya özel UDP güvenlik duvarı kurallarını kontrol edin."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Doğrudan UDP bağlantı denemesi, punch yoklamalarından sonra zaman aşımına uğradı. Tekrar deneyip iki cihazın bağlantı günlüklerini ve ağ ayarlarını karşılaştırın. Zaman aşımı, nedeni veya sorumlu cihazı belirtmez."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "İki tarafın el sıkışma ve kimlik günlüklerini kontrol edip tekrar deneyin."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Ana bilgisayar kimliğini ve oturum yetkisini doğrulayın. Sertifika doğrulamasını atlamayın."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "İstenen UDP bağlantı noktasını hangi yerel işlemin kullandığını kontrol edip boş bir bağlantı noktasıyla tekrar deneyin."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Ana bilgisayarın durup durmadığını veya ağlardan birinin değişip değişmediğini kontrol edip yeniden bağlanın."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Uzak oturum yetkisinin süresi doldu veya iptal edildi. Erişimi yeniden doğrulamak için tekrar bağlanın."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Ayrıntılı nedendeki istemci GPU sürücüsünü ve işleyici altyapısını kontrol edin."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "İstemci codec çalışma ortamını ve GPU desteğini kontrol edin; desteklenen bir codec ve piksel biçimi deneyin."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Ana bilgisayarda seçili ekranı, ekran yakalama iznini ve yakalama altyapısını kontrol edin."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Ana bilgisayar kodlayıcı çalışma ortamını ve sürücüsünü kontrol edin; desteklenen çözünürlük, codec ve HDR ayarlarıyla tekrar deneyin."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Ana bilgisayar VDD sürücüsünü, ekran topolojisini ve ADD/SELECT onayını kontrol edin."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Ana bilgisayar yakalama/kodlama/gönderme sayaçlarını istemci alım sayaçlarıyla karşılaştırın."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "İstemcide paket kaybını, kare birleştirme ve eski kare sayaçlarını kontrol edin."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Birleştirilen ve kodu çözülen kare sayaçlarını karşılaştırıp kod çözücü hatasını inceleyin."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "İşlenen kare sayaçlarını, istemci penceresini ve GPU sunum hatalarını kontrol edin."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Ses aygıtı seçimini, izinleri ve yakalama/oynatma hatasını kontrol edin."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Giriş izinlerini ve ana bilgisayardaki etkileşimli giriş yardımcısını kontrol edin."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Ana bilgisayar ViGEmBus sürücüsünü ve sanal denetleyici bağlantı sonucunu kontrol edin."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "İşletim sistemi ayarlarından nedende belirtilen izni verip tekrar deneyin."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Yüklü yürütülebilir dosyanın ve çalışma zamanı dosyalarının mevcut olduğunu kontrol edin."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Alt işlem günlüğünü ve kilitlenme raporunu toplayın; son aşama yalnızca bir gözlemdir."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Son aşamayı ve sayaçlarını inceleyin; tekrar denemeden önce alt işlemi kontrol edin."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Ayar değerini, cihaz desteğini ve ana bilgisayar onayını kontrol edin."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Depolama alanını ve AirDesk durum dizinine erişimi kontrol edin."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Ana bilgisayar hizmet/işlem günlüğünü ve başlamayan bileşeni kontrol edin."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Aşama bildirilmedi"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Uzak pencere açılışı"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Oturum doğrulama"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Ana bilgisayar sorgulama"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Ağ rotası keşfi"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Sunucu oturum yetkilendirmesi"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Ana bilgisayar onayı"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Ana bilgisayar kimlik doğrulaması"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Doğrudan UDP bağlantısı / güvenli el sıkışma"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Uzak pencere başlatma"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Video kod çözücü başlatma"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Ses başlatma"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Giriş başlatma"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Sanal ekran seçimi"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "İlk video paketi"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Video karesi birleştirme"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "İlk kodu çözülen kare"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "İlk kare gösterimi"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Yayın"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Günlük göndermek için HTTPS API adresi gerekir. Sunucu yapılandırmasını kontrol edin."
+
+msgid "Check your sign-in and try again."
+msgstr "Oturumunuzu kontrol edip tekrar deneyin."
+
+msgid "Too many reports. Please try again later."
+msgstr "Çok fazla rapor. Lütfen daha sonra tekrar deneyin."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Yükleme çok büyük. Bu iletişim kutusunu kapatıp yeni bir rapor hazırlayın."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Sunucu bu raporu veya onay sürümünü doğrulayamadı. Uygulamayı güncelleyip tekrar deneyin."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Bu sunucuda günlük gönderimi kullanılamıyor. Daha sonra tekrar deneyin."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Teslim doğrulanamadı. Bağlantınızı kontrol edip tekrar deneyin. Rapor zaten ulaşmış olabilir."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Uygulama günlüğü bulunamadı. Sorunu yeniden oluşturup bu iletişim kutusunu tekrar açın."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Günlükler hazırlanamadı. Bu iletişim kutusunu kapatıp tekrar deneyin."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Tarayıcı açılamadı. {url} adresini ziyaret edin."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Açıklamayı 1.000 UTF-8 baytı içinde tutun."
+
+msgid "Logs exceed the upload limit."
+msgstr "Günlükler yükleme sınırını aşıyor."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Destek verileri kaydedilemedi.\n\nTaşınabilir dosyayı Masaüstü gibi normal, yazılabilir bir klasöre taşıyıp yeniden çalıştırın. Sorun sürerse aşağıdaki çıkış kodunu destek ekibine iletin."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support bu klasörden zaten çalışıyor.\n\nAçık penceresine dönün. Yeniden başlatmak için önce o pencereden mevcut programdan çıkın."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support beklenmeyen bir hatayla karşılaştı.\n\nBu pencereyi kapatıp AirDesk Support'u yeniden çalıştırın. Sorun sürerse aşağıdaki çıkış kodunu destek ekibine iletin."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support başlatılamadı.\n\nBu pencereyi kapatın, taşınabilir dosyayı resmî web sitesinden yeniden indirip çalıştırın. Sorun sürerse aşağıdaki çıkış kodunu destek ekibine iletin."
+
+msgid "Exit code: {code}"
+msgstr "Çıkış kodu: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Ana bilgisayara bağlantı sona erdi"
+
+msgid "Product feature approval is turned off."
+msgstr "Ürün özelliği onayı kapalı."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklam · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Daha fazla bilgi  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklam"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9 haneli AirDesk numarasını girin."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numara bulunamadı veya bağlanma izniniz yok."
+
+msgid "Computer not found."
+msgstr "Bilgisayar bulunamadı."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Ana bilgisayar bu kare hızında video gönderemiyor; geçerli kare hızı korunuyor"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Ana bilgisayar istenen kare hızında video gönderemiyor; daha düşük kare hızı kullanılıyor"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Bu kare hızı her görüntüleyici için Pro gerektirir; geçerli kare hızı korunuyor"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk'e izin ver"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk'i listeye sürükleyin"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Simgeyi Sistem Ayarları'ndaki uygulama listesine bırakıp anahtarını açın."
+
+msgid "More options"
+msgstr "Diğer seçenekler"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Otomatik, iki cihazın da donanımda desteklediği codec'i şu sırayla seçer: HEVC, AV1, H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Kapalı: ekran yenileme hızı yayın FPS'sinin en az 2 katı olmalı"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Kapalı: video 1080p'den büyük"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Kapalı: 8 bit SDR video gerekir"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Kapalı: yayın FPS'si 30-120 olmalı"
+
+msgid "Off: display clock unavailable"
+msgstr "Kapalı: ekran saati kullanılamıyor"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Uzak bilgisayar oturum açılmış masaüstüne geçiyor. Yeniden bağlanılıyor..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Yayın FPS'sinin en fazla 4 katı"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K veya altı · 8 bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Kapalı: video 4K'dan büyük"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Sürücü kabul edene kadar LS1 kullanır"
+
+msgid "Not allowed on this computer:"
+msgstr "Bu bilgisayarda izin verilmeyenler:"
+
+msgid "keyboard and mouse"
+msgstr "klavye ve fare"
+
+msgid "audio"
+msgstr "ses"
+
+msgid "clipboard"
+msgstr "pano"
+
+msgid "file transfer"
+msgstr "dosya aktarımı"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Bazı öğeler silinemedi. Kalanları görmek için yenileyin."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Öğe silinemedi. Başka bir programda açık olabilir."
+
+msgid "This folder has too many items for this action."
+msgstr "Bu klasörde bu işlem için çok fazla öğe var."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Bu işlemi kullanmak için ana bilgisayarda AirDesk'i güncelleyin."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Bu dosya metin değil ve düzenlenemez."
+
+msgid "This file's text encoding is not supported."
+msgstr "Bu dosyanın metin kodlaması desteklenmiyor."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB'tan büyük dosyalar düzenlenemez."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Bazı karakterler bu dosyanın kodlamasıyla kaydedilemiyor."
+
+msgid "Choose a file."
+msgstr "Bir dosya seçin."
+
+msgid "Deleting…"
+msgstr "Siliniyor…"
+
+msgid "Deleted"
+msgstr "Silindi"
+
+msgid "Deleted {count} items"
+msgstr "{count} öğe silindi"
+
+msgid "Duplicating…"
+msgstr "Çoğaltılıyor…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} olarak çoğaltıldı"
+
+msgid "Opening…"
+msgstr "Açılıyor…"
+
+msgid "Saving…"
+msgstr "Kaydediliyor…"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Another file operation is running."
+msgstr "Başka bir dosya işlemi sürüyor."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Satır {line}/{lines}, sütun {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Kesme arabelleği boş"
+
+msgid "Nothing to undo"
+msgstr "Geri alınacak bir şey yok"
+
+msgid "Nothing to redo"
+msgstr "Yinelenecek bir şey yok"
+
+msgid "Not found"
+msgstr "Bulunamadı"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} eşleşme değiştirildi"
+
+msgid "Enter a line number"
+msgstr "Satır numarası girin"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Göndermek için dosyaları uzak bilgisayar bölmesine bırakın."
+
+msgid "Remote computer"
+msgstr "Uzak bilgisayar"
+
+msgid "This computer"
+msgstr "Bu bilgisayar"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Yönetici izni reddedildi. Uyandırma ayarları değiştirilmedi."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows uyandırma ayarlarını hâlâ uyguluyor. Birazdan yeniden kontrol edin."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Uyandırma ayarları değiştirilemedi. Tekrar deneyin veya Aygıt Yöneticisi'nden etkinleştirin."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Yönetici izni reddedildi. Hizmet değiştirilmedi."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "İzin reddedildi. Oturum açılışında başlatma değiştirilmedi."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk hizmeti yüklenemedi. Tekrar deneyin veya AirDesk'i yeniden yükleyin."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk hizmeti kaldırılamadı. Tekrar deneyin."
+
+msgid "Could not change start on login."
+msgstr "Oturum açılışında başlatma değiştirilemedi."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk hizmeti yüklendi"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk hizmeti kaldırıldı"
+
+msgid "Start on login turned on"
+msgstr "Oturum açılışında başlatma açıldı"
+
+msgid "Start on login turned off"
+msgstr "Oturum açılışında başlatma kapatıldı"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows yönetici izni reddedildiği için güncelleme yüklenmedi. Siz Tekrar dene'yi seçene veya AirDesk'i yeniden başlatana kadar AirDesk tekrar sormayacak."
+
+msgid "This computer is already online."
+msgstr "Bu bilgisayar zaten çevrimiçi."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Uyandırma isteği bir AirDesk cihazına iletildi. Bilgisayar başladıktan sonra durumunu kontrol edin."
+
+msgid "Last device activity"
+msgstr "Son cihaz etkinliği"
+
+msgid "Remote boot"
+msgstr "Uzaktan başlatma"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "{ext} file"
+msgstr "{ext} dosyası"
+
+msgid "{count} items"
+msgstr "{count} öğe"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} dosya ve {folders} klasör. Toplam boyut: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Uzak bilgisayar bu klasöre erişimi engelledi. Mac'te, o bilgisayarda Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler (veya Tam Disk Erişimi) bölümünde AirDesk'e izin verin."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS bu klasöre erişimi engelledi. Sistem Ayarları → Gizlilik ve Güvenlik → Dosyalar ve Klasörler (veya Tam Disk Erişimi) bölümünde AirDesk'e izin verip yenileyin."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Bu bilgisayarda bu klasöre erişim reddedildi."
+
+msgid "CCTV view"
+msgstr "CCTV görünümü"
+
+msgid "Exit CCTV view"
+msgstr "CCTV görünümünden çık"
+
+msgid "{count} computers"
+msgstr "{count} bilgisayar"
+
+msgid "USB sharing service unavailable."
+msgstr "USB paylaşım hizmeti kullanılamıyor."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Bu bilgisayarda USB/IP dışa aktarıcısını kontrol edin."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Bu bilgisayarda paylaşılan USB aygıtı yok."
+
+msgid "Share a device, then search again."
+msgstr "Bir aygıt paylaşıp yeniden arayın."
+
+msgid "Shared on this PC"
+msgstr "Bu bilgisayarda paylaşılanlar"
+
+msgid "Shared on the remote PC"
+msgstr "Uzak bilgisayarda paylaşılanlar"
+
+msgid "Send to remote"
+msgstr "Uzağa gönder"
+
+msgid "Use on this PC"
+msgstr "Bu bilgisayarda kullan"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Uzak USB alımı kullanılamıyor."
+
+msgid "Searching the remote PC…"
+msgstr "Uzak bilgisayar aranıyor…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Uzak USB paylaşımı kullanılamıyor."
+
+msgid "Search to check the remote PC."
+msgstr "Uzak bilgisayarı denetlemek için arayın."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Uzak bilgisayarda paylaşılan USB aygıtı yok."
+
+msgid "Other USB devices on this PC"
+msgstr "Bu bilgisayardaki diğer USB aygıtları"
+
+msgid "This PC"
+msgstr "Bu bilgisayar"
+
+msgid "Remote PC"
+msgstr "Uzak bilgisayar"
+
+msgid "Searching this PC…"
+msgstr "Bu bilgisayar aranıyor…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Uzak bilgisayardaki diğer USB aygıtları"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Uzak bilgisayarda Windows masaüstünün kilidini açın."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Uzak USB, giriş ve dosya aktarımı izinleri gerektirir."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Uzak bilgisayar USB aygıtı keşfini desteklemiyor."
+
+msgid "Remote USB search timed out."
+msgstr "Uzak USB araması zaman aşımına uğradı."
+
+msgid "Remote USB search failed."
+msgstr "Uzak USB araması başarısız."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Bağlı aygıtlar için uzak bilgisayarda daha yeni bir AirDesk gerekir."
+
+msgid "Share a device locally to send it."
+msgstr "Göndermek için aygıtı yerel olarak paylaşın."
+
+msgid "{count} more USB devices"
+msgstr "{count} USB aygıtı daha"
+
+msgid "USB devices"
+msgstr "USB aygıtları"
+
+msgid "USB device"
+msgstr "USB aygıtı"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Forwarding"
+msgstr "Yönlendiriliyor"
+
+msgid "Release device"
+msgstr "Aygıtı serbest bırak"
+
+msgid "This PC → Remote PC"
+msgstr "Bu bilgisayar → Uzak bilgisayar"
+
+msgid "Remote PC → This PC"
+msgstr "Uzak bilgisayar → Bu bilgisayar"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Bu bilgisayardaki USB aygıtlarını görmek için yenileyin."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Uzak bilgisayardaki USB aygıtlarını görmek için yenileyin."
+
+msgid "Share a device, then refresh."
+msgstr "Bir aygıt paylaşıp yenileyin."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Eksikse bu bilgisayara USB/IP yükleyin."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Eksikse uzak bilgisayara USB/IP yükleyin."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Ayarlar → Barındırma → USB/IP yükle"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Geçici paylaşımı etkinleştirmek için bu bilgisayarda Ayarlar → Barındırma'da USB/IP'yi kontrol edin."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Alıcı bilgisayarda USB/IP gerekir."
+
+msgid "Share and send"
+msgstr "Paylaş ve gönder"
+
+msgid "Not shared"
+msgstr "Paylaşılmıyor"
+
+msgid "Preparing USB device…"
+msgstr "USB aygıtı hazırlanıyor…"
+
+msgid "Reconnect this session"
+msgstr "Bu oturumu yeniden bağla"
+
+msgid "Reconnecting"
+msgstr "Yeniden bağlanıyor"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Sahibinden uzak bilgisayarda paylaşmasını isteyin."
+
+msgid "USB permissions required."
+msgstr "USB izinleri gerekli."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Giriş, klavye, fare ve dosya aktarımı"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Send as mic"
+msgstr "Mikrofon olarak gönder"
+
+msgid "The whole USB device moves."
+msgstr "USB aygıtının tamamı taşınır."
+
+msgid "Sets the remote default input."
+msgstr "Uzak varsayılan girişi ayarlar."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofon, uzak varsayılan giriş olarak bağlandı."
+
+msgid "Share microphone"
+msgstr "Mikrofonu paylaş"
+
+msgid "Stop sharing microphone"
+msgstr "Mikrofon paylaşımını durdur"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Bu mikrofon uzak bilgisayarla paylaşılıyor."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofon paylaşımı durdu."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Ana bilgisayarda mikrofon alımını kontrol edin. Windows için AirDesk USB/IP gerekir."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Mikrofonunuzu paylaşmak için ana bilgisayarda AirDesk'i güncelleyin."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofon paylaşımı ses izni gerektirir."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Mikrofonunuzu ve gizlilik izinlerini kontrol edin."
+
+msgid "Checking the remote microphone…"
+msgstr "Uzak mikrofon denetleniyor…"
+
+msgid "Host microphone unavailable"
+msgstr "Ana bilgisayar mikrofonu kullanılamıyor"
+
+msgid "Host microphone ready"
+msgstr "Ana bilgisayar mikrofonu hazır"
+
+msgid "USB audio"
+msgstr "USB ses"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP kurulumu gerekli"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Bu bilgisayarda USB/IP kurmak için bir aygıt seçin."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP kurulup bu aygıt paylaşılsın mı?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk, yönetici onayıyla USB/IP kurulumunu açıp bu aygıtı paylaşacak. Kurulum USB hub'larını yeniden başlatabilir ve paylaşım hizmetini isteğe bağlı başlatmaya alabilir."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Tüm ses işlevleri birlikte taşınır. Mikrofon otomatik seçilmezse uzak bilgisayarda Ses → Giriş bölümünden seçin."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Bu oturumun bağlantısı kesilince USB paylaşımı sona erer. Aygıt uzakta kullanılırken yerel olarak kullanılamaz."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB ses bağlandı. Uzak bilgisayarda Ses → Giriş bölümünden mikrofonu seçin."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0'ı doğrulayamadı. Sürümünü, imzasını ve kurulum klasörünü kontrol edin."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP kurulumunu bitirmek için Windows'u yeniden başlatın."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows Uygulama Denetimi USB/IP kurulumunu engelledi. Yöneticinize başvurun."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP kurulumu başarısız. Ayarlar → Barındırma'da USB/IP'yi kontrol edin."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Geçici USB paylaşımı hâlâ kapalı. Diğer USB/IP bağlantılarını kapatıp hizmet ve güvenlik duvarı ayarlarını kontrol edin."
+
+msgid "Device"
+msgstr "Aygıt"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Bu aygıt oturum bittikten sonra da paylaşılmaya devam eder. USB/IP hizmetine ulaşabilen diğer bilgisayarlar da ona erişebilir. Aygıt uzakta kullanılırken yerel olarak kullanılamaz."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Paylaşımı durdurmak için usbipd list ile veri yolu kimliğini doğrulayıp bu komutu yönetici olarak çalıştırın:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB paylaşımı iptal edildi."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB aygıtı değişti. Listeyi yenileyip tekrar deneyin."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB paylaşımı başarısız. USB/IP hizmetini kontrol edip listeyi yenileyin."
+
+msgid "This USB device is already in use"
+msgstr "Bu USB aygıtı zaten kullanımda"
+
+msgid "The host USB connection limit was reached"
+msgstr "Ana bilgisayarın USB bağlantı sınırına ulaşıldı"
+
+msgid "This USB session is already open"
+msgstr "Bu USB oturumu zaten açık"
+
+msgid "The USB device check timed out"
+msgstr "USB aygıtı denetimi zaman aşımına uğradı"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP aygıt denetimi başlatılamadı"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Alıcı bilgisayarda USB/IP'yi kontrol edip listeyi yenileyin."
+
+msgid "USB device connection stopped"
+msgstr "USB aygıtı bağlantısı durdu"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB aygıtı yeniden bağlanamadı. Listeyi yenileyip tekrar deneyin."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB paylaşım isteği"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "İsteği AirDesk ana penceresinde inceleyin."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofon kurulumu gerekli"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Mikrofon sesi almak için AirDesk ana penceresinden USB/IP sürücüsünü yükleyin."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP alım sürücüsü eksik"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB aygıtı almak için AirDesk ana penceresini açıp sürücüyü yükleyin."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB paylaşımı"
+
+msgid "The USB share request was not approved."
+msgstr "USB paylaşım isteği onaylanmadı."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Uzak USB aygıtı bağlanamadı. AirDesk'te USB menüsünü kontrol edin."
+
+msgid "USB device connection requested"
+msgstr "USB aygıtı bağlantısı istendi"
+
+msgid "USB device disconnected"
+msgstr "USB aygıtının bağlantısı kesildi"
+
+msgid "USB device connected"
+msgstr "USB aygıtı bağlandı"
+
+msgid "USB device connection timed out"
+msgstr "USB aygıtı bağlantısı zaman aşımına uğradı"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Başka bir aygıt bağlamak için mevcut bir USB aygıtının bağlantısını kesin"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Yeniden arayın; bu USB aygıtı artık o kimlikle paylaşılmıyor"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP, Pro üyelik ile etkin klavye, fare ve dosya aktarımı izinleri gerektirir"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP dışa aktarımı için etkin Windows masaüstü gerekir"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP dışa aktarımı artık kullanılamıyor"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP hazır değil"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Bu USB aygıtı zaten bağlı veya bağlanıyor"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Önceki USB aygıtının bağlantısının kesilmesini bekleyin"
+
+msgid "Administrator permission was declined."
+msgstr "Yönetici izni reddedildi."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Alıcı bilgisayar tanımlanamadı."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Paylaşım hâlâ etkin olabilir. USB aygıt listesini kontrol edin."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Yönlendirme iptal edildi. USB paylaşımının hâlâ etkin olup olmadığını kontrol edin."
+
+msgid "Remote volume"
+msgstr "Uzak ses düzeyi"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Yukarı kaydır"
+
+msgid "Scroll down"
+msgstr "Aşağı kaydır"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "Absolute mouse mode"
+msgstr "Mutlak fare modu"
+
+msgid "Automatic"
+msgstr "Otomatik"
+
+msgid "Exit fullscreen"
+msgstr "Tam ekrandan çık"
+
+msgid "Hide log"
+msgstr "Günlüğü gizle"
+
+msgid "Hide toolbar"
+msgstr "Araç çubuğunu gizle"
+
+msgid "Keyboard and navigation"
+msgstr "Klavye ve gezinme"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Recent apps"
+msgstr "Son uygulamalar"
+
+msgid "Refresh Android screen"
+msgstr "Android ekranını yenile"
+
+msgid "Show all windows"
+msgstr "Tüm pencereleri göster"
+
+msgid "Source size"
+msgstr "Kaynak boyutu"
+
+msgid "Stream resolution"
+msgstr "Yayın çözünürlüğü"
+
+msgid "Host video total"
+msgstr "Host video toplamı"
+
+msgid "Host capture"
+msgstr "Host yakalama"
+
+msgid "Host encode"
+msgstr "Host kodlama"
+
+msgid "Host video frame time"
+msgstr "Host video kare süresi"
+
+msgid "Client video total"
+msgstr "İstemci video toplamı"
+
+msgid "Client decode"
+msgstr "İstemci kod çözme"
+
+msgid "Client video frame time"
+msgstr "İstemci video kare süresi"
+
+msgid "Network latency"
+msgstr "Ağ gecikmesi"
+
+msgid "Host audio total"
+msgstr "Host ses toplamı"
+
+msgid "Host audio encode"
+msgstr "Host ses kodlama"
+
+msgid "Host audio frame time"
+msgstr "Ana bilgisayar ses karesi süresi"
+
+msgid "Client audio total"
+msgstr "İstemci ses toplamı"
+
+msgid "Client audio decode"
+msgstr "İstemci ses kod çözme"
+
+msgid "Client audio frame time"
+msgstr "İstemci ses karesi süresi"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk paket ölçümleri"
+
+msgid "Request PDF printing"
+msgstr "PDF yazdırma iste"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} üzerinde yazdırılacak PDF'yi seçin"
+
+msgid "Send to remote printer"
+msgstr "Uzak yazıcıya gönder"
+
+msgid "PDF documents"
+msgstr "PDF belgeleri"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Geçersiz veya değiştirilmiş PDF. En fazla 256 MiB'lık yerel bir PDF seçin."
+
+msgid "A PDF print job is already in progress."
+msgstr "Bir PDF yazdırma işi zaten sürüyor."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF seçici açılamadı."
+
+msgid "PDF print request queued."
+msgstr "PDF yazdırma isteği kuyruğa alındı."
+
+msgid "PDF print request failed."
+msgstr "PDF yazdırma isteği başarısız."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Bu oturumda uzaktan yazdırma kullanılamıyor."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Uzak PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF, ana bilgisayarın yazdırma portalına gönderildi."
+
+msgid "Printing was cancelled on the host."
+msgstr "Yazdırma ana bilgisayarda iptal edildi."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF yazdırma gönderimi onaylanmadı. Tekrar denemeden önce ana bilgisayarın yazdırma kuyruğunu kontrol edin."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF ana bilgisayarın yazdırma işleyicisine aktarıldı."
+
+msgid "No PDF was selected."
+msgstr "PDF seçilmedi."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF ana bilgisayara kaydedildi. Yazdırma başlamadı."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Ekran görüntüsü kaydedildi: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Ekran görüntüsü başarısız: geçerli kare yakalanamadı"
+
+msgid "Could not save the screenshot."
+msgstr "Ekran görüntüsü kaydedilemedi."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Kaydedilen ekran görüntüsü doğrulanamadı."
+
+msgid "Could not save the screenshot details."
+msgstr "Ekran görüntüsü ayrıntıları kaydedilemedi."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Ekran görüntüsü panoya kopyalanamadı."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Ekran görüntüsü panoya kopyalandı"
+
+msgid "Could not open the captures folder."
+msgstr "Yakalama klasörü açılamadı."
+
+msgid "Captures folder opened"
+msgstr "Yakalama klasörü açıldı"
+
+msgid "Recording started: {folder}"
+msgstr "Kayıt başladı: {folder}"
+
+msgid "Recording stopped"
+msgstr "Kayıt durdu"
+
+msgid "Recording disabled by host policy"
+msgstr "Kayıt, ana bilgisayar ilkesiyle devre dışı"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Kayıt durdu: disk bütçesi aşıldı"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Kayıt durdu: kare kaydedilemedi"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Kayıt durdu: video dosyası yazılamadı"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Uzak giriş kullanılamıyor. Bu hesabın /dev/uinput erişimini kontrol edin. AirDesk her 5 saniyede bir yeniden dener."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Uzak giriş kullanılamıyor. uinput modülünün yüklü olduğunu kontrol edin. AirDesk her 5 saniyede bir yeniden dener."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Uzak giriş kullanılamıyor. X11 ekranına erişimi kontrol edin. AirDesk her 5 saniyede bir yeniden dener."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Uzak giriş kullanılamıyor. AirDesk her 5 saniyede bir yeniden dener."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Bu uzak giriş yöntemi kullanılamıyor. Giriş ayarlarını ve yüklü derlemeyi kontrol edin."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Bu bırakma gönderilemiyor: geçerli yollara sahip en fazla 256 dosya seçin."
+
+msgid "Unable to read the dropped file path."
+msgstr "Bırakılan dosyanın yolu okunamıyor."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitör genel bakışı için bağlı bir Pro masaüstü oturumu gerekir"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ana bilgisayar monitör genel bakışı yeteneklerini onaylamadı"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitör genel bakışı kaynak boyutu alınamıyor"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Önceki monitör genel bakışının yayınını geri yüklemesini bekleyin"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Monitör genel bakışını açmadan önce geçerli ekran değişikliğini bekleyin"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Monitör genel bakışı yayın geri yüklemesi zaman aşımına uğradı; kayıtlı ayarlar korundu"
+
+msgid "Monitor overview source request timed out"
+msgstr "Monitör genel bakışı kaynak isteği zaman aşımına uğradı"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Monitör genel bakışı yayını geri yüklenemedi: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitör genel bakışı yayını geri yükleyemedi; kayıtlı ayarlar korundu"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitör genel bakışı penceresi hazır değil"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Monitör genel bakışını açmadan önce ilk video karesini bekleyin"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Monitör genel bakışı girişi başlatılamadı"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitör genel bakışı yayını başarısız: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitör genel bakışı, ana bilgisayarın yayını geri yüklemesini bekliyor"
+
+msgid "No video"
+msgstr "Video yok"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ekran paylaşımı onaylanmadı. Tüm uzak oturumların bağlantısını kesin, sonra yeniden bağlanıp bu bilgisayarda paylaşıma izin verin."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ekran paylaşımı sona erdi. Paylaşımı yeniden istemek için tüm uzak oturumların bağlantısını kesip yeniden bağlanın."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Ekran paylaşım isteği zaman aşımına uğradı. Tüm uzak oturumların bağlantısını kesip yeniden bağlanarak deneyin."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Pencere paylaşımı kullanılamıyor. Masaüstünüzün tek pencere paylaşımını desteklediğini kontrol edin."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ekran paylaşımı kullanılamıyor. Masaüstü paylaşım hizmetini kontrol edin, ardından tüm uzak oturumların bağlantısını kesip yeniden bağlanın."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk içine kaydedildi. Pano değişmedi."
+
+msgid "Client GPU display"
+msgstr "İstemci GPU görüntüsü"
+
+msgid "Current / limit"
+msgstr "Geçerli / sınır"
+
+msgid "Pending data"
+msgstr "Bekleyen veri"
+
+msgid "In flight"
+msgstr "Yolda"
+
+msgid "Packet loss"
+msgstr "Paket kaybı"
+
+msgid "Sent / received"
+msgstr "Gönderilen / alınan"
+
+msgid "Save logs here"
+msgstr "Günlükleri buraya kaydet"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Günlükler kaydedilemedi. Size ait özel bir klasör seçin."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Uzak bilgisayardan bir PDF geldi."
+
+msgid "Print on this computer…"
+msgstr "Bu bilgisayarda yazdır…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF yerel yazdırma portalına gönderildi."
+
+msgid "Local printing was cancelled."
+msgstr "Yerel yazdırma iptal edildi."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Yazdırma gönderimi onaylanmadı. Tekrar denemeden önce yerel yazdırma kuyruğunu kontrol edin."
+
+msgid "USB forwarding unavailable"
+msgstr "USB yönlendirme kullanılamıyor"
+
+msgid "USB list unavailable"
+msgstr "USB listesi alınamıyor"
+
+msgid "No local USB devices"
+msgstr "Yerel USB aygıtı yok"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Ayarlar → USB/IP → USB/IP yükle"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Geçici paylaşımı etkinleştirmek için bu bilgisayarda Ayarlar → USB/IP'yi açın."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP kurulumu başarısız. Durumu Ayarlar → USB/IP'de kontrol edin."
+
+msgid "Could not confirm delivery"
+msgstr "Teslim doğrulanamadı"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Yeniden göndermeden önce uzak bilgisayarda Downloads/AirDesk'i kontrol edin."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Ö"
+
+msgid "Front"
+msgstr "Ön"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "A"
+
+msgid "Rear"
+msgstr "Arka"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Geri"
+
+msgid "Refresh video"
+msgstr "Videoyu yenile"
+
+msgid "View only"
+msgstr "Yalnızca görüntüleme"
+
+msgid "Select a text field before typing."
+msgstr "Yazmadan önce bir metin alanı seçin."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Metin, Mac'inizde onaylandığında gönderilir."
+
+msgid "Two-way transfer limit"
+msgstr "İki yönlü aktarım sınırı"
+
+msgid "File transfer limit"
+msgstr "Dosya aktarım sınırı"
+
+msgid "Remote printing for this session"
+msgstr "Bu oturum için uzak yazdırma"
+
+msgid "Allow automatic local printing"
+msgstr "Otomatik yerel yazdırmaya izin ver"
+
+msgid "Video source"
+msgstr "Video kaynağı"
+
+msgid "Front camera"
+msgstr "Ön kamera"
+
+msgid "Rear camera"
+msgstr "Arka kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Uzaktan giriş duraklatıldı. Ana bilgisayarda Windows masaüstüne dönün."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows masaüstü yeniden etkin."
+
+msgid "The stream resolution change got no response."
+msgstr "Yayın çözünürlüğü değişikliğine yanıt alınamadı."
+
+msgid "Could not change the stream resolution."
+msgstr "Yayın çözünürlüğü değiştirilemedi."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Oyun kumandası fare modu açık"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Oyun kumandası fare modu kapalı"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Video değiştirilemedi. Telefonun kamera iznini ve kullanılabilirliğini kontrol edin."
+
+msgid "Reboot PC"
+msgstr "Bilgisayarı yeniden başlat"
+
+msgid "Restart remote PC"
+msgstr "Uzak bilgisayarı yeniden başlat"
+
+msgid "Running tasks will be closed."
+msgstr "Çalışan görevler kapatılacak."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Yeniden başlarken kullanım süresi işlemeye devam eder."
+
+msgid "Restart and reconnect"
+msgstr "Yeniden başlat ve bağlan"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC uzak ekran"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Uzak kullanıcının bu oturumda yönetici komutları çalıştırmasına izin verilsin mi?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Bu bilgisayarda İzin ver'e tıklayın veya klavyesinde F8'e basın. Windows yönetici onayı isteyecektir."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Sorun devam ederse ağlardan biri doğrudan bağlantıya izin vermiyor olabilir: telefon erişim noktası gibi başka bir ağ deneyin veya yönlendiricide IPv6 ya da UPnP'yi açın."

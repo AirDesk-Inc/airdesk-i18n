@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Tvirtinama išvestis"
+
+msgid "10-bit applied"
+msgstr "10 bitų pritaikyta"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Norėdami naudoti 10 bitų, atnaujinkite pagrindinio kompiuterio programą."
+
+msgid "Checking both devices"
+msgstr "Tikrinami abu įrenginiai"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Pirmiausia pasirinkite HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Šis įrenginys negali dekoduoti / išvesti 10 bitų"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Pagrindinis kompiuteris negali koduoti 10 bitų"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Šiame ryšyje 10 bitų nepasiekiama."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bitų nepritaikyta · pasirinkite dar kartą."
+
+msgid "Current output: 8-bit"
+msgstr "Dabartinė išvestis: 8 bitų"
+
+msgid "Waiting for video output"
+msgstr "Laukiama vaizdo išvesties"
+
+msgid "Active"
+msgstr "Aktyvu"
+
+msgid "Waiting"
+msgstr "Laukiama"
+
+msgid "Experimental"
+msgstr "Eksperimentinė"
+
+msgid "Upscaling"
+msgstr "Raiškos didinimas"
+
+msgid "Only when window > video size"
+msgstr "Tik kai langas > vaizdo dydis"
+
+msgid "Frame interpolation"
+msgstr "Kadrų interpoliacija"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Ekrano dažnis turi viršyti srauto FPS"
+
+msgid "Up to 2× stream FPS"
+msgstr "Iki 2× srauto FPS"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Reikia 30+ FPS šaltinio"
+
+msgid "Waits on a mostly static screen"
+msgstr "Laukia, kai ekranas beveik statiškas"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ar mažiau · 8 bitų SDR"
+
+msgid "May add display latency."
+msgstr "Gali padidinti rodymo delsą."
+
+msgid "Color format"
+msgstr "Spalvų formatas"
+
+msgid "Unavailable"
+msgstr "Nepasiekiama"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 reikia aparatinio palaikymo abiejose pusėse."
+
+msgid "Color depth"
+msgstr "Spalvų gylis"
+
+msgid "8-bit color"
+msgstr "8 bitų spalvos"
+
+msgid "10-bit color (SDR)"
+msgstr "10 bitų spalvos (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Šis ekranas negalėjo naudoti pageidaujamo spalvų formato. Perjungta į 8 bitų 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Šis ekranas transliuojamas 8 bitų 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Nepavyko perjungti į šį ekraną 8 bitų 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Nepavyko perjungti į šį ekraną."
+
+msgid "Pending"
+msgstr "Tikrinama"
+
+msgid "Applied"
+msgstr "Pritaikyta"
+
+msgid "Requested"
+msgstr "Paprašyta"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Abu įrenginiai · tik HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Prieš keisdami kodeką ar 4:4:4 pasirinkite 8 bitus."
+
+msgid "Receive clipboard files"
+msgstr "Gauti iškarpinės failus"
+
+msgid "Connected team members"
+msgstr "Prisijungę komandos nariai"
+
+msgid "This connection has no team context"
+msgstr "Šis ryšys nesusietas su komanda"
+
+msgid "No other team members are connected"
+msgstr "Kitų prisijungusių komandos narių nėra"
+
+msgid " · Overview"
+msgstr " · Apžvalga"
+
+msgid "Back"
+msgstr "Atgal"
+
+msgid "Auto"
+msgstr "Automatinis"
+
+msgid "Fit"
+msgstr "Pritaikyti"
+
+msgid "Fit to view"
+msgstr "Pritaikyti prie rodinio"
+
+msgid "Close"
+msgstr "Uždaryti"
+
+msgid "Close overview"
+msgstr "Uždaryti apžvalgą"
+
+msgid "Display"
+msgstr "Ekranas"
+
+msgid " · Waiting"
+msgstr " · Laukiama"
+
+msgid " · View only"
+msgstr " · Tik peržiūra"
+
+msgid " · Active"
+msgstr " · Aktyvus"
+
+msgid "Focus  ↗"
+msgstr "Sutelkti  ↗"
+
+msgid "Mute remote audio"
+msgstr "Nutildyti nuotolinį garsą"
+
+msgid "Unmute remote audio"
+msgstr "Įjungti nuotolinį garsą"
+
+msgid "Hide stats"
+msgstr "Slėpti statistiką"
+
+msgid "Native resolution"
+msgstr "Tikroji skiriamoji geba"
+
+msgid "Resolution"
+msgstr "Skiriamoji geba"
+
+msgid "Frame rate"
+msgstr "Kadrų dažnis"
+
+msgid "Displays"
+msgstr "Ekranai"
+
+msgid " online"
+msgstr " prisijungę"
+
+msgid "Switch here · new window on the right"
+msgstr "Perjungti čia · naujas langas dešinėje"
+
+msgid "Select a display in this window."
+msgstr "Pasirinkite ekraną šiame lange."
+
+msgid "Monitor overview"
+msgstr "Monitorių apžvalga"
+
+msgid "Add virtual display"
+msgstr "Pridėti virtualų ekraną"
+
+msgid "Add only"
+msgstr "Tik pridėti"
+
+msgid "Add VDD in new window"
+msgstr "Pridėti VDD naujame lange"
+
+msgid "New window"
+msgstr "Naujas langas"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Pasirinkite šio ryšio pridėto virtualaus ekrano ID."
+
+msgid "Remove virtual display"
+msgstr "Šalinti virtualų ekraną"
+
+msgid "Refresh displays"
+msgstr "Atnaujinti ekranus"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Papildomi ekranų langai pasiekiami su Pro."
+
+msgid "Organization & contract"
+msgstr "Organizacija ir sutartis"
+
+msgid "Devices & team"
+msgstr "Įrenginiai ir komanda"
+
+msgid "My account"
+msgstr "Mano paskyra"
+
+msgid "Find USB devices"
+msgstr "Rasti USB įrenginius"
+
+msgid "Exported on this PC"
+msgstr "Eksportuota šiame PC"
+
+msgid "Not available yet"
+msgstr "Dar nepasiekiama"
+
+msgid "Connected"
+msgstr "Prisijungta"
+
+msgid "Connecting"
+msgstr "Jungiamasi"
+
+msgid "Connect"
+msgstr "Prisijungti"
+
+msgid "Disconnect USB device"
+msgstr "Atjungti USB įrenginį"
+
+msgid "Organization"
+msgstr "Organizacija"
+
+msgid "My computers"
+msgstr "Mano kompiuteriai"
+
+msgid "Team computers · members · roles"
+msgstr "Komandos kompiuteriai · nariai · vaidmenys"
+
+msgid "Seats · plan · billing"
+msgstr "Vietos · planas · atsiskaitymas"
+
+msgid "Plan & billing"
+msgstr "Planas ir atsiskaitymas"
+
+msgid "Available with Pro"
+msgstr "Pasiekiama su Pro"
+
+msgid "Multiple display windows"
+msgstr "Keli ekranų langai"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 spalvos"
+
+msgid "Screen recording"
+msgstr "Ekrano įrašymas"
+
+msgid "Explore Pro"
+msgstr "Susipažinti su Pro"
+
+msgid "Available with Teams"
+msgstr "Pasiekiama su Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · komandos valdymas"
+
+msgid "Contract support"
+msgstr "Sutartinė pagalba"
+
+msgid "Deployment & support"
+msgstr "Diegimas ir pagalba"
+
+msgid "Support is subject to your contract."
+msgstr "Pagalba teikiama pagal jūsų sutartį."
+
+msgid "Send shortcut"
+msgstr "Siųsti derinį"
+
+msgid "Task Manager"
+msgstr "Užduočių tvarkytuvė"
+
+msgid "More tools"
+msgstr "Daugiau įrankių"
+
+msgid "Show log"
+msgstr "Rodyti žurnalą"
+
+msgid "Open captures folder"
+msgstr "Atidaryti fiksavimų aplanką"
+
+msgid "Video codec"
+msgstr "Vaizdo kodekas"
+
+msgid "Statistics fields"
+msgstr "Statistikos laukai"
+
+msgid "On"
+msgstr "Įjungta"
+
+msgid "Off"
+msgstr "Išjungta"
+
+msgid "Quick settings"
+msgstr "Sparčieji nustatymai"
+
+msgid "2× interpolated"
+msgstr "2× interpoliuota"
+
+msgid "Custom"
+msgstr "Pasirinktinis"
+
+msgid "Native sends the display's original pixels."
+msgstr "„Tikroji“ siunčia pradinius ekrano pikselius."
+
+msgid "Bitrate limit"
+msgstr "Bitų spartos riba"
+
+msgid "Clipboard transfer rate"
+msgstr "Iškarpinės perdavimo sparta"
+
+msgid "Video quality"
+msgstr "Vaizdo kokybė"
+
+msgid "Bitrate"
+msgstr "Bitų sparta"
+
+msgid "Input & audio"
+msgstr "Įvestis ir garsas"
+
+msgid "Mouse mode"
+msgstr "Pelės režimas"
+
+msgid "Absolute"
+msgstr "Absoliuti"
+
+msgid "Relative"
+msgstr "Santykinė"
+
+msgid "Muted"
+msgstr "Nutildyta"
+
+msgid "Open"
+msgstr "Atidaryti"
+
+msgid "Privacy mode"
+msgstr "Privatumo režimas"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Slėpti pagr. ekraną · vietinė įvestis leidžiama"
+
+msgid "Hide host screen · block local input"
+msgstr "Slėpti pagr. ekraną · blokuoti vietinę įvestį"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Vietinis atblokavimas: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Iškarpinės failų bendrinimas"
+
+msgid "Send clipboard files"
+msgstr "Siųsti iškarpinės failus"
+
+msgid "File transfer list"
+msgstr "Failų perdavimų sąrašas"
+
+msgid "File transfer rate"
+msgstr "Failų perdavimo sparta"
+
+msgid "Capture & statistics"
+msgstr "Fiksavimas ir statistika"
+
+msgid "Stop recording"
+msgstr "Stabdyti įrašymą"
+
+msgid "Record screen"
+msgstr "Įrašyti ekraną"
+
+msgid "Copy screen"
+msgstr "Kopijuoti ekraną"
+
+msgid "Capture screen"
+msgstr "Fiksuoti ekraną"
+
+msgid "Hide statistics"
+msgstr "Slėpti statistiką"
+
+msgid "Show statistics"
+msgstr "Rodyti statistiką"
+
+msgid "More tools · statistics fields"
+msgstr "Daugiau įrankių · statistikos laukai"
+
+msgid "Fullscreen"
+msgstr "Visas ekranas"
+
+msgid "Disconnect"
+msgstr "Atjungti"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Išj."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Didesnei nei 1080p skiriamajai gebai, didesniam nei 60 FPS kadrų dažniui ir 4:4:4 reikia Pro narystės"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Nepavyko atidaryti naršyklės. Dar kartą paspauskite saugos patikros mygtuką."
+
+msgid "Could not open browser. URL: "
+msgstr "Nepavyko atidaryti naršyklės. URL: "
+
+msgid "Connected computer"
+msgstr "Prisijungęs kompiuteris"
+
+msgid "Terminal"
+msgstr "Terminalas"
+
+msgid "File explorer"
+msgstr "Failų naršyklė"
+
+msgid "Remote automation"
+msgstr "Nuotolinė automatizacija"
+
+msgid "Remote tools"
+msgstr "Nuotoliniai įrankiai"
+
+msgid "Default display"
+msgstr "Numatytasis ekranas"
+
+msgid "Display "
+msgstr "Ekranas "
+
+msgid " · Connected"
+msgstr " · Prisijungta"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Laukiama, kol Windows pagrindinio kompiuterio paslauga užregistruos šį kompiuterį."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Nepavyko įrašyti šio kompiuterio bendrinimo nustatymo."
+
+msgid "Could not save debug mode."
+msgstr "Nepavyko įrašyti derinimo režimo."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Nepavyko įrašyti programos kalbos. Bandykite dar kartą."
+
+msgid "Auto (account)"
+msgstr "Automatinė (paskyros)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Pagrindinio kompiuterio spartieji klavišai nepasiekiami. Įeinantiems nuotoliniams ryšiams nutraukti naudokite „Stabdyti bendrinimą“."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Pagrindinio kompiuterio spartieji klavišai nepasiekiami. Pabandykite kitą derinį arba patikrinkite sistemos leidimus."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Nepavyko pradėti derinio fiksavimo. Bandykite dar kartą."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Failų perdavimas jau vykdomas. Bandykite dar kartą, kai jis baigsis."
+
+msgid "Failed stage: "
+msgstr "Nepavykęs etapas: "
+
+msgid "Reason: "
+msgstr "Priežastis: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Procesas nepranešė išsamios priežasties."
+
+msgid "Next step: "
+msgstr "Kitas veiksmas: "
+
+msgid "Error code: "
+msgstr "Klaidos kodas: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 dienų nenaudojus išeinančio nuotolinio ryšio, šis kompiuteris veikia tik kaip pagrindinis. Norėdami jungtis prie kitų kompiuterių, čia prisijunkite iš naujo. Įeinantys ryšiai lieka pasiekiami."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Nepavyko atidaryti įrašų aplanko: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Nuotoliniai nustatymai netinkami"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Nepavyko nusiųsti nustatymo pakeitimo kai kuriems nuotoliniams langams"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Nuotolinių langų nustatymai sutampa: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Nuotolinių langų nustatymai atmesti: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Nepavyko patvirtinti, ar pritaikyta nuotolinių langų bitų sparta: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Pagrindinis kompiuteris pritaikė kitą bitų spartos ribą: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Tvirtinami nuotolinių langų nustatymai: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Nuotolinių langų nustatymai sutampa: {counts} — nesutampantys langai laukia, buvo atmesti arba juos reikia prijungti iš naujo. Kiekvienoje įrankių juostoje rodomos dabartinės reikšmės"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Dviejų monitorių ryšiai pasiekiami su Pro ar aukštesniais planais"
+
+msgid "Could not read network adapters."
+msgstr "Nepavyko perskaityti tinklo adapterių."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Reikia administratoriaus leidimo. Dar kartą pasirinkite „Leisti“."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Nuotolinis įjungimas paruoštas · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / PCIe pažadinimą taip pat gali reikėti įjungti BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Diegimo nuoroda išsiųsta į jūsų paskyros el. paštą."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Nepavyko išsiųsti diegimo nuorodos. Bandykite vėliau."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Nepavyko įrašyti jūsų pasirinkimo. Ataskaitos neįjungtos. Bandykite dar kartą."
+
+msgid "Could not open browser: {url}"
+msgstr "Nepavyko atidaryti naršyklės: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Norėdami naudoti pagrindinio kompiuterio sparčiuosius klavišus, macOS nustatymuose suteikite AirDesk pritaikymo neįgaliesiems prieigą."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS pagrindinio kompiuterio spartieji klavišai palaiko funkcinius klavišus nuo F1 iki F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Nepavyko užregistruoti pagrindinio kompiuterio sparčiųjų klavišų. Patikrinkite operacinės sistemos leidimus ir bandykite dar kartą."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Šis derinys jau naudojamas. Pasirinkite kitą."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Šį derinį rezervuoja operacinė sistema. Pasirinkite kitą."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Nepavyko įrašyti sparčiųjų klavišų nustatymų. Bandykite dar kartą."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Kartu su klavišu naudokite Ctrl, Alt arba Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Nepavyko pritaikyti šio derinio. Pasirinkite kitą."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Ankstesnio ekrano išvalymas užstrigo. Nauji ekrano ryšiai laikinai nepasiekiami; įvesties ir terminalo seansai tebeveikia."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Veiksmo atlikti nepavyko. Patikrinkite ryšį bei sistemos leidimus ir bandykite dar kartą."
+
+msgid "Authenticated user"
+msgstr "Autentifikuotas naudotojas"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Nuotolinis ryšys"
+
+msgid "AirDesk remote access has started."
+msgstr "Prasidėjo AirDesk nuotolinė prieiga."
+
+msgid "A remote connection has started."
+msgstr "Prasidėjo nuotolinis ryšys."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Norėdami nutraukti visus nuotolinius ryšius, šiame kompiuteryje paspauskite {shortcut}."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kompiuteris: {computer}\nNaudotojas: {account}"
+
+msgid "Dismiss"
+msgstr "Supratau"
+
+msgid "Restart"
+msgstr "Paleisti iš naujo"
+
+msgid "Start when the computer starts"
+msgstr "Paleisti įsijungus kompiuteriui"
+
+msgid "Quit"
+msgstr "Išeiti"
+
+msgid "Turn off host service"
+msgstr "Išjungti pagrindinio kompiuterio paslaugą"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — priimami ryšiai"
+
+msgid "Choose up to 16 files per send."
+msgstr "Vienam siuntimui pasirinkite iki 16 failų."
+
+msgid "Loading…"
+msgstr "Įkeliama…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Naudokite tinkamą pavadinimą be / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Pirmiausia atidarykite aplanką."
+
+msgid "There is nothing to send here."
+msgstr "Čia nėra ką siųsti."
+
+msgid "Created"
+msgstr "Sukurta"
+
+msgid "Renamed"
+msgstr "Pervadinta"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Nepavyko įkelti šios vietos. Patikrinkite kelią ir pagrindinio kompiuterio leidimus."
+
+msgid "Preparing files…"
+msgstr "Ruošiami failai…"
+
+msgid "Preparing download…"
+msgstr "Ruošiamas atsisiuntimas…"
+
+msgid "Downloading…"
+msgstr "Atsisiunčiama…"
+
+msgid "File sent"
+msgstr "Failas išsiųstas"
+
+msgid "Transfer skipped"
+msgstr "Perdavimas praleistas"
+
+msgid "The source and destination are the same item."
+msgstr "Šaltinis ir paskirtis yra tas pats elementas."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Aplankų metaduomenys viršija 16 MiB. Siųskite mažesnėmis grupėmis."
+
+msgid "There is not enough free space at the destination."
+msgstr "Paskirties vietoje nepakanka laisvos vietos."
+
+msgid "Available space unknown"
+msgstr "Laisva vieta nežinoma"
+
+msgid "free"
+msgstr "laisva"
+
+msgid "Download complete"
+msgstr "Atsisiuntimas baigtas"
+
+msgid "Cancelling…"
+msgstr "Atšaukiama…"
+
+msgid "Transfer cancelled"
+msgstr "Perdavimas atšauktas"
+
+msgid "Connection ended"
+msgstr "Ryšys baigtas"
+
+msgid "Folder"
+msgstr "Aplankas"
+
+msgid "File"
+msgstr "Failas"
+
+msgid "Quick access"
+msgstr "Sparčioji prieiga"
+
+msgid "Use a shorter file name filter."
+msgstr "Naudokite trumpesnį failo pavadinimo filtrą."
+
+msgid "Home"
+msgstr "Pradžia"
+
+msgid "Desktop"
+msgstr "Darbalaukis"
+
+msgid "Documents"
+msgstr "Dokumentai"
+
+msgid "Downloads"
+msgstr "Atsisiuntimai"
+
+msgid "Pictures"
+msgstr "Paveikslėliai"
+
+msgid "Music"
+msgstr "Muzika"
+
+msgid "Videos"
+msgstr "Vaizdo įrašai"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Failas tokiu pavadinimu jau yra. Pasirinkite kitą pavadinimą."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Prieiga prie failų nepasiekiama. Patikrinkite pagrindinio kompiuterio leidimus ir atidarykite seansą iš naujo."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Prieiga prie šio aplanko uždrausta. Pagrindiniame kompiuteryje leiskite prieigą prie failų ir bandykite dar kartą."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Perdavimo metu šaltinis pasikeitė. Siųskite dar kartą."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Kad būtų tikrinami failų perdavimai, atnaujinkite AirDesk abiejuose įrenginiuose."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Failo patikrinti nepavyko. Paskirties failas nepakeistas; bandykite dar kartą."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Nepavyko perskaityti failo patikrai. Patikrinkite prieigą ir bandykite dar kartą."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Pagrindinis kompiuteris nepatvirtino prieigos prie failų. Atnaujinkite abu kompiuterius ir patikrinkite leidimus."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Simbolinės nuorodos nepalaikomos. Pasirinkite pradinį aplanką."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Failo perduoti nepavyko. Patikrinkite vietą, leidimus ir laisvą vietą."
+
+msgid "Original preserved at: {detail}"
+msgstr "Originalas išsaugotas čia: {detail}"
+
+msgid "Sending {name}"
+msgstr "Siunčiama: {name}"
+
+msgid "Attention"
+msgstr "Dėmesio"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Įvestis viršija 16 KiB ir nebuvo išsiųsta."
+
+msgid "Closing"
+msgstr "Uždaroma"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Nepavyksta inicijuoti terminalo lango."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Įvestis neįtraukta į eilę. Uždarykite ir iš naujo atidarykite seansą."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Nepavyksta nusiųsti terminalo dydžio. Uždarykite ir iš naujo atidarykite seansą."
+
+msgid "Unable to send terminal response."
+msgstr "Nepavyksta nusiųsti terminalo atsakymo."
+
+msgid "Unable to process terminal output."
+msgstr "Nepavyksta apdoroti terminalo išvesties."
+
+msgid "Too many terminal responses."
+msgstr "Per daug terminalo atsakymų."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Pagrindinio kompiuterio nustatymuose įjunkite nuotolinį terminalą."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Šiam ryšiui neleidžiama pasiekti nuotolinio terminalo."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Pagrindiniame kompiuteryje išjungtas nuotolinio terminalo naudojimas. Patikrinkite nustatymus."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Pagrindinio kompiuterio terminalas baigė darbą. Uždarykite ir iš naujo atidarykite šį langą."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Įvestis galėjo būti pristatyta iš dalies. Patikrinkite išvestį ir atidarykite seansą iš naujo; nesiųskite komandos aklai dar kartą."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminalo klaida. Uždarykite ir iš naujo atidarykite seansą."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminalo išvestis prarasta. Uždarykite ir iš naujo atidarykite seansą."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Nepavyko patvirtinti terminalo dydžio keitimo."
+
+msgid "Connection ended."
+msgstr "Ryšys baigtas."
+
+msgid "Terminal closed."
+msgstr "Terminalas uždarytas."
+
+msgid "Terminal communication error."
+msgstr "Terminalo ryšio klaida."
+
+msgid "Terminal connection was lost."
+msgstr "Terminalo ryšys nutrūko."
+
+msgid "Switch windows"
+msgstr "Perjungti langus"
+
+msgid "Privacy"
+msgstr "Privatumas"
+
+msgid "Two-way file transfer rate"
+msgstr "Dvikryptė failų perdavimo sparta"
+
+msgid "Toolbar command"
+msgstr "Įrankių juostos komanda"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Nepavyko patvirtinti privatumo ekrano uždangos būsenos. Bandykite išjungti dar kartą."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privatumas įjungtas: pagrindinio kompiuterio ekranas paslėptas. Vietinė įvestis leidžiama"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privatumas išjungtas: pagrindinio kompiuterio ekranas atkurtas"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privatumas įjungtas: apsaugotas pagrindinio kompiuterio ekranas ir vietinė įvestis"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privatumas išjungtas: pagrindinio kompiuterio ekranas ir įvestis atkurti"
+
+msgid "{action} applied"
+msgstr "{action}: pritaikyta"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: užklausa išsiųsta Windows paslaugai"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Privatumą naudoja kitas nuotolinis ryšys arba jis atleidžiamas"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: ankstesnė komanda dar apdorojama. Netrukus bandykite dar kartą"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Privatumo režimas pasiekiamas su Pro paskyra"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: pagrindinis kompiuteris dabartinėje aplinkoje to nepalaiko"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del nepavyko: patikrinkite pagrindinio kompiuterio AirdeskService ir Windows programinės SAS politiką, leidžiančią paslaugoms"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: nepavyko pritaikyti pagrindiniame kompiuteryje (žr. jo žurnalą)"
+
+msgid "Privacy mode is on"
+msgstr "Privatumo režimas įjungtas"
+
+msgid "Privacy mode is off"
+msgstr "Privatumo režimas išjungtas"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: nepavyko išsiųsti komandos"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: laukiama pagrindinio kompiuterio"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: pagrindinis kompiuteris neatsako. Patikrinkite jo naujinimą ir ryšį (pritaikymas nepatvirtintas)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Nepavyko pritaikyti įrašyto ekrano režimo; ekranas atidaromas dabartiniu režimu"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Nepavyko pakeisti pagrindinio kompiuterio ekrano režimo: patikrinkite palaikomas skiriamąsias gebas ir atnaujinimo dažnius"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Jungiantis internetu srautas yra {fps} FPS, o su 2x interpoliacija rodomas 240 FPS."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS pasiekiama tik vietinio tinklo (LAN) ryšiu; transliuojama {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Šis ekranas veikia {hz} Hz dažniu; transliuojama {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ekrano perjungimas negavo atsakymo, todėl skiriamosios gebos keitimas atšauktas. Pasirinkite dar kartą"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Prieš keisdami kodeką, 4:4:4 ar dekoduotuvą pasirinkite 8 bitų spalvas ir palaukite patvirtinimo."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Su šia atvaizdavimo priemone programinis dekoduotuvas nepasiekiamas"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Atvaizdavimo priemonės pakeitimai bus pritaikyti prisijungus iš naujo"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Atvaizdavimo priemonės {renderer} pakeitimas bus pritaikytas prisijungus iš naujo"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Aparatinis kodavimas nepasiekiamas, todėl kodavimas perjungtas į CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Nepavyko aktyvinti virtualaus ekrano. Skiltyje „Nustatymai > Ekranai“ pasirinkite „Pridėti ekraną“."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Nuotoliniame kompiuteryje neįdiegta AirDeskVDD. Jo ekranas rodomas fiksuojant per GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Nuotoliniame kompiuteryje AirDeskVDD nepasiekiama. Jo ekranas rodomas fiksuojant per GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Nuotoliniame kompiuteryje neįdiegta AirDeskVDD"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Nuotolinis kompiuteris nepalaiko virtualių ekranų"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Nepavyko pakeisti virtualaus ekrano nuotoliniame kompiuteryje"
+
+msgid "Relative mouse mode"
+msgstr "Santykinės pelės režimas"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: perjungti į absoliutųjį režimą"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (nepasiekiama)"
+
+msgid "Custom {size}"
+msgstr "Pasirinktinis {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automatinis"
+
+msgid "Default"
+msgstr "Numatytasis"
+
+msgid "Display {index}"
+msgstr "Ekranas {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Siunčiama iškarpinė... {percent}%"
+
+msgid "No video signal"
+msgstr "Nėra vaizdo signalo"
+
+msgid "Unlimited"
+msgstr "Neribota"
+
+msgid "Connecting..."
+msgstr "Jungiamasi..."
+
+msgid "Host blocked this screen"
+msgstr "Pagrindinis kompiuteris užblokavo šį ekraną"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Dabartinis fiksavimo kelias nepalaiko vietinio privatumo"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Privatumas atleidžiamas. Netrukus bandykite dar kartą"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Privatumo pritaikymo laikas baigėsi arba jis atšauktas"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nepalaikomas failo pavadinimas: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Nepavyko sukurti perdavimo identifikatoriaus"
+
+msgid "File transfer encryption is not supported"
+msgstr "Failų perdavimo šifravimas nepalaikomas"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 inicijuoti nepavyko"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 nepalaikoma"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 apskaičiuoti nepavyko"
+
+msgid "Not a valid absolute file path"
+msgstr "Netinkamas absoliutusis failo kelias"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Simbolinių nuorodų ir susietų aplankų perduoti negalima"
+
+msgid "Could not read the file"
+msgstr "Nepavyko perskaityti failo"
+
+msgid "The file changed during the transfer"
+msgstr "Perdavimo metu failas pasikeitė"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Tas pats perdavimas vykdomas kitame ryšyje"
+
+msgid "The file list is too large or empty"
+msgstr "Failų sąrašas per didelis arba tuščias"
+
+msgid "Invalid file size"
+msgstr "Netinkamas failo dydis"
+
+msgid "The file is too large"
+msgstr "Failas per didelis"
+
+msgid "Invalid file information"
+msgstr "Netinkama failo informacija"
+
+msgid "The total file size is too large"
+msgstr "Bendras failų dydis per didelis"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Pasikartojantys failų pavadinimai arba pavadinimai, besiskiriantys tik raidžių dydžiu"
+
+msgid "Invalid folder structure"
+msgstr "Netinkama aplankų struktūra"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Ryšys uždarytas arba failų perdavimas neleidžiamas"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Failų perdavimas atšauktas. Norėdami tęsti, siųskite dar kartą"
+
+msgid "Could not create a file transfer packet"
+msgstr "Nepavyko sukurti failų perdavimo paketo"
+
+msgid "No file transfer path is available"
+msgstr "Nėra pasiekiamo failų perdavimo kelio"
+
+msgid "The file transfer path is not responding"
+msgstr "Failų perdavimo kelias neatsako"
+
+msgid "File reception cancelled"
+msgstr "Failų gavimas atšauktas"
+
+msgid "The other PC could not save the file"
+msgstr "Kitas kompiuteris negalėjo įrašyti failo"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Nustota laukti kito kompiuterio gavimo patvirtinimo. Norėdami tęsti, siųskite dar kartą"
+
+msgid "Could not save the received file to disk"
+msgstr "Nepavyko įrašyti gauto failo į diską"
+
+msgid "The file list is nested too deeply"
+msgstr "Failų sąraše per daug įdėtųjų lygių"
+
+msgid "Invalid recovery identifier"
+msgstr "Netinkamas atkūrimo identifikatorius"
+
+msgid "The saved transfer information does not match"
+msgstr "Įrašyta perdavimo informacija nesutampa"
+
+msgid "Could not save the resume information"
+msgstr "Nepavyko įrašyti tęsimo informacijos"
+
+msgid "Invalid partial file"
+msgstr "Netinkamas dalinis failas"
+
+msgid "Invalid file index"
+msgstr "Netinkamas failo indeksas"
+
+msgid "The file receive position does not match"
+msgstr "Failo gavimo padėtis nesutampa"
+
+msgid "Could not open the partial file"
+msgstr "Nepavyko atidaryti dalinio failo"
+
+msgid "Could not save the received file"
+msgstr "Nepavyko įrašyti gauto failo"
+
+msgid "Could not save an empty file"
+msgstr "Nepavyko įrašyti tuščio failo"
+
+msgid "The file did not arrive completely"
+msgstr "Gautas ne visas failas"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Failo patikrinti nepavyko. Norėdami atkurti, siųskite dar kartą"
+
+msgid "The file list has not been verified yet"
+msgstr "Failų sąrašas dar nepatikrintas"
+
+msgid "Some files are incomplete"
+msgstr "Kai kurie failai nebaigti"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Šiame kompiuteryje jau yra failas, atitinkantis tą patį pavadinimą"
+
+msgid "Could not create the received folder"
+msgstr "Nepavyko sukurti gautų failų aplanko"
+
+msgid "Could not publish the received file"
+msgstr "Nepavyko paskelbti gauto failo"
+
+msgid "Could not deliver the received files"
+msgstr "Nepavyko pristatyti gautų failų"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Nepavyko įdėti gautų failų į iškarpinę"
+
+msgid "Another file transfer is in progress"
+msgstr "Vykdomas kitas failų perdavimas"
+
+msgid "The file list size or order is invalid"
+msgstr "Netinkamas failų sąrašo dydis ar tvarka"
+
+msgid "Duplicate file list"
+msgstr "Pasikartojantis failų sąrašas"
+
+msgid "Invalid restart request"
+msgstr "Netinkama paleidimo iš naujo užklausa"
+
+msgid "Could not reset the partial file"
+msgstr "Nepavyko atkurti dalinio failo pradžios"
+
+msgid "Invalid save confirmation position"
+msgstr "Netinkama įrašymo patvirtinimo padėtis"
+
+msgid "Unsupported file transfer request"
+msgstr "Nepalaikoma failų perdavimo užklausa"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Failų gavimo eilė pilna. Norėdami tęsti, siųskite dar kartą"
+
+msgid "Could not save the recovery identifier"
+msgstr "Nepavyko įrašyti atkūrimo identifikatoriaus"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Įrašytas atkūrimo identifikatorius netinkamas"
+
+msgid "A file transfer is already in progress"
+msgstr "Failų perdavimas jau vykdomas"
+
+msgid "The file list is too large"
+msgstr "Failų sąrašas per didelis"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Perduoti galima tik įprastus failus ir aplankus"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Galima perduoti iki 10 000 failų ir aplankų"
+
+msgid "The source folder path changed"
+msgstr "Šaltinio aplanko kelias pasikeitė"
+
+msgid "Unsupported source name"
+msgstr "Nepalaikomas šaltinio pavadinimas"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Kitas kompiuteris pranešė netinkamą tęsimo padėtį"
+
+msgid "Could not open the file to send"
+msgstr "Nepavyko atidaryti siunčiamo failo"
+
+msgid "Invalid save confirmation response"
+msgstr "Netinkamas įrašymo patvirtinimo atsakymas"
+
+msgid "File transfer cancelled"
+msgstr "Failų perdavimas atšauktas"
+
+msgid "Invalid file save confirmation response"
+msgstr "Netinkamas failo įrašymo patvirtinimo atsakymas"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Norėdami perduoti aplankus, abiejuose kompiuteriuose atnaujinkite programą į naujausią versiją"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Daugiau nei 10 failų. Prieš siunčiant rekomenduojama juos suglaudinti į ZIP. Pasirinkta: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Įrašyta failų / aplankų: {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Siunčiami failai…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Failai išsiųsti. Senesnės versijos gali nepatvirtinti įrašymo · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Failų perdavimas neprasidėjo. Patikrinkite, ar failai nukopijuoti pagrindiniame kompiuteryje."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Failų nerasta. Nukopijuokite failus pagrindiniame kompiuteryje ir bandykite dar kartą."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Nepavyko perskaityti pagrindinio kompiuterio iškarpinės. Nukopijuokite failus dar kartą ir pakartokite."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Pagrindinis kompiuteris negalėjo pasiekti nukopijuotų failų. Patikrinkite failų leidimus."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Per vieną perdavimą pasirinkite ne daugiau kaip 256 failus ar aplankus."
+
+msgid "Sign in on the host and try again."
+msgstr "Prisijunkite pagrindiniame kompiuteryje ir bandykite dar kartą."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Pagrindinis kompiuteris negalėjo pradėti failų perdavimo. Bandykite dar kartą."
+
+msgid "Requested clipboard files from the host"
+msgstr "Iš pagrindinio kompiuterio paprašyta iškarpinės failų"
+
+msgid "Could not request clipboard files"
+msgstr "Nepavyko paprašyti iškarpinės failų"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Iškarpinę galima siųsti tik į prijungtą nuotolinį kompiuterį"
+
+msgid "The file transfer connection was closed"
+msgstr "Failų perdavimo ryšys uždarytas"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Kitas kompiuteris nepalaiko aplankų perdavimo. Pasirinkite „Siųsti kaip ZIP“."
+
+msgid "Files received. Ready to paste"
+msgstr "Failai gauti. Galima įklijuoti"
+
+msgid "Verifying received files…"
+msgstr "Tikrinami gauti failai…"
+
+msgid "Receiving files…"
+msgstr "Gaunami failai…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Tvirtinamas įrašymas nuotoliniame kompiuteryje… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Atidaryti aplanką"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ekrano įrašymui reikia Pro ar aukštesnio plano"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Baigėsi privatumo ryšio tikrinimo laikas"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Privatumo režimas išjungtas vietoje"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Nepavyko pritaikyti privatumo ekrano uždangos. Windows klaida: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Nepavyko patvirtinti, kad privatumo ekrano uždanga pašalinta"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Nepavyko patvirtinti, kad privatumo ekrano uždanga pašalinta: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Privatumo režimas pasiekiamas bendrinant per Windows paslaugą"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Šio pagrindinio kompiuterio operacinė sistema nepalaiko vietinio ekrano privatumo"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Privatumo ryšys baigė galioti, todėl ekrano uždanga pašalinta"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Privatumas išjungtas, nes ekrano uždangos nepavyko neįtraukti į fiksavimą"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ekrano uždangai nėra monitoriaus"
+
+msgid "Could not create the screen cover window"
+msgstr "Nepavyko sukurti ekrano uždangos lango"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Pasikeitė prisijungimo seansas, todėl ekrano uždanga pašalinta"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Pasikeitė monitorių konfigūracija, todėl ekrano uždanga pašalinta"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk privatumo režimas\nPaslėptas tik ekranas · klaviatūros ir pelės įvestis leidžiama\nNorėdami išjungti: nuotolinio valdymo įrankių juostoje išjunkite privatumo režimą"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del pasiekiama tik pagrindiniuose kompiuteriuose, kuriuos valdo AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows programinės SAS politika turi leisti paslaugoms"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del palaikoma tik Windows pagrindiniuose kompiuteriuose su paslauga"
+
+msgid "Allow remote file access"
+msgstr "Leisti nuotolinę prieigą prie failų"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk negalėjo pasiekti: {folders}. Leiskite šiuos aplankus skiltyje „Sistemos nustatymai → Privatumas ir sauga → Failai ir aplankai“. Terminalo prieiga lieka įjungta; failų naršymas ir komandos gali naudoti tik jūsų leistas vietas. Visa prieiga prie disko kitoms apsaugotoms vietoms yra neprivaloma, ją turite įjungti patys sistemos nustatymuose."
+
+msgid "Files & Folders settings"
+msgstr "Failų ir aplankų nustatymai"
+
+msgid "Later"
+msgstr "Vėliau"
+
+msgid "Full Disk Access settings"
+msgstr "Visos prieigos prie disko nustatymai"
+
+msgid "Permission needed for file transfer"
+msgstr "Failams perduoti reikia leidimo"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk siunčia ir gauna failus per aplanką „Atsisiuntimai“ (Downloads/AirDesk). Leiskite AirDesk naudoti „Atsisiuntimus“ skiltyje „Sistemos nustatymai → Privatumas ir sauga → Failai ir aplankai“."
+
+msgid "Open settings"
+msgstr "Atidaryti nustatymus"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Praneškite šį kodą, nepavykusį etapą ir išsamią priežastį."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Patikrinkite prisijungimo duomenis ir prisijunkite iš naujo."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Su pagrindinio kompiuterio savininku patikrinkite jo prieigos, pakopos ir patvirtinimo nustatymus."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Patikrinkite API atsakymą bei ryšį su AirDesk serveriu ir bandykite dar kartą."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Atnaujinkite kompiuterių sąrašą ir patikrinkite, ar pagrindinis kompiuteris prisijungęs ir bendrina."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Paprašykite pagrindinio kompiuterio savininko patikrinti ryšio užklausą ir bandykite dar kartą."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Bandykite dar kartą, kai pagrindinio kompiuterio savininkas galės patvirtinti užklausą."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Užsirašykite atsakymo priežastį ir patikrinkite, ar programos ir serverio versijos suderinamos."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Šiame kompiuteryje, naudodami tą patį tinklą, atidarykite el. laiške gautą patvirtinimo nuorodą ir prisijunkite iš naujo. Nuoroda galioja 15 minučių."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Patvirtinimo laiško išsiųsti nepavyko. Šiek tiek palaukite ir prisijunkite iš naujo."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Norėdami jungtis prie kitų kompiuterių, šiame kompiuteryje prisijunkite iš naujo. Įeinantys ryšiai lieka pasiekiami."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Jūsų prisijungimo galiojimas baigėsi. Prisijunkite iš naujo."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Patikrinkite šio kompiuterio datą ir laiką, sinchronizuokite sistemos laikrodį ir bandykite dar kartą."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Abiejuose kompiuteriuose patikrinkite LAN aptikimą ir STUN/NAT stebėjimus. Vien STUN klaida neįrodo, kad UDP blokuojama."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Abiejuose kompiuteriuose patikrinkite pagrindinio kompiuterio, maršruto ir programos UDP užkardos taisykles."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Po bandomųjų paketų baigėsi tiesioginio UDP ryšio bandymo laikas. Bandykite dar kartą ir palyginkite abiejų įrenginių ryšio žurnalus bei tinklo nustatymus. Laiko pabaiga nenurodo nei priežasties, nei atsakingo įrenginio."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Patikrinkite abiejų pusių ryšio užmezgimo ir tapatybės žurnalus, tada bandykite dar kartą."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Patikrinkite pagrindinio kompiuterio tapatybę ir seanso įgaliojimą. Neapeikite sertifikato tikrinimo."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Patikrinkite, kuris vietinis procesas užėmęs prašomą UDP prievadą, ir bandykite su laisvu prievadu."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Patikrinkite, ar pagrindinis kompiuteris nesustojo ir ar nepasikeitė kurios nors pusės tinklas, tada prisijunkite iš naujo."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Nuotolinio seanso įgaliojimas baigė galioti arba buvo atšauktas. Prisijunkite iš naujo, kad prieiga būtų patikrinta dar kartą."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Patikrinkite kliento GPU tvarkyklę ir atvaizdavimo posistemę išsamioje priežastyje."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Patikrinkite kliento kodekų vykdymo aplinką ir GPU palaikymą; išbandykite palaikomą kodeką ir pikselių formatą."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Pagrindiniame kompiuteryje patikrinkite pasirinktą ekraną, ekrano fiksavimo leidimą ir fiksavimo posistemę."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Patikrinkite pagrindinio kompiuterio koduotuvo vykdymo aplinką bei tvarkyklę; bandykite su palaikomais skiriamosios gebos, kodeko ir HDR nustatymais."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Patikrinkite pagrindinio kompiuterio VDD tvarkyklę, ekranų topologiją ir ADD/SELECT patvirtinimą."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Palyginkite pagrindinio kompiuterio fiksavimo, kodavimo ir siuntimo skaitiklius su kliento gavimo skaitikliais."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Patikrinkite paketų praradimą, kadrų surinkimo ir pasenusių kadrų skaitiklius kliente."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Palyginkite surinktų ir dekoduotų kadrų skaitiklius bei peržiūrėkite dekoduotuvo klaidą."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Patikrinkite atvaizduotų kadrų skaitiklius, kliento langą ir GPU atvaizdavimo klaidas."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Patikrinkite garso įrenginio pasirinkimą, leidimus ir fiksavimo ar atkūrimo klaidą."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Patikrinkite įvesties leidimus ir pagrindinio kompiuterio interaktyvios įvesties pagalbinę programą."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Patikrinkite pagrindinio kompiuterio ViGEmBus tvarkyklę ir virtualaus valdiklio prijungimo rezultatą."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Operacinės sistemos nustatymuose suteikite priežastyje nurodytą leidimą ir bandykite dar kartą."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Patikrinkite, ar įdiegtas vykdomasis failas ir vykdymo aplinkos failai pasiekiami."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Surinkite antrinio proceso žurnalą ir strigties ataskaitą; paskutinis etapas tėra stebėjimas."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Patikrinkite paskutinį etapą ir jo skaitiklius; prieš bandydami dar kartą patikrinkite antrinį procesą."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Patikrinkite nustatymo reikšmę, įrenginio palaikymą ir pagrindinio kompiuterio patvirtinimą."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Patikrinkite laisvą vietą ir prieigą prie AirDesk būsenos katalogo."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Patikrinkite pagrindinio kompiuterio paslaugos ar proceso žurnalą ir nepasileidusį komponentą."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Etapas nepraneštas"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Nuotolinio lango paleidimas"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Prisijungimo tikrinimas"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Pagrindinio kompiuterio paieška"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Tinklo maršruto aptikimas"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Seanso įgaliojimas serveryje"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Pagrindinio kompiuterio patvirtinimas"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Pagrindinio kompiuterio tapatybės tikrinimas"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Tiesioginis UDP ryšys / saugus ryšio užmezgimas"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Nuotolinio lango inicijavimas"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Vaizdo dekoduotuvo inicijavimas"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Garso inicijavimas"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Įvesties inicijavimas"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtualaus ekrano pasirinkimas"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Pirmas vaizdo paketas"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Vaizdo kadro surinkimas"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Pirmas dekoduotas kadras"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Pirmo kadro rodymas"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Transliavimas"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Žurnalams siųsti reikia HTTPS API adreso. Patikrinkite serverio konfigūraciją."
+
+msgid "Check your sign-in and try again."
+msgstr "Patikrinkite prisijungimą ir bandykite dar kartą."
+
+msgid "Too many reports. Please try again later."
+msgstr "Per daug ataskaitų. Bandykite vėliau."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Įkeliami duomenys per dideli. Uždarykite šį langą ir paruoškite naują ataskaitą."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Serveris nepatvirtino šios ataskaitos ar sutikimo versijos. Atnaujinkite programą ir bandykite dar kartą."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Šiame serveryje žurnalų siuntimas nepasiekiamas. Bandykite vėliau."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Nepavyko patvirtinti pristatymo. Patikrinkite ryšį ir bandykite dar kartą. Ataskaita galėjo jau būti gauta."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Programos žurnalų nerasta. Atkartokite problemą ir vėl atidarykite šį langą."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Nepavyko paruošti žurnalų. Uždarykite šį langą ir bandykite dar kartą."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Nepavyko atidaryti naršyklės. Apsilankykite {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Aprašymas negali viršyti 1 000 UTF-8 baitų."
+
+msgid "Logs exceed the upload limit."
+msgstr "Žurnalai viršija įkėlimo ribą."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Nepavyko įrašyti pagalbos duomenų.\n\nPerkelkite nešiojamąjį failą į įprastą įrašomą aplanką, pvz., darbalaukį, ir paleiskite dar kartą. Jei problema kartojasi, nurodykite pagalbai toliau pateiktą išėjimo kodą."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "„AirDesk Support“ jau veikia iš šio aplanko.\n\nGrįžkite į atidarytą jos langą. Norėdami paleisti iš naujo, prieš tai tame lange uždarykite veikiančią programą."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "„AirDesk Support“ įvyko netikėta klaida.\n\nUždarykite šį langą ir paleiskite „AirDesk Support“ dar kartą. Jei problema kartojasi, nurodykite pagalbai toliau pateiktą išėjimo kodą."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Nepavyko paleisti „AirDesk Support“.\n\nUždarykite šį langą, dar kartą atsisiųskite nešiojamąjį failą iš oficialios svetainės ir paleiskite. Jei problema kartojasi, nurodykite pagalbai toliau pateiktą išėjimo kodą."
+
+msgid "Exit code: {code}"
+msgstr "Išėjimo kodas: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Ryšys su pagrindiniu kompiuteriu baigėsi"
+
+msgid "Product feature approval is turned off."
+msgstr "Produkto funkcijų patvirtinimas išjungtas."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklama · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Sužinoti daugiau  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklama"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Įveskite 9 skaitmenų AirDesk numerį."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numeris nerastas arba neturite leidimo jungtis."
+
+msgid "Computer not found."
+msgstr "Kompiuteris nerastas."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Pagrindinis kompiuteris negali siųsti vaizdo tokiu kadrų dažniu; paliekamas dabartinis"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Pagrindinis kompiuteris negali siųsti vaizdo prašomu kadrų dažniu; naudojamas mažesnis"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Tokiam kadrų dažniui visiems žiūrintiesiems reikia Pro; paliekamas dabartinis"
+
+msgid "Allow AirDesk"
+msgstr "Leisti AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Nuvilkite AirDesk į sąrašą"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Numeskite piktogramą ant programų sąrašo sistemos nustatymuose ir įjunkite jos jungiklį."
+
+msgid "More options"
+msgstr "Daugiau parinkčių"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Automatiškai parenkamas kodekas, kurį aparatiškai palaiko abu įrenginiai: HEVC, tada AV1, tada H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automatinis"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Išj.: ekrano dažnis turi būti bent 2x didesnis už srauto FPS"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Išj.: vaizdas didesnis nei 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Išj.: reikia 8 bitų SDR vaizdo"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Išj.: srauto FPS turi būti 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Išj.: ekrano laikrodis nepasiekiamas"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Nuotolinis kompiuteris persijungia į prisijungusio naudotojo darbalaukį. Jungiamasi iš naujo..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Iki 4× srauto FPS"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ar mažiau · 8 bitų SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Išj.: vaizdas didesnis nei 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Naudoja LS1, kol tvarkyklė priims"
+
+msgid "Not allowed on this computer:"
+msgstr "Šiame kompiuteryje neleidžiama:"
+
+msgid "keyboard and mouse"
+msgstr "klaviatūra ir pelė"
+
+msgid "audio"
+msgstr "garsas"
+
+msgid "clipboard"
+msgstr "iškarpinė"
+
+msgid "file transfer"
+msgstr "failų perdavimas"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Kai kurių elementų panaikinti nepavyko. Atnaujinkite, kad matytumėte, kas liko."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Elemento panaikinti nepavyko. Galbūt jis atidarytas kitoje programoje."
+
+msgid "This folder has too many items for this action."
+msgstr "Šiame aplanke per daug elementų šiam veiksmui."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Norėdami naudoti šį veiksmą, atnaujinkite AirDesk pagrindiniame kompiuteryje."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Šis failas nėra tekstinis, jo redaguoti negalima."
+
+msgid "This file's text encoding is not supported."
+msgstr "Šio failo teksto koduotė nepalaikoma."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Didesnių nei 64 MiB failų redaguoti negalima."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Kai kurių simbolių negalima įrašyti šio failo koduote."
+
+msgid "Choose a file."
+msgstr "Pasirinkite failą."
+
+msgid "Deleting…"
+msgstr "Naikinama…"
+
+msgid "Deleted"
+msgstr "Panaikinta"
+
+msgid "Deleted {count} items"
+msgstr "Panaikinta elementų: {count}"
+
+msgid "Duplicating…"
+msgstr "Dubliuojama…"
+
+msgid "Duplicated as {name}"
+msgstr "Dubliuota kaip {name}"
+
+msgid "Opening…"
+msgstr "Atidaroma…"
+
+msgid "Saving…"
+msgstr "Įrašoma…"
+
+msgid "Saved"
+msgstr "Įrašyta"
+
+msgid "Another file operation is running."
+msgstr "Vykdomas kitas failų veiksmas."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "{line}/{lines} eilutė, {column} stulpelis"
+
+msgid "The cut buffer is empty"
+msgstr "Iškirpimo buferis tuščias"
+
+msgid "Nothing to undo"
+msgstr "Nėra ką anuliuoti"
+
+msgid "Nothing to redo"
+msgstr "Nėra ką perdaryti"
+
+msgid "Not found"
+msgstr "Nerasta"
+
+msgid "Replaced {count} occurrences"
+msgstr "Pakeista atitikmenų: {count}"
+
+msgid "Enter a line number"
+msgstr "Įveskite eilutės numerį"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Norėdami išsiųsti failus, numeskite juos ant nuotolinio kompiuterio srities."
+
+msgid "Remote computer"
+msgstr "Nuotolinis kompiuteris"
+
+msgid "This computer"
+msgstr "Šis kompiuteris"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administratoriaus leidimas atmestas. Pažadinimo nustatymai nepakeisti."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows dar taiko pažadinimo nustatymus. Netrukus patikrinkite dar kartą."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Nepavyko pakeisti pažadinimo nustatymų. Bandykite dar kartą arba įjunkite juos įrenginių tvarkytuvėje."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administratoriaus leidimas atmestas. Paslauga nepakeista."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Leidimas atmestas. Paleidimas prisijungus nepakeistas."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Nepavyko įdiegti AirDesk paslaugos. Bandykite dar kartą arba įdiekite AirDesk iš naujo."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Nepavyko pašalinti AirDesk paslaugos. Bandykite dar kartą."
+
+msgid "Could not change start on login."
+msgstr "Nepavyko pakeisti paleidimo prisijungus."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk paslauga įdiegta"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk paslauga pašalinta"
+
+msgid "Start on login turned on"
+msgstr "Paleidimas prisijungus įjungtas"
+
+msgid "Start on login turned off"
+msgstr "Paleidimas prisijungus išjungtas"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administratoriaus leidimas atmestas, todėl naujinimas neįdiegtas. AirDesk nebeklaus, kol nepasirinksite „Bandyti dar kartą“ arba nepaleisite AirDesk iš naujo."
+
+msgid "This computer is already online."
+msgstr "Šis kompiuteris jau prisijungęs."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Pažadinimo užklausa pristatyta AirDesk įrenginiui. Kompiuteriui įsijungus patikrinkite jo būseną."
+
+msgid "Last device activity"
+msgstr "Paskutinė įrenginio veikla"
+
+msgid "Remote boot"
+msgstr "Nuotolinis įjungimas"
+
+msgid "Unknown"
+msgstr "Nežinoma"
+
+msgid "{ext} file"
+msgstr "{ext} failas"
+
+msgid "{count} items"
+msgstr "Elementų: {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Failų: {files}, aplankų: {folders}. Bendras dydis: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Nuotolinis kompiuteris užblokavo prieigą prie šio aplanko. Jei tai Mac, tame kompiuteryje leiskite AirDesk skiltyje „Sistemos nustatymai → Privatumas ir sauga → Failai ir aplankai“ (arba „Visa prieiga prie disko“)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS užblokavo prieigą prie šio aplanko. Leiskite AirDesk skiltyje „Sistemos nustatymai → Privatumas ir sauga → Failai ir aplankai“ (arba „Visa prieiga prie disko“), tada atnaujinkite."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Šiame kompiuteryje prieiga prie šio aplanko uždrausta."
+
+msgid "CCTV view"
+msgstr "CCTV rodinys"
+
+msgid "Exit CCTV view"
+msgstr "Išeiti iš CCTV rodinio"
+
+msgid "{count} computers"
+msgstr "Kompiuterių: {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "USB bendrinimo paslauga nepasiekiama."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Patikrinkite USB/IP eksportavimo priemonę šiame kompiuteryje."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Šiame kompiuteryje nebendrinama jokių USB įrenginių."
+
+msgid "Share a device, then search again."
+msgstr "Pabendrinkite įrenginį ir ieškokite dar kartą."
+
+msgid "Shared on this PC"
+msgstr "Bendrinama šiame PC"
+
+msgid "Shared on the remote PC"
+msgstr "Bendrinama nuotoliniame PC"
+
+msgid "Send to remote"
+msgstr "Siųsti į nuotolinį"
+
+msgid "Use on this PC"
+msgstr "Naudoti šiame PC"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Nuotolinis USB priėmimas nepasiekiamas."
+
+msgid "Searching the remote PC…"
+msgstr "Ieškoma nuotoliniame kompiuteryje…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Nuotolinis USB bendrinimas nepasiekiamas."
+
+msgid "Search to check the remote PC."
+msgstr "Ieškokite, kad patikrintumėte nuotolinį kompiuterį."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Nuotoliniame kompiuteryje nebendrinama jokių USB įrenginių."
+
+msgid "Other USB devices on this PC"
+msgstr "Kiti šio PC USB įrenginiai"
+
+msgid "This PC"
+msgstr "Šis PC"
+
+msgid "Remote PC"
+msgstr "Nuotolinis PC"
+
+msgid "Searching this PC…"
+msgstr "Ieškoma šiame kompiuteryje…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Kiti nuotolinio PC USB įrenginiai"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Atrakinkite Windows darbalaukį nuotoliniame kompiuteryje."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Nuotoliniam USB reikia įvesties ir failų perdavimo leidimų."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Nuotolinis kompiuteris nepalaiko USB įrenginių aptikimo."
+
+msgid "Remote USB search timed out."
+msgstr "Baigėsi nuotolinės USB paieškos laikas."
+
+msgid "Remote USB search failed."
+msgstr "Nuotolinė USB paieška nepavyko."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Prijungtiems įrenginiams reikia naujesnės AirDesk nuotoliniame kompiuteryje."
+
+msgid "Share a device locally to send it."
+msgstr "Norėdami siųsti įrenginį, pirmiausia pabendrinkite jį vietoje."
+
+msgid "{count} more USB devices"
+msgstr "Dar USB įrenginių: {count}"
+
+msgid "USB devices"
+msgstr "USB įrenginiai"
+
+msgid "USB device"
+msgstr "USB įrenginys"
+
+msgid "Refresh"
+msgstr "Atnaujinti"
+
+msgid "Forwarding"
+msgstr "Persiunčiama"
+
+msgid "Release device"
+msgstr "Atleisti įrenginį"
+
+msgid "This PC → Remote PC"
+msgstr "Šis PC → Nuotolinis PC"
+
+msgid "Remote PC → This PC"
+msgstr "Nuotolinis PC → Šis PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Atnaujinkite, kad patikrintumėte šio kompiuterio USB įrenginius."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Atnaujinkite, kad patikrintumėte nuotolinio kompiuterio USB įrenginius."
+
+msgid "Share a device, then refresh."
+msgstr "Pabendrinkite įrenginį ir atnaujinkite."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Jei trūksta, įdiekite USB/IP šiame kompiuteryje."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Jei trūksta, įdiekite USB/IP nuotoliniame kompiuteryje."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Nustatymai → Ryšių priėmimas → Įdiegti USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Šiame kompiuteryje skiltyje „Nustatymai → Ryšių priėmimas“ patikrinkite USB/IP, kad įjungtumėte laikiną bendrinimą."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Priimančiam kompiuteriui reikia USB/IP."
+
+msgid "Share and send"
+msgstr "Bendrinti ir siųsti"
+
+msgid "Not shared"
+msgstr "Nebendrinama"
+
+msgid "Preparing USB device…"
+msgstr "Ruošiamas USB įrenginys…"
+
+msgid "Reconnect this session"
+msgstr "Prijunkite šį seansą iš naujo"
+
+msgid "Reconnecting"
+msgstr "Jungiamasi iš naujo"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Paprašykite savininko bendrinti nuotoliniame kompiuteryje."
+
+msgid "USB permissions required."
+msgstr "Reikia USB leidimų."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Įvestis, klaviatūra, pelė ir failų perdavimas"
+
+msgid "Cancel"
+msgstr "Atšaukti"
+
+msgid "Send as mic"
+msgstr "Siųsti kaip mikrofoną"
+
+msgid "The whole USB device moves."
+msgstr "Perkeliamas visas USB įrenginys."
+
+msgid "Sets the remote default input."
+msgstr "Nustato nuotolinę numatytąją įvestį."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofonas prijungtas kaip nuotolinė numatytoji įvestis."
+
+msgid "Share microphone"
+msgstr "Bendrinti mikrofoną"
+
+msgid "Stop sharing microphone"
+msgstr "Nebebendrinti mikrofono"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Šis mikrofonas bendrinamas su nuotoliniu kompiuteriu."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofono bendrinimas sustabdytas."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Patikrinkite mikrofono priėmimą pagrindiniame kompiuteryje. Windows sistemoje reikia AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Norėdami bendrinti mikrofoną, atnaujinkite AirDesk pagrindiniame kompiuteryje."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofonui bendrinti reikia garso leidimo."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Patikrinkite mikrofoną ir jo privatumo leidimus."
+
+msgid "Checking the remote microphone…"
+msgstr "Tikrinamas nuotolinis mikrofonas…"
+
+msgid "Host microphone unavailable"
+msgstr "Pagrindinio kompiuterio mikrofonas nepasiekiamas"
+
+msgid "Host microphone ready"
+msgstr "Pagrindinio kompiuterio mikrofonas paruoštas"
+
+msgid "USB audio"
+msgstr "USB garsas"
+
+msgid "USB/IP setup required"
+msgstr "Reikia USB/IP sąrankos"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Pasirinkite įrenginį, kad nustatytumėte USB/IP šiame kompiuteryje."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Nustatyti USB/IP ir bendrinti šį įrenginį?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk su administratoriaus patvirtinimu atidarys USB/IP sąranką ir tada pabendrins šį įrenginį. Sąranka gali iš naujo paleisti USB šakotuvus ir perjungti bendrinimo paslaugą į paleidimą pagal poreikį."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Visos garso funkcijos perkeliamos kartu. Jei mikrofonas nepasirenkamas automatiškai, pasirinkite jį nuotoliniame kompiuteryje skiltyje „Garsas → Įvestis“."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB bendrinimas baigiasi atsijungus šiam seansui. Kol įrenginys naudojamas nuotoliniu būdu, vietoje jis nepasiekiamas."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB garsas prijungtas. Nuotoliniame kompiuteryje skiltyje „Garsas → Įvestis“ pasirinkite mikrofoną."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk nepavyko patikrinti usbipd-win 5.3.0. Patikrinkite jo versiją, parašą ir diegimo aplanką."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Norėdami baigti USB/IP sąranką, paleiskite Windows iš naujo."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows programų valdymas užblokavo USB/IP sąranką. Kreipkitės į administratorių."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP sąranka nepavyko. Patikrinkite USB/IP skiltyje „Nustatymai → Ryšių priėmimas“."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Laikinas USB bendrinimas vis dar išjungtas. Uždarykite kitus USB/IP ryšius ir patikrinkite paslaugos bei užkardos nustatymus."
+
+msgid "Device"
+msgstr "Įrenginys"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Šis įrenginys liks bendrinamas ir pasibaigus seansui. Kiti USB/IP paslaugą pasiekiantys kompiuteriai taip pat gali jį naudoti. Kol įrenginys naudojamas nuotoliniu būdu, vietoje jis nepasiekiamas."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Norėdami nebebendrinti, patikrinkite magistralės ID komanda usbipd list ir paleiskite šią komandą kaip administratorius:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB bendrinimas atšauktas."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB įrenginys pasikeitė. Atnaujinkite sąrašą ir bandykite dar kartą."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB bendrinimas nepavyko. Patikrinkite USB/IP paslaugą ir atnaujinkite sąrašą."
+
+msgid "This USB device is already in use"
+msgstr "Šis USB įrenginys jau naudojamas"
+
+msgid "The host USB connection limit was reached"
+msgstr "Pasiekta pagrindinio kompiuterio USB ryšių riba"
+
+msgid "This USB session is already open"
+msgstr "Šis USB seansas jau atidarytas"
+
+msgid "The USB device check timed out"
+msgstr "Baigėsi USB įrenginio tikrinimo laikas"
+
+msgid "USB/IP device check could not start"
+msgstr "Nepavyko pradėti USB/IP įrenginio tikrinimo"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Patikrinkite USB/IP priimančiame kompiuteryje ir atnaujinkite sąrašą."
+
+msgid "USB device connection stopped"
+msgstr "USB įrenginio ryšys sustabdytas"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Nepavyko iš naujo prijungti USB įrenginio. Atnaujinkite sąrašą ir bandykite dar kartą."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB bendrinimo užklausa"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Peržiūrėkite užklausą pagrindiniame AirDesk lange."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Reikia mikrofono sąrankos"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Norėdami gauti mikrofono garsą, pagrindiniame AirDesk lange įdiekite USB/IP tvarkyklę."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Trūksta USB/IP gavimo tvarkyklės"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Norėdami priimti USB įrenginius, atidarykite pagrindinį AirDesk langą ir įdiekite tvarkyklę."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB bendrinimas"
+
+msgid "The USB share request was not approved."
+msgstr "USB bendrinimo užklausa nepatvirtinta."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Nepavyko prijungti nuotolinio USB įrenginio. Patikrinkite AirDesk USB meniu."
+
+msgid "USB device connection requested"
+msgstr "Paprašyta prijungti USB įrenginį"
+
+msgid "USB device disconnected"
+msgstr "USB įrenginys atjungtas"
+
+msgid "USB device connected"
+msgstr "USB įrenginys prijungtas"
+
+msgid "USB device connection timed out"
+msgstr "Baigėsi USB įrenginio prijungimo laikas"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Norėdami prijungti kitą, atjunkite vieną esamą USB įrenginį"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Ieškokite dar kartą; šis USB įrenginys su tuo ID nebebendrinamas"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP reikia Pro narystės ir įjungtų klaviatūros, pelės bei failų perdavimo leidimų"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP eksportui reikia aktyvaus Windows darbalaukio"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP eksportas nebepasiekiamas"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP neparuošta"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Šis USB įrenginys jau prijungtas arba jungiamas"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Palaukite, kol bus baigtas atjungti ankstesnis USB įrenginys"
+
+msgid "Administrator permission was declined."
+msgstr "Administratoriaus leidimas atmestas."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Nepavyksta atpažinti priimančio kompiuterio."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Bendrinimas gali būti vis dar įjungtas. Patikrinkite USB įrenginių sąrašą."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Persiuntimas atšauktas. Patikrinkite, ar USB bendrinimas vis dar įjungtas."
+
+msgid "Remote volume"
+msgstr "Nuotolinis garsumas"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Slinkti aukštyn"
+
+msgid "Scroll down"
+msgstr "Slinkti žemyn"
+
+msgid "Menu"
+msgstr "Meniu"
+
+msgid "Show"
+msgstr "Rodyti"
+
+msgid "Absolute mouse mode"
+msgstr "Absoliučiosios pelės režimas"
+
+msgid "Automatic"
+msgstr "Automatiškai"
+
+msgid "Exit fullscreen"
+msgstr "Išeiti iš viso ekrano"
+
+msgid "Hide log"
+msgstr "Slėpti žurnalą"
+
+msgid "Hide toolbar"
+msgstr "Slėpti įrankių juostą"
+
+msgid "Keyboard and navigation"
+msgstr "Klaviatūra ir naršymas"
+
+msgid "Next"
+msgstr "Kitas"
+
+msgid "Previous"
+msgstr "Ankstesnis"
+
+msgid "Recent apps"
+msgstr "Naujausios programos"
+
+msgid "Refresh Android screen"
+msgstr "Atnaujinti Android ekraną"
+
+msgid "Show all windows"
+msgstr "Rodyti visus langus"
+
+msgid "Source size"
+msgstr "Šaltinio dydis"
+
+msgid "Stream resolution"
+msgstr "Srauto skiriamoji geba"
+
+msgid "Host video total"
+msgstr "Pagr. vaizdas iš viso"
+
+msgid "Host capture"
+msgstr "Pagr. fiksavimas"
+
+msgid "Host encode"
+msgstr "Pagr. kodavimas"
+
+msgid "Host video frame time"
+msgstr "Pagr. vaizdo kadro laikas"
+
+msgid "Client video total"
+msgstr "Kliento vaizdas iš viso"
+
+msgid "Client decode"
+msgstr "Kliento dekodavimas"
+
+msgid "Client video frame time"
+msgstr "Kliento vaizdo kadro laikas"
+
+msgid "Network latency"
+msgstr "Tinklo delsa"
+
+msgid "Host audio total"
+msgstr "Pagr. garsas iš viso"
+
+msgid "Host audio encode"
+msgstr "Pagr. garso kodavimas"
+
+msgid "Host audio frame time"
+msgstr "Pagrindinio kompiuterio garso kadro laikas"
+
+msgid "Client audio total"
+msgstr "Kliento garsas iš viso"
+
+msgid "Client audio decode"
+msgstr "Kliento garso dekodavimas"
+
+msgid "Client audio frame time"
+msgstr "Kliento garso kadro laikas"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk paketų rodikliai"
+
+msgid "Request PDF printing"
+msgstr "Prašyti PDF spausdinimo"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Pasirinkite PDF, kurį spausdinti per {host}"
+
+msgid "Send to remote printer"
+msgstr "Siųsti į nuotolinį spausdintuvą"
+
+msgid "PDF documents"
+msgstr "PDF dokumentai"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Netinkamas arba pasikeitęs PDF. Pasirinkite vietinį PDF iki 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF spausdinimo užduotis jau vykdoma."
+
+msgid "Could not open the PDF chooser."
+msgstr "Nepavyko atidaryti PDF parinkiklio."
+
+msgid "PDF print request queued."
+msgstr "PDF spausdinimo užklausa įtraukta į eilę."
+
+msgid "PDF print request failed."
+msgstr "PDF spausdinimo užklausa nepavyko."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Šiame seanse nuotolinis spausdinimas nepasiekiamas."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — nuotolinis PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF pateiktas pagrindinio kompiuterio spausdinimo portalui."
+
+msgid "Printing was cancelled on the host."
+msgstr "Spausdinimas atšauktas pagrindiniame kompiuteryje."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF pateikimas spausdinti nepatvirtintas. Prieš bandydami dar kartą patikrinkite pagrindinio kompiuterio spausdinimo eilę."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF perduotas pagrindinio kompiuterio spausdinimo doroklei."
+
+msgid "No PDF was selected."
+msgstr "PDF nepasirinktas."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF įrašytas pagrindiniame kompiuteryje. Spausdinimas neprasidėjo."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Ekrano nuotrauka įrašyta: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Ekrano nuotrauka nepavyko: nepavyko užfiksuoti dabartinio kadro"
+
+msgid "Could not save the screenshot."
+msgstr "Nepavyko įrašyti ekrano nuotraukos."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Nepavyko patikrinti įrašytos ekrano nuotraukos."
+
+msgid "Could not save the screenshot details."
+msgstr "Nepavyko įrašyti ekrano nuotraukos informacijos."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Nepavyko nukopijuoti ekrano nuotraukos į iškarpinę."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Ekrano nuotrauka nukopijuota į iškarpinę"
+
+msgid "Could not open the captures folder."
+msgstr "Nepavyko atidaryti fiksavimų aplanko."
+
+msgid "Captures folder opened"
+msgstr "Fiksavimų aplankas atidarytas"
+
+msgid "Recording started: {folder}"
+msgstr "Įrašymas pradėtas: {folder}"
+
+msgid "Recording stopped"
+msgstr "Įrašymas sustabdytas"
+
+msgid "Recording disabled by host policy"
+msgstr "Įrašymas išjungtas pagrindinio kompiuterio politika"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Įrašymas sustabdytas: viršytas disko limitas"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Įrašymas sustabdytas: nepavyko įrašyti kadro"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Įrašymas sustabdytas: nepavyko įrašyti vaizdo failo"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Nuotolinė įvestis nepasiekiama. Patikrinkite šios paskyros prieigą prie /dev/uinput. AirDesk bando kas 5 sekundes."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Nuotolinė įvestis nepasiekiama. Patikrinkite, ar įkeltas uinput modulis. AirDesk bando kas 5 sekundes."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Nuotolinė įvestis nepasiekiama. Patikrinkite prieigą prie X11 ekrano. AirDesk bando kas 5 sekundes."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Nuotolinė įvestis nepasiekiama. AirDesk bando kas 5 sekundes."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Šis nuotolinės įvesties būdas nepasiekiamas. Patikrinkite įvesties nustatymus ir įdiegtą versiją."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Šių numestų failų nusiųsti nepavyksta: pasirinkite iki 256 failų su tinkamais keliais."
+
+msgid "Unable to read the dropped file path."
+msgstr "Nepavyksta perskaityti numesto failo kelio."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitorių apžvalgai reikia prijungto Pro kompiuterio seanso"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "pagrindinis kompiuteris nepatvirtino monitorių apžvalgos galimybių"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitorių apžvalgos šaltinio dydis nepasiekiamas"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Palaukite, kol ankstesnė monitorių apžvalga atkurs savo srautą"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Prieš atidarydami monitorių apžvalgą palaukite dabartinio ekrano keitimo"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Baigėsi monitorių apžvalgos srauto atkūrimo laikas; įrašyti nustatymai išsaugoti"
+
+msgid "Monitor overview source request timed out"
+msgstr "Baigėsi monitorių apžvalgos šaltinio užklausos laikas"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Nepavyko atkurti monitorių apžvalgos srauto: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitorių apžvalgai nepavyko atkurti srauto; įrašyti nustatymai išsaugoti"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitorių apžvalgos langas neparuoštas"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Prieš atidarydami monitorių apžvalgą palaukite pirmo vaizdo kadro"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Nepavyko inicijuoti monitorių apžvalgos įvesties"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitorių apžvalgos srautas nepavyko: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitorių apžvalga laukia, kol pagrindinis kompiuteris atkurs srautą"
+
+msgid "No video"
+msgstr "Nėra vaizdo"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ekrano bendrinimas nepatvirtintas. Atjunkite visus nuotolinius seansus, tada prisijunkite iš naujo ir šiame kompiuteryje leiskite bendrinti."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ekrano bendrinimas baigėsi. Atjunkite visus nuotolinius seansus ir prisijunkite iš naujo, kad vėl būtų paprašyta bendrinti."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Baigėsi ekrano bendrinimo užklausos laikas. Atjunkite visus nuotolinius seansus ir prisijunkite iš naujo."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Lango bendrinimas nepasiekiamas. Patikrinkite, ar jūsų darbalaukio aplinka palaiko vieno lango bendrinimą."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ekrano bendrinimas nepasiekiamas. Patikrinkite darbalaukio bendrinimo paslaugą, tada atjunkite visus nuotolinius seansus ir prisijunkite iš naujo."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Įrašyta į Downloads/AirDesk. Iškarpinė nepakeista."
+
+msgid "Client GPU display"
+msgstr "Kliento GPU rodymas"
+
+msgid "Current / limit"
+msgstr "Dabartinis / riba"
+
+msgid "Pending data"
+msgstr "Laukiantys duomenys"
+
+msgid "In flight"
+msgstr "Siunčiama"
+
+msgid "Packet loss"
+msgstr "Paketų praradimas"
+
+msgid "Sent / received"
+msgstr "Išsiųsta / gauta"
+
+msgid "Save logs here"
+msgstr "Įrašyti žurnalus čia"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Nepavyko įrašyti žurnalų. Pasirinkite privatų jums priklausantį aplanką."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Iš nuotolinio kompiuterio atkeliavo PDF."
+
+msgid "Print on this computer…"
+msgstr "Spausdinti šiame kompiuteryje…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF pateiktas vietiniam spausdinimo portalui."
+
+msgid "Local printing was cancelled."
+msgstr "Vietinis spausdinimas atšauktas."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Pateikimas spausdinti nepatvirtintas. Prieš bandydami dar kartą patikrinkite vietinę spausdinimo eilę."
+
+msgid "USB forwarding unavailable"
+msgstr "USB persiuntimas nepasiekiamas"
+
+msgid "USB list unavailable"
+msgstr "USB sąrašas nepasiekiamas"
+
+msgid "No local USB devices"
+msgstr "Vietinių USB įrenginių nėra"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Nustatymai → USB/IP → Įdiegti USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Šiame kompiuteryje atidarykite „Nustatymai → USB/IP“, kad įjungtumėte laikiną bendrinimą."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP sąranka nepavyko. Patikrinkite būseną skiltyje „Nustatymai → USB/IP“."
+
+msgid "Could not confirm delivery"
+msgstr "Nepavyko patvirtinti pristatymo"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Prieš siųsdami dar kartą patikrinkite Downloads/AirDesk nuotoliniame kompiuteryje."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekranas"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Pr"
+
+msgid "Front"
+msgstr "Priekinė"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Gl"
+
+msgid "Rear"
+msgstr "Galinė"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Atgal"
+
+msgid "Refresh video"
+msgstr "Atnaujinti vaizdą"
+
+msgid "View only"
+msgstr "Tik peržiūra"
+
+msgid "Select a text field before typing."
+msgstr "Prieš rašydami pasirinkite teksto lauką."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Tekstas išsiunčiamas, kai patvirtinamas jūsų Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Dvikrypčio perdavimo riba"
+
+msgid "File transfer limit"
+msgstr "Failų perdavimo riba"
+
+msgid "Remote printing for this session"
+msgstr "Nuotolinis spausdinimas šiame seanse"
+
+msgid "Allow automatic local printing"
+msgstr "Leisti automatinį vietinį spausdinimą"
+
+msgid "Video source"
+msgstr "Vaizdo šaltinis"
+
+msgid "Front camera"
+msgstr "Priekinė kamera"
+
+msgid "Rear camera"
+msgstr "Galinė kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Nuotolinė įvestis pristabdyta. Pagrindiniame kompiuteryje grįžkite į Windows darbalaukį."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows darbalaukis vėl aktyvus."
+
+msgid "The stream resolution change got no response."
+msgstr "Į srauto skiriamosios gebos keitimą negauta atsakymo."
+
+msgid "Could not change the stream resolution."
+msgstr "Nepavyko pakeisti srauto skiriamosios gebos."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Žaidimų pulto pelės režimas įjungtas"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Žaidimų pulto pelės režimas išjungtas"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Nepavyko perjungti vaizdo. Patikrinkite telefono kameros leidimą ir pasiekiamumą."
+
+msgid "Reboot PC"
+msgstr "Paleisti kompiuterį iš naujo"
+
+msgid "Restart remote PC"
+msgstr "Paleisti nuotolinį kompiuterį iš naujo"
+
+msgid "Running tasks will be closed."
+msgstr "Vykdomos užduotys bus uždarytos."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Paleidžiant iš naujo naudojimo laikas toliau skaičiuojamas."
+
+msgid "Restart and reconnect"
+msgstr "Paleisti iš naujo ir prisijungti"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC nuotolinis ekranas"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Leisti nuotoliniam naudotojui šiame seanse vykdyti administratoriaus komandas?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Šiame kompiuteryje spustelėkite „Leisti“ arba jo klaviatūroje paspauskite F8. Windows paprašys administratoriaus patvirtinimo."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Jei vis tiek nepavyksta, vienas iš tinklų gali neleisti tiesioginių ryšių: pabandykite kitą tinklą, pvz., telefono viešosios interneto prieigos tašką, arba maršruto parinktuve įjunkite IPv6 ar UPnP."

@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Kimenet megerősítése"
+
+msgid "10-bit applied"
+msgstr "10 bit alkalmazva"
+
+msgid "Update the host app to use 10-bit."
+msgstr "A 10 bit használatához frissítse a gazdagép alkalmazását."
+
+msgid "Checking both devices"
+msgstr "Mindkét eszköz ellenőrzése"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Először válassza: HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Ez az eszköz nem tud 10 bitet dekódolni/megjeleníteni"
+
+msgid "Host cannot encode 10-bit"
+msgstr "A gazdagép nem tud 10 bitet kódolni"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "A 10 bit ezen a kapcsolaton nem érhető el."
+
+msgid "10-bit not applied · select to retry."
+msgstr "A 10 bit nincs alkalmazva · az újrapróbáláshoz válassza ki."
+
+msgid "Current output: 8-bit"
+msgstr "Jelenlegi kimenet: 8 bit"
+
+msgid "Waiting for video output"
+msgstr "Várakozás a videókimenetre"
+
+msgid "Active"
+msgstr "Aktív"
+
+msgid "Waiting"
+msgstr "Várakozás"
+
+msgid "Experimental"
+msgstr "Kísérleti"
+
+msgid "Upscaling"
+msgstr "Felskálázás"
+
+msgid "Only when window > video size"
+msgstr "Csak ha az ablak > videóméret"
+
+msgid "Frame interpolation"
+msgstr "Képkocka-interpoláció"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "A kijelző frissítése haladja meg a stream FPS-ét"
+
+msgid "Up to 2× stream FPS"
+msgstr "Legfeljebb a stream FPS kétszerese"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS-es forrás szükséges"
+
+msgid "Waits on a mostly static screen"
+msgstr "Többnyire álló képernyőn várakozik"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p vagy kisebb · 8 bit SDR"
+
+msgid "May add display latency."
+msgstr "Növelheti a kijelző késleltetését."
+
+msgid "Color format"
+msgstr "Színformátum"
+
+msgid "Unavailable"
+msgstr "Nem érhető el"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "A 4:4:4-hez mindkét oldalon hardveres támogatás szükséges."
+
+msgid "Color depth"
+msgstr "Színmélység"
+
+msgid "8-bit color"
+msgstr "8 bites szín"
+
+msgid "10-bit color (SDR)"
+msgstr "10 bites szín (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Ez a kijelző nem tudta használni az előnyben részesített színformátumot. Átváltva 8 bites 4:2:0-ra."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Ez a kijelző 8 bites 4:2:0 formátumban streamel."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Nem sikerült átváltani erre a kijelzőre 8 bites 4:2:0 formátumban."
+
+msgid "Could not switch to this display."
+msgstr "Nem sikerült átváltani erre a kijelzőre."
+
+msgid "Pending"
+msgstr "Függőben"
+
+msgid "Applied"
+msgstr "Alkalmazva"
+
+msgid "Requested"
+msgstr "Kérve"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Mindkét eszköz · csak HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Kodekváltás vagy 4:4:4 előtt válassza a 8 bitet."
+
+msgid "Receive clipboard files"
+msgstr "Vágólapfájlok fogadása"
+
+msgid "Connected team members"
+msgstr "Csatlakozott csapattagok"
+
+msgid "This connection has no team context"
+msgstr "Ennek a kapcsolatnak nincs csapatkontextusa"
+
+msgid "No other team members are connected"
+msgstr "Nincs más csatlakozott csapattag"
+
+msgid " · Overview"
+msgstr " · Áttekintés"
+
+msgid "Back"
+msgstr "Vissza"
+
+msgid "Auto"
+msgstr "Automatikus"
+
+msgid "Fit"
+msgstr "Illesztés"
+
+msgid "Fit to view"
+msgstr "Illesztés a nézethez"
+
+msgid "Close"
+msgstr "Bezárás"
+
+msgid "Close overview"
+msgstr "Áttekintés bezárása"
+
+msgid "Display"
+msgstr "Kijelző"
+
+msgid " · Waiting"
+msgstr " · Várakozás"
+
+msgid " · View only"
+msgstr " · Csak megtekintés"
+
+msgid " · Active"
+msgstr " · Aktív"
+
+msgid "Focus  ↗"
+msgstr "Fókusz  ↗"
+
+msgid "Mute remote audio"
+msgstr "Távoli hang némítása"
+
+msgid "Unmute remote audio"
+msgstr "Távoli hang visszakapcsolása"
+
+msgid "Hide stats"
+msgstr "Statisztika ki"
+
+msgid "Native resolution"
+msgstr "Natív felbontás"
+
+msgid "Resolution"
+msgstr "Felbontás"
+
+msgid "Frame rate"
+msgstr "Képkockasebesség"
+
+msgid "Displays"
+msgstr "Kijelzők"
+
+msgid " online"
+msgstr " online"
+
+msgid "Switch here · new window on the right"
+msgstr "Váltás ide · új ablak jobbra"
+
+msgid "Select a display in this window."
+msgstr "Válasszon kijelzőt ebben az ablakban."
+
+msgid "Monitor overview"
+msgstr "Monitorok áttekintése"
+
+msgid "Add virtual display"
+msgstr "Virtuális kijelző hozzáadása"
+
+msgid "Add only"
+msgstr "Csak hozzáadás"
+
+msgid "Add VDD in new window"
+msgstr "VDD hozzáadása új ablakban"
+
+msgid "New window"
+msgstr "Új ablak"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Válassza ki az ehhez a kapcsolathoz hozzáadott virtuális kijelző azonosítóját."
+
+msgid "Remove virtual display"
+msgstr "Virtuális kijelző eltávolítása"
+
+msgid "Refresh displays"
+msgstr "Kijelzők frissítése"
+
+msgid "Extra display windows are available with Pro."
+msgstr "További kijelzőablakok a Pro csomaggal érhetők el."
+
+msgid "Organization & contract"
+msgstr "Szervezet és szerződés"
+
+msgid "Devices & team"
+msgstr "Eszközök és csapat"
+
+msgid "My account"
+msgstr "Saját fiók"
+
+msgid "Find USB devices"
+msgstr "USB-eszközök keresése"
+
+msgid "Exported on this PC"
+msgstr "Ezen a PC-n megosztva"
+
+msgid "Not available yet"
+msgstr "Még nem érhető el"
+
+msgid "Connected"
+msgstr "Csatlakozva"
+
+msgid "Connecting"
+msgstr "Csatlakozás..."
+
+msgid "Connect"
+msgstr "Csatlakozás"
+
+msgid "Disconnect USB device"
+msgstr "USB-eszköz leválasztása"
+
+msgid "Organization"
+msgstr "Szervezet"
+
+msgid "My computers"
+msgstr "Saját számítógépek"
+
+msgid "Team computers · members · roles"
+msgstr "Csapatszámítógépek · tagok · szerepkörök"
+
+msgid "Seats · plan · billing"
+msgstr "Helyek · csomag · számlázás"
+
+msgid "Plan & billing"
+msgstr "Csomag és számlázás"
+
+msgid "Available with Pro"
+msgstr "Pro csomaggal érhető el"
+
+msgid "Multiple display windows"
+msgstr "Több kijelzőablak"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 szín"
+
+msgid "Screen recording"
+msgstr "Képernyőfelvétel"
+
+msgid "Explore Pro"
+msgstr "Pro funkciók felfedezése"
+
+msgid "Available with Teams"
+msgstr "Teams csomaggal érhető el"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · csapatkezelés"
+
+msgid "Contract support"
+msgstr "Szerződéses támogatás"
+
+msgid "Deployment & support"
+msgstr "Üzembe helyezés és támogatás"
+
+msgid "Support is subject to your contract."
+msgstr "A támogatás a szerződése szerint vehető igénybe."
+
+msgid "Send shortcut"
+msgstr "Parancs küldése"
+
+msgid "Task Manager"
+msgstr "Feladatkezelő"
+
+msgid "More tools"
+msgstr "További eszközök"
+
+msgid "Show log"
+msgstr "Napló megjelenítése"
+
+msgid "Open captures folder"
+msgstr "Felvételek mappájának megnyitása"
+
+msgid "Video codec"
+msgstr "Videokodek"
+
+msgid "Statistics fields"
+msgstr "Statisztikai mezők"
+
+msgid "On"
+msgstr "Be"
+
+msgid "Off"
+msgstr "Ki"
+
+msgid "Quick settings"
+msgstr "Gyorsbeállítások"
+
+msgid "2× interpolated"
+msgstr "2× interpolált"
+
+msgid "Custom"
+msgstr "Egyéni"
+
+msgid "Native sends the display's original pixels."
+msgstr "A natív mód a kijelző eredeti képpontjait küldi."
+
+msgid "Bitrate limit"
+msgstr "Bitsebesség felső határa"
+
+msgid "Clipboard transfer rate"
+msgstr "Vágólap átviteli sebessége"
+
+msgid "Video quality"
+msgstr "Videóminőség"
+
+msgid "Bitrate"
+msgstr "Bitsebesség"
+
+msgid "Input & audio"
+msgstr "Bevitel és hang"
+
+msgid "Mouse mode"
+msgstr "Egérmód"
+
+msgid "Absolute"
+msgstr "Abszolút"
+
+msgid "Relative"
+msgstr "Relatív"
+
+msgid "Muted"
+msgstr "Némítva"
+
+msgid "Open"
+msgstr "Megnyitás"
+
+msgid "Privacy mode"
+msgstr "Adatvédelmi mód"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Gazdagép képernyőjének elrejtése · helyi bevitel engedélyezve"
+
+msgid "Hide host screen · block local input"
+msgstr "Gazdagép képernyőjének elrejtése · helyi bevitel tiltása"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Helyi feloldás: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Vágólapfájlok megosztása"
+
+msgid "Send clipboard files"
+msgstr "Vágólapfájlok küldése"
+
+msgid "File transfer list"
+msgstr "Fájlátviteli lista"
+
+msgid "File transfer rate"
+msgstr "Fájlátviteli sebesség"
+
+msgid "Capture & statistics"
+msgstr "Rögzítés és statisztika"
+
+msgid "Stop recording"
+msgstr "Felvétel leállítása"
+
+msgid "Record screen"
+msgstr "Képernyő felvétele"
+
+msgid "Copy screen"
+msgstr "Képernyő másolása"
+
+msgid "Capture screen"
+msgstr "Képernyő rögzítése"
+
+msgid "Hide statistics"
+msgstr "Statisztika elrejtése"
+
+msgid "Show statistics"
+msgstr "Statisztika megjelenítése"
+
+msgid "More tools · statistics fields"
+msgstr "További eszközök · statisztikai mezők"
+
+msgid "Fullscreen"
+msgstr "Teljes képernyő"
+
+msgid "Disconnect"
+msgstr "Kapcsolat bontása"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Ki"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count} kijelző"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p feletti felbontáshoz, 60 FPS feletti képkockasebességhez és 4:4:4-hez Pro tagság szükséges"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Nem sikerült megnyitni a böngészőt. Próbálja újra a biztonsági ellenőrzés gombot."
+
+msgid "Could not open browser. URL: "
+msgstr "Nem sikerült megnyitni a böngészőt. URL: "
+
+msgid "Connected computer"
+msgstr "Csatlakozott számítógép"
+
+msgid "Terminal"
+msgstr "Terminál"
+
+msgid "File explorer"
+msgstr "Fájlkezelő"
+
+msgid "Remote automation"
+msgstr "Távoli automatizálás"
+
+msgid "Remote tools"
+msgstr "Távoli eszközök"
+
+msgid "Default display"
+msgstr "Alapértelmezett kijelző"
+
+msgid "Display "
+msgstr "Kijelző "
+
+msgid " · Connected"
+msgstr " · Csatlakozva"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Várakozás, amíg a Windows gazdagép-szolgáltatás regisztrálja ezt a számítógépet."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "A számítógép megosztási beállítását nem sikerült menteni."
+
+msgid "Could not save debug mode."
+msgstr "A hibakeresési módot nem sikerült menteni."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Az alkalmazás nyelvét nem sikerült menteni. Próbálja újra."
+
+msgid "Auto (account)"
+msgstr "Automatikus (fiók)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "A gazdagép billentyűparancsai nem érhetők el. A bejövő távoli kapcsolatok befejezéséhez használja a Megosztás leállítása gombot."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "A gazdagép billentyűparancsai nem érhetők el. Próbáljon másik billentyűkombinációt, vagy ellenőrizze a rendszerengedélyeket."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "A billentyűparancs rögzítését nem sikerült elindítani. Próbálja újra."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Már folyamatban van egy fájlátvitel. A befejezése után próbálja újra."
+
+msgid "Failed stage: "
+msgstr "Sikertelen szakasz: "
+
+msgid "Reason: "
+msgstr "Ok: "
+
+msgid "The process did not report a detailed reason."
+msgstr "A folyamat nem adott meg részletes okot."
+
+msgid "Next step: "
+msgstr "Következő lépés: "
+
+msgid "Error code: "
+msgstr "Hibakód: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Ez a számítógép csak gazdagép módban működik, mert 30 napja nem történt róla kimenő távoli használat. Jelentkezzen be itt újra más számítógépekhez való csatlakozáshoz. A bejövő kapcsolatok továbbra is elérhetők."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Nem sikerült megnyitni a felvételek mappáját: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "A távoli beállítások érvénytelenek"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "A beállításmódosítást nem sikerült elküldeni néhány távoli ablaknak"
+
+msgid "Remote window settings match: {counts}"
+msgstr "A távoli ablakok beállításai egyeznek: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "A távoli ablakok beállításait elutasították: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Nem sikerült megerősíteni, hogy a távoli ablak bitsebességét alkalmazták-e: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "A gazdagép eltérő bitsebességkorlátot alkalmazott: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Távoli ablakok beállításainak megerősítése: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "A távoli ablakok beállításai egyeznek: {counts} — a nem egyező ablakok várakoznak, elutasították őket, vagy újra kell csatlakozniuk. Minden eszköztár a jelenlegi értékeket mutatja"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Kétmonitoros kapcsolat Pro vagy magasabb csomaggal érhető el"
+
+msgid "Could not read network adapters."
+msgstr "A hálózati adaptereket nem sikerült beolvasni."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Rendszergazdai engedély szükséges. Próbálja újra az engedélyezést."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Távoli indítás kész · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "A Wake on LAN / PCIe ébresztést a BIOS/UEFI-ben is engedélyezni kellhet."
+
+msgid "Install link sent to your account email."
+msgstr "A telepítési hivatkozást elküldtük a fiókja e-mail-címére."
+
+msgid "Could not send the install link. Try again later."
+msgstr "A telepítési hivatkozást nem sikerült elküldeni. Próbálja később."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "A választást nem sikerült menteni. A jelentés nem lett bekapcsolva. Próbálja újra."
+
+msgid "Could not open browser: {url}"
+msgstr "Nem sikerült megnyitni a böngészőt: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "A gazdagép billentyűparancsainak használatához engedélyezze az AirDesk kisegítő hozzáférését a macOS Beállításokban."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "A macOS gazdagép billentyűparancsai az F1–F20 funkcióbillentyűket támogatják."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "A gazdagép billentyűparancsait nem sikerült regisztrálni. Ellenőrizze az operációs rendszer engedélyeit, és próbálja újra."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Ez a billentyűparancs már használatban van. Válasszon másik billentyűkombinációt."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Ezt a billentyűparancsot az operációs rendszer lefoglalta. Válasszon másik billentyűkombinációt."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "A billentyűparancs-beállításokat nem sikerült menteni. Próbálja újra."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "A billentyűhöz adja hozzá a Ctrl, Alt vagy Meta billentyűt."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "A billentyűparancsot nem sikerült alkalmazni. Válasszon másik billentyűkombinációt."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Az előző képernyő-felszabadítás elakadt. Új képernyőkapcsolatok átmenetileg nem érhetők el; a beviteli és terminálmunkamenetek használhatók maradnak."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "A műveletet nem sikerült végrehajtani. Ellenőrizze a kapcsolatot és a rendszerengedélyeket, majd próbálja újra."
+
+msgid "Authenticated user"
+msgstr "Hitelesített felhasználó"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Távoli kapcsolat"
+
+msgid "AirDesk remote access has started."
+msgstr "Az AirDesk távoli hozzáférés elindult."
+
+msgid "A remote connection has started."
+msgstr "Távoli kapcsolat indult."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Az összes távoli kapcsolat befejezéséhez nyomja meg ezen a PC-n: {shortcut}."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Számítógép: {computer}\nFelhasználó: {account}"
+
+msgid "Dismiss"
+msgstr "Rendben"
+
+msgid "Restart"
+msgstr "Újraindítás"
+
+msgid "Start when the computer starts"
+msgstr "Indítás a számítógép indulásakor"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+msgid "Turn off host service"
+msgstr "Gazdagép-szolgáltatás kikapcsolása"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — A gazdagép fut"
+
+msgid "Choose up to 16 files per send."
+msgstr "Küldésenként legfeljebb 16 fájlt válasszon."
+
+msgid "Loading…"
+msgstr "Betöltés…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Olyan érvényes nevet használjon, amely nem tartalmaz ilyet: / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Először nyisson meg egy mappát."
+
+msgid "There is nothing to send here."
+msgstr "Itt nincs mit küldeni."
+
+msgid "Created"
+msgstr "Létrehozva"
+
+msgid "Renamed"
+msgstr "Átnevezve"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Ezt a helyet nem sikerült betölteni. Ellenőrizze az elérési utat és a gazdagép engedélyeit."
+
+msgid "Preparing files…"
+msgstr "Fájlok előkészítése…"
+
+msgid "Preparing download…"
+msgstr "Letöltés előkészítése…"
+
+msgid "Downloading…"
+msgstr "Letöltés…"
+
+msgid "File sent"
+msgstr "Fájl elküldve"
+
+msgid "Transfer skipped"
+msgstr "Átvitel kihagyva"
+
+msgid "The source and destination are the same item."
+msgstr "A forrás és a cél ugyanaz az elem."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "A mappa metaadatai meghaladják a 16 MiB-ot. Küldjön kisebb csoportokat."
+
+msgid "There is not enough free space at the destination."
+msgstr "Nincs elég szabad hely a célhelyen."
+
+msgid "Available space unknown"
+msgstr "A szabad hely ismeretlen"
+
+msgid "free"
+msgstr "szabad"
+
+msgid "Download complete"
+msgstr "Letöltés befejeződött"
+
+msgid "Cancelling…"
+msgstr "Megszakítás…"
+
+msgid "Transfer cancelled"
+msgstr "Átvitel megszakítva"
+
+msgid "Connection ended"
+msgstr "A kapcsolat véget ért"
+
+msgid "Folder"
+msgstr "Mappa"
+
+msgid "File"
+msgstr "Fájl"
+
+msgid "Quick access"
+msgstr "Gyors elérés"
+
+msgid "Use a shorter file name filter."
+msgstr "Használjon rövidebb fájlnévszűrőt."
+
+msgid "Home"
+msgstr "Kezdőlap"
+
+msgid "Desktop"
+msgstr "Asztal"
+
+msgid "Documents"
+msgstr "Dokumentumok"
+
+msgid "Downloads"
+msgstr "Letöltések"
+
+msgid "Pictures"
+msgstr "Képek"
+
+msgid "Music"
+msgstr "Zene"
+
+msgid "Videos"
+msgstr "Videók"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Már létezik ilyen nevű fájl. Válasszon másik nevet."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "A fájlhozzáférés nem érhető el. Ellenőrizze a gazdagép engedélyeit, és nyissa meg újra a munkamenetet."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "A mappához való hozzáférés megtagadva. Engedélyezze a fájlhozzáférést a gazdagépen, majd próbálja újra."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "A forrás megváltozott az átvitel közben. Küldje el újra."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "A fájlátvitelek ellenőrzéséhez frissítse az AirDesket mindkét eszközön."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "A fájl ellenőrzése sikertelen. A célfájl nem lett lecserélve; próbálja újra."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "A fájlt nem sikerült beolvasni ellenőrzéshez. Ellenőrizze a hozzáférést, és próbálja újra."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "A gazdagép nem erősítette meg a fájlhozzáférést. Frissítse mindkét számítógépet, és ellenőrizze a gazdagép engedélyeit."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "A szimbolikus hivatkozások nem támogatottak. Válassza az eredeti mappát."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "A fájlátvitel sikertelen. Ellenőrizze a helyet, az engedélyeket és a szabad területet."
+
+msgid "Original preserved at: {detail}"
+msgstr "Az eredeti megmaradt itt: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} küldése"
+
+msgid "Attention"
+msgstr "Figyelem"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "A bevitel meghaladja a 16 KiB-ot, ezért nem került elküldésre."
+
+msgid "Closing"
+msgstr "Bezárás"
+
+msgid "Unable to initialize the terminal window."
+msgstr "A terminálablakot nem sikerült inicializálni."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "A bevitel nem került sorba. Zárja be, és nyissa meg újra a munkamenetet."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "A terminál méretét nem sikerült elküldeni. Zárja be, és nyissa meg újra a munkamenetet."
+
+msgid "Unable to send terminal response."
+msgstr "A terminálválaszt nem sikerült elküldeni."
+
+msgid "Unable to process terminal output."
+msgstr "A terminál kimenetét nem sikerült feldolgozni."
+
+msgid "Too many terminal responses."
+msgstr "Túl sok terminálválasz."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Kapcsolja be a Távoli terminált a gazdagép beállításaiban."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Ennek a kapcsolatnak nincs engedélye a távoli terminál elérésére."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "A gazdagépen letiltották a távoli terminál használatát. Ellenőrizze a beállításait."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "A gazdagép terminálja véget ért. Zárja be, és nyissa meg újra ezt az ablakot."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Lehet, hogy a bevitel csak részben ért célba. Ellenőrizze a kimenetet, és nyissa meg újra a munkamenetet; ne küldje el vakon újra a parancsot."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminálhiba. Zárja be, és nyissa meg újra a munkamenetet."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "A terminál kimenete elveszett. Zárja be, és nyissa meg újra a munkamenetet."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "A terminál átméretezését nem sikerült megerősíteni."
+
+msgid "Connection ended."
+msgstr "A kapcsolat véget ért."
+
+msgid "Terminal closed."
+msgstr "A terminál bezárult."
+
+msgid "Terminal communication error."
+msgstr "Terminálkommunikációs hiba."
+
+msgid "Terminal connection was lost."
+msgstr "A terminálkapcsolat megszakadt."
+
+msgid "Switch windows"
+msgstr "Ablakváltás"
+
+msgid "Privacy"
+msgstr "Adatvédelem"
+
+msgid "Two-way file transfer rate"
+msgstr "Kétirányú fájlátviteli sebesség"
+
+msgid "Toolbar command"
+msgstr "Eszköztárparancs"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Az adatvédelmi képernyőtakarás állapotát nem sikerült megerősíteni. Próbálja meg újra kikapcsolni."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Adatvédelem be: a gazdagép képernyője el van rejtve. A helyi bevitel engedélyezett"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Adatvédelem ki: a gazdagép képernyője visszaállt"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Adatvédelem be: a gazdagép képernyője és a helyi bevitel védett"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Adatvédelem ki: a gazdagép képernyője és a bevitel visszaállt"
+
+msgid "{action} applied"
+msgstr "{action} alkalmazva"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: kérés elküldve a Windows szolgáltatásnak"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Az adatvédelmet egy másik távoli kapcsolat használja, vagy éppen feloldás alatt áll"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: az előző parancs feldolgozása még tart. Próbálja újra hamarosan"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Az adatvédelmi mód Pro fiókkal érhető el"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: a gazdagép a jelenlegi környezetében nem támogatja ezt"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "A Ctrl+Alt+Del sikertelen: ellenőrizze a gazdagép AirdeskService szolgáltatását és a szolgáltatásokat engedélyező Windows szoftveres SAS-házirendet"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: nem sikerült alkalmazni a gazdagépen (ellenőrizze a gazdagép naplóját)"
+
+msgid "Privacy mode is on"
+msgstr "Az adatvédelmi mód be van kapcsolva"
+
+msgid "Privacy mode is off"
+msgstr "Az adatvédelmi mód ki van kapcsolva"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: a parancsot nem sikerült elküldeni"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: várakozás a gazdagépre"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: nincs válasz a gazdagéptől. Ellenőrizze a gazdagép frissítését és kapcsolatát (az alkalmazás nincs megerősítve)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "A mentett kijelzőmódot nem sikerült alkalmazni; a kijelző a jelenlegi módjában nyílik meg"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "A gazdagép kijelzőmódjának módosítása sikertelen: ellenőrizze a támogatott felbontásokat és frissítési gyakoriságokat"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Internetes útvonalon a stream {fps} FPS, amely 2x interpolációval 240 FPS-ként jelenik meg."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "A 240 FPS csak helyi hálózati (LAN) kapcsolaton érhető el; streamelés {fps} FPS-sel."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Ez a kijelző {hz} Hz-en működik; streamelés {fps} FPS-sel."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "A kijelzőváltás nem kapott választ, ezért a felbontás módosítása megszakadt. Válassza ki újra"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Kodek, 4:4:4 vagy dekóder módosítása előtt válassza a 8 bites színt, és várjon megerősítésre."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "A szoftveres dekóder ezzel a megjelenítővel nem érhető el"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "A megjelenítő módosítása újracsatlakozás után érvényesül"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "A(z) {renderer} megjelenítőre váltás újracsatlakozás után érvényesül"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "A hardveres kódolás nem érhető el, ezért a kódolás a CPU-ra váltott."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "A virtuális kijelzőt nem sikerült aktiválni. Válassza a Kijelző hozzáadása lehetőséget a Beállítások > Kijelzők alatt."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Az AirDeskVDD nincs telepítve a távoli számítógépen. A képernyője GDI-rögzítéssel jelenik meg."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "A távoli számítógépen lévő AirDeskVDD nem érhető el. A képernyője GDI-rögzítéssel jelenik meg."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Az AirDeskVDD nincs telepítve a távoli számítógépen"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "A távoli számítógép nem támogatja a virtuális kijelzőket"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "A virtuális kijelzőt nem sikerült módosítani a távoli számítógépen"
+
+msgid "Relative mouse mode"
+msgstr "Relatív egér mód"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: váltás abszolút módra"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (nem érhető el)"
+
+msgid "Custom {size}"
+msgstr "Egyéni {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automatikus"
+
+msgid "Default"
+msgstr "Alapértelmezett"
+
+msgid "Display {index}"
+msgstr "{index}. kijelző"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Vágólap küldése... {percent}%"
+
+msgid "No video signal"
+msgstr "Nincs videojel"
+
+msgid "Unlimited"
+msgstr "Korlátlan"
+
+msgid "Connecting..."
+msgstr "Csatlakozás..."
+
+msgid "Host blocked this screen"
+msgstr "A gazdagép letiltotta ezt a képernyőt"
+
+msgid "The current capture path does not support local privacy"
+msgstr "A jelenlegi rögzítési útvonal nem támogatja a helyi adatvédelmet"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Az adatvédelem feloldása folyamatban. Próbálja újra hamarosan"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Az adatvédelem alkalmazása túllépte az időkorlátot, vagy megszakították"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nem támogatott fájlnév: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Nem sikerült átviteli azonosítót létrehozni"
+
+msgid "File transfer encryption is not supported"
+msgstr "A fájlátvitel titkosítása nem támogatott"
+
+msgid "SHA-256 initialization failed"
+msgstr "Az SHA-256 inicializálása sikertelen"
+
+msgid "SHA-256 is not supported"
+msgstr "Az SHA-256 nem támogatott"
+
+msgid "SHA-256 calculation failed"
+msgstr "Az SHA-256 kiszámítása sikertelen"
+
+msgid "Not a valid absolute file path"
+msgstr "Nem érvényes abszolút elérési út"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Szimbolikus hivatkozások és csatolt mappák nem vihetők át"
+
+msgid "Could not read the file"
+msgstr "A fájlt nem sikerült beolvasni"
+
+msgid "The file changed during the transfer"
+msgstr "A fájl megváltozott az átvitel közben"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Ugyanez az átvitel egy másik kapcsolaton már folyamatban van"
+
+msgid "The file list is too large or empty"
+msgstr "A fájllista túl nagy vagy üres"
+
+msgid "Invalid file size"
+msgstr "Érvénytelen fájlméret"
+
+msgid "The file is too large"
+msgstr "A fájl túl nagy"
+
+msgid "Invalid file information"
+msgstr "Érvénytelen fájladatok"
+
+msgid "The total file size is too large"
+msgstr "A fájlok összmérete túl nagy"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Ismétlődő fájlnevek, vagy csak a kis- és nagybetűkben eltérő nevek"
+
+msgid "Invalid folder structure"
+msgstr "Érvénytelen mappaszerkezet"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "A kapcsolat lezárult, vagy a fájlátvitel nem engedélyezett"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Fájlátvitel megszakítva. A folytatáshoz küldje el újra"
+
+msgid "Could not create a file transfer packet"
+msgstr "Nem sikerült fájlátviteli csomagot létrehozni"
+
+msgid "No file transfer path is available"
+msgstr "Nincs elérhető fájlátviteli útvonal"
+
+msgid "The file transfer path is not responding"
+msgstr "A fájlátviteli útvonal nem válaszol"
+
+msgid "File reception cancelled"
+msgstr "Fájlfogadás megszakítva"
+
+msgid "The other PC could not save the file"
+msgstr "A másik PC nem tudta menteni a fájlt"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "A másik PC átvételi megerősítésére való várakozás megszűnt. A folytatáshoz küldje el újra"
+
+msgid "Could not save the received file to disk"
+msgstr "A fogadott fájlt nem sikerült lemezre menteni"
+
+msgid "The file list is nested too deeply"
+msgstr "A fájllista túl mélyen egymásba ágyazott"
+
+msgid "Invalid recovery identifier"
+msgstr "Érvénytelen helyreállítási azonosító"
+
+msgid "The saved transfer information does not match"
+msgstr "A mentett átviteli adatok nem egyeznek"
+
+msgid "Could not save the resume information"
+msgstr "A folytatási adatokat nem sikerült menteni"
+
+msgid "Invalid partial file"
+msgstr "Érvénytelen részleges fájl"
+
+msgid "Invalid file index"
+msgstr "Érvénytelen fájlindex"
+
+msgid "The file receive position does not match"
+msgstr "A fájlfogadási pozíció nem egyezik"
+
+msgid "Could not open the partial file"
+msgstr "A részleges fájlt nem sikerült megnyitni"
+
+msgid "Could not save the received file"
+msgstr "A fogadott fájlt nem sikerült menteni"
+
+msgid "Could not save an empty file"
+msgstr "Az üres fájlt nem sikerült menteni"
+
+msgid "The file did not arrive completely"
+msgstr "A fájl nem érkezett meg teljesen"
+
+msgid "File verification failed. Send again to recover"
+msgstr "A fájl ellenőrzése sikertelen. A helyreállításhoz küldje el újra"
+
+msgid "The file list has not been verified yet"
+msgstr "A fájllista még nincs ellenőrizve"
+
+msgid "Some files are incomplete"
+msgstr "Néhány fájl hiányos"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Ezen a PC-n már létezik egy azonos névre feloldódó fájl"
+
+msgid "Could not create the received folder"
+msgstr "A fogadott mappát nem sikerült létrehozni"
+
+msgid "Could not publish the received file"
+msgstr "A fogadott fájlt nem sikerült közzétenni"
+
+msgid "Could not deliver the received files"
+msgstr "A fogadott fájlokat nem sikerült kézbesíteni"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "A fogadott fájlokat nem sikerült a vágólapra helyezni"
+
+msgid "Another file transfer is in progress"
+msgstr "Egy másik fájlátvitel van folyamatban"
+
+msgid "The file list size or order is invalid"
+msgstr "A fájllista mérete vagy sorrendje érvénytelen"
+
+msgid "Duplicate file list"
+msgstr "Ismétlődő fájllista"
+
+msgid "Invalid restart request"
+msgstr "Érvénytelen újraindítási kérés"
+
+msgid "Could not reset the partial file"
+msgstr "A részleges fájlt nem sikerült visszaállítani"
+
+msgid "Invalid save confirmation position"
+msgstr "Érvénytelen mentés-megerősítési pozíció"
+
+msgid "Unsupported file transfer request"
+msgstr "Nem támogatott fájlátviteli kérés"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "A fájlfogadási sor megtelt. A folytatáshoz küldje el újra"
+
+msgid "Could not save the recovery identifier"
+msgstr "A helyreállítási azonosítót nem sikerült menteni"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "A mentett helyreállítási azonosító érvénytelen"
+
+msgid "A file transfer is already in progress"
+msgstr "Már folyamatban van egy fájlátvitel"
+
+msgid "The file list is too large"
+msgstr "A fájllista túl nagy"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Csak normál fájlok és mappák vihetők át"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Legfeljebb 10 000 fájl és mappa vihető át"
+
+msgid "The source folder path changed"
+msgstr "A forrásmappa elérési útja megváltozott"
+
+msgid "Unsupported source name"
+msgstr "Nem támogatott forrásnév"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "A másik PC érvénytelen folytatási pozíciót jelzett"
+
+msgid "Could not open the file to send"
+msgstr "A küldendő fájlt nem sikerült megnyitni"
+
+msgid "Invalid save confirmation response"
+msgstr "Érvénytelen mentés-megerősítési válasz"
+
+msgid "File transfer cancelled"
+msgstr "Fájlátvitel megszakítva"
+
+msgid "Invalid file save confirmation response"
+msgstr "Érvénytelen fájlmentés-megerősítési válasz"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Mappák átviteléhez frissítse mindkét PC-n az alkalmazást a legújabb verzióra"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Több mint 10 fájl. Küldés előtt ajánlott ZIP-be tömöríteni őket. Kijelölve: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} fájl/mappa mentve · Letöltések/AirDesk"
+
+msgid "Sending files…"
+msgstr "Fájlok küldése…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Fájlok elküldve. Régebbi ügyfelek nem feltétlenül erősítik meg a mentést · Letöltések/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Nem indult fájlátvitel. Ellenőrizze, hogy a fájlok ki vannak-e másolva a gazdagépen."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Nem találhatók fájlok. Másolja ki a fájlokat a gazdagépen, és próbálja újra."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "A gazdagép vágólapját nem sikerült beolvasni. Másolja ki újra a fájlokat, és próbálja meg ismét."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "A gazdagép nem tudta elérni a másolt fájlokat. Ellenőrizze a fájlengedélyeket."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Átvitelenként legfeljebb 256 fájlt vagy mappát jelöljön ki."
+
+msgid "Sign in on the host and try again."
+msgstr "Jelentkezzen be a gazdagépen, és próbálja újra."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "A gazdagép nem tudta elindítani a fájlátvitelt. Próbálja újra."
+
+msgid "Requested clipboard files from the host"
+msgstr "Vágólapfájlok kérve a gazdagéptől"
+
+msgid "Could not request clipboard files"
+msgstr "Nem sikerült vágólapfájlokat kérni"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "A vágólap csak csatlakoztatott távoli PC-re küldhető"
+
+msgid "The file transfer connection was closed"
+msgstr "A fájlátviteli kapcsolat lezárult"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "A másik PC nem támogatja a mappaátvitelt. Válassza a Küldés ZIP-ként lehetőséget."
+
+msgid "Files received. Ready to paste"
+msgstr "Fájlok fogadva. Beillesztésre kész"
+
+msgid "Verifying received files…"
+msgstr "Fogadott fájlok ellenőrzése…"
+
+msgid "Receiving files…"
+msgstr "Fájlok fogadása…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Mentés megerősítése a távoli PC-n… · Letöltések/AirDesk"
+
+msgid "Open folder"
+msgstr "Mappa megnyitása"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "A képernyőfelvételhez Pro vagy magasabb csomag szükséges"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Az adatvédelmi kapcsolat ellenőrzése túllépte az időkorlátot"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Az adatvédelmi módot helyben kikapcsolták"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Az adatvédelmi képernyőtakarást nem sikerült alkalmazni. Windows-hiba: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Nem sikerült megerősíteni, hogy az adatvédelmi képernyőtakarás eltűnt"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Nem sikerült megerősíteni, hogy az adatvédelmi képernyőtakarás eltűnt: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Az adatvédelmi mód a Windows szolgáltatáson keresztüli megosztáskor érhető el"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "A gazdagép operációs rendszere nem támogatja a helyi képernyő-adatvédelmet"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Az adatvédelmi kapcsolat lejárt, ezért a képernyőtakarás eltűnt"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Az adatvédelem kikapcsolt, mert a képernyőtakarást nem lehetett kizárni a rögzítésből"
+
+msgid "No monitor is available for the screen cover"
+msgstr "A képernyőtakaráshoz nincs elérhető monitor"
+
+msgid "Could not create the screen cover window"
+msgstr "A képernyőtakaró ablakot nem sikerült létrehozni"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "A bejelentkezési munkamenet megváltozott, ezért a képernyőtakarás eltűnt"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "A monitorbeállítás megváltozott, ezért a képernyőtakarás eltűnt"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk adatvédelmi mód\nCsak a képernyő van elrejtve · billentyűzet- és egérbevitel engedélyezett\nKikapcsolás: kapcsolja ki az adatvédelmi módot a távoli eszköztáron"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "A Ctrl+Alt+Del csak az AirdeskService tulajdonú gazdagépeken érhető el"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: a Windows szoftveres SAS-házirendnek engedélyeznie kell a szolgáltatásokat"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "A Ctrl+Alt+Del csak Windows szolgáltatásos gazdagépeken támogatott"
+
+msgid "Allow remote file access"
+msgstr "Távoli fájlhozzáférés engedélyezése"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "Az AirDesk nem fért hozzá a következőkhöz: {folders}. Engedélyezze ezeket a mappákat a Rendszerbeállítások → Adatvédelem és biztonság → Fájlok és mappák alatt. A terminálhozzáférés bekapcsolva marad; a fájlböngészés és a parancsok csak az Ön által engedélyezett helyeket használhatják. A Teljes lemezhozzáférés nem kötelező más védett helyekhez, és Önnek kell bekapcsolnia a Rendszerbeállításokban."
+
+msgid "Files & Folders settings"
+msgstr "Fájlok és mappák beállításai"
+
+msgid "Later"
+msgstr "Később"
+
+msgid "Full Disk Access settings"
+msgstr "Teljes lemezhozzáférés beállításai"
+
+msgid "Permission needed for file transfer"
+msgstr "Fájlátvitelhez engedély szükséges"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "Az AirDesk a Letöltések mappán (Letöltések/AirDesk) keresztül küld és fogad fájlokat. Engedélyezze a Letöltések mappát az AirDesk számára a Rendszerbeállítások → Adatvédelem és biztonság → Fájlok és mappák alatt."
+
+msgid "Open settings"
+msgstr "Beállítások megnyitása"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Adja meg ezt a kódot, a sikertelen szakaszt és a részletes okot."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Ellenőrizze bejelentkezési adatait, és jelentkezzen be újra."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "A gazdagép hozzáférési, szint- és jóváhagyási beállításait ellenőrizze a tulajdonosával."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Ellenőrizze az API válaszát és a kapcsolatot az AirDesk kiszolgálóval, majd próbálja újra."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Frissítse a számítógéplistát, és ellenőrizze, hogy a gazdagép online van-e, és be van-e kapcsolva a megosztás."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Kérje meg a gazdagép tulajdonosát, hogy ellenőrizze a csatlakozási kérelmet, majd próbálja újra."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Próbálja újra, amíg a gazdagép tulajdonosa elérhető a kérés jóváhagyásához."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Jegyezze fel a válasz okát, és ellenőrizze, hogy az alkalmazás és a kiszolgáló verziója kompatibilis-e."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Nyissa meg az e-mailben kapott ellenőrző hivatkozást ezen a számítógépen, ugyanazon a hálózaton, majd jelentkezzen be újra. A hivatkozás 15 percig érvényes."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Az ellenőrző e-mailt nem sikerült elküldeni. Várjon egy kicsit, és jelentkezzen be újra."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "A többi számítógéphez való csatlakozáshoz jelentkezzen be újra ezen a számítógépen. A bejövő kapcsolatok továbbra is elérhetők."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "A bejelentkezése lejárt. Jelentkezzen be újra."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Ellenőrizze a számítógép dátumát és idejét, szinkronizálja a rendszerórát, majd próbálja újra."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Ellenőrizze a LAN-felderítést és a STUN/NAT megfigyeléseket mindkét PC-n. A STUN hibája önmagában nem bizonyítja, hogy az UDP le van tiltva."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Ellenőrizze mindkét PC-n a gazdagépre, az útvonalra és az alkalmazásra vonatkozó UDP tűzfalszabályokat."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "A közvetlen UDP-kapcsolódási kísérlet a punch-próbák után túllépte az időkorlátot. Próbálja újra, és hasonlítsa össze a két eszköz kapcsolati naplóit és hálózati beállításait. Az időtúllépés nem azonosítja az okot vagy a felelős eszközt."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Ellenőrizze mindkét fél kézfogási és azonosítási naplóit, majd próbálja újra."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Ellenőrizze a gazdagép azonosságát és a munkamenet engedélyezését. Ne kerülje meg a tanúsítvány-ellenőrzést."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Ellenőrizze, melyik helyi folyamat foglalja a kért UDP-portot, és próbálja újra egy szabad porttal."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Ellenőrizze, hogy a gazdagép leállt-e, vagy valamelyik hálózat megváltozott, majd csatlakozzon újra."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "A távoli munkamenet engedélyezése lejárt vagy visszavonták. A hozzáférés újbóli ellenőrzéséhez csatlakozzon újra."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Ellenőrizze a kliens GPU illesztőprogramját és megjelenítő háttérrendszerét a részletes okban."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Ellenőrizze a kliens kodek-futtatókörnyezetét és GPU-támogatását; próbáljon ki egy támogatott kodeket és képpontformátumot."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "A gazdagépen ellenőrizze a kiválasztott kijelzőt, a képernyőrögzítési engedélyt és a rögzítő háttérrendszert."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Ellenőrizze a gazdagép kódolójának futtatókörnyezetét és illesztőprogramját; próbálja újra támogatott felbontással, kodekkel és HDR-beállításokkal."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Ellenőrizze a gazdagép VDD illesztőprogramját, a kijelzőtopológiát és az ADD/SELECT nyugtázást."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Hasonlítsa össze a gazdagép rögzítési/kódolási/küldési számlálóit a kliens fogadási számlálóival."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Ellenőrizze a kliensen a csomagvesztést, a képkocka-összeállítást és az elavult képkockák számlálóit."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Hasonlítsa össze az összeállított és a dekódolt képkockák számlálóit, és vizsgálja meg a dekóderhibát."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Ellenőrizze a megjelenített képkockák számlálóit, a kliensablakot és a GPU-megjelenítési hibákat."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Ellenőrizze a hangeszköz kiválasztását, az engedélyeket és a rögzítési/lejátszási hibát."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Ellenőrizze a beviteli engedélyeket és a gazdagép interaktív beviteli segédprogramját."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Ellenőrizze a gazdagép ViGEmBus illesztőprogramját és a virtuális vezérlő csatlakozási eredményét."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Adja meg az okban megnevezett engedélyt az operációs rendszer beállításaiban, majd próbálja újra."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Ellenőrizze, hogy a telepített végrehajtható fájl és a futtatókörnyezeti fájlok elérhetők-e."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Gyűjtse össze a gyermekfolyamat naplóját és összeomlási jelentését; az utolsó szakasz csak megfigyelés."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Vizsgálja meg az utolsó szakaszt és számlálóit; újrapróbálás előtt ellenőrizze a gyermekfolyamatot."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Ellenőrizze a beállítás értékét, az eszköztámogatást és a gazdagép nyugtázását."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Ellenőrizze a tárhelyet és az AirDesk állapotkönyvtárához való hozzáférést."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Ellenőrizze a gazdagép szolgáltatás- és folyamatnaplóját, valamint a sikertelenül induló összetevőt."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Nincs jelentett szakasz"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Távoli ablak indítása"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Bejelentkezés ellenőrzése"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Gazdagép keresése"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Hálózati útvonal felderítése"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Kiszolgálói munkamenet engedélyezése"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Gazdagép jóváhagyása"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Gazdagép azonosságának ellenőrzése"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Közvetlen UDP-kapcsolat / biztonságos kézfogás"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Távoli ablak inicializálása"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Videodekóder inicializálása"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Hang inicializálása"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Bevitel inicializálása"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtuális kijelző kiválasztása"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Első videócsomag"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Videóképkocka összeállítása"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Első dekódolt képkocka"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Első képkocka megjelenítése"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Streamelés"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "A naplók küldéséhez HTTPS API-cím szükséges. Ellenőrizze a kiszolgáló beállításait."
+
+msgid "Check your sign-in and try again."
+msgstr "Ellenőrizze bejelentkezését, és próbálja újra."
+
+msgid "Too many reports. Please try again later."
+msgstr "Túl sok jelentés. Próbálja később."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "A feltöltés túl nagy. Zárja be ezt a párbeszédpanelt, és készítsen új jelentést."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "A kiszolgáló nem tudta ellenőrizni a jelentést vagy a hozzájárulás verzióját. Frissítse az alkalmazást, és próbálja újra."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "A naplóbeküldés ezen a kiszolgálón nem érhető el. Próbálja később."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "A kézbesítést nem sikerült megerősíteni. Ellenőrizze a kapcsolatot, és próbálja újra. Lehet, hogy a jelentés már megérkezett."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Nem található alkalmazásnapló. Idézze elő újra a hibát, majd nyissa meg ismét ezt a párbeszédpanelt."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "A naplókat nem sikerült előkészíteni. Zárja be ezt a párbeszédpanelt, és próbálja újra."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Nem sikerült megnyitni a böngészőt. Látogasson el ide: {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "A leírás ne haladja meg az 1000 UTF-8 bájtot."
+
+msgid "Logs exceed the upload limit."
+msgstr "A naplók meghaladják a feltöltési korlátot."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "A támogatási adatokat nem sikerült menteni.\n\nHelyezze át a hordozható fájlt egy normál, írható mappába, például az Asztalra, és futtassa újra. Ha a probléma továbbra is fennáll, adja meg a támogatásnak az alábbi kilépési kódot."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "Az AirDesk Support már fut ebből a mappából.\n\nTérjen vissza a nyitott ablakához. Az újraindításhoz először lépjen ki a meglévő programból abban az ablakban, majd futtassa újra."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "Az AirDesk Support váratlan hibába ütközött.\n\nZárja be ezt az ablakot, és futtassa újra az AirDesk Supportot. Ha a probléma továbbra is fennáll, adja meg a támogatásnak az alábbi kilépési kódot."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Az AirDesk Support nem tudott elindulni.\n\nZárja be ezt az ablakot, töltse le újra a hordozható fájlt a hivatalos webhelyről, és futtassa. Ha a probléma továbbra is fennáll, adja meg a támogatásnak az alábbi kilépési kódot."
+
+msgid "Exit code: {code}"
+msgstr "Kilépési kód: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "A gazdagéppel való kapcsolat véget ért"
+
+msgid "Product feature approval is turned off."
+msgstr "A termékfunkciók jóváhagyása ki van kapcsolva."
+
+msgid "Ad · {sponsor}"
+msgstr "Hirdetés · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "További információ  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Hirdetés"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Adja meg a 9 számjegyű AirDesk-számot."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "A szám nem található, vagy nincs jogosultsága a csatlakozáshoz."
+
+msgid "Computer not found."
+msgstr "A számítógép nem található."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "A gazdagép nem tud videót küldeni ezzel a képkockasebességgel; a jelenlegi képkockasebesség marad"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "A gazdagép nem tud videót küldeni a kért képkockasebességgel; alacsonyabb képkockasebességet használ"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Ehhez a képkockasebességhez minden nézőnek Pro szükséges; a jelenlegi képkockasebesség marad"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk engedélyezése"
+
+msgid "Drag AirDesk into the list"
+msgstr "Húzza az AirDesket a listába"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Ejtse az ikont a Rendszerbeállítások alkalmazáslistájába, majd kapcsolja be a kapcsolóját."
+
+msgid "More options"
+msgstr "További lehetőségek"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Az Automatikus beállítás olyan kodeket választ, amelyet mindkét eszköz hardveresen támogat: HEVC, majd AV1, majd H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automatikus"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Ki: a kijelző frissítése legalább a stream FPS kétszerese legyen"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Ki: a videó nagyobb, mint 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Ki: 8 bites SDR videó szükséges"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Ki: a stream FPS-nek 30–120 között kell lennie"
+
+msgid "Off: display clock unavailable"
+msgstr "Ki: a kijelző órajele nem érhető el"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "A távoli PC a bejelentkezett asztalra vált. Újracsatlakozás..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Legfeljebb a stream FPS 4-szerese"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K vagy kisebb · 8 bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Ki: a videó nagyobb, mint 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Az LS1-et használja, amíg az illesztőprogram el nem fogadja"
+
+msgid "Not allowed on this computer:"
+msgstr "Nem engedélyezett ezen a számítógépen:"
+
+msgid "keyboard and mouse"
+msgstr "billentyűzet és egér"
+
+msgid "audio"
+msgstr "hang"
+
+msgid "clipboard"
+msgstr "vágólap"
+
+msgid "file transfer"
+msgstr "fájlátvitel"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Néhány elemet nem sikerült törölni. Frissítsen, hogy lássa, mi maradt."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Az elemet nem sikerült törölni. Lehet, hogy egy másik programban meg van nyitva."
+
+msgid "This folder has too many items for this action."
+msgstr "Ebben a mappában túl sok elem van ehhez a művelethez."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "A művelet használatához frissítse az AirDesket a gazdagépen."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Ez a fájl nem szöveges, ezért nem szerkeszthető."
+
+msgid "This file's text encoding is not supported."
+msgstr "A fájl szövegkódolása nem támogatott."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "A 64 MiB-nál nagyobb fájlok nem szerkeszthetők."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Néhány karakter nem menthető a fájl kódolásában."
+
+msgid "Choose a file."
+msgstr "Válasszon egy fájlt."
+
+msgid "Deleting…"
+msgstr "Törlés…"
+
+msgid "Deleted"
+msgstr "Törölve"
+
+msgid "Deleted {count} items"
+msgstr "{count} elem törölve"
+
+msgid "Duplicating…"
+msgstr "Kettőzés…"
+
+msgid "Duplicated as {name}"
+msgstr "Kettőzve ezen a néven: {name}"
+
+msgid "Opening…"
+msgstr "Megnyitás…"
+
+msgid "Saving…"
+msgstr "Mentés…"
+
+msgid "Saved"
+msgstr "Mentve"
+
+msgid "Another file operation is running."
+msgstr "Egy másik fájlművelet fut."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "{line}/{lines}. sor, {column}. oszlop"
+
+msgid "The cut buffer is empty"
+msgstr "A vágópuffer üres"
+
+msgid "Nothing to undo"
+msgstr "Nincs mit visszavonni"
+
+msgid "Nothing to redo"
+msgstr "Nincs mit újra végrehajtani"
+
+msgid "Not found"
+msgstr "Nem található"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} előfordulás lecserélve"
+
+msgid "Enter a line number"
+msgstr "Adjon meg egy sorszámot"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Fájlok küldéséhez ejtse őket a távoli számítógép paneljére."
+
+msgid "Remote computer"
+msgstr "Távoli számítógép"
+
+msgid "This computer"
+msgstr "Ez a számítógép"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "A rendszergazdai engedélyt elutasították. Az ébresztési beállítások nem változtak."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "A Windows még alkalmazza az ébresztési beállításokat. Ellenőrizze újra egy kicsit később."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Az ébresztési beállításokat nem sikerült módosítani. Próbálja újra, vagy engedélyezze őket az Eszközkezelőben."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "A rendszergazdai engedélyt elutasították. A szolgáltatás nem változott."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Az engedélyt elutasították. A bejelentkezéskori indítás nem változott."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Az AirDesk szolgáltatást nem sikerült telepíteni. Próbálja újra, vagy telepítse újra az AirDesket."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Az AirDesk szolgáltatást nem sikerült eltávolítani. Próbálja újra."
+
+msgid "Could not change start on login."
+msgstr "A bejelentkezéskori indítást nem sikerült módosítani."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk szolgáltatás telepítve"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk szolgáltatás eltávolítva"
+
+msgid "Start on login turned on"
+msgstr "Bejelentkezéskori indítás bekapcsolva"
+
+msgid "Start on login turned off"
+msgstr "Bejelentkezéskori indítás kikapcsolva"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "A Windows rendszergazdai engedélyt elutasították, ezért a frissítés nem települt. Az AirDesk nem kérdez rá újra, amíg nem választja az Újrapróbálás lehetőséget, vagy nem indítja újra az AirDesket."
+
+msgid "This computer is already online."
+msgstr "Ez a számítógép már online."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Az ébresztési kérés eljutott egy AirDesk-eszközhöz. A számítógép elindulása után ellenőrizze az állapotát."
+
+msgid "Last device activity"
+msgstr "Utolsó eszköztevékenység"
+
+msgid "Remote boot"
+msgstr "Távoli indítás"
+
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+msgid "{ext} file"
+msgstr "{ext} fájl"
+
+msgid "{count} items"
+msgstr "{count} elem"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} fájl és {folders} mappa. Teljes méret: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "A távoli számítógép letiltotta a mappához való hozzáférést. Macen engedélyezze az AirDesket azon a számítógépen a Rendszerbeállítások → Adatvédelem és biztonság → Fájlok és mappák (vagy Teljes lemezhozzáférés) alatt."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "A macOS letiltotta a mappához való hozzáférést. Engedélyezze az AirDesket a Rendszerbeállítások → Adatvédelem és biztonság → Fájlok és mappák (vagy Teljes lemezhozzáférés) alatt, majd frissítsen."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "A mappához való hozzáférés megtagadva ezen a számítógépen."
+
+msgid "CCTV view"
+msgstr "CCTV-nézet"
+
+msgid "Exit CCTV view"
+msgstr "Kilépés a CCTV-nézetből"
+
+msgid "{count} computers"
+msgstr "{count} számítógép"
+
+msgid "USB sharing service unavailable."
+msgstr "Az USB-megosztási szolgáltatás nem érhető el."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Ellenőrizze az USB/IP exportálót ezen a PC-n."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Ezen a PC-n nincs megosztott USB-eszköz."
+
+msgid "Share a device, then search again."
+msgstr "Osszon meg egy eszközt, majd keressen újra."
+
+msgid "Shared on this PC"
+msgstr "Ezen a PC-n megosztva"
+
+msgid "Shared on the remote PC"
+msgstr "A távoli PC-n megosztva"
+
+msgid "Send to remote"
+msgstr "Küldés a távoli gépre"
+
+msgid "Use on this PC"
+msgstr "Használat ezen a PC-n"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "A távoli USB-fogadás nem érhető el."
+
+msgid "Searching the remote PC…"
+msgstr "Keresés a távoli PC-n…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "A távoli USB-megosztás nem érhető el."
+
+msgid "Search to check the remote PC."
+msgstr "Keressen a távoli PC ellenőrzéséhez."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "A távoli PC-n nincs megosztott USB-eszköz."
+
+msgid "Other USB devices on this PC"
+msgstr "Egyéb USB-eszközök ezen a PC-n"
+
+msgid "This PC"
+msgstr "Ez a PC"
+
+msgid "Remote PC"
+msgstr "Távoli PC"
+
+msgid "Searching this PC…"
+msgstr "Keresés ezen a PC-n…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Egyéb USB-eszközök a távoli PC-n"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Oldja fel a Windows asztalt a távoli PC-n."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "A távoli USB-hez beviteli és fájlátviteli engedély szükséges."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "A távoli PC nem támogatja az USB-eszközök felderítését."
+
+msgid "Remote USB search timed out."
+msgstr "A távoli USB-keresés túllépte az időkorlátot."
+
+msgid "Remote USB search failed."
+msgstr "A távoli USB-keresés sikertelen."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "A csatlakoztatott eszközökhöz a távoli PC-n újabb AirDesk szükséges."
+
+msgid "Share a device locally to send it."
+msgstr "A küldéshez ossza meg helyben az eszközt."
+
+msgid "{count} more USB devices"
+msgstr "További {count} USB-eszköz"
+
+msgid "USB devices"
+msgstr "USB-eszközök"
+
+msgid "USB device"
+msgstr "USB-eszköz"
+
+msgid "Refresh"
+msgstr "Frissítés"
+
+msgid "Forwarding"
+msgstr "Továbbítás"
+
+msgid "Release device"
+msgstr "Eszköz elengedése"
+
+msgid "This PC → Remote PC"
+msgstr "Ez a PC → Távoli PC"
+
+msgid "Remote PC → This PC"
+msgstr "Távoli PC → Ez a PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Frissítsen az USB-eszközök ellenőrzéséhez ezen a PC-n."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Frissítsen az USB-eszközök ellenőrzéséhez a távoli PC-n."
+
+msgid "Share a device, then refresh."
+msgstr "Osszon meg egy eszközt, majd frissítsen."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Ha hiányzik, telepítse az USB/IP-t ezen a PC-n."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Ha hiányzik, telepítse az USB/IP-t a távoli PC-n."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Beállítások → Gazdagép → USB/IP telepítése"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Ezen a PC-n ellenőrizze az USB/IP-t a Beállítások → Gazdagép alatt az ideiglenes megosztás engedélyezéséhez."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "A fogadó PC-nek USB/IP szükséges."
+
+msgid "Share and send"
+msgstr "Megosztás és küldés"
+
+msgid "Not shared"
+msgstr "Nincs megosztva"
+
+msgid "Preparing USB device…"
+msgstr "USB-eszköz előkészítése…"
+
+msgid "Reconnect this session"
+msgstr "A munkamenet újracsatlakoztatása"
+
+msgid "Reconnecting"
+msgstr "Újracsatlakozás"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Kérje meg a tulajdonost, hogy ossza meg a távoli PC-n."
+
+msgid "USB permissions required."
+msgstr "USB-engedélyek szükségesek."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Bevitel, billentyűzet, egér és fájlátvitel"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "Send as mic"
+msgstr "Küldés mikrofonként"
+
+msgid "The whole USB device moves."
+msgstr "A teljes USB-eszköz átkerül."
+
+msgid "Sets the remote default input."
+msgstr "Beállítja a távoli alapértelmezett bemenetet."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Az USB-mikrofon a távoli alapértelmezett bemenetként csatlakoztatva."
+
+msgid "Share microphone"
+msgstr "Mikrofon megosztása"
+
+msgid "Stop sharing microphone"
+msgstr "Mikrofonmegosztás leállítása"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "A mikrofon megosztása a távoli PC-vel."
+
+msgid "Microphone sharing stopped."
+msgstr "A mikrofonmegosztás leállt."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Ellenőrizze a mikrofon fogadását a gazdagépen. Windows rendszeren AirDesk USB/IP szükséges."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "A mikrofon megosztásához frissítse az AirDesket a gazdagépen."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "A mikrofonmegosztáshoz hangengedély szükséges."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Ellenőrizze a mikrofont és az adatvédelmi engedélyeit."
+
+msgid "Checking the remote microphone…"
+msgstr "A távoli mikrofon ellenőrzése…"
+
+msgid "Host microphone unavailable"
+msgstr "A gazdagép mikrofonja nem érhető el"
+
+msgid "Host microphone ready"
+msgstr "A gazdagép mikrofonja kész"
+
+msgid "USB audio"
+msgstr "USB-hang"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP beállítás szükséges"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Válasszon eszközt az USB/IP beállításához ezen a PC-n."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Beállítja az USB/IP-t, és megosztja ezt az eszközt?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "Az AirDesk rendszergazdai jóváhagyással megnyitja az USB/IP beállítását, majd megosztja ezt az eszközt. A beállítás újraindíthatja az USB-elosztókat, és igény szerinti indításra állíthatja a megosztási szolgáltatást."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Minden hangfunkció együtt mozog. Ha a mikrofon nem választódik ki automatikusan, válassza ki a távoli PC Hang → Bemenet menüjében."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Az USB-megosztás a munkamenet bontásakor véget ér. Az eszköz helyben nem használható, amíg távolról használják."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB-hang csatlakoztatva. Válassza ki a mikrofont a távoli PC Hang → Bemenet menüjében."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "Az AirDesk nem tudta ellenőrizni a usbipd-win 5.3.0 verziót. Ellenőrizze a verzióját, aláírását és telepítési mappáját."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Az USB/IP beállításának befejezéséhez indítsa újra a Windowst."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "A Windows alkalmazásvezérlése letiltotta az USB/IP beállítását. Keresse a rendszergazdát."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Az USB/IP beállítása sikertelen. Ellenőrizze az USB/IP-t a Beállítások → Gazdagép alatt."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Az ideiglenes USB-megosztás még mindig ki van kapcsolva. Zárja be a többi USB/IP-kapcsolatot, és ellenőrizze a szolgáltatás és a tűzfal beállításait."
+
+msgid "Device"
+msgstr "Eszköz"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Ez az eszköz a munkamenet vége után is megosztva marad. Más, az USB/IP szolgáltatást elérő számítógépek is hozzáférhetnek. Az eszköz helyben nem használható, amíg távolról használják."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "A megosztás leállításához ellenőrizze a buszazonosítót a usbipd list paranccsal, majd futtassa ezt a parancsot rendszergazdaként:"
+
+msgid "USB sharing was cancelled."
+msgstr "Az USB-megosztás megszakítva."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Az USB-eszköz megváltozott. Frissítse a listát, és próbálja újra."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Az USB-megosztás sikertelen. Ellenőrizze az USB/IP szolgáltatást, és frissítse a listát."
+
+msgid "This USB device is already in use"
+msgstr "Ez az USB-eszköz már használatban van"
+
+msgid "The host USB connection limit was reached"
+msgstr "A gazdagép elérte az USB-kapcsolati korlátot"
+
+msgid "This USB session is already open"
+msgstr "Ez az USB-munkamenet már nyitva van"
+
+msgid "The USB device check timed out"
+msgstr "Az USB-eszköz ellenőrzése túllépte az időkorlátot"
+
+msgid "USB/IP device check could not start"
+msgstr "Az USB/IP eszközellenőrzést nem sikerült elindítani"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Ellenőrizze az USB/IP-t a fogadó PC-n, és frissítse a listát."
+
+msgid "USB device connection stopped"
+msgstr "Az USB-eszköz kapcsolata leállt"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Az USB-eszközt nem sikerült újracsatlakoztatni. Frissítse a listát, és próbálja újra."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB-megosztási kérés"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Tekintse át a kérést az AirDesk főablakában."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofonbeállítás szükséges"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "A mikrofonhang fogadásához telepítse az USB/IP illesztőprogramot az AirDesk főablakából."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Hiányzik az USB/IP fogadó illesztőprogram"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Az USB-eszközök fogadásához nyissa meg az AirDesk főablakát, és telepítse az illesztőprogramot."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB-megosztás"
+
+msgid "The USB share request was not approved."
+msgstr "Az USB-megosztási kérést nem hagyták jóvá."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "A távoli USB-eszközt nem sikerült csatlakoztatni. Ellenőrizze az AirDesk USB menüjét."
+
+msgid "USB device connection requested"
+msgstr "USB-eszköz csatlakozását kérték"
+
+msgid "USB device disconnected"
+msgstr "USB-eszköz leválasztva"
+
+msgid "USB device connected"
+msgstr "USB-eszköz csatlakoztatva"
+
+msgid "USB device connection timed out"
+msgstr "Az USB-eszköz csatlakozása túllépte az időkorlátot"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Másik eszköz csatlakoztatásához válasszon le egy meglévő USB-eszközt"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Keressen újra; ez az USB-eszköz már nincs megosztva ezen az azonosítón"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "Az USB/IP-hez Pro tagság, valamint engedélyezett billentyűzet-, egér- és fájlátviteli engedély szükséges"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Az USB/IP exportáláshoz aktív Windows asztal szükséges"
+
+msgid "USB/IP export is no longer available"
+msgstr "Az USB/IP export már nem érhető el"
+
+msgid "USB/IP is not ready"
+msgstr "Az USB/IP nem áll készen"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Ez az USB-eszköz már csatlakoztatva van, vagy csatlakozás alatt áll"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Várja meg, amíg az előző USB-eszköz leválasztása befejeződik"
+
+msgid "Administrator permission was declined."
+msgstr "A rendszergazdai engedélyt elutasították."
+
+msgid "Unable to identify the receiving PC."
+msgstr "A fogadó PC nem azonosítható."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Lehet, hogy a megosztás még aktív. Ellenőrizze az USB-eszközlistát."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "A továbbítás megszakítva. Ellenőrizze, hogy az USB-megosztás még aktív-e."
+
+msgid "Remote volume"
+msgstr "Távoli hangerő"
+
+msgid "Downloads/AirDesk"
+msgstr "Letöltések/AirDesk"
+
+msgid "Scroll up"
+msgstr "Görgetés fel"
+
+msgid "Scroll down"
+msgstr "Görgetés le"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Show"
+msgstr "Megjelenítés"
+
+msgid "Absolute mouse mode"
+msgstr "Abszolút egér mód"
+
+msgid "Automatic"
+msgstr "Automatikus"
+
+msgid "Exit fullscreen"
+msgstr "Kilépés a teljes képernyőből"
+
+msgid "Hide log"
+msgstr "Napló elrejtése"
+
+msgid "Hide toolbar"
+msgstr "Eszköztár elrejtése"
+
+msgid "Keyboard and navigation"
+msgstr "Billentyűzet és navigáció"
+
+msgid "Next"
+msgstr "Következő"
+
+msgid "Previous"
+msgstr "Előző"
+
+msgid "Recent apps"
+msgstr "Legutóbbi alkalmazások"
+
+msgid "Refresh Android screen"
+msgstr "Android képernyő frissítése"
+
+msgid "Show all windows"
+msgstr "Minden ablak megjelenítése"
+
+msgid "Source size"
+msgstr "Forrás mérete"
+
+msgid "Stream resolution"
+msgstr "Stream felbontása"
+
+msgid "Host video total"
+msgstr "Gazdagép videó összesen"
+
+msgid "Host capture"
+msgstr "Gazdagép rögzítése"
+
+msgid "Host encode"
+msgstr "Gazdagép kódolás"
+
+msgid "Host video frame time"
+msgstr "Gazdagép videó képkockaideje"
+
+msgid "Client video total"
+msgstr "Kliens videó összesen"
+
+msgid "Client decode"
+msgstr "Kliens dekódolás"
+
+msgid "Client video frame time"
+msgstr "Kliens videó képkockaideje"
+
+msgid "Network latency"
+msgstr "Hálózati késleltetés"
+
+msgid "Host audio total"
+msgstr "Gazdagép hang összesen"
+
+msgid "Host audio encode"
+msgstr "Gazdagép hangkódolás"
+
+msgid "Host audio frame time"
+msgstr "Gazdagép hangkeretideje"
+
+msgid "Client audio total"
+msgstr "Kliens hang összesen"
+
+msgid "Client audio decode"
+msgstr "Kliens hangdekódolás"
+
+msgid "Client audio frame time"
+msgstr "Kliens hangkeretideje"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk csomagmutatók"
+
+msgid "Request PDF printing"
+msgstr "PDF-nyomtatás kérése"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Válasszon PDF-et a(z) {host} gépen való nyomtatáshoz"
+
+msgid "Send to remote printer"
+msgstr "Küldés távoli nyomtatóra"
+
+msgid "PDF documents"
+msgstr "PDF-dokumentumok"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Érvénytelen vagy megváltozott PDF. Válasszon legfeljebb 256 MiB méretű helyi PDF-et."
+
+msgid "A PDF print job is already in progress."
+msgstr "Már folyamatban van egy PDF nyomtatási feladat."
+
+msgid "Could not open the PDF chooser."
+msgstr "Nem sikerült megnyitni a PDF-választót."
+
+msgid "PDF print request queued."
+msgstr "PDF nyomtatási kérés sorba állítva."
+
+msgid "PDF print request failed."
+msgstr "A PDF nyomtatási kérés sikertelen."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "A távoli nyomtatás ennél a munkamenetnél nem érhető el."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Távoli PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "A PDF elküldve a gazdagép nyomtatási portáljára."
+
+msgid "Printing was cancelled on the host."
+msgstr "A nyomtatást a gazdagépen megszakították."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "A PDF nyomtatásra küldése nincs megerősítve. Újrapróbálás előtt ellenőrizze a gazdagép nyomtatási sorát."
+
+msgid "PDF handed to the host print handler."
+msgstr "A PDF átadva a gazdagép nyomtatáskezelőjének."
+
+msgid "No PDF was selected."
+msgstr "Nincs kiválasztva PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "A PDF a gazdagépre mentve. A nyomtatás nem indult el."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Képernyőkép mentve: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "A képernyőkép sikertelen: az aktuális képkockát nem sikerült rögzíteni"
+
+msgid "Could not save the screenshot."
+msgstr "A képernyőképet nem sikerült menteni."
+
+msgid "Could not verify the saved screenshot."
+msgstr "A mentett képernyőképet nem sikerült ellenőrizni."
+
+msgid "Could not save the screenshot details."
+msgstr "A képernyőkép adatait nem sikerült menteni."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "A képernyőképet nem sikerült a vágólapra másolni."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Képernyőkép a vágólapra másolva"
+
+msgid "Could not open the captures folder."
+msgstr "Nem sikerült megnyitni a felvételek mappáját."
+
+msgid "Captures folder opened"
+msgstr "Felvételek mappája megnyitva"
+
+msgid "Recording started: {folder}"
+msgstr "Felvétel elindítva: {folder}"
+
+msgid "Recording stopped"
+msgstr "Felvétel leállítva."
+
+msgid "Recording disabled by host policy"
+msgstr "A felvételt a gazdagép házirendje letiltotta"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Felvétel leállítva: a lemezkeret túllépve"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Felvétel leállítva: egy képkockát nem sikerült menteni"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Felvétel leállítva: a videofájlt nem sikerült írni"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "A távoli bevitel nem érhető el. Ellenőrizze, hogy a fiók hozzáfér-e a /dev/uinput eszközhöz. Az AirDesk 5 másodpercenként újrapróbálkozik."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "A távoli bevitel nem érhető el. Ellenőrizze, hogy a uinput modul be van-e töltve. Az AirDesk 5 másodpercenként újrapróbálkozik."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "A távoli bevitel nem érhető el. Ellenőrizze az X11 kijelzőhöz való hozzáférést. Az AirDesk 5 másodpercenként újrapróbálkozik."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "A távoli bevitel nem érhető el. Az AirDesk 5 másodpercenként újrapróbálkozik."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Ez a távoli beviteli módszer nem érhető el. Ellenőrizze a beviteli beállításokat és a telepített verziót."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Ez az ejtés nem küldhető el: jelöljön ki legfeljebb 256, érvényes elérési útú fájlt."
+
+msgid "Unable to read the dropped file path."
+msgstr "Az ejtett fájl elérési útja nem olvasható."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "a monitorok áttekintéséhez csatlakoztatott Pro asztali munkamenet szükséges"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "a gazdagép nem erősítette meg a monitorok áttekintésének képességét"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "A monitoráttekintés forrásmérete nem érhető el"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Várja meg, amíg az előző monitoráttekintés visszaállítja a streamet"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "A monitoráttekintés megnyitása előtt várja meg az aktuális kijelzőváltást"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "A monitoráttekintés streamjének visszaállítása túllépte az időkorlátot; a mentett beállítások megmaradtak"
+
+msgid "Monitor overview source request timed out"
+msgstr "A monitoráttekintés forráskérése túllépte az időkorlátot"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "A monitoráttekintés streamjének visszaállítása sikertelen: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "A monitoráttekintés nem tudta visszaállítani a streamet; a mentett beállítások megmaradtak"
+
+msgid "Monitor overview window is not ready"
+msgstr "A monitoráttekintés ablaka nem áll készen"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "A monitoráttekintés megnyitása előtt várja meg az első videóképkockát"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "A monitoráttekintés bevitelét nem sikerült inicializálni"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "A monitoráttekintés streamje sikertelen: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "A monitoráttekintés arra vár, hogy a gazdagép visszaállítsa a streamet"
+
+msgid "No video"
+msgstr "Nincs videó"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "A képernyőmegosztást nem hagyták jóvá. Bontsa az összes távoli munkamenetet, majd csatlakozzon újra, és engedélyezze a megosztást ezen a számítógépen."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "A képernyőmegosztás véget ért. Bontsa az összes távoli munkamenetet, és csatlakozzon újra a megosztás ismételt kéréséhez."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "A képernyőmegosztási kérés túllépte az időkorlátot. Bontsa az összes távoli munkamenetet, és csatlakozzon újra."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Az ablakmegosztás nem érhető el. Ellenőrizze, hogy az asztali környezet támogatja-e egyetlen ablak megosztását."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "A képernyőmegosztás nem érhető el. Ellenőrizze az asztalmegosztási szolgáltatást, majd bontsa az összes távoli munkamenetet, és csatlakozzon újra."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Mentve a Letöltések/AirDesk mappába. A vágólap nem változott."
+
+msgid "Client GPU display"
+msgstr "Kliens GPU megjelenítése"
+
+msgid "Current / limit"
+msgstr "Aktuális / korlát"
+
+msgid "Pending data"
+msgstr "Függő adat"
+
+msgid "In flight"
+msgstr "Úton lévő"
+
+msgid "Packet loss"
+msgstr "Csomagvesztés"
+
+msgid "Sent / received"
+msgstr "Elküldve / fogadva"
+
+msgid "Save logs here"
+msgstr "Naplók mentése ide"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "A naplókat nem sikerült menteni. Válasszon egy Ön tulajdonában lévő privát mappát."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF érkezett a távoli számítógépről."
+
+msgid "Print on this computer…"
+msgstr "Nyomtatás ezen a számítógépen…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "A PDF elküldve a helyi nyomtatási portálra."
+
+msgid "Local printing was cancelled."
+msgstr "A helyi nyomtatást megszakították."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "A nyomtatásra küldés nincs megerősítve. Újrapróbálás előtt ellenőrizze a helyi nyomtatási sort."
+
+msgid "USB forwarding unavailable"
+msgstr "Az USB-továbbítás nem érhető el"
+
+msgid "USB list unavailable"
+msgstr "Az USB-lista nem érhető el"
+
+msgid "No local USB devices"
+msgstr "Nincs helyi USB-eszköz"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Beállítások → USB/IP → USB/IP telepítése"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Ezen a PC-n nyissa meg a Beállítások → USB/IP menüt az ideiglenes megosztás engedélyezéséhez."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Az USB/IP beállítása sikertelen. Ellenőrizze az állapotot a Beállítások → USB/IP alatt."
+
+msgid "Could not confirm delivery"
+msgstr "A kézbesítést nem sikerült megerősíteni"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Mielőtt újra küldené, ellenőrizze a távoli PC Letöltések/AirDesk mappáját."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Kép"
+
+msgid "Screen"
+msgstr "Képernyő"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "E"
+
+msgid "Front"
+msgstr "Elülső"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "H"
+
+msgid "Rear"
+msgstr "Hátsó"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Vissza"
+
+msgid "Refresh video"
+msgstr "Videó frissítése"
+
+msgid "View only"
+msgstr "Csak megtekintés"
+
+msgid "Select a text field before typing."
+msgstr "Gépelés előtt jelöljön ki egy szövegmezőt."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "A szöveg akkor kerül elküldésre, amikor a Macen véglegesíti."
+
+msgid "Two-way transfer limit"
+msgstr "Kétirányú átviteli korlát"
+
+msgid "File transfer limit"
+msgstr "Fájlátviteli korlát"
+
+msgid "Remote printing for this session"
+msgstr "Távoli nyomtatás ebben a munkamenetben"
+
+msgid "Allow automatic local printing"
+msgstr "Automatikus helyi nyomtatás engedélyezése"
+
+msgid "Video source"
+msgstr "Videóforrás"
+
+msgid "Front camera"
+msgstr "Elülső kamera"
+
+msgid "Rear camera"
+msgstr "Hátsó kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "A távoli bevitel szünetel. Térjen vissza a gazdagép Windows asztalára."
+
+msgid "The Windows desktop is active again."
+msgstr "A Windows asztal ismét aktív."
+
+msgid "The stream resolution change got no response."
+msgstr "A közvetítés felbontásának módosítására nem érkezett válasz."
+
+msgid "Could not change the stream resolution."
+msgstr "Nem sikerült módosítani a közvetítés felbontását."
+
+msgid "Gamepad mouse mode is on"
+msgstr "A gamepad-egér mód bekapcsolva"
+
+msgid "Gamepad mouse mode is off"
+msgstr "A gamepad-egér mód kikapcsolva"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Nem sikerült videót váltani. Ellenőrizze a telefon kameraengedélyét és elérhetőségét."
+
+msgid "Reboot PC"
+msgstr "PC újraindítása"
+
+msgid "Restart remote PC"
+msgstr "Távoli PC újraindítása"
+
+msgid "Running tasks will be closed."
+msgstr "A futó feladatok bezárulnak."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "A használati idő az újraindítás alatt is számolódik."
+
+msgid "Restart and reconnect"
+msgstr "Újraindítás és újracsatlakozás"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC távoli képernyő"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Engedélyezi a távoli felhasználónak, hogy rendszergazdai parancsokat futtasson ebben a munkamenetben?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Kattintson az „Engedélyezés” gombra ezen a PC-n, vagy nyomja meg az F8 billentyűt a billentyűzetén. A Windows rendszergazdai jóváhagyást kér."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Ha továbbra is sikertelen, lehet, hogy az egyik hálózat nem engedi a közvetlen kapcsolatot: próbáljon másik hálózatot, például telefonos hozzáférési pontot, vagy kapcsolja be az IPv6 vagy UPnP funkciót a routeren."

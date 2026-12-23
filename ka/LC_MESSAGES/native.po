@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "დასტურდება გამოსავალი"
+
+msgid "10-bit applied"
+msgstr "გამოყენებულია 10-bit"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-bit-ის გამოსაყენებლად განაახლეთ ჰოსტის აპი."
+
+msgid "Checking both devices"
+msgstr "მოწმდება ორივე მოწყობილობა"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ჯერ აირჩიეთ HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "ეს მოწყობილობა 10-bit-ის დეკოდირებას/გამოტანას ვერ ახერხებს"
+
+msgid "Host cannot encode 10-bit"
+msgstr "ჰოსტი 10-bit-ის კოდირებას ვერ ახერხებს"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit ამ კავშირზე მიუწვდომელია."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit არ გამოყენებულა · ხელახლა საცდელად აირჩიეთ."
+
+msgid "Current output: 8-bit"
+msgstr "მიმდინარე გამოსავალი: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "ვიდეოს გამოსავლის მოლოდინში"
+
+msgid "Active"
+msgstr "აქტიური"
+
+msgid "Waiting"
+msgstr "მოლოდინში"
+
+msgid "Experimental"
+msgstr "ექსპერიმენტული"
+
+msgid "Upscaling"
+msgstr "აპსკეილინგი"
+
+msgid "Only when window > video size"
+msgstr "მხოლოდ როცა ფანჯარა > ვიდეოს ზომა"
+
+msgid "Frame interpolation"
+msgstr "კადრების ინტერპოლაცია"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "დისპლეის განახლება სტრიმის FPS-ს უნდა აღემატებოდეს"
+
+msgid "Up to 2× stream FPS"
+msgstr "სტრიმის FPS-ის 2×-მდე"
+
+msgid "Needs a 30+ FPS source"
+msgstr "საჭიროა 30+ FPS წყარო"
+
+msgid "Waits on a mostly static screen"
+msgstr "ელოდება უმეტესწილად სტატიკურ ეკრანზე"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ან ნაკლები · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "შეიძლება გაზარდოს ჩვენების დაყოვნება."
+
+msgid "Color format"
+msgstr "ფერის ფორმატი"
+
+msgid "Unavailable"
+msgstr "მიუწვდომელია"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 ორივე მხარეს აპარატურულ მხარდაჭერას საჭიროებს."
+
+msgid "Color depth"
+msgstr "ფერის სიღრმე"
+
+msgid "8-bit color"
+msgstr "8-bit ფერი"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bit ფერი (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "ამ დისპლეიმ თქვენი სასურველი ფერის ფორმატი ვერ გამოიყენა. გადაირთო 8-bit 4:2:0-ზე."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "ეს დისპლეი სტრიმავს 8-bit 4:2:0-ში."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "ამ დისპლეიზე 8-bit 4:2:0-ში გადართვა ვერ მოხერხდა."
+
+msgid "Could not switch to this display."
+msgstr "ამ დისპლეიზე გადართვა ვერ მოხერხდა."
+
+msgid "Pending"
+msgstr "მოლოდინში"
+
+msgid "Applied"
+msgstr "გამოყენებულია"
+
+msgid "Requested"
+msgstr "მოთხოვნილია"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "ორივე მოწყობილობა · მხოლოდ HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "კოდეკის ან 4:4:4-ის შეცვლამდე აირჩიეთ 8-bit."
+
+msgid "Receive clipboard files"
+msgstr "ბუფერის ფაილების მიღება"
+
+msgid "Connected team members"
+msgstr "დაკავშირებული გუნდის წევრები"
+
+msgid "This connection has no team context"
+msgstr "ამ კავშირს გუნდის კონტექსტი არ აქვს"
+
+msgid "No other team members are connected"
+msgstr "გუნდის სხვა წევრები დაკავშირებული არ არიან"
+
+msgid " · Overview"
+msgstr " · მიმოხილვა"
+
+msgid "Back"
+msgstr "უკან"
+
+msgid "Auto"
+msgstr "ავტო"
+
+msgid "Fit"
+msgstr "მორგება"
+
+msgid "Fit to view"
+msgstr "ხედზე მორგება"
+
+msgid "Close"
+msgstr "დახურვა"
+
+msgid "Close overview"
+msgstr "მიმოხილვის დახურვა"
+
+msgid "Display"
+msgstr "დისპლეი"
+
+msgid " · Waiting"
+msgstr " · მოლოდინში"
+
+msgid " · View only"
+msgstr " · მხოლოდ ნახვა"
+
+msgid " · Active"
+msgstr " · აქტიური"
+
+msgid "Focus  ↗"
+msgstr "ფოკუსი  ↗"
+
+msgid "Mute remote audio"
+msgstr "დისტანციური აუდიოს დადუმება"
+
+msgid "Unmute remote audio"
+msgstr "დისტანციური აუდიოს ხმის ჩართვა"
+
+msgid "Hide stats"
+msgstr "სტატისტიკის დამალვა"
+
+msgid "Native resolution"
+msgstr "მშობლიური გარჩევადობა"
+
+msgid "Resolution"
+msgstr "გარჩევადობა"
+
+msgid "Frame rate"
+msgstr "კადრების სიხშირე"
+
+msgid "Displays"
+msgstr "დისპლეები"
+
+msgid " online"
+msgstr " ონლაინ"
+
+msgid "Switch here · new window on the right"
+msgstr "აქ გადართვა · ახალი ფანჯარა მარჯვნივ"
+
+msgid "Select a display in this window."
+msgstr "აირჩიეთ დისპლეი ამ ფანჯარაში."
+
+msgid "Monitor overview"
+msgstr "მონიტორების მიმოხილვა"
+
+msgid "Add virtual display"
+msgstr "ვირტუალური დისპლეის დამატება"
+
+msgid "Add only"
+msgstr "მხოლოდ დამატება"
+
+msgid "Add VDD in new window"
+msgstr "VDD-ის დამატება ახალ ფანჯარაში"
+
+msgid "New window"
+msgstr "ახალი ფანჯარა"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "აირჩიეთ ამ კავშირით დამატებული ვირტუალური დისპლეის ID."
+
+msgid "Remove virtual display"
+msgstr "ვირტუალური დისპლეის წაშლა"
+
+msgid "Refresh displays"
+msgstr "დისპლეების განახლება"
+
+msgid "Extra display windows are available with Pro."
+msgstr "დამატებითი დისპლეის ფანჯრები ხელმისაწვდომია Pro-სთან."
+
+msgid "Organization & contract"
+msgstr "ორგანიზაცია და კონტრაქტი"
+
+msgid "Devices & team"
+msgstr "მოწყობილობები და გუნდი"
+
+msgid "My account"
+msgstr "ჩემი ანგარიში"
+
+msgid "Find USB devices"
+msgstr "USB მოწყობილობების ძებნა"
+
+msgid "Exported on this PC"
+msgstr "ექსპორტირებულია ამ PC-ზე"
+
+msgid "Not available yet"
+msgstr "ჯერ მიუწვდომელია"
+
+msgid "Connected"
+msgstr "დაკავშირებულია"
+
+msgid "Connecting"
+msgstr "მიმდინარეობს დაკავშირება"
+
+msgid "Connect"
+msgstr "დაკავშირება"
+
+msgid "Disconnect USB device"
+msgstr "USB მოწყობილობის გათიშვა"
+
+msgid "Organization"
+msgstr "ორგანიზაცია"
+
+msgid "My computers"
+msgstr "ჩემი კომპიუტერები"
+
+msgid "Team computers · members · roles"
+msgstr "გუნდის კომპიუტერები · წევრები · როლები"
+
+msgid "Seats · plan · billing"
+msgstr "ადგილები · გეგმა · ბილინგი"
+
+msgid "Plan & billing"
+msgstr "გეგმა და ბილინგი"
+
+msgid "Available with Pro"
+msgstr "ხელმისაწვდომია Pro-სთან"
+
+msgid "Multiple display windows"
+msgstr "რამდენიმე დისპლეის ფანჯარა"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 ფერი"
+
+msgid "Screen recording"
+msgstr "ეკრანის ჩაწერა"
+
+msgid "Explore Pro"
+msgstr "Pro-ს გაცნობა"
+
+msgid "Available with Teams"
+msgstr "ხელმისაწვდომია Teams-თან"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · გუნდის მართვა"
+
+msgid "Contract support"
+msgstr "საკონტრაქტო მხარდაჭერა"
+
+msgid "Deployment & support"
+msgstr "დანერგვა და მხარდაჭერა"
+
+msgid "Support is subject to your contract."
+msgstr "მხარდაჭერა თქვენს კონტრაქტზეა დამოკიდებული."
+
+msgid "Send shortcut"
+msgstr "მალსახმობის გაგზავნა"
+
+msgid "Task Manager"
+msgstr "დავალებების მმართველი"
+
+msgid "More tools"
+msgstr "მეტი ხელსაწყო"
+
+msgid "Show log"
+msgstr "ჟურნალის ჩვენება"
+
+msgid "Open captures folder"
+msgstr "ჩანაწერების საქაღალდის გახსნა"
+
+msgid "Video codec"
+msgstr "ვიდეო კოდეკი"
+
+msgid "Statistics fields"
+msgstr "სტატისტიკის ველები"
+
+msgid "On"
+msgstr "ჩართული"
+
+msgid "Off"
+msgstr "გამორთული"
+
+msgid "Quick settings"
+msgstr "სწრაფი პარამეტრები"
+
+msgid "2× interpolated"
+msgstr "2× ინტერპოლირებული"
+
+msgid "Custom"
+msgstr "მორგებული"
+
+msgid "Native sends the display's original pixels."
+msgstr "„მშობლიური“ აგზავნის დისპლეის საწყის პიქსელებს."
+
+msgid "Bitrate limit"
+msgstr "ბიტრეიტის ლიმიტი"
+
+msgid "Clipboard transfer rate"
+msgstr "ბუფერის გადაცემის სიჩქარე"
+
+msgid "Video quality"
+msgstr "ვიდეოს ხარისხი"
+
+msgid "Bitrate"
+msgstr "ბიტრეიტი"
+
+msgid "Input & audio"
+msgstr "შეყვანა და აუდიო"
+
+msgid "Mouse mode"
+msgstr "მაუსის რეჟიმი"
+
+msgid "Absolute"
+msgstr "აბსოლუტური"
+
+msgid "Relative"
+msgstr "ფარდობითი"
+
+msgid "Muted"
+msgstr "დადუმებულია"
+
+msgid "Open"
+msgstr "გახსნა"
+
+msgid "Privacy mode"
+msgstr "კონფიდენციალურობის რეჟიმი"
+
+msgid "Hide host screen · local input allowed"
+msgstr "ჰოსტის ეკრანის დამალვა · ლოკალური შეყვანა დაშვებულია"
+
+msgid "Hide host screen · block local input"
+msgstr "ჰოსტის ეკრანის დამალვა · ლოკალური შეყვანის დაბლოკვა"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ლოკალური განბლოკვა: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "ბუფერის ფაილების გაზიარება"
+
+msgid "Send clipboard files"
+msgstr "ბუფერის ფაილების გაგზავნა"
+
+msgid "File transfer list"
+msgstr "ფაილების გადაცემის სია"
+
+msgid "File transfer rate"
+msgstr "ფაილების გადაცემის სიჩქარე"
+
+msgid "Capture & statistics"
+msgstr "ჩაწერა და სტატისტიკა"
+
+msgid "Stop recording"
+msgstr "ჩაწერის შეწყვეტა"
+
+msgid "Record screen"
+msgstr "ეკრანის ჩაწერა"
+
+msgid "Copy screen"
+msgstr "ეკრანის კოპირება"
+
+msgid "Capture screen"
+msgstr "ეკრანის გადაღება"
+
+msgid "Hide statistics"
+msgstr "სტატისტიკის დამალვა"
+
+msgid "Show statistics"
+msgstr "სტატისტიკის ჩვენება"
+
+msgid "More tools · statistics fields"
+msgstr "მეტი ხელსაწყო · სტატისტიკის ველები"
+
+msgid "Fullscreen"
+msgstr "სრული ეკრანი"
+
+msgid "Disconnect"
+msgstr "გათიშვა"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "გამორთ."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p-ზე მაღალი გარჩევადობისთვის, 60 FPS-ზე მაღალი კადრების სიხშირისა და 4:4:4-ისთვის საჭიროა Pro წევრობა"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "ბრაუზერის გახსნა ვერ მოხერხდა. ხელახლა სცადეთ უსაფრთხოების შემოწმების ღილაკი."
+
+msgid "Could not open browser. URL: "
+msgstr "ბრაუზერის გახსნა ვერ მოხერხდა. URL: "
+
+msgid "Connected computer"
+msgstr "დაკავშირებული კომპიუტერი"
+
+msgid "Terminal"
+msgstr "ტერმინალი"
+
+msgid "File explorer"
+msgstr "ფაილების მმართველი"
+
+msgid "Remote automation"
+msgstr "დისტანციური ავტომატიზაცია"
+
+msgid "Remote tools"
+msgstr "დისტანციური ხელსაწყოები"
+
+msgid "Default display"
+msgstr "ნაგულისხმევი დისპლეი"
+
+msgid "Display "
+msgstr "დისპლეი "
+
+msgid " · Connected"
+msgstr " · დაკავშირებულია"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "მოლოდინი, სანამ Windows-ის ჰოსტის სერვისი ამ კომპიუტერს დაარეგისტრირებს."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ამ კომპიუტერის გაზიარების პარამეტრის შენახვა ვერ მოხერხდა."
+
+msgid "Could not save debug mode."
+msgstr "გამართვის რეჟიმის შენახვა ვერ მოხერხდა."
+
+msgid "Could not save the app language. Please try again."
+msgstr "აპის ენის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა."
+
+msgid "Auto (account)"
+msgstr "ავტო (ანგარიში)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "ჰოსტის მალსახმობები მიუწვდომელია. შემომავალი დისტანციური კავშირების დასასრულებლად გამოიყენეთ „გაზიარების შეწყვეტა“."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "ჰოსტის მალსახმობები მიუწვდომელია. სცადეთ კლავიშების სხვა კომბინაცია ან შეამოწმეთ სისტემის ნებართვები."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "მალსახმობის ჩაჭერის დაწყება ვერ მოხერხდა. სცადეთ ხელახლა."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "ფაილის გადაცემა უკვე მიმდინარეობს. სცადეთ ხელახლა, როცა დასრულდება."
+
+msgid "Failed stage: "
+msgstr "ჩაშლილი ეტაპი: "
+
+msgid "Reason: "
+msgstr "მიზეზი: "
+
+msgid "The process did not report a detailed reason."
+msgstr "პროცესმა დეტალური მიზეზი არ შეატყობინა."
+
+msgid "Next step: "
+msgstr "შემდეგი ნაბიჯი: "
+
+msgid "Error code: "
+msgstr "შეცდომის კოდი: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 დღის განმავლობაში გამავალი დისტანციური გამოყენების არქონის შემდეგ ეს კომპიუტერი მხოლოდ ჰოსტის რეჟიმშია. სხვა კომპიუტერებთან დასაკავშირებლად აქ ხელახლა შედით. შემომავალი კავშირები კვლავ ხელმისაწვდომია."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "ჩანაწერების საქაღალდის გახსნა ვერ მოხერხდა: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "დისტანციური პარამეტრები არასწორია"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "პარამეტრის ცვლილების გაგზავნა ზოგიერთ დისტანციურ ფანჯარაში ვერ მოხერხდა"
+
+msgid "Remote window settings match: {counts}"
+msgstr "დისტანციური ფანჯრის პარამეტრები ემთხვევა: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "დისტანციური ფანჯრის პარამეტრები უარყოფილია: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "ვერ დადასტურდა, გამოყენებულია თუ არა დისტანციური ფანჯრის ბიტრეიტი: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "ჰოსტმა ბიტრეიტის სხვა ლიმიტი გამოიყენა: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "დასტურდება დისტანციური ფანჯრის პარამეტრები: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "დისტანციური ფანჯრის პარამეტრები ემთხვევა: {counts} — შეუსაბამო ფანჯრები მოლოდინშია, უარყოფილია ან ხელახლა დაკავშირებას საჭიროებს. თითოეული ხელსაწყოთა ზოლი თავის მიმდინარე მნიშვნელობებს აჩვენებს"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "ორი მონიტორით კავშირები ხელმისაწვდომია Pro ან უფრო მაღალ გეგმებში"
+
+msgid "Could not read network adapters."
+msgstr "ქსელური ადაპტერების წაკითხვა ვერ მოხერხდა."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "საჭიროა ადმინისტრატორის ნებართვა. კვლავ სცადეთ „დაშვება“."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "დისტანციური ჩართვა მზადაა · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "შეიძლება საჭირო იყოს Wake on LAN / PCIe wake-ის ჩართვაც BIOS/UEFI-ში."
+
+msgid "Install link sent to your account email."
+msgstr "ინსტალაციის ბმული გაიგზავნა თქვენი ანგარიშის ელფოსტაზე."
+
+msgid "Could not send the install link. Try again later."
+msgstr "ინსტალაციის ბმულის გაგზავნა ვერ მოხერხდა. სცადეთ მოგვიანებით."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "თქვენი არჩევანის შენახვა ვერ მოხერხდა. ანგარიშგება არ ჩაირთო. სცადეთ ხელახლა."
+
+msgid "Could not open browser: {url}"
+msgstr "ბრაუზერის გახსნა ვერ მოხერხდა: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "ჰოსტის მალსახმობების გამოსაყენებლად macOS-ის პარამეტრებში AirDesk-ს „ხელმისაწვდომობის“ წვდომა მიეცით."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS ჰოსტის მალსახმობები მხარს უჭერს ფუნქციურ კლავიშებს F1-დან F20-მდე."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "ჰოსტის მალსახმობების რეგისტრაცია ვერ მოხერხდა. შეამოწმეთ ოპერაციული სისტემის ნებართვები და სცადეთ ხელახლა."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ეს მალსახმობი უკვე გამოიყენება. აირჩიეთ სხვა კომბინაცია."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "ოპერაციული სისტემა ამ მალსახმობს იტოვებს. აირჩიეთ სხვა კომბინაცია."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "მალსახმობის პარამეტრების შენახვა ვერ მოხერხდა. სცადეთ ხელახლა."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "კლავიშთან ერთად გამოიყენეთ Ctrl, Alt ან Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ამ მალსახმობის გამოყენება ვერ მოხერხდა. აირჩიეთ სხვა კომბინაცია."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "ეკრანის წინა გასუფთავება შეფერხდა. ეკრანის ახალი კავშირები დროებით მიუწვდომელია; შეყვანისა და ტერმინალის სესიები ხელმისაწვდომი რჩება."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "მოქმედების შესრულება ვერ მოხერხდა. შეამოწმეთ კავშირი და სისტემის ნებართვები, შემდეგ სცადეთ ხელახლა."
+
+msgid "Authenticated user"
+msgstr "ავთენტიფიცირებული მომხმარებელი"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · დისტანციური კავშირი"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk დისტანციური წვდომა დაიწყო."
+
+msgid "A remote connection has started."
+msgstr "დისტანციური კავშირი დაიწყო."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "ყველა დისტანციური კავშირის დასასრულებლად ამ PC-ზე დააჭირეთ {shortcut}."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "კომპიუტერი: {computer}\nმომხმარებელი: {account}"
+
+msgid "Dismiss"
+msgstr "დახურვა"
+
+msgid "Restart"
+msgstr "გადატვირთვა"
+
+msgid "Start when the computer starts"
+msgstr "კომპიუტერის ჩართვისას გაშვება"
+
+msgid "Quit"
+msgstr "გასვლა"
+
+msgid "Turn off host service"
+msgstr "ჰოსტის სერვისის გამორთვა"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — ჰოსტი მუშაობს"
+
+msgid "Choose up to 16 files per send."
+msgstr "ერთ გაგზავნაზე აირჩიეთ მაქსიმუმ 16 ფაილი."
+
+msgid "Loading…"
+msgstr "იტვირთება…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "გამოიყენეთ სწორი სახელი / \\ : * ? \" < > | სიმბოლოების გარეშე"
+
+msgid "Open a folder first."
+msgstr "ჯერ გახსენით საქაღალდე."
+
+msgid "There is nothing to send here."
+msgstr "აქ გასაგზავნი არაფერია."
+
+msgid "Created"
+msgstr "შეიქმნა"
+
+msgid "Renamed"
+msgstr "სახელი გადაერქვა"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ამ მდებარეობის ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ გზა და ჰოსტის ნებართვები."
+
+msgid "Preparing files…"
+msgstr "მზადდება ფაილები…"
+
+msgid "Preparing download…"
+msgstr "მზადდება ჩამოტვირთვა…"
+
+msgid "Downloading…"
+msgstr "იტვირთება…"
+
+msgid "File sent"
+msgstr "ფაილი გაიგზავნა"
+
+msgid "Transfer skipped"
+msgstr "გადაცემა გამოტოვებულია"
+
+msgid "The source and destination are the same item."
+msgstr "წყარო და დანიშნულება ერთი და იგივე ელემენტია."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "საქაღალდის მეტამონაცემები 16 MiB-ს აღემატება. გაგზავნეთ უფრო მცირე ჯგუფებად."
+
+msgid "There is not enough free space at the destination."
+msgstr "დანიშნულებაზე საკმარისი თავისუფალი ადგილი არ არის."
+
+msgid "Available space unknown"
+msgstr "თავისუფალი ადგილი უცნობია"
+
+msgid "free"
+msgstr "თავისუფალი"
+
+msgid "Download complete"
+msgstr "ჩამოტვირთვა დასრულდა"
+
+msgid "Cancelling…"
+msgstr "უქმდება…"
+
+msgid "Transfer cancelled"
+msgstr "გადაცემა გაუქმდა"
+
+msgid "Connection ended"
+msgstr "კავშირი დასრულდა"
+
+msgid "Folder"
+msgstr "საქაღალდე"
+
+msgid "File"
+msgstr "ფაილი"
+
+msgid "Quick access"
+msgstr "სწრაფი წვდომა"
+
+msgid "Use a shorter file name filter."
+msgstr "გამოიყენეთ ფაილის სახელის უფრო მოკლე ფილტრი."
+
+msgid "Home"
+msgstr "მთავარი"
+
+msgid "Desktop"
+msgstr "სამუშაო მაგიდა"
+
+msgid "Documents"
+msgstr "დოკუმენტები"
+
+msgid "Downloads"
+msgstr "ჩამოტვირთვები"
+
+msgid "Pictures"
+msgstr "სურათები"
+
+msgid "Music"
+msgstr "მუსიკა"
+
+msgid "Videos"
+msgstr "ვიდეოები"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "ამ სახელის ფაილი უკვე არსებობს. აირჩიეთ სხვა სახელი."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "ფაილებზე წვდომა მიუწვდომელია. შეამოწმეთ ჰოსტის ნებართვები და ხელახლა გახსენით სესია."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ამ საქაღალდეზე წვდომა უარყოფილია. ჰოსტზე დაუშვით ფაილებზე წვდომა, შემდეგ სცადეთ ხელახლა."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "წყარო გადაცემისას შეიცვალა. ხელახლა გააგზავნეთ."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "ფაილების გადაცემის შესამოწმებლად განაახლეთ AirDesk ორივე მოწყობილობაზე."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "ფაილის შემოწმება ვერ მოხერხდა. დანიშნულების ფაილი არ შეცვლილა; სცადეთ ხელახლა."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "ფაილის შესამოწმებლად წაკითხვა ვერ მოხერხდა. შეამოწმეთ წვდომა და სცადეთ ხელახლა."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "ჰოსტმა ფაილებზე წვდომა არ დაადასტურა. განაახლეთ ორივე კომპიუტერი და შეამოწმეთ ჰოსტის ნებართვები."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "სიმბოლური ბმულები მხარდაჭერილი არ არის. აირჩიეთ ორიგინალი საქაღალდე."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "ფაილის გადაცემა ვერ მოხერხდა. შეამოწმეთ მდებარეობა, ნებართვები და თავისუფალი ადგილი."
+
+msgid "Original preserved at: {detail}"
+msgstr "ორიგინალი შენარჩუნებულია: {detail}"
+
+msgid "Sending {name}"
+msgstr "იგზავნება {name}"
+
+msgid "Attention"
+msgstr "ყურადღება"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "შეყვანა 16 KiB-ს აღემატება და არ გაგზავნილა."
+
+msgid "Closing"
+msgstr "იხურება"
+
+msgid "Unable to initialize the terminal window."
+msgstr "ტერმინალის ფანჯრის ინიციალიზაცია ვერ ხერხდება."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "შეყვანა რიგში არ ჩაყენებულა. დახურეთ და ხელახლა გახსენით სესია."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "ტერმინალის ზომის გაგზავნა ვერ ხერხდება. დახურეთ და ხელახლა გახსენით სესია."
+
+msgid "Unable to send terminal response."
+msgstr "ტერმინალის პასუხის გაგზავნა ვერ ხერხდება."
+
+msgid "Unable to process terminal output."
+msgstr "ტერმინალის გამონატანის დამუშავება ვერ ხერხდება."
+
+msgid "Too many terminal responses."
+msgstr "ტერმინალის ზედმეტად ბევრი პასუხი."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "ჰოსტის პარამეტრებში ჩართეთ „დისტანციური ტერმინალი“."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "ამ კავშირს დისტანციურ ტერმინალზე წვდომის ნებართვა არ აქვს."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "დისტანციური ტერმინალის გამოყენება ჰოსტზე გამორთულია. შეამოწმეთ მისი პარამეტრები."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "ჰოსტის ტერმინალი დასრულდა. დახურეთ და ხელახლა გახსენით ეს ფანჯარა."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "შეყვანა შეიძლება ნაწილობრივ მიწოდებულიყო. შეამოწმეთ გამონატანი და ხელახლა გახსენით სესია; ბრძანება ბრმად ხელახლა არ გააგზავნოთ."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "ტერმინალის შეცდომა. დახურეთ და ხელახლა გახსენით სესია."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "ტერმინალის გამონატანი დაიკარგა. დახურეთ და ხელახლა გახსენით სესია."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "ტერმინალის ზომის შეცვლა ვერ დადასტურდა."
+
+msgid "Connection ended."
+msgstr "კავშირი დასრულდა."
+
+msgid "Terminal closed."
+msgstr "ტერმინალი დაიხურა."
+
+msgid "Terminal communication error."
+msgstr "ტერმინალის კომუნიკაციის შეცდომა."
+
+msgid "Terminal connection was lost."
+msgstr "ტერმინალთან კავშირი დაიკარგა."
+
+msgid "Switch windows"
+msgstr "ფანჯრების გადართვა"
+
+msgid "Privacy"
+msgstr "კონფიდენციალურობა"
+
+msgid "Two-way file transfer rate"
+msgstr "ფაილების ორმხრივი გადაცემის სიჩქარე"
+
+msgid "Toolbar command"
+msgstr "ხელსაწყოთა ზოლის ბრძანება"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "კონფიდენციალურობის ეკრანის საფარის მდგომარეობის დადასტურება ვერ მოხერხდა. ხელახლა სცადეთ გამორთვა."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "კონფიდენციალურობა ჩართულია: ჰოსტის ეკრანი დამალულია. ლოკალური შეყვანა დაშვებულია"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "კონფიდენციალურობა გამორთულია: ჰოსტის ეკრანი აღდგა"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "კონფიდენციალურობა ჩართულია: ჰოსტის ეკრანი და ლოკალური შეყვანა დაცულია"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "კონფიდენციალურობა გამორთულია: ჰოსტის ეკრანი და შეყვანა აღდგა"
+
+msgid "{action} applied"
+msgstr "{action} გამოყენებულია"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: მოთხოვნა გაეგზავნა Windows სერვისს"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "კონფიდენციალურობას სხვა დისტანციური კავშირი იყენებს ან ის თავისუფლდება"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: წინა ბრძანება ჯერ კიდევ მუშავდება. სცადეთ ცოტა ხანში"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "კონფიდენციალურობის რეჟიმი ხელმისაწვდომია Pro ანგარიშით"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ჰოსტი ამას მიმდინარე გარემოში არ უჭერს მხარს"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ვერ შესრულდა: შეამოწმეთ ჰოსტის AirdeskService და Windows-ის software SAS პოლიტიკა, რომელიც სერვისებს უშვებს"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ჰოსტზე გამოყენება ვერ მოხერხდა (შეამოწმეთ ჰოსტის ჟურნალი)"
+
+msgid "Privacy mode is on"
+msgstr "კონფიდენციალურობის რეჟიმი ჩართულია"
+
+msgid "Privacy mode is off"
+msgstr "კონფიდენციალურობის რეჟიმი გამორთულია"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ბრძანების გაგზავნა ვერ მოხერხდა"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ჰოსტის მოლოდინში"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ჰოსტისგან პასუხი არ არის. შეამოწმეთ ჰოსტის განახლება/კავშირი (გამოყენება არ დადასტურებულა)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "შენახული დისპლეის რეჟიმის გამოყენება ვერ მოხერხდა; დისპლეი იხსნება მიმდინარე რეჟიმში"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "ჰოსტის დისპლეის რეჟიმის შეცვლა ვერ მოხერხდა: შეამოწმეთ მხარდაჭერილი გარჩევადობები და განახლების სიხშირეები"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "ინტერნეტ მარშრუტზე სტრიმი არის {fps} FPS და 2x ინტერპოლაციით ნაჩვენებია 240 FPS-ით."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ხელმისაწვდომია მხოლოდ ლოკალური ქსელის (LAN) კავშირზე; სტრიმინგი {fps} FPS-ით."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "ეს დისპლეი მუშაობს {hz} Hz-ზე; სტრიმინგი {fps} FPS-ით."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "დისპლეის გადართვაზე პასუხი არ მოვიდა, ამიტომ გარჩევადობის ცვლილება გაუქმდა. ხელახლა აირჩიეთ"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "კოდეკის, 4:4:4-ის ან დეკოდერის შეცვლამდე აირჩიეთ 8-bit ფერი და დაელოდეთ დადასტურებას."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "პროგრამული დეკოდერი ამ რენდერერთან მიუწვდომელია"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "რენდერერის ცვლილება ამოქმედდება ხელახლა დაკავშირების შემდეგ"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "რენდერერის {renderer} ცვლილება ამოქმედდება ხელახლა დაკავშირების შემდეგ"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "აპარატურული კოდირება მიუწვდომელია, ამიტომ კოდირება CPU-ზე გადაირთო."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "ვირტუალური დისპლეის გააქტიურება ვერ მოხერხდა. აირჩიეთ „დისპლეის დამატება“ პარამეტრები > დისპლეებში."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD დისტანციურ კომპიუტერზე დაინსტალირებული არ არის. მისი ეკრანი ჩანს GDI ჩაწერით."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "დისტანციური კომპიუტერის AirDeskVDD მიუწვდომელია. მისი ეკრანი ჩანს GDI ჩაწერით."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD დისტანციურ კომპიუტერზე დაინსტალირებული არ არის"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "დისტანციური კომპიუტერი ვირტუალურ დისპლეებს არ უჭერს მხარს"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "დისტანციურ კომპიუტერზე ვირტუალური დისპლეის შეცვლა ვერ მოხერხდა"
+
+msgid "Relative mouse mode"
+msgstr "ფარდობითი მაუსის რეჟიმი"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: აბსოლუტურ რეჟიმზე გადართვა"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (მიუწვდომელია)"
+
+msgid "Custom {size}"
+msgstr "მორგებული {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "ავტო"
+
+msgid "Default"
+msgstr "ნაგულისხმევი"
+
+msgid "Display {index}"
+msgstr "დისპლეი {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "იგზავნება ბუფერი... {percent}%"
+
+msgid "No video signal"
+msgstr "ვიდეოსიგნალი არ არის"
+
+msgid "Unlimited"
+msgstr "შეუზღუდავი"
+
+msgid "Connecting..."
+msgstr "უკავშირდება..."
+
+msgid "Host blocked this screen"
+msgstr "ჰოსტმა ეს ეკრანი დაბლოკა"
+
+msgid "The current capture path does not support local privacy"
+msgstr "ჩაწერის მიმდინარე გზა ლოკალურ კონფიდენციალურობას არ უჭერს მხარს"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "კონფიდენციალურობა თავისუფლდება. სცადეთ ცოტა ხანში"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "კონფიდენციალურობის გამოყენებას დრო ამოეწურა ან გაუქმდა"
+
+msgid "Unsupported file name: {detail}"
+msgstr "ფაილის მხარდაუჭერელი სახელი: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "გადაცემის იდენტიფიკატორის შექმნა ვერ მოხერხდა"
+
+msgid "File transfer encryption is not supported"
+msgstr "ფაილის გადაცემის დაშიფვრა მხარდაუჭერელია"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256-ის ინიციალიზაცია ვერ მოხერხდა"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 მხარდაუჭერელია"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256-ის გამოთვლა ვერ მოხერხდა"
+
+msgid "Not a valid absolute file path"
+msgstr "არასწორი აბსოლუტური ფაილის გზა"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "სიმბოლური ბმულებისა და მიბმული საქაღალდეების გადაცემა შეუძლებელია"
+
+msgid "Could not read the file"
+msgstr "ფაილის წაკითხვა ვერ მოხერხდა"
+
+msgid "The file changed during the transfer"
+msgstr "ფაილი გადაცემისას შეიცვალა"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "იგივე გადაცემა მიმდინარეობს სხვა კავშირზე"
+
+msgid "The file list is too large or empty"
+msgstr "ფაილების სია ზედმეტად დიდია ან ცარიელია"
+
+msgid "Invalid file size"
+msgstr "ფაილის არასწორი ზომა"
+
+msgid "The file is too large"
+msgstr "ფაილი ზედმეტად დიდია"
+
+msgid "Invalid file information"
+msgstr "ფაილის არასწორი ინფორმაცია"
+
+msgid "The total file size is too large"
+msgstr "ფაილების საერთო ზომა ზედმეტად დიდია"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "დუბლირებული ფაილის სახელები ან მხოლოდ რეგისტრით განსხვავებული სახელები"
+
+msgid "Invalid folder structure"
+msgstr "საქაღალდეების არასწორი სტრუქტურა"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "კავშირი დაიხურა ან ფაილის გადაცემა დაშვებული არ არის"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ფაილის გადაცემა გაუქმდა. გასაგრძელებლად ხელახლა გააგზავნეთ"
+
+msgid "Could not create a file transfer packet"
+msgstr "ფაილის გადაცემის პაკეტის შექმნა ვერ მოხერხდა"
+
+msgid "No file transfer path is available"
+msgstr "ფაილის გადაცემის გზა მიუწვდომელია"
+
+msgid "The file transfer path is not responding"
+msgstr "ფაილის გადაცემის გზა არ პასუხობს"
+
+msgid "File reception cancelled"
+msgstr "ფაილის მიღება გაუქმდა"
+
+msgid "The other PC could not save the file"
+msgstr "მეორე PC-მ ფაილის შენახვა ვერ შეძლო"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "შეწყდა მეორე PC-ისგან მიღების დადასტურების ლოდინი. გასაგრძელებლად ხელახლა გააგზავნეთ"
+
+msgid "Could not save the received file to disk"
+msgstr "მიღებული ფაილის დისკზე შენახვა ვერ მოხერხდა"
+
+msgid "The file list is nested too deeply"
+msgstr "ფაილების სია ზედმეტად ღრმადაა ჩადგმული"
+
+msgid "Invalid recovery identifier"
+msgstr "აღდგენის არასწორი იდენტიფიკატორი"
+
+msgid "The saved transfer information does not match"
+msgstr "შენახული გადაცემის ინფორმაცია არ ემთხვევა"
+
+msgid "Could not save the resume information"
+msgstr "გაგრძელების ინფორმაციის შენახვა ვერ მოხერხდა"
+
+msgid "Invalid partial file"
+msgstr "არასწორი ნაწილობრივი ფაილი"
+
+msgid "Invalid file index"
+msgstr "ფაილის არასწორი ინდექსი"
+
+msgid "The file receive position does not match"
+msgstr "ფაილის მიღების პოზიცია არ ემთხვევა"
+
+msgid "Could not open the partial file"
+msgstr "ნაწილობრივი ფაილის გახსნა ვერ მოხერხდა"
+
+msgid "Could not save the received file"
+msgstr "მიღებული ფაილის შენახვა ვერ მოხერხდა"
+
+msgid "Could not save an empty file"
+msgstr "ცარიელი ფაილის შენახვა ვერ მოხერხდა"
+
+msgid "The file did not arrive completely"
+msgstr "ფაილი სრულად არ მოვიდა"
+
+msgid "File verification failed. Send again to recover"
+msgstr "ფაილის შემოწმება ვერ მოხერხდა. აღსადგენად ხელახლა გააგზავნეთ"
+
+msgid "The file list has not been verified yet"
+msgstr "ფაილების სია ჯერ არ შემოწმებულა"
+
+msgid "Some files are incomplete"
+msgstr "ზოგიერთი ფაილი არასრულია"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "ამ PC-ზე უკვე არსებობს ფაილი, რომლის სახელიც იმავე სახელად იკითხება"
+
+msgid "Could not create the received folder"
+msgstr "მიღებული საქაღალდის შექმნა ვერ მოხერხდა"
+
+msgid "Could not publish the received file"
+msgstr "მიღებული ფაილის გამოქვეყნება ვერ მოხერხდა"
+
+msgid "Could not deliver the received files"
+msgstr "მიღებული ფაილების მიწოდება ვერ მოხერხდა"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "მიღებული ფაილების ბუფერში მოთავსება ვერ მოხერხდა"
+
+msgid "Another file transfer is in progress"
+msgstr "მიმდინარეობს სხვა ფაილის გადაცემა"
+
+msgid "The file list size or order is invalid"
+msgstr "ფაილების სიის ზომა ან რიგი არასწორია"
+
+msgid "Duplicate file list"
+msgstr "ფაილების დუბლირებული სია"
+
+msgid "Invalid restart request"
+msgstr "ხელახლა დაწყების არასწორი მოთხოვნა"
+
+msgid "Could not reset the partial file"
+msgstr "ნაწილობრივი ფაილის ჩამოყრა ვერ მოხერხდა"
+
+msgid "Invalid save confirmation position"
+msgstr "შენახვის დადასტურების არასწორი პოზიცია"
+
+msgid "Unsupported file transfer request"
+msgstr "ფაილის გადაცემის მხარდაუჭერელი მოთხოვნა"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "ფაილების მიღების რიგი სავსეა. გასაგრძელებლად ხელახლა გააგზავნეთ"
+
+msgid "Could not save the recovery identifier"
+msgstr "აღდგენის იდენტიფიკატორის შენახვა ვერ მოხერხდა"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "შენახული აღდგენის იდენტიფიკატორი არასწორია"
+
+msgid "A file transfer is already in progress"
+msgstr "ფაილის გადაცემა უკვე მიმდინარეობს"
+
+msgid "The file list is too large"
+msgstr "ფაილების სია ზედმეტად დიდია"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "მხოლოდ ჩვეულებრივი ფაილებისა და საქაღალდეების გადაცემაა შესაძლებელი"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "შესაძლებელია მაქსიმუმ 10,000 ფაილისა და საქაღალდის გადაცემა"
+
+msgid "The source folder path changed"
+msgstr "წყარო საქაღალდის გზა შეიცვალა"
+
+msgid "Unsupported source name"
+msgstr "წყაროს მხარდაუჭერელი სახელი"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "მეორე PC-მ გაგრძელების არასწორი პოზიცია შეატყობინა"
+
+msgid "Could not open the file to send"
+msgstr "გასაგზავნი ფაილის გახსნა ვერ მოხერხდა"
+
+msgid "Invalid save confirmation response"
+msgstr "შენახვის დადასტურების არასწორი პასუხი"
+
+msgid "File transfer cancelled"
+msgstr "ფაილის გადაცემა გაუქმდა"
+
+msgid "Invalid file save confirmation response"
+msgstr "ფაილის შენახვის დადასტურების არასწორი პასუხი"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "საქაღალდეების გადასაცემად ორივე PC-ზე განაახლეთ აპი უახლეს ვერსიამდე"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10-ზე მეტი ფაილია. გაგზავნამდე რეკომენდებულია მათი ZIP-ში შეკუმშვა. არჩეულია: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "შენახულია {count} ფაილი/საქაღალდე · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "იგზავნება ფაილები…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ფაილები გაიგზავნა. ძველმა ვერსიებმა შეიძლება შენახვა არ დაადასტუროს · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ფაილის გადაცემა არ დაწყებულა. შეამოწმეთ, რომ ფაილები დაკოპირებულია ჰოსტზე."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ფაილები ვერ მოიძებნა. დააკოპირეთ ფაილები ჰოსტზე და სცადეთ ხელახლა."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ჰოსტის ბუფერის წაკითხვა ვერ მოხერხდა. ხელახლა დააკოპირეთ ფაილები და სცადეთ თავიდან."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "ჰოსტმა დაკოპირებულ ფაილებზე წვდომა ვერ შეძლო. შეამოწმეთ ფაილების ნებართვები."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "აირჩიეთ მაქსიმუმ 256 ფაილი ან საქაღალდე თითო გადაცემაზე."
+
+msgid "Sign in on the host and try again."
+msgstr "შედით ჰოსტზე და სცადეთ ხელახლა."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "ჰოსტმა ფაილის გადაცემის დაწყება ვერ შეძლო. სცადეთ ხელახლა."
+
+msgid "Requested clipboard files from the host"
+msgstr "ჰოსტიდან ბუფერის ფაილები მოთხოვნილია"
+
+msgid "Could not request clipboard files"
+msgstr "ბუფერის ფაილების მოთხოვნა ვერ მოხერხდა"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "ბუფერის გაგზავნა შესაძლებელია მხოლოდ დაკავშირებულ დისტანციურ PC-ზე"
+
+msgid "The file transfer connection was closed"
+msgstr "ფაილის გადაცემის კავშირი დაიხურა"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "მეორე PC საქაღალდეების გადაცემას არ უჭერს მხარს. აირჩიეთ „ZIP-ად გაგზავნა“."
+
+msgid "Files received. Ready to paste"
+msgstr "ფაილები მიღებულია. მზადაა ჩასასმელად"
+
+msgid "Verifying received files…"
+msgstr "მოწმდება მიღებული ფაილები…"
+
+msgid "Receiving files…"
+msgstr "მიიღება ფაილები…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "დასტურდება შენახვა დისტანციურ PC-ზე… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "საქაღალდის გახსნა"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "ეკრანის ჩაწერა საჭიროებს Pro ან უფრო მაღალ გეგმას"
+
+msgid "Timed out checking the privacy connection"
+msgstr "კონფიდენციალურობის კავშირის შემოწმებას დრო ამოეწურა"
+
+msgid "Privacy mode was turned off locally"
+msgstr "კონფიდენციალურობის რეჟიმი ლოკალურად გამოირთო"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "კონფიდენციალურობის ეკრანის საფარის გამოყენება ვერ მოხერხდა. Windows-ის შეცდომა: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "ვერ დადასტურდა, რომ კონფიდენციალურობის ეკრანის საფარი მოიხსნა"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "ვერ დადასტურდა, რომ კონფიდენციალურობის ეკრანის საფარი მოიხსნა: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "კონფიდენციალურობის რეჟიმი ხელმისაწვდომია Windows სერვისით გაზიარებისას"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ეს ჰოსტის ოპერაციული სისტემა ლოკალური ეკრანის კონფიდენციალურობას არ უჭერს მხარს"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "კონფიდენციალურობის კავშირს ვადა გაუვიდა, ამიტომ ეკრანის საფარი მოიხსნა"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "კონფიდენციალურობა გამოირთო, რადგან ეკრანის საფარის ჩაწერიდან გამორიცხვა ვერ მოხერხდა"
+
+msgid "No monitor is available for the screen cover"
+msgstr "ეკრანის საფარისთვის მონიტორი მიუწვდომელია"
+
+msgid "Could not create the screen cover window"
+msgstr "ეკრანის საფარის ფანჯრის შექმნა ვერ მოხერხდა"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "შესვლის სესია შეიცვალა, ამიტომ ეკრანის საფარი მოიხსნა"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "მონიტორების კონფიგურაცია შეიცვალა, ამიტომ ეკრანის საფარი მოიხსნა"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk-ის კონფიდენციალურობის რეჟიმი\nდამალულია მხოლოდ ეკრანი · კლავიატურითა და მაუსით შეყვანა დაშვებულია\nგამოსართავად: გამორთეთ კონფიდენციალურობის რეჟიმი დისტანციურ ხელსაწყოთა ზოლში"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del ხელმისაწვდომია მხოლოდ იმ ჰოსტებზე, რომლებსაც AirdeskService ფლობს"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows-ის software SAS პოლიტიკამ სერვისები უნდა დაუშვას"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del მხარდაჭერილია მხოლოდ Windows სერვისის ჰოსტებზე"
+
+msgid "Allow remote file access"
+msgstr "ფაილებზე დისტანციური წვდომის დაშვება"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk-მა ვერ მიიღო წვდომა: {folders}. დაუშვით ეს საქაღალდეები System Settings → Privacy & Security → Files & Folders-ში. ტერმინალზე წვდომა ჩართული რჩება; ფაილების დათვალიერებასა და ბრძანებებს მხოლოდ თქვენ მიერ დაშვებული მდებარეობების გამოყენება შეუძლია. სხვა დაცული მდებარეობებისთვის Full Disk Access არასავალდებულოა და თავად უნდა ჩართოთ System Settings-ში."
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders პარამეტრები"
+
+msgid "Later"
+msgstr "მოგვიანებით"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access პარამეტრები"
+
+msgid "Permission needed for file transfer"
+msgstr "ფაილების გადაცემისთვის საჭიროა ნებართვა"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk ფაილებს აგზავნის და იღებს თქვენი Downloads საქაღალდის მეშვეობით (Downloads/AirDesk). დაუშვით AirDesk-ისთვის Downloads System Settings → Privacy & Security → Files & Folders-ში."
+
+msgid "Open settings"
+msgstr "პარამეტრების გახსნა"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "შეატყობინეთ ეს კოდი, ჩაშლილი ეტაპი და დეტალური მიზეზი."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "გადაამოწმეთ შესვლის მონაცემები და ხელახლა შედით."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "გადაამოწმეთ ჰოსტის წვდომის, დონისა და დადასტურების პარამეტრები მის მფლობელთან."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "შეამოწმეთ API პასუხი და AirDesk სერვერთან კავშირი, შემდეგ სცადეთ ხელახლა."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "განაახლეთ კომპიუტერების სია და შეამოწმეთ, რომ ჰოსტი ონლაინაა და გაზიარება ჩართული აქვს."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "სთხოვეთ ჰოსტის მფლობელს, შეამოწმოს კავშირის მოთხოვნა და სცადოს ხელახლა."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "სცადეთ ხელახლა, როცა ჰოსტის მფლობელი მოთხოვნის დასადასტურებლად ხელმისაწვდომი იქნება."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "ჩაინიშნეთ პასუხის მიზეზი და შეამოწმეთ, რომ აპისა და სერვერის ვერსიები თავსებადია."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "გახსენით ელფოსტით მიღებული დადასტურების ბმული ამ კომპიუტერზე იმავე ქსელიდან, შემდეგ ხელახლა შედით. ბმული მოქმედებს 15 წუთის განმავლობაში."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "დადასტურების ელფოსტის გაგზავნა ვერ მოხერხდა. ცოტა ხანში ხელახლა შედით."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "სხვა კომპიუტერებთან დასაკავშირებლად ამ კომპიუტერზე ხელახლა შედით. შემომავალი კავშირები ხელმისაწვდომი რჩება."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "თქვენი შესვლის ვადა ამოიწურა. ხელახლა შედით."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "შეამოწმეთ ამ კომპიუტერის თარიღი და დრო, დაასინქრონეთ სისტემის საათი, შემდეგ სცადეთ ხელახლა."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "შეამოწმეთ LAN აღმოჩენა და STUN/NAT დაკვირვებები ორივე PC-ზე. მხოლოდ STUN-ის ჩაშლა არ ამტკიცებს, რომ UDP დაბლოკილია."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "შეამოწმეთ ჰოსტი, მარშრუტი და აპის UDP ფაიერვოლის წესები ორივე PC-ზე."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "პირდაპირი UDP კავშირის მცდელობას punch პრობების შემდეგ დრო ამოეწურა. სცადეთ ხელახლა და შეადარეთ ორივე მოწყობილობის კავშირის ჟურნალები და ქსელის პარამეტრები. დროის ამოწურვა არ მიუთითებს მიზეზს ან პასუხისმგებელ მოწყობილობას."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "შეამოწმეთ ორივე მხარის handshake-ისა და იდენტობის ჟურნალები, შემდეგ სცადეთ ხელახლა."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "შეამოწმეთ ჰოსტის იდენტობა და სესიის ავტორიზაცია. არ გვერდი აუაროთ სერტიფიკატის შემოწმებას."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "შეამოწმეთ, რომელი ლოკალური პროცესი ფლობს მოთხოვნილ UDP პორტს, და სცადეთ ხელახლა ხელმისაწვდომი პორტით."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "შეამოწმეთ, შეწყდა თუ არა ჰოსტი ან შეიცვალა რომელიმე ქსელი, შემდეგ ხელახლა დაუკავშირდით."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "დისტანციური სესიის ავტორიზაციას ვადა გაუვიდა ან გაუქმდა. წვდომის ხელახლა დასადასტურებლად თავიდან დაუკავშირდით."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "შეამოწმეთ კლიენტის GPU დრაივერი და რენდერერის ბექენდი დეტალურ მიზეზში."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "შეამოწმეთ კლიენტის კოდეკის გარემო და GPU მხარდაჭერა; სცადეთ მხარდაჭერილი კოდეკი და პიქსელის ფორმატი."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "ჰოსტზე შეამოწმეთ არჩეული დისპლეი, ეკრანის ჩაწერის ნებართვა და ჩაწერის ბექენდი."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "შეამოწმეთ ჰოსტის ენკოდერის გარემო და დრაივერი; სცადეთ ხელახლა მხარდაჭერილი გარჩევადობით, კოდეკითა და HDR პარამეტრებით."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "შეამოწმეთ ჰოსტის VDD დრაივერი, დისპლეების ტოპოლოგია და ADD/SELECT დადასტურება."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "შეადარეთ ჰოსტის ჩაწერის/კოდირების/გაგზავნის მთვლელები კლიენტის მიღების მთვლელებს."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "შეამოწმეთ პაკეტების დანაკარგი, კადრის აწყობა და მოძველებული კადრების მთვლელები კლიენტზე."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "შეადარეთ აწყობილი და დეკოდირებული კადრების მთვლელები და შეამოწმეთ დეკოდერის შეცდომა."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "შეამოწმეთ დარენდერებული კადრების მთვლელები, კლიენტის ფანჯარა და GPU გამოტანის შეცდომები."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "შეამოწმეთ აუდიო მოწყობილობის არჩევა, ნებართვები და ჩაწერის/დაკვრის შეცდომა."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "შეამოწმეთ შეყვანის ნებართვები და ჰოსტის ინტერაქტიული შეყვანის დამხმარე."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "შეამოწმეთ ჰოსტის ViGEmBus დრაივერი და ვირტუალური კონტროლერის დაკავშირების შედეგი."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "ოპერაციული სისტემის პარამეტრებში გაეცით მიზეზში მითითებული ნებართვა, შემდეგ სცადეთ ხელახლა."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "შეამოწმეთ, რომ დაინსტალირებული გამშვები ფაილი და გარემოს ფაილები ხელმისაწვდომია."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "შეაგროვეთ შვილობილი პროცესის ჟურნალი და ავარიის ანგარიში; ბოლო ეტაპი მხოლოდ დაკვირვებაა."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "შეამოწმეთ ბოლო ეტაპი და მისი მთვლელები; ხელახლა ცდამდე შეამოწმეთ შვილობილი პროცესი."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "შეამოწმეთ პარამეტრის მნიშვნელობა, მოწყობილობის მხარდაჭერა და ჰოსტის დადასტურება."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "შეამოწმეთ მეხსიერების ადგილი და AirDesk-ის მდგომარეობის საქაღალდეზე წვდომა."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "შეამოწმეთ ჰოსტის სერვისის/პროცესის ჟურნალი და გაშვების ჩაშლილი კომპონენტი."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "ეტაპი არ შეტყობინებულა"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "დისტანციური ფანჯრის გაშვება"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "შესვლის შემოწმება"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "ჰოსტის ძებნა"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "ქსელის მარშრუტის აღმოჩენა"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "სერვერის სესიის ავტორიზაცია"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "ჰოსტის თანხმობა"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "ჰოსტის იდენტობის შემოწმება"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "პირდაპირი UDP კავშირი / უსაფრთხო handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "დისტანციური ფანჯრის ინიციალიზაცია"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "ვიდეოდეკოდერის ინიციალიზაცია"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "აუდიოს ინიციალიზაცია"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "შეყვანის ინიციალიზაცია"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "ვირტუალური დისპლეის არჩევა"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "პირველი ვიდეოპაკეტი"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "ვიდეოკადრის ხელახლა აწყობა"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "პირველი დეკოდირებული კადრი"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "პირველი კადრის ჩვენება"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "სტრიმინგი"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "ჟურნალების გასაგზავნად საჭიროა HTTPS API მისამართი. შეამოწმეთ სერვერის კონფიგურაცია."
+
+msgid "Check your sign-in and try again."
+msgstr "შეამოწმეთ შესვლა და სცადეთ ხელახლა."
+
+msgid "Too many reports. Please try again later."
+msgstr "ზედმეტად ბევრი ანგარიში. სცადეთ მოგვიანებით."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "ასატვირთი ზედმეტად დიდია. დახურეთ ეს ფანჯარა და მოამზადეთ ახალი ანგარიში."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "სერვერმა ამ ანგარიშის ან თანხმობის ვერსია ვერ შეამოწმა. განაახლეთ აპი და სცადეთ ხელახლა."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ამ სერვერზე ჟურნალების გაგზავნა მიუწვდომელია. სცადეთ მოგვიანებით."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "მიწოდების დადასტურება ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა. ანგარიში შეიძლება უკვე მივიდა."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "აპის ჟურნალები ვერ მოიძებნა. გაიმეორეთ პრობლემა და ხელახლა გახსენით ეს ფანჯარა."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "ჟურნალების მომზადება ვერ მოხერხდა. დახურეთ ეს ფანჯარა და სცადეთ ხელახლა."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "ბრაუზერის გახსნა ვერ მოხერხდა. ეწვიეთ {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "აღწერა 1,000 UTF-8 ბაიტის ფარგლებში შეინახეთ."
+
+msgid "Logs exceed the upload limit."
+msgstr "ჟურნალები ატვირთვის ლიმიტს აღემატება."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "მხარდაჭერის მონაცემების შენახვა ვერ მოხერხდა.\n\nგადაიტანეთ პორტატული ფაილი ჩვეულებრივ ჩაწერად საქაღალდეში, მაგალითად სამუშაო მაგიდაზე, და ხელახლა გაუშვით. თუ პრობლემა გაგრძელდა, მხარდაჭერას მიაწოდეთ ქვემოთ მოცემული გასვლის კოდი."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support ამ საქაღალდიდან უკვე გაშვებულია.\n\nდაუბრუნდით მის ღია ფანჯარას. გადასატვირთად ჯერ ამ ფანჯრიდან დახურეთ არსებული პროგრამა და შემდეგ ხელახლა გაუშვით."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support-ში მოულოდნელი შეცდომა მოხდა.\n\nდახურეთ ეს ფანჯარა და ხელახლა გაუშვით AirDesk Support. თუ პრობლემა გაგრძელდა, მხარდაჭერას მიაწოდეთ ქვემოთ მოცემული გასვლის კოდი."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support-ის გაშვება ვერ მოხერხდა.\n\nდახურეთ ეს ფანჯარა, ოფიციალური ვებსაიტიდან ხელახლა ჩამოტვირთეთ პორტატული ფაილი და გაუშვით. თუ პრობლემა გაგრძელდა, მხარდაჭერას მიაწოდეთ ქვემოთ მოცემული გასვლის კოდი."
+
+msgid "Exit code: {code}"
+msgstr "გასვლის კოდი: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "ჰოსტთან კავშირი დასრულდა"
+
+msgid "Product feature approval is turned off."
+msgstr "პროდუქტის ფუნქციის დადასტურება გამორთულია."
+
+msgid "Ad · {sponsor}"
+msgstr "რეკლამა · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "გაიგეთ მეტი  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · რეკლამა"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "შეიყვანეთ 9-ნიშნა AirDesk ნომერი."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "ნომერი ვერ მოიძებნა ან დაკავშირების ნებართვა არ გაქვთ."
+
+msgid "Computer not found."
+msgstr "კომპიუტერი ვერ მოიძებნა."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "ჰოსტი ამ კადრების სიხშირით ვიდეოს ვერ აგზავნის; მიმდინარე სიხშირე რჩება"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "ჰოსტი მოთხოვნილი კადრების სიხშირით ვიდეოს ვერ აგზავნის; გამოიყენება უფრო დაბალი სიხშირე"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "ამ კადრების სიხშირეს ყველა მაყურებელისთვის Pro სჭირდება; მიმდინარე სიხშირე რჩება"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk-ის დაშვება"
+
+msgid "Drag AirDesk into the list"
+msgstr "გადაათრიეთ AirDesk სიაში"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "ჩააგდეთ ხატულა System Settings-ის აპების სიაში, შემდეგ ჩართეთ მისი გადამრთველი."
+
+msgid "More options"
+msgstr "მეტი ვარიანტი"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "ავტო ირჩევს კოდეკს, რომელსაც ორივე მოწყობილობა აპარატურულად უჭერს მხარს: HEVC, შემდეგ AV1, შემდეგ H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "ავტო"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "გამორთ.: დისპლეის განახლება სტრიმის FPS-ის მინიმუმ 2x უნდა იყოს"
+
+msgid "Off: video is larger than 1080p"
+msgstr "გამორთ.: ვიდეო 1080p-ზე დიდია"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "გამორთ.: საჭიროა 8-bit SDR ვიდეო"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "გამორთ.: სტრიმის FPS უნდა იყოს 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "გამორთ.: დისპლეის საათი მიუწვდომელია"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "დისტანციური PC გადადის შესულ სამუშაო მაგიდაზე. ხელახლა უკავშირდება..."
+
+msgid "Up to 4× stream FPS"
+msgstr "სტრიმის FPS-ის 4×-მდე"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ან ნაკლები · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "გამორთ.: ვიდეო 4K-ზე დიდია"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "იყენებს LS1-ს, სანამ დრაივერი არ მიიღებს"
+
+msgid "Not allowed on this computer:"
+msgstr "ამ კომპიუტერზე დაუშვებელია:"
+
+msgid "keyboard and mouse"
+msgstr "კლავიატურა და მაუსი"
+
+msgid "audio"
+msgstr "აუდიო"
+
+msgid "clipboard"
+msgstr "ბუფერი"
+
+msgid "file transfer"
+msgstr "ფაილების გადაცემა"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ზოგიერთი ელემენტის წაშლა ვერ მოხერხდა. დარჩენილის სანახავად განაახლეთ."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "ელემენტის წაშლა ვერ მოხერხდა. შეიძლება ის სხვა პროგრამაში იყოს გახსნილი."
+
+msgid "This folder has too many items for this action."
+msgstr "ამ საქაღალდეში ამ მოქმედებისთვის ზედმეტად ბევრი ელემენტია."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "ამ მოქმედების გამოსაყენებლად ჰოსტზე განაახლეთ AirDesk."
+
+msgid "This file is not text and cannot be edited."
+msgstr "ეს ფაილი ტექსტი არ არის და მისი რედაქტირება შეუძლებელია."
+
+msgid "This file's text encoding is not supported."
+msgstr "ამ ფაილის ტექსტის კოდირება მხარდაუჭერელია."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB-ზე დიდი ფაილების რედაქტირება შეუძლებელია."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "ზოგიერთი სიმბოლოს შენახვა ამ ფაილის კოდირებით შეუძლებელია."
+
+msgid "Choose a file."
+msgstr "აირჩიეთ ფაილი."
+
+msgid "Deleting…"
+msgstr "იშლება…"
+
+msgid "Deleted"
+msgstr "წაიშალა"
+
+msgid "Deleted {count} items"
+msgstr "წაიშალა {count} ელემენტი"
+
+msgid "Duplicating…"
+msgstr "დუბლირდება…"
+
+msgid "Duplicated as {name}"
+msgstr "დუბლირდა სახელით {name}"
+
+msgid "Opening…"
+msgstr "იხსნება…"
+
+msgid "Saving…"
+msgstr "ინახება…"
+
+msgid "Saved"
+msgstr "შენახულია"
+
+msgid "Another file operation is running."
+msgstr "მიმდინარეობს სხვა ოპერაცია ფაილებზე."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "ხაზი {line}/{lines}, სვეტი {column}"
+
+msgid "The cut buffer is empty"
+msgstr "ამოჭრის ბუფერი ცარიელია"
+
+msgid "Nothing to undo"
+msgstr "გასაუქმებელი არაფერია"
+
+msgid "Nothing to redo"
+msgstr "გასამეორებელი არაფერია"
+
+msgid "Not found"
+msgstr "ვერ მოიძებნა"
+
+msgid "Replaced {count} occurrences"
+msgstr "ჩანაცვლდა {count} შემთხვევა"
+
+msgid "Enter a line number"
+msgstr "შეიყვანეთ ხაზის ნომერი"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "გასაგზავნად ფაილები ჩააგდეთ დისტანციური კომპიუტერის პანელზე."
+
+msgid "Remote computer"
+msgstr "დისტანციური კომპიუტერი"
+
+msgid "This computer"
+msgstr "ეს კომპიუტერი"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "ადმინისტრატორის ნებართვა უარყოფილია. გაღვიძების პარამეტრები არ შეცვლილა."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ჯერ კიდევ იყენებს გაღვიძების პარამეტრებს. ცოტა ხანში ხელახლა შეამოწმეთ."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "გაღვიძების პარამეტრების შეცვლა ვერ მოხერხდა. სცადეთ ხელახლა ან ჩართეთ Device Manager-ში."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "ადმინისტრატორის ნებართვა უარყოფილია. სერვისი არ შეცვლილა."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "ნებართვა უარყოფილია. შესვლისას გაშვება არ შეცვლილა."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk სერვისის ინსტალაცია ვერ მოხერხდა. სცადეთ ხელახლა ან ხელახლა დააინსტალირეთ AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk სერვისის წაშლა ვერ მოხერხდა. სცადეთ ხელახლა."
+
+msgid "Could not change start on login."
+msgstr "შესვლისას გაშვების შეცვლა ვერ მოხერხდა."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk სერვისი დაინსტალირდა"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk სერვისი წაიშალა"
+
+msgid "Start on login turned on"
+msgstr "შესვლისას გაშვება ჩაირთო"
+
+msgid "Start on login turned off"
+msgstr "შესვლისას გაშვება გამოირთო"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows-ის ადმინისტრატორის ნებართვა უარყოფილია, ამიტომ განახლება არ დაინსტალირდა. AirDesk აღარ იკითხავს, სანამ „ხელახლა ცდას“ არ აირჩევთ ან AirDesk-ს არ გადატვირთავთ."
+
+msgid "This computer is already online."
+msgstr "ეს კომპიუტერი უკვე ონლაინაა."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "გაღვიძების მოთხოვნა მიეწოდა AirDesk მოწყობილობას. ჩართვის შემდეგ შეამოწმეთ კომპიუტერის სტატუსი."
+
+msgid "Last device activity"
+msgstr "მოწყობილობის ბოლო აქტივობა"
+
+msgid "Remote boot"
+msgstr "დისტანციური ჩართვა"
+
+msgid "Unknown"
+msgstr "უცნობია"
+
+msgid "{ext} file"
+msgstr "{ext} ფაილი"
+
+msgid "{count} items"
+msgstr "{count} ელემენტი"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ფაილი და {folders} საქაღალდე. საერთო ზომა: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "დისტანციურმა კომპიუტერმა ამ საქაღალდეზე წვდომა დაბლოკა. Mac-ზე დაუშვით AirDesk იმ კომპიუტერის System Settings → Privacy & Security → Files & Folders-ში (ან Full Disk Access)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS-მა ამ საქაღალდეზე წვდომა დაბლოკა. დაუშვით AirDesk System Settings → Privacy & Security → Files & Folders-ში (ან Full Disk Access), შემდეგ განაახლეთ."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ამ კომპიუტერზე ამ საქაღალდეზე წვდომა უარყოფილია."
+
+msgid "CCTV view"
+msgstr "CCTV ხედი"
+
+msgid "Exit CCTV view"
+msgstr "CCTV ხედიდან გასვლა"
+
+msgid "{count} computers"
+msgstr "{count} კომპიუტერი"
+
+msgid "USB sharing service unavailable."
+msgstr "USB გაზიარების სერვისი მიუწვდომელია."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "შეამოწმეთ USB/IP ექსპორტერი ამ PC-ზე."
+
+msgid "No USB devices are shared on this PC."
+msgstr "ამ PC-ზე USB მოწყობილობები გაზიარებული არ არის."
+
+msgid "Share a device, then search again."
+msgstr "გააზიარეთ მოწყობილობა, შემდეგ ხელახლა მოძებნეთ."
+
+msgid "Shared on this PC"
+msgstr "გაზიარებულია ამ PC-ზე"
+
+msgid "Shared on the remote PC"
+msgstr "გაზიარებულია დისტანციურ PC-ზე"
+
+msgid "Send to remote"
+msgstr "დისტანციურზე გაგზავნა"
+
+msgid "Use on this PC"
+msgstr "ამ PC-ზე გამოყენება"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "დისტანციური USB-ის მიღება მიუწვდომელია."
+
+msgid "Searching the remote PC…"
+msgstr "ძებნა დისტანციურ PC-ზე…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "დისტანციური USB გაზიარება მიუწვდომელია."
+
+msgid "Search to check the remote PC."
+msgstr "დისტანციური PC-ის შესამოწმებლად მოძებნეთ."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "დისტანციურ PC-ზე USB მოწყობილობები გაზიარებული არ არის."
+
+msgid "Other USB devices on this PC"
+msgstr "სხვა USB მოწყობილობები ამ PC-ზე"
+
+msgid "This PC"
+msgstr "ეს PC"
+
+msgid "Remote PC"
+msgstr "დისტანციური PC"
+
+msgid "Searching this PC…"
+msgstr "ძებნა ამ PC-ზე…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "სხვა USB მოწყობილობები დისტანციურ PC-ზე"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "განბლოკეთ Windows-ის სამუშაო მაგიდა დისტანციურ PC-ზე."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "დისტანციურ USB-ს სჭირდება შეყვანისა და ფაილების გადაცემის ნებართვები."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "დისტანციური PC USB მოწყობილობების აღმოჩენას არ უჭერს მხარს."
+
+msgid "Remote USB search timed out."
+msgstr "დისტანციური USB ძებნის დრო ამოიწურა."
+
+msgid "Remote USB search failed."
+msgstr "დისტანციური USB ძებნა ვერ მოხერხდა."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "დაკავშირებულ მოწყობილობებს დისტანციურ PC-ზე უფრო ახალი AirDesk სჭირდება."
+
+msgid "Share a device locally to send it."
+msgstr "გასაგზავნად გააზიარეთ მოწყობილობა ლოკალურად."
+
+msgid "{count} more USB devices"
+msgstr "კიდევ {count} USB მოწყობილობა"
+
+msgid "USB devices"
+msgstr "USB მოწყობილობები"
+
+msgid "USB device"
+msgstr "USB მოწყობილობა"
+
+msgid "Refresh"
+msgstr "განახლება"
+
+msgid "Forwarding"
+msgstr "გადამისამართება"
+
+msgid "Release device"
+msgstr "მოწყობილობის გათავისუფლება"
+
+msgid "This PC → Remote PC"
+msgstr "ეს PC → დისტანციური PC"
+
+msgid "Remote PC → This PC"
+msgstr "დისტანციური PC → ეს PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "ამ PC-ზე USB მოწყობილობების შესამოწმებლად განაახლეთ."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "დისტანციურ PC-ზე USB მოწყობილობების შესამოწმებლად განაახლეთ."
+
+msgid "Share a device, then refresh."
+msgstr "გააზიარეთ მოწყობილობა, შემდეგ განაახლეთ."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "თუ არ არის, ამ PC-ზე დააინსტალირეთ USB/IP."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "თუ არ არის, დისტანციურ PC-ზე დააინსტალირეთ USB/IP."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "პარამეტრები → ჰოსტინგი → USB/IP-ის ინსტალაცია"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "დროებითი გაზიარების ჩასართავად ამ PC-ზე შეამოწმეთ USB/IP: პარამეტრები → ჰოსტინგი."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "მიმღებ PC-ს სჭირდება USB/IP."
+
+msgid "Share and send"
+msgstr "გაზიარება და გაგზავნა"
+
+msgid "Not shared"
+msgstr "არ არის გაზიარებული"
+
+msgid "Preparing USB device…"
+msgstr "მზადდება USB მოწყობილობა…"
+
+msgid "Reconnect this session"
+msgstr "ხელახლა დააკავშირეთ ეს სესია"
+
+msgid "Reconnecting"
+msgstr "ხელახლა უკავშირდება"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "სთხოვეთ მფლობელს გააზიაროს დისტანციურ PC-ზე."
+
+msgid "USB permissions required."
+msgstr "საჭიროა USB ნებართვები."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "შეყვანა, კლავიატურა, მაუსი და ფაილების გადაცემა"
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid "Send as mic"
+msgstr "მიკროფონად გაგზავნა"
+
+msgid "The whole USB device moves."
+msgstr "გადაადგილდება მთელი USB მოწყობილობა."
+
+msgid "Sets the remote default input."
+msgstr "აყენებს დისტანციურ ნაგულისხმევ შეყვანას."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB მიკროფონი დაკავშირდა დისტანციურ ნაგულისხმევ შეყვანად."
+
+msgid "Share microphone"
+msgstr "მიკროფონის გაზიარება"
+
+msgid "Stop sharing microphone"
+msgstr "მიკროფონის გაზიარების შეწყვეტა"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "ეს მიკროფონი ზიარდება დისტანციურ PC-სთან."
+
+msgid "Microphone sharing stopped."
+msgstr "მიკროფონის გაზიარება შეწყდა."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "შეამოწმეთ მიკროფონის მიღება ჰოსტზე. Windows-ს სჭირდება AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "მიკროფონის გასაზიარებლად ჰოსტზე განაახლეთ AirDesk."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "მიკროფონის გაზიარებას სჭირდება აუდიოს ნებართვა."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "შეამოწმეთ მიკროფონი და მისი კონფიდენციალურობის ნებართვები."
+
+msgid "Checking the remote microphone…"
+msgstr "მოწმდება დისტანციური მიკროფონი…"
+
+msgid "Host microphone unavailable"
+msgstr "ჰოსტის მიკროფონი მიუწვდომელია"
+
+msgid "Host microphone ready"
+msgstr "ჰოსტის მიკროფონი მზადაა"
+
+msgid "USB audio"
+msgstr "USB აუდიო"
+
+msgid "USB/IP setup required"
+msgstr "საჭიროა USB/IP-ის გამართვა"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "აირჩიეთ მოწყობილობა ამ PC-ზე USB/IP-ის გასამართად."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "გაიმართოს USB/IP და გაზიარდეს ეს მოწყობილობა?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk გახსნის USB/IP-ის გამართვას ადმინისტრატორის თანხმობით, შემდეგ გააზიარებს ამ მოწყობილობას. გამართვამ შეიძლება გადატვირთოს USB ჰაბები და გაზიარების სერვისი მოთხოვნით გაშვებაზე გადაიყვანოს."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "ყველა აუდიო ფუნქცია ერთად გადაადგილდება. თუ მიკროფონი ავტომატურად არ აირჩა, აირჩიეთ ის დისტანციურ PC-ზე: Sound → Input."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB გაზიარება სრულდება ამ სესიის გათიშვისას. დისტანციურად გამოყენებისას მოწყობილობა ლოკალურად მიუწვდომელია."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB აუდიო დაკავშირდა. აირჩიეთ მიკროფონი დისტანციურ PC-ზე: Sound → Input."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk-მა usbipd-win 5.3.0 ვერ შეამოწმა. გადაამოწმეთ მისი ვერსია, ხელმოწერა და ინსტალაციის საქაღალდე."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP-ის გამართვის დასასრულებლად გადატვირთეთ Windows."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control-მა USB/IP-ის გამართვა დაბლოკა. დაუკავშირდით ადმინისტრატორს."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP-ის გამართვა ვერ მოხერხდა. შეამოწმეთ USB/IP: პარამეტრები → ჰოსტინგი."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "დროებითი USB გაზიარება კვლავ გამორთულია. დახურეთ სხვა USB/IP კავშირები და შეამოწმეთ სერვისისა და ფაიერვოლის პარამეტრები."
+
+msgid "Device"
+msgstr "მოწყობილობა"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "ეს მოწყობილობა სესიის დასრულების შემდეგაც გაზიარებული დარჩება. სხვა კომპიუტერებს, რომლებსაც USB/IP სერვისთან დაკავშირება შეუძლიათ, ასევე შეეძლებათ მასზე წვდომა. დისტანციურად გამოყენებისას მოწყობილობა ლოკალურად მიუწვდომელია."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "გაზიარების შესაწყვეტად შეამოწმეთ bus ID ბრძანებით usbipd list და ადმინისტრატორის სახელით შეასრულეთ ეს ბრძანება:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB გაზიარება გაუქმდა."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB მოწყობილობა შეიცვალა. განაახლეთ სია და სცადეთ ხელახლა."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB გაზიარება ვერ მოხერხდა. შეამოწმეთ USB/IP სერვისი და განაახლეთ სია."
+
+msgid "This USB device is already in use"
+msgstr "ეს USB მოწყობილობა უკვე გამოიყენება"
+
+msgid "The host USB connection limit was reached"
+msgstr "ჰოსტის USB კავშირების ლიმიტი ამოწურულია"
+
+msgid "This USB session is already open"
+msgstr "ეს USB სესია უკვე ღიაა"
+
+msgid "The USB device check timed out"
+msgstr "USB მოწყობილობის შემოწმების დრო ამოიწურა"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP მოწყობილობის შემოწმების დაწყება ვერ მოხერხდა"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "შეამოწმეთ USB/IP მიმღებ PC-ზე და განაახლეთ სია."
+
+msgid "USB device connection stopped"
+msgstr "USB მოწყობილობის კავშირი შეწყდა"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB მოწყობილობასთან ხელახლა დაკავშირება ვერ მოხერხდა. განაახლეთ სია და სცადეთ ხელახლა."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB გაზიარების მოთხოვნა"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "გადახედეთ მოთხოვნას AirDesk-ის მთავარ ფანჯარაში."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · საჭიროა მიკროფონის გამართვა"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "მიკროფონის აუდიოს მისაღებად AirDesk-ის მთავარი ფანჯრიდან დააინსტალირეთ USB/IP დრაივერი."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP მიმღები დრაივერი არ არის"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB მოწყობილობების მისაღებად გახსენით AirDesk-ის მთავარი ფანჯარა და დააინსტალირეთ დრაივერი."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB გაზიარება"
+
+msgid "The USB share request was not approved."
+msgstr "USB გაზიარების მოთხოვნა არ დადასტურდა."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "დისტანციური USB მოწყობილობის დაკავშირება ვერ მოხერხდა. შეამოწმეთ USB მენიუ AirDesk-ში."
+
+msgid "USB device connection requested"
+msgstr "მოთხოვნილია USB მოწყობილობის დაკავშირება"
+
+msgid "USB device disconnected"
+msgstr "USB მოწყობილობა გაითიშა"
+
+msgid "USB device connected"
+msgstr "USB მოწყობილობა დაკავშირდა"
+
+msgid "USB device connection timed out"
+msgstr "USB მოწყობილობის დაკავშირების დრო ამოიწურა"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "სხვა მოწყობილობის დასაკავშირებლად გათიშეთ არსებული USB მოწყობილობა"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ხელახლა მოძებნეთ; ეს USB მოწყობილობა ამ ID-ით აღარ არის გაზიარებული"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP საჭიროებს Pro წევრობას და კლავიატურის, მაუსისა და ფაილების გადაცემის ჩართულ ნებართვებს"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP ექსპორტს სჭირდება აქტიური Windows სამუშაო მაგიდა"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP ექსპორტი აღარ არის ხელმისაწვდომი"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP მზად არ არის"
+
+msgid "This USB device is already connected or connecting"
+msgstr "ეს USB მოწყობილობა უკვე დაკავშირებულია ან უკავშირდება"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "დაელოდეთ წინა USB მოწყობილობის გათიშვის დასრულებას"
+
+msgid "Administrator permission was declined."
+msgstr "ადმინისტრატორის ნებართვა უარყოფილია."
+
+msgid "Unable to identify the receiving PC."
+msgstr "მიმღები PC-ის იდენტიფიცირება ვერ ხერხდება."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "გაზიარება შეიძლება კვლავ ჩართული იყოს. შეამოწმეთ USB მოწყობილობების სია."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "გადამისამართება გაუქმდა. შეამოწმეთ, კვლავ ჩართულია თუ არა USB გაზიარება."
+
+msgid "Remote volume"
+msgstr "დისტანციური ხმის სიმაღლე"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "ზემოთ გადახვევა"
+
+msgid "Scroll down"
+msgstr "ქვემოთ გადახვევა"
+
+msgid "Menu"
+msgstr "მენიუ"
+
+msgid "Show"
+msgstr "ჩვენება"
+
+msgid "Absolute mouse mode"
+msgstr "აბსოლუტური მაუსის რეჟიმი"
+
+msgid "Automatic"
+msgstr "ავტომატური"
+
+msgid "Exit fullscreen"
+msgstr "სრული ეკრანიდან გასვლა"
+
+msgid "Hide log"
+msgstr "ჟურნალის დამალვა"
+
+msgid "Hide toolbar"
+msgstr "ხელსაწყოთა ზოლის დამალვა"
+
+msgid "Keyboard and navigation"
+msgstr "კლავიატურა და ნავიგაცია"
+
+msgid "Next"
+msgstr "შემდეგი"
+
+msgid "Previous"
+msgstr "წინა"
+
+msgid "Recent apps"
+msgstr "ბოლო აპები"
+
+msgid "Refresh Android screen"
+msgstr "Android ეკრანის განახლება"
+
+msgid "Show all windows"
+msgstr "ყველა ფანჯრის ჩვენება"
+
+msgid "Source size"
+msgstr "წყაროს ზომა"
+
+msgid "Stream resolution"
+msgstr "სტრიმის გარჩევადობა"
+
+msgid "Host video total"
+msgstr "ჰოსტის ვიდეო სულ"
+
+msgid "Host capture"
+msgstr "ჰოსტის ჩაწერა"
+
+msgid "Host encode"
+msgstr "ჰოსტის კოდირება"
+
+msgid "Host video frame time"
+msgstr "ჰოსტის ვიდეოკადრის დრო"
+
+msgid "Client video total"
+msgstr "კლიენტის ვიდეო სულ"
+
+msgid "Client decode"
+msgstr "კლიენტის დეკოდირება"
+
+msgid "Client video frame time"
+msgstr "კლიენტის ვიდეოკადრის დრო"
+
+msgid "Network latency"
+msgstr "ქსელის დაყოვნება"
+
+msgid "Host audio total"
+msgstr "ჰოსტის აუდიო სულ"
+
+msgid "Host audio encode"
+msgstr "ჰოსტის აუდიოს კოდირება"
+
+msgid "Host audio frame time"
+msgstr "ჰოსტის აუდიო კადრის დრო"
+
+msgid "Client audio total"
+msgstr "კლიენტის აუდიო სულ"
+
+msgid "Client audio decode"
+msgstr "კლიენტის აუდიოს დეკოდირება"
+
+msgid "Client audio frame time"
+msgstr "კლიენტის აუდიო კადრის დრო"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk პაკეტების მეტრიკები"
+
+msgid "Request PDF printing"
+msgstr "PDF ბეჭდვის მოთხოვნა"
+
+msgid "Select a PDF to print on {host}"
+msgstr "აირჩიეთ PDF, რომელიც დაიბეჭდება {host}-ზე"
+
+msgid "Send to remote printer"
+msgstr "დისტანციურ პრინტერზე გაგზავნა"
+
+msgid "PDF documents"
+msgstr "PDF დოკუმენტები"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "არასწორი ან შეცვლილი PDF. აირჩიეთ ლოკალური PDF 256 MiB-მდე."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF ბეჭდვის დავალება უკვე მიმდინარეობს."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF ამომრჩევის გახსნა ვერ მოხერხდა."
+
+msgid "PDF print request queued."
+msgstr "PDF ბეჭდვის მოთხოვნა რიგში ჩადგა."
+
+msgid "PDF print request failed."
+msgstr "PDF ბეჭდვის მოთხოვნა ვერ შესრულდა."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "დისტანციური ბეჭდვა ამ სესიისთვის მიუწვდომელია."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — დისტანციური PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF გადაეცა ჰოსტის ბეჭდვის პორტალს."
+
+msgid "Printing was cancelled on the host."
+msgstr "ბეჭდვა ჰოსტზე გაუქმდა."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF ბეჭდვის გაგზავნა დაუდასტურებელია. ხელახლა ცდამდე შეამოწმეთ ჰოსტის ბეჭდვის რიგი."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF გადაეცა ჰოსტის ბეჭდვის დამმუშავებელს."
+
+msgid "No PDF was selected."
+msgstr "PDF არ არჩეულა."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF შენახულია ჰოსტზე. ბეჭდვა არ დაწყებულა."
+
+msgid "Screenshot saved: {filename}"
+msgstr "ანაბეჭდი შენახულია: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "ანაბეჭდი ვერ შესრულდა: მიმდინარე კადრის ჩაწერა ვერ მოხერხდა"
+
+msgid "Could not save the screenshot."
+msgstr "ანაბეჭდის შენახვა ვერ მოხერხდა."
+
+msgid "Could not verify the saved screenshot."
+msgstr "შენახული ანაბეჭდის შემოწმება ვერ მოხერხდა."
+
+msgid "Could not save the screenshot details."
+msgstr "ანაბეჭდის დეტალების შენახვა ვერ მოხერხდა."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "ანაბეჭდის ბუფერში კოპირება ვერ მოხერხდა."
+
+msgid "Screenshot copied to clipboard"
+msgstr "ანაბეჭდი დაკოპირდა ბუფერში"
+
+msgid "Could not open the captures folder."
+msgstr "ჩანაწერების საქაღალდის გახსნა ვერ მოხერხდა."
+
+msgid "Captures folder opened"
+msgstr "ჩანაწერების საქაღალდე გაიხსნა"
+
+msgid "Recording started: {folder}"
+msgstr "ჩაწერა დაიწყო: {folder}"
+
+msgid "Recording stopped"
+msgstr "ჩაწერა შეწყდა"
+
+msgid "Recording disabled by host policy"
+msgstr "ჩაწერა გამორთულია ჰოსტის პოლიტიკით"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ჩაწერა შეწყდა: დისკის ბიუჯეტი გადაჭარბებულია"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ჩაწერა შეწყდა: კადრის შენახვა ვერ მოხერხდა"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ჩაწერა შეწყდა: ვიდეოფაილის ჩაწერა ვერ მოხერხდა"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "დისტანციური შეყვანა მიუწვდომელია. შეამოწმეთ ამ ანგარიშის წვდომა /dev/uinput-ზე. AirDesk ყოველ 5 წამში ხელახლა სცდის."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "დისტანციური შეყვანა მიუწვდომელია. შეამოწმეთ, რომ uinput მოდული ჩატვირთულია. AirDesk ყოველ 5 წამში ხელახლა სცდის."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "დისტანციური შეყვანა მიუწვდომელია. შეამოწმეთ წვდომა X11 დისპლეიზე. AirDesk ყოველ 5 წამში ხელახლა სცდის."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "დისტანციური შეყვანა მიუწვდომელია. AirDesk ყოველ 5 წამში ხელახლა სცდის."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "დისტანციური შეყვანის ეს მეთოდი მიუწვდომელია. შეამოწმეთ შეყვანის პარამეტრები და დაინსტალირებული ვერსია."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ჩაგდებულის გაგზავნა ვერ ხერხდება: აირჩიეთ მაქსიმუმ 256 ფაილი სწორი გზებით."
+
+msgid "Unable to read the dropped file path."
+msgstr "ჩაგდებული ფაილის გზის წაკითხვა ვერ ხერხდება."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "მონიტორების მიმოხილვისთვის საჭიროა დაკავშირებული Pro დესკტოპ სესია"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ჰოსტმა მონიტორების მიმოხილვის შესაძლებლობები არ დაადასტურა"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "მონიტორების მიმოხილვის წყაროს ზომა მიუწვდომელია"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "დაელოდეთ, სანამ წინა მონიტორების მიმოხილვა თავის სტრიმს აღადგენს"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "მონიტორების მიმოხილვის გახსნამდე დაელოდეთ დისპლეის მიმდინარე ცვლილებას"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "მონიტორების მიმოხილვის სტრიმის აღდგენის დრო ამოიწურა; შენახული პარამეტრები შენარჩუნდა"
+
+msgid "Monitor overview source request timed out"
+msgstr "მონიტორების მიმოხილვის წყაროს მოთხოვნის დრო ამოიწურა"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "მონიტორების მიმოხილვის სტრიმის აღდგენა ვერ მოხერხდა: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "მონიტორების მიმოხილვამ სტრიმის აღდგენა ვერ შეძლო; შენახული პარამეტრები შენარჩუნდა"
+
+msgid "Monitor overview window is not ready"
+msgstr "მონიტორების მიმოხილვის ფანჯარა მზად არ არის"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "მონიტორების მიმოხილვის გახსნამდე დაელოდეთ პირველ ვიდეოკადრს"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "მონიტორების მიმოხილვის შეყვანის ინიციალიზაცია ვერ მოხერხდა"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "მონიტორების მიმოხილვის სტრიმი ვერ შესრულდა: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "მონიტორების მიმოხილვა ელოდება, სანამ ჰოსტი სტრიმს აღადგენს"
+
+msgid "No video"
+msgstr "ვიდეო არ არის"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "ეკრანის გაზიარება არ დადასტურდა. გათიშეთ ყველა დისტანციური სესია, შემდეგ ხელახლა დაუკავშირდით და ამ კომპიუტერზე დაუშვით გაზიარება."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "ეკრანის გაზიარება დასრულდა. გაზიარების ხელახლა მოსათხოვად გათიშეთ ყველა დისტანციური სესია და ხელახლა დაუკავშირდით."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "ეკრანის გაზიარების მოთხოვნის დრო ამოიწურა. ხელახლა საცდელად გათიშეთ ყველა დისტანციური სესია და ხელახლა დაუკავშირდით."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "ფანჯრის გაზიარება მიუწვდომელია. შეამოწმეთ, რომ თქვენი სამუშაო გარემო ერთი ფანჯრის გაზიარებას უჭერს მხარს."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "ეკრანის გაზიარება მიუწვდომელია. შეამოწმეთ სამუშაო მაგიდის გაზიარების სერვისი, შემდეგ გათიშეთ ყველა დისტანციური სესია და ხელახლა დაუკავშირდით."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "შენახულია Downloads/AirDesk-ში. ბუფერი არ შეცვლილა."
+
+msgid "Client GPU display"
+msgstr "კლიენტის GPU ჩვენება"
+
+msgid "Current / limit"
+msgstr "მიმდინარე / ლიმიტი"
+
+msgid "Pending data"
+msgstr "გასაგზავნი მონაცემები"
+
+msgid "In flight"
+msgstr "გზაშია"
+
+msgid "Packet loss"
+msgstr "პაკეტების დანაკარგი"
+
+msgid "Sent / received"
+msgstr "გაგზავნილი / მიღებული"
+
+msgid "Save logs here"
+msgstr "ჟურნალების აქ შენახვა"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ჟურნალების შენახვა ვერ მოხერხდა. აირჩიეთ პირადი საქაღალდე, რომელიც თქვენ გეკუთვნით."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "დისტანციური კომპიუტერიდან მოვიდა PDF."
+
+msgid "Print on this computer…"
+msgstr "ამ კომპიუტერზე ბეჭდვა…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF გადაეცა ლოკალურ ბეჭდვის პორტალს."
+
+msgid "Local printing was cancelled."
+msgstr "ლოკალური ბეჭდვა გაუქმდა."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ბეჭდვის გაგზავნა დაუდასტურებელია. ხელახლა ცდამდე შეამოწმეთ ლოკალური ბეჭდვის რიგი."
+
+msgid "USB forwarding unavailable"
+msgstr "USB გადამისამართება მიუწვდომელია"
+
+msgid "USB list unavailable"
+msgstr "USB სია მიუწვდომელია"
+
+msgid "No local USB devices"
+msgstr "ლოკალური USB მოწყობილობები არ არის"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "პარამეტრები → USB/IP → USB/IP-ის ინსტალაცია"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "დროებითი გაზიარების ჩასართავად ამ PC-ზე გახსენით პარამეტრები → USB/IP."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP-ის გამართვა ვერ მოხერხდა. შეამოწმეთ სტატუსი: პარამეტრები → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "მიწოდების დადასტურება ვერ მოხერხდა"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "ხელახლა გაგზავნამდე შეამოწმეთ Downloads/AirDesk დისტანციურ PC-ზე."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "ეკრ"
+
+msgid "Screen"
+msgstr "ეკრანი"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "წ"
+
+msgid "Front"
+msgstr "წინა"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "უ"
+
+msgid "Rear"
+msgstr "უკანა"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "უკან"
+
+msgid "Refresh video"
+msgstr "ვიდეოს განახლება"
+
+msgid "View only"
+msgstr "მხოლოდ ნახვა"
+
+msgid "Select a text field before typing."
+msgstr "აკრეფამდე აირჩიეთ ტექსტური ველი."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "ტექსტი იგზავნება Mac-ზე დადასტურებისას."
+
+msgid "Two-way transfer limit"
+msgstr "ორმხრივი გადაცემის ლიმიტი"
+
+msgid "File transfer limit"
+msgstr "ფაილების გადაცემის ლიმიტი"
+
+msgid "Remote printing for this session"
+msgstr "დისტანციური ბეჭდვა ამ სესიისთვის"
+
+msgid "Allow automatic local printing"
+msgstr "ავტომატური ლოკალური ბეჭდვის დაშვება"
+
+msgid "Video source"
+msgstr "ვიდეოს წყარო"
+
+msgid "Front camera"
+msgstr "წინა კამერა"
+
+msgid "Rear camera"
+msgstr "უკანა კამერა"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "დისტანციური შეყვანა შეჩერებულია. დაბრუნდით Windows-ის დესკტოპზე ჰოსტზე."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows-ის დესკტოპი ისევ აქტიურია."
+
+msgid "The stream resolution change got no response."
+msgstr "სტრიმის გარჩევადობის შეცვლის მოთხოვნას პასუხი არ მოჰყვა."
+
+msgid "Could not change the stream resolution."
+msgstr "სტრიმის გარჩევადობის შეცვლა ვერ მოხერხდა."
+
+msgid "Gamepad mouse mode is on"
+msgstr "გეიმპადის მაუსის რეჟიმი ჩართულია"
+
+msgid "Gamepad mouse mode is off"
+msgstr "გეიმპადის მაუსის რეჟიმი გამორთულია"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ვიდეოს გადართვა ვერ მოხერხდა. შეამოწმეთ ტელეფონის კამერის ნებართვა და ხელმისაწვდომობა."
+
+msgid "Reboot PC"
+msgstr "PC-ის გადატვირთვა"
+
+msgid "Restart remote PC"
+msgstr "დისტანციური PC-ის გადატვირთვა"
+
+msgid "Running tasks will be closed."
+msgstr "გაშვებული ამოცანები დაიხურება."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "გადატვირთვისას გამოყენების დრო მაინც ითვლება."
+
+msgid "Restart and reconnect"
+msgstr "გადატვირთვა და ხელახლა დაკავშირება"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC დისტანციური ეკრანი"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "დავუშვათ, რომ დისტანციურმა მომხმარებელმა ამ სესიაში ადმინისტრატორის ბრძანებები შეასრულოს?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "ამ PC-ზე დააწკაპუნეთ „დაშვებაზე“ ან მის კლავიატურაზე დააჭირეთ F8-ს. Windows მოითხოვს ადმინისტრატორის დასტურს."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "თუ ჩაშლა გრძელდება, ერთ-ერთი ქსელი შეიძლება პირდაპირ კავშირებს არ უშვებდეს: სცადეთ სხვა ქსელი, მაგალითად ტელეფონის წვდომის წერტილი, ან როუტერზე ჩართეთ IPv6 ან UPnP."

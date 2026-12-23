@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: pt-BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Confirmando a saída"
+
+msgid "10-bit applied"
+msgstr "10 bits aplicado"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Atualize o app do host para usar 10 bits."
+
+msgid "Checking both devices"
+msgstr "Verificando os dois dispositivos"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Selecione primeiro HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Este dispositivo não consegue decodificar/exibir 10 bits"
+
+msgid "Host cannot encode 10-bit"
+msgstr "O host não consegue codificar em 10 bits"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 bits não está disponível nesta conexão."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bits não aplicado · selecione para tentar novamente."
+
+msgid "Current output: 8-bit"
+msgstr "Saída atual: 8 bits"
+
+msgid "Waiting for video output"
+msgstr "Aguardando a saída de vídeo"
+
+msgid "Active"
+msgstr "Ativo"
+
+msgid "Waiting"
+msgstr "Aguardando"
+
+msgid "Experimental"
+msgstr "Experimental"
+
+msgid "Upscaling"
+msgstr "Upscaling"
+
+msgid "Only when window > video size"
+msgstr "Somente quando a janela > tamanho do vídeo"
+
+msgid "Frame interpolation"
+msgstr "Interpolação de quadros"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "A atualização da tela deve superar o FPS da transmissão"
+
+msgid "Up to 2× stream FPS"
+msgstr "Até 2× o FPS da transmissão"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Requer uma fonte de 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Aguarda em telas quase estáticas"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ou menos · SDR 8 bits"
+
+msgid "May add display latency."
+msgstr "Pode aumentar a latência de exibição."
+
+msgid "Color format"
+msgstr "Formato de cor"
+
+msgid "Unavailable"
+msgstr "Indisponível"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 requer suporte de hardware nos dois lados."
+
+msgid "Color depth"
+msgstr "Profundidade de cor"
+
+msgid "8-bit color"
+msgstr "Cor de 8 bits"
+
+msgid "10-bit color (SDR)"
+msgstr "Cor de 10 bits (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Esta tela não pôde usar o formato de cor preferido. Mudamos para 8 bits 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Esta tela está transmitindo em 8 bits 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Não foi possível mudar para esta tela em 8 bits 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Não foi possível mudar para esta tela."
+
+msgid "Pending"
+msgstr "Pendente"
+
+msgid "Applied"
+msgstr "Aplicado"
+
+msgid "Requested"
+msgstr "Solicitado"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Os dois dispositivos · somente HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Escolha 8 bits antes de mudar o codec ou o 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Receber arquivos da área de transferência"
+
+msgid "Connected team members"
+msgstr "Membros da equipe conectados"
+
+msgid "This connection has no team context"
+msgstr "Esta conexão não tem contexto de equipe"
+
+msgid "No other team members are connected"
+msgstr "Nenhum outro membro da equipe está conectado"
+
+msgid " · Overview"
+msgstr " · Visão geral"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Auto"
+msgstr "Automático"
+
+msgid "Fit"
+msgstr "Ajustar"
+
+msgid "Fit to view"
+msgstr "Ajustar à vista"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Close overview"
+msgstr "Fechar visão geral"
+
+msgid "Display"
+msgstr "Tela"
+
+msgid " · Waiting"
+msgstr " · Aguardando"
+
+msgid " · View only"
+msgstr " · Somente visualização"
+
+msgid " · Active"
+msgstr " · Ativo"
+
+msgid "Focus  ↗"
+msgstr "Focar  ↗"
+
+msgid "Mute remote audio"
+msgstr "Silenciar áudio remoto"
+
+msgid "Unmute remote audio"
+msgstr "Reativar áudio remoto"
+
+msgid "Hide stats"
+msgstr "Ocultar estatísticas"
+
+msgid "Native resolution"
+msgstr "Resolução nativa"
+
+msgid "Resolution"
+msgstr "Resolução"
+
+msgid "Frame rate"
+msgstr "Taxa de quadros"
+
+msgid "Displays"
+msgstr "Telas"
+
+msgid " online"
+msgstr " online"
+
+msgid "Switch here · new window on the right"
+msgstr "Mudar aqui · nova janela à direita"
+
+msgid "Select a display in this window."
+msgstr "Selecione uma tela nesta janela."
+
+msgid "Monitor overview"
+msgstr "Visão geral dos monitores"
+
+msgid "Add virtual display"
+msgstr "Adicionar tela virtual"
+
+msgid "Add only"
+msgstr "Só adicionar"
+
+msgid "Add VDD in new window"
+msgstr "Adicionar VDD em nova janela"
+
+msgid "New window"
+msgstr "Nova janela"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Selecione o ID de uma tela virtual adicionada por esta conexão."
+
+msgid "Remove virtual display"
+msgstr "Remover tela virtual"
+
+msgid "Refresh displays"
+msgstr "Atualizar telas"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Janelas de tela extras estão disponíveis no Pro."
+
+msgid "Organization & contract"
+msgstr "Organização e contrato"
+
+msgid "Devices & team"
+msgstr "Dispositivos e equipe"
+
+msgid "My account"
+msgstr "Minha conta"
+
+msgid "Find USB devices"
+msgstr "Procurar dispositivos USB"
+
+msgid "Exported on this PC"
+msgstr "Exportado neste PC"
+
+msgid "Not available yet"
+msgstr "Ainda não disponível"
+
+msgid "Connected"
+msgstr "Conectado"
+
+msgid "Connecting"
+msgstr "Conectando"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Disconnect USB device"
+msgstr "Desconectar dispositivo USB"
+
+msgid "Organization"
+msgstr "Organização"
+
+msgid "My computers"
+msgstr "Meus computadores"
+
+msgid "Team computers · members · roles"
+msgstr "Computadores · membros · funções da equipe"
+
+msgid "Seats · plan · billing"
+msgstr "Licenças · plano · cobrança"
+
+msgid "Plan & billing"
+msgstr "Plano e cobrança"
+
+msgid "Available with Pro"
+msgstr "Disponível no Pro"
+
+msgid "Multiple display windows"
+msgstr "Várias janelas de tela"
+
+msgid "4:4:4 color"
+msgstr "Cor 4:4:4"
+
+msgid "Screen recording"
+msgstr "Gravação de tela"
+
+msgid "Explore Pro"
+msgstr "Conhecer o Pro"
+
+msgid "Available with Teams"
+msgstr "Disponível no Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · gerenciamento da equipe"
+
+msgid "Contract support"
+msgstr "Suporte contratual"
+
+msgid "Deployment & support"
+msgstr "Implantação e suporte"
+
+msgid "Support is subject to your contract."
+msgstr "O suporte está sujeito ao seu contrato."
+
+msgid "Send shortcut"
+msgstr "Enviar atalho"
+
+msgid "Task Manager"
+msgstr "Gerenciador de Tarefas"
+
+msgid "More tools"
+msgstr "Mais ferramentas"
+
+msgid "Show log"
+msgstr "Mostrar log"
+
+msgid "Open captures folder"
+msgstr "Abrir pasta de capturas"
+
+msgid "Video codec"
+msgstr "Codec de vídeo"
+
+msgid "Statistics fields"
+msgstr "Campos de estatísticas"
+
+msgid "On"
+msgstr "Ativado"
+
+msgid "Off"
+msgstr "Desativado"
+
+msgid "Quick settings"
+msgstr "Config. rápidas"
+
+msgid "2× interpolated"
+msgstr "Interpolado 2×"
+
+msgid "Custom"
+msgstr "Personalizado"
+
+msgid "Native sends the display's original pixels."
+msgstr "O modo nativo envia os pixels originais da tela."
+
+msgid "Bitrate limit"
+msgstr "Limite de taxa de bits"
+
+msgid "Clipboard transfer rate"
+msgstr "Velocidade de transferência da área de transferência"
+
+msgid "Video quality"
+msgstr "Qualidade de vídeo"
+
+msgid "Bitrate"
+msgstr "Taxa de bits"
+
+msgid "Input & audio"
+msgstr "Entrada e áudio"
+
+msgid "Mouse mode"
+msgstr "Modo do mouse"
+
+msgid "Absolute"
+msgstr "Absoluto"
+
+msgid "Relative"
+msgstr "Relativo"
+
+msgid "Muted"
+msgstr "Silenciado"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Privacy mode"
+msgstr "Modo de privacidade"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Ocultar tela do host · entrada local permitida"
+
+msgid "Hide host screen · block local input"
+msgstr "Ocultar tela do host · bloquear entrada local"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Liberação local: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Compartilhamento de arquivos da área de transferência"
+
+msgid "Send clipboard files"
+msgstr "Enviar arquivos da área de transferência"
+
+msgid "File transfer list"
+msgstr "Lista de transferências"
+
+msgid "File transfer rate"
+msgstr "Velocidade de transferência"
+
+msgid "Capture & statistics"
+msgstr "Captura e estatísticas"
+
+msgid "Stop recording"
+msgstr "Parar gravação"
+
+msgid "Record screen"
+msgstr "Gravar tela"
+
+msgid "Copy screen"
+msgstr "Copiar tela"
+
+msgid "Capture screen"
+msgstr "Capturar tela"
+
+msgid "Hide statistics"
+msgstr "Ocultar estatísticas"
+
+msgid "Show statistics"
+msgstr "Mostrar estatísticas"
+
+msgid "More tools · statistics fields"
+msgstr "Mais ferramentas · campos de estatísticas"
+
+msgid "Fullscreen"
+msgstr "Tela cheia"
+
+msgid "Disconnect"
+msgstr "Desconectar"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Desligado"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "A assinatura Pro é necessária para resoluções acima de 1080p, taxas acima de 60 FPS e 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Não foi possível abrir o navegador. Tente o botão de verificação de segurança novamente."
+
+msgid "Could not open browser. URL: "
+msgstr "Não foi possível abrir o navegador. URL: "
+
+msgid "Connected computer"
+msgstr "Computador conectado"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Explorador de arquivos"
+
+msgid "Remote automation"
+msgstr "Automação remota"
+
+msgid "Remote tools"
+msgstr "Ferramentas remotas"
+
+msgid "Default display"
+msgstr "Tela padrão"
+
+msgid "Display "
+msgstr "Tela "
+
+msgid " · Connected"
+msgstr " · Conectado"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Aguardando o serviço de host do Windows registrar este computador."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Não foi possível salvar a configuração de compartilhamento deste computador."
+
+msgid "Could not save debug mode."
+msgstr "Não foi possível salvar o modo de depuração."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Não foi possível salvar o idioma do app. Tente novamente."
+
+msgid "Auto (account)"
+msgstr "Automático (conta)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Os atalhos do host não estão disponíveis. Use Parar de compartilhar para encerrar as conexões remotas de entrada."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Os atalhos do host não estão disponíveis. Tente outra combinação de teclas ou verifique as permissões do sistema."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Não foi possível iniciar a captura de atalho. Tente novamente."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Já há uma transferência de arquivos em andamento. Tente novamente quando ela terminar."
+
+msgid "Failed stage: "
+msgstr "Etapa com falha: "
+
+msgid "Reason: "
+msgstr "Motivo: "
+
+msgid "The process did not report a detailed reason."
+msgstr "O processo não informou um motivo detalhado."
+
+msgid "Next step: "
+msgstr "Próximo passo: "
+
+msgid "Error code: "
+msgstr "Código de erro: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Este computador está no modo somente host após 30 dias sem uso remoto de saída. Faça login novamente aqui para se conectar a outros computadores. As conexões de entrada continuam disponíveis."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Não foi possível abrir a pasta de gravações: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "As configurações remotas são inválidas"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Não foi possível enviar a alteração de configuração a algumas janelas remotas"
+
+msgid "Remote window settings match: {counts}"
+msgstr "As configurações das janelas remotas coincidem: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "As configurações das janelas remotas foram recusadas: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Não foi possível confirmar se a taxa de bits das janelas remotas foi aplicada: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "O host aplicou um limite de taxa de bits diferente: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Confirmando configurações das janelas remotas: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "As configurações das janelas remotas coincidem: {counts} — janelas sem correspondência estão aguardando, foram recusadas ou precisam reconectar. Cada barra de ferramentas mostra os valores atuais"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Conexões com dois monitores estão disponíveis nos planos Pro ou superiores"
+
+msgid "Could not read network adapters."
+msgstr "Não foi possível ler os adaptadores de rede."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Requer permissão de administrador. Tente Permitir novamente."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Inicialização remota pronta · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Pode ser preciso ativar também o Wake on LAN / ativação por PCIe na BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "O link de instalação foi enviado para o e-mail da sua conta."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Não foi possível enviar o link de instalação. Tente novamente mais tarde."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Não foi possível salvar sua escolha. O envio de relatórios não foi ativado. Tente novamente."
+
+msgid "Could not open browser: {url}"
+msgstr "Não foi possível abrir o navegador: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Permita o acesso de Acessibilidade do AirDesk nos Ajustes do macOS para usar os atalhos do host."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Os atalhos do host no macOS aceitam as teclas de função de F1 a F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Não foi possível registrar os atalhos do host. Verifique as permissões do sistema operacional e tente novamente."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Este atalho já está em uso. Escolha outra combinação de teclas."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "O sistema operacional reserva este atalho. Escolha outra combinação de teclas."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Não foi possível salvar as configurações de atalhos. Tente novamente."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Inclua Ctrl, Alt ou Meta com a tecla."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Não foi possível aplicar este atalho. Escolha outra combinação de teclas."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "A limpeza da tela anterior está travada. Novas conexões de tela estão temporariamente indisponíveis; entrada e sessões de terminal continuam disponíveis."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Não foi possível concluir a ação. Verifique a conexão e as permissões do sistema e tente novamente."
+
+msgid "Authenticated user"
+msgstr "Usuário autenticado"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Conexão remota"
+
+msgid "AirDesk remote access has started."
+msgstr "O acesso remoto do AirDesk foi iniciado."
+
+msgid "A remote connection has started."
+msgstr "Uma conexão remota foi iniciada."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Pressione {shortcut} neste PC para encerrar todas as conexões remotas."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Computador: {computer}\nUsuário: {account}"
+
+msgid "Dismiss"
+msgstr "Dispensar"
+
+msgid "Restart"
+msgstr "Reiniciar"
+
+msgid "Start when the computer starts"
+msgstr "Iniciar com o computador"
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "Turn off host service"
+msgstr "Desativar serviço do host"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Host em execução"
+
+msgid "Choose up to 16 files per send."
+msgstr "Escolha até 16 arquivos por envio."
+
+msgid "Loading…"
+msgstr "Carregando…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Use um nome válido sem / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Abra uma pasta primeiro."
+
+msgid "There is nothing to send here."
+msgstr "Não há nada para enviar aqui."
+
+msgid "Created"
+msgstr "Criado"
+
+msgid "Renamed"
+msgstr "Renomeado"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Não foi possível carregar este local. Verifique o caminho e as permissões do host."
+
+msgid "Preparing files…"
+msgstr "Preparando arquivos…"
+
+msgid "Preparing download…"
+msgstr "Preparando download…"
+
+msgid "Downloading…"
+msgstr "Baixando…"
+
+msgid "File sent"
+msgstr "Arquivo enviado"
+
+msgid "Transfer skipped"
+msgstr "Transferência ignorada"
+
+msgid "The source and destination are the same item."
+msgstr "A origem e o destino são o mesmo item."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Os metadados da pasta excedem 16 MiB. Envie grupos menores."
+
+msgid "There is not enough free space at the destination."
+msgstr "Não há espaço livre suficiente no destino."
+
+msgid "Available space unknown"
+msgstr "Espaço disponível desconhecido"
+
+msgid "free"
+msgstr "livres"
+
+msgid "Download complete"
+msgstr "Download concluído"
+
+msgid "Cancelling…"
+msgstr "Cancelando…"
+
+msgid "Transfer cancelled"
+msgstr "Transferência cancelada"
+
+msgid "Connection ended"
+msgstr "Conexão encerrada"
+
+msgid "Folder"
+msgstr "Pasta"
+
+msgid "File"
+msgstr "Arquivo"
+
+msgid "Quick access"
+msgstr "Acesso rápido"
+
+msgid "Use a shorter file name filter."
+msgstr "Use um filtro de nome de arquivo mais curto."
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Desktop"
+msgstr "Área de Trabalho"
+
+msgid "Documents"
+msgstr "Documentos"
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid "Pictures"
+msgstr "Imagens"
+
+msgid "Music"
+msgstr "Músicas"
+
+msgid "Videos"
+msgstr "Vídeos"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Já existe um arquivo com este nome. Escolha outro nome."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "O acesso a arquivos não está disponível. Verifique as permissões do host e reabra a sessão."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "O acesso a esta pasta foi negado. Permita o acesso a arquivos no host e tente novamente."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "A origem mudou durante a transferência. Envie novamente."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Atualize o AirDesk nos dois dispositivos para verificar transferências de arquivos."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "A verificação do arquivo falhou. O destino não foi substituído; tente novamente."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Não foi possível ler o arquivo para verificação. Verifique o acesso e tente novamente."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "O host não confirmou o acesso a arquivos. Atualize os dois computadores e verifique as permissões do host."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Links simbólicos não são suportados. Escolha a pasta original."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Falha na transferência de arquivo. Verifique o local, as permissões e o espaço disponível."
+
+msgid "Original preserved at: {detail}"
+msgstr "Original preservado em: {detail}"
+
+msgid "Sending {name}"
+msgstr "Enviando {name}"
+
+msgid "Attention"
+msgstr "Atenção"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "A entrada excede 16 KiB e não foi enviada."
+
+msgid "Closing"
+msgstr "Encerrando"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Não foi possível inicializar a janela do terminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "A entrada não foi enfileirada. Feche e reabra a sessão."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Não foi possível enviar o tamanho do terminal. Feche e reabra a sessão."
+
+msgid "Unable to send terminal response."
+msgstr "Não foi possível enviar a resposta do terminal."
+
+msgid "Unable to process terminal output."
+msgstr "Não foi possível processar a saída do terminal."
+
+msgid "Too many terminal responses."
+msgstr "Há respostas demais do terminal."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Ative o Terminal remoto nas configurações do host."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Esta conexão não tem permissão para acessar o terminal remoto."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "O uso do terminal remoto foi desativado no host. Verifique as configurações dele."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "O terminal do host foi encerrado. Feche e reabra esta janela."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "A entrada pode ter sido entregue parcialmente. Confira a saída e reabra a sessão; não reenvie o comando sem verificar."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Erro no terminal. Feche e reabra a sessão."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "A saída do terminal foi perdida. Feche e reabra a sessão."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Não foi possível confirmar o redimensionamento do terminal."
+
+msgid "Connection ended."
+msgstr "Conexão encerrada."
+
+msgid "Terminal closed."
+msgstr "Terminal encerrado."
+
+msgid "Terminal communication error."
+msgstr "Erro de comunicação do terminal."
+
+msgid "Terminal connection was lost."
+msgstr "A conexão do terminal foi perdida."
+
+msgid "Switch windows"
+msgstr "Alternar janelas"
+
+msgid "Privacy"
+msgstr "Privacidade"
+
+msgid "Two-way file transfer rate"
+msgstr "Velocidade de transferência nos dois sentidos"
+
+msgid "Toolbar command"
+msgstr "Comando da barra de ferramentas"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Não foi possível confirmar o estado da cobertura de privacidade da tela. Tente desativá-la novamente."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privacidade ativada: a tela do host está oculta. A entrada local é permitida"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privacidade desativada: a tela do host foi restaurada"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privacidade ativada: a tela e a entrada local do host estão protegidas"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privacidade desativada: a tela e a entrada do host foram restauradas"
+
+msgid "{action} applied"
+msgstr "{action} aplicado"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: solicitação enviada ao serviço do Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "A privacidade está em uso por outra conexão remota ou está sendo liberada"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: o comando anterior ainda está sendo processado. Tente novamente em instantes"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "O modo de privacidade está disponível com uma conta Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: o host não oferece suporte a isso no ambiente atual"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Falha em Ctrl+Alt+Del: verifique o AirdeskService no host e a política de SAS por software do Windows que permite Serviços"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: falha ao aplicar no host (verifique o log do host)"
+
+msgid "Privacy mode is on"
+msgstr "O modo de privacidade está ativado"
+
+msgid "Privacy mode is off"
+msgstr "O modo de privacidade está desativado"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: falha ao enviar o comando"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: aguardando o host"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: sem resposta do host. Verifique a atualização e a conexão do host (aplicação não confirmada)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Não foi possível aplicar o modo de exibição salvo; abrindo a tela no modo atual"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Falha ao alterar o modo de exibição do host: verifique as resoluções e taxas de atualização suportadas"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Em uma rota pela internet, a transmissão é de {fps} FPS, exibida a 240 FPS com interpolação 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS está disponível somente em uma conexão de rede local (LAN); transmitindo a {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Esta tela opera a {hz} Hz; transmitindo a {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "A troca de tela não respondeu, por isso a mudança de resolução foi cancelada. Selecione novamente"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Escolha cor de 8 bits e aguarde a confirmação antes de mudar o codec, o 4:4:4 ou o decodificador."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "O decodificador por software não está disponível com este renderizador"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "As alterações do renderizador valem após reconectar"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "A alteração do renderizador {renderer} vale após reconectar"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "A codificação por hardware não está disponível, por isso passou a usar a CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Não foi possível ativar a tela virtual. Selecione Adicionar tela em Configurações > Telas."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "O AirDeskVDD não está instalado no computador remoto. Exibindo a tela dele com captura GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "O AirDeskVDD no computador remoto está indisponível. Exibindo a tela dele com captura GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "O AirDeskVDD não está instalado no computador remoto"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "O computador remoto não oferece suporte a telas virtuais"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Não foi possível alterar a tela virtual no computador remoto"
+
+msgid "Relative mouse mode"
+msgstr "Modo de mouse relativo"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: mudar para o modo absoluto"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (indisponível)"
+
+msgid "Custom {size}"
+msgstr "Personalizado {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automático"
+
+msgid "Default"
+msgstr "Padrão"
+
+msgid "Display {index}"
+msgstr "Tela {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Enviando área de transferência... {percent}%"
+
+msgid "No video signal"
+msgstr "Sem sinal de vídeo"
+
+msgid "Unlimited"
+msgstr "Ilimitado"
+
+msgid "Connecting..."
+msgstr "Conectando..."
+
+msgid "Host blocked this screen"
+msgstr "O host bloqueou esta tela"
+
+msgid "The current capture path does not support local privacy"
+msgstr "O método de captura atual não suporta privacidade local"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "A privacidade está sendo liberada. Tente novamente em instantes"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "A aplicação da privacidade expirou ou foi cancelada"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nome de arquivo não suportado: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Não foi possível criar um identificador de transferência"
+
+msgid "File transfer encryption is not supported"
+msgstr "A criptografia de transferência de arquivos não é suportada"
+
+msgid "SHA-256 initialization failed"
+msgstr "Falha na inicialização do SHA-256"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 não é suportado"
+
+msgid "SHA-256 calculation failed"
+msgstr "Falha no cálculo do SHA-256"
+
+msgid "Not a valid absolute file path"
+msgstr "O caminho de arquivo absoluto é inválido"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Links simbólicos e pastas vinculadas não podem ser transferidos"
+
+msgid "Could not read the file"
+msgstr "Não foi possível ler o arquivo"
+
+msgid "The file changed during the transfer"
+msgstr "O arquivo mudou durante a transferência"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "A mesma transferência está em andamento em outra conexão"
+
+msgid "The file list is too large or empty"
+msgstr "A lista de arquivos é grande demais ou está vazia"
+
+msgid "Invalid file size"
+msgstr "Tamanho de arquivo inválido"
+
+msgid "The file is too large"
+msgstr "O arquivo é grande demais"
+
+msgid "Invalid file information"
+msgstr "Informações de arquivo inválidas"
+
+msgid "The total file size is too large"
+msgstr "O tamanho total dos arquivos é grande demais"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Há nomes de arquivo duplicados ou que diferem apenas em maiúsculas"
+
+msgid "Invalid folder structure"
+msgstr "Estrutura de pastas inválida"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "A conexão foi encerrada ou a transferência de arquivos não é permitida"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Transferência cancelada. Envie novamente para retomar"
+
+msgid "Could not create a file transfer packet"
+msgstr "Não foi possível criar um pacote de transferência de arquivos"
+
+msgid "No file transfer path is available"
+msgstr "Nenhum caminho de transferência de arquivos disponível"
+
+msgid "The file transfer path is not responding"
+msgstr "O caminho de transferência de arquivos não está respondendo"
+
+msgid "File reception cancelled"
+msgstr "Recebimento de arquivo cancelado"
+
+msgid "The other PC could not save the file"
+msgstr "O outro PC não conseguiu salvar o arquivo"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "A espera pela confirmação de recebimento do outro PC foi interrompida. Envie novamente para retomar"
+
+msgid "Could not save the received file to disk"
+msgstr "Não foi possível salvar o arquivo recebido no disco"
+
+msgid "The file list is nested too deeply"
+msgstr "A lista de arquivos tem níveis demais"
+
+msgid "Invalid recovery identifier"
+msgstr "Identificador de recuperação inválido"
+
+msgid "The saved transfer information does not match"
+msgstr "As informações salvas da transferência não correspondem"
+
+msgid "Could not save the resume information"
+msgstr "Não foi possível salvar as informações de retomada"
+
+msgid "Invalid partial file"
+msgstr "Arquivo parcial inválido"
+
+msgid "Invalid file index"
+msgstr "Índice de arquivo inválido"
+
+msgid "The file receive position does not match"
+msgstr "A posição de recebimento do arquivo não corresponde"
+
+msgid "Could not open the partial file"
+msgstr "Não foi possível abrir o arquivo parcial"
+
+msgid "Could not save the received file"
+msgstr "Não foi possível salvar o arquivo recebido"
+
+msgid "Could not save an empty file"
+msgstr "Não foi possível salvar um arquivo vazio"
+
+msgid "The file did not arrive completely"
+msgstr "O arquivo não chegou completo"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Falha na verificação do arquivo. Envie novamente para recuperar"
+
+msgid "The file list has not been verified yet"
+msgstr "A lista de arquivos ainda não foi verificada"
+
+msgid "Some files are incomplete"
+msgstr "Alguns arquivos estão incompletos"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Já existe neste PC um arquivo que resulta no mesmo nome"
+
+msgid "Could not create the received folder"
+msgstr "Não foi possível criar a pasta recebida"
+
+msgid "Could not publish the received file"
+msgstr "Não foi possível publicar o arquivo recebido"
+
+msgid "Could not deliver the received files"
+msgstr "Não foi possível entregar os arquivos recebidos"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Não foi possível colocar os arquivos recebidos na área de transferência"
+
+msgid "Another file transfer is in progress"
+msgstr "Outra transferência de arquivos está em andamento"
+
+msgid "The file list size or order is invalid"
+msgstr "O tamanho ou a ordem da lista de arquivos é inválido"
+
+msgid "Duplicate file list"
+msgstr "Lista de arquivos duplicada"
+
+msgid "Invalid restart request"
+msgstr "Solicitação de reinício inválida"
+
+msgid "Could not reset the partial file"
+msgstr "Não foi possível redefinir o arquivo parcial"
+
+msgid "Invalid save confirmation position"
+msgstr "Posição inválida de confirmação de gravação"
+
+msgid "Unsupported file transfer request"
+msgstr "Solicitação de transferência de arquivo não suportada"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "A fila de recebimento de arquivos está cheia. Envie novamente para retomar"
+
+msgid "Could not save the recovery identifier"
+msgstr "Não foi possível salvar o identificador de recuperação"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "O identificador de recuperação salvo é inválido"
+
+msgid "A file transfer is already in progress"
+msgstr "Já há uma transferência de arquivos em andamento"
+
+msgid "The file list is too large"
+msgstr "A lista de arquivos é grande demais"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Somente arquivos e pastas comuns podem ser transferidos"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Podem ser transferidos até 10.000 arquivos e pastas"
+
+msgid "The source folder path changed"
+msgstr "O caminho da pasta de origem mudou"
+
+msgid "Unsupported source name"
+msgstr "Nome de origem não suportado"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "O outro PC informou uma posição de retomada inválida"
+
+msgid "Could not open the file to send"
+msgstr "Não foi possível abrir o arquivo a enviar"
+
+msgid "Invalid save confirmation response"
+msgstr "Resposta inválida de confirmação de gravação"
+
+msgid "File transfer cancelled"
+msgstr "Transferência de arquivo cancelada"
+
+msgid "Invalid file save confirmation response"
+msgstr "Resposta inválida de confirmação de gravação de arquivo"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Atualize o app nos dois PCs para a versão mais recente para transferir pastas"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Mais de 10 arquivos. Recomenda-se compactá-los em um ZIP antes de enviar. Selecionados: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} arquivo(s)/pasta(s) salvo(s) · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Enviando arquivos…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Arquivos enviados. Versões mais antigas podem não confirmar a gravação · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Nenhuma transferência de arquivo iniciada. Verifique se os arquivos foram copiados no host."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Nenhum arquivo encontrado. Copie os arquivos no host e tente novamente."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Não foi possível ler a área de transferência do host. Copie os arquivos novamente e tente outra vez."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "O host não conseguiu acessar os arquivos copiados. Verifique as permissões dos arquivos."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Selecione no máximo 256 arquivos ou pastas por transferência."
+
+msgid "Sign in on the host and try again."
+msgstr "Faça login no host e tente novamente."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "O host não conseguiu iniciar a transferência de arquivos. Tente novamente."
+
+msgid "Requested clipboard files from the host"
+msgstr "Arquivos da área de transferência solicitados ao host"
+
+msgid "Could not request clipboard files"
+msgstr "Não foi possível solicitar os arquivos da área de transferência"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "A área de transferência só pode ser enviada a um PC remoto conectado"
+
+msgid "The file transfer connection was closed"
+msgstr "A conexão de transferência de arquivos foi encerrada"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "O outro PC não oferece suporte à transferência de pastas. Escolha Enviar como ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Arquivos recebidos. Prontos para colar"
+
+msgid "Verifying received files…"
+msgstr "Verificando os arquivos recebidos…"
+
+msgid "Receiving files…"
+msgstr "Recebendo arquivos…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Confirmando a gravação no PC remoto… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Abrir pasta"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "A gravação de tela requer Pro ou superior"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Tempo esgotado ao verificar a conexão de privacidade"
+
+msgid "Privacy mode was turned off locally"
+msgstr "O modo de privacidade foi desativado localmente"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Não foi possível aplicar a cobertura de privacidade da tela. Erro do Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Não foi possível confirmar que a cobertura de privacidade da tela foi removida"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Não foi possível confirmar que a cobertura de privacidade da tela foi removida: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "O modo de privacidade está disponível ao compartilhar pelo serviço do Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "O sistema operacional deste host não suporta privacidade de tela local"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "A conexão de privacidade expirou, por isso a cobertura da tela foi removida"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "A privacidade foi desativada porque a cobertura da tela não pôde ser excluída da captura"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Nenhum monitor disponível para a cobertura de tela"
+
+msgid "Could not create the screen cover window"
+msgstr "Não foi possível criar a janela de cobertura da tela"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "A sessão de login mudou, por isso a cobertura da tela foi removida"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "A configuração dos monitores mudou, por isso a cobertura da tela foi removida"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Modo de privacidade do AirDesk\nApenas a tela está oculta · teclado e mouse permitidos\nPara desativar: desligue o modo de privacidade na barra de ferramentas remota"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del está disponível somente em hosts gerenciados pelo AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: a política de SAS por software do Windows precisa permitir Serviços"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del é suportado somente em hosts com o serviço do Windows"
+
+msgid "Allow remote file access"
+msgstr "Permitir acesso remoto a arquivos"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "O AirDesk não conseguiu acessar: {folders}. Permita estas pastas em Ajustes do Sistema → Privacidade e Segurança → Arquivos e Pastas. O acesso ao terminal continua ativado; a navegação em arquivos e os comandos só podem usar os locais que você permitir. O Acesso Total ao Disco é opcional para outros locais protegidos e precisa ser ativado por você nos Ajustes do Sistema."
+
+msgid "Files & Folders settings"
+msgstr "Ajustes de Arquivos e Pastas"
+
+msgid "Later"
+msgstr "Depois"
+
+msgid "Full Disk Access settings"
+msgstr "Ajustes de Acesso Total ao Disco"
+
+msgid "Permission needed for file transfer"
+msgstr "Permissão necessária para transferir arquivos"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "O AirDesk envia e recebe arquivos pela sua pasta Downloads (Downloads/AirDesk). Permita Downloads para o AirDesk em Ajustes do Sistema → Privacidade e Segurança → Arquivos e Pastas."
+
+msgid "Open settings"
+msgstr "Abrir configurações"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Informe este código, a etapa que falhou e o motivo detalhado."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Verifique seus dados de login e entre novamente."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Verifique com o proprietário do host as configurações de acesso, nível e aprovação."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Verifique a resposta da API e a conectividade com o servidor do AirDesk e tente novamente."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Atualize a lista de computadores e verifique se o host está online e compartilhando."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Peça ao proprietário do host para verificar o pedido de conexão e tente novamente."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Tente novamente enquanto o proprietário do host estiver disponível para aprovar o pedido."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Anote o motivo da resposta e verifique se as versões do app e do servidor são compatíveis."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Abra o link de verificação enviado por e-mail neste computador, usando a mesma rede, e faça login novamente. O link é válido por 15 minutos."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Não foi possível enviar o e-mail de verificação. Aguarde um momento e faça login novamente."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Faça login novamente neste computador para se conectar a outros computadores. As conexões de entrada continuam disponíveis."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Seu login expirou. Faça login novamente."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Verifique a data e a hora deste computador, sincronize o relógio do sistema e tente novamente."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Verifique a descoberta na LAN e as observações de STUN/NAT nos dois PCs. Uma falha de STUN, por si só, não prova que o UDP está bloqueado."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Verifique o host, a rota e as regras de firewall UDP específicas do app nos dois PCs."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "A tentativa de conexão UDP direta esgotou o tempo após as sondas de punch. Tente novamente e compare os logs de conexão e as configurações de rede dos dois dispositivos. O tempo esgotado não identifica a causa nem o dispositivo responsável."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Verifique os logs de handshake e identidade dos dois lados e tente novamente."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Verifique a identidade do host e a autorização da sessão. Não ignore a verificação de certificado."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Verifique qual processo local está usando a porta UDP solicitada e tente novamente com uma porta disponível."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Verifique se o host parou ou se alguma das redes mudou e reconecte."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "A autorização da sessão remota expirou ou foi revogada. Reconecte para verificar o acesso novamente."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Verifique o driver da GPU do cliente e o renderizador informados no motivo detalhado."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Verifique o runtime de codec do cliente e o suporte da GPU; tente um codec e um formato de pixel suportados."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "No host, verifique a tela selecionada, a permissão de captura de tela e o método de captura."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Verifique o runtime e o driver do codificador do host; tente novamente com resolução, codec e HDR suportados."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Verifique o driver VDD do host, a topologia de telas e a confirmação de ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Compare os contadores de captura, codificação e envio do host com os de recebimento do cliente."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Verifique no cliente a perda de pacotes, a montagem de quadros e os contadores de quadros atrasados."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Compare os contadores de quadros montados e decodificados e analise o erro do decodificador."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Verifique os contadores de quadros renderizados, a janela do cliente e os erros de apresentação da GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Verifique a seleção do dispositivo de áudio, as permissões e o erro de captura ou reprodução."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Verifique as permissões de entrada e o auxiliar de entrada interativa do host."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Verifique o driver ViGEmBus do host e o resultado da conexão do controle virtual."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Conceda nas configurações do sistema a permissão citada no motivo e tente novamente."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Verifique se o executável instalado e os arquivos de runtime estão disponíveis."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Colete o log do processo filho e o relatório de falha; a última etapa é apenas uma observação."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Analise a última etapa e seus contadores; verifique o processo filho antes de tentar novamente."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Verifique o valor da configuração, o suporte do dispositivo e a confirmação do host."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Verifique o espaço de armazenamento e o acesso à pasta de estado do AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Verifique o log do serviço ou processo do host e o componente que falhou na inicialização."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Etapa não informada"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Abertura da janela remota"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Verificação de login"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Busca do host"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Descoberta de rota de rede"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Autorização da sessão no servidor"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Aprovação do host"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Verificação da identidade do host"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Conexão UDP direta / handshake seguro"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Inicialização da janela remota"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Inicialização do decodificador de vídeo"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Inicialização do áudio"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Inicialização da entrada"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Seleção da tela virtual"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Primeiro pacote de vídeo"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Remontagem de quadros de vídeo"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Primeiro quadro decodificado"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Exibição do primeiro quadro"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Streaming"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "O envio de logs exige um endereço de API HTTPS. Verifique a configuração do servidor."
+
+msgid "Check your sign-in and try again."
+msgstr "Verifique seu login e tente novamente."
+
+msgid "Too many reports. Please try again later."
+msgstr "Relatórios demais. Tente novamente mais tarde."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "O envio é grande demais. Feche esta caixa de diálogo e prepare um novo relatório."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "O servidor não conseguiu validar este relatório ou a versão do consentimento. Atualize o app e tente novamente."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "O envio de logs não está disponível neste servidor. Tente novamente mais tarde."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Não foi possível confirmar a entrega. Verifique a conexão e tente novamente. O relatório pode já ter chegado."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Nenhum log do app encontrado. Reproduza o problema e reabra esta caixa de diálogo."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Não foi possível preparar os logs. Feche esta caixa de diálogo e tente novamente."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Não foi possível abrir o navegador. Acesse {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Limite a descrição a 1.000 bytes em UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Os logs excedem o limite de envio."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Não foi possível salvar os dados de suporte.\n\nMova o arquivo portátil para uma pasta comum com permissão de gravação, como a Área de Trabalho, e execute-o novamente. Se o problema persistir, informe ao suporte o código de saída abaixo."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "O AirDesk Support já está em execução a partir desta pasta.\n\nVolte à janela aberta. Para reiniciar, saia do programa por essa janela antes de executá-lo novamente."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "O AirDesk Support encontrou um erro inesperado.\n\nFeche esta janela e execute o AirDesk Support novamente. Se o problema persistir, informe ao suporte o código de saída abaixo."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Não foi possível iniciar o AirDesk Support.\n\nFeche esta janela, baixe novamente o arquivo portátil no site oficial e execute-o. Se o problema persistir, informe ao suporte o código de saída abaixo."
+
+msgid "Exit code: {code}"
+msgstr "Código de saída: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "A conexão com o host foi encerrada"
+
+msgid "Product feature approval is turned off."
+msgstr "A aprovação de recursos do produto está desativada."
+
+msgid "Ad · {sponsor}"
+msgstr "Anúncio · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Saiba mais  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Anúncio"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Digite o número AirDesk de 9 dígitos."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "O número não foi encontrado ou você não tem permissão para conectar."
+
+msgid "Computer not found."
+msgstr "Computador não encontrado."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "O host não consegue enviar vídeo nesta taxa de quadros; mantendo a taxa atual"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "O host não consegue enviar vídeo na taxa de quadros solicitada; usando uma taxa menor"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Esta taxa de quadros exige Pro para todos os clientes; mantendo a taxa atual"
+
+msgid "Allow AirDesk"
+msgstr "Permitir AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Arraste o AirDesk para a lista"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Solte o ícone na lista de apps dos Ajustes do Sistema e ative a chave."
+
+msgid "More options"
+msgstr "Mais opções"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "O modo automático escolhe um codec que os dois dispositivos suportam por hardware: HEVC, depois AV1 e, por fim, H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automático"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Desligado: a atualização da tela precisa ser pelo menos 2x o FPS da transmissão"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Desligado: o vídeo é maior que 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Desligado: requer vídeo SDR de 8 bits"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Desligado: o FPS da transmissão precisa ser de 30 a 120"
+
+msgid "Off: display clock unavailable"
+msgstr "Desligado: relógio da tela indisponível"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "O PC remoto está mudando para a área de trabalho conectada. Reconectando..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Até 4× o FPS da transmissão"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ou menos · SDR 8 bits"
+
+msgid "Off: video is larger than 4K"
+msgstr "Desligado: o vídeo é maior que 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Usa LS1 até o driver aceitar"
+
+msgid "Not allowed on this computer:"
+msgstr "Não permitido neste computador:"
+
+msgid "keyboard and mouse"
+msgstr "teclado e mouse"
+
+msgid "audio"
+msgstr "áudio"
+
+msgid "clipboard"
+msgstr "área de transferência"
+
+msgid "file transfer"
+msgstr "transferência de arquivos"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Alguns itens não puderam ser excluídos. Atualize para ver o que restou."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Não foi possível excluir o item. Ele pode estar aberto em outro programa."
+
+msgid "This folder has too many items for this action."
+msgstr "Esta pasta tem itens demais para esta ação."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Atualize o AirDesk no host para usar esta ação."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Este arquivo não é de texto e não pode ser editado."
+
+msgid "This file's text encoding is not supported."
+msgstr "A codificação de texto deste arquivo não é suportada."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Arquivos maiores que 64 MiB não podem ser editados."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Alguns caracteres não podem ser salvos na codificação deste arquivo."
+
+msgid "Choose a file."
+msgstr "Escolha um arquivo."
+
+msgid "Deleting…"
+msgstr "Excluindo…"
+
+msgid "Deleted"
+msgstr "Excluído"
+
+msgid "Deleted {count} items"
+msgstr "{count} itens excluídos"
+
+msgid "Duplicating…"
+msgstr "Duplicando…"
+
+msgid "Duplicated as {name}"
+msgstr "Duplicado como {name}"
+
+msgid "Opening…"
+msgstr "Abrindo…"
+
+msgid "Saving…"
+msgstr "Salvando…"
+
+msgid "Saved"
+msgstr "Salvo"
+
+msgid "Another file operation is running."
+msgstr "Outra operação de arquivo está em andamento."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Linha {line}/{lines}, coluna {column}"
+
+msgid "The cut buffer is empty"
+msgstr "O buffer de recorte está vazio"
+
+msgid "Nothing to undo"
+msgstr "Nada para desfazer"
+
+msgid "Nothing to redo"
+msgstr "Nada para refazer"
+
+msgid "Not found"
+msgstr "Não encontrado"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} ocorrências substituídas"
+
+msgid "Enter a line number"
+msgstr "Digite um número de linha"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Solte arquivos no painel do computador remoto para enviá-los."
+
+msgid "Remote computer"
+msgstr "Computador remoto"
+
+msgid "This computer"
+msgstr "Este computador"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "A permissão de administrador foi recusada. As configurações de ativação não foram alteradas."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "O Windows ainda está aplicando as configurações de ativação. Verifique novamente em instantes."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Não foi possível alterar as configurações de ativação. Tente novamente ou ative-as no Gerenciador de Dispositivos."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "A permissão de administrador foi recusada. O serviço não foi alterado."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "A permissão foi recusada. A inicialização no login não foi alterada."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Não foi possível instalar o serviço do AirDesk. Tente novamente ou reinstale o AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Não foi possível remover o serviço do AirDesk. Tente novamente."
+
+msgid "Could not change start on login."
+msgstr "Não foi possível alterar a inicialização no login."
+
+msgid "AirDesk service installed"
+msgstr "Serviço do AirDesk instalado"
+
+msgid "AirDesk service removed"
+msgstr "Serviço do AirDesk removido"
+
+msgid "Start on login turned on"
+msgstr "Inicialização no login ativada"
+
+msgid "Start on login turned off"
+msgstr "Inicialização no login desativada"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "A permissão de administrador do Windows foi recusada, então a atualização não foi instalada. O AirDesk não perguntará novamente até você escolher Tentar novamente ou reiniciar o AirDesk."
+
+msgid "This computer is already online."
+msgstr "Este computador já está online."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Solicitação de ativação entregue a um dispositivo AirDesk. Verifique o status do computador depois que ele ligar."
+
+msgid "Last device activity"
+msgstr "Última atividade do dispositivo"
+
+msgid "Remote boot"
+msgstr "Inicialização remota"
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "{ext} file"
+msgstr "Arquivo {ext}"
+
+msgid "{count} items"
+msgstr "{count} itens"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} arquivos e {folders} pastas. Tamanho total: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "O computador remoto bloqueou o acesso a esta pasta. Em um Mac, permita o AirDesk em Ajustes do Sistema → Privacidade e Segurança → Arquivos e Pastas (ou Acesso Total ao Disco) nesse computador."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "O macOS bloqueou o acesso a esta pasta. Permita o AirDesk em Ajustes do Sistema → Privacidade e Segurança → Arquivos e Pastas (ou Acesso Total ao Disco) e atualize."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "O acesso a esta pasta foi negado neste computador."
+
+msgid "CCTV view"
+msgstr "Visualização tipo CFTV"
+
+msgid "Exit CCTV view"
+msgstr "Sair da visualização CFTV"
+
+msgid "{count} computers"
+msgstr "{count} computadores"
+
+msgid "USB sharing service unavailable."
+msgstr "Serviço de compartilhamento USB indisponível."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Verifique o exportador USB/IP neste PC."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Nenhum dispositivo USB está compartilhado neste PC."
+
+msgid "Share a device, then search again."
+msgstr "Compartilhe um dispositivo e pesquise novamente."
+
+msgid "Shared on this PC"
+msgstr "Compartilhado neste PC"
+
+msgid "Shared on the remote PC"
+msgstr "Compartilhado no PC remoto"
+
+msgid "Send to remote"
+msgstr "Enviar ao remoto"
+
+msgid "Use on this PC"
+msgstr "Usar neste PC"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "O recebimento de USB remoto está indisponível."
+
+msgid "Searching the remote PC…"
+msgstr "Pesquisando no PC remoto…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "O compartilhamento USB remoto está indisponível."
+
+msgid "Search to check the remote PC."
+msgstr "Pesquise para verificar o PC remoto."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Nenhum dispositivo USB está compartilhado no PC remoto."
+
+msgid "Other USB devices on this PC"
+msgstr "Outros dispositivos USB neste PC"
+
+msgid "This PC"
+msgstr "Este PC"
+
+msgid "Remote PC"
+msgstr "PC remoto"
+
+msgid "Searching this PC…"
+msgstr "Pesquisando neste PC…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Outros dispositivos USB no PC remoto"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Desbloqueie a área de trabalho do Windows no PC remoto."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "O USB remoto exige permissões de entrada e de transferência de arquivos."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "O PC remoto não suporta a descoberta de dispositivos USB."
+
+msgid "Remote USB search timed out."
+msgstr "A busca de USB remoto expirou."
+
+msgid "Remote USB search failed."
+msgstr "A busca de USB remoto falhou."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Para dispositivos conectados, o PC remoto precisa de um AirDesk mais recente."
+
+msgid "Share a device locally to send it."
+msgstr "Compartilhe um dispositivo localmente para enviá-lo."
+
+msgid "{count} more USB devices"
+msgstr "Mais {count} dispositivos USB"
+
+msgid "USB devices"
+msgstr "Dispositivos USB"
+
+msgid "USB device"
+msgstr "Dispositivo USB"
+
+msgid "Refresh"
+msgstr "Atualizar"
+
+msgid "Forwarding"
+msgstr "Encaminhando"
+
+msgid "Release device"
+msgstr "Liberar dispositivo"
+
+msgid "This PC → Remote PC"
+msgstr "Este PC → PC remoto"
+
+msgid "Remote PC → This PC"
+msgstr "PC remoto → Este PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Atualize para verificar os dispositivos USB neste PC."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Atualize para verificar os dispositivos USB no PC remoto."
+
+msgid "Share a device, then refresh."
+msgstr "Compartilhe um dispositivo e atualize."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Se estiver ausente, instale o USB/IP neste PC."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Se estiver ausente, instale o USB/IP no PC remoto."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Configurações → Hospedagem → Instalar USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Neste PC, confira o USB/IP em Configurações → Hospedagem para ativar o compartilhamento temporário."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "O PC receptor precisa do USB/IP."
+
+msgid "Share and send"
+msgstr "Compartilhar e enviar"
+
+msgid "Not shared"
+msgstr "Não compartilhado"
+
+msgid "Preparing USB device…"
+msgstr "Preparando dispositivo USB…"
+
+msgid "Reconnect this session"
+msgstr "Reconectar esta sessão"
+
+msgid "Reconnecting"
+msgstr "Reconectando"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Peça ao proprietário para compartilhar no PC remoto."
+
+msgid "USB permissions required."
+msgstr "Requer permissões de USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Entrada, teclado, mouse e transferência de arquivos"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Send as mic"
+msgstr "Enviar como microfone"
+
+msgid "The whole USB device moves."
+msgstr "O dispositivo USB inteiro é movido."
+
+msgid "Sets the remote default input."
+msgstr "Define a entrada padrão remota."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Microfone USB conectado como entrada padrão remota."
+
+msgid "Share microphone"
+msgstr "Compartilhar microfone"
+
+msgid "Stop sharing microphone"
+msgstr "Parar de compartilhar o microfone"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Compartilhando este microfone com o PC remoto."
+
+msgid "Microphone sharing stopped."
+msgstr "O compartilhamento do microfone parou."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Verifique a recepção do microfone no host. O Windows precisa do AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Atualize o AirDesk no host para compartilhar seu microfone."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "O compartilhamento do microfone exige permissão de áudio."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Verifique o microfone e as permissões de privacidade dele."
+
+msgid "Checking the remote microphone…"
+msgstr "Verificando o microfone remoto…"
+
+msgid "Host microphone unavailable"
+msgstr "Microfone do host indisponível"
+
+msgid "Host microphone ready"
+msgstr "Microfone do host pronto"
+
+msgid "USB audio"
+msgstr "Áudio USB"
+
+msgid "USB/IP setup required"
+msgstr "Requer configuração do USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Selecione um dispositivo para configurar o USB/IP neste PC."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Configurar o USB/IP e compartilhar este dispositivo?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "O AirDesk abrirá a instalação do USB/IP com aprovação de administrador e depois compartilhará este dispositivo. A instalação pode reiniciar os hubs USB e mudar o serviço de compartilhamento para iniciar sob demanda."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Todas as funções de áudio são movidas juntas. Se o microfone não for selecionado automaticamente, selecione-o em Som → Entrada no PC remoto."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "O compartilhamento USB termina quando esta sessão é desconectada. O dispositivo fica indisponível localmente enquanto é usado remotamente."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Áudio USB conectado. Selecione o microfone em Som → Entrada no PC remoto."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "O AirDesk não conseguiu verificar o usbipd-win 5.3.0. Verifique a versão, a assinatura e a pasta de instalação."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Reinicie o Windows para concluir a instalação do USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "O Controle de Aplicativo do Windows bloqueou a instalação do USB/IP. Fale com seu administrador."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Falha na instalação do USB/IP. Verifique o USB/IP em Configurações → Hospedagem."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "O compartilhamento USB temporário continua desativado. Feche outras conexões USB/IP e verifique o serviço e o firewall."
+
+msgid "Device"
+msgstr "Dispositivo"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Este dispositivo continuará compartilhado após o fim da sessão. Outros computadores que alcancem o serviço USB/IP também podem acessá-lo. O dispositivo fica indisponível localmente enquanto é usado remotamente."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Para parar de compartilhar, confira o ID do barramento com usbipd list e execute este comando como administrador:"
+
+msgid "USB sharing was cancelled."
+msgstr "O compartilhamento USB foi cancelado."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "O dispositivo USB mudou. Atualize a lista e tente novamente."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Falha no compartilhamento USB. Verifique o serviço USB/IP e atualize a lista."
+
+msgid "This USB device is already in use"
+msgstr "Este dispositivo USB já está em uso"
+
+msgid "The host USB connection limit was reached"
+msgstr "O limite de conexões USB do host foi atingido"
+
+msgid "This USB session is already open"
+msgstr "Esta sessão USB já está aberta"
+
+msgid "The USB device check timed out"
+msgstr "A verificação do dispositivo USB expirou"
+
+msgid "USB/IP device check could not start"
+msgstr "Não foi possível iniciar a verificação do dispositivo USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Verifique o USB/IP no PC receptor e atualize a lista."
+
+msgid "USB device connection stopped"
+msgstr "Conexão do dispositivo USB interrompida"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Não foi possível reconectar o dispositivo USB. Atualize a lista e tente novamente."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Pedido de compartilhamento USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Revise o pedido na janela principal do AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · É necessário configurar o microfone"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Instale o driver USB/IP pela janela principal do AirDesk para receber o áudio do microfone."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Driver de recebimento USB/IP ausente"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Abra a janela principal do AirDesk e instale o driver para receber dispositivos USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Compartilhamento USB"
+
+msgid "The USB share request was not approved."
+msgstr "O pedido de compartilhamento USB não foi aprovado."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Não foi possível conectar o dispositivo USB remoto. Verifique o menu USB no AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Conexão de dispositivo USB solicitada"
+
+msgid "USB device disconnected"
+msgstr "Dispositivo USB desconectado"
+
+msgid "USB device connected"
+msgstr "Dispositivo USB conectado"
+
+msgid "USB device connection timed out"
+msgstr "A conexão do dispositivo USB expirou"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Desconecte um dispositivo USB existente para conectar outro"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Pesquise novamente; este dispositivo USB não é mais compartilhado com esse ID"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "O USB/IP exige assinatura Pro e permissões de teclado, mouse e transferência de arquivos ativadas"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "A exportação USB/IP exige a área de trabalho ativa do Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "A exportação USB/IP não está mais disponível"
+
+msgid "USB/IP is not ready"
+msgstr "O USB/IP não está pronto"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Este dispositivo USB já está conectado ou conectando"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Aguarde a desconexão do dispositivo USB anterior terminar"
+
+msgid "Administrator permission was declined."
+msgstr "A permissão de administrador foi recusada."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Não foi possível identificar o PC receptor."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "O compartilhamento pode continuar ativado. Verifique a lista de dispositivos USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Encaminhamento cancelado. Verifique se o compartilhamento USB continua ativado."
+
+msgid "Remote volume"
+msgstr "Volume remoto"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Rolar para cima"
+
+msgid "Scroll down"
+msgstr "Rolar para baixo"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Absolute mouse mode"
+msgstr "Modo mouse absoluto"
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Exit fullscreen"
+msgstr "Sair da tela cheia"
+
+msgid "Hide log"
+msgstr "Ocultar log"
+
+msgid "Hide toolbar"
+msgstr "Ocultar barra de ferramentas"
+
+msgid "Keyboard and navigation"
+msgstr "Teclado e navegação"
+
+msgid "Next"
+msgstr "Próximo"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Recent apps"
+msgstr "Apps recentes"
+
+msgid "Refresh Android screen"
+msgstr "Atualizar a tela do Android"
+
+msgid "Show all windows"
+msgstr "Mostrar todas as janelas"
+
+msgid "Source size"
+msgstr "Tamanho da origem"
+
+msgid "Stream resolution"
+msgstr "Resolução da transmissão"
+
+msgid "Host video total"
+msgstr "Vídeo do host total"
+
+msgid "Host capture"
+msgstr "Captura do host"
+
+msgid "Host encode"
+msgstr "Codificação no host"
+
+msgid "Host video frame time"
+msgstr "Tempo de quadro de vídeo do host"
+
+msgid "Client video total"
+msgstr "Vídeo do cliente total"
+
+msgid "Client decode"
+msgstr "Decodificação no cliente"
+
+msgid "Client video frame time"
+msgstr "Tempo de quadro de vídeo do cliente"
+
+msgid "Network latency"
+msgstr "Latência da rede"
+
+msgid "Host audio total"
+msgstr "Áudio do host total"
+
+msgid "Host audio encode"
+msgstr "Codificação de áudio do host"
+
+msgid "Host audio frame time"
+msgstr "Tempo de quadro de áudio do host"
+
+msgid "Client audio total"
+msgstr "Áudio do cliente total"
+
+msgid "Client audio decode"
+msgstr "Decodificação de áudio do cliente"
+
+msgid "Client audio frame time"
+msgstr "Tempo de quadro de áudio do cliente"
+
+msgid "AirDesk packet metrics"
+msgstr "Métricas de pacotes do AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Solicitar impressão em PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Selecione um PDF para imprimir em {host}"
+
+msgid "Send to remote printer"
+msgstr "Enviar à impressora remota"
+
+msgid "PDF documents"
+msgstr "Documentos PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF inválido ou alterado. Selecione um PDF local de até 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Já há um trabalho de impressão em PDF em andamento."
+
+msgid "Could not open the PDF chooser."
+msgstr "Não foi possível abrir o seletor de PDF."
+
+msgid "PDF print request queued."
+msgstr "Pedido de impressão em PDF na fila."
+
+msgid "PDF print request failed."
+msgstr "Falha no pedido de impressão em PDF."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "A impressão remota não está disponível nesta sessão."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF remoto"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF enviado ao portal de impressão do host."
+
+msgid "Printing was cancelled on the host."
+msgstr "A impressão foi cancelada no host."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Envio de PDF para impressão não confirmado. Verifique a fila de impressão do host antes de tentar novamente."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF entregue ao gerenciador de impressão do host."
+
+msgid "No PDF was selected."
+msgstr "Nenhum PDF foi selecionado."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF salvo no host. A impressão não começou."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Captura de tela salva: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Falha na captura de tela: não foi possível capturar o quadro atual"
+
+msgid "Could not save the screenshot."
+msgstr "Não foi possível salvar a captura de tela."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Não foi possível verificar a captura de tela salva."
+
+msgid "Could not save the screenshot details."
+msgstr "Não foi possível salvar os detalhes da captura de tela."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Não foi possível copiar a captura de tela para a área de transferência."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Captura de tela copiada para a área de transferência"
+
+msgid "Could not open the captures folder."
+msgstr "Não foi possível abrir a pasta de capturas."
+
+msgid "Captures folder opened"
+msgstr "Pasta de capturas aberta"
+
+msgid "Recording started: {folder}"
+msgstr "Gravação iniciada: {folder}"
+
+msgid "Recording stopped"
+msgstr "Gravação interrompida"
+
+msgid "Recording disabled by host policy"
+msgstr "Gravação desativada pela política do host"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Gravação interrompida: cota de disco excedida"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Gravação interrompida: não foi possível salvar um quadro"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Gravação interrompida: não foi possível gravar o arquivo de vídeo"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "A entrada remota está indisponível. Verifique o acesso desta conta a /dev/uinput. O AirDesk tenta novamente a cada 5 segundos."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "A entrada remota está indisponível. Verifique se o módulo uinput está carregado. O AirDesk tenta novamente a cada 5 segundos."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "A entrada remota está indisponível. Verifique o acesso à tela X11. O AirDesk tenta novamente a cada 5 segundos."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "A entrada remota está indisponível. O AirDesk tenta novamente a cada 5 segundos."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Este método de entrada remota não está disponível. Verifique as configurações de entrada e a versão instalada."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Não foi possível enviar o que foi solto: selecione até 256 arquivos com caminhos válidos."
+
+msgid "Unable to read the dropped file path."
+msgstr "Não foi possível ler o caminho do arquivo solto."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "a visão geral dos monitores requer uma sessão de desktop Pro conectada"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "o host não confirmou os recursos de visão geral dos monitores"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "O tamanho da origem da visão geral dos monitores não está disponível"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Aguarde a visão geral anterior dos monitores restaurar a transmissão"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Aguarde a troca de tela atual antes de abrir a visão geral dos monitores"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "A restauração da transmissão da visão geral dos monitores expirou; as configurações salvas foram preservadas"
+
+msgid "Monitor overview source request timed out"
+msgstr "A solicitação da origem da visão geral dos monitores expirou"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Falha ao restaurar a transmissão da visão geral dos monitores: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "A visão geral dos monitores não conseguiu restaurar a transmissão; as configurações salvas foram preservadas"
+
+msgid "Monitor overview window is not ready"
+msgstr "A janela da visão geral dos monitores não está pronta"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Aguarde o primeiro quadro de vídeo antes de abrir a visão geral dos monitores"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Não foi possível inicializar a entrada da visão geral dos monitores"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Falha na transmissão da visão geral dos monitores: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "A visão geral dos monitores está aguardando o host restaurar a transmissão"
+
+msgid "No video"
+msgstr "Sem vídeo"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "O compartilhamento de tela não foi aprovado. Desconecte todas as sessões remotas, reconecte e permita o compartilhamento neste computador."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "O compartilhamento de tela terminou. Desconecte todas as sessões remotas e reconecte para solicitar o compartilhamento novamente."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "O pedido de compartilhamento de tela expirou. Desconecte todas as sessões remotas e reconecte para tentar de novo."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "O compartilhamento de janela não está disponível. Verifique se sua área de trabalho suporta compartilhar uma única janela."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "O compartilhamento de tela não está disponível. Verifique o serviço de compartilhamento da área de trabalho, desconecte todas as sessões remotas e reconecte."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Salvo em Downloads/AirDesk. Área de transferência inalterada."
+
+msgid "Client GPU display"
+msgstr "Exibição na GPU do cliente"
+
+msgid "Current / limit"
+msgstr "Atual / limite"
+
+msgid "Pending data"
+msgstr "Dados pendentes"
+
+msgid "In flight"
+msgstr "Em trânsito"
+
+msgid "Packet loss"
+msgstr "Perda de pacotes"
+
+msgid "Sent / received"
+msgstr "Enviados / recebidos"
+
+msgid "Save logs here"
+msgstr "Salvar logs aqui"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Não foi possível salvar os logs. Escolha uma pasta privada da qual você seja dono."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Um PDF chegou do computador remoto."
+
+msgid "Print on this computer…"
+msgstr "Imprimir neste computador…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF enviado ao portal de impressão local."
+
+msgid "Local printing was cancelled."
+msgstr "A impressão local foi cancelada."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Envio para impressão não confirmado. Verifique a fila de impressão local antes de tentar novamente."
+
+msgid "USB forwarding unavailable"
+msgstr "Encaminhamento USB indisponível"
+
+msgid "USB list unavailable"
+msgstr "Lista de USB indisponível"
+
+msgid "No local USB devices"
+msgstr "Nenhum dispositivo USB local"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Configurações → USB/IP → Instalar USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Neste PC, abra Configurações → USB/IP para ativar o compartilhamento temporário."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Falha na instalação do USB/IP. Verifique o status em Configurações → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Não foi possível confirmar a entrega"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Verifique Downloads/AirDesk no PC remoto antes de enviar novamente."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Tela"
+
+msgid "Screen"
+msgstr "Tela"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "F"
+
+msgid "Front"
+msgstr "Frontal"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "T"
+
+msgid "Rear"
+msgstr "Traseira"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Refresh video"
+msgstr "Atualizar vídeo"
+
+msgid "View only"
+msgstr "Somente visualização"
+
+msgid "Select a text field before typing."
+msgstr "Selecione um campo de texto antes de digitar."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "O texto é enviado quando confirmado no seu Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Limite de transferência bidirecional"
+
+msgid "File transfer limit"
+msgstr "Limite de transferência de arquivos"
+
+msgid "Remote printing for this session"
+msgstr "Impressão remota nesta sessão"
+
+msgid "Allow automatic local printing"
+msgstr "Permitir impressão local automática"
+
+msgid "Video source"
+msgstr "Fonte de vídeo"
+
+msgid "Front camera"
+msgstr "Câmera frontal"
+
+msgid "Rear camera"
+msgstr "Câmera traseira"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "A entrada remota está pausada. Volte à área de trabalho do Windows no host."
+
+msgid "The Windows desktop is active again."
+msgstr "A área de trabalho do Windows está ativa novamente."
+
+msgid "The stream resolution change got no response."
+msgstr "A alteração da resolução da transmissão não teve resposta."
+
+msgid "Could not change the stream resolution."
+msgstr "Não foi possível alterar a resolução da transmissão."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Modo de mouse por gamepad ativado"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Modo de mouse por gamepad desativado"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Não foi possível alternar o vídeo. Verifique a permissão e a disponibilidade da câmera do telefone."
+
+msgid "Reboot PC"
+msgstr "Reiniciar PC"
+
+msgid "Restart remote PC"
+msgstr "Reiniciar PC remoto"
+
+msgid "Running tasks will be closed."
+msgstr "As tarefas em execução serão fechadas."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "O tempo de uso continua contando durante a reinicialização."
+
+msgid "Restart and reconnect"
+msgstr "Reiniciar e reconectar"
+
+msgid "Re:PC remote screen"
+msgstr "Tela remota do Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Permitir que o usuário remoto execute comandos de administrador nesta sessão?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Clique em Permitir neste PC ou pressione F8 no teclado dele. O Windows solicitará aprovação de administrador."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Se continuar falhando, uma das redes pode não permitir conexões diretas: tente outra rede, como o roteador Wi-Fi do celular, ou ative IPv6 ou UPnP no roteador."

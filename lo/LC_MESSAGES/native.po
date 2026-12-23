@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "ກຳລັງຢືນຢັນຜົນອອກ"
+
+msgid "10-bit applied"
+msgstr "ນຳໃຊ້ 10-bit ແລ້ວ"
+
+msgid "Update the host app to use 10-bit."
+msgstr "ອັບເດດແອັບຂອງໂຮສເພື່ອໃຊ້ 10-bit."
+
+msgid "Checking both devices"
+msgstr "ກຳລັງກວດທັງສອງອຸປະກອນ"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ເລືອກ HEVC · 4:2:0 · SDR ກ່ອນ."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "ອຸປະກອນນີ້ຖອດລະຫັດ/ສະແດງ 10-bit ບໍ່ໄດ້"
+
+msgid "Host cannot encode 10-bit"
+msgstr "ໂຮສເຂົ້າລະຫັດ 10-bit ບໍ່ໄດ້"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit ໃຊ້ບໍ່ໄດ້ໃນການເຊື່ອມຕໍ່ນີ້."
+
+msgid "10-bit not applied · select to retry."
+msgstr "ຍັງບໍ່ໄດ້ນຳໃຊ້ 10-bit · ເລືອກເພື່ອລອງໃໝ່."
+
+msgid "Current output: 8-bit"
+msgstr "ຜົນອອກປັດຈຸບັນ: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "ກຳລັງລໍຖ້າວິດີໂອອອກ"
+
+msgid "Active"
+msgstr "ກຳລັງໃຊ້"
+
+msgid "Waiting"
+msgstr "ກຳລັງລໍຖ້າ"
+
+msgid "Experimental"
+msgstr "ທົດລອງ"
+
+msgid "Upscaling"
+msgstr "ການຂະຫຍາຍຄວາມລະອຽດ"
+
+msgid "Only when window > video size"
+msgstr "ເມື່ອໜ້າຕ່າງ > ຂະໜາດວິດີໂອ ເທົ່ານັ້ນ"
+
+msgid "Frame interpolation"
+msgstr "ການແຊກເຟຣມ"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "ອັດຕາຣີເຟຣຊຈໍຕ້ອງສູງກວ່າ FPS ຂອງສະຕຣີມ"
+
+msgid "Up to 2× stream FPS"
+msgstr "ສູງສຸດ 2 ເທົ່າຂອງ FPS ສະຕຣີມ"
+
+msgid "Needs a 30+ FPS source"
+msgstr "ຕ້ອງມີແຫຼ່ງ 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "ລໍຖ້າເມື່ອໜ້າຈໍສ່ວນໃຫຍ່ຢູ່ນິ້ງ"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ຫຼື ຕ່ຳກວ່າ · SDR 8-bit"
+
+msgid "May add display latency."
+msgstr "ອາດເພີ່ມຄວາມໜ່ວງຂອງການສະແດງຜົນ."
+
+msgid "Color format"
+msgstr "ຮູບແບບສີ"
+
+msgid "Unavailable"
+msgstr "ໃຊ້ບໍ່ໄດ້"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 ຕ້ອງມີການຮອງຮັບຮາດແວທັງສອງຝ່າຍ."
+
+msgid "Color depth"
+msgstr "ຄວາມເລິກຂອງສີ"
+
+msgid "8-bit color"
+msgstr "ສີ 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "ສີ 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "ຈໍນີ້ໃຊ້ຮູບແບບສີທີ່ທ່ານຕ້ອງການບໍ່ໄດ້. ສະຫຼັບໄປ 8-bit 4:2:0 ແລ້ວ."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "ຈໍນີ້ກຳລັງສະຕຣີມໃນ 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "ບໍ່ສາມາດສະຫຼັບໄປຈໍນີ້ໃນ 8-bit 4:2:0 ໄດ້."
+
+msgid "Could not switch to this display."
+msgstr "ບໍ່ສາມາດສະຫຼັບໄປຈໍນີ້ໄດ້."
+
+msgid "Pending"
+msgstr "ກຳລັງລໍຖ້າ"
+
+msgid "Applied"
+msgstr "ນຳໃຊ້ແລ້ວ"
+
+msgid "Requested"
+msgstr "ຂໍແລ້ວ"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "ທັງສອງອຸປະກອນ · HEVC 4:2:0 SDR ເທົ່ານັ້ນ"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "ເລືອກ 8-bit ກ່ອນປ່ຽນໂຄເດັກ ຫຼື 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "ຮັບໄຟລ໌ຄລິບບອດ"
+
+msgid "Connected team members"
+msgstr "ສະມາຊິກທີມທີ່ເຊື່ອມຕໍ່ຢູ່"
+
+msgid "This connection has no team context"
+msgstr "ການເຊື່ອມຕໍ່ນີ້ບໍ່ມີບໍລິບົດທີມ"
+
+msgid "No other team members are connected"
+msgstr "ບໍ່ມີສະມາຊິກທີມອື່ນເຊື່ອມຕໍ່ຢູ່"
+
+msgid " · Overview"
+msgstr " · ພາບລວມ"
+
+msgid "Back"
+msgstr "ກັບຄືນ"
+
+msgid "Auto"
+msgstr "ອັດຕະໂນມັດ"
+
+msgid "Fit"
+msgstr "ພໍດີ"
+
+msgid "Fit to view"
+msgstr "ປັບໃຫ້ພໍດີມຸມມອງ"
+
+msgid "Close"
+msgstr "ປິດ"
+
+msgid "Close overview"
+msgstr "ປິດພາບລວມ"
+
+msgid "Display"
+msgstr "ຈໍສະແດງຜົນ"
+
+msgid " · Waiting"
+msgstr " · ກຳລັງລໍຖ້າ"
+
+msgid " · View only"
+msgstr " · ເບິ່ງຢ່າງດຽວ"
+
+msgid " · Active"
+msgstr " · ກຳລັງໃຊ້"
+
+msgid "Focus  ↗"
+msgstr "ເບິ່ງສະເພາະ  ↗"
+
+msgid "Mute remote audio"
+msgstr "ປິດສຽງໄລຍະໄກ"
+
+msgid "Unmute remote audio"
+msgstr "ເປີດສຽງໄລຍະໄກ"
+
+msgid "Hide stats"
+msgstr "ເຊື່ອງສະຖິຕິ"
+
+msgid "Native resolution"
+msgstr "ຄວາມລະອຽດຕົ້ນສະບັບ"
+
+msgid "Resolution"
+msgstr "ຄວາມລະອຽດ"
+
+msgid "Frame rate"
+msgstr "ອັດຕາເຟຣມ"
+
+msgid "Displays"
+msgstr "ຈໍສະແດງຜົນ"
+
+msgid " online"
+msgstr " ອອນລາຍ"
+
+msgid "Switch here · new window on the right"
+msgstr "ສະຫຼັບທີ່ນີ້ · ໜ້າຕ່າງໃໝ່ດ້ານຂວາ"
+
+msgid "Select a display in this window."
+msgstr "ເລືອກຈໍສະແດງຜົນໃນໜ້າຕ່າງນີ້."
+
+msgid "Monitor overview"
+msgstr "ພາບລວມຈໍ"
+
+msgid "Add virtual display"
+msgstr "ເພີ່ມຈໍສະແດງຜົນສະເໝືອນ"
+
+msgid "Add only"
+msgstr "ເພີ່ມຢ່າງດຽວ"
+
+msgid "Add VDD in new window"
+msgstr "ເພີ່ມ VDD ໃນໜ້າຕ່າງໃໝ່"
+
+msgid "New window"
+msgstr "ໜ້າຕ່າງໃໝ່"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "ເລືອກ ID ຂອງຈໍສະເໝືອນທີ່ການເຊື່ອມຕໍ່ນີ້ເພີ່ມ."
+
+msgid "Remove virtual display"
+msgstr "ລຶບຈໍສະແດງຜົນສະເໝືອນ"
+
+msgid "Refresh displays"
+msgstr "ໂຫຼດຈໍສະແດງຜົນໃໝ່"
+
+msgid "Extra display windows are available with Pro."
+msgstr "ໜ້າຕ່າງສະແດງຜົນເພີ່ມເຕີມໃຊ້ໄດ້ກັບ Pro."
+
+msgid "Organization & contract"
+msgstr "ອົງກອນ ແລະ ສັນຍາ"
+
+msgid "Devices & team"
+msgstr "ອຸປະກອນ ແລະ ທີມ"
+
+msgid "My account"
+msgstr "ບັນຊີຂອງຂ້ອຍ"
+
+msgid "Find USB devices"
+msgstr "ຊອກຫາອຸປະກອນ USB"
+
+msgid "Exported on this PC"
+msgstr "ສົ່ງອອກໃນ PC ນີ້"
+
+msgid "Not available yet"
+msgstr "ຍັງບໍ່ມີໃຫ້ໃຊ້"
+
+msgid "Connected"
+msgstr "ເຊື່ອມຕໍ່ແລ້ວ"
+
+msgid "Connecting"
+msgstr "ກຳລັງເຊື່ອມຕໍ່"
+
+msgid "Connect"
+msgstr "ເຊື່ອມຕໍ່"
+
+msgid "Disconnect USB device"
+msgstr "ຕັດການເຊື່ອມຕໍ່ອຸປະກອນ USB"
+
+msgid "Organization"
+msgstr "ອົງກອນ"
+
+msgid "My computers"
+msgstr "ຄອມພິວເຕີຂອງຂ້ອຍ"
+
+msgid "Team computers · members · roles"
+msgstr "ຄອມພິວເຕີຂອງທີມ · ສະມາຊິກ · ບົດບາດ"
+
+msgid "Seats · plan · billing"
+msgstr "ບ່ອນນັ່ງ · ແພັກເກດ · ການຮຽກເກັບເງິນ"
+
+msgid "Plan & billing"
+msgstr "ແພັກເກດ ແລະ ການຮຽກເກັບເງິນ"
+
+msgid "Available with Pro"
+msgstr "ໃຊ້ໄດ້ກັບ Pro"
+
+msgid "Multiple display windows"
+msgstr "ຫຼາຍໜ້າຕ່າງສະແດງຜົນ"
+
+msgid "4:4:4 color"
+msgstr "ສີ 4:4:4"
+
+msgid "Screen recording"
+msgstr "ການບັນທຶກໜ້າຈໍ"
+
+msgid "Explore Pro"
+msgstr "ສຳຫຼວດ Pro"
+
+msgid "Available with Teams"
+msgstr "ໃຊ້ໄດ້ກັບ Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · ການຈັດການທີມ"
+
+msgid "Contract support"
+msgstr "ການຊ່ວຍເຫຼືອຕາມສັນຍາ"
+
+msgid "Deployment & support"
+msgstr "ການນຳໄປໃຊ້ ແລະ ການຊ່ວຍເຫຼືອ"
+
+msgid "Support is subject to your contract."
+msgstr "ການຊ່ວຍເຫຼືອຂຶ້ນກັບສັນຍາຂອງທ່ານ."
+
+msgid "Send shortcut"
+msgstr "ສົ່ງປຸ່ມລັດ"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "ເຄື່ອງມືເພີ່ມເຕີມ"
+
+msgid "Show log"
+msgstr "ສະແດງບັນທຶກ"
+
+msgid "Open captures folder"
+msgstr "ເປີດໂຟນເດີການຈັບພາບ"
+
+msgid "Video codec"
+msgstr "ໂຄເດັກວິດີໂອ"
+
+msgid "Statistics fields"
+msgstr "ລາຍການສະຖິຕິ"
+
+msgid "On"
+msgstr "ເປີດ"
+
+msgid "Off"
+msgstr "ປິດ"
+
+msgid "Quick settings"
+msgstr "ການຕັ້ງຄ່າດ່ວນ"
+
+msgid "2× interpolated"
+msgstr "ແຊກເຟຣມ 2×"
+
+msgid "Custom"
+msgstr "ກຳນົດເອງ"
+
+msgid "Native sends the display's original pixels."
+msgstr "ຕົ້ນສະບັບຈະສົ່ງພິກເຊວເດີມຂອງຈໍ."
+
+msgid "Bitrate limit"
+msgstr "ຂີດຈຳກັດບິດເຣດ"
+
+msgid "Clipboard transfer rate"
+msgstr "ອັດຕາໂອນຄລິບບອດ"
+
+msgid "Video quality"
+msgstr "ຄຸນນະພາບວິດີໂອ"
+
+msgid "Bitrate"
+msgstr "ບິດເຣດ"
+
+msgid "Input & audio"
+msgstr "ການປ້ອນ ແລະ ສຽງ"
+
+msgid "Mouse mode"
+msgstr "ໂໝດເມົ້າ"
+
+msgid "Absolute"
+msgstr "ສົມບູນ"
+
+msgid "Relative"
+msgstr "ສຳພັດ"
+
+msgid "Muted"
+msgstr "ປິດສຽງແລ້ວ"
+
+msgid "Open"
+msgstr "ເປີດ"
+
+msgid "Privacy mode"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວ"
+
+msgid "Hide host screen · local input allowed"
+msgstr "ເຊື່ອງໜ້າຈໍໂຮສ · ອະນຸຍາດການປ້ອນໃນເຄື່ອງ"
+
+msgid "Hide host screen · block local input"
+msgstr "ເຊື່ອງໜ້າຈໍໂຮສ · ບລັອກການປ້ອນໃນເຄື່ອງ"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ປົດລັອກໃນເຄື່ອງ: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "ການແບ່ງປັນໄຟລ໌ຄລິບບອດ"
+
+msgid "Send clipboard files"
+msgstr "ສົ່ງໄຟລ໌ຄລິບບອດ"
+
+msgid "File transfer list"
+msgstr "ລາຍການໂອນໄຟລ໌"
+
+msgid "File transfer rate"
+msgstr "ອັດຕາໂອນໄຟລ໌"
+
+msgid "Capture & statistics"
+msgstr "ຈັບພາບ ແລະ ສະຖິຕິ"
+
+msgid "Stop recording"
+msgstr "ຢຸດການບັນທຶກ"
+
+msgid "Record screen"
+msgstr "ບັນທຶກໜ້າຈໍ"
+
+msgid "Copy screen"
+msgstr "ສຳເນົາໜ້າຈໍ"
+
+msgid "Capture screen"
+msgstr "ຈັບພາບໜ້າຈໍ"
+
+msgid "Hide statistics"
+msgstr "ເຊື່ອງສະຖິຕິ"
+
+msgid "Show statistics"
+msgstr "ສະແດງສະຖິຕິ"
+
+msgid "More tools · statistics fields"
+msgstr "ເຄື່ອງມືເພີ່ມເຕີມ · ລາຍການສະຖິຕິ"
+
+msgid "Fullscreen"
+msgstr "ເຕັມຈໍ"
+
+msgid "Disconnect"
+msgstr "ຕັດການເຊື່ອມຕໍ່"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "ປິດ"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "ຕ້ອງເປັນສະມາຊິກ Pro ສຳລັບຄວາມລະອຽດສູງກວ່າ 1080p, ອັດຕາເຟຣມສູງກວ່າ 60 FPS ແລະ 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "ບໍ່ສາມາດເປີດບຣາວເຊີໄດ້. ລອງກົດປຸ່ມກວດຄວາມປອດໄພອີກຄັ້ງ."
+
+msgid "Could not open browser. URL: "
+msgstr "ບໍ່ສາມາດເປີດບຣາວເຊີໄດ້. URL: "
+
+msgid "Connected computer"
+msgstr "ຄອມພິວເຕີທີ່ເຊື່ອມຕໍ່"
+
+msgid "Terminal"
+msgstr "ເທີມິນອນ"
+
+msgid "File explorer"
+msgstr "ຕົວສຳຫຼວດໄຟລ໌"
+
+msgid "Remote automation"
+msgstr "ລະບົບອັດຕະໂນມັດໄລຍະໄກ"
+
+msgid "Remote tools"
+msgstr "ເຄື່ອງມືໄລຍະໄກ"
+
+msgid "Default display"
+msgstr "ຈໍເລີ່ມຕົ້ນ"
+
+msgid "Display "
+msgstr "ຈໍ "
+
+msgid " · Connected"
+msgstr " · ເຊື່ອມຕໍ່ແລ້ວ"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "ກຳລັງລໍຖ້າບໍລິການໂຮສ Windows ລົງທະບຽນຄອມພິວເຕີນີ້."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ບໍ່ສາມາດບັນທຶກການຕັ້ງຄ່າການແບ່ງປັນຂອງຄອມພິວເຕີນີ້ໄດ້."
+
+msgid "Could not save debug mode."
+msgstr "ບໍ່ສາມາດບັນທຶກໂໝດດີບັກໄດ້."
+
+msgid "Could not save the app language. Please try again."
+msgstr "ບໍ່ສາມາດບັນທຶກພາສາແອັບໄດ້. ກະລຸນາລອງໃໝ່."
+
+msgid "Auto (account)"
+msgstr "ອັດຕະໂນມັດ (ບັນຊີ)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "ປຸ່ມລັດໂຮສໃຊ້ບໍ່ໄດ້. ໃຊ້ \"ຢຸດການແບ່ງປັນ\" ເພື່ອສິ້ນສຸດການເຊື່ອມຕໍ່ໄລຍະໄກຂາເຂົ້າ."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "ປຸ່ມລັດໂຮສໃຊ້ບໍ່ໄດ້. ລອງການປະສົມປຸ່ມອື່ນ ຫຼື ກວດສິດອະນຸຍາດລະບົບ."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "ບໍ່ສາມາດເລີ່ມການຈັບປຸ່ມລັດໄດ້. ກະລຸນາລອງໃໝ່."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "ມີການໂອນໄຟລ໌ກຳລັງເຮັດຢູ່ແລ້ວ. ລອງໃໝ່ເມື່ອມັນສຳເລັດ."
+
+msgid "Failed stage: "
+msgstr "ຂັ້ນຕອນທີ່ລົ້ມເຫຼວ: "
+
+msgid "Reason: "
+msgstr "ເຫດຜົນ: "
+
+msgid "The process did not report a detailed reason."
+msgstr "process ບໍ່ໄດ້ລາຍງານເຫດຜົນລະອຽດ."
+
+msgid "Next step: "
+msgstr "ຂັ້ນຕອນຕໍ່ໄປ: "
+
+msgid "Error code: "
+msgstr "ລະຫັດຂໍ້ຜິດພາດ: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "ຄອມພິວເຕີນີ້ຢູ່ໃນໂໝດໂຮສເທົ່ານັ້ນ ຫຼັງຈາກ 30 ວັນທີ່ບໍ່ໄດ້ໃຊ້ການເຊື່ອມຕໍ່ໄລຍະໄກຂາອອກ. ເຂົ້າສູ່ລະບົບອີກຄັ້ງທີ່ນີ້ເພື່ອເຊື່ອມຕໍ່ກັບຄອມພິວເຕີອື່ນ. ການເຊື່ອມຕໍ່ຂາເຂົ້າຍັງໃຊ້ໄດ້."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "ບໍ່ສາມາດເປີດໂຟນເດີການບັນທຶກໄດ້: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "ການຕັ້ງຄ່າໄລຍະໄກບໍ່ຖືກຕ້ອງ"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "ບໍ່ສາມາດສົ່ງການປ່ຽນການຕັ້ງຄ່າໄປຫາບາງໜ້າຕ່າງໄລຍະໄກໄດ້"
+
+msgid "Remote window settings match: {counts}"
+msgstr "ການຕັ້ງຄ່າໜ້າຕ່າງໄລຍະໄກກົງກັນ: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "ການຕັ້ງຄ່າໜ້າຕ່າງໄລຍະໄກຖືກປະຕິເສດ: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "ບໍ່ສາມາດຢືນຢັນວ່າໄດ້ນຳໃຊ້ບິດເຣດຂອງໜ້າຕ່າງໄລຍະໄກ: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "ໂຮສໄດ້ນຳໃຊ້ຂີດຈຳກັດບິດເຣດທີ່ຕ່າງອອກໄປ: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "ກຳລັງຢືນຢັນການຕັ້ງຄ່າໜ້າຕ່າງໄລຍະໄກ: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "ການຕັ້ງຄ່າໜ້າຕ່າງໄລຍະໄກກົງກັນ: {counts} — ໜ້າຕ່າງທີ່ບໍ່ກົງກັນກຳລັງລໍຖ້າ, ຖືກປະຕິເສດ ຫຼື ຕ້ອງເຊື່ອມຕໍ່ໃໝ່. ແຖບເຄື່ອງມືແຕ່ລະອັນສະແດງຄ່າປັດຈຸບັນ"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "ການເຊື່ອມຕໍ່ສອງຈໍໃຊ້ໄດ້ກັບແພັກເກດ Pro ຂຶ້ນໄປ"
+
+msgid "Could not read network adapters."
+msgstr "ບໍ່ສາມາດອ່ານອະແດັບເຕີເຄືອຂ່າຍໄດ້."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "ຕ້ອງການສິດຜູ້ເບິ່ງແຍງລະບົບ. ລອງກົດ \"ອະນຸຍາດ\" ອີກຄັ້ງ."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "ການເປີດເຄື່ອງໄລຍະໄກພ້ອມແລ້ວ · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "ອາດຕ້ອງເປີດ Wake on LAN / PCIe wake ໃນ BIOS/UEFI ນຳ."
+
+msgid "Install link sent to your account email."
+msgstr "ສົ່ງລິ້ງຕິດຕັ້ງໄປອີເມວບັນຊີຂອງທ່ານແລ້ວ."
+
+msgid "Could not send the install link. Try again later."
+msgstr "ບໍ່ສາມາດສົ່ງລິ້ງຕິດຕັ້ງໄດ້. ລອງໃໝ່ພາຍຫຼັງ."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "ບໍ່ສາມາດບັນທຶກການເລືອກຂອງທ່ານໄດ້. ບໍ່ໄດ້ເປີດໃຊ້ການລາຍງານ. ກະລຸນາລອງໃໝ່."
+
+msgid "Could not open browser: {url}"
+msgstr "ບໍ່ສາມາດເປີດບຣາວເຊີໄດ້: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "ອະນຸຍາດການເຂົ້າເຖິງ Accessibility ໃຫ້ AirDesk ໃນການຕັ້ງຄ່າ macOS ເພື່ອໃຊ້ປຸ່ມລັດໂຮສ."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "ປຸ່ມລັດໂຮສເທິງ macOS ຮອງຮັບປຸ່ມຟັງຊັນ F1 ຫາ F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "ບໍ່ສາມາດລົງທະບຽນປຸ່ມລັດໂຮສໄດ້. ກວດສິດອະນຸຍາດຂອງລະບົບປະຕິບັດການແລ້ວລອງໃໝ່."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ປຸ່ມລັດນີ້ຖືກໃຊ້ຢູ່ແລ້ວ. ເລືອກການປະສົມປຸ່ມອື່ນ."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "ລະບົບປະຕິບັດການສະຫງວນປຸ່ມລັດນີ້ໄວ້. ເລືອກການປະສົມປຸ່ມອື່ນ."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "ບໍ່ສາມາດບັນທຶກການຕັ້ງຄ່າປຸ່ມລັດໄດ້. ກະລຸນາລອງໃໝ່."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "ໃຫ້ມີ Ctrl, Alt ຫຼື Meta ຮ່ວມກັບປຸ່ມ."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ບໍ່ສາມາດນຳໃຊ້ປຸ່ມລັດນີ້ໄດ້. ເລືອກການປະສົມປຸ່ມອື່ນ."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "ການລ້າງໜ້າຈໍກ່ອນໜ້າຄ້າງ. ການເຊື່ອມຕໍ່ໜ້າຈໍໃໝ່ໃຊ້ບໍ່ໄດ້ຊົ່ວຄາວ; ເຊດຊັນການປ້ອນ ແລະ ເທີມິນອນຍັງໃຊ້ໄດ້."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "ບໍ່ສາມາດດຳເນີນການໃຫ້ສຳເລັດໄດ້. ກວດການເຊື່ອມຕໍ່ ແລະ ສິດອະນຸຍາດລະບົບ, ແລ້ວລອງໃໝ່."
+
+msgid "Authenticated user"
+msgstr "ຜູ້ໃຊ້ທີ່ຢືນຢັນຕົວຕົນແລ້ວ"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · ການເຊື່ອມຕໍ່ໄລຍະໄກ"
+
+msgid "AirDesk remote access has started."
+msgstr "ການເຂົ້າເຖິງໄລຍະໄກຂອງ AirDesk ເລີ່ມແລ້ວ."
+
+msgid "A remote connection has started."
+msgstr "ມີການເຊື່ອມຕໍ່ໄລຍະໄກເລີ່ມຂຶ້ນ."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "ກົດ {shortcut} ໃນ PC ນີ້ເພື່ອສິ້ນສຸດການເຊື່ອມຕໍ່ໄລຍະໄກທັງໝົດ."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "ຄອມພິວເຕີ: {computer}\nຜູ້ໃຊ້: {account}"
+
+msgid "Dismiss"
+msgstr "ປິດ"
+
+msgid "Restart"
+msgstr "ເລີ່ມໃໝ່"
+
+msgid "Start when the computer starts"
+msgstr "ເລີ່ມເມື່ອຄອມພິວເຕີເລີ່ມທຳງານ"
+
+msgid "Quit"
+msgstr "ອອກ"
+
+msgid "Turn off host service"
+msgstr "ປິດບໍລິການໂຮສ"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — ໂຮສກຳລັງເຮັດວຽກ"
+
+msgid "Choose up to 16 files per send."
+msgstr "ເລືອກໄດ້ສູງສຸດ 16 ໄຟລ໌ຕໍ່ການສົ່ງ."
+
+msgid "Loading…"
+msgstr "ກຳລັງໂຫຼດ…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "ໃຊ້ຊື່ທີ່ຖືກຕ້ອງ ໂດຍບໍ່ມີ / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "ເປີດໂຟນເດີກ່ອນ."
+
+msgid "There is nothing to send here."
+msgstr "ບໍ່ມີຫຍັງໃຫ້ສົ່ງທີ່ນີ້."
+
+msgid "Created"
+msgstr "ສ້າງແລ້ວ"
+
+msgid "Renamed"
+msgstr "ປ່ຽນຊື່ແລ້ວ"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ບໍ່ສາມາດໂຫຼດບ່ອນນີ້ໄດ້. ກວດເສັ້ນທາງ ແລະ ສິດອະນຸຍາດຂອງໂຮສ."
+
+msgid "Preparing files…"
+msgstr "ກຳລັງກຽມໄຟລ໌…"
+
+msgid "Preparing download…"
+msgstr "ກຳລັງກຽມດາວໂຫຼດ…"
+
+msgid "Downloading…"
+msgstr "ກຳລັງດາວໂຫຼດ…"
+
+msgid "File sent"
+msgstr "ສົ່ງໄຟລ໌ແລ້ວ"
+
+msgid "Transfer skipped"
+msgstr "ຂ້າມການໂອນແລ້ວ"
+
+msgid "The source and destination are the same item."
+msgstr "ຕົ້ນທາງ ແລະ ປາຍທາງເປັນລາຍການດຽວກັນ."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "ຂໍ້ມູນກຳກັບໂຟນເດີເກີນ 16 MiB. ສົ່ງເປັນກຸ່ມນ້ອຍກວ່າ."
+
+msgid "There is not enough free space at the destination."
+msgstr "ປາຍທາງມີພື້ນທີ່ຫວ່າງບໍ່ພໍ."
+
+msgid "Available space unknown"
+msgstr "ບໍ່ຮູ້ພື້ນທີ່ຫວ່າງ"
+
+msgid "free"
+msgstr "ຫວ່າງ"
+
+msgid "Download complete"
+msgstr "ດາວໂຫຼດສຳເລັດ"
+
+msgid "Cancelling…"
+msgstr "ກຳລັງຍົກເລີກ…"
+
+msgid "Transfer cancelled"
+msgstr "ຍົກເລີກການໂອນແລ້ວ"
+
+msgid "Connection ended"
+msgstr "ການເຊື່ອມຕໍ່ສິ້ນສຸດແລ້ວ"
+
+msgid "Folder"
+msgstr "ໂຟນເດີ"
+
+msgid "File"
+msgstr "ໄຟລ໌"
+
+msgid "Quick access"
+msgstr "ເຂົ້າເຖິງດ່ວນ"
+
+msgid "Use a shorter file name filter."
+msgstr "ໃຊ້ຕົວກອງຊື່ໄຟລ໌ທີ່ສັ້ນກວ່າ."
+
+msgid "Home"
+msgstr "ໜ້າຫຼັກ"
+
+msgid "Desktop"
+msgstr "ເດັສທັອບ"
+
+msgid "Documents"
+msgstr "ເອກະສານ"
+
+msgid "Downloads"
+msgstr "ດາວໂຫຼດ"
+
+msgid "Pictures"
+msgstr "ຮູບພາບ"
+
+msgid "Music"
+msgstr "ເພງ"
+
+msgid "Videos"
+msgstr "ວິດີໂອ"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "ມີໄຟລ໌ຊື່ນີ້ຢູ່ແລ້ວ. ເລືອກຊື່ອື່ນ."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "ການເຂົ້າເຖິງໄຟລ໌ໃຊ້ບໍ່ໄດ້. ກວດສິດຂອງໂຮສ ແລະ ເປີດເຊດຊັນໃໝ່."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ການເຂົ້າເຖິງໂຟນເດີນີ້ຖືກປະຕິເສດ. ອະນຸຍາດການເຂົ້າເຖິງໄຟລ໌ໃນໂຮສ, ແລ້ວລອງໃໝ່."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "ໄຟລ໌ຕົ້ນທາງປ່ຽນໃນລະຫວ່າງການໂອນ. ສົ່ງອີກຄັ້ງ."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "ອັບເດດ AirDesk ໃນອຸປະກອນທັງສອງເພື່ອກວດສອບການໂອນໄຟລ໌."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "ກວດສອບໄຟລ໌ບໍ່ຜ່ານ. ປາຍທາງບໍ່ໄດ້ຖືກແທນທີ່; ລອງໃໝ່."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "ບໍ່ສາມາດອ່ານໄຟລ໌ເພື່ອກວດສອບໄດ້. ກວດການເຂົ້າເຖິງແລ້ວລອງໃໝ່."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "ໂຮສບໍ່ໄດ້ຢືນຢັນການເຂົ້າເຖິງໄຟລ໌. ອັບເດດຄອມພິວເຕີທັງສອງ ແລະ ກວດສິດຂອງໂຮສ."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "ບໍ່ຮອງຮັບ symbolic link. ເລືອກໂຟນເດີຕົ້ນສະບັບ."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "ໂອນໄຟລ໌ລົ້ມເຫຼວ. ກວດບ່ອນເກັບ, ສິດອະນຸຍາດ ແລະ ພື້ນທີ່ຫວ່າງ."
+
+msgid "Original preserved at: {detail}"
+msgstr "ຕົ້ນສະບັບຖືກຮັກສາໄວ້ທີ່: {detail}"
+
+msgid "Sending {name}"
+msgstr "ກຳລັງສົ່ງ {name}"
+
+msgid "Attention"
+msgstr "ຕ້ອງກວດເບິ່ງ"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ການປ້ອນເກີນ 16 KiB ແລະ ບໍ່ໄດ້ຖືກສົ່ງ."
+
+msgid "Closing"
+msgstr "ກຳລັງປິດ"
+
+msgid "Unable to initialize the terminal window."
+msgstr "ບໍ່ສາມາດເລີ່ມໜ້າຕ່າງເທີມິນອນໄດ້."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ການປ້ອນບໍ່ໄດ້ເຂົ້າຄິວ. ປິດ ແລະ ເປີດເຊດຊັນໃໝ່."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "ບໍ່ສາມາດສົ່ງຂະໜາດເທີມິນອນໄດ້. ປິດ ແລະ ເປີດເຊດຊັນໃໝ່."
+
+msgid "Unable to send terminal response."
+msgstr "ບໍ່ສາມາດສົ່ງຄຳຕອບຂອງເທີມິນອນໄດ້."
+
+msgid "Unable to process terminal output."
+msgstr "ບໍ່ສາມາດປະມວນຜົນລັບຂອງເທີມິນອນໄດ້."
+
+msgid "Too many terminal responses."
+msgstr "ມີຄຳຕອບຂອງເທີມິນອນຫຼາຍເກີນໄປ."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "ເປີດໃຊ້ເທີມິນອນໄລຍະໄກໃນການຕັ້ງຄ່າໂຮສ."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "ການເຊື່ອມຕໍ່ນີ້ບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງເທີມິນອນໄລຍະໄກ."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "ການໃຊ້ເທີມິນອນໄລຍະໄກຖືກປິດໃນໂຮສ. ກວດການຕັ້ງຄ່າຂອງມັນ."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "ເທີມິນອນຂອງໂຮສສິ້ນສຸດແລ້ວ. ປິດ ແລະ ເປີດໜ້າຕ່າງນີ້ໃໝ່."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ການປ້ອນອາດຖືກສົ່ງໄປບາງສ່ວນ. ກວດຜົນລັບ ແລະ ເປີດເຊດຊັນໃໝ່; ຢ່າສົ່ງຄຳສັ່ງຊ້ຳໂດຍບໍ່ກວດ."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "ເທີມິນອນຜິດພາດ. ປິດ ແລະ ເປີດເຊດຊັນໃໝ່."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "ຜົນລັບເທີມິນອນຫາຍໄປ. ປິດ ແລະ ເປີດເຊດຊັນໃໝ່."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "ບໍ່ສາມາດຢືນຢັນການປ່ຽນຂະໜາດເທີມິນອນໄດ້."
+
+msgid "Connection ended."
+msgstr "ການເຊື່ອມຕໍ່ສິ້ນສຸດແລ້ວ."
+
+msgid "Terminal closed."
+msgstr "ເທີມິນອນຖືກປິດແລ້ວ."
+
+msgid "Terminal communication error."
+msgstr "ການສື່ສານເທີມິນອນຜິດພາດ."
+
+msgid "Terminal connection was lost."
+msgstr "ການເຊື່ອມຕໍ່ເທີມິນອນຂາດຫາຍ."
+
+msgid "Switch windows"
+msgstr "ສະຫຼັບໜ້າຕ່າງ"
+
+msgid "Privacy"
+msgstr "ຄວາມເປັນສ່ວນຕົວ"
+
+msgid "Two-way file transfer rate"
+msgstr "ອັດຕາໂອນໄຟລ໌ສອງທາງ"
+
+msgid "Toolbar command"
+msgstr "ຄຳສັ່ງແຖບເຄື່ອງມື"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "ບໍ່ສາມາດຢືນຢັນສະຖານະການປົກໜ້າຈໍຄວາມເປັນສ່ວນຕົວໄດ້. ລອງປິດອີກຄັ້ງ."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "ເປີດຄວາມເປັນສ່ວນຕົວ: ໜ້າຈໍໂຮສຖືກເຊື່ອງ. ອະນຸຍາດການປ້ອນໃນເຄື່ອງ"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "ປິດຄວາມເປັນສ່ວນຕົວ: ກູ້ຄືນໜ້າຈໍໂຮສແລ້ວ"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "ເປີດຄວາມເປັນສ່ວນຕົວ: ໜ້າຈໍໂຮສ ແລະ ການປ້ອນໃນເຄື່ອງຖືກປົກປ້ອງ"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "ປິດຄວາມເປັນສ່ວນຕົວ: ກູ້ຄືນໜ້າຈໍ ແລະ ການປ້ອນຂອງໂຮສແລ້ວ"
+
+msgid "{action} applied"
+msgstr "ນຳໃຊ້ {action} ແລ້ວ"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: ສົ່ງຄຳຂໍໄປບໍລິການ Windows ແລ້ວ"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "ຄວາມເປັນສ່ວນຕົວຖືກໃຊ້ໂດຍການເຊື່ອມຕໍ່ໄລຍະໄກອື່ນ ຫຼື ກຳລັງປົດປ່ອຍ"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: ຄຳສັ່ງກ່ອນໜ້າຍັງກຳລັງປະມວນຜົນ. ລອງໃໝ່ໃນອີກຈັກໜ້ອຍ"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວໃຊ້ໄດ້ກັບບັນຊີ Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: ໂຮສບໍ່ຮອງຮັບໃນສະພາບແວດລ້ອມປັດຈຸບັນ"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ລົ້ມເຫຼວ: ກວດ AirdeskService ຂອງໂຮສ ແລະ ນະໂຍບາຍ software SAS ຂອງ Windows ທີ່ອະນຸຍາດ Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ນຳໃຊ້ໃນໂຮສບໍ່ສຳເລັດ (ກວດບັນທຶກຂອງໂຮສ)"
+
+msgid "Privacy mode is on"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວເປີດຢູ່"
+
+msgid "Privacy mode is off"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວປິດຢູ່"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ສົ່ງຄຳສັ່ງບໍ່ສຳເລັດ"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: ກຳລັງລໍໂຮສ"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: ບໍ່ມີຄຳຕອບຈາກໂຮສ. ກວດການອັບເດດ/ການເຊື່ອມຕໍ່ຂອງໂຮສ (ຍັງບໍ່ຢືນຢັນວ່ານຳໃຊ້ແລ້ວ)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "ບໍ່ສາມາດນຳໃຊ້ໂໝດຈໍທີ່ບັນທຶກໄວ້ໄດ້; ກຳລັງເປີດຈໍໃນໂໝດປັດຈຸບັນ"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "ປ່ຽນໂໝດຈໍຂອງໂຮສລົ້ມເຫຼວ: ກວດຄວາມລະອຽດ ແລະ ອັດຕາຣີເຟຣຊທີ່ຮອງຮັບ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "ໃນເສັ້ນທາງອິນເຕີເນັດ, ສະຕຣີມແມ່ນ {fps} FPS, ສະແດງທີ່ 240 FPS ດ້ວຍການແຊກເຟຣມ 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ໃຊ້ໄດ້ສະເພາະການເຊື່ອມຕໍ່ເຄືອຂ່າຍທ້ອງຖິ່ນ (LAN); ກຳລັງສະຕຣີມທີ່ {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "ຈໍນີ້ເຮັດວຽກທີ່ {hz} Hz; ກຳລັງສະຕຣີມທີ່ {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "ການສະຫຼັບຈໍບໍ່ມີຄຳຕອບ, ດັ່ງນັ້ນຈຶ່ງຍົກເລີກການປ່ຽນຄວາມລະອຽດ. ກະລຸນາເລືອກອີກຄັ້ງ"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "ເລືອກສີ 8-bit ແລະ ລໍຖ້າການຢືນຢັນກ່ອນປ່ຽນໂຄເດັກ, 4:4:4 ຫຼື ຕົວຖອດລະຫັດ."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "ຕົວຖອດລະຫັດດ້ວຍຊອບແວໃຊ້ບໍ່ໄດ້ກັບຕົວເຣນເດີນີ້"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "ການປ່ຽນຕົວເຣນເດີມີຜົນຫຼັງເຊື່ອມຕໍ່ໃໝ່"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "ການປ່ຽນຕົວເຣນເດີ {renderer} ມີຜົນຫຼັງເຊື່ອມຕໍ່ໃໝ່"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "ການເຂົ້າລະຫັດດ້ວຍຮາດແວໃຊ້ບໍ່ໄດ້, ດັ່ງນັ້ນການເຂົ້າລະຫັດຈຶ່ງສະຫຼັບໄປ CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "ບໍ່ສາມາດເປີດໃຊ້ຈໍສະເໝືອນໄດ້. ເລືອກ “ເພີ່ມຈໍສະແດງຜົນ” ໃນ ການຕັ້ງຄ່າ > ຈໍສະແດງຜົນ."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "ບໍ່ໄດ້ຕິດຕັ້ງ AirDeskVDD ໃນຄອມພິວເຕີໄລຍະໄກ. ກຳລັງສະແດງໜ້າຈໍດ້ວຍການຈັບ GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD ໃນຄອມພິວເຕີໄລຍະໄກໃຊ້ບໍ່ໄດ້. ກຳລັງສະແດງໜ້າຈໍດ້ວຍການຈັບ GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "ບໍ່ໄດ້ຕິດຕັ້ງ AirDeskVDD ໃນຄອມພິວເຕີໄລຍະໄກ"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "ຄອມພິວເຕີໄລຍະໄກບໍ່ຮອງຮັບຈໍສະເໝືອນ"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "ບໍ່ສາມາດປ່ຽນຈໍສະເໝືອນໃນຄອມພິວເຕີໄລຍະໄກໄດ້"
+
+msgid "Relative mouse mode"
+msgstr "ໂໝດເມົ້າແບບສຳພັດ"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: ສະຫຼັບໄປໂໝດສົມບູນ"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ໃຊ້ບໍ່ໄດ້)"
+
+msgid "Custom {size}"
+msgstr "ກຳນົດເອງ {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "ອັດຕະໂນມັດ"
+
+msgid "Default"
+msgstr "ເລີ່ມຕົ້ນ"
+
+msgid "Display {index}"
+msgstr "ຈໍສະແດງຜົນ {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "ກຳລັງສົ່ງຄລິບບອດ... {percent}%"
+
+msgid "No video signal"
+msgstr "ບໍ່ມີສັນຍານວິດີໂອ"
+
+msgid "Unlimited"
+msgstr "ບໍ່ຈຳກັດ"
+
+msgid "Connecting..."
+msgstr "ກຳລັງເຊື່ອມຕໍ່..."
+
+msgid "Host blocked this screen"
+msgstr "ໂຮສບລັອກໜ້າຈໍນີ້"
+
+msgid "The current capture path does not support local privacy"
+msgstr "ເສັ້ນທາງການຈັບພາບປັດຈຸບັນບໍ່ຮອງຮັບຄວາມເປັນສ່ວນຕົວໃນເຄື່ອງ"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "ກຳລັງປົດປ່ອຍຄວາມເປັນສ່ວນຕົວ. ລອງໃໝ່ໃນອີກຈັກໜ້ອຍ"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "ການນຳໃຊ້ຄວາມເປັນສ່ວນຕົວໝົດເວລາ ຫຼື ຖືກຍົກເລີກ"
+
+msgid "Unsupported file name: {detail}"
+msgstr "ຊື່ໄຟລ໌ບໍ່ຮອງຮັບ: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "ບໍ່ສາມາດສ້າງຕົວລະບຸການໂອນໄດ້"
+
+msgid "File transfer encryption is not supported"
+msgstr "ບໍ່ຮອງຮັບການເຂົ້າລະຫັດການໂອນໄຟລ໌"
+
+msgid "SHA-256 initialization failed"
+msgstr "ເລີ່ມ SHA-256 ລົ້ມເຫຼວ"
+
+msgid "SHA-256 is not supported"
+msgstr "ບໍ່ຮອງຮັບ SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "ຄຳນວນ SHA-256 ລົ້ມເຫຼວ"
+
+msgid "Not a valid absolute file path"
+msgstr "ບໍ່ແມ່ນເສັ້ນທາງໄຟລ໌ແບບເຕັມທີ່ຖືກຕ້ອງ"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "ບໍ່ສາມາດໂອນ symbolic link ແລະ ໂຟນເດີທີ່ເຊື່ອມໂຍງໄດ້"
+
+msgid "Could not read the file"
+msgstr "ບໍ່ສາມາດອ່ານໄຟລ໌ໄດ້"
+
+msgid "The file changed during the transfer"
+msgstr "ໄຟລ໌ປ່ຽນໃນລະຫວ່າງການໂອນ"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "ການໂອນດຽວກັນກຳລັງເຮັດຢູ່ໃນການເຊື່ອມຕໍ່ອື່ນ"
+
+msgid "The file list is too large or empty"
+msgstr "ລາຍການໄຟລ໌ໃຫຍ່ເກີນໄປ ຫຼື ຫວ່າງເປົ່າ"
+
+msgid "Invalid file size"
+msgstr "ຂະໜາດໄຟລ໌ບໍ່ຖືກຕ້ອງ"
+
+msgid "The file is too large"
+msgstr "ໄຟລ໌ໃຫຍ່ເກີນໄປ"
+
+msgid "Invalid file information"
+msgstr "ຂໍ້ມູນໄຟລ໌ບໍ່ຖືກຕ້ອງ"
+
+msgid "The total file size is too large"
+msgstr "ຂະໜາດໄຟລ໌ລວມໃຫຍ່ເກີນໄປ"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "ຊື່ໄຟລ໌ຊ້ຳກັນ, ຫຼື ຊື່ທີ່ຕ່າງກັນແຕ່ຕົວພິມໃຫຍ່-ນ້ອຍ"
+
+msgid "Invalid folder structure"
+msgstr "ໂຄງສ້າງໂຟນເດີບໍ່ຖືກຕ້ອງ"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "ການເຊື່ອມຕໍ່ຖືກປິດ ຫຼື ບໍ່ອະນຸຍາດການໂອນໄຟລ໌"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ຍົກເລີກການໂອນໄຟລ໌ແລ້ວ. ສົ່ງອີກຄັ້ງເພື່ອສືບຕໍ່"
+
+msgid "Could not create a file transfer packet"
+msgstr "ບໍ່ສາມາດສ້າງແພັກເກັດການໂອນໄຟລ໌ໄດ້"
+
+msgid "No file transfer path is available"
+msgstr "ບໍ່ມີເສັ້ນທາງການໂອນໄຟລ໌"
+
+msgid "The file transfer path is not responding"
+msgstr "ເສັ້ນທາງການໂອນໄຟລ໌ບໍ່ຕອບສະໜອງ"
+
+msgid "File reception cancelled"
+msgstr "ຍົກເລີກການຮັບໄຟລ໌ແລ້ວ"
+
+msgid "The other PC could not save the file"
+msgstr "PC ອີກເຄື່ອງບໍ່ສາມາດບັນທຶກໄຟລ໌ໄດ້"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "ຢຸດລໍຖ້າ PC ອີກເຄື່ອງຢືນຢັນການຮັບ. ສົ່ງອີກຄັ້ງເພື່ອສືບຕໍ່"
+
+msgid "Could not save the received file to disk"
+msgstr "ບໍ່ສາມາດບັນທຶກໄຟລ໌ທີ່ໄດ້ຮັບລົງດິສໄດ້"
+
+msgid "The file list is nested too deeply"
+msgstr "ລາຍການໄຟລ໌ຊ້ອນກັນເລິກເກີນໄປ"
+
+msgid "Invalid recovery identifier"
+msgstr "ຕົວລະບຸການກູ້ຄືນບໍ່ຖືກຕ້ອງ"
+
+msgid "The saved transfer information does not match"
+msgstr "ຂໍ້ມູນການໂອນທີ່ບັນທຶກໄວ້ບໍ່ກົງກັນ"
+
+msgid "Could not save the resume information"
+msgstr "ບໍ່ສາມາດບັນທຶກຂໍ້ມູນການສືບຕໍ່ໄດ້"
+
+msgid "Invalid partial file"
+msgstr "ໄຟລ໌ບາງສ່ວນບໍ່ຖືກຕ້ອງ"
+
+msgid "Invalid file index"
+msgstr "ດັດຊະນີໄຟລ໌ບໍ່ຖືກຕ້ອງ"
+
+msgid "The file receive position does not match"
+msgstr "ຕຳແໜ່ງຮັບໄຟລ໌ບໍ່ກົງກັນ"
+
+msgid "Could not open the partial file"
+msgstr "ບໍ່ສາມາດເປີດໄຟລ໌ບາງສ່ວນໄດ້"
+
+msgid "Could not save the received file"
+msgstr "ບໍ່ສາມາດບັນທຶກໄຟລ໌ທີ່ໄດ້ຮັບໄດ້"
+
+msgid "Could not save an empty file"
+msgstr "ບໍ່ສາມາດບັນທຶກໄຟລ໌ຫວ່າງໄດ້"
+
+msgid "The file did not arrive completely"
+msgstr "ໄຟລ໌ມາບໍ່ຄົບຖ້ວນ"
+
+msgid "File verification failed. Send again to recover"
+msgstr "ກວດສອບໄຟລ໌ບໍ່ຜ່ານ. ສົ່ງອີກຄັ້ງເພື່ອກູ້ຄືນ"
+
+msgid "The file list has not been verified yet"
+msgstr "ລາຍການໄຟລ໌ຍັງບໍ່ໄດ້ຮັບການກວດສອບ"
+
+msgid "Some files are incomplete"
+msgstr "ບາງໄຟລ໌ບໍ່ຄົບຖ້ວນ"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "ມີໄຟລ໌ທີ່ກາຍເປັນຊື່ດຽວກັນຢູ່ໃນ PC ນີ້ແລ້ວ"
+
+msgid "Could not create the received folder"
+msgstr "ບໍ່ສາມາດສ້າງໂຟນເດີທີ່ໄດ້ຮັບໄດ້"
+
+msgid "Could not publish the received file"
+msgstr "ບໍ່ສາມາດເຜີຍແຜ່ໄຟລ໌ທີ່ໄດ້ຮັບໄດ້"
+
+msgid "Could not deliver the received files"
+msgstr "ບໍ່ສາມາດສົ່ງມອບໄຟລ໌ທີ່ໄດ້ຮັບໄດ້"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "ບໍ່ສາມາດວາງໄຟລ໌ທີ່ໄດ້ຮັບໄວ້ໃນຄລິບບອດໄດ້"
+
+msgid "Another file transfer is in progress"
+msgstr "ການໂອນໄຟລ໌ອື່ນກຳລັງເຮັດຢູ່"
+
+msgid "The file list size or order is invalid"
+msgstr "ຂະໜາດ ຫຼື ລຳດັບລາຍການໄຟລ໌ບໍ່ຖືກຕ້ອງ"
+
+msgid "Duplicate file list"
+msgstr "ລາຍການໄຟລ໌ຊ້ຳກັນ"
+
+msgid "Invalid restart request"
+msgstr "ຄຳຂໍເລີ່ມໃໝ່ບໍ່ຖືກຕ້ອງ"
+
+msgid "Could not reset the partial file"
+msgstr "ບໍ່ສາມາດຣີເຊັດໄຟລ໌ບາງສ່ວນໄດ້"
+
+msgid "Invalid save confirmation position"
+msgstr "ຕຳແໜ່ງຢືນຢັນການບັນທຶກບໍ່ຖືກຕ້ອງ"
+
+msgid "Unsupported file transfer request"
+msgstr "ຄຳຂໍໂອນໄຟລ໌ບໍ່ຮອງຮັບ"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "ຄິວຮັບໄຟລ໌ເຕັມ. ສົ່ງອີກຄັ້ງເພື່ອສືບຕໍ່"
+
+msgid "Could not save the recovery identifier"
+msgstr "ບໍ່ສາມາດບັນທຶກຕົວລະບຸການກູ້ຄືນໄດ້"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "ຕົວລະບຸການກູ້ຄືນທີ່ບັນທຶກໄວ້ບໍ່ຖືກຕ້ອງ"
+
+msgid "A file transfer is already in progress"
+msgstr "ມີການໂອນໄຟລ໌ກຳລັງເຮັດຢູ່ແລ້ວ"
+
+msgid "The file list is too large"
+msgstr "ລາຍການໄຟລ໌ໃຫຍ່ເກີນໄປ"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "ໂອນໄດ້ສະເພາະໄຟລ໌ ແລະ ໂຟນເດີທຳມະດາ"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "ໂອນໄດ້ສູງສຸດ 10,000 ໄຟລ໌ ແລະ ໂຟນເດີ"
+
+msgid "The source folder path changed"
+msgstr "ເສັ້ນທາງໂຟນເດີຕົ້ນທາງປ່ຽນແລ້ວ"
+
+msgid "Unsupported source name"
+msgstr "ຊື່ຕົ້ນທາງບໍ່ຮອງຮັບ"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC ອີກເຄື່ອງແຈ້ງຕຳແໜ່ງສືບຕໍ່ທີ່ບໍ່ຖືກຕ້ອງ"
+
+msgid "Could not open the file to send"
+msgstr "ບໍ່ສາມາດເປີດໄຟລ໌ທີ່ຈະສົ່ງໄດ້"
+
+msgid "Invalid save confirmation response"
+msgstr "ຄຳຕອບຢືນຢັນການບັນທຶກບໍ່ຖືກຕ້ອງ"
+
+msgid "File transfer cancelled"
+msgstr "ຍົກເລີກການໂອນໄຟລ໌ແລ້ວ"
+
+msgid "Invalid file save confirmation response"
+msgstr "ຄຳຕອບຢືນຢັນການບັນທຶກໄຟລ໌ບໍ່ຖືກຕ້ອງ"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "ອັບເດດແອັບໃນ PC ທັງສອງເປັນເວີຊັນຫຼ້າສຸດເພື່ອໂອນໂຟນເດີ"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "ມີຫຼາຍກວ່າ 10 ໄຟລ໌. ແນະນຳໃຫ້ບີບອັດເປັນ ZIP ກ່ອນສົ່ງ. ເລືອກແລ້ວ: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "ບັນທຶກແລ້ວ {count} ໄຟລ໌/ໂຟນເດີ · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "ກຳລັງສົ່ງໄຟລ໌…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ສົ່ງໄຟລ໌ແລ້ວ. ເຄື່ອງເວີຊັນເກົ່າອາດບໍ່ຢືນຢັນການບັນທຶກ · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ບໍ່ໄດ້ເລີ່ມການໂອນໄຟລ໌. ກວດວ່າໄດ້ສຳເນົາໄຟລ໌ໃນໂຮສແລ້ວ."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ບໍ່ພົບໄຟລ໌. ສຳເນົາໄຟລ໌ໃນໂຮສແລ້ວລອງໃໝ່."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ບໍ່ສາມາດອ່ານຄລິບບອດຂອງໂຮສໄດ້. ສຳເນົາໄຟລ໌ອີກຄັ້ງແລ້ວລອງໃໝ່."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "ໂຮສບໍ່ສາມາດເຂົ້າເຖິງໄຟລ໌ທີ່ສຳເນົາໄດ້. ກວດສິດອະນຸຍາດໄຟລ໌."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "ເລືອກໄດ້ສູງສຸດ 256 ໄຟລ໌ ຫຼື ໂຟນເດີຕໍ່ການໂອນ."
+
+msgid "Sign in on the host and try again."
+msgstr "ເຂົ້າສູ່ລະບົບໃນໂຮສແລ້ວລອງໃໝ່."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "ໂຮສບໍ່ສາມາດເລີ່ມການໂອນໄຟລ໌ໄດ້. ລອງໃໝ່."
+
+msgid "Requested clipboard files from the host"
+msgstr "ຂໍໄຟລ໌ຄລິບບອດຈາກໂຮສແລ້ວ"
+
+msgid "Could not request clipboard files"
+msgstr "ບໍ່ສາມາດຂໍໄຟລ໌ຄລິບບອດໄດ້"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "ຄລິບບອດສົ່ງໄດ້ສະເພາະໄປຫາ PC ໄລຍະໄກທີ່ເຊື່ອມຕໍ່ຢູ່"
+
+msgid "The file transfer connection was closed"
+msgstr "ການເຊື່ອມຕໍ່ໂອນໄຟລ໌ຖືກປິດແລ້ວ"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC ອີກເຄື່ອງບໍ່ຮອງຮັບການໂອນໂຟນເດີ. ເລືອກ \"ສົ່ງເປັນ ZIP\"."
+
+msgid "Files received. Ready to paste"
+msgstr "ໄດ້ຮັບໄຟລ໌ແລ້ວ. ພ້ອມວາງ"
+
+msgid "Verifying received files…"
+msgstr "ກຳລັງກວດສອບໄຟລ໌ທີ່ໄດ້ຮັບ…"
+
+msgid "Receiving files…"
+msgstr "ກຳລັງຮັບໄຟລ໌…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "ກຳລັງຢືນຢັນການບັນທຶກໃນ PC ໄລຍະໄກ… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "ເປີດໂຟນເດີ"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "ການບັນທຶກໜ້າຈໍຕ້ອງໃຊ້ Pro ຂຶ້ນໄປ"
+
+msgid "Timed out checking the privacy connection"
+msgstr "ໝົດເວລາກວດການເຊື່ອມຕໍ່ຄວາມເປັນສ່ວນຕົວ"
+
+msgid "Privacy mode was turned off locally"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວຖືກປິດໃນເຄື່ອງ"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "ບໍ່ສາມາດນຳໃຊ້ການປົກໜ້າຈໍຄວາມເປັນສ່ວນຕົວໄດ້. ຂໍ້ຜິດພາດ Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "ບໍ່ສາມາດຢືນຢັນວ່າໄດ້ເອົາການປົກໜ້າຈໍຄວາມເປັນສ່ວນຕົວອອກແລ້ວ"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "ບໍ່ສາມາດຢືນຢັນວ່າໄດ້ເອົາການປົກໜ້າຈໍຄວາມເປັນສ່ວນຕົວອອກແລ້ວ: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວໃຊ້ໄດ້ເມື່ອແບ່ງປັນຜ່ານບໍລິການ Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ລະບົບປະຕິບັດການຂອງໂຮສນີ້ບໍ່ຮອງຮັບຄວາມເປັນສ່ວນຕົວຂອງໜ້າຈໍໃນເຄື່ອງ"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "ການເຊື່ອມຕໍ່ຄວາມເປັນສ່ວນຕົວໝົດອາຍຸ, ຈຶ່ງເອົາການປົກໜ້າຈໍອອກແລ້ວ"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "ປິດຄວາມເປັນສ່ວນຕົວ ເພາະບໍ່ສາມາດແຍກການປົກໜ້າຈໍອອກຈາກການຈັບພາບໄດ້"
+
+msgid "No monitor is available for the screen cover"
+msgstr "ບໍ່ມີຈໍສຳລັບການປົກໜ້າຈໍ"
+
+msgid "Could not create the screen cover window"
+msgstr "ບໍ່ສາມາດສ້າງໜ້າຕ່າງປົກໜ້າຈໍໄດ້"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "ເຊດຊັນການເຂົ້າສູ່ລະບົບປ່ຽນແລ້ວ, ຈຶ່ງເອົາການປົກໜ້າຈໍອອກ"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "ການຕັ້ງຄ່າຈໍປ່ຽນແລ້ວ, ຈຶ່ງເອົາການປົກໜ້າຈໍອອກ"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "ໂໝດຄວາມເປັນສ່ວນຕົວ AirDesk\nເຊື່ອງໜ້າຈໍເທົ່ານັ້ນ · ອະນຸຍາດການປ້ອນແປ້ນພິມ ແລະ ເມົ້າ\nວິທີປິດ: ປິດໂໝດຄວາມເປັນສ່ວນຕົວໃນແຖບເຄື່ອງມືໄລຍະໄກ"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del ໃຊ້ໄດ້ສະເພາະໂຮສທີ່ເປັນຂອງ AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: ນະໂຍບາຍ software SAS ຂອງ Windows ຕ້ອງອະນຸຍາດ Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del ຮອງຮັບສະເພາະໂຮສບໍລິການ Windows"
+
+msgid "Allow remote file access"
+msgstr "ອະນຸຍາດການເຂົ້າເຖິງໄຟລ໌ໄລຍະໄກ"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ເຂົ້າເຖິງບໍ່ໄດ້: {folders}. ອະນຸຍາດໂຟນເດີເຫຼົ່ານີ້ໃນ System Settings → Privacy & Security → Files & Folders. ການເຂົ້າເຖິງເທີມິນອນຍັງເປີດຢູ່; ການທ່ອງໄຟລ໌ ແລະ ຄຳສັ່ງໃຊ້ໄດ້ສະເພາະບ່ອນທີ່ທ່ານອະນຸຍາດ. Full Disk Access ເປັນທາງເລືອກສຳລັບບ່ອນອື່ນທີ່ຖືກປົກປ້ອງ ແລະ ທ່ານຕ້ອງເປີດເອງໃນ System Settings."
+
+msgid "Files & Folders settings"
+msgstr "ການຕັ້ງຄ່າ Files & Folders"
+
+msgid "Later"
+msgstr "ພາຍຫຼັງ"
+
+msgid "Full Disk Access settings"
+msgstr "ການຕັ້ງຄ່າ Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "ຕ້ອງການສິດອະນຸຍາດສຳລັບການໂອນໄຟລ໌"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk ສົ່ງ ແລະ ຮັບໄຟລ໌ຜ່ານໂຟນເດີ Downloads ຂອງທ່ານ (Downloads/AirDesk). ອະນຸຍາດ Downloads ໃຫ້ AirDesk ໃນ System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "ເປີດການຕັ້ງຄ່າ"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "ລາຍງານລະຫັດນີ້, ຂັ້ນຕອນທີ່ລົ້ມເຫຼວ ແລະ ເຫດຜົນລະອຽດ."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "ກວດຂໍ້ມູນການເຂົ້າສູ່ລະບົບ ແລະ ເຂົ້າສູ່ລະບົບອີກຄັ້ງ."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "ກວດການຕັ້ງຄ່າການເຂົ້າເຖິງ, ລະດັບ ແລະ ການອະນຸມັດຂອງໂຮສກັບເຈົ້າຂອງ."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "ກວດຄຳຕອບ API ແລະ ການເຊື່ອມຕໍ່ໄປເຊີບເວີ AirDesk, ແລ້ວລອງໃໝ່."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "ໂຫຼດລາຍຊື່ຄອມພິວເຕີໃໝ່ ແລະ ກວດວ່າໂຮສອອນລາຍ ແລະ ກຳລັງແບ່ງປັນ."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "ຂໍໃຫ້ເຈົ້າຂອງໂຮສກວດຄຳຂໍເຊື່ອມຕໍ່ ແລະ ລອງໃໝ່."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "ລອງໃໝ່ເມື່ອເຈົ້າຂອງໂຮສພ້ອມອະນຸມັດຄຳຂໍ."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "ບັນທຶກເຫດຜົນການຕອບ ແລະ ກວດວ່າເວີຊັນແອັບ ແລະ ເຊີບເວີເຂົ້າກັນໄດ້."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "ເປີດລິ້ງຢືນຢັນໃນອີເມວໃນຄອມພິວເຕີນີ້ ໂດຍໃຊ້ເຄືອຂ່າຍດຽວກັນ, ຈາກນັ້ນເຂົ້າສູ່ລະບົບອີກຄັ້ງ. ລິ້ງໃຊ້ໄດ້ 15 ນາທີ."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "ບໍ່ສາມາດສົ່ງອີເມວຢືນຢັນໄດ້. ລໍຖ້າຈັກຄູ່ ແລ້ວເຂົ້າສູ່ລະບົບອີກຄັ້ງ."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "ເຂົ້າສູ່ລະບົບໃນຄອມພິວເຕີນີ້ອີກຄັ້ງເພື່ອເຊື່ອມຕໍ່ກັບຄອມພິວເຕີອື່ນ. ການເຊື່ອມຕໍ່ຂາເຂົ້າຍັງໃຊ້ໄດ້."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "ການເຂົ້າສູ່ລະບົບຂອງທ່ານໝົດອາຍຸ. ກະລຸນາເຂົ້າສູ່ລະບົບອີກຄັ້ງ."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "ກວດວັນທີ ແລະ ເວລາຂອງຄອມພິວເຕີນີ້, ຊິງໂມງລະບົບ, ແລ້ວລອງໃໝ່."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "ກວດການຄົ້ນຫາ LAN ແລະ ຜົນສັງເກດ STUN/NAT ໃນ PC ທັງສອງ. STUN ລົ້ມເຫຼວຢ່າງດຽວບໍ່ໄດ້ພິສູດວ່າ UDP ຖືກບລັອກ."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "ກວດໂຮສ, ເສັ້ນທາງ ແລະ ກົດໄຟວໍ UDP ສະເພາະແອັບໃນ PC ທັງສອງ."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "ຄວາມພະຍາຍາມເຊື່ອມຕໍ່ UDP ໂດຍກົງໝົດເວລາຫຼັງການສົ່ງ punch probe. ລອງໃໝ່ ແລະ ປຽບທຽບບັນທຶກການເຊື່ອມຕໍ່ ແລະ ການຕັ້ງຄ່າເຄືອຂ່າຍຂອງທັງສອງອຸປະກອນ. ການໝົດເວລາບໍ່ໄດ້ບອກສາເຫດ ຫຼື ອຸປະກອນທີ່ເປັນຕົ້ນເຫດ."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "ກວດບັນທຶກ handshake ແລະ ຕົວຕົນຂອງທັງສອງຝ່າຍ, ແລ້ວລອງໃໝ່."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "ກວດສອບຕົວຕົນໂຮສ ແລະ ການອະນຸຍາດເຊດຊັນ. ຢ່າຂ້າມການກວດສອບໃບຢັ້ງຢືນ."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "ກວດວ່າ process ໃດໃນເຄື່ອງກຳລັງໃຊ້ພອດ UDP ທີ່ຂໍ ແລະ ລອງໃໝ່ດ້ວຍພອດທີ່ຫວ່າງ."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "ກວດວ່າໂຮສຢຸດ ຫຼື ເຄືອຂ່າຍຝ່າຍໃດປ່ຽນ, ຈາກນັ້ນເຊື່ອມຕໍ່ໃໝ່."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "ການອະນຸຍາດເຊດຊັນໄລຍະໄກໝົດອາຍຸ ຫຼື ຖືກຖອນ. ເຊື່ອມຕໍ່ໃໝ່ເພື່ອຢືນຢັນການເຂົ້າເຖິງອີກຄັ້ງ."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "ກວດໄດຣເວີ GPU ແລະ ແບັກເອັນຕົວເຣນເດີຂອງໄຄລເອັນໃນເຫດຜົນລະອຽດ."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "ກວດ runtime ໂຄເດັກ ແລະ ການຮອງຮັບ GPU ຂອງໄຄລເອັນ; ລອງໂຄເດັກ ແລະ ຮູບແບບພິກເຊວທີ່ຮອງຮັບ."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "ໃນໂຮສ, ກວດຈໍທີ່ເລືອກ, ສິດການຈັບພາບໜ້າຈໍ ແລະ ແບັກເອັນການຈັບພາບ."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "ກວດ runtime ແລະ ໄດຣເວີຕົວເຂົ້າລະຫັດຂອງໂຮສ; ລອງໃໝ່ດ້ວຍຄວາມລະອຽດ, ໂຄເດັກ ແລະ HDR ທີ່ຮອງຮັບ."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "ກວດໄດຣເວີ VDD, ໂຄງສ້າງຈໍ ແລະ ການຕອບຮັບ ADD/SELECT ຂອງໂຮສ."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "ປຽບທຽບຕົວນັບການຈັບ/ເຂົ້າລະຫັດ/ສົ່ງ ຂອງໂຮສ ກັບຕົວນັບການຮັບຂອງໄຄລເອັນ."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "ກວດຕົວນັບການສູນເສຍແພັກເກັດ, ການປະກອບເຟຣມ ແລະ ເຟຣມເກົ່າໃນໄຄລເອັນ."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "ປຽບທຽບຕົວນັບເຟຣມທີ່ປະກອບ ແລະ ຖອດລະຫັດ ແລະ ກວດຂໍ້ຜິດພາດຂອງຕົວຖອດລະຫັດ."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "ກວດຕົວນັບເຟຣມທີ່ເຣນເດີ, ໜ້າຕ່າງໄຄລເອັນ ແລະ ຂໍ້ຜິດພາດການສະແດງຜົນ GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "ກວດການເລືອກອຸປະກອນສຽງ, ສິດອະນຸຍາດ ແລະ ຂໍ້ຜິດພາດການຈັບ/ຫຼິ້ນສຽງ."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "ກວດສິດການປ້ອນ ແລະ ຕົວຊ່ວຍການປ້ອນແບບໂຕ້ຕອບຂອງໂຮສ."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "ກວດໄດຣເວີ ViGEmBus ຂອງໂຮສ ແລະ ຜົນການເຊື່ອມຕໍ່ຕົວຄວບຄຸມສະເໝືອນ."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "ອະນຸຍາດສິດທີ່ລະບຸໃນເຫດຜົນ ໃນການຕັ້ງຄ່າ OS, ຈາກນັ້ນລອງໃໝ່."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "ກວດວ່າໄຟລ໌ໂປຣແກຣມທີ່ຕິດຕັ້ງ ແລະ ໄຟລ໌ runtime ມີຢູ່."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "ເກັບບັນທຶກຂອງ process ຍ່ອຍ ແລະ ລາຍງານການຂັດຂ້ອງ; ຂັ້ນຕອນສຸດທ້າຍເປັນພຽງການສັງເກດ."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "ກວດຂັ້ນຕອນສຸດທ້າຍ ແລະ ຕົວນັບຂອງມັນ; ກວດ process ຍ່ອຍກ່ອນລອງໃໝ່."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "ກວດຄ່າການຕັ້ງ, ການຮອງຮັບຂອງອຸປະກອນ ແລະ ການຕອບຮັບຂອງໂຮສ."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "ກວດພື້ນທີ່ເກັບຂໍ້ມູນ ແລະ ການເຂົ້າເຖິງໂຟນເດີສະຖານະຂອງ AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "ກວດບັນທຶກບໍລິການ/process ຂອງໂຮສ ແລະ ອົງປະກອບທີ່ເລີ່ມບໍ່ສຳເລັດ."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "ບໍ່ໄດ້ລາຍງານຂັ້ນຕອນ"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "ການເປີດໜ້າຕ່າງໄລຍະໄກ"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "ການຢືນຢັນການເຂົ້າສູ່ລະບົບ"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "ການຊອກຫາໂຮສ"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "ການຄົ້ນຫາເສັ້ນທາງເຄືອຂ່າຍ"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "ການອະນຸຍາດເຊດຊັນຈາກເຊີບເວີ"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "ການອະນຸມັດຈາກໂຮສ"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "ການກວດສອບຕົວຕົນໂຮສ"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "ການເຊື່ອມຕໍ່ UDP ໂດຍກົງ / handshake ທີ່ປອດໄພ"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "ການເລີ່ມໜ້າຕ່າງໄລຍະໄກ"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "ການເລີ່ມຕົວຖອດລະຫັດວິດີໂອ"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "ການເລີ່ມສຽງ"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "ການເລີ່ມການປ້ອນຂໍ້ມູນ"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "ການເລືອກຈໍສະເໝືອນ"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "ແພັກເກັດວິດີໂອທຳອິດ"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "ການປະກອບເຟຣມວິດີໂອຄືນ"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "ເຟຣມທຳອິດທີ່ຖອດລະຫັດ"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "ການສະແດງເຟຣມທຳອິດ"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "ການສະຕຣີມ"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "ການສົ່ງບັນທຶກຕ້ອງໃຊ້ທີ່ຢູ່ API ແບບ HTTPS. ກວດການຕັ້ງຄ່າເຊີບເວີ."
+
+msgid "Check your sign-in and try again."
+msgstr "ກວດການເຂົ້າສູ່ລະບົບຂອງທ່ານແລ້ວລອງໃໝ່."
+
+msgid "Too many reports. Please try again later."
+msgstr "ມີລາຍງານຫຼາຍເກີນໄປ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "ການອັບໂຫຼດໃຫຍ່ເກີນໄປ. ປິດກ່ອງນີ້ ແລະ ກຽມລາຍງານໃໝ່."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "ເຊີບເວີບໍ່ສາມາດກວດສອບລາຍງານ ຫຼື ເວີຊັນການຍິນຍອມນີ້ໄດ້. ອັບເດດແອັບແລ້ວລອງໃໝ່."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ການສົ່ງບັນທຶກໃຊ້ບໍ່ໄດ້ໃນເຊີບເວີນີ້. ລອງໃໝ່ພາຍຫຼັງ."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "ບໍ່ສາມາດຢືນຢັນການສົ່ງຮອດໄດ້. ກວດການເຊື່ອມຕໍ່ແລ້ວລອງໃໝ່. ລາຍງານອາດຮອດແລ້ວ."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "ບໍ່ພົບບັນທຶກແອັບ. ເຮັດໃຫ້ບັນຫາເກີດອີກຄັ້ງ ແລະ ເປີດກ່ອງນີ້ໃໝ່."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "ບໍ່ສາມາດກຽມບັນທຶກໄດ້. ປິດກ່ອງນີ້ແລ້ວລອງໃໝ່."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "ບໍ່ສາມາດເປີດບຣາວເຊີໄດ້. ເຂົ້າໄປທີ່ {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "ຂຽນຄຳອະທິບາຍບໍ່ເກີນ 1,000 ໄບຕ໌ UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "ບັນທຶກເກີນຂີດຈຳກັດການອັບໂຫຼດ."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "ບໍ່ສາມາດບັນທຶກຂໍ້ມູນການຊ່ວຍເຫຼືອໄດ້.\n\nຍ້າຍໄຟລ໌ແບບພົກພາໄປໂຟນເດີທຳມະດາທີ່ຂຽນໄດ້, ເຊັ່ນ Desktop, ແລ້ວເປີດອີກຄັ້ງ. ຖ້າບັນຫາຍັງມີ, ໃຫ້ລະຫັດອອກດ້ານລຸ່ມແກ່ຝ່າຍຊ່ວຍເຫຼືອ."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support ກຳລັງເຮັດວຽກຈາກໂຟນເດີນີ້ຢູ່ແລ້ວ.\n\nກັບໄປທີ່ໜ້າຕ່າງທີ່ເປີດຢູ່. ເພື່ອເລີ່ມໃໝ່, ໃຫ້ອອກຈາກໂປຣແກຣມທີ່ມີຢູ່ຈາກໜ້າຕ່າງນັ້ນກ່ອນເປີດອີກຄັ້ງ."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ພົບຂໍ້ຜິດພາດທີ່ບໍ່ຄາດຄິດ.\n\nປິດໜ້າຕ່າງນີ້ ແລະ ເປີດ AirDesk Support ອີກຄັ້ງ. ຖ້າບັນຫາຍັງມີ, ໃຫ້ລະຫັດອອກດ້ານລຸ່ມແກ່ຝ່າຍຊ່ວຍເຫຼືອ."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ເລີ່ມບໍ່ໄດ້.\n\nປິດໜ້າຕ່າງນີ້, ດາວໂຫຼດໄຟລ໌ແບບພົກພາຈາກເວັບໄຊທາງການອີກຄັ້ງ, ແລ້ວເປີດມັນ. ຖ້າບັນຫາຍັງມີ, ໃຫ້ລະຫັດອອກດ້ານລຸ່ມແກ່ຝ່າຍຊ່ວຍເຫຼືອ."
+
+msgid "Exit code: {code}"
+msgstr "ລະຫັດອອກ: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "ການເຊື່ອມຕໍ່ກັບໂຮສສິ້ນສຸດແລ້ວ"
+
+msgid "Product feature approval is turned off."
+msgstr "ການອະນຸມັດຄຸນສົມບັດຜະລິດຕະພັນຖືກປິດຢູ່."
+
+msgid "Ad · {sponsor}"
+msgstr "ໂຄສະນາ · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "ສຶກສາເພີ່ມເຕີມ  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · ໂຄສະນາ"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "ປ້ອນໝາຍເລກ AirDesk 9 ຕົວເລກ."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "ບໍ່ພົບໝາຍເລກ ຫຼື ທ່ານບໍ່ມີສິດເຊື່ອມຕໍ່."
+
+msgid "Computer not found."
+msgstr "ບໍ່ພົບຄອມພິວເຕີ."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "ໂຮສບໍ່ສາມາດສົ່ງວິດີໂອທີ່ອັດຕາເຟຣມນີ້; ກຳລັງຄົງອັດຕາເຟຣມປັດຈຸບັນ"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "ໂຮສບໍ່ສາມາດສົ່ງວິດີໂອທີ່ອັດຕາເຟຣມທີ່ຂໍ; ກຳລັງໃຊ້ອັດຕາເຟຣມຕ່ຳກວ່າ"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "ອັດຕາເຟຣມນີ້ຕ້ອງໃຫ້ຜູ້ເບິ່ງທຸກຄົນໃຊ້ Pro; ກຳລັງຄົງອັດຕາເຟຣມປັດຈຸບັນ"
+
+msgid "Allow AirDesk"
+msgstr "ອະນຸຍາດ AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "ລາກ AirDesk ເຂົ້າໃນລາຍການ"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "ປ່ອຍໄອຄອນໃສ່ລາຍຊື່ແອັບໃນ System Settings, ຈາກນັ້ນເປີດສະວິດຂອງມັນ."
+
+msgid "More options"
+msgstr "ຕົວເລືອກເພີ່ມເຕີມ"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "ອັດຕະໂນມັດຈະເລືອກໂຄເດັກທີ່ທັງສອງອຸປະກອນຮອງຮັບດ້ວຍຮາດແວ: HEVC, ຈາກນັ້ນ AV1, ແລ້ວ H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "ອັດຕະໂນມັດ"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "ປິດ: ອັດຕາຣີເຟຣຊຈໍຕ້ອງຢ່າງໜ້ອຍ 2 ເທົ່າຂອງ FPS ສະຕຣີມ"
+
+msgid "Off: video is larger than 1080p"
+msgstr "ປິດ: ວິດີໂອໃຫຍ່ກວ່າ 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "ປິດ: ຕ້ອງໃຊ້ວິດີໂອ SDR 8-bit"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "ປິດ: FPS ສະຕຣີມຕ້ອງຢູ່ 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "ປິດ: ໂມງຈໍສະແດງຜົນໃຊ້ບໍ່ໄດ້"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC ໄລຍະໄກກຳລັງສະຫຼັບໄປເດັສທັອບທີ່ເຂົ້າສູ່ລະບົບ. ກຳລັງເຊື່ອມຕໍ່ໃໝ່..."
+
+msgid "Up to 4× stream FPS"
+msgstr "ສູງສຸດ 4 ເທົ່າຂອງ FPS ສະຕຣີມ"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ຫຼື ຕ່ຳກວ່າ · SDR 8-bit"
+
+msgid "Off: video is larger than 4K"
+msgstr "ປິດ: ວິດີໂອໃຫຍ່ກວ່າ 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "ໃຊ້ LS1 ຈົນກວ່າໄດຣເວີຈະຮັບມັນ"
+
+msgid "Not allowed on this computer:"
+msgstr "ບໍ່ອະນຸຍາດໃນຄອມພິວເຕີນີ້:"
+
+msgid "keyboard and mouse"
+msgstr "ແປ້ນພິມ ແລະ ເມົ້າ"
+
+msgid "audio"
+msgstr "ສຽງ"
+
+msgid "clipboard"
+msgstr "ຄລິບບອດ"
+
+msgid "file transfer"
+msgstr "ການໂອນໄຟລ໌"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ບໍ່ສາມາດລຶບບາງລາຍການໄດ້. ໂຫຼດໃໝ່ເພື່ອເບິ່ງສິ່ງທີ່ເຫຼືອ."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "ບໍ່ສາມາດລຶບລາຍການໄດ້. ມັນອາດເປີດຢູ່ໃນໂປຣແກຣມອື່ນ."
+
+msgid "This folder has too many items for this action."
+msgstr "ໂຟນເດີນີ້ມີລາຍການຫຼາຍເກີນໄປສຳລັບການດຳເນີນການນີ້."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "ອັບເດດ AirDesk ໃນໂຮສເພື່ອໃຊ້ການດຳເນີນການນີ້."
+
+msgid "This file is not text and cannot be edited."
+msgstr "ໄຟລ໌ນີ້ບໍ່ແມ່ນຂໍ້ຄວາມ ແລະ ແກ້ໄຂບໍ່ໄດ້."
+
+msgid "This file's text encoding is not supported."
+msgstr "ບໍ່ຮອງຮັບການເຂົ້າລະຫັດຂໍ້ຄວາມຂອງໄຟລ໌ນີ້."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "ໄຟລ໌ທີ່ໃຫຍ່ກວ່າ 64 MiB ແກ້ໄຂບໍ່ໄດ້."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "ບາງຕົວອັກຂະລະບໍ່ສາມາດບັນທຶກໃນການເຂົ້າລະຫັດຂອງໄຟລ໌ນີ້ໄດ້."
+
+msgid "Choose a file."
+msgstr "ເລືອກໄຟລ໌."
+
+msgid "Deleting…"
+msgstr "ກຳລັງລຶບ…"
+
+msgid "Deleted"
+msgstr "ລຶບແລ້ວ"
+
+msgid "Deleted {count} items"
+msgstr "ລຶບແລ້ວ {count} ລາຍການ"
+
+msgid "Duplicating…"
+msgstr "ກຳລັງເຮັດສຳເນົາ…"
+
+msgid "Duplicated as {name}"
+msgstr "ເຮັດສຳເນົາເປັນ {name} ແລ້ວ"
+
+msgid "Opening…"
+msgstr "ກຳລັງເປີດ…"
+
+msgid "Saving…"
+msgstr "ກຳລັງບັນທຶກ…"
+
+msgid "Saved"
+msgstr "ບັນທຶກແລ້ວ"
+
+msgid "Another file operation is running."
+msgstr "ການດຳເນີນການໄຟລ໌ອື່ນກຳລັງເຮັດຢູ່."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "ແຖວ {line}/{lines}, ຖັນ {column}"
+
+msgid "The cut buffer is empty"
+msgstr "ບັບເຟີທີ່ຕັດຫວ່າງເປົ່າ"
+
+msgid "Nothing to undo"
+msgstr "ບໍ່ມີຫຍັງໃຫ້ຍົກເລີກ"
+
+msgid "Nothing to redo"
+msgstr "ບໍ່ມີຫຍັງໃຫ້ເຮັດຄືນ"
+
+msgid "Not found"
+msgstr "ບໍ່ພົບ"
+
+msgid "Replaced {count} occurrences"
+msgstr "ແທນທີ່ແລ້ວ {count} ບ່ອນ"
+
+msgid "Enter a line number"
+msgstr "ປ້ອນໝາຍເລກແຖວ"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "ປ່ອຍໄຟລ໌ໃສ່ຊ່ອງຄອມພິວເຕີໄລຍະໄກເພື່ອສົ່ງ."
+
+msgid "Remote computer"
+msgstr "ຄອມພິວເຕີໄລຍະໄກ"
+
+msgid "This computer"
+msgstr "ຄອມພິວເຕີນີ້"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "ການຂໍສິດຜູ້ເບິ່ງແຍງລະບົບຖືກປະຕິເສດ. ການຕັ້ງຄ່າການປຸກບໍ່ໄດ້ປ່ຽນ."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ຍັງກຳລັງນຳໃຊ້ການຕັ້ງຄ່າການປຸກ. ກວດອີກຄັ້ງໃນອີກຈັກໜ້ອຍ."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "ບໍ່ສາມາດປ່ຽນການຕັ້ງຄ່າການປຸກໄດ້. ລອງໃໝ່ ຫຼື ເປີດໃຊ້ໃນ Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "ການຂໍສິດຜູ້ເບິ່ງແຍງລະບົບຖືກປະຕິເສດ. ບໍລິການບໍ່ໄດ້ປ່ຽນ."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "ສິດອະນຸຍາດຖືກປະຕິເສດ. ການເລີ່ມເມື່ອເຂົ້າສູ່ລະບົບບໍ່ໄດ້ປ່ຽນ."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "ບໍ່ສາມາດຕິດຕັ້ງບໍລິການ AirDesk ໄດ້. ລອງໃໝ່ ຫຼື ຕິດຕັ້ງ AirDesk ໃໝ່."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "ບໍ່ສາມາດລຶບບໍລິການ AirDesk ໄດ້. ລອງໃໝ່."
+
+msgid "Could not change start on login."
+msgstr "ບໍ່ສາມາດປ່ຽນການເລີ່ມເມື່ອເຂົ້າສູ່ລະບົບໄດ້."
+
+msgid "AirDesk service installed"
+msgstr "ຕິດຕັ້ງບໍລິການ AirDesk ແລ້ວ"
+
+msgid "AirDesk service removed"
+msgstr "ລຶບບໍລິການ AirDesk ແລ້ວ"
+
+msgid "Start on login turned on"
+msgstr "ເປີດການເລີ່ມເມື່ອເຂົ້າສູ່ລະບົບແລ້ວ"
+
+msgid "Start on login turned off"
+msgstr "ປິດການເລີ່ມເມື່ອເຂົ້າສູ່ລະບົບແລ້ວ"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "ການຂໍສິດຜູ້ເບິ່ງແຍງລະບົບຂອງ Windows ຖືກປະຕິເສດ, ຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງອັບເດດ. AirDesk ຈະບໍ່ຖາມອີກຈົນກວ່າທ່ານເລືອກ \"ລອງໃໝ່\" ຫຼື ເລີ່ມ AirDesk ໃໝ່."
+
+msgid "This computer is already online."
+msgstr "ຄອມພິວເຕີນີ້ອອນລາຍຢູ່ແລ້ວ."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "ສົ່ງຄຳຂໍປຸກຮອດອຸປະກອນ AirDesk ແລ້ວ. ກວດສະຖານະຂອງຄອມພິວເຕີຫຼັງມັນເລີ່ມ."
+
+msgid "Last device activity"
+msgstr "ກິດຈະກຳອຸປະກອນຫຼ້າສຸດ"
+
+msgid "Remote boot"
+msgstr "ການເປີດເຄື່ອງໄລຍະໄກ"
+
+msgid "Unknown"
+msgstr "ບໍ່ຮູ້"
+
+msgid "{ext} file"
+msgstr "ໄຟລ໌ {ext}"
+
+msgid "{count} items"
+msgstr "{count} ລາຍການ"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ໄຟລ໌ ແລະ {folders} ໂຟນເດີ. ຂະໜາດລວມ: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "ຄອມພິວເຕີໄລຍະໄກບລັອກການເຂົ້າເຖິງໂຟນເດີນີ້. ເທິງ Mac, ອະນຸຍາດ AirDesk ໃນ System Settings → Privacy & Security → Files & Folders (ຫຼື Full Disk Access) ໃນຄອມພິວເຕີນັ້ນ."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS ບລັອກການເຂົ້າເຖິງໂຟນເດີນີ້. ອະນຸຍາດ AirDesk ໃນ System Settings → Privacy & Security → Files & Folders (ຫຼື Full Disk Access), ຈາກນັ້ນໂຫຼດໃໝ່."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ການເຂົ້າເຖິງໂຟນເດີນີ້ຖືກປະຕິເສດໃນຄອມພິວເຕີນີ້."
+
+msgid "CCTV view"
+msgstr "ມຸມມອງແບບກ້ອງວົງຈອນປິດ"
+
+msgid "Exit CCTV view"
+msgstr "ອອກຈາກມຸມມອງກ້ອງວົງຈອນປິດ"
+
+msgid "{count} computers"
+msgstr "ຄອມພິວເຕີ {count} ເຄື່ອງ"
+
+msgid "USB sharing service unavailable."
+msgstr "ບໍລິການແບ່ງປັນ USB ໃຊ້ບໍ່ໄດ້."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "ກວດຕົວສົ່ງອອກ USB/IP ໃນ PC ນີ້."
+
+msgid "No USB devices are shared on this PC."
+msgstr "ບໍ່ມີອຸປະກອນ USB ທີ່ແບ່ງປັນໃນ PC ນີ້."
+
+msgid "Share a device, then search again."
+msgstr "ແບ່ງປັນອຸປະກອນ, ຈາກນັ້ນຊອກຫາອີກຄັ້ງ."
+
+msgid "Shared on this PC"
+msgstr "ແບ່ງປັນໃນ PC ນີ້"
+
+msgid "Shared on the remote PC"
+msgstr "ແບ່ງປັນໃນ PC ໄລຍະໄກ"
+
+msgid "Send to remote"
+msgstr "ສົ່ງໄປໄລຍະໄກ"
+
+msgid "Use on this PC"
+msgstr "ໃຊ້ໃນ PC ນີ້"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "ການຮັບ USB ໄລຍະໄກໃຊ້ບໍ່ໄດ້."
+
+msgid "Searching the remote PC…"
+msgstr "ກຳລັງຊອກຫາໃນ PC ໄລຍະໄກ…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "ການແບ່ງປັນ USB ໄລຍະໄກໃຊ້ບໍ່ໄດ້."
+
+msgid "Search to check the remote PC."
+msgstr "ຊອກຫາເພື່ອກວດ PC ໄລຍະໄກ."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "ບໍ່ມີອຸປະກອນ USB ທີ່ແບ່ງປັນໃນ PC ໄລຍະໄກ."
+
+msgid "Other USB devices on this PC"
+msgstr "ອຸປະກອນ USB ອື່ນໃນ PC ນີ້"
+
+msgid "This PC"
+msgstr "PC ນີ້"
+
+msgid "Remote PC"
+msgstr "PC ໄລຍະໄກ"
+
+msgid "Searching this PC…"
+msgstr "ກຳລັງຊອກຫາໃນ PC ນີ້…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "ອຸປະກອນ USB ອື່ນໃນ PC ໄລຍະໄກ"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "ປົດລັອກເດັສທັອບ Windows ໃນ PC ໄລຍະໄກ."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB ໄລຍະໄກຕ້ອງການສິດການປ້ອນ ແລະ ການໂອນໄຟລ໌."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC ໄລຍະໄກບໍ່ຮອງຮັບການຄົ້ນຫາອຸປະກອນ USB."
+
+msgid "Remote USB search timed out."
+msgstr "ການຊອກຫາ USB ໄລຍະໄກໝົດເວລາ."
+
+msgid "Remote USB search failed."
+msgstr "ການຊອກຫາ USB ໄລຍະໄກລົ້ມເຫຼວ."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "ອຸປະກອນທີ່ເຊື່ອມຕໍ່ຕ້ອງການ AirDesk ເວີຊັນໃໝ່ກວ່າໃນ PC ໄລຍະໄກ."
+
+msgid "Share a device locally to send it."
+msgstr "ແບ່ງປັນອຸປະກອນໃນເຄື່ອງເພື່ອສົ່ງມັນ."
+
+msgid "{count} more USB devices"
+msgstr "ອຸປະກອນ USB ອີກ {count} ອັນ"
+
+msgid "USB devices"
+msgstr "ອຸປະກອນ USB"
+
+msgid "USB device"
+msgstr "ອຸປະກອນ USB"
+
+msgid "Refresh"
+msgstr "ໂຫຼດໃໝ່"
+
+msgid "Forwarding"
+msgstr "ກຳລັງສົ່ງຕໍ່"
+
+msgid "Release device"
+msgstr "ປົດປ່ອຍອຸປະກອນ"
+
+msgid "This PC → Remote PC"
+msgstr "PC ນີ້ → PC ໄລຍະໄກ"
+
+msgid "Remote PC → This PC"
+msgstr "PC ໄລຍະໄກ → PC ນີ້"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "ໂຫຼດໃໝ່ເພື່ອກວດອຸປະກອນ USB ໃນ PC ນີ້."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "ໂຫຼດໃໝ່ເພື່ອກວດອຸປະກອນ USB ໃນ PC ໄລຍະໄກ."
+
+msgid "Share a device, then refresh."
+msgstr "ແບ່ງປັນອຸປະກອນ, ຈາກນັ້ນໂຫຼດໃໝ່."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "ຖ້າບໍ່ມີ, ຕິດຕັ້ງ USB/IP ໃນ PC ນີ້."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "ຖ້າບໍ່ມີ, ຕິດຕັ້ງ USB/IP ໃນ PC ໄລຍະໄກ."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "ການຕັ້ງຄ່າ → ການເປັນໂຮສ → ຕິດຕັ້ງ USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "ໃນ PC ນີ້, ກວດ USB/IP ໃນ \"ການຕັ້ງຄ່າ → ການເປັນໂຮສ\" ເພື່ອເປີດການແບ່ງປັນຊົ່ວຄາວ."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC ທີ່ຮັບຕ້ອງມີ USB/IP."
+
+msgid "Share and send"
+msgstr "ແບ່ງປັນ ແລະ ສົ່ງ"
+
+msgid "Not shared"
+msgstr "ບໍ່ໄດ້ແບ່ງປັນ"
+
+msgid "Preparing USB device…"
+msgstr "ກຳລັງກຽມອຸປະກອນ USB…"
+
+msgid "Reconnect this session"
+msgstr "ເຊື່ອມຕໍ່ເຊດຊັນນີ້ໃໝ່"
+
+msgid "Reconnecting"
+msgstr "ກຳລັງເຊື່ອມຕໍ່ໃໝ່"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "ຂໍໃຫ້ເຈົ້າຂອງແບ່ງປັນໃນ PC ໄລຍະໄກ."
+
+msgid "USB permissions required."
+msgstr "ຕ້ອງການສິດອະນຸຍາດ USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ການປ້ອນ, ແປ້ນພິມ, ເມົ້າ ແລະ ການໂອນໄຟລ໌"
+
+msgid "Cancel"
+msgstr "ຍົກເລີກ"
+
+msgid "Send as mic"
+msgstr "ສົ່ງເປັນໄມ"
+
+msgid "The whole USB device moves."
+msgstr "ອຸປະກອນ USB ທັງໝົດຈະຍ້າຍໄປ."
+
+msgid "Sets the remote default input."
+msgstr "ຕັ້ງຊ່ອງສຽງເຂົ້າເລີ່ມຕົ້ນຂອງເຄື່ອງໄລຍະໄກ."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "ເຊື່ອມຕໍ່ໄມໂຄຣໂຟນ USB ເປັນຊ່ອງສຽງເຂົ້າເລີ່ມຕົ້ນຂອງເຄື່ອງໄລຍະໄກແລ້ວ."
+
+msgid "Share microphone"
+msgstr "ແບ່ງປັນໄມໂຄຣໂຟນ"
+
+msgid "Stop sharing microphone"
+msgstr "ຢຸດແບ່ງປັນໄມໂຄຣໂຟນ"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "ກຳລັງແບ່ງປັນໄມໂຄຣໂຟນນີ້ກັບ PC ໄລຍະໄກ."
+
+msgid "Microphone sharing stopped."
+msgstr "ຢຸດການແບ່ງປັນໄມໂຄຣໂຟນແລ້ວ."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "ກວດສອບການຮັບສຽງໄມໂຄຣໂຟນໃນໂຮສ. Windows ຕ້ອງການ AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "ອັບເດດ AirDesk ໃນໂຮສເພື່ອແບ່ງປັນໄມໂຄຣໂຟນຂອງທ່ານ."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "ການແບ່ງປັນໄມໂຄຣໂຟນຕ້ອງການສິດສຽງ."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "ກວດໄມໂຄຣໂຟນ ແລະ ສິດຄວາມເປັນສ່ວນຕົວຂອງມັນ."
+
+msgid "Checking the remote microphone…"
+msgstr "ກຳລັງກວດໄມໂຄຣໂຟນໄລຍະໄກ…"
+
+msgid "Host microphone unavailable"
+msgstr "ໄມໂຄຣໂຟນຂອງໂຮສໃຊ້ບໍ່ໄດ້"
+
+msgid "Host microphone ready"
+msgstr "ໄມໂຄຣໂຟນຂອງໂຮສພ້ອມແລ້ວ"
+
+msgid "USB audio"
+msgstr "ສຽງ USB"
+
+msgid "USB/IP setup required"
+msgstr "ຕ້ອງຕັ້ງຄ່າ USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "ເລືອກອຸປະກອນເພື່ອຕັ້ງຄ່າ USB/IP ໃນ PC ນີ້."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "ຕັ້ງຄ່າ USB/IP ແລະ ແບ່ງປັນອຸປະກອນນີ້ບໍ?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk ຈະເປີດການຕັ້ງຄ່າ USB/IP ດ້ວຍການອະນຸມັດຂອງຜູ້ເບິ່ງແຍງລະບົບ, ຈາກນັ້ນແບ່ງປັນອຸປະກອນນີ້. ການຕັ້ງຄ່າອາດເລີ່ມ USB hub ໃໝ່ ແລະ ປ່ຽນບໍລິການແບ່ງປັນໃຫ້ເລີ່ມເມື່ອຕ້ອງການ."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "ຟັງຊັນສຽງທັງໝົດຍ້າຍໄປພ້ອມກັນ. ຖ້າໄມໂຄຣໂຟນບໍ່ຖືກເລືອກອັດຕະໂນມັດ, ໃຫ້ເລືອກໃນ Sound → Input ໃນ PC ໄລຍະໄກ."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "ການແບ່ງປັນ USB ຈະສິ້ນສຸດເມື່ອເຊດຊັນນີ້ຕັດການເຊື່ອມຕໍ່. ອຸປະກອນໃຊ້ໃນເຄື່ອງບໍ່ໄດ້ຂະນະທີ່ໃຊ້ຈາກໄລຍະໄກ."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "ເຊື່ອມຕໍ່ສຽງ USB ແລ້ວ. ເລືອກໄມໂຄຣໂຟນໃນ Sound → Input ໃນ PC ໄລຍະໄກ."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk ບໍ່ສາມາດກວດສອບ usbipd-win 5.3.0 ໄດ້. ກວດເວີຊັນ, ລາຍເຊັນ ແລະ ໂຟນເດີຕິດຕັ້ງ."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "ເລີ່ມ Windows ໃໝ່ເພື່ອຕັ້ງຄ່າ USB/IP ໃຫ້ສຳເລັດ."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control ບລັອກການຕັ້ງຄ່າ USB/IP. ຕິດຕໍ່ຜູ້ເບິ່ງແຍງລະບົບ."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "ຕັ້ງຄ່າ USB/IP ລົ້ມເຫຼວ. ກວດ USB/IP ໃນ \"ການຕັ້ງຄ່າ → ການເປັນໂຮສ\"."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "ການແບ່ງປັນ USB ຊົ່ວຄາວຍັງປິດຢູ່. ປິດການເຊື່ອມຕໍ່ USB/IP ອື່ນ ແລະ ກວດການຕັ້ງຄ່າບໍລິການ ແລະ ໄຟວໍ."
+
+msgid "Device"
+msgstr "ອຸປະກອນ"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "ອຸປະກອນນີ້ຈະຍັງຖືກແບ່ງປັນຫຼັງເຊດຊັນສິ້ນສຸດ. ຄອມພິວເຕີອື່ນທີ່ເຂົ້າຫາບໍລິການ USB/IP ໄດ້ອາດເຂົ້າເຖິງມັນໄດ້ນຳ. ອຸປະກອນໃຊ້ໃນເຄື່ອງບໍ່ໄດ້ຂະນະທີ່ໃຊ້ຈາກໄລຍະໄກ."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "ເພື່ອຢຸດແບ່ງປັນ, ກວດ bus ID ດ້ວຍ usbipd list ແລະ ເປີດຄຳສັ່ງນີ້ດ້ວຍສິດຜູ້ເບິ່ງແຍງລະບົບ:"
+
+msgid "USB sharing was cancelled."
+msgstr "ຍົກເລີກການແບ່ງປັນ USB ແລ້ວ."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "ອຸປະກອນ USB ປ່ຽນແລ້ວ. ໂຫຼດລາຍການໃໝ່ແລ້ວລອງອີກຄັ້ງ."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "ແບ່ງປັນ USB ລົ້ມເຫຼວ. ກວດບໍລິການ USB/IP ແລະ ໂຫຼດລາຍການໃໝ່."
+
+msgid "This USB device is already in use"
+msgstr "ອຸປະກອນ USB ນີ້ກຳລັງຖືກໃຊ້ຢູ່ແລ້ວ"
+
+msgid "The host USB connection limit was reached"
+msgstr "ຮອດຂີດຈຳກັດການເຊື່ອມຕໍ່ USB ຂອງໂຮສແລ້ວ"
+
+msgid "This USB session is already open"
+msgstr "ເຊດຊັນ USB ນີ້ເປີດຢູ່ແລ້ວ"
+
+msgid "The USB device check timed out"
+msgstr "ການກວດອຸປະກອນ USB ໝົດເວລາ"
+
+msgid "USB/IP device check could not start"
+msgstr "ບໍ່ສາມາດເລີ່ມການກວດອຸປະກອນ USB/IP ໄດ້"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "ກວດ USB/IP ໃນ PC ທີ່ຮັບ ແລະ ໂຫຼດລາຍການໃໝ່."
+
+msgid "USB device connection stopped"
+msgstr "ການເຊື່ອມຕໍ່ອຸປະກອນ USB ຢຸດແລ້ວ"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "ບໍ່ສາມາດເຊື່ອມຕໍ່ອຸປະກອນ USB ໃໝ່ໄດ້. ໂຫຼດລາຍການໃໝ່ແລ້ວລອງອີກຄັ້ງ."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · ຄຳຂໍແບ່ງປັນ USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "ກວດຄຳຂໍໃນໜ້າຕ່າງຫຼັກຂອງ AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · ຕ້ອງຕັ້ງຄ່າໄມໂຄຣໂຟນ"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "ຕິດຕັ້ງໄດຣເວີ USB/IP ຈາກໜ້າຕ່າງຫຼັກຂອງ AirDesk ເພື່ອຮັບສຽງໄມໂຄຣໂຟນ."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · ຂາດໄດຣເວີຮັບ USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "ເປີດໜ້າຕ່າງຫຼັກຂອງ AirDesk ແລະ ຕິດຕັ້ງໄດຣເວີເພື່ອຮັບອຸປະກອນ USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · ການແບ່ງປັນ USB"
+
+msgid "The USB share request was not approved."
+msgstr "ຄຳຂໍແບ່ງປັນ USB ບໍ່ໄດ້ຮັບອະນຸມັດ."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "ບໍ່ສາມາດເຊື່ອມຕໍ່ອຸປະກອນ USB ໄລຍະໄກໄດ້. ກວດເມນູ USB ໃນ AirDesk."
+
+msgid "USB device connection requested"
+msgstr "ມີການຂໍເຊື່ອມຕໍ່ອຸປະກອນ USB"
+
+msgid "USB device disconnected"
+msgstr "ຕັດການເຊື່ອມຕໍ່ອຸປະກອນ USB ແລ້ວ"
+
+msgid "USB device connected"
+msgstr "ເຊື່ອມຕໍ່ອຸປະກອນ USB ແລ້ວ"
+
+msgid "USB device connection timed out"
+msgstr "ການເຊື່ອມຕໍ່ອຸປະກອນ USB ໝົດເວລາ"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "ຕັດການເຊື່ອມຕໍ່ອຸປະກອນ USB ທີ່ມີຢູ່ ເພື່ອເຊື່ອມຕໍ່ອັນອື່ນ"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ຊອກຫາອີກຄັ້ງ; ອຸປະກອນ USB ນີ້ບໍ່ໄດ້ແບ່ງປັນດ້ວຍ ID ນັ້ນອີກແລ້ວ"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP ຕ້ອງເປັນສະມາຊິກ Pro ແລະ ເປີດສິດແປ້ນພິມ, ເມົ້າ ແລະ ການໂອນໄຟລ໌"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "ການສົ່ງອອກ USB/IP ຕ້ອງໃຊ້ເດັສທັອບ Windows ທີ່ກຳລັງໃຊ້ຢູ່"
+
+msgid "USB/IP export is no longer available"
+msgstr "ການສົ່ງອອກ USB/IP ບໍ່ມີໃຫ້ໃຊ້ອີກແລ້ວ"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ຍັງບໍ່ພ້ອມ"
+
+msgid "This USB device is already connected or connecting"
+msgstr "ອຸປະກອນ USB ນີ້ເຊື່ອມຕໍ່ ຫຼື ກຳລັງເຊື່ອມຕໍ່ຢູ່ແລ້ວ"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "ລໍຖ້າອຸປະກອນ USB ກ່ອນໜ້າຕັດການເຊື່ອມຕໍ່ໃຫ້ສຳເລັດ"
+
+msgid "Administrator permission was declined."
+msgstr "ການຂໍສິດຜູ້ເບິ່ງແຍງລະບົບຖືກປະຕິເສດ."
+
+msgid "Unable to identify the receiving PC."
+msgstr "ບໍ່ສາມາດລະບຸ PC ທີ່ຮັບໄດ້."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "ການແບ່ງປັນອາດຍັງເປີດຢູ່. ກວດລາຍການອຸປະກອນ USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ຍົກເລີກການສົ່ງຕໍ່ແລ້ວ. ກວດວ່າການແບ່ງປັນ USB ຍັງເປີດຢູ່ຫຼືບໍ່."
+
+msgid "Remote volume"
+msgstr "ລະດັບສຽງໄລຍະໄກ"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "ເລື່ອນຂຶ້ນ"
+
+msgid "Scroll down"
+msgstr "ເລື່ອນລົງ"
+
+msgid "Menu"
+msgstr "ເມນູ"
+
+msgid "Show"
+msgstr "ສະແດງ"
+
+msgid "Absolute mouse mode"
+msgstr "ໂໝດເມົ້າແບບພິກັດສົມບູນ"
+
+msgid "Automatic"
+msgstr "ອັດຕະໂນມັດ"
+
+msgid "Exit fullscreen"
+msgstr "ອອກຈາກເຕັມຈໍ"
+
+msgid "Hide log"
+msgstr "ເຊື່ອງບັນທຶກ"
+
+msgid "Hide toolbar"
+msgstr "ເຊື່ອງແຖບເຄື່ອງມື"
+
+msgid "Keyboard and navigation"
+msgstr "ແປ້ນພິມ ແລະ ການນຳທາງ"
+
+msgid "Next"
+msgstr "ຕໍ່ໄປ"
+
+msgid "Previous"
+msgstr "ກ່ອນໜ້າ"
+
+msgid "Recent apps"
+msgstr "ແອັບຫຼ້າສຸດ"
+
+msgid "Refresh Android screen"
+msgstr "ໂຫຼດໜ້າຈໍ Android ໃໝ່"
+
+msgid "Show all windows"
+msgstr "ສະແດງທຸກໜ້າຕ່າງ"
+
+msgid "Source size"
+msgstr "ຂະໜາດຕົ້ນທາງ"
+
+msgid "Stream resolution"
+msgstr "ຄວາມລະອຽດສະຕຣີມ"
+
+msgid "Host video total"
+msgstr "ລວມວິດີໂອໂຮສ"
+
+msgid "Host capture"
+msgstr "ການຈັບພາບຂອງໂຮສ"
+
+msgid "Host encode"
+msgstr "ການເຂົ້າລະຫັດຂອງໂຮສ"
+
+msgid "Host video frame time"
+msgstr "ເວລາເຟຣມວິດີໂອໂຮສ"
+
+msgid "Client video total"
+msgstr "ລວມວິດີໂອໄຄລເອັນ"
+
+msgid "Client decode"
+msgstr "ການຖອດລະຫັດຂອງໄຄລເອັນ"
+
+msgid "Client video frame time"
+msgstr "ເວລາເຟຣມວິດີໂອໄຄລເອັນ"
+
+msgid "Network latency"
+msgstr "ຄວາມໜ່ວງເຄືອຂ່າຍ"
+
+msgid "Host audio total"
+msgstr "ລວມສຽງໂຮສ"
+
+msgid "Host audio encode"
+msgstr "ການເຂົ້າລະຫັດສຽງໂຮສ"
+
+msgid "Host audio frame time"
+msgstr "ເວລາເຟຣມສຽງໂຮສ"
+
+msgid "Client audio total"
+msgstr "ລວມສຽງໄຄລເອັນ"
+
+msgid "Client audio decode"
+msgstr "ການຖອດລະຫັດສຽງໄຄລເອັນ"
+
+msgid "Client audio frame time"
+msgstr "ເວລາເຟຣມສຽງໄຄລເອັນ"
+
+msgid "AirDesk packet metrics"
+msgstr "ຕົວຊີ້ວັດແພັກເກັດ AirDesk"
+
+msgid "Request PDF printing"
+msgstr "ຂໍພິມ PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "ເລືອກ PDF ເພື່ອພິມໃນ {host}"
+
+msgid "Send to remote printer"
+msgstr "ສົ່ງໄປເຄື່ອງພິມໄລຍະໄກ"
+
+msgid "PDF documents"
+msgstr "ເອກະສານ PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF ບໍ່ຖືກຕ້ອງ ຫຼື ຖືກປ່ຽນ. ເລືອກ PDF ໃນເຄື່ອງຂະໜາດບໍ່ເກີນ 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "ມີວຽກພິມ PDF ກຳລັງເຮັດຢູ່ແລ້ວ."
+
+msgid "Could not open the PDF chooser."
+msgstr "ບໍ່ສາມາດເປີດຕົວເລືອກ PDF ໄດ້."
+
+msgid "PDF print request queued."
+msgstr "ຄຳຂໍພິມ PDF ເຂົ້າຄິວແລ້ວ."
+
+msgid "PDF print request failed."
+msgstr "ຄຳຂໍພິມ PDF ລົ້ມເຫຼວ."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "ເຊດຊັນນີ້ໃຊ້ການພິມໄລຍະໄກບໍ່ໄດ້."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF ໄລຍະໄກ"
+
+msgid "PDF submitted to the host print portal."
+msgstr "ສົ່ງ PDF ໄປ print portal ຂອງໂຮສແລ້ວ."
+
+msgid "Printing was cancelled on the host."
+msgstr "ການພິມຖືກຍົກເລີກໃນໂຮສ."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "ຍັງບໍ່ຢືນຢັນການສົ່ງພິມ PDF. ກວດຄິວພິມຂອງໂຮສກ່ອນລອງໃໝ່."
+
+msgid "PDF handed to the host print handler."
+msgstr "ມອບ PDF ໃຫ້ຕົວຈັດການການພິມຂອງໂຮສແລ້ວ."
+
+msgid "No PDF was selected."
+msgstr "ບໍ່ໄດ້ເລືອກ PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "ບັນທຶກ PDF ໃນໂຮສແລ້ວ. ບໍ່ໄດ້ເລີ່ມພິມ."
+
+msgid "Screenshot saved: {filename}"
+msgstr "ບັນທຶກພາບໜ້າຈໍແລ້ວ: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "ບັນທຶກພາບໜ້າຈໍລົ້ມເຫຼວ: ບໍ່ສາມາດຈັບເຟຣມປັດຈຸບັນໄດ້"
+
+msgid "Could not save the screenshot."
+msgstr "ບໍ່ສາມາດບັນທຶກພາບໜ້າຈໍໄດ້."
+
+msgid "Could not verify the saved screenshot."
+msgstr "ບໍ່ສາມາດກວດສອບພາບໜ້າຈໍທີ່ບັນທຶກໄດ້."
+
+msgid "Could not save the screenshot details."
+msgstr "ບໍ່ສາມາດບັນທຶກລາຍລະອຽດພາບໜ້າຈໍໄດ້."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "ບໍ່ສາມາດສຳເນົາພາບໜ້າຈໍໄປຄລິບບອດໄດ້."
+
+msgid "Screenshot copied to clipboard"
+msgstr "ສຳເນົາພາບໜ້າຈໍໄປຄລິບບອດແລ້ວ"
+
+msgid "Could not open the captures folder."
+msgstr "ບໍ່ສາມາດເປີດໂຟນເດີການຈັບພາບໄດ້."
+
+msgid "Captures folder opened"
+msgstr "ເປີດໂຟນເດີການຈັບພາບແລ້ວ"
+
+msgid "Recording started: {folder}"
+msgstr "ເລີ່ມການບັນທຶກແລ້ວ: {folder}"
+
+msgid "Recording stopped"
+msgstr "ຢຸດການບັນທຶກແລ້ວ"
+
+msgid "Recording disabled by host policy"
+msgstr "ການບັນທຶກຖືກປິດໂດຍນະໂຍບາຍຂອງໂຮສ"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ການບັນທຶກຢຸດ: ເກີນງົບພື້ນທີ່ດິສ"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ການບັນທຶກຢຸດ: ບໍ່ສາມາດບັນທຶກເຟຣມໄດ້"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ການບັນທຶກຢຸດ: ບໍ່ສາມາດຂຽນໄຟລ໌ວິດີໂອໄດ້"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "ການປ້ອນໄລຍະໄກໃຊ້ບໍ່ໄດ້. ກວດການເຂົ້າເຖິງ /dev/uinput ຂອງບັນຊີນີ້. AirDesk ລອງໃໝ່ທຸກ 5 ວິນາທີ."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "ການປ້ອນໄລຍະໄກໃຊ້ບໍ່ໄດ້. ກວດວ່າໂມດູນ uinput ຖືກໂຫຼດແລ້ວ. AirDesk ລອງໃໝ່ທຸກ 5 ວິນາທີ."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "ການປ້ອນໄລຍະໄກໃຊ້ບໍ່ໄດ້. ກວດການເຂົ້າເຖິງຈໍ X11. AirDesk ລອງໃໝ່ທຸກ 5 ວິນາທີ."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "ການປ້ອນໄລຍະໄກໃຊ້ບໍ່ໄດ້. AirDesk ລອງໃໝ່ທຸກ 5 ວິນາທີ."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "ວິທີການປ້ອນໄລຍະໄກນີ້ໃຊ້ບໍ່ໄດ້. ກວດການຕັ້ງຄ່າການປ້ອນ ແລະ build ທີ່ຕິດຕັ້ງ."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ບໍ່ສາມາດສົ່ງສິ່ງທີ່ປ່ອຍໄດ້: ເລືອກໄດ້ສູງສຸດ 256 ໄຟລ໌ທີ່ມີເສັ້ນທາງຖືກຕ້ອງ."
+
+msgid "Unable to read the dropped file path."
+msgstr "ບໍ່ສາມາດອ່ານເສັ້ນທາງໄຟລ໌ທີ່ປ່ອຍໄດ້."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "ພາບລວມຈໍຕ້ອງມີເຊດຊັນເດັສທັອບ Pro ທີ່ເຊື່ອມຕໍ່"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "ໂຮສຍັງບໍ່ໄດ້ຢືນຢັນຄວາມສາມາດຂອງພາບລວມຈໍ"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "ບໍ່ມີຂະໜາດຕົ້ນທາງຂອງພາບລວມຈໍ"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "ລໍຖ້າພາບລວມຈໍກ່ອນໜ້າກູ້ຄືນສະຕຣີມຂອງມັນ"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "ລໍຖ້າການປ່ຽນຈໍປັດຈຸບັນກ່ອນເປີດພາບລວມຈໍ"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "ການກູ້ຄືນສະຕຣີມຂອງພາບລວມຈໍໝົດເວລາ; ການຕັ້ງຄ່າທີ່ບັນທຶກໄວ້ຖືກຮັກສາ"
+
+msgid "Monitor overview source request timed out"
+msgstr "ຄຳຂໍຕົ້ນທາງຂອງພາບລວມຈໍໝົດເວລາ"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "ກູ້ຄືນສະຕຣີມຂອງພາບລວມຈໍລົ້ມເຫຼວ: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "ພາບລວມຈໍບໍ່ສາມາດກູ້ຄືນສະຕຣີມໄດ້; ການຕັ້ງຄ່າທີ່ບັນທຶກໄວ້ຖືກຮັກສາ"
+
+msgid "Monitor overview window is not ready"
+msgstr "ໜ້າຕ່າງພາບລວມຈໍຍັງບໍ່ພ້ອມ"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "ລໍຖ້າເຟຣມວິດີໂອທຳອິດກ່ອນເປີດພາບລວມຈໍ"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "ບໍ່ສາມາດເລີ່ມການປ້ອນຂອງພາບລວມຈໍໄດ້"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "ສະຕຣີມພາບລວມຈໍລົ້ມເຫຼວ: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ພາບລວມຈໍກຳລັງລໍໂຮສກູ້ຄືນສະຕຣີມ"
+
+msgid "No video"
+msgstr "ບໍ່ມີວິດີໂອ"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "ການແບ່ງປັນໜ້າຈໍບໍ່ໄດ້ຮັບອະນຸມັດ. ຕັດການເຊື່ອມຕໍ່ເຊດຊັນໄລຍະໄກທັງໝົດ, ຈາກນັ້ນເຊື່ອມຕໍ່ໃໝ່ ແລະ ອະນຸຍາດການແບ່ງປັນໃນຄອມພິວເຕີນີ້."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "ການແບ່ງປັນໜ້າຈໍສິ້ນສຸດແລ້ວ. ຕັດການເຊື່ອມຕໍ່ເຊດຊັນໄລຍະໄກທັງໝົດ ແລະ ເຊື່ອມຕໍ່ໃໝ່ເພື່ອຂໍແບ່ງປັນອີກຄັ້ງ."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "ຄຳຂໍແບ່ງປັນໜ້າຈໍໝົດເວລາ. ຕັດການເຊື່ອມຕໍ່ເຊດຊັນໄລຍະໄກທັງໝົດ ແລະ ເຊື່ອມຕໍ່ໃໝ່ເພື່ອລອງອີກ."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "ການແບ່ງປັນໜ້າຕ່າງໃຊ້ບໍ່ໄດ້. ກວດວ່າເດັສທັອບຂອງທ່ານຮອງຮັບການແບ່ງປັນໜ້າຕ່າງດຽວ."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "ການແບ່ງປັນໜ້າຈໍໃຊ້ບໍ່ໄດ້. ກວດບໍລິການແບ່ງປັນເດັສທັອບ, ຈາກນັ້ນຕັດການເຊື່ອມຕໍ່ເຊດຊັນໄລຍະໄກທັງໝົດ ແລະ ເຊື່ອມຕໍ່ໃໝ່."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "ບັນທຶກໄປ Downloads/AirDesk ແລ້ວ. ຄລິບບອດບໍ່ໄດ້ປ່ຽນ."
+
+msgid "Client GPU display"
+msgstr "ການສະແດງຜົນ GPU ຂອງໄຄລເອັນ"
+
+msgid "Current / limit"
+msgstr "ປັດຈຸບັນ / ຂີດຈຳກັດ"
+
+msgid "Pending data"
+msgstr "ຂໍ້ມູນທີ່ລໍສົ່ງ"
+
+msgid "In flight"
+msgstr "ກຳລັງສົ່ງ"
+
+msgid "Packet loss"
+msgstr "ການສູນເສຍແພັກເກັດ"
+
+msgid "Sent / received"
+msgstr "ສົ່ງ / ຮັບ"
+
+msgid "Save logs here"
+msgstr "ບັນທຶກຂໍ້ມູນບັນທຶກທີ່ນີ້"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ບໍ່ສາມາດບັນທຶກຂໍ້ມູນບັນທຶກໄດ້. ເລືອກໂຟນເດີສ່ວນຕົວທີ່ທ່ານເປັນເຈົ້າຂອງ."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "ມີ PDF ມາຈາກຄອມພິວເຕີໄລຍະໄກ."
+
+msgid "Print on this computer…"
+msgstr "ພິມໃນຄອມພິວເຕີນີ້…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "ສົ່ງ PDF ໄປ print portal ໃນເຄື່ອງແລ້ວ."
+
+msgid "Local printing was cancelled."
+msgstr "ຍົກເລີກການພິມໃນເຄື່ອງແລ້ວ."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ຍັງບໍ່ຢືນຢັນການສົ່ງພິມ. ກວດຄິວພິມໃນເຄື່ອງກ່ອນລອງໃໝ່."
+
+msgid "USB forwarding unavailable"
+msgstr "ການສົ່ງຕໍ່ USB ໃຊ້ບໍ່ໄດ້"
+
+msgid "USB list unavailable"
+msgstr "ລາຍການ USB ໃຊ້ບໍ່ໄດ້"
+
+msgid "No local USB devices"
+msgstr "ບໍ່ມີອຸປະກອນ USB ໃນເຄື່ອງ"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "ການຕັ້ງຄ່າ → USB/IP → ຕິດຕັ້ງ USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "ໃນ PC ນີ້, ເປີດ \"ການຕັ້ງຄ່າ → USB/IP\" ເພື່ອເປີດການແບ່ງປັນຊົ່ວຄາວ."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "ຕັ້ງຄ່າ USB/IP ລົ້ມເຫຼວ. ກວດສະຖານະໃນ \"ການຕັ້ງຄ່າ → USB/IP\"."
+
+msgid "Could not confirm delivery"
+msgstr "ບໍ່ສາມາດຢືນຢັນການສົ່ງຮອດໄດ້"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "ກວດ Downloads/AirDesk ໃນ PC ໄລຍະໄກກ່ອນສົ່ງອີກຄັ້ງ."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "ຈໍ"
+
+msgid "Screen"
+msgstr "ໜ້າຈໍ"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "ໜ"
+
+msgid "Front"
+msgstr "ໜ້າ"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "ຫ"
+
+msgid "Rear"
+msgstr "ຫຼັງ"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "ກັບຄືນ"
+
+msgid "Refresh video"
+msgstr "ໂຫຼດວິດີໂອໃໝ່"
+
+msgid "View only"
+msgstr "ເບິ່ງເທົ່ານັ້ນ"
+
+msgid "Select a text field before typing."
+msgstr "ເລືອກຊ່ອງຂໍ້ຄວາມກ່ອນພິມ."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "ຂໍ້ຄວາມຖືກສົ່ງເມື່ອຢືນຢັນໃນ Mac ຂອງທ່ານ."
+
+msgid "Two-way transfer limit"
+msgstr "ຂີດຈຳກັດການໂອນສອງທາງ"
+
+msgid "File transfer limit"
+msgstr "ຂີດຈຳກັດການໂອນໄຟລ໌"
+
+msgid "Remote printing for this session"
+msgstr "ການພິມໄລຍະໄກສຳລັບເຊດຊັນນີ້"
+
+msgid "Allow automatic local printing"
+msgstr "ອະນຸຍາດການພິມໃນເຄື່ອງອັດຕະໂນມັດ"
+
+msgid "Video source"
+msgstr "ແຫຼ່ງວິດີໂອ"
+
+msgid "Front camera"
+msgstr "ກ້ອງໜ້າ"
+
+msgid "Rear camera"
+msgstr "ກ້ອງຫຼັງ"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "ການປ້ອນໄລຍະໄກຢຸດຊົ່ວຄາວ. ກັບໄປເດສທັອບ Windows ໃນໂຮສ."
+
+msgid "The Windows desktop is active again."
+msgstr "ເດສທັອບ Windows ໃຊ້ງານໄດ້ອີກແລ້ວ."
+
+msgid "The stream resolution change got no response."
+msgstr "ການປ່ຽນຄວາມລະອຽດສະຕຣີມບໍ່ມີການຕອບຮັບ."
+
+msgid "Could not change the stream resolution."
+msgstr "ບໍ່ສາມາດປ່ຽນຄວາມລະອຽດສະຕຣີມໄດ້."
+
+msgid "Gamepad mouse mode is on"
+msgstr "ເປີດໂໝດເມົ້າດ້ວຍ gamepad ແລ້ວ"
+
+msgid "Gamepad mouse mode is off"
+msgstr "ປິດໂໝດເມົ້າດ້ວຍ gamepad ແລ້ວ"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ບໍ່ສາມາດສະຫຼັບວິດີໂອໄດ້. ກວດສິດກ້ອງຂອງໂທລະສັບ ແລະ ວ່າໃຊ້ໄດ້."
+
+msgid "Reboot PC"
+msgstr "ຣີບູດ PC"
+
+msgid "Restart remote PC"
+msgstr "ເລີ່ມ PC ໄລຍະໄກໃໝ່"
+
+msgid "Running tasks will be closed."
+msgstr "ວຽກທີ່ກຳລັງເຮັດຢູ່ຈະຖືກປິດ."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "ເວລາໃຊ້ງານຍັງນັບຕໍ່ຂະນະເລີ່ມໃໝ່."
+
+msgid "Restart and reconnect"
+msgstr "ເລີ່ມໃໝ່ ແລະ ເຊື່ອມຕໍ່ຄືນ"
+
+msgid "Re:PC remote screen"
+msgstr "ໜ້າຈໍໄລຍະໄກ Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ໄລຍະໄກສັ່ງຄຳສັ່ງຜູ້ເບິ່ງແຍງລະບົບໃນເຊດຊັນນີ້ບໍ?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "ຄລິກ \"ອະນຸຍາດ\" ໃນ PC ນີ້ ຫຼື ກົດ F8 ໃນແປ້ນພິມຂອງມັນ. Windows ຈະຂໍການອະນຸມັດຜູ້ເບິ່ງແຍງລະບົບ."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "ຖ້າຍັງລົ້ມເຫຼວ, ເຄືອຂ່າຍໃດໜຶ່ງອາດບໍ່ອະນຸຍາດການເຊື່ອມຕໍ່ໂດຍກົງ: ລອງເຄືອຂ່າຍອື່ນ ເຊັ່ນ ຮັອດສະປັອດໂທລະສັບ, ຫຼື ເປີດ IPv6 ຫຼື UPnP ໃນເຣົາເຕີ."

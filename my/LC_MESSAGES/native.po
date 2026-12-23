@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: my\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "အထွက် အတည်ပြုနေ"
+
+msgid "10-bit applied"
+msgstr "10-bit အသုံးချပြီး"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-bit သုံးရန် လက်ခံစက်အက်ပ်ကို အပ်ဒိတ်လုပ်ပါ။"
+
+msgid "Checking both devices"
+msgstr "စက်နှစ်ခုစလုံး စစ်နေ"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ဦးစွာ HEVC · 4:2:0 · SDR ရွေးပါ။"
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "ဤစက်က 10-bit ဒီကုဒ်/ထုတ် မလုပ်နိုင်ပါ"
+
+msgid "Host cannot encode 10-bit"
+msgstr "လက်ခံစက်က 10-bit အင်ကုဒ် မလုပ်နိုင်ပါ"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "ဤချိတ်ဆက်မှုတွင် 10-bit မရနိုင်ပါ။"
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit မအသုံးချရသေး · ထပ်စမ်းရန် ရွေးပါ။"
+
+msgid "Current output: 8-bit"
+msgstr "လက်ရှိ အထွက်: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "ဗီဒီယိုအထွက် စောင့်နေ"
+
+msgid "Active"
+msgstr "လည်ပတ်နေ"
+
+msgid "Waiting"
+msgstr "စောင့်နေသည်"
+
+msgid "Experimental"
+msgstr "စမ်းသပ်ဆဲ"
+
+msgid "Upscaling"
+msgstr "အရည်အသွေးမြှင့်တင်ခြင်း"
+
+msgid "Only when window > video size"
+msgstr "ဝင်းဒိုး > ဗီဒီယိုအရွယ် ဖြစ်မှသာ"
+
+msgid "Frame interpolation"
+msgstr "ဖရိမ်ကြားဖြည့်ခြင်း"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "ဖန်သားပြင် refresh သည် stream FPS ထက် များရမည်"
+
+msgid "Up to 2× stream FPS"
+msgstr "stream FPS ၏ 2× အထိ"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS အရင်းအမြစ် လို"
+
+msgid "Waits on a mostly static screen"
+msgstr "အများအားဖြင့် မလှုပ်သော မျက်နှာပြင်တွင် စောင့်ပါသည်"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p သို့မဟုတ် အောက် · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "ပြသနှောင့်နှေးမှု တိုးနိုင်ပါသည်။"
+
+msgid "Color format"
+msgstr "အရောင်ဖော်မတ်"
+
+msgid "Unavailable"
+msgstr "မရနိုင်ပါ"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 သည် နှစ်ဖက်စလုံး၏ ဟာ့ဒ်ဝဲပံ့ပိုးမှု လိုအပ်ပါသည်။"
+
+msgid "Color depth"
+msgstr "အရောင် အနက်"
+
+msgid "8-bit color"
+msgstr "8-bit အရောင်"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bit အရောင် (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "ဤဖန်သားပြင်သည် သင်ရွေးသော အရောင်ဖော်မတ်ကို မသုံးနိုင်ပါ။ 8-bit 4:2:0 သို့ ပြောင်းလိုက်ပါသည်။"
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "ဤဖန်သားပြင်ကို 8-bit 4:2:0 ဖြင့် ထုတ်လွှင့်နေပါသည်။"
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "ဤဖန်သားပြင်သို့ 8-bit 4:2:0 ဖြင့် မပြောင်းနိုင်ပါ။"
+
+msgid "Could not switch to this display."
+msgstr "ဤဖန်သားပြင်သို့ မပြောင်းနိုင်ပါ။"
+
+msgid "Pending"
+msgstr "စောင့်ဆိုင်းနေ"
+
+msgid "Applied"
+msgstr "အသုံးချပြီး"
+
+msgid "Requested"
+msgstr "တောင်းဆိုပြီး"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "စက်နှစ်ခုစလုံး · HEVC 4:2:0 SDR သာ"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "ကိုဒက် သို့မဟုတ် 4:4:4 မပြောင်းမီ 8-bit ရွေးပါ။"
+
+msgid "Receive clipboard files"
+msgstr "ကလစ်ဘုတ်ဖိုင်များ လက်ခံရန်"
+
+msgid "Connected team members"
+msgstr "ချိတ်ဆက်ထားသော အဖွဲ့ဝင်များ"
+
+msgid "This connection has no team context"
+msgstr "ဤချိတ်ဆက်မှုတွင် အဖွဲ့အချက်အလက် မရှိပါ"
+
+msgid "No other team members are connected"
+msgstr "အခြား အဖွဲ့ဝင် မချိတ်ဆက်ထားပါ"
+
+msgid " · Overview"
+msgstr " · ခြုံငုံကြည့်"
+
+msgid "Back"
+msgstr "နောက်သို့"
+
+msgid "Auto"
+msgstr "အလိုအလျောက်"
+
+msgid "Fit"
+msgstr "အံကိုက်"
+
+msgid "Fit to view"
+msgstr "မြင်ကွင်းနှင့် အံကိုက်"
+
+msgid "Close"
+msgstr "ပိတ်ရန်"
+
+msgid "Close overview"
+msgstr "ခြုံငုံကြည့် ပိတ်ရန်"
+
+msgid "Display"
+msgstr "ဖန်သားပြင်"
+
+msgid " · Waiting"
+msgstr " · စောင့်နေ"
+
+msgid " · View only"
+msgstr " · ကြည့်ရုံသာ"
+
+msgid " · Active"
+msgstr " · လည်ပတ်နေ"
+
+msgid "Focus  ↗"
+msgstr "တစ်ခုတည်း ကြည့်  ↗"
+
+msgid "Mute remote audio"
+msgstr "အဝေးအသံ ပိတ်ရန်"
+
+msgid "Unmute remote audio"
+msgstr "အဝေးအသံ ပြန်ဖွင့်ရန်"
+
+msgid "Hide stats"
+msgstr "စာရင်းအင်း ဖျောက်ရန်"
+
+msgid "Native resolution"
+msgstr "မူရင်း ပုံထွက်အရွယ်"
+
+msgid "Resolution"
+msgstr "ပုံထွက်အရွယ်"
+
+msgid "Frame rate"
+msgstr "ဖရိမ်နှုန်း"
+
+msgid "Displays"
+msgstr "ဖန်သားပြင်များ"
+
+msgid " online"
+msgstr " ခု အွန်လိုင်း"
+
+msgid "Switch here · new window on the right"
+msgstr "ဤနေရာ ပြောင်းရန် · ညာဘက်တွင် ဝင်းဒိုးအသစ်"
+
+msgid "Select a display in this window."
+msgstr "ဤဝင်းဒိုးတွင် ဖန်သားပြင် ရွေးပါ။"
+
+msgid "Monitor overview"
+msgstr "မော်နီတာ ခြုံငုံကြည့်"
+
+msgid "Add virtual display"
+msgstr "virtual ဖန်သားပြင် ထည့်ရန်"
+
+msgid "Add only"
+msgstr "ထည့်ရုံသာ"
+
+msgid "Add VDD in new window"
+msgstr "ဝင်းဒိုးအသစ်တွင် VDD ထည့်ရန်"
+
+msgid "New window"
+msgstr "ဝင်းဒိုးအသစ်"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "ဤချိတ်ဆက်မှုက ထည့်သော virtual ဖန်သားပြင် ID ကို ရွေးပါ။"
+
+msgid "Remove virtual display"
+msgstr "virtual ဖန်သားပြင် ဖယ်ရှားရန်"
+
+msgid "Refresh displays"
+msgstr "ဖန်သားပြင်များ ပြန်စတင်ရန်"
+
+msgid "Extra display windows are available with Pro."
+msgstr "ထပ်ဆောင်း ဖန်သားပြင်ဝင်းဒိုးများကို Pro ဖြင့် ရနိုင်ပါသည်။"
+
+msgid "Organization & contract"
+msgstr "အဖွဲ့အစည်းနှင့် စာချုပ်"
+
+msgid "Devices & team"
+msgstr "စက်များနှင့် အဖွဲ့"
+
+msgid "My account"
+msgstr "ကျွန်ုပ်၏ အကောင့်"
+
+msgid "Find USB devices"
+msgstr "USB စက်များ ရှာရန်"
+
+msgid "Exported on this PC"
+msgstr "ဤ PC တွင် export ထားသည်"
+
+msgid "Not available yet"
+msgstr "မရနိုင်သေးပါ"
+
+msgid "Connected"
+msgstr "ချိတ်ဆက်ပြီး"
+
+msgid "Connecting"
+msgstr "ချိတ်ဆက်နေသည်"
+
+msgid "Connect"
+msgstr "ချိတ်ဆက်ရန်"
+
+msgid "Disconnect USB device"
+msgstr "USB စက် ဖြုတ်ရန်"
+
+msgid "Organization"
+msgstr "အဖွဲ့အစည်း"
+
+msgid "My computers"
+msgstr "ကျွန်ုပ်၏ ကွန်ပျူတာများ"
+
+msgid "Team computers · members · roles"
+msgstr "အဖွဲ့ ကွန်ပျူတာ · အဖွဲ့ဝင် · အခန်းကဏ္ဍ"
+
+msgid "Seats · plan · billing"
+msgstr "နေရာများ · အစီအစဉ် · ငွေတောင်းခံ"
+
+msgid "Plan & billing"
+msgstr "အစီအစဉ်နှင့် ငွေတောင်းခံ"
+
+msgid "Available with Pro"
+msgstr "Pro ဖြင့် ရနိုင်"
+
+msgid "Multiple display windows"
+msgstr "ဖန်သားပြင်ဝင်းဒိုး များစွာ"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 အရောင်"
+
+msgid "Screen recording"
+msgstr "မျက်နှာပြင် မှတ်တမ်းတင်ခြင်း"
+
+msgid "Explore Pro"
+msgstr "Pro ကို လေ့လာရန်"
+
+msgid "Available with Teams"
+msgstr "Teams ဖြင့် ရနိုင်"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · အဖွဲ့စီမံခန့်ခွဲမှု"
+
+msgid "Contract support"
+msgstr "စာချုပ် အကူအညီ"
+
+msgid "Deployment & support"
+msgstr "ဖြန့်ကျက်မှုနှင့် အကူအညီ"
+
+msgid "Support is subject to your contract."
+msgstr "အကူအညီသည် သင့်စာချုပ်ပေါ် မူတည်ပါသည်။"
+
+msgid "Send shortcut"
+msgstr "ဖြတ်လမ်း ပို့ရန်"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "နောက်ထပ် ကိရိယာများ"
+
+msgid "Show log"
+msgstr "မှတ်တမ်း ပြရန်"
+
+msgid "Open captures folder"
+msgstr "ဖမ်းပုံ ဖိုင်တွဲ ဖွင့်ရန်"
+
+msgid "Video codec"
+msgstr "ဗီဒီယို ကိုဒက်"
+
+msgid "Statistics fields"
+msgstr "စာရင်းအင်း အကွက်များ"
+
+msgid "On"
+msgstr "ဖွင့်"
+
+msgid "Off"
+msgstr "ပိတ်"
+
+msgid "Quick settings"
+msgstr "အမြန် ဆက်တင်"
+
+msgid "2× interpolated"
+msgstr "2× ဖြည့်ထား"
+
+msgid "Custom"
+msgstr "စိတ်ကြိုက်"
+
+msgid "Native sends the display's original pixels."
+msgstr "မူရင်း သည် ဖန်သားပြင်၏ မူရင်း pixel များ ပို့ပါသည်။"
+
+msgid "Bitrate limit"
+msgstr "ဘစ်နှုန်း ကန့်သတ်ချက်"
+
+msgid "Clipboard transfer rate"
+msgstr "ကလစ်ဘုတ် လွှဲပြောင်းနှုန်း"
+
+msgid "Video quality"
+msgstr "ဗီဒီယို အရည်အသွေး"
+
+msgid "Bitrate"
+msgstr "ဘစ်နှုန်း"
+
+msgid "Input & audio"
+msgstr "ထည့်သွင်းမှုနှင့် အသံ"
+
+msgid "Mouse mode"
+msgstr "မောက်စ် မုဒ်"
+
+msgid "Absolute"
+msgstr "အကြွင်းမဲ့"
+
+msgid "Relative"
+msgstr "နှိုင်းရ"
+
+msgid "Muted"
+msgstr "အသံပိတ်ထား"
+
+msgid "Open"
+msgstr "ဖွင့်ရန်"
+
+msgid "Privacy mode"
+msgstr "ကိုယ်ရေးကာကွယ်မုဒ်"
+
+msgid "Hide host screen · local input allowed"
+msgstr "လက်ခံစက်မျက်နှာပြင် ဖျောက် · စက်တွင်းထည့်သွင်းမှု ခွင့်ပြု"
+
+msgid "Hide host screen · block local input"
+msgstr "လက်ခံစက်မျက်နှာပြင် ဖျောက် · စက်တွင်းထည့်သွင်းမှု ပိတ်"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "စက်တွင်း လွှတ်ပေးရန်: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "ကလစ်ဘုတ်ဖိုင် မျှဝေခြင်း"
+
+msgid "Send clipboard files"
+msgstr "ကလစ်ဘုတ်ဖိုင် ပို့ရန်"
+
+msgid "File transfer list"
+msgstr "ဖိုင်လွှဲပြောင်း စာရင်း"
+
+msgid "File transfer rate"
+msgstr "ဖိုင်လွှဲပြောင်းနှုန်း"
+
+msgid "Capture & statistics"
+msgstr "ဖမ်းယူမှုနှင့် စာရင်းအင်း"
+
+msgid "Stop recording"
+msgstr "မှတ်တမ်း ရပ်ရန်"
+
+msgid "Record screen"
+msgstr "မျက်နှာပြင် မှတ်တမ်းတင်"
+
+msgid "Copy screen"
+msgstr "မျက်နှာပြင် ကူး"
+
+msgid "Capture screen"
+msgstr "မျက်နှာပြင် ဖမ်း"
+
+msgid "Hide statistics"
+msgstr "စာရင်းအင်း ဖျောက်ရန်"
+
+msgid "Show statistics"
+msgstr "စာရင်းအင်း ပြရန်"
+
+msgid "More tools · statistics fields"
+msgstr "နောက်ထပ်ကိရိယာ · စာရင်းအင်းအကွက်"
+
+msgid "Fullscreen"
+msgstr "မျက်နှာပြင်အပြည့်"
+
+msgid "Disconnect"
+msgstr "ချိတ်ဆက်မှု ဖြုတ်ရန်"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "ပိတ်"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p အထက် ပုံထွက်၊ 60 FPS အထက် ဖရိမ်နှုန်းနှင့် 4:4:4 အတွက် Pro အဖွဲ့ဝင်ဖြစ်မှု လိုပါသည်"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "browser ဖွင့်၍ မရပါ။ လုံခြုံရေးစစ်ခလုတ်ကို ထပ်စမ်းပါ။"
+
+msgid "Could not open browser. URL: "
+msgstr "browser ဖွင့်၍ မရပါ။ URL: "
+
+msgid "Connected computer"
+msgstr "ချိတ်ဆက်ထားသော ကွန်ပျူတာ"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "ဖိုင်ရှာဖွေကိရိယာ"
+
+msgid "Remote automation"
+msgstr "အဝေး အလိုအလျောက်လုပ်ဆောင်မှု"
+
+msgid "Remote tools"
+msgstr "အဝေးထိန်း ကိရိယာများ"
+
+msgid "Default display"
+msgstr "မူလ ဖန်သားပြင်"
+
+msgid "Display "
+msgstr "ဖန်သားပြင် "
+
+msgid " · Connected"
+msgstr " · ချိတ်ဆက်ပြီး"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows host ဝန်ဆောင်မှုက ဤကွန်ပျူတာ မှတ်ပုံတင်ရန် စောင့်နေပါသည်။"
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ဤကွန်ပျူတာ၏ မျှဝေဆက်တင် သိမ်း၍ မရပါ။"
+
+msgid "Could not save debug mode."
+msgstr "debug မုဒ် သိမ်း၍ မရပါ။"
+
+msgid "Could not save the app language. Please try again."
+msgstr "အက်ပ်ဘာသာစကား သိမ်း၍ မရပါ။ ထပ်စမ်းပါ။"
+
+msgid "Auto (account)"
+msgstr "အလိုအလျောက် (အကောင့်)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "လက်ခံစက် ဖြတ်လမ်းများ မရနိုင်ပါ။ အဝင် အဝေးချိတ်ဆက်မှုများ အဆုံးသတ်ရန် မျှဝေခြင်း ရပ်ရန် ကို သုံးပါ။"
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "လက်ခံစက် ဖြတ်လမ်းများ မရနိုင်ပါ။ အခြားကီးပေါင်းစပ်မှု စမ်းပါ သို့မဟုတ် စနစ်ခွင့်ပြုချက် စစ်ပါ။"
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "ဖြတ်လမ်းဖမ်းယူမှု စတင်၍ မရပါ။ ထပ်စမ်းပါ။"
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "ဖိုင်လွှဲပြောင်းမှု လုပ်ဆောင်နေပြီး ဖြစ်ပါသည်။ ပြီးလျှင် ထပ်စမ်းပါ။"
+
+msgid "Failed stage: "
+msgstr "မအောင်မြင်သော အဆင့်: "
+
+msgid "Reason: "
+msgstr "အကြောင်းရင်း: "
+
+msgid "The process did not report a detailed reason."
+msgstr "process က အသေးစိတ်အကြောင်းရင်း မတင်ပြပါ။"
+
+msgid "Next step: "
+msgstr "နောက်အဆင့်: "
+
+msgid "Error code: "
+msgstr "Error ကုဒ်: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "အပြင်သို့ အဝေးထိန်းအသုံးပြုမှု ရက် 30 မရှိသဖြင့် ဤကွန်ပျူတာသည် လက်ခံစက်သီးသန့်မုဒ်တွင် ရှိပါသည်။ အခြားကွန်ပျူတာများသို့ ချိတ်ဆက်ရန် ဤနေရာတွင် ထပ်မံဝင်ရောက်ပါ။ အဝင်ချိတ်ဆက်မှုများကို ဆက်လက်ရနိုင်ပါသည်။"
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "မှတ်တမ်းဖိုင်တွဲ ဖွင့်၍ မရပါ: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "အဝေးဆက်တင်များ မမှန်ပါ"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "ဆက်တင်ပြောင်းမှုကို အဝေးဝင်းဒိုးအချို့သို့ ပို့၍ မရပါ"
+
+msgid "Remote window settings match: {counts}"
+msgstr "အဝေးဝင်းဒိုးဆက်တင် ကိုက်ညီ: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "အဝေးဝင်းဒိုးဆက်တင် ငြင်းပယ်ခံရ: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "အဝေးဝင်းဒိုး ဘစ်နှုန်း အသုံးချ/မချ အတည်မပြုနိုင်ပါ: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "လက်ခံစက်က ကွဲပြားသော ဘစ်နှုန်းကန့်သတ်ချက် အသုံးချပါသည်: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "အဝေးဝင်းဒိုးဆက်တင် အတည်ပြုနေ: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "အဝေးဝင်းဒိုးဆက်တင် ကိုက်ညီ: {counts} — မကိုက်သော ဝင်းဒိုးများ စောင့်နေ၊ ငြင်းပယ်ခံရ သို့မဟုတ် ပြန်ချိတ်ရန် လိုပါသည်။ ကိရိယာတန်းတစ်ခုချင်းက လက်ရှိတန်ဖိုး ပြပါသည်"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "မော်နီတာနှစ်လုံး ချိတ်ဆက်မှုကို Pro သို့မဟုတ် အထက် အစီအစဉ်ဖြင့် ရနိုင်ပါသည်"
+
+msgid "Could not read network adapters."
+msgstr "ကွန်ရက် adapter များ ဖတ်၍ မရပါ။"
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "စီမံခန့်ခွဲသူ ခွင့်ပြုချက် လိုပါသည်။ ခွင့်ပြုရန် ကို ထပ်စမ်းပါ။"
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "အဝေးမှဖွင့်ခြင်း အဆင်သင့် · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI တွင် Wake on LAN / PCIe wake ကိုလည်း ဖွင့်ရန် လိုနိုင်ပါသည်။"
+
+msgid "Install link sent to your account email."
+msgstr "တပ်ဆင်လင့်ခ်ကို သင့်အကောင့်အီးမေးလ်သို့ ပို့ပြီး။"
+
+msgid "Could not send the install link. Try again later."
+msgstr "တပ်ဆင်လင့်ခ် ပို့၍ မရပါ။ နောက်မှ ထပ်စမ်းပါ။"
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "သင့်ရွေးချယ်မှု သိမ်း၍ မရပါ။ အစီရင်ခံမှု မဖွင့်ပါ။ ထပ်စမ်းပါ။"
+
+msgid "Could not open browser: {url}"
+msgstr "browser ဖွင့်၍ မရပါ: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "လက်ခံစက်ဖြတ်လမ်း သုံးရန် macOS ဆက်တင်တွင် AirDesk Accessibility ဝင်ရောက်ခွင့် ပြုပါ။"
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS လက်ခံစက်ဖြတ်လမ်းများသည် function ကီး F1 မှ F20 အထိ ပံ့ပိုးပါသည်။"
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "လက်ခံစက်ဖြတ်လမ်း မှတ်ပုံတင်၍ မရပါ။ လည်ပတ်စနစ်ခွင့်ပြုချက် စစ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ဤဖြတ်လမ်းကို သုံးနေပြီးဖြစ်ပါသည်။ အခြားကီးပေါင်းစပ်မှု ရွေးပါ။"
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "လည်ပတ်စနစ်က ဤဖြတ်လမ်းကို သီးသန့်ထားပါသည်။ အခြားကီးပေါင်းစပ်မှု ရွေးပါ။"
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "ဖြတ်လမ်းဆက်တင် သိမ်း၍ မရပါ။ ထပ်စမ်းပါ။"
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "ကီးနှင့်အတူ Ctrl, Alt သို့မဟုတ် Meta ထည့်ပါ။"
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ဤဖြတ်လမ်း အသုံးချ၍ မရပါ။ အခြားကီးပေါင်းစပ်မှု ရွေးပါ။"
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "ယခင်မျက်နှာပြင် ရှင်းလင်းမှု ရပ်တန့်နေပါသည်။ မျက်နှာပြင်ချိတ်ဆက်မှုအသစ် ယာယီမရနိုင်ပါ၊ ထည့်သွင်းမှုနှင့် terminal ဆက်ရှင်များ ရနိုင်ဆဲ ဖြစ်ပါသည်။"
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "လုပ်ဆောင်ချက် မပြီးမြောက်နိုင်ပါ။ ချိတ်ဆက်မှုနှင့် စနစ်ခွင့်ပြုချက် စစ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "Authenticated user"
+msgstr "အထောက်အထားစိစစ်ပြီး အသုံးပြုသူ"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · အဝေးချိတ်ဆက်မှု"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk အဝေးဝင်ရောက်မှု စတင်ပါပြီ။"
+
+msgid "A remote connection has started."
+msgstr "အဝေးချိတ်ဆက်မှု စတင်ပါပြီ။"
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "အဝေးချိတ်ဆက်မှုအားလုံး အဆုံးသတ်ရန် ဤ PC တွင် {shortcut} နှိပ်ပါ။"
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "ကွန်ပျူတာ: {computer}\nအသုံးပြုသူ: {account}"
+
+msgid "Dismiss"
+msgstr "အိုကေ"
+
+msgid "Restart"
+msgstr "ပြန်ဖွင့်ရန်"
+
+msgid "Start when the computer starts"
+msgstr "ကွန်ပျူတာဖွင့်သည့်အခါ စတင်ရန်"
+
+msgid "Quit"
+msgstr "ထွက်ရန်"
+
+msgid "Turn off host service"
+msgstr "လက်ခံစက် ဝန်ဆောင်မှု ပိတ်ရန်"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Host လည်ပတ်နေ"
+
+msgid "Choose up to 16 files per send."
+msgstr "တစ်ကြိမ်ပို့လျှင် ဖိုင် 16 ခုအထိ ရွေးပါ။"
+
+msgid "Loading…"
+msgstr "ဖွင့်နေ…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | မပါသော မှန်ကန်သည့်အမည် သုံးပါ"
+
+msgid "Open a folder first."
+msgstr "ဦးစွာ ဖိုင်တွဲ ဖွင့်ပါ။"
+
+msgid "There is nothing to send here."
+msgstr "ဤနေရာတွင် ပို့စရာ မရှိပါ။"
+
+msgid "Created"
+msgstr "ဖန်တီးပြီး"
+
+msgid "Renamed"
+msgstr "အမည်ပြောင်းပြီး"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ဤနေရာ ဖွင့်၍ မရပါ။ လမ်းကြောင်းနှင့် လက်ခံစက်ခွင့်ပြုချက် စစ်ပါ။"
+
+msgid "Preparing files…"
+msgstr "ဖိုင်များ ပြင်ဆင်နေ…"
+
+msgid "Preparing download…"
+msgstr "ဒေါင်းလုဒ် ပြင်ဆင်နေ…"
+
+msgid "Downloading…"
+msgstr "ဒေါင်းလုဒ်လုပ်နေ…"
+
+msgid "File sent"
+msgstr "ဖိုင်ပို့ပြီး"
+
+msgid "Transfer skipped"
+msgstr "လွှဲပြောင်းမှု ကျော်ထား"
+
+msgid "The source and destination are the same item."
+msgstr "အရင်းအမြစ်နှင့် ပန်းတိုင် အရာတူဖြစ်နေပါသည်။"
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "ဖိုင်တွဲ metadata 16 MiB ကျော်ပါသည်။ အုပ်စုသေးသေး ပို့ပါ။"
+
+msgid "There is not enough free space at the destination."
+msgstr "ပန်းတိုင်တွင် နေရာလွတ် မလုံလောက်ပါ။"
+
+msgid "Available space unknown"
+msgstr "ရနိုင်သောနေရာ မသိရပါ"
+
+msgid "free"
+msgstr "လွတ်"
+
+msgid "Download complete"
+msgstr "ဒေါင်းလုဒ် ပြီးပါပြီ"
+
+msgid "Cancelling…"
+msgstr "ပယ်ဖျက်နေ…"
+
+msgid "Transfer cancelled"
+msgstr "လွှဲပြောင်းမှု ပယ်ဖျက်ပြီး"
+
+msgid "Connection ended"
+msgstr "ချိတ်ဆက်မှု ပြီးဆုံးပါပြီ"
+
+msgid "Folder"
+msgstr "ဖိုင်တွဲ"
+
+msgid "File"
+msgstr "ဖိုင်"
+
+msgid "Quick access"
+msgstr "အမြန်ဝင်ရောက်ရန်"
+
+msgid "Use a shorter file name filter."
+msgstr "ပိုတိုသော ဖိုင်အမည် စစ်ထုတ်စာ သုံးပါ။"
+
+msgid "Home"
+msgstr "ပင်မ"
+
+msgid "Desktop"
+msgstr "ဒက်စ်တော့"
+
+msgid "Documents"
+msgstr "စာရွက်စာတမ်းများ"
+
+msgid "Downloads"
+msgstr "ဒေါင်းလုဒ်များ"
+
+msgid "Pictures"
+msgstr "ဓာတ်ပုံများ"
+
+msgid "Music"
+msgstr "တေးဂီတ"
+
+msgid "Videos"
+msgstr "ဗီဒီယိုများ"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "ဤအမည်ဖြင့် ဖိုင်ရှိပြီးဖြစ်ပါသည်။ အခြားအမည် ရွေးပါ။"
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "ဖိုင်ဝင်ရောက်ခွင့် မရနိုင်ပါ။ လက်ခံစက်ခွင့်ပြုချက် စစ်ပြီး ဆက်ရှင် ပြန်ဖွင့်ပါ။"
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ဤဖိုင်တွဲ ဝင်ရောက်ခွင့် ငြင်းပယ်ခံရပါသည်။ လက်ခံစက်တွင် ဖိုင်ဝင်ရောက်ခွင့်ပြုပြီး ထပ်စမ်းပါ။"
+
+msgid "The source changed during transfer. Send it again."
+msgstr "လွှဲပြောင်းနေစဉ် အရင်းအမြစ် ပြောင်းသွားပါသည်။ ထပ်ပို့ပါ။"
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "ဖိုင်လွှဲပြောင်းမှု စစ်ရန် စက်နှစ်ခုစလုံးတွင် AirDesk ကို အပ်ဒိတ်လုပ်ပါ။"
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "ဖိုင်စစ်ဆေးမှု မအောင်မြင်ပါ။ ပန်းတိုင်ကို အစားမထိုးရသေးပါ၊ ထပ်စမ်းပါ။"
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "စစ်ဆေးရန် ဖိုင်ကို ဖတ်၍ မရပါ။ ဝင်ရောက်ခွင့် စစ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "လက်ခံစက်က ဖိုင်ဝင်ရောက်ခွင့်ကို အတည်မပြုပါ။ ကွန်ပျူတာနှစ်လုံးစလုံး အပ်ဒိတ်လုပ်ပြီး လက်ခံစက်ခွင့်ပြုချက် စစ်ပါ။"
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Symbolic link များ မပံ့ပိုးပါ။ မူရင်းဖိုင်တွဲ ရွေးပါ။"
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "ဖိုင်လွှဲပြောင်းမှု မအောင်မြင်ပါ။ တည်နေရာ၊ ခွင့်ပြုချက်နှင့် ရနိုင်သောနေရာ စစ်ပါ။"
+
+msgid "Original preserved at: {detail}"
+msgstr "မူရင်းကို ထိန်းသိမ်းထားသည်: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} ပို့နေ"
+
+msgid "Attention"
+msgstr "သတိပြုရန်"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ထည့်သွင်းမှု 16 KiB ကျော်သဖြင့် မပို့ပါ။"
+
+msgid "Closing"
+msgstr "ပိတ်နေ"
+
+msgid "Unable to initialize the terminal window."
+msgstr "terminal ဝင်းဒိုး စတင်ပြင်ဆင်၍ မရပါ။"
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ထည့်သွင်းမှု မတန်းစီရပါ။ ဆက်ရှင်ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။"
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "terminal အရွယ် ပို့၍ မရပါ။ ဆက်ရှင်ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။"
+
+msgid "Unable to send terminal response."
+msgstr "terminal တုံ့ပြန်ချက် ပို့၍ မရပါ။"
+
+msgid "Unable to process terminal output."
+msgstr "terminal အထွက် လုပ်ဆောင်၍ မရပါ။"
+
+msgid "Too many terminal responses."
+msgstr "terminal တုံ့ပြန်ချက် များလွန်းပါသည်။"
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "လက်ခံစက်ဆက်တင်တွင် အဝေးထိန်း terminal ဖွင့်ပါ။"
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "ဤချိတ်ဆက်မှုသည် အဝေးထိန်း terminal ဝင်ရောက်ခွင့် မရှိပါ။"
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "လက်ခံစက်တွင် အဝေးထိန်း terminal သုံးစွဲမှု ပိတ်ထားပါသည်။ ဆက်တင် စစ်ပါ။"
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "လက်ခံစက် terminal ပြီးဆုံးပါပြီ။ ဤဝင်းဒိုးကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။"
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ထည့်သွင်းမှု တစ်စိတ်တစ်ပိုင်း ရောက်နိုင်ပါသည်။ အထွက်စစ်ပြီး ဆက်ရှင် ပြန်ဖွင့်ပါ၊ command ကို မစစ်ဘဲ ထပ်မပို့ပါနှင့်။"
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminal အမှား။ ဆက်ရှင်ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။"
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "terminal အထွက် ပျောက်ဆုံးပါသည်။ ဆက်ရှင်ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။"
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Terminal အရွယ်ပြောင်းမှု အတည်မပြုနိုင်ပါ။"
+
+msgid "Connection ended."
+msgstr "ချိတ်ဆက်မှု ပြီးဆုံးပါပြီ။"
+
+msgid "Terminal closed."
+msgstr "Terminal ပိတ်ပြီးပါပြီ။"
+
+msgid "Terminal communication error."
+msgstr "Terminal ဆက်သွယ်မှု အမှား။"
+
+msgid "Terminal connection was lost."
+msgstr "Terminal ချိတ်ဆက်မှု ပြတ်ပါသည်။"
+
+msgid "Switch windows"
+msgstr "ဝင်းဒိုး ပြောင်းရန်"
+
+msgid "Privacy"
+msgstr "ကိုယ်ရေးကာကွယ်"
+
+msgid "Two-way file transfer rate"
+msgstr "နှစ်လမ်း ဖိုင်လွှဲပြောင်းနှုန်း"
+
+msgid "Toolbar command"
+msgstr "ကိရိယာတန်း command"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "ကိုယ်ရေးကာကွယ် မျက်နှာပြင်ဖုံး အခြေအနေ အတည်မပြုနိုင်ပါ။ ထပ်ပိတ်ကြည့်ပါ။"
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "ကိုယ်ရေးကာကွယ် ဖွင့်: လက်ခံစက်မျက်နှာပြင် ဖျောက်ထားပါသည်။ စက်တွင်းထည့်သွင်းမှု ခွင့်ပြုပါသည်"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "ကိုယ်ရေးကာကွယ် ပိတ်: လက်ခံစက်မျက်နှာပြင် ပြန်ရပါပြီ"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "ကိုယ်ရေးကာကွယ် ဖွင့်: လက်ခံစက်မျက်နှာပြင်နှင့် စက်တွင်းထည့်သွင်းမှု ကာကွယ်ထားပါသည်"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "ကိုယ်ရေးကာကွယ် ပိတ်: လက်ခံစက်မျက်နှာပြင်နှင့် ထည့်သွင်းမှု ပြန်ရပါပြီ"
+
+msgid "{action} applied"
+msgstr "{action} အသုံးချပြီး"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: Windows ဝန်ဆောင်မှုသို့ တောင်းဆိုမှု ပို့ပြီး"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "ကိုယ်ရေးကာကွယ်ကို အခြားအဝေးချိတ်ဆက်မှုက သုံးနေ သို့မဟုတ် လွှတ်နေပါသည်"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: ယခင် command ကို လုပ်ဆောင်နေဆဲ။ ခဏအကြာ ထပ်စမ်းပါ"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "ကိုယ်ရေးကာကွယ်မုဒ်ကို Pro အကောင့်ဖြင့် ရနိုင်ပါသည်"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: လက်ခံစက်၏ လက်ရှိပတ်ဝန်းကျင်တွင် မပံ့ပိုးပါ"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del မအောင်မြင်ပါ: လက်ခံစက် AirdeskService နှင့် Services ခွင့်ပြုသော Windows software SAS မူဝါဒ စစ်ပါ"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: လက်ခံစက်တွင် အသုံးချ၍ မရပါ (လက်ခံစက်မှတ်တမ်း စစ်ပါ)"
+
+msgid "Privacy mode is on"
+msgstr "ကိုယ်ရေးကာကွယ်မုဒ် ဖွင့်ထား"
+
+msgid "Privacy mode is off"
+msgstr "ကိုယ်ရေးကာကွယ်မုဒ် ပိတ်ထား"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: command ပို့၍ မရပါ"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: လက်ခံစက်ကို စောင့်နေ"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: လက်ခံစက်မှ တုံ့ပြန်မှု မရှိပါ။ လက်ခံစက် အပ်ဒိတ်/ချိတ်ဆက်မှု စစ်ပါ (အသုံးချပြီးဟု အတည်မပြုရသေး)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "သိမ်းထားသော ဖန်သားပြင်မုဒ် အသုံးချ၍ မရပါ၊ လက်ရှိမုဒ်ဖြင့် ဖွင့်ပါသည်"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "လက်ခံစက် ဖန်သားပြင်မုဒ် ပြောင်းမှု မအောင်မြင်ပါ: ပံ့ပိုးသော ပုံထွက်နှင့် refresh နှုန်း စစ်ပါ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "အင်တာနက်လမ်းကြောင်းတွင် stream သည် {fps} FPS ဖြစ်ပြီး 2x interpolation ဖြင့် 240 FPS ပြပါသည်။"
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ကို စက်တွင်းကွန်ရက် (LAN) ချိတ်ဆက်မှုတွင်သာ ရနိုင်ပါသည်၊ {fps} FPS ဖြင့် ထုတ်လွှင့်နေပါသည်။"
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "ဤဖန်သားပြင်သည် {hz} Hz ဖြင့် လည်ပတ်ပါသည်၊ {fps} FPS ဖြင့် ထုတ်လွှင့်နေပါသည်။"
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "ဖန်သားပြင်ပြောင်းမှု တုံ့ပြန်မရသဖြင့် ပုံထွက်ပြောင်းမှု ပယ်ဖျက်ပါသည်။ ထပ်ရွေးပါ"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "ကိုဒက်၊ 4:4:4 သို့မဟုတ် ဒီကုဒ်ဒါ မပြောင်းမီ 8-bit အရောင် ရွေးပြီး အတည်ပြုချက် စောင့်ပါ။"
+
+msgid "The software decoder is not available with this renderer"
+msgstr "ဤ renderer ဖြင့် ဆော့ဖ်ဝဲဒီကုဒ်ဒါ မရနိုင်ပါ"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Renderer ပြောင်းလဲမှု ပြန်ချိတ်ဆက်ပြီးမှ အကျုံးဝင်ပါသည်"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Renderer {renderer} ပြောင်းလဲမှု ပြန်ချိတ်ဆက်ပြီးမှ အကျုံးဝင်ပါသည်"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "ဟာ့ဒ်ဝဲအင်ကုဒ် မရနိုင်သဖြင့် အင်ကုဒ်ကို CPU သို့ ပြောင်းလိုက်ပါသည်။"
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "virtual ဖန်သားပြင် ဖွင့်၍ မရပါ။ ဆက်တင် > ဖန်သားပြင်များ အောက်တွင် ဖန်သားပြင် ထည့်ရန် ကို ရွေးပါ။"
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "အဝေးကွန်ပျူတာတွင် AirDeskVDD မတပ်ဆင်ထားပါ။ GDI ဖမ်းယူမှုဖြင့် ၎င်း၏မျက်နှာပြင် ပြနေပါသည်။"
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "အဝေးကွန်ပျူတာရှိ AirDeskVDD မရနိုင်ပါ။ GDI ဖမ်းယူမှုဖြင့် ၎င်း၏မျက်နှာပြင် ပြနေပါသည်။"
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "အဝေးကွန်ပျူတာတွင် AirDeskVDD မတပ်ဆင်ထားပါ"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "အဝေးကွန်ပျူတာသည် virtual ဖန်သားပြင် မပံ့ပိုးပါ"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "အဝေးကွန်ပျူတာတွင် virtual ဖန်သားပြင် ပြောင်း၍ မရပါ"
+
+msgid "Relative mouse mode"
+msgstr "နှိုင်းရ မောက်စ်မုဒ်"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: အကြွင်းမဲ့မုဒ်သို့ ပြောင်း"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (မရနိုင်)"
+
+msgid "Custom {size}"
+msgstr "စိတ်ကြိုက် {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "အလိုအလျောက်"
+
+msgid "Default"
+msgstr "မူလ"
+
+msgid "Display {index}"
+msgstr "ဖန်သားပြင် {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "ကလစ်ဘုတ် ပို့နေ... {percent}%"
+
+msgid "No video signal"
+msgstr "ဗီဒီယို signal မရှိ"
+
+msgid "Unlimited"
+msgstr "အကန့်အသတ်မဲ့"
+
+msgid "Connecting..."
+msgstr "ချိတ်ဆက်နေ..."
+
+msgid "Host blocked this screen"
+msgstr "လက်ခံစက်က ဤမျက်နှာပြင်ကို ပိတ်ဆို့ထား"
+
+msgid "The current capture path does not support local privacy"
+msgstr "လက်ရှိဖမ်းယူလမ်းကြောင်းသည် စက်တွင်းကိုယ်ရေးကာကွယ်မှု မပံ့ပိုးပါ"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "ကိုယ်ရေးကာကွယ်ကို လွှတ်နေပါသည်။ ခဏအကြာ ထပ်စမ်းပါ"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "ကိုယ်ရေးကာကွယ် အသုံးချမှု အချိန်ကုန် သို့မဟုတ် ပယ်ဖျက်ခံရ"
+
+msgid "Unsupported file name: {detail}"
+msgstr "မပံ့ပိုးသော ဖိုင်အမည်: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "လွှဲပြောင်းမှု အမှတ်အသား ဖန်တီး၍ မရပါ"
+
+msgid "File transfer encryption is not supported"
+msgstr "ဖိုင်လွှဲပြောင်း encryption ကို မပံ့ပိုးပါ"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 စတင်မှု မအောင်မြင်ပါ"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 ကို မပံ့ပိုးပါ"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 တွက်ချက်မှု မအောင်မြင်ပါ"
+
+msgid "Not a valid absolute file path"
+msgstr "မှန်ကန်သော absolute ဖိုင်လမ်းကြောင်း မဟုတ်ပါ"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Symbolic link နှင့် linked ဖိုင်တွဲများ လွှဲပြောင်း၍ မရပါ"
+
+msgid "Could not read the file"
+msgstr "ဖိုင်ကို ဖတ်၍ မရပါ"
+
+msgid "The file changed during the transfer"
+msgstr "လွှဲပြောင်းနေစဉ် ဖိုင် ပြောင်းသွားပါသည်"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "တူညီသော လွှဲပြောင်းမှုသည် အခြားချိတ်ဆက်မှုတွင် လုပ်ဆောင်နေပါသည်"
+
+msgid "The file list is too large or empty"
+msgstr "ဖိုင်စာရင်း ကြီးလွန်း သို့မဟုတ် ဗလာဖြစ်နေပါသည်"
+
+msgid "Invalid file size"
+msgstr "ဖိုင်အရွယ် မမှန်ပါ"
+
+msgid "The file is too large"
+msgstr "ဖိုင် ကြီးလွန်းပါသည်"
+
+msgid "Invalid file information"
+msgstr "ဖိုင်အချက်အလက် မမှန်ပါ"
+
+msgid "The total file size is too large"
+msgstr "ဖိုင်စုစုပေါင်းအရွယ် ကြီးလွန်းပါသည်"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "ဖိုင်အမည် ထပ်နေ သို့မဟုတ် စာလုံးအကြီးအသေးသာ ကွာသော အမည်များ"
+
+msgid "Invalid folder structure"
+msgstr "ဖိုင်တွဲဖွဲ့စည်းပုံ မမှန်ပါ"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "ချိတ်ဆက်မှု ပိတ်သွား သို့မဟုတ် ဖိုင်လွှဲပြောင်းခွင့် မရှိပါ"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ဖိုင်လွှဲပြောင်းမှု ပယ်ဖျက်ပြီး။ ဆက်လုပ်ရန် ထပ်ပို့ပါ"
+
+msgid "Could not create a file transfer packet"
+msgstr "ဖိုင်လွှဲပြောင်း packet ဖန်တီး၍ မရပါ"
+
+msgid "No file transfer path is available"
+msgstr "ဖိုင်လွှဲပြောင်းလမ်းကြောင်း မရနိုင်ပါ"
+
+msgid "The file transfer path is not responding"
+msgstr "ဖိုင်လွှဲပြောင်းလမ်းကြောင်း မတုံ့ပြန်ပါ"
+
+msgid "File reception cancelled"
+msgstr "ဖိုင်လက်ခံမှု ပယ်ဖျက်ပြီး"
+
+msgid "The other PC could not save the file"
+msgstr "အခြား PC သည် ဖိုင်ကို မသိမ်းနိုင်ပါ"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "အခြား PC ၏ လက်ခံအတည်ပြုချက်ကို စောင့်ခြင်း ရပ်ပါသည်။ ဆက်လုပ်ရန် ထပ်ပို့ပါ"
+
+msgid "Could not save the received file to disk"
+msgstr "လက်ခံရရှိသောဖိုင်ကို disk တွင် သိမ်း၍ မရပါ"
+
+msgid "The file list is nested too deeply"
+msgstr "ဖိုင်စာရင်း အထပ်ဆင့် နက်လွန်းပါသည်"
+
+msgid "Invalid recovery identifier"
+msgstr "ပြန်ရယူရေး အမှတ်အသား မမှန်ပါ"
+
+msgid "The saved transfer information does not match"
+msgstr "သိမ်းထားသော လွှဲပြောင်းအချက်အလက် မကိုက်ညီပါ"
+
+msgid "Could not save the resume information"
+msgstr "ဆက်လုပ်ရန် အချက်အလက် သိမ်း၍ မရပါ"
+
+msgid "Invalid partial file"
+msgstr "မပြည့်စုံဖိုင် မမှန်ပါ"
+
+msgid "Invalid file index"
+msgstr "ဖိုင် index မမှန်ပါ"
+
+msgid "The file receive position does not match"
+msgstr "ဖိုင်လက်ခံနေရာ မကိုက်ညီပါ"
+
+msgid "Could not open the partial file"
+msgstr "မပြည့်စုံဖိုင်ကို ဖွင့်၍ မရပါ"
+
+msgid "Could not save the received file"
+msgstr "လက်ခံရရှိသောဖိုင်ကို သိမ်း၍ မရပါ"
+
+msgid "Could not save an empty file"
+msgstr "ဗလာဖိုင်ကို သိမ်း၍ မရပါ"
+
+msgid "The file did not arrive completely"
+msgstr "ဖိုင် အပြည့်အစုံ မရောက်ပါ"
+
+msgid "File verification failed. Send again to recover"
+msgstr "ဖိုင်စစ်ဆေးမှု မအောင်မြင်ပါ။ ပြန်ရယူရန် ထပ်ပို့ပါ"
+
+msgid "The file list has not been verified yet"
+msgstr "ဖိုင်စာရင်း မစစ်ဆေးရသေးပါ"
+
+msgid "Some files are incomplete"
+msgstr "ဖိုင်အချို့ မပြည့်စုံပါ"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "အမည်တူဖြစ်သွားမည့် ဖိုင် ဤ PC တွင် ရှိပြီးဖြစ်ပါသည်"
+
+msgid "Could not create the received folder"
+msgstr "လက်ခံဖိုင်တွဲ ဖန်တီး၍ မရပါ"
+
+msgid "Could not publish the received file"
+msgstr "လက်ခံရရှိသောဖိုင်ကို ထုတ်ပေး၍ မရပါ"
+
+msgid "Could not deliver the received files"
+msgstr "လက်ခံရရှိသောဖိုင်များ ပေးပို့၍ မရပါ"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "လက်ခံရရှိသောဖိုင်များ ကလစ်ဘုတ်ပေါ် တင်၍ မရပါ"
+
+msgid "Another file transfer is in progress"
+msgstr "အခြား ဖိုင်လွှဲပြောင်းမှု လုပ်ဆောင်နေပါသည်"
+
+msgid "The file list size or order is invalid"
+msgstr "ဖိုင်စာရင်း အရွယ် သို့မဟုတ် အစီအစဉ် မမှန်ပါ"
+
+msgid "Duplicate file list"
+msgstr "ဖိုင်စာရင်း ထပ်နေပါသည်"
+
+msgid "Invalid restart request"
+msgstr "ပြန်စတင်တောင်းဆိုမှု မမှန်ပါ"
+
+msgid "Could not reset the partial file"
+msgstr "မပြည့်စုံဖိုင် ပြန်သတ်မှတ်၍ မရပါ"
+
+msgid "Invalid save confirmation position"
+msgstr "သိမ်းမှုအတည်ပြု နေရာ မမှန်ပါ"
+
+msgid "Unsupported file transfer request"
+msgstr "မပံ့ပိုးသော ဖိုင်လွှဲပြောင်းတောင်းဆိုမှု"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "ဖိုင်လက်ခံတန်းစီ ပြည့်ပါပြီ။ ဆက်လုပ်ရန် ထပ်ပို့ပါ"
+
+msgid "Could not save the recovery identifier"
+msgstr "ပြန်ရယူရေး အမှတ်အသား သိမ်း၍ မရပါ"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "သိမ်းထားသော ပြန်ရယူရေး အမှတ်အသား မမှန်ပါ"
+
+msgid "A file transfer is already in progress"
+msgstr "ဖိုင်လွှဲပြောင်းမှု လုပ်ဆောင်နေပြီးသား ဖြစ်ပါသည်"
+
+msgid "The file list is too large"
+msgstr "ဖိုင်စာရင်း ကြီးလွန်းပါသည်"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "ပုံမှန် ဖိုင်နှင့် ဖိုင်တွဲများသာ လွှဲပြောင်းနိုင်ပါသည်"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "ဖိုင်နှင့် ဖိုင်တွဲ 10,000 အထိ လွှဲပြောင်းနိုင်ပါသည်"
+
+msgid "The source folder path changed"
+msgstr "အရင်းအမြစ် ဖိုင်တွဲလမ်းကြောင်း ပြောင်းသွားပါသည်"
+
+msgid "Unsupported source name"
+msgstr "မပံ့ပိုးသော အရင်းအမြစ်အမည်"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "အခြား PC က မမှန်သော ဆက်လုပ်နေရာ တင်ပြပါသည်"
+
+msgid "Could not open the file to send"
+msgstr "ပို့မည့်ဖိုင်ကို ဖွင့်၍ မရပါ"
+
+msgid "Invalid save confirmation response"
+msgstr "သိမ်းမှုအတည်ပြု တုံ့ပြန်ချက် မမှန်ပါ"
+
+msgid "File transfer cancelled"
+msgstr "ဖိုင်လွှဲပြောင်းမှု ပယ်ဖျက်ပြီး"
+
+msgid "Invalid file save confirmation response"
+msgstr "ဖိုင်သိမ်းမှုအတည်ပြု တုံ့ပြန်ချက် မမှန်ပါ"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "ဖိုင်တွဲများ လွှဲပြောင်းရန် PC နှစ်လုံးစလုံးတွင် အက်ပ်ကို နောက်ဆုံးဗားရှင်းသို့ အပ်ဒိတ်လုပ်ပါ"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "ဖိုင် 10 ခုထက် ပိုပါသည်။ မပို့မီ ZIP ဖိသိပ်ရန် အကြံပြုပါသည်။ ရွေးထား: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "ဖိုင်/ဖိုင်တွဲ {count} ခု သိမ်းပြီး · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "ဖိုင်များ ပို့နေ…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ဖိုင်များ ပို့ပြီး။ ဗားရှင်းဟောင်းများသည် သိမ်းမှု အတည်မပြုနိုင်ပါ · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ဖိုင်လွှဲပြောင်းမှု မစတင်ပါ။ လက်ခံစက်တွင် ဖိုင်များ ကူးထားကြောင်း စစ်ပါ။"
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ဖိုင် မတွေ့ပါ။ လက်ခံစက်တွင် ဖိုင်ကူးပြီး ထပ်စမ်းပါ။"
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "လက်ခံစက် ကလစ်ဘုတ်ကို ဖတ်၍ မရပါ။ ဖိုင်များ ထပ်ကူးပြီး ထပ်စမ်းပါ။"
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "လက်ခံစက်သည် ကူးထားသော ဖိုင်များကို မဝင်ရောက်နိုင်ပါ။ ဖိုင်ခွင့်ပြုချက် စစ်ပါ။"
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "တစ်ကြိမ်လျှင် ဖိုင်/ဖိုင်တွဲ အများဆုံး 256 ခု ရွေးပါ။"
+
+msgid "Sign in on the host and try again."
+msgstr "လက်ခံစက်တွင် ဝင်ရောက်ပြီး ထပ်စမ်းပါ။"
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "လက်ခံစက်သည် ဖိုင်လွှဲပြောင်းမှု မစတင်နိုင်ပါ။ ထပ်စမ်းပါ။"
+
+msgid "Requested clipboard files from the host"
+msgstr "လက်ခံစက်မှ ကလစ်ဘုတ်ဖိုင်များ တောင်းဆိုပြီး"
+
+msgid "Could not request clipboard files"
+msgstr "ကလစ်ဘုတ်ဖိုင်များ တောင်းဆို၍ မရပါ"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "ကလစ်ဘုတ်ကို ချိတ်ဆက်ထားသော အဝေး PC သို့သာ ပို့နိုင်ပါသည်"
+
+msgid "The file transfer connection was closed"
+msgstr "ဖိုင်လွှဲပြောင်း ချိတ်ဆက်မှု ပိတ်သွားပါသည်"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "အခြား PC သည် ဖိုင်တွဲလွှဲပြောင်းမှု မပံ့ပိုးပါ။ ZIP အဖြစ် ပို့ရန် ကို ရွေးပါ။"
+
+msgid "Files received. Ready to paste"
+msgstr "ဖိုင်များ လက်ခံပြီး။ ကူးထည့်ရန် အဆင်သင့်"
+
+msgid "Verifying received files…"
+msgstr "လက်ခံရရှိသော ဖိုင်များ စစ်ဆေးနေ…"
+
+msgid "Receiving files…"
+msgstr "ဖိုင်များ လက်ခံနေ…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "အဝေး PC တွင် သိမ်းမှု အတည်ပြုနေ… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "ဖိုင်တွဲ ဖွင့်ရန်"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "မျက်နှာပြင်မှတ်တမ်းတင်ရန် Pro သို့မဟုတ် အထက် လိုအပ်ပါသည်"
+
+msgid "Timed out checking the privacy connection"
+msgstr "ကိုယ်ရေးကာကွယ် ချိတ်ဆက်မှုစစ်ဆေးချိန် ကုန်ပါသည်"
+
+msgid "Privacy mode was turned off locally"
+msgstr "ကိုယ်ရေးကာကွယ်မုဒ်ကို စက်တွင်းမှ ပိတ်ပါသည်"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "ကိုယ်ရေးကာကွယ် မျက်နှာပြင်ဖုံး အသုံးချ၍ မရပါ။ Windows အမှား: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "ကိုယ်ရေးကာကွယ် မျက်နှာပြင်ဖုံး ဖယ်ရှားပြီးကြောင်း အတည်မပြုနိုင်ပါ"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "ကိုယ်ရေးကာကွယ် မျက်နှာပြင်ဖုံး ဖယ်ရှားပြီးကြောင်း အတည်မပြုနိုင်ပါ: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Windows ဝန်ဆောင်မှုမှ မျှဝေသည့်အခါ ကိုယ်ရေးကာကွယ်မုဒ် ရနိုင်ပါသည်"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ဤလက်ခံစက် လည်ပတ်စနစ်သည် စက်တွင်း မျက်နှာပြင်ကာကွယ်မှု မပံ့ပိုးပါ"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "ကိုယ်ရေးကာကွယ် ချိတ်ဆက်မှု သက်တမ်းကုန်သဖြင့် မျက်နှာပြင်ဖုံး ဖယ်ရှားပါသည်"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "မျက်နှာပြင်ဖုံးကို ဖမ်းယူမှုမှ ဖယ်ထုတ်မရသဖြင့် ကိုယ်ရေးကာကွယ် ပိတ်ပါသည်"
+
+msgid "No monitor is available for the screen cover"
+msgstr "မျက်နှာပြင်ဖုံးအတွက် မော်နီတာ မရနိုင်ပါ"
+
+msgid "Could not create the screen cover window"
+msgstr "မျက်နှာပြင်ဖုံး ဝင်းဒိုး ဖန်တီး၍ မရပါ"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "ဝင်ရောက်ဆက်ရှင် ပြောင်းသဖြင့် မျက်နှာပြင်ဖုံး ဖယ်ရှားပါသည်"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "မော်နီတာ ဖွဲ့စည်းမှု ပြောင်းသဖြင့် မျက်နှာပြင်ဖုံး ဖယ်ရှားပါသည်"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk ကိုယ်ရေးကာကွယ်မုဒ်\nမျက်နှာပြင်သာ ဖျောက် · ကီးဘုတ်နှင့် မောက်စ် ခွင့်ပြု\nပိတ်ရန်: အဝေး ကိရိယာတန်းတွင် ကိုယ်ရေးကာကွယ်မုဒ် ပိတ်ပါ"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del ကို AirdeskService ပိုင်ဆိုင်သော လက်ခံစက်တွင်သာ ရနိုင်ပါသည်"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows software SAS မူဝါဒက Services ကို ခွင့်ပြုရပါမည်"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del ကို Windows service လက်ခံစက်တွင်သာ ပံ့ပိုးပါသည်"
+
+msgid "Allow remote file access"
+msgstr "အဝေးဖိုင်ဝင်ရောက်ခွင့် ပြုရန်"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ဝင်ရောက်မရ: {folders}။ System Settings → Privacy & Security → Files & Folders တွင် ဤဖိုင်တွဲများ ခွင့်ပြုပါ။ Terminal ဝင်ရောက်ခွင့် ဖွင့်ထားဆဲ၊ ဖိုင်ရှာဖွေမှုနှင့် command များသည် ခွင့်ပြုသောနေရာများသာ သုံးနိုင်ပါသည်။ အခြားကာကွယ်ထားသောနေရာများအတွက် Full Disk Access သည် ရွေးချယ်နိုင်ပြီး System Settings တွင် ကိုယ်တိုင်ဖွင့်ရပါမည်။"
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders ဆက်တင်"
+
+msgid "Later"
+msgstr "နောက်မှ"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access ဆက်တင်"
+
+msgid "Permission needed for file transfer"
+msgstr "ဖိုင်လွှဲပြောင်းရန် ခွင့်ပြုချက် လို"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk သည် သင့် Downloads ဖိုင်တွဲ (Downloads/AirDesk) မှတစ်ဆင့် ဖိုင်ပို့/လက်ခံပါသည်။ System Settings → Privacy & Security → Files & Folders တွင် AirDesk အတွက် Downloads ခွင့်ပြုပါ။"
+
+msgid "Open settings"
+msgstr "ဆက်တင် ဖွင့်ရန်"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "ဤကုဒ်၊ မအောင်မြင်သောအဆင့်နှင့် အသေးစိတ်အကြောင်းရင်းကို တင်ပြပါ။"
+
+msgid "Check your sign-in details and sign in again."
+msgstr "သင့်ဝင်ရောက်အချက်အလက် စစ်ပြီး ထပ်မံဝင်ရောက်ပါ။"
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "လက်ခံစက်၏ ဝင်ရောက်ခွင့်၊ အဆင့်နှင့် ခွင့်ပြုချက်ဆက်တင်များကို ပိုင်ရှင်နှင့် စစ်ဆေးပါ။"
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API တုံ့ပြန်ချက်နှင့် AirDesk ဆာဗာ ချိတ်ဆက်မှု စစ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "ကွန်ပျူတာစာရင်း ပြန်စတင်ပြီး လက်ခံစက် အွန်လိုင်းဖြစ်၍ မျှဝေနေကြောင်း စစ်ပါ။"
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "လက်ခံစက်ပိုင်ရှင်ကို ချိတ်ဆက်တောင်းဆိုမှု စစ်ခိုင်းပြီး ထပ်စမ်းပါ။"
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "တောင်းဆိုမှု ခွင့်ပြုရန် လက်ခံစက်ပိုင်ရှင် ရှိချိန်တွင် ထပ်စမ်းပါ။"
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "တုံ့ပြန်အကြောင်းရင်း မှတ်ပြီး အက်ပ်နှင့် ဆာဗာ ဗားရှင်း ကိုက်ညီမှု စစ်ပါ။"
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "ဤကွန်ပျူတာတွင် ကွန်ရက်တူ သုံး၍ အီးမေးလ် အတည်ပြုလင့်ခ်ကို ဖွင့်ပြီး ထပ်မံဝင်ရောက်ပါ။ လင့်ခ်သည် 15 မိနစ် သက်တမ်းရှိပါသည်။"
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "အတည်ပြုအီးမေးလ် ပို့၍ မရပါ။ ခဏစောင့်ပြီး ထပ်မံဝင်ရောက်ပါ။"
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "အခြားကွန်ပျူတာများသို့ ချိတ်ဆက်ရန် ဤကွန်ပျူတာတွင် ထပ်မံဝင်ရောက်ပါ။ အဝင်ချိတ်ဆက်မှုများ ဆက်ရနိုင်ပါသည်။"
+
+msgid "Your login has expired. Please sign in again."
+msgstr "သင့်ဝင်ရောက်မှု သက်တမ်းကုန်ပါပြီ။ ထပ်မံဝင်ရောက်ပါ။"
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "ဤကွန်ပျူတာ၏ ရက်စွဲနှင့် အချိန်ကို စစ်ပြီး စနစ်နာရီကို ချိန်ညှိကာ ထပ်စမ်းပါ။"
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "PC နှစ်လုံးစလုံးတွင် LAN ရှာဖွေမှုနှင့် STUN/NAT တွေ့ရှိချက် စစ်ပါ။ STUN မအောင်မြင်ရုံဖြင့် UDP ပိတ်ဆို့ခံရသည်ဟု မဆိုနိုင်ပါ။"
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "PC နှစ်လုံးစလုံးတွင် လက်ခံစက်၊ လမ်းကြောင်းနှင့် အက်ပ်သီးသန့် UDP firewall စည်းမျဉ်း စစ်ပါ။"
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "punch probe ပြီးနောက် တိုက်ရိုက် UDP ချိတ်ဆက်ကြိုးစားမှု အချိန်ကုန်ပါသည်။ ထပ်စမ်းပြီး စက်နှစ်ခု၏ ချိတ်ဆက်မှတ်တမ်းနှင့် ကွန်ရက်ဆက်တင် နှိုင်းယှဉ်ပါ။ အချိန်ကုန်ခြင်းက အကြောင်းရင်း သို့မဟုတ် တာဝန်ရှိစက်ကို မဖော်ပြပါ။"
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "ချိတ်ဆက်သူနှစ်ဖက်၏ handshake နှင့် identity မှတ်တမ်း စစ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "လက်ခံစက်အထောက်အထားနှင့် ဆက်ရှင်ခွင့်ပြုချက် စစ်ပါ။ certificate စစ်ဆေးမှုကို မကျော်ပါနှင့်။"
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "တောင်းဆိုသော UDP port ကို မည်သည့် စက်တွင်း process က သုံးနေသည် စစ်ပြီး ရနိုင်သော port ဖြင့် ထပ်စမ်းပါ။"
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "လက်ခံစက် ရပ်သွားခြင်း သို့မဟုတ် ကွန်ရက်ပြောင်းခြင်း ရှိမရှိ စစ်ပြီး ပြန်ချိတ်ဆက်ပါ။"
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "အဝေးဆက်ရှင် ခွင့်ပြုချက် သက်တမ်းကုန်ပြီ သို့မဟုတ် ရုပ်သိမ်းခံရပါပြီ။ ဝင်ရောက်ခွင့် ထပ်စစ်ရန် ပြန်ချိတ်ဆက်ပါ။"
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "အသေးစိတ်အကြောင်းရင်းရှိ client GPU ဒရိုက်ဗာနှင့် renderer backend စစ်ပါ။"
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "client ကိုဒက် runtime နှင့် GPU ပံ့ပိုးမှု စစ်ပါ၊ ပံ့ပိုးသော ကိုဒက်နှင့် pixel format စမ်းပါ။"
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "လက်ခံစက်တွင် ရွေးထားသောဖန်သားပြင်၊ မျက်နှာပြင်ဖမ်းယူခွင့်နှင့် ဖမ်းယူ backend စစ်ပါ။"
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "လက်ခံစက် အင်ကုဒ်ဒါ runtime နှင့် ဒရိုက်ဗာ စစ်ပါ၊ ပံ့ပိုးသော ပုံထွက်၊ ကိုဒက်၊ HDR ဆက်တင်ဖြင့် ထပ်စမ်းပါ။"
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "လက်ခံစက် VDD ဒရိုက်ဗာ၊ ဖန်သားပြင် topology နှင့် ADD/SELECT အတည်ပြုချက် စစ်ပါ။"
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "လက်ခံစက် ဖမ်းယူ/အင်ကုဒ်/ပို့ counter များကို client လက်ခံ counter များနှင့် နှိုင်းယှဉ်ပါ။"
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "client တွင် packet ပျောက်ဆုံးမှု၊ ဖရိမ်စုစည်းမှုနှင့် stale ဖရိမ် counter များ စစ်ပါ။"
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "စုစည်းပြီးနှင့် ဒီကုဒ်ပြီး ဖရိမ် counter များ နှိုင်းယှဉ်ပြီး ဒီကုဒ်ဒါအမှား စစ်ပါ။"
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "ပုံဖော်ဖရိမ် counter၊ client ဝင်းဒိုးနှင့် GPU ပြသမှုအမှား စစ်ပါ။"
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "အသံစက်ရွေးချယ်မှု၊ ခွင့်ပြုချက်နှင့် ဖမ်းယူ/ဖွင့်အမှား စစ်ပါ။"
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "ထည့်သွင်းခွင့်ပြုချက်နှင့် လက်ခံစက် interactive input helper စစ်ပါ။"
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "လက်ခံစက် ViGEmBus ဒရိုက်ဗာနှင့် virtual ကွန်ထရိုလာ ချိတ်ဆက်ရလဒ် စစ်ပါ။"
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "အကြောင်းရင်းတွင် ဖော်ပြထားသော ခွင့်ပြုချက်ကို OS ဆက်တင်တွင် ပေးပြီး ထပ်စမ်းပါ။"
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "တပ်ဆင်ထားသော executable နှင့် runtime ဖိုင်များ ရှိကြောင်း စစ်ပါ။"
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "child process မှတ်တမ်းနှင့် crash report စုဆောင်းပါ၊ နောက်ဆုံးအဆင့်သည် တွေ့ရှိချက်မျှသာ ဖြစ်ပါသည်။"
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "နောက်ဆုံးအဆင့်နှင့် counter များ စစ်ပါ၊ မထပ်စမ်းမီ child process စစ်ပါ။"
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "ဆက်တင်တန်ဖိုး၊ စက်ပံ့ပိုးမှုနှင့် လက်ခံစက် အတည်ပြုချက် စစ်ပါ။"
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "သိုလှောင်နေရာနှင့် AirDesk state ဖိုင်တွဲ ဝင်ရောက်ခွင့် စစ်ပါ။"
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "လက်ခံစက် ဝန်ဆောင်မှု/process မှတ်တမ်းနှင့် စတင်မအောင်မြင်သော အစိတ်အပိုင်း စစ်ပါ။"
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "အဆင့် မတင်ပြပါ"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "အဝေးဝင်းဒိုး ဖွင့်ခြင်း"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "ဝင်ရောက်မှု အတည်ပြုခြင်း"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "လက်ခံစက် ရှာဖွေခြင်း"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "ကွန်ရက်လမ်းကြောင်း ရှာဖွေခြင်း"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "ဆာဗာ ဆက်ရှင်ခွင့်ပြုချက်"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "လက်ခံစက် ခွင့်ပြုချက်"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "လက်ခံစက် အထောက်အထား စိစစ်ခြင်း"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "တိုက်ရိုက် UDP ချိတ်ဆက်မှု / လုံခြုံသော handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "အဝေးဝင်းဒိုး စတင်ပြင်ဆင်ခြင်း"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "ဗီဒီယိုဒီကုဒ်ဒါ စတင်ပြင်ဆင်ခြင်း"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "အသံ စတင်ပြင်ဆင်ခြင်း"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "ထည့်သွင်းမှု စတင်ပြင်ဆင်ခြင်း"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtual ဖန်သားပြင် ရွေးချယ်ခြင်း"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "ပထမ ဗီဒီယို packet"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "ဗီဒီယိုဖရိမ် ပြန်စုစည်းခြင်း"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "ပထမ ဒီကုဒ်ဖရိမ်"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "ပထမ ဖရိမ် ပြသခြင်း"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "ထုတ်လွှင့်ခြင်း"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "မှတ်တမ်းပို့ရန် HTTPS API လိပ်စာ လိုအပ်ပါသည်။ ဆာဗာ ဖွဲ့စည်းမှု စစ်ပါ။"
+
+msgid "Check your sign-in and try again."
+msgstr "သင့်ဝင်ရောက်မှု စစ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "Too many reports. Please try again later."
+msgstr "အစီရင်ခံစာ များလွန်းပါသည်။ နောက်မှ ထပ်စမ်းပါ။"
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "အပ်လုဒ် ကြီးလွန်းပါသည်။ ဤ dialog ကို ပိတ်ပြီး အစီရင်ခံစာအသစ် ပြင်ဆင်ပါ။"
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "ဆာဗာက ဤအစီရင်ခံစာ သို့မဟုတ် သဘောတူညီချက်ဗားရှင်းကို အတည်မပြုနိုင်ပါ။ အက်ပ် အပ်ဒိတ်လုပ်ပြီး ထပ်စမ်းပါ။"
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ဤဆာဗာတွင် မှတ်တမ်းတင်သွင်းမှု မရနိုင်ပါ။ နောက်မှ ထပ်စမ်းပါ။"
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "ပေးပို့မှု အတည်မပြုနိုင်ပါ။ ချိတ်ဆက်မှုစစ်ပြီး ထပ်စမ်းပါ။ အစီရင်ခံစာ ရောက်ပြီးသား ဖြစ်နိုင်ပါသည်။"
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "အက်ပ်မှတ်တမ်း မတွေ့ပါ။ ပြဿနာကို ပြန်ဖြစ်စေပြီး ဤ dialog ကို ပြန်ဖွင့်ပါ။"
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "မှတ်တမ်း ပြင်ဆင်၍ မရပါ။ ဤ dialog ကို ပိတ်ပြီး ထပ်စမ်းပါ။"
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "browser ဖွင့်၍ မရပါ။ {url} သို့ သွားပါ။"
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "ဖော်ပြချက်ကို UTF-8 byte 1,000 အတွင်း ထားပါ။"
+
+msgid "Logs exceed the upload limit."
+msgstr "မှတ်တမ်းများ အပ်လုဒ်ကန့်သတ်ချက် ကျော်ပါသည်။"
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "အကူအညီဒေတာ သိမ်း၍ မရပါ။\n\nportable ဖိုင်ကို Desktop ကဲ့သို့ ပုံမှန်ရေးနိုင်သော ဖိုင်တွဲသို့ ရွှေ့ပြီး ထပ်ဖွင့်ပါ။ ပြဿနာဆက်ရှိပါက အောက်ပါ exit code ကို အကူအညီအဖွဲ့ထံ ပေးပါ။"
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support သည် ဤဖိုင်တွဲမှ လည်ပတ်နေပြီးဖြစ်ပါသည်။\n\nဖွင့်ထားသော ဝင်းဒိုးသို့ ပြန်ပါ။ ပြန်စတင်ရန် မထပ်ဖွင့်မီ ထိုဝင်းဒိုးမှ ရှိပြီးသား ပရိုဂရမ်ကို ထွက်ပါ။"
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support တွင် မမျှော်လင့်သော အမှား ဖြစ်ပါသည်။\n\nဤဝင်းဒိုးကို ပိတ်ပြီး AirDesk Support ကို ထပ်ဖွင့်ပါ။ ပြဿနာဆက်ရှိပါက အောက်ပါ exit code ကို အကူအညီအဖွဲ့ထံ ပေးပါ။"
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support စတင်၍ မရပါ။\n\nဤဝင်းဒိုးကို ပိတ်ပြီး တရားဝင်ဝဘ်ဆိုက်မှ portable ဖိုင်ကို ထပ်ဒေါင်းလုဒ်လုပ်ကာ ဖွင့်ပါ။ ပြဿနာဆက်ရှိပါက အောက်ပါ exit code ကို အကူအညီအဖွဲ့ထံ ပေးပါ။"
+
+msgid "Exit code: {code}"
+msgstr "Exit code: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "လက်ခံစက်သို့ ချိတ်ဆက်မှု ပြီးဆုံးပါပြီ"
+
+msgid "Product feature approval is turned off."
+msgstr "ထုတ်ကုန်လုပ်ဆောင်ချက် ခွင့်ပြုခြင်း ပိတ်ထားပါသည်။"
+
+msgid "Ad · {sponsor}"
+msgstr "ကြော်ငြာ · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "ပိုမိုလေ့လာရန်  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · ကြော်ငြာ"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "ဂဏန်း 9 လုံး AirDesk နံပါတ် ထည့်ပါ။"
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "နံပါတ် မတွေ့ပါ သို့မဟုတ် ချိတ်ဆက်ခွင့် မရှိပါ။"
+
+msgid "Computer not found."
+msgstr "ကွန်ပျူတာ မတွေ့ပါ။"
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "လက်ခံစက်သည် ဤဖရိမ်နှုန်းဖြင့် ဗီဒီယို မပို့နိုင်ပါ၊ လက်ရှိဖရိမ်နှုန်း ဆက်ထားပါသည်"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "လက်ခံစက်သည် တောင်းဆိုသော ဖရိမ်နှုန်းဖြင့် ဗီဒီယို မပို့နိုင်ပါ၊ နိမ့်သော ဖရိမ်နှုန်း သုံးပါသည်"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "ဤဖရိမ်နှုန်းသည် ကြည့်ရှုသူတိုင်း Pro လိုအပ်ပါသည်၊ လက်ရှိဖရိမ်နှုန်း ဆက်ထားပါသည်"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk ခွင့်ပြုရန်"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk ကို စာရင်းထဲ ဆွဲထည့်ပါ"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "System Settings ရှိ အက်ပ်စာရင်းပေါ်တွင် အိုင်ကွန်ကို ချပြီး ၎င်း၏ခလုတ်ကို ဖွင့်ပါ။"
+
+msgid "More options"
+msgstr "နောက်ထပ် ရွေးချယ်စရာ"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "အလိုအလျောက်သည် စက်နှစ်ခုစလုံး ဟာ့ဒ်ဝဲဖြင့် ပံ့ပိုးသော ကိုဒက်ကို HEVC၊ AV1၊ H.264 အစဉ်လိုက် ရွေးပါသည်။"
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "အလိုအလျောက်"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "ပိတ်: ဖန်သားပြင် refresh သည် stream FPS ၏ အနည်းဆုံး 2x ဖြစ်ရမည်"
+
+msgid "Off: video is larger than 1080p"
+msgstr "ပိတ်: ဗီဒီယို 1080p ထက် ကြီးသည်"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "ပိတ်: 8-bit SDR ဗီဒီယို လို"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "ပိတ်: stream FPS 30-120 ဖြစ်ရမည်"
+
+msgid "Off: display clock unavailable"
+msgstr "ပိတ်: ဖန်သားပြင်နာရီ မရနိုင်"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "အဝေး PC သည် ဝင်ရောက်ထားသော ဒက်စ်တော့သို့ ပြောင်းနေပါသည်။ ပြန်ချိတ်ဆက်နေ..."
+
+msgid "Up to 4× stream FPS"
+msgstr "stream FPS ၏ 4× အထိ"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K သို့မဟုတ် အောက် · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "ပိတ်: ဗီဒီယို 4K ထက် ကြီးသည်"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "ဒရိုက်ဗာ လက်ခံသည်အထိ LS1 သုံးပါသည်"
+
+msgid "Not allowed on this computer:"
+msgstr "ဤကွန်ပျူတာတွင် ခွင့်မပြု:"
+
+msgid "keyboard and mouse"
+msgstr "ကီးဘုတ်နှင့် မောက်စ်"
+
+msgid "audio"
+msgstr "အသံ"
+
+msgid "clipboard"
+msgstr "ကလစ်ဘုတ်"
+
+msgid "file transfer"
+msgstr "ဖိုင်လွှဲပြောင်းခြင်း"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "အရာအချို့ ဖျက်၍ မရပါ။ ကျန်သည်ကို ကြည့်ရန် ပြန်စတင်ပါ။"
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "အရာကို ဖျက်၍ မရပါ။ အခြားပရိုဂရမ်တွင် ဖွင့်ထားနိုင်ပါသည်။"
+
+msgid "This folder has too many items for this action."
+msgstr "ဤဖိုင်တွဲတွင် ဤလုပ်ဆောင်ချက်အတွက် အရာ များလွန်းပါသည်။"
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "ဤလုပ်ဆောင်ချက် သုံးရန် လက်ခံစက်တွင် AirDesk အပ်ဒိတ်လုပ်ပါ။"
+
+msgid "This file is not text and cannot be edited."
+msgstr "ဤဖိုင်သည် စာသားမဟုတ်သဖြင့် တည်းဖြတ်၍ မရပါ။"
+
+msgid "This file's text encoding is not supported."
+msgstr "ဤဖိုင်၏ စာသားကုဒ် (encoding) ကို မပံ့ပိုးပါ။"
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB ထက်ကြီးသော ဖိုင်များ တည်းဖြတ်၍ မရပါ။"
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "စာလုံးအချို့ကို ဤဖိုင် encoding ဖြင့် သိမ်း၍ မရပါ။"
+
+msgid "Choose a file."
+msgstr "ဖိုင် ရွေးပါ။"
+
+msgid "Deleting…"
+msgstr "ဖျက်နေ…"
+
+msgid "Deleted"
+msgstr "ဖျက်ပြီး"
+
+msgid "Deleted {count} items"
+msgstr "အရာ {count} ခု ဖျက်ပြီး"
+
+msgid "Duplicating…"
+msgstr "ပွားနေ…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} အဖြစ် ပွားပြီး"
+
+msgid "Opening…"
+msgstr "ဖွင့်နေ…"
+
+msgid "Saving…"
+msgstr "သိမ်းနေ…"
+
+msgid "Saved"
+msgstr "သိမ်းပြီး"
+
+msgid "Another file operation is running."
+msgstr "အခြား ဖိုင်လုပ်ဆောင်မှု လည်ပတ်နေပါသည်။"
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "စာကြောင်း {line}/{lines}၊ ကော်လံ {column}"
+
+msgid "The cut buffer is empty"
+msgstr "ဖြတ်ထား buffer ဗလာဖြစ်နေ"
+
+msgid "Nothing to undo"
+msgstr "နောက်ပြန်ရန် မရှိ"
+
+msgid "Nothing to redo"
+msgstr "ပြန်လုပ်ရန် မရှိ"
+
+msgid "Not found"
+msgstr "မတွေ့ပါ"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} နေရာ အစားထိုးပြီး"
+
+msgid "Enter a line number"
+msgstr "စာကြောင်းနံပါတ် ထည့်ပါ"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "ပို့ရန် ဖိုင်များကို အဝေးကွန်ပျူတာ pane တွင် ချပါ။"
+
+msgid "Remote computer"
+msgstr "အဝေးကွန်ပျူတာ"
+
+msgid "This computer"
+msgstr "ဤကွန်ပျူတာ"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "စီမံခန့်ခွဲသူ ခွင့်ပြုချက် ငြင်းပယ်ခံရပါသည်။ Wake ဆက်တင် မပြောင်းပါ။"
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows က wake ဆက်တင်ကို အသုံးချနေဆဲပါ။ ခဏအကြာ ထပ်စစ်ပါ။"
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "wake ဆက်တင် ပြောင်း၍ မရပါ။ ထပ်စမ်းပါ သို့မဟုတ် Device Manager တွင် ဖွင့်ပါ။"
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "စီမံခန့်ခွဲသူ ခွင့်ပြုချက် ငြင်းပယ်ခံရပါသည်။ ဝန်ဆောင်မှု မပြောင်းပါ။"
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "ခွင့်ပြုချက် ငြင်းပယ်ခံရပါသည်။ ဝင်ရောက်ချိန်စတင်မှု မပြောင်းပါ။"
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk ဝန်ဆောင်မှု တပ်ဆင်၍ မရပါ။ ထပ်စမ်းပါ သို့မဟုတ် AirDesk ပြန်တပ်ဆင်ပါ။"
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk ဝန်ဆောင်မှု ဖယ်ရှား၍ မရပါ။ ထပ်စမ်းပါ။"
+
+msgid "Could not change start on login."
+msgstr "ဝင်ရောက်ချိန်စတင်မှု ပြောင်း၍ မရပါ။"
+
+msgid "AirDesk service installed"
+msgstr "AirDesk ဝန်ဆောင်မှု တပ်ဆင်ပြီး"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk ဝန်ဆောင်မှု ဖယ်ရှားပြီး"
+
+msgid "Start on login turned on"
+msgstr "ဝင်ရောက်ချိန်စတင်မှု ဖွင့်ပြီး"
+
+msgid "Start on login turned off"
+msgstr "ဝင်ရောက်ချိန်စတင်မှု ပိတ်ပြီး"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows စီမံခန့်ခွဲသူ ခွင့်ပြုချက် ငြင်းပယ်ခံရသဖြင့် အပ်ဒိတ် မတပ်ဆင်ပါ။ ထပ်စမ်းရန် ကို ရွေးသည် သို့မဟုတ် AirDesk ပြန်ဖွင့်သည်အထိ ထပ်မမေးပါ။"
+
+msgid "This computer is already online."
+msgstr "ဤကွန်ပျူတာ အွန်လိုင်း ဖြစ်ပြီးသားပါ။"
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "နှိုးတောင်းဆိုမှု AirDesk စက်သို့ ရောက်ပါပြီ။ စတင်ပြီးနောက် ကွန်ပျူတာအခြေအနေ စစ်ပါ။"
+
+msgid "Last device activity"
+msgstr "နောက်ဆုံး စက်လှုပ်ရှားမှု"
+
+msgid "Remote boot"
+msgstr "အဝေးမှ စက်ဖွင့်ခြင်း"
+
+msgid "Unknown"
+msgstr "မသိရ"
+
+msgid "{ext} file"
+msgstr "{ext} ဖိုင်"
+
+msgid "{count} items"
+msgstr "အရာ {count} ခု"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "ဖိုင် {files} ခုနှင့် ဖိုင်တွဲ {folders} ခု။ စုစုပေါင်းအရွယ်: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "အဝေးကွန်ပျူတာက ဤဖိုင်တွဲ ဝင်ရောက်ခွင့် ပိတ်ဆို့ထားပါသည်။ Mac တွင် ထိုကွန်ပျူတာ၏ System Settings → Privacy & Security → Files & Folders (သို့မဟုတ် Full Disk Access) တွင် AirDesk ခွင့်ပြုပါ။"
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS က ဤဖိုင်တွဲ ဝင်ရောက်ခွင့် ပိတ်ဆို့ထားပါသည်။ System Settings → Privacy & Security → Files & Folders (သို့မဟုတ် Full Disk Access) တွင် AirDesk ခွင့်ပြုပြီး ပြန်စတင်ပါ။"
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ဤကွန်ပျူတာတွင် ဤဖိုင်တွဲ ဝင်ရောက်ခွင့် ငြင်းပယ်ခံရပါသည်။"
+
+msgid "CCTV view"
+msgstr "CCTV မြင်ကွင်း"
+
+msgid "Exit CCTV view"
+msgstr "CCTV မြင်ကွင်းမှ ထွက်ရန်"
+
+msgid "{count} computers"
+msgstr "ကွန်ပျူတာ {count} လုံး"
+
+msgid "USB sharing service unavailable."
+msgstr "USB မျှဝေဝန်ဆောင်မှု မရနိုင်ပါ။"
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "ဤ PC ရှိ USB/IP exporter စစ်ပါ။"
+
+msgid "No USB devices are shared on this PC."
+msgstr "ဤ PC တွင် မျှဝေထားသော USB စက် မရှိပါ။"
+
+msgid "Share a device, then search again."
+msgstr "စက်တစ်ခု မျှဝေပြီး ထပ်ရှာပါ။"
+
+msgid "Shared on this PC"
+msgstr "ဤ PC တွင် မျှဝေထား"
+
+msgid "Shared on the remote PC"
+msgstr "အဝေး PC တွင် မျှဝေထား"
+
+msgid "Send to remote"
+msgstr "အဝေးသို့ ပို့ရန်"
+
+msgid "Use on this PC"
+msgstr "ဤ PC တွင် သုံးရန်"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "အဝေး USB လက်ခံခြင်း မရနိုင်ပါ။"
+
+msgid "Searching the remote PC…"
+msgstr "အဝေး PC ရှာနေ…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "အဝေး USB မျှဝေခြင်း မရနိုင်ပါ။"
+
+msgid "Search to check the remote PC."
+msgstr "အဝေး PC စစ်ရန် ရှာပါ။"
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "အဝေး PC တွင် မျှဝေထားသော USB စက် မရှိပါ။"
+
+msgid "Other USB devices on this PC"
+msgstr "ဤ PC ရှိ အခြား USB စက်များ"
+
+msgid "This PC"
+msgstr "ဤ PC"
+
+msgid "Remote PC"
+msgstr "အဝေး PC"
+
+msgid "Searching this PC…"
+msgstr "ဤ PC ရှာနေ…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "အဝေး PC ရှိ အခြား USB စက်များ"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "အဝေး PC ၏ Windows ဒက်စ်တော့ကို လော့ခ်ဖွင့်ပါ။"
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "အဝေး USB သည် ထည့်သွင်းမှုနှင့် ဖိုင်လွှဲပြောင်းခွင့် လိုအပ်ပါသည်။"
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "အဝေး PC သည် USB စက်ရှာဖွေမှု မပံ့ပိုးပါ။"
+
+msgid "Remote USB search timed out."
+msgstr "အဝေး USB ရှာဖွေမှု အချိန်ကုန်ပါသည်။"
+
+msgid "Remote USB search failed."
+msgstr "အဝေး USB ရှာဖွေမှု မအောင်မြင်ပါ။"
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "ချိတ်ဆက်ထားသော စက်များသည် အဝေး PC တွင် ပိုသစ်သော AirDesk လိုအပ်ပါသည်။"
+
+msgid "Share a device locally to send it."
+msgstr "ပို့ရန် စက်တွင်းတွင် စက်ကို မျှဝေပါ။"
+
+msgid "{count} more USB devices"
+msgstr "နောက်ထပ် USB စက် {count} ခု"
+
+msgid "USB devices"
+msgstr "USB စက်များ"
+
+msgid "USB device"
+msgstr "USB စက်"
+
+msgid "Refresh"
+msgstr "ပြန်စတင်ရန်"
+
+msgid "Forwarding"
+msgstr "ဆင့်ပို့နေ"
+
+msgid "Release device"
+msgstr "စက်ကို လွှတ်ရန်"
+
+msgid "This PC → Remote PC"
+msgstr "ဤ PC → အဝေး PC"
+
+msgid "Remote PC → This PC"
+msgstr "အဝေး PC → ဤ PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "ဤ PC ရှိ USB စက်များ စစ်ရန် ပြန်စတင်ပါ။"
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "အဝေး PC ရှိ USB စက်များ စစ်ရန် ပြန်စတင်ပါ။"
+
+msgid "Share a device, then refresh."
+msgstr "စက်တစ်ခု မျှဝေပြီး ပြန်စတင်ပါ။"
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "မရှိပါက ဤ PC တွင် USB/IP တပ်ဆင်ပါ။"
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "မရှိပါက အဝေး PC တွင် USB/IP တပ်ဆင်ပါ။"
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "ဆက်တင် → Host လုပ်ခြင်း → USB/IP တပ်ဆင်ရန်"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "ဤ PC တွင် ယာယီမျှဝေမှု ဖွင့်ရန် ဆက်တင် → Host လုပ်ခြင်း ရှိ USB/IP စစ်ပါ။"
+
+msgid "The receiving PC needs USB/IP."
+msgstr "လက်ခံ PC သည် USB/IP လိုအပ်ပါသည်။"
+
+msgid "Share and send"
+msgstr "မျှဝေပြီး ပို့ရန်"
+
+msgid "Not shared"
+msgstr "မျှဝေမထား"
+
+msgid "Preparing USB device…"
+msgstr "USB စက် ပြင်ဆင်နေ…"
+
+msgid "Reconnect this session"
+msgstr "ဤဆက်ရှင် ပြန်ချိတ်ဆက်ရန်"
+
+msgid "Reconnecting"
+msgstr "ပြန်ချိတ်ဆက်နေ"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "ပိုင်ရှင်ကို အဝေး PC တွင် မျှဝေရန် တောင်းဆိုပါ။"
+
+msgid "USB permissions required."
+msgstr "USB ခွင့်ပြုချက် လိုအပ်။"
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ထည့်သွင်းမှု၊ ကီးဘုတ်၊ မောက်စ်နှင့် ဖိုင်လွှဲပြောင်းခြင်း"
+
+msgid "Cancel"
+msgstr "မလုပ်တော့ပါ"
+
+msgid "Send as mic"
+msgstr "မိုက်အဖြစ် ပို့ရန်"
+
+msgid "The whole USB device moves."
+msgstr "USB စက်တစ်ခုလုံး ရွှေ့ပါသည်။"
+
+msgid "Sets the remote default input."
+msgstr "အဝေး မူလထည့်သွင်းစက် သတ်မှတ်ပါသည်။"
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB မိုက်ခရိုဖုန်းကို အဝေး မူလထည့်သွင်းစက်အဖြစ် ချိတ်ဆက်ပြီး။"
+
+msgid "Share microphone"
+msgstr "မိုက်ခရိုဖုန်း မျှဝေရန်"
+
+msgid "Stop sharing microphone"
+msgstr "မိုက်ခရိုဖုန်း မျှဝေခြင်း ရပ်ရန်"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "ဤမိုက်ခရိုဖုန်းကို အဝေး PC နှင့် မျှဝေနေပါသည်။"
+
+msgid "Microphone sharing stopped."
+msgstr "မိုက်ခရိုဖုန်း မျှဝေခြင်း ရပ်ပြီး။"
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "လက်ခံစက်ပေါ်တွင် မိုက်ခရိုဖုန်း လက်ခံမှုကို စစ်ပါ။ Windows တွင် AirDesk USB/IP လိုအပ်ပါသည်။"
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "သင့်မိုက်ခရိုဖုန်း မျှဝေရန် လက်ခံစက်တွင် AirDesk အပ်ဒိတ်လုပ်ပါ။"
+
+msgid "Microphone sharing requires audio permission."
+msgstr "မိုက်ခရိုဖုန်း မျှဝေခြင်းသည် အသံခွင့်ပြုချက် လိုအပ်ပါသည်။"
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "သင့်မိုက်ခရိုဖုန်းနှင့် ၎င်း၏ ကိုယ်ရေးခွင့်ပြုချက်များ စစ်ပါ။"
+
+msgid "Checking the remote microphone…"
+msgstr "အဝေးမိုက်ခရိုဖုန်း စစ်နေ…"
+
+msgid "Host microphone unavailable"
+msgstr "လက်ခံစက် မိုက်ခရိုဖုန်း မရနိုင်ပါ"
+
+msgid "Host microphone ready"
+msgstr "လက်ခံစက် မိုက်ခရိုဖုန်း အဆင်သင့်"
+
+msgid "USB audio"
+msgstr "USB အသံ"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP ပြင်ဆင်ရန် လို"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "ဤ PC တွင် USB/IP ပြင်ဆင်ရန် စက်တစ်ခု ရွေးပါ။"
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP ပြင်ဆင်ပြီး ဤစက်ကို မျှဝေမည်လား။"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk သည် စီမံခန့်ခွဲသူခွင့်ပြုချက်ဖြင့် USB/IP ပြင်ဆင်မှုဖွင့်ပြီး ဤစက်ကို မျှဝေပါမည်။ ပြင်ဆင်မှုသည် USB hub များ ပြန်စတင်နိုင်ပြီး မျှဝေဝန်ဆောင်မှုကို လိုအပ်မှစတင်အဖြစ် ပြောင်းနိုင်ပါသည်။"
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "အသံလုပ်ဆောင်ချက်အားလုံး အတူရွှေ့ပါသည်။ မိုက်ခရိုဖုန်း အလိုအလျောက် မရွေးပါက အဝေး PC ၏ Sound → Input တွင် ရွေးပါ။"
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "ဤဆက်ရှင် ပြတ်သည့်အခါ USB မျှဝေမှု ပြီးဆုံးပါသည်။ အဝေးတွင် သုံးနေစဉ် စက်တွင်း၌ စက်ကို မရနိုင်ပါ။"
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB အသံ ချိတ်ဆက်ပြီး။ အဝေး PC ၏ Sound → Input တွင် မိုက်ခရိုဖုန်း ရွေးပါ။"
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk သည် usbipd-win 5.3.0 ကို အတည်မပြုနိုင်ပါ။ ဗားရှင်း၊ လက်မှတ်နှင့် တပ်ဆင်ဖိုင်တွဲ စစ်ပါ။"
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP ပြင်ဆင်မှု ပြီးရန် Windows ကို ပြန်ဖွင့်ပါ။"
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control က USB/IP ပြင်ဆင်မှုကို ပိတ်ဆို့ပါသည်။ စီမံခန့်ခွဲသူကို ဆက်သွယ်ပါ။"
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP ပြင်ဆင်မှု မအောင်မြင်ပါ။ ဆက်တင် → Host လုပ်ခြင်း ရှိ USB/IP စစ်ပါ။"
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "ယာယီ USB မျှဝေမှု ပိတ်ထားဆဲ ဖြစ်ပါသည်။ အခြား USB/IP ချိတ်ဆက်မှုများ ပိတ်ပြီး ဝန်ဆောင်မှုနှင့် firewall ဆက်တင် စစ်ပါ။"
+
+msgid "Device"
+msgstr "စက်"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "ဆက်ရှင်ပြီးနောက် ဤစက် မျှဝေထားဆဲဖြစ်ပါမည်။ USB/IP ဝန်ဆောင်မှုရောက်နိုင်သော အခြားကွန်ပျူတာများလည်း ဝင်ရောက်နိုင်ပါသည်။ အဝေးတွင် သုံးနေစဉ် စက်တွင်း၌ မရနိုင်ပါ။"
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "မျှဝေမှုရပ်ရန် usbipd list ဖြင့် bus ID အတည်ပြုပြီး ဤ command ကို စီမံခန့်ခွဲသူအဖြစ် ဖွင့်ပါ:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB မျှဝေမှု ပယ်ဖျက်ခံရပါသည်။"
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB စက် ပြောင်းသွားပါသည်။ စာရင်းပြန်စတင်ပြီး ထပ်စမ်းပါ။"
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB မျှဝေမှု မအောင်မြင်ပါ။ USB/IP ဝန်ဆောင်မှု စစ်ပြီး စာရင်းပြန်စတင်ပါ။"
+
+msgid "This USB device is already in use"
+msgstr "ဤ USB စက်ကို သုံးနေပြီးဖြစ်ပါသည်"
+
+msgid "The host USB connection limit was reached"
+msgstr "လက်ခံစက် USB ချိတ်ဆက်ကန့်သတ်ချက် ပြည့်ပါပြီ"
+
+msgid "This USB session is already open"
+msgstr "ဤ USB ဆက်ရှင် ဖွင့်ထားပြီးဖြစ်ပါသည်"
+
+msgid "The USB device check timed out"
+msgstr "USB စက်စစ်ဆေးမှု အချိန်ကုန်ပါသည်"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP စက်စစ်ဆေးမှု စတင်၍ မရပါ"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "လက်ခံ PC ရှိ USB/IP စစ်ပြီး စာရင်းပြန်စတင်ပါ။"
+
+msgid "USB device connection stopped"
+msgstr "USB စက်ချိတ်ဆက်မှု ရပ်သွားပါသည်"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB စက် ပြန်ချိတ်ဆက်၍ မရပါ။ စာရင်းပြန်စတင်ပြီး ထပ်စမ်းပါ။"
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB မျှဝေ တောင်းဆိုမှု"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "AirDesk ပင်မဝင်းဒိုးတွင် တောင်းဆိုမှု စစ်ကြည့်ပါ။"
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · မိုက်ခရိုဖုန်း ပြင်ဆင်ရန် လို"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "မိုက်ခရိုဖုန်းအသံ လက်ခံရန် AirDesk ပင်မဝင်းဒိုးမှ USB/IP ဒရိုက်ဗာ တပ်ဆင်ပါ။"
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP လက်ခံဒရိုက်ဗာ မရှိ"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB စက်များ လက်ခံရန် AirDesk ပင်မဝင်းဒိုးကို ဖွင့်ပြီး ဒရိုက်ဗာ တပ်ဆင်ပါ။"
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB မျှဝေခြင်း"
+
+msgid "The USB share request was not approved."
+msgstr "USB မျှဝေတောင်းဆိုမှုကို ခွင့်မပြုပါ။"
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "အဝေး USB စက် ချိတ်ဆက်၍ မရပါ။ AirDesk ၏ USB မီနူး စစ်ပါ။"
+
+msgid "USB device connection requested"
+msgstr "USB စက်ချိတ်ဆက်ရန် တောင်းဆိုပြီး"
+
+msgid "USB device disconnected"
+msgstr "USB စက် ဖြုတ်ပြီး"
+
+msgid "USB device connected"
+msgstr "USB စက် ချိတ်ဆက်ပြီး"
+
+msgid "USB device connection timed out"
+msgstr "USB စက်ချိတ်ဆက်မှု အချိန်ကုန်"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "အခြားတစ်ခု ချိတ်ရန် ရှိပြီးသား USB စက်ကို ဖြုတ်ပါ"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ထပ်ရှာပါ၊ ဤ USB စက်ကို ထို ID အောက်တွင် မမျှဝေတော့ပါ"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP သည် Pro အဖွဲ့ဝင်ဖြစ်မှုနှင့် ကီးဘုတ်၊ မောက်စ်၊ ဖိုင်လွှဲခွင့် လိုအပ်ပါသည်"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP export သည် လည်ပတ်နေသော Windows ဒက်စ်တော့ လိုအပ်ပါသည်"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP export မရနိုင်တော့ပါ"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP အဆင်မသင့်သေးပါ"
+
+msgid "This USB device is already connected or connecting"
+msgstr "ဤ USB စက် ချိတ်ဆက်ပြီး သို့မဟုတ် ချိတ်ဆက်နေပြီ"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "ယခင် USB စက် ဖြုတ်ပြီးအောင် စောင့်ပါ"
+
+msgid "Administrator permission was declined."
+msgstr "စီမံခန့်ခွဲသူ ခွင့်ပြုချက် ငြင်းပယ်ခံရပါသည်။"
+
+msgid "Unable to identify the receiving PC."
+msgstr "လက်ခံ PC ကို ခွဲခြား၍ မရပါ။"
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "မျှဝေမှု ဖွင့်ထားဆဲ ဖြစ်နိုင်ပါသည်။ USB စက်စာရင်း စစ်ပါ။"
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ဆင့်ပို့မှု ပယ်ဖျက်ပြီး။ USB မျှဝေမှု ဖွင့်ထားဆဲလား စစ်ပါ။"
+
+msgid "Remote volume"
+msgstr "အဝေးအသံအတိုးအကျယ်"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "အပေါ်သို့ scroll"
+
+msgid "Scroll down"
+msgstr "အောက်သို့ scroll"
+
+msgid "Menu"
+msgstr "မီနူး"
+
+msgid "Show"
+msgstr "ပြရန်"
+
+msgid "Absolute mouse mode"
+msgstr "အကြွင်းမဲ့ မောက်စ်မုဒ်"
+
+msgid "Automatic"
+msgstr "အလိုအလျောက်"
+
+msgid "Exit fullscreen"
+msgstr "မျက်နှာပြင်အပြည့်မှ ထွက်ရန်"
+
+msgid "Hide log"
+msgstr "မှတ်တမ်း ဖျောက်ရန်"
+
+msgid "Hide toolbar"
+msgstr "ကိရိယာတန်း ဖျောက်ရန်"
+
+msgid "Keyboard and navigation"
+msgstr "ကီးဘုတ်နှင့် လမ်းညွှန်ခလုတ်"
+
+msgid "Next"
+msgstr "နောက်"
+
+msgid "Previous"
+msgstr "ယခင်"
+
+msgid "Recent apps"
+msgstr "မကြာသေးမီ အက်ပ်များ"
+
+msgid "Refresh Android screen"
+msgstr "Android မျက်နှာပြင် ပြန်စတင်ရန်"
+
+msgid "Show all windows"
+msgstr "ဝင်းဒိုးအားလုံး ပြရန်"
+
+msgid "Source size"
+msgstr "အရင်းအရွယ်"
+
+msgid "Stream resolution"
+msgstr "stream ပုံထွက်အရွယ်"
+
+msgid "Host video total"
+msgstr "လက်ခံစက် ဗီဒီယို စုစုပေါင်း"
+
+msgid "Host capture"
+msgstr "လက်ခံစက် ဖမ်းယူ"
+
+msgid "Host encode"
+msgstr "လက်ခံစက် အင်ကုဒ်"
+
+msgid "Host video frame time"
+msgstr "လက်ခံစက် ဗီဒီယိုဖရိမ်ချိန်"
+
+msgid "Client video total"
+msgstr "Client ဗီဒီယို စုစုပေါင်း"
+
+msgid "Client decode"
+msgstr "Client ဒီကုဒ်"
+
+msgid "Client video frame time"
+msgstr "Client ဗီဒီယိုဖရိမ်ချိန်"
+
+msgid "Network latency"
+msgstr "ကွန်ရက် နှောင့်နှေးမှု"
+
+msgid "Host audio total"
+msgstr "လက်ခံစက် အသံ စုစုပေါင်း"
+
+msgid "Host audio encode"
+msgstr "လက်ခံစက် အသံအင်ကုဒ်"
+
+msgid "Host audio frame time"
+msgstr "လက်ခံစက် အသံဖရိမ်ချိန်"
+
+msgid "Client audio total"
+msgstr "Client အသံ စုစုပေါင်း"
+
+msgid "Client audio decode"
+msgstr "Client အသံဒီကုဒ်"
+
+msgid "Client audio frame time"
+msgstr "Client အသံဖရိမ်ချိန်"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk packet တိုင်းတာချက်"
+
+msgid "Request PDF printing"
+msgstr "PDF ပရင့် တောင်းဆိုရန်"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} တွင် ပရင့်ထုတ်မည့် PDF ရွေးပါ"
+
+msgid "Send to remote printer"
+msgstr "အဝေးပရင်တာသို့ ပို့ရန်"
+
+msgid "PDF documents"
+msgstr "PDF စာရွက်စာတမ်းများ"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF မမှန် သို့မဟုတ် ပြောင်းထား။ 256 MiB အထိ စက်တွင်း PDF ရွေးပါ။"
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF ပရင့်လုပ်ငန်း လုပ်ဆောင်နေပြီးဖြစ်ပါသည်။"
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF ရွေးကိရိယာ ဖွင့်၍ မရပါ။"
+
+msgid "PDF print request queued."
+msgstr "PDF ပရင့်တောင်းဆိုမှု တန်းစီပြီး။"
+
+msgid "PDF print request failed."
+msgstr "PDF ပရင့်တောင်းဆိုမှု မအောင်မြင်ပါ။"
+
+msgid "Remote printing is unavailable for this session."
+msgstr "ဤဆက်ရှင်အတွက် အဝေးပရင့် မရနိုင်ပါ။"
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — အဝေး PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF ကို လက်ခံစက် print portal သို့ တင်သွင်းပြီး။"
+
+msgid "Printing was cancelled on the host."
+msgstr "လက်ခံစက်တွင် ပရင့်ထုတ်မှု ပယ်ဖျက်ခံရပါသည်။"
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF ပရင့်တင်သွင်းမှု မအတည်ပြုရသေး။ မထပ်စမ်းမီ လက်ခံစက် print queue စစ်ပါ။"
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF ကို လက်ခံစက် print handler သို့ လွှဲပြီး။"
+
+msgid "No PDF was selected."
+msgstr "PDF မရွေးထားပါ။"
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF ကို လက်ခံစက်တွင် သိမ်းပြီး။ ပရင့်မစတင်ပါ။"
+
+msgid "Screenshot saved: {filename}"
+msgstr "မျက်နှာပြင်ဓာတ်ပုံ သိမ်းပြီး: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "မျက်နှာပြင်ဓာတ်ပုံ မအောင်မြင်: လက်ရှိဖရိမ် မဖမ်းယူနိုင်ပါ"
+
+msgid "Could not save the screenshot."
+msgstr "မျက်နှာပြင်ဓာတ်ပုံ သိမ်း၍ မရပါ။"
+
+msgid "Could not verify the saved screenshot."
+msgstr "သိမ်းထားသော မျက်နှာပြင်ဓာတ်ပုံ အတည်မပြုနိုင်ပါ။"
+
+msgid "Could not save the screenshot details."
+msgstr "မျက်နှာပြင်ဓာတ်ပုံ အသေးစိတ် သိမ်း၍ မရပါ။"
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "မျက်နှာပြင်ဓာတ်ပုံကို ကလစ်ဘုတ်သို့ ကူး၍ မရပါ။"
+
+msgid "Screenshot copied to clipboard"
+msgstr "မျက်နှာပြင်ဓာတ်ပုံ ကလစ်ဘုတ်သို့ ကူးပြီး"
+
+msgid "Could not open the captures folder."
+msgstr "ဖမ်းပုံဖိုင်တွဲ ဖွင့်၍ မရပါ။"
+
+msgid "Captures folder opened"
+msgstr "ဖမ်းပုံဖိုင်တွဲ ဖွင့်ပြီး"
+
+msgid "Recording started: {folder}"
+msgstr "မှတ်တမ်းတင်ခြင်း စတင်: {folder}"
+
+msgid "Recording stopped"
+msgstr "မှတ်တမ်းတင်ခြင်း ရပ်ပြီး"
+
+msgid "Recording disabled by host policy"
+msgstr "လက်ခံစက်မူဝါဒဖြင့် မှတ်တမ်းတင်ခြင်း ပိတ်ထား"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "မှတ်တမ်း ရပ်: disk ဘတ်ဂျက် ကျော်"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "မှတ်တမ်း ရပ်: ဖရိမ် သိမ်း၍ မရ"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "မှတ်တမ်း ရပ်: ဗီဒီယိုဖိုင် ရေး၍ မရ"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "အဝေးထည့်သွင်းမှု မရနိုင်ပါ။ ဤအကောင့်၏ /dev/uinput ဝင်ရောက်ခွင့် စစ်ပါ။ AirDesk သည် 5 စက္ကန့်တိုင်း ထပ်စမ်းပါသည်။"
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "အဝေးထည့်သွင်းမှု မရနိုင်ပါ။ uinput module ဖွင့်ထားကြောင်း စစ်ပါ။ AirDesk သည် 5 စက္ကန့်တိုင်း ထပ်စမ်းပါသည်။"
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "အဝေးထည့်သွင်းမှု မရနိုင်ပါ။ X11 display ဝင်ရောက်ခွင့် စစ်ပါ။ AirDesk သည် 5 စက္ကန့်တိုင်း ထပ်စမ်းပါသည်။"
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "အဝေးထည့်သွင်းမှု မရနိုင်ပါ။ AirDesk သည် 5 စက္ကန့်တိုင်း ထပ်စမ်းပါသည်။"
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "ဤအဝေးထည့်သွင်းနည်း မရနိုင်ပါ။ ထည့်သွင်းဆက်တင်နှင့် တပ်ဆင်ထားသော build စစ်ပါ။"
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ဤချထားမှုကို မပို့နိုင်ပါ: မှန်ကန်သော လမ်းကြောင်းရှိ ဖိုင် 256 အထိ ရွေးပါ။"
+
+msgid "Unable to read the dropped file path."
+msgstr "ချထားသော ဖိုင်လမ်းကြောင်း ဖတ်၍ မရပါ။"
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "မော်နီတာခြုံငုံကြည့်ရန် ချိတ်ဆက်ထားသော Pro ဒက်စ်တော့ ဆက်ရှင် လိုအပ်ပါသည်"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "လက်ခံစက်က မော်နီတာခြုံငုံကြည့်စွမ်းရည် မအတည်ပြုရသေးပါ"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "မော်နီတာခြုံငုံကြည့် အရင်းအရွယ် မရနိုင်ပါ"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "ယခင် ခြုံငုံကြည့်မှုက stream ပြန်ထားပြီးအောင် စောင့်ပါ"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "ခြုံငုံကြည့် မဖွင့်မီ လက်ရှိဖန်သားပြင်ပြောင်းမှု ပြီးအောင် စောင့်ပါ"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "ခြုံငုံကြည့် stream ပြန်ထားမှု အချိန်ကုန်ပါသည်၊ သိမ်းထားသောဆက်တင် ထိန်းထားပါသည်"
+
+msgid "Monitor overview source request timed out"
+msgstr "ခြုံငုံကြည့် အရင်းတောင်းဆိုမှု အချိန်ကုန်ပါသည်"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "ခြုံငုံကြည့် stream ပြန်ထားမှု မအောင်မြင်: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "ခြုံငုံကြည့် stream ပြန်မထားနိုင်ပါ၊ သိမ်းထားသောဆက်တင် ထိန်းထားပါသည်"
+
+msgid "Monitor overview window is not ready"
+msgstr "ခြုံငုံကြည့်ဝင်းဒိုး အဆင်မသင့်သေးပါ"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "ခြုံငုံကြည့် မဖွင့်မီ ပထမ ဗီဒီယိုဖရိမ် စောင့်ပါ"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "ခြုံငုံကြည့် ထည့်သွင်းမှု စတင်ပြင်ဆင်၍ မရပါ"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "ခြုံငုံကြည့် stream မအောင်မြင်: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ခြုံငုံကြည့်သည် လက်ခံစက်က stream ပြန်ထားရန် စောင့်နေပါသည်"
+
+msgid "No video"
+msgstr "ဗီဒီယို မရှိ"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "မျက်နှာပြင်မျှဝေမှုကို ခွင့်မပြုပါ။ အဝေးဆက်ရှင်အားလုံး ဖြုတ်ပြီး ပြန်ချိတ်ကာ ဤကွန်ပျူတာတွင် မျှဝေခွင့် ပြုပါ။"
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "မျက်နှာပြင်မျှဝေမှု ပြီးဆုံးပါပြီ။ ထပ်တောင်းဆိုရန် အဝေးဆက်ရှင်အားလုံး ဖြုတ်ပြီး ပြန်ချိတ်ပါ။"
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "မျက်နှာပြင်မျှဝေ တောင်းဆိုမှု အချိန်ကုန်ပါသည်။ အဝေးဆက်ရှင်အားလုံး ဖြုတ်ပြီး ပြန်ချိတ်ကာ ထပ်စမ်းပါ။"
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "ဝင်းဒိုးမျှဝေခြင်း မရနိုင်ပါ။ သင့်ဒက်စ်တော့က ဝင်းဒိုးတစ်ခုတည်း မျှဝေမှု ပံ့ပိုးကြောင်း စစ်ပါ။"
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "မျက်နှာပြင်မျှဝေခြင်း မရနိုင်ပါ။ desktop sharing ဝန်ဆောင်မှု စစ်ပြီး အဝေးဆက်ရှင်အားလုံး ဖြုတ်ကာ ပြန်ချိတ်ပါ။"
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk သို့ သိမ်းပြီး။ ကလစ်ဘုတ် မပြောင်းပါ။"
+
+msgid "Client GPU display"
+msgstr "Client GPU ပြသမှု"
+
+msgid "Current / limit"
+msgstr "လက်ရှိ / ကန့်သတ်"
+
+msgid "Pending data"
+msgstr "ဆိုင်းငံ့ဒေတာ"
+
+msgid "In flight"
+msgstr "ပို့နေဆဲ"
+
+msgid "Packet loss"
+msgstr "Packet ပျောက်ဆုံးမှု"
+
+msgid "Sent / received"
+msgstr "ပို့ / လက်ခံ"
+
+msgid "Save logs here"
+msgstr "ဤနေရာတွင် မှတ်တမ်း သိမ်းရန်"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "မှတ်တမ်း သိမ်း၍ မရပါ။ သင်ပိုင်သော ကိုယ်ပိုင်ဖိုင်တွဲ ရွေးပါ။"
+
+msgid "A PDF arrived from the remote computer."
+msgstr "အဝေးကွန်ပျူတာမှ PDF ရောက်လာပါသည်။"
+
+msgid "Print on this computer…"
+msgstr "ဤကွန်ပျူတာတွင် ပရင့်ထုတ်ရန်…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF ကို စက်တွင်း print portal သို့ တင်သွင်းပြီး။"
+
+msgid "Local printing was cancelled."
+msgstr "စက်တွင်း ပရင့်ထုတ်မှု ပယ်ဖျက်ခံရပါသည်။"
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ပရင့်တင်သွင်းမှု မအတည်ပြုရသေး။ မထပ်စမ်းမီ စက်တွင်း print queue စစ်ပါ။"
+
+msgid "USB forwarding unavailable"
+msgstr "USB ဆင့်ပို့ခြင်း မရနိုင်ပါ"
+
+msgid "USB list unavailable"
+msgstr "USB စာရင်း မရနိုင်ပါ"
+
+msgid "No local USB devices"
+msgstr "စက်တွင်း USB စက် မရှိပါ"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "ဆက်တင် → USB/IP → USB/IP တပ်ဆင်ရန်"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "ဤ PC တွင် ယာယီမျှဝေမှု ဖွင့်ရန် ဆက်တင် → USB/IP ကို ဖွင့်ပါ။"
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP ပြင်ဆင်မှု မအောင်မြင်ပါ။ ဆက်တင် → USB/IP တွင် အခြေအနေ စစ်ပါ။"
+
+msgid "Could not confirm delivery"
+msgstr "ပေးပို့မှု အတည်မပြုနိုင်ပါ"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "ထပ်မပို့မီ အဝေး PC ၏ Downloads/AirDesk ကို စစ်ပါ။"
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "မျက်"
+
+msgid "Screen"
+msgstr "မျက်နှာပြင်"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "ရှေ့"
+
+msgid "Front"
+msgstr "ရှေ့"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "နောက်"
+
+msgid "Rear"
+msgstr "နောက်"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "နောက်သို့"
+
+msgid "Refresh video"
+msgstr "ဗီဒီယို ပြန်စတင်ရန်"
+
+msgid "View only"
+msgstr "ကြည့်ရုံသာ"
+
+msgid "Select a text field before typing."
+msgstr "စာမရိုက်မီ စာသားအကွက် ရွေးပါ။"
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Mac တွင် အတည်ပြုသည့်အခါ စာသား ပို့ပါသည်။"
+
+msgid "Two-way transfer limit"
+msgstr "နှစ်လမ်း လွှဲပြောင်း ကန့်သတ်ချက်"
+
+msgid "File transfer limit"
+msgstr "ဖိုင်လွှဲ ကန့်သတ်ချက်"
+
+msgid "Remote printing for this session"
+msgstr "ဤဆက်ရှင်အတွက် အဝေးပရင့်"
+
+msgid "Allow automatic local printing"
+msgstr "အလိုအလျောက် စက်တွင်းပရင့် ခွင့်ပြုရန်"
+
+msgid "Video source"
+msgstr "ဗီဒီယို အရင်း"
+
+msgid "Front camera"
+msgstr "ရှေ့ကင်မရာ"
+
+msgid "Rear camera"
+msgstr "နောက်ကင်မရာ"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "အဝေးထည့်သွင်းမှု ခဏရပ်ထားပါသည်။ လက်ခံစက်ရှိ Windows desktop သို့ ပြန်ပါ။"
+
+msgid "The Windows desktop is active again."
+msgstr "Windows desktop ပြန်အသက်ဝင်ပါပြီ။"
+
+msgid "The stream resolution change got no response."
+msgstr "stream ပုံထွက် ပြောင်းလဲမှုက တုံ့ပြန်ချက် မရပါ။"
+
+msgid "Could not change the stream resolution."
+msgstr "stream ပုံထွက် မပြောင်းနိုင်ပါ။"
+
+msgid "Gamepad mouse mode is on"
+msgstr "ဂိမ်းပက် မောက်စ်မုဒ် ဖွင့်ထားပါသည်"
+
+msgid "Gamepad mouse mode is off"
+msgstr "ဂိမ်းပက် မောက်စ်မုဒ် ပိတ်ထားပါသည်"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ဗီဒီယို မပြောင်းနိုင်ပါ။ ဖုန်း၏ ကင်မရာခွင့်ပြုချက်နှင့် ရနိုင်မှု စစ်ပါ။"
+
+msgid "Reboot PC"
+msgstr "PC ပြန်ဖွင့်"
+
+msgid "Restart remote PC"
+msgstr "အဝေး PC ပြန်ဖွင့်ရန်"
+
+msgid "Running tasks will be closed."
+msgstr "လည်ပတ်နေသော လုပ်ငန်းများ ပိတ်ပါမည်။"
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "ပြန်ဖွင့်နေစဉ် သုံးစွဲချိန် ဆက်ရေတွက်ပါသည်။"
+
+msgid "Restart and reconnect"
+msgstr "ပြန်ဖွင့်ပြီး ပြန်ချိတ်ရန်"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC အဝေးမျက်နှာပြင်"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "ဤဆက်ရှင်အတွက် အဝေးအသုံးပြုသူအား စီမံသူ command များ လည်ပတ်ခွင့်ပြုမည်လား။"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "ဤ PC ရှိ ခွင့်ပြု ကို နှိပ်ပါ သို့မဟုတ် ၎င်း၏ ကီးဘုတ်ရှိ F8 ကို နှိပ်ပါ။ Windows က စီမံသူ ခွင့်ပြုချက် တောင်းပါမည်။"
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "ဆက်မအောင်မြင်ပါက ကွန်ရက်တစ်ခုခုက တိုက်ရိုက်ချိတ်ဆက်မှု ခွင့်မပြုခြင်း ဖြစ်နိုင်ပါသည်။ ဖုန်း hotspot ကဲ့သို့ အခြားကွန်ရက် စမ်းပါ သို့မဟုတ် router တွင် IPv6 သို့မဟုတ် UPnP ဖွင့်ပါ။"

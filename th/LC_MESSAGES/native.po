@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "กำลังยืนยันเอาต์พุต"
+
+msgid "10-bit applied"
+msgstr "ใช้ 10-bit แล้ว"
+
+msgid "Update the host app to use 10-bit."
+msgstr "อัปเดตแอปโฮสต์เพื่อใช้ 10-bit"
+
+msgid "Checking both devices"
+msgstr "กำลังตรวจสอบทั้งสองอุปกรณ์"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "เลือก HEVC · 4:2:0 · SDR ก่อน"
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "อุปกรณ์นี้ถอดรหัส/แสดงผล 10-bit ไม่ได้"
+
+msgid "Host cannot encode 10-bit"
+msgstr "โฮสต์เข้ารหัส 10-bit ไม่ได้"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "การเชื่อมต่อนี้ใช้ 10-bit ไม่ได้"
+
+msgid "10-bit not applied · select to retry."
+msgstr "ยังไม่ได้ใช้ 10-bit · เลือกเพื่อลองอีกครั้ง"
+
+msgid "Current output: 8-bit"
+msgstr "เอาต์พุตปัจจุบัน: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "กำลังรอเอาต์พุตวิดีโอ"
+
+msgid "Active"
+msgstr "ใช้อยู่"
+
+msgid "Waiting"
+msgstr "กำลังรอ"
+
+msgid "Experimental"
+msgstr "ทดลอง"
+
+msgid "Upscaling"
+msgstr "การอัปสเกล"
+
+msgid "Only when window > video size"
+msgstr "เฉพาะเมื่อหน้าต่าง > ขนาดวิดีโอ"
+
+msgid "Frame interpolation"
+msgstr "การแทรกเฟรม"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "อัตรารีเฟรชของจอต้องสูงกว่า FPS ของสตรีม"
+
+msgid "Up to 2× stream FPS"
+msgstr "สูงสุด 2× ของ FPS สตรีม"
+
+msgid "Needs a 30+ FPS source"
+msgstr "ต้องใช้แหล่งภาพ 30 FPS ขึ้นไป"
+
+msgid "Waits on a mostly static screen"
+msgstr "รอเมื่อหน้าจอแทบนิ่ง"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p หรือต่ำกว่า · SDR 8 บิต"
+
+msgid "May add display latency."
+msgstr "อาจเพิ่มเวลาแฝงในการแสดงผล"
+
+msgid "Color format"
+msgstr "รูปแบบสี"
+
+msgid "Unavailable"
+msgstr "ไม่พร้อมใช้งาน"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 ต้องมีฮาร์ดแวร์รองรับทั้งสองฝั่ง"
+
+msgid "Color depth"
+msgstr "ความลึกสี"
+
+msgid "8-bit color"
+msgstr "สี 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "สี 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "จอนี้ใช้รูปแบบสีที่คุณต้องการไม่ได้ สลับเป็น 8-bit 4:2:0 แล้ว"
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "จอนี้กำลังสตรีมแบบ 8-bit 4:2:0"
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "ไม่สามารถสลับไปจอนี้แบบ 8-bit 4:2:0 ได้"
+
+msgid "Could not switch to this display."
+msgstr "ไม่สามารถสลับไปจอนี้ได้"
+
+msgid "Pending"
+msgstr "รอดำเนินการ"
+
+msgid "Applied"
+msgstr "ใช้แล้ว"
+
+msgid "Requested"
+msgstr "ร้องขอแล้ว"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "ทั้งสองอุปกรณ์ · HEVC 4:2:0 SDR เท่านั้น"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "เลือก 8-bit ก่อนเปลี่ยนตัวแปลงสัญญาณหรือ 4:4:4"
+
+msgid "Receive clipboard files"
+msgstr "รับไฟล์จากคลิปบอร์ด"
+
+msgid "Connected team members"
+msgstr "สมาชิกทีมที่เชื่อมต่ออยู่"
+
+msgid "This connection has no team context"
+msgstr "การเชื่อมต่อนี้ไม่มีบริบทของทีม"
+
+msgid "No other team members are connected"
+msgstr "ไม่มีสมาชิกทีมคนอื่นเชื่อมต่ออยู่"
+
+msgid " · Overview"
+msgstr " · ภาพรวม"
+
+msgid "Back"
+msgstr "กลับ"
+
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgid "Fit"
+msgstr "พอดี"
+
+msgid "Fit to view"
+msgstr "ปรับให้พอดีมุมมอง"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Close overview"
+msgstr "ปิดภาพรวม"
+
+msgid "Display"
+msgstr "จอแสดงผล"
+
+msgid " · Waiting"
+msgstr " · กำลังรอ"
+
+msgid " · View only"
+msgstr " · ดูอย่างเดียว"
+
+msgid " · Active"
+msgstr " · ใช้งานอยู่"
+
+msgid "Focus  ↗"
+msgstr "โฟกัส  ↗"
+
+msgid "Mute remote audio"
+msgstr "ปิดเสียงระยะไกล"
+
+msgid "Unmute remote audio"
+msgstr "เปิดเสียงระยะไกล"
+
+msgid "Hide stats"
+msgstr "ซ่อนสถิติ"
+
+msgid "Native resolution"
+msgstr "ความละเอียดดั้งเดิม"
+
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+msgid "Frame rate"
+msgstr "อัตราเฟรม"
+
+msgid "Displays"
+msgstr "จอแสดงผล"
+
+msgid " online"
+msgstr " ออนไลน์"
+
+msgid "Switch here · new window on the right"
+msgstr "สลับที่นี่ · หน้าต่างใหม่ทางขวา"
+
+msgid "Select a display in this window."
+msgstr "เลือกจอในหน้าต่างนี้"
+
+msgid "Monitor overview"
+msgstr "ภาพรวมจอภาพ"
+
+msgid "Add virtual display"
+msgstr "เพิ่มจอเสมือน"
+
+msgid "Add only"
+msgstr "เพิ่มอย่างเดียว"
+
+msgid "Add VDD in new window"
+msgstr "เพิ่ม VDD ในหน้าต่างใหม่"
+
+msgid "New window"
+msgstr "หน้าต่างใหม่"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "เลือก ID ของจอเสมือนที่เพิ่มโดยการเชื่อมต่อนี้"
+
+msgid "Remove virtual display"
+msgstr "ลบจอเสมือน"
+
+msgid "Refresh displays"
+msgstr "รีเฟรชจอแสดงผล"
+
+msgid "Extra display windows are available with Pro."
+msgstr "หน้าต่างแสดงผลเพิ่มเติมใช้ได้กับ Pro"
+
+msgid "Organization & contract"
+msgstr "องค์กรและสัญญา"
+
+msgid "Devices & team"
+msgstr "อุปกรณ์และทีม"
+
+msgid "My account"
+msgstr "บัญชีของฉัน"
+
+msgid "Find USB devices"
+msgstr "ค้นหาอุปกรณ์ USB"
+
+msgid "Exported on this PC"
+msgstr "ส่งออกบนพีซีเครื่องนี้"
+
+msgid "Not available yet"
+msgstr "ยังไม่พร้อมใช้งาน"
+
+msgid "Connected"
+msgstr "เชื่อมต่อแล้ว"
+
+msgid "Connecting"
+msgstr "กำลังเชื่อมต่อ"
+
+msgid "Connect"
+msgstr "เชื่อมต่อ"
+
+msgid "Disconnect USB device"
+msgstr "ตัดการเชื่อมต่ออุปกรณ์ USB"
+
+msgid "Organization"
+msgstr "องค์กร"
+
+msgid "My computers"
+msgstr "คอมพิวเตอร์ของฉัน"
+
+msgid "Team computers · members · roles"
+msgstr "คอมพิวเตอร์ของทีม · สมาชิก · บทบาท"
+
+msgid "Seats · plan · billing"
+msgstr "ที่นั่ง · แพ็กเกจ · การเรียกเก็บเงิน"
+
+msgid "Plan & billing"
+msgstr "แพ็กเกจและการเรียกเก็บเงิน"
+
+msgid "Available with Pro"
+msgstr "ใช้ได้กับ Pro"
+
+msgid "Multiple display windows"
+msgstr "หน้าต่างแสดงผลหลายบาน"
+
+msgid "4:4:4 color"
+msgstr "สี 4:4:4"
+
+msgid "Screen recording"
+msgstr "การบันทึกหน้าจอ"
+
+msgid "Explore Pro"
+msgstr "สำรวจ Pro"
+
+msgid "Available with Teams"
+msgstr "ใช้ได้กับ Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · การจัดการทีม"
+
+msgid "Contract support"
+msgstr "การสนับสนุนตามสัญญา"
+
+msgid "Deployment & support"
+msgstr "การปรับใช้และการสนับสนุน"
+
+msgid "Support is subject to your contract."
+msgstr "การสนับสนุนขึ้นอยู่กับสัญญาของคุณ"
+
+msgid "Send shortcut"
+msgstr "ส่งปุ่มลัด"
+
+msgid "Task Manager"
+msgstr "ตัวจัดการงาน"
+
+msgid "More tools"
+msgstr "เครื่องมือเพิ่มเติม"
+
+msgid "Show log"
+msgstr "แสดงบันทึก"
+
+msgid "Open captures folder"
+msgstr "เปิดโฟลเดอร์ภาพที่จับ"
+
+msgid "Video codec"
+msgstr "ตัวแปลงสัญญาณวิดีโอ"
+
+msgid "Statistics fields"
+msgstr "รายการสถิติ"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "Quick settings"
+msgstr "การตั้งค่าด่วน"
+
+msgid "2× interpolated"
+msgstr "แทรกเฟรม 2×"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgid "Native sends the display's original pixels."
+msgstr "ดั้งเดิมจะส่งพิกเซลเดิมของจอ"
+
+msgid "Bitrate limit"
+msgstr "ขีดจำกัดบิตเรต"
+
+msgid "Clipboard transfer rate"
+msgstr "อัตราถ่ายโอนคลิปบอร์ด"
+
+msgid "Video quality"
+msgstr "คุณภาพวิดีโอ"
+
+msgid "Bitrate"
+msgstr "บิตเรต"
+
+msgid "Input & audio"
+msgstr "อินพุตและเสียง"
+
+msgid "Mouse mode"
+msgstr "โหมดเมาส์"
+
+msgid "Absolute"
+msgstr "สัมบูรณ์"
+
+msgid "Relative"
+msgstr "สัมพัทธ์"
+
+msgid "Muted"
+msgstr "ปิดเสียงแล้ว"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Privacy mode"
+msgstr "โหมดความเป็นส่วนตัว"
+
+msgid "Hide host screen · local input allowed"
+msgstr "ซ่อนหน้าจอโฮสต์ · อนุญาตการป้อนในเครื่อง"
+
+msgid "Hide host screen · block local input"
+msgstr "ซ่อนหน้าจอโฮสต์ · บล็อกการป้อนในเครื่อง"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "ปลดล็อกในเครื่อง: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "การแชร์ไฟล์ผ่านคลิปบอร์ด"
+
+msgid "Send clipboard files"
+msgstr "ส่งไฟล์ในคลิปบอร์ด"
+
+msgid "File transfer list"
+msgstr "รายการถ่ายโอนไฟล์"
+
+msgid "File transfer rate"
+msgstr "อัตราถ่ายโอนไฟล์"
+
+msgid "Capture & statistics"
+msgstr "การจับภาพและสถิติ"
+
+msgid "Stop recording"
+msgstr "หยุดบันทึก"
+
+msgid "Record screen"
+msgstr "บันทึกหน้าจอ"
+
+msgid "Copy screen"
+msgstr "คัดลอกหน้าจอ"
+
+msgid "Capture screen"
+msgstr "จับภาพหน้าจอ"
+
+msgid "Hide statistics"
+msgstr "ซ่อนสถิติ"
+
+msgid "Show statistics"
+msgstr "แสดงสถิติ"
+
+msgid "More tools · statistics fields"
+msgstr "เครื่องมือเพิ่มเติม · รายการสถิติ"
+
+msgid "Fullscreen"
+msgstr "เต็มหน้าจอ"
+
+msgid "Disconnect"
+msgstr "ตัดการเชื่อมต่อ"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "ปิด"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count} จอ"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "ความละเอียดสูงกว่า 1080p อัตราเฟรมสูงกว่า 60 FPS และ 4:4:4 ต้องเป็นสมาชิก Pro"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "ไม่สามารถเปิดเบราว์เซอร์ได้ ลองกดปุ่มตรวจสอบความปลอดภัยอีกครั้ง"
+
+msgid "Could not open browser. URL: "
+msgstr "ไม่สามารถเปิดเบราว์เซอร์ได้ URL: "
+
+msgid "Connected computer"
+msgstr "คอมพิวเตอร์ที่เชื่อมต่อ"
+
+msgid "Terminal"
+msgstr "เทอร์มินัล"
+
+msgid "File explorer"
+msgstr "ตัวจัดการไฟล์"
+
+msgid "Remote automation"
+msgstr "การทำงานอัตโนมัติระยะไกล"
+
+msgid "Remote tools"
+msgstr "เครื่องมือระยะไกล"
+
+msgid "Default display"
+msgstr "จอเริ่มต้น"
+
+msgid "Display "
+msgstr "จอ "
+
+msgid " · Connected"
+msgstr " · เชื่อมต่อแล้ว"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "กำลังรอให้บริการโฮสต์ของ Windows ลงทะเบียนคอมพิวเตอร์เครื่องนี้"
+
+msgid "Could not save this computer's sharing setting."
+msgstr "ไม่สามารถบันทึกการตั้งค่าการแชร์ของคอมพิวเตอร์เครื่องนี้ได้"
+
+msgid "Could not save debug mode."
+msgstr "ไม่สามารถบันทึกโหมดดีบักได้"
+
+msgid "Could not save the app language. Please try again."
+msgstr "ไม่สามารถบันทึกภาษาของแอปได้ โปรดลองอีกครั้ง"
+
+msgid "Auto (account)"
+msgstr "อัตโนมัติ (ตามบัญชี)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "ปุ่มลัดของโฮสต์ใช้ไม่ได้ ใช้หยุดแชร์เพื่อยุติการเชื่อมต่อระยะไกลขาเข้า"
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "ปุ่มลัดของโฮสต์ใช้ไม่ได้ ลองชุดปุ่มอื่นหรือตรวจสอบสิทธิ์ของระบบ"
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "ไม่สามารถเริ่มจับปุ่มลัดได้ โปรดลองอีกครั้ง"
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "กำลังถ่ายโอนไฟล์อยู่แล้ว ลองอีกครั้งเมื่อเสร็จสิ้น"
+
+msgid "Failed stage: "
+msgstr "ขั้นตอนที่ล้มเหลว: "
+
+msgid "Reason: "
+msgstr "สาเหตุ: "
+
+msgid "The process did not report a detailed reason."
+msgstr "โพรเซสไม่ได้รายงานสาเหตุโดยละเอียด"
+
+msgid "Next step: "
+msgstr "ขั้นตอนถัดไป: "
+
+msgid "Error code: "
+msgstr "รหัสข้อผิดพลาด: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "คอมพิวเตอร์เครื่องนี้อยู่ในโหมดโฮสต์เท่านั้น เนื่องจากไม่มีการใช้งานระยะไกลขาออกเกิน 30 วัน ลงชื่อเข้าใช้ที่นี่อีกครั้งเพื่อเชื่อมต่อกับคอมพิวเตอร์เครื่องอื่น การเชื่อมต่อขาเข้ายังใช้งานได้"
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "ไม่สามารถเปิดโฟลเดอร์การบันทึกได้: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "การตั้งค่าระยะไกลไม่ถูกต้อง"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "ไม่สามารถส่งการเปลี่ยนการตั้งค่าไปยังหน้าต่างระยะไกลบางบานได้"
+
+msgid "Remote window settings match: {counts}"
+msgstr "การตั้งค่าหน้าต่างระยะไกลตรงกัน: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "การตั้งค่าหน้าต่างระยะไกลถูกปฏิเสธ: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "ไม่สามารถยืนยันได้ว่าบิตเรตของหน้าต่างระยะไกลถูกใช้หรือไม่: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "โฮสต์ใช้ขีดจำกัดบิตเรตที่ต่างออกไป: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "กำลังยืนยันการตั้งค่าหน้าต่างระยะไกล: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "การตั้งค่าหน้าต่างระยะไกลตรงกัน: {counts} — หน้าต่างที่ไม่ตรงกันกำลังรอ ถูกปฏิเสธ หรือต้องเชื่อมต่อใหม่ แถบเครื่องมือแต่ละบานแสดงค่าปัจจุบัน"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "การเชื่อมต่อจอคู่ใช้ได้กับแพ็กเกจ Pro ขึ้นไป"
+
+msgid "Could not read network adapters."
+msgstr "ไม่สามารถอ่านอะแดปเตอร์เครือข่ายได้"
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "ต้องมีสิทธิ์ผู้ดูแลระบบ ลองกดอนุญาตอีกครั้ง"
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "การเปิดเครื่องระยะไกลพร้อมแล้ว · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "อาจต้องเปิด Wake on LAN / PCIe wake ใน BIOS/UEFI ด้วย"
+
+msgid "Install link sent to your account email."
+msgstr "ส่งลิงก์ติดตั้งไปยังอีเมลบัญชีของคุณแล้ว"
+
+msgid "Could not send the install link. Try again later."
+msgstr "ไม่สามารถส่งลิงก์ติดตั้งได้ ลองอีกครั้งภายหลัง"
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "ไม่สามารถบันทึกตัวเลือกของคุณได้ ยังไม่ได้เปิดการรายงาน โปรดลองอีกครั้ง"
+
+msgid "Could not open browser: {url}"
+msgstr "ไม่สามารถเปิดเบราว์เซอร์ได้: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "อนุญาตการช่วยการเข้าถึงให้ AirDesk ในการตั้งค่าของ macOS เพื่อใช้ปุ่มลัดของโฮสต์"
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "ปุ่มลัดของโฮสต์บน macOS รองรับปุ่มฟังก์ชัน F1 ถึง F20"
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "ไม่สามารถลงทะเบียนปุ่มลัดของโฮสต์ได้ ตรวจสอบสิทธิ์ของระบบปฏิบัติการแล้วลองอีกครั้ง"
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "ปุ่มลัดนี้ถูกใช้อยู่แล้ว เลือกชุดปุ่มอื่น"
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "ระบบปฏิบัติการสงวนปุ่มลัดนี้ไว้ เลือกชุดปุ่มอื่น"
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "ไม่สามารถบันทึกการตั้งค่าปุ่มลัดได้ โปรดลองอีกครั้ง"
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "ใส่ Ctrl, Alt หรือ Meta ร่วมกับปุ่มด้วย"
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "ไม่สามารถใช้ปุ่มลัดนี้ได้ เลือกชุดปุ่มอื่น"
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "การล้างหน้าจอก่อนหน้าค้างอยู่ การเชื่อมต่อหน้าจอใหม่ใช้ไม่ได้ชั่วคราว เซสชันอินพุตและเทอร์มินัลยังใช้ได้"
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "ไม่สามารถดำเนินการให้เสร็จได้ ตรวจสอบการเชื่อมต่อและสิทธิ์ของระบบ แล้วลองอีกครั้ง"
+
+msgid "Authenticated user"
+msgstr "ผู้ใช้ที่ยืนยันตัวตนแล้ว"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · การเชื่อมต่อระยะไกล"
+
+msgid "AirDesk remote access has started."
+msgstr "เริ่มการเข้าถึงระยะไกลของ AirDesk แล้ว"
+
+msgid "A remote connection has started."
+msgstr "เริ่มการเชื่อมต่อระยะไกลแล้ว"
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "กด {shortcut} บนพีซีเครื่องนี้เพื่อยุติการเชื่อมต่อระยะไกลทั้งหมด"
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "คอมพิวเตอร์: {computer}\nผู้ใช้: {account}"
+
+msgid "Dismiss"
+msgstr "ปิด"
+
+msgid "Restart"
+msgstr "เริ่มใหม่"
+
+msgid "Start when the computer starts"
+msgstr "เริ่มเมื่อคอมพิวเตอร์เริ่มทำงาน"
+
+msgid "Quit"
+msgstr "ออก"
+
+msgid "Turn off host service"
+msgstr "ปิดบริการโฮสต์"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — โฮสต์ทำงานอยู่"
+
+msgid "Choose up to 16 files per send."
+msgstr "เลือกได้สูงสุด 16 ไฟล์ต่อการส่ง"
+
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "ใช้ชื่อที่ถูกต้องที่ไม่มี / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "เปิดโฟลเดอร์ก่อน"
+
+msgid "There is nothing to send here."
+msgstr "ไม่มีอะไรให้ส่งที่นี่"
+
+msgid "Created"
+msgstr "สร้างแล้ว"
+
+msgid "Renamed"
+msgstr "เปลี่ยนชื่อแล้ว"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "ไม่สามารถโหลดตำแหน่งนี้ได้ ตรวจสอบเส้นทางและสิทธิ์ของโฮสต์"
+
+msgid "Preparing files…"
+msgstr "กำลังเตรียมไฟล์…"
+
+msgid "Preparing download…"
+msgstr "กำลังเตรียมดาวน์โหลด…"
+
+msgid "Downloading…"
+msgstr "กำลังดาวน์โหลด…"
+
+msgid "File sent"
+msgstr "ส่งไฟล์แล้ว"
+
+msgid "Transfer skipped"
+msgstr "ข้ามการถ่ายโอนแล้ว"
+
+msgid "The source and destination are the same item."
+msgstr "ต้นทางและปลายทางเป็นรายการเดียวกัน"
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "ข้อมูลเมตาของโฟลเดอร์เกิน 16 MiB ส่งเป็นกลุ่มที่เล็กลง"
+
+msgid "There is not enough free space at the destination."
+msgstr "ปลายทางมีพื้นที่ว่างไม่พอ"
+
+msgid "Available space unknown"
+msgstr "ไม่ทราบพื้นที่ว่าง"
+
+msgid "free"
+msgstr "ว่าง"
+
+msgid "Download complete"
+msgstr "ดาวน์โหลดเสร็จสิ้น"
+
+msgid "Cancelling…"
+msgstr "กำลังยกเลิก…"
+
+msgid "Transfer cancelled"
+msgstr "ยกเลิกการถ่ายโอนแล้ว"
+
+msgid "Connection ended"
+msgstr "การเชื่อมต่อสิ้นสุดแล้ว"
+
+msgid "Folder"
+msgstr "โฟลเดอร์"
+
+msgid "File"
+msgstr "ไฟล์"
+
+msgid "Quick access"
+msgstr "การเข้าถึงด่วน"
+
+msgid "Use a shorter file name filter."
+msgstr "ใช้ตัวกรองชื่อไฟล์ที่สั้นกว่า"
+
+msgid "Home"
+msgstr "หน้าแรก"
+
+msgid "Desktop"
+msgstr "เดสก์ท็อป"
+
+msgid "Documents"
+msgstr "เอกสาร"
+
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+msgid "Music"
+msgstr "เพลง"
+
+msgid "Videos"
+msgstr "วิดีโอ"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "มีไฟล์ชื่อนี้อยู่แล้ว เลือกชื่ออื่น"
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "เข้าถึงไฟล์ไม่ได้ ตรวจสอบสิทธิ์ของโฮสต์แล้วเปิดเซสชันใหม่"
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "ถูกปฏิเสธการเข้าถึงโฟลเดอร์นี้ อนุญาตการเข้าถึงไฟล์บนโฮสต์แล้วลองอีกครั้ง"
+
+msgid "The source changed during transfer. Send it again."
+msgstr "ต้นทางเปลี่ยนแปลงระหว่างการถ่ายโอน ส่งอีกครั้ง"
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "อัปเดต AirDesk บนทั้งสองอุปกรณ์เพื่อตรวจสอบการถ่ายโอนไฟล์"
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "การตรวจสอบไฟล์ล้มเหลว ปลายทางไม่ได้ถูกแทนที่ โปรดลองอีกครั้ง"
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "ไม่สามารถอ่านไฟล์เพื่อตรวจสอบได้ ตรวจสอบสิทธิ์เข้าถึงแล้วลองอีกครั้ง"
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "โฮสต์ไม่ได้ยืนยันการเข้าถึงไฟล์ อัปเดตคอมพิวเตอร์ทั้งสองเครื่องและตรวจสอบสิทธิ์ของโฮสต์"
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "ไม่รองรับลิงก์สัญลักษณ์ เลือกโฟลเดอร์ต้นฉบับ"
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "การถ่ายโอนไฟล์ล้มเหลว ตรวจสอบตำแหน่ง สิทธิ์ และพื้นที่ว่าง"
+
+msgid "Original preserved at: {detail}"
+msgstr "ต้นฉบับถูกเก็บไว้ที่: {detail}"
+
+msgid "Sending {name}"
+msgstr "กำลังส่ง {name}"
+
+msgid "Attention"
+msgstr "ต้องตรวจสอบ"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "อินพุตเกิน 16 KiB และไม่ได้ส่ง"
+
+msgid "Closing"
+msgstr "กำลังปิด"
+
+msgid "Unable to initialize the terminal window."
+msgstr "ไม่สามารถเริ่มต้นหน้าต่างเทอร์มินัลได้"
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "อินพุตไม่ได้เข้าคิว ปิดแล้วเปิดเซสชันใหม่"
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "ไม่สามารถส่งขนาดเทอร์มินัลได้ ปิดแล้วเปิดเซสชันใหม่"
+
+msgid "Unable to send terminal response."
+msgstr "ไม่สามารถส่งการตอบกลับของเทอร์มินัลได้"
+
+msgid "Unable to process terminal output."
+msgstr "ไม่สามารถประมวลผลผลลัพธ์ของเทอร์มินัลได้"
+
+msgid "Too many terminal responses."
+msgstr "การตอบกลับของเทอร์มินัลมากเกินไป"
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "เปิดใช้เทอร์มินัลระยะไกลในการตั้งค่าโฮสต์"
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "การเชื่อมต่อนี้ไม่ได้รับอนุญาตให้เข้าถึงเทอร์มินัลระยะไกล"
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "โฮสต์ปิดใช้เทอร์มินัลระยะไกลแล้ว ตรวจสอบการตั้งค่าของโฮสต์"
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "เทอร์มินัลของโฮสต์สิ้นสุดแล้ว ปิดแล้วเปิดหน้าต่างนี้ใหม่"
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "อินพุตอาจส่งไปถึงบางส่วน ตรวจสอบผลลัพธ์แล้วเปิดเซสชันใหม่ อย่าส่งคำสั่งซ้ำโดยไม่ตรวจสอบ"
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "เทอร์มินัลผิดพลาด ปิดแล้วเปิดเซสชันใหม่"
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "ผลลัพธ์ของเทอร์มินัลสูญหาย ปิดแล้วเปิดเซสชันใหม่"
+
+msgid "Terminal resize could not be confirmed."
+msgstr "ไม่สามารถยืนยันการปรับขนาดเทอร์มินัลได้"
+
+msgid "Connection ended."
+msgstr "การเชื่อมต่อสิ้นสุดแล้ว"
+
+msgid "Terminal closed."
+msgstr "ปิดเทอร์มินัลแล้ว"
+
+msgid "Terminal communication error."
+msgstr "การสื่อสารกับเทอร์มินัลผิดพลาด"
+
+msgid "Terminal connection was lost."
+msgstr "การเชื่อมต่อเทอร์มินัลขาดหาย"
+
+msgid "Switch windows"
+msgstr "สลับหน้าต่าง"
+
+msgid "Privacy"
+msgstr "ความเป็นส่วนตัว"
+
+msgid "Two-way file transfer rate"
+msgstr "อัตราถ่ายโอนไฟล์สองทาง"
+
+msgid "Toolbar command"
+msgstr "คำสั่งแถบเครื่องมือ"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "ไม่สามารถยืนยันสถานะฉากบังความเป็นส่วนตัวได้ ลองปิดอีกครั้ง"
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "เปิดความเป็นส่วนตัว: ซ่อนหน้าจอโฮสต์อยู่ อนุญาตการป้อนในเครื่อง"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "ปิดความเป็นส่วนตัว: คืนค่าหน้าจอโฮสต์แล้ว"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "เปิดความเป็นส่วนตัว: ป้องกันหน้าจอโฮสต์และการป้อนในเครื่องอยู่"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "ปิดความเป็นส่วนตัว: คืนค่าหน้าจอและการป้อนข้อมูลของโฮสต์แล้ว"
+
+msgid "{action} applied"
+msgstr "ใช้ {action} แล้ว"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: ส่งคำขอไปยังบริการ Windows แล้ว"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "การเชื่อมต่อระยะไกลอื่นกำลังใช้โหมดความเป็นส่วนตัวหรือกำลังปลดอยู่"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: คำสั่งก่อนหน้ายังประมวลผลอยู่ ลองอีกครั้งในอีกสักครู่"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "โหมดความเป็นส่วนตัวใช้ได้กับบัญชี Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: โฮสต์ไม่รองรับในสภาพแวดล้อมปัจจุบัน"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ล้มเหลว: ตรวจสอบ AirdeskService ของโฮสต์และนโยบาย software SAS ของ Windows ที่อนุญาต Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: ใช้บนโฮสต์ไม่สำเร็จ (ตรวจสอบบันทึกของโฮสต์)"
+
+msgid "Privacy mode is on"
+msgstr "เปิดโหมดความเป็นส่วนตัวอยู่"
+
+msgid "Privacy mode is off"
+msgstr "ปิดโหมดความเป็นส่วนตัวอยู่"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ส่งคำสั่งไม่สำเร็จ"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: กำลังรอโฮสต์"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: โฮสต์ไม่ตอบสนอง ตรวจสอบการอัปเดต/การเชื่อมต่อของโฮสต์ (ยังไม่ยืนยันว่าใช้แล้ว)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "ไม่สามารถใช้โหมดแสดงผลที่บันทึกไว้ได้ กำลังเปิดจอในโหมดปัจจุบัน"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "การเปลี่ยนโหมดแสดงผลของโฮสต์ล้มเหลว: ตรวจสอบความละเอียดและอัตรารีเฟรชที่รองรับ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "บนเส้นทางอินเทอร์เน็ต สตรีมอยู่ที่ {fps} FPS และแสดงที่ 240 FPS ด้วยการแทรกเฟรม 2x"
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ใช้ได้เฉพาะการเชื่อมต่อเครือข่ายท้องถิ่น (LAN) กำลังสตรีมที่ {fps} FPS"
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "จอนี้ทำงานที่ {hz} Hz กำลังสตรีมที่ {fps} FPS"
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "การสลับจอไม่มีการตอบกลับ จึงยกเลิกการเปลี่ยนความละเอียด โปรดเลือกอีกครั้ง"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "เลือกสี 8-bit และรอการยืนยันก่อนเปลี่ยนตัวแปลงสัญญาณ, 4:4:4 หรือตัวถอดรหัส"
+
+msgid "The software decoder is not available with this renderer"
+msgstr "ตัวถอดรหัสซอฟต์แวร์ใช้กับตัวเรนเดอร์นี้ไม่ได้"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "การเปลี่ยนตัวเรนเดอร์จะมีผลหลังเชื่อมต่อใหม่"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "การเปลี่ยนตัวเรนเดอร์ {renderer} จะมีผลหลังเชื่อมต่อใหม่"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "การเข้ารหัสด้วยฮาร์ดแวร์ใช้ไม่ได้ จึงสลับไปเข้ารหัสด้วย CPU"
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "ไม่สามารถเปิดใช้จอเสมือนได้ เลือกเพิ่มจอแสดงผลในการตั้งค่า > จอแสดงผล"
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "ไม่ได้ติดตั้ง AirDeskVDD บนคอมพิวเตอร์ระยะไกล กำลังแสดงหน้าจอด้วยการจับภาพแบบ GDI"
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD บนคอมพิวเตอร์ระยะไกลใช้ไม่ได้ กำลังแสดงหน้าจอด้วยการจับภาพแบบ GDI"
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "ไม่ได้ติดตั้ง AirDeskVDD บนคอมพิวเตอร์ระยะไกล"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "คอมพิวเตอร์ระยะไกลไม่รองรับจอเสมือน"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "ไม่สามารถเปลี่ยนจอเสมือนบนคอมพิวเตอร์ระยะไกลได้"
+
+msgid "Relative mouse mode"
+msgstr "โหมดเมาส์แบบสัมพัทธ์"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: สลับเป็นโหมดสัมบูรณ์"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (ใช้ไม่ได้)"
+
+msgid "Custom {size}"
+msgstr "กำหนดเอง {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgid "Default"
+msgstr "ค่าเริ่มต้น"
+
+msgid "Display {index}"
+msgstr "จอ {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "กำลังส่งคลิปบอร์ด... {percent}%"
+
+msgid "No video signal"
+msgstr "ไม่มีสัญญาณวิดีโอ"
+
+msgid "Unlimited"
+msgstr "ไม่จำกัด"
+
+msgid "Connecting..."
+msgstr "กำลังเชื่อมต่อ..."
+
+msgid "Host blocked this screen"
+msgstr "โฮสต์บล็อกหน้าจอนี้"
+
+msgid "The current capture path does not support local privacy"
+msgstr "เส้นทางจับภาพปัจจุบันไม่รองรับความเป็นส่วนตัวในเครื่อง"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "กำลังปลดโหมดความเป็นส่วนตัว ลองอีกครั้งในอีกสักครู่"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "การใช้โหมดความเป็นส่วนตัวหมดเวลาหรือถูกยกเลิก"
+
+msgid "Unsupported file name: {detail}"
+msgstr "ชื่อไฟล์ที่ไม่รองรับ: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "ไม่สามารถสร้างตัวระบุการถ่ายโอนได้"
+
+msgid "File transfer encryption is not supported"
+msgstr "ไม่รองรับการเข้ารหัสลับการถ่ายโอนไฟล์"
+
+msgid "SHA-256 initialization failed"
+msgstr "เริ่มต้น SHA-256 ไม่สำเร็จ"
+
+msgid "SHA-256 is not supported"
+msgstr "ไม่รองรับ SHA-256"
+
+msgid "SHA-256 calculation failed"
+msgstr "คำนวณ SHA-256 ไม่สำเร็จ"
+
+msgid "Not a valid absolute file path"
+msgstr "ไม่ใช่เส้นทางไฟล์แบบสัมบูรณ์ที่ถูกต้อง"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "ถ่ายโอนลิงก์สัญลักษณ์และโฟลเดอร์ที่ลิงก์ไม่ได้"
+
+msgid "Could not read the file"
+msgstr "ไม่สามารถอ่านไฟล์ได้"
+
+msgid "The file changed during the transfer"
+msgstr "ไฟล์เปลี่ยนแปลงระหว่างการถ่ายโอน"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "การถ่ายโอนเดียวกันกำลังดำเนินอยู่บนการเชื่อมต่ออื่น"
+
+msgid "The file list is too large or empty"
+msgstr "รายการไฟล์ใหญ่เกินไปหรือว่างเปล่า"
+
+msgid "Invalid file size"
+msgstr "ขนาดไฟล์ไม่ถูกต้อง"
+
+msgid "The file is too large"
+msgstr "ไฟล์ใหญ่เกินไป"
+
+msgid "Invalid file information"
+msgstr "ข้อมูลไฟล์ไม่ถูกต้อง"
+
+msgid "The total file size is too large"
+msgstr "ขนาดไฟล์รวมใหญ่เกินไป"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "ชื่อไฟล์ซ้ำ หรือชื่อต่างกันเฉพาะตัวพิมพ์เล็กใหญ่"
+
+msgid "Invalid folder structure"
+msgstr "โครงสร้างโฟลเดอร์ไม่ถูกต้อง"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "การเชื่อมต่อถูกปิดหรือไม่อนุญาตให้ถ่ายโอนไฟล์"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "ยกเลิกการถ่ายโอนไฟล์แล้ว ส่งอีกครั้งเพื่อทำต่อ"
+
+msgid "Could not create a file transfer packet"
+msgstr "ไม่สามารถสร้างแพ็กเก็ตถ่ายโอนไฟล์ได้"
+
+msgid "No file transfer path is available"
+msgstr "ไม่มีเส้นทางสำหรับถ่ายโอนไฟล์"
+
+msgid "The file transfer path is not responding"
+msgstr "เส้นทางถ่ายโอนไฟล์ไม่ตอบสนอง"
+
+msgid "File reception cancelled"
+msgstr "ยกเลิกการรับไฟล์แล้ว"
+
+msgid "The other PC could not save the file"
+msgstr "พีซีอีกเครื่องไม่สามารถบันทึกไฟล์ได้"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "หยุดรอให้พีซีอีกเครื่องยืนยันการรับแล้ว ส่งอีกครั้งเพื่อทำต่อ"
+
+msgid "Could not save the received file to disk"
+msgstr "ไม่สามารถบันทึกไฟล์ที่ได้รับลงดิสก์ได้"
+
+msgid "The file list is nested too deeply"
+msgstr "รายการไฟล์ซ้อนกันหลายชั้นเกินไป"
+
+msgid "Invalid recovery identifier"
+msgstr "ตัวระบุการกู้คืนไม่ถูกต้อง"
+
+msgid "The saved transfer information does not match"
+msgstr "ข้อมูลการถ่ายโอนที่บันทึกไว้ไม่ตรงกัน"
+
+msgid "Could not save the resume information"
+msgstr "ไม่สามารถบันทึกข้อมูลสำหรับทำต่อได้"
+
+msgid "Invalid partial file"
+msgstr "ไฟล์บางส่วนไม่ถูกต้อง"
+
+msgid "Invalid file index"
+msgstr "ดัชนีไฟล์ไม่ถูกต้อง"
+
+msgid "The file receive position does not match"
+msgstr "ตำแหน่งรับไฟล์ไม่ตรงกัน"
+
+msgid "Could not open the partial file"
+msgstr "ไม่สามารถเปิดไฟล์บางส่วนได้"
+
+msgid "Could not save the received file"
+msgstr "ไม่สามารถบันทึกไฟล์ที่ได้รับได้"
+
+msgid "Could not save an empty file"
+msgstr "ไม่สามารถบันทึกไฟล์ว่างได้"
+
+msgid "The file did not arrive completely"
+msgstr "ไฟล์มาไม่ครบ"
+
+msgid "File verification failed. Send again to recover"
+msgstr "การตรวจสอบไฟล์ล้มเหลว ส่งอีกครั้งเพื่อกู้คืน"
+
+msgid "The file list has not been verified yet"
+msgstr "ยังไม่ได้ตรวจสอบรายการไฟล์"
+
+msgid "Some files are incomplete"
+msgstr "บางไฟล์ไม่สมบูรณ์"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "บนพีซีเครื่องนี้มีไฟล์ที่ชื่อตรงกันอยู่แล้ว"
+
+msgid "Could not create the received folder"
+msgstr "ไม่สามารถสร้างโฟลเดอร์ที่ได้รับได้"
+
+msgid "Could not publish the received file"
+msgstr "ไม่สามารถเผยแพร่ไฟล์ที่ได้รับได้"
+
+msgid "Could not deliver the received files"
+msgstr "ไม่สามารถส่งมอบไฟล์ที่ได้รับได้"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "ไม่สามารถวางไฟล์ที่ได้รับลงคลิปบอร์ดได้"
+
+msgid "Another file transfer is in progress"
+msgstr "กำลังมีการถ่ายโอนไฟล์อื่นอยู่"
+
+msgid "The file list size or order is invalid"
+msgstr "ขนาดหรือลำดับของรายการไฟล์ไม่ถูกต้อง"
+
+msgid "Duplicate file list"
+msgstr "รายการไฟล์ซ้ำ"
+
+msgid "Invalid restart request"
+msgstr "คำขอเริ่มใหม่ไม่ถูกต้อง"
+
+msgid "Could not reset the partial file"
+msgstr "ไม่สามารถรีเซ็ตไฟล์บางส่วนได้"
+
+msgid "Invalid save confirmation position"
+msgstr "ตำแหน่งยืนยันการบันทึกไม่ถูกต้อง"
+
+msgid "Unsupported file transfer request"
+msgstr "คำขอถ่ายโอนไฟล์ที่ไม่รองรับ"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "คิวรับไฟล์เต็ม ส่งอีกครั้งเพื่อทำต่อ"
+
+msgid "Could not save the recovery identifier"
+msgstr "ไม่สามารถบันทึกตัวระบุการกู้คืนได้"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "ตัวระบุการกู้คืนที่บันทึกไว้ไม่ถูกต้อง"
+
+msgid "A file transfer is already in progress"
+msgstr "กำลังถ่ายโอนไฟล์อยู่แล้ว"
+
+msgid "The file list is too large"
+msgstr "รายการไฟล์ใหญ่เกินไป"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "ถ่ายโอนได้เฉพาะไฟล์และโฟลเดอร์ปกติ"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "ถ่ายโอนไฟล์และโฟลเดอร์ได้สูงสุด 10,000 รายการ"
+
+msgid "The source folder path changed"
+msgstr "เส้นทางโฟลเดอร์ต้นทางเปลี่ยนไป"
+
+msgid "Unsupported source name"
+msgstr "ชื่อต้นทางที่ไม่รองรับ"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "พีซีอีกเครื่องรายงานตำแหน่งทำต่อที่ไม่ถูกต้อง"
+
+msgid "Could not open the file to send"
+msgstr "ไม่สามารถเปิดไฟล์ที่จะส่งได้"
+
+msgid "Invalid save confirmation response"
+msgstr "การตอบกลับยืนยันการบันทึกไม่ถูกต้อง"
+
+msgid "File transfer cancelled"
+msgstr "ยกเลิกการถ่ายโอนไฟล์แล้ว"
+
+msgid "Invalid file save confirmation response"
+msgstr "การตอบกลับยืนยันการบันทึกไฟล์ไม่ถูกต้อง"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "อัปเดตแอปบนพีซีทั้งสองเครื่องเป็นเวอร์ชันล่าสุดเพื่อถ่ายโอนโฟลเดอร์"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "มีไฟล์มากกว่า 10 ไฟล์ แนะนำให้บีบอัดเป็น ZIP ก่อนส่ง ที่เลือกไว้: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "บันทึกไฟล์/โฟลเดอร์แล้ว {count} รายการ · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "กำลังส่งไฟล์…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "ส่งไฟล์แล้ว ฝั่งตรงข้ามรุ่นเก่าอาจไม่ยืนยันการบันทึก · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "ไม่ได้เริ่มถ่ายโอนไฟล์ ตรวจสอบว่าคัดลอกไฟล์บนโฮสต์แล้ว"
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "ไม่พบไฟล์ คัดลอกไฟล์บนโฮสต์แล้วลองอีกครั้ง"
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "ไม่สามารถอ่านคลิปบอร์ดของโฮสต์ได้ คัดลอกไฟล์อีกครั้งแล้วลองใหม่"
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "โฮสต์เข้าถึงไฟล์ที่คัดลอกไม่ได้ ตรวจสอบสิทธิ์ของไฟล์"
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "เลือกไฟล์หรือโฟลเดอร์ได้สูงสุด 256 รายการต่อการถ่ายโอน"
+
+msgid "Sign in on the host and try again."
+msgstr "ลงชื่อเข้าใช้บนโฮสต์แล้วลองอีกครั้ง"
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "โฮสต์ไม่สามารถเริ่มถ่ายโอนไฟล์ได้ ลองอีกครั้ง"
+
+msgid "Requested clipboard files from the host"
+msgstr "ขอไฟล์จากคลิปบอร์ดของโฮสต์แล้ว"
+
+msgid "Could not request clipboard files"
+msgstr "ไม่สามารถขอไฟล์จากคลิปบอร์ดได้"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "ส่งคลิปบอร์ดได้เฉพาะไปยังพีซีระยะไกลที่เชื่อมต่ออยู่"
+
+msgid "The file transfer connection was closed"
+msgstr "การเชื่อมต่อถ่ายโอนไฟล์ถูกปิด"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "พีซีอีกเครื่องไม่รองรับการถ่ายโอนโฟลเดอร์ เลือกส่งเป็น ZIP"
+
+msgid "Files received. Ready to paste"
+msgstr "ได้รับไฟล์แล้ว พร้อมวาง"
+
+msgid "Verifying received files…"
+msgstr "กำลังตรวจสอบไฟล์ที่ได้รับ…"
+
+msgid "Receiving files…"
+msgstr "กำลังรับไฟล์…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "กำลังยืนยันการบันทึกบนพีซีระยะไกล… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "เปิดโฟลเดอร์"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "การบันทึกหน้าจอต้องใช้ Pro ขึ้นไป"
+
+msgid "Timed out checking the privacy connection"
+msgstr "หมดเวลาตรวจสอบการเชื่อมต่อความเป็นส่วนตัว"
+
+msgid "Privacy mode was turned off locally"
+msgstr "โหมดความเป็นส่วนตัวถูกปิดจากในเครื่อง"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "ไม่สามารถใช้ฉากบังความเป็นส่วนตัวได้ ข้อผิดพลาด Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "ไม่สามารถยืนยันได้ว่าฉากบังความเป็นส่วนตัวถูกนำออกแล้ว"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "ไม่สามารถยืนยันได้ว่าฉากบังความเป็นส่วนตัวถูกนำออกแล้ว: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "โหมดความเป็นส่วนตัวใช้ได้เมื่อแชร์ผ่านบริการ Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "ระบบปฏิบัติการของโฮสต์นี้ไม่รองรับความเป็นส่วนตัวของหน้าจอในเครื่อง"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "การเชื่อมต่อความเป็นส่วนตัวหมดอายุ จึงนำฉากบังออกแล้ว"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "ปิดความเป็นส่วนตัวแล้ว เนื่องจากไม่สามารถยกเว้นฉากบังออกจากการจับภาพได้"
+
+msgid "No monitor is available for the screen cover"
+msgstr "ไม่มีจอภาพสำหรับฉากบัง"
+
+msgid "Could not create the screen cover window"
+msgstr "ไม่สามารถสร้างหน้าต่างฉากบังได้"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "เซสชันการเข้าสู่ระบบเปลี่ยนไป จึงนำฉากบังออกแล้ว"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "การกำหนดค่าจอภาพเปลี่ยนไป จึงนำฉากบังออกแล้ว"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "โหมดความเป็นส่วนตัวของ AirDesk\nซ่อนเฉพาะหน้าจอ · แป้นพิมพ์และเมาส์ยังใช้ได้\nวิธีปิด: ปิดโหมดความเป็นส่วนตัวในแถบเครื่องมือระยะไกล"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del ใช้ได้เฉพาะโฮสต์ที่ AirdeskService เป็นเจ้าของ"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: นโยบาย software SAS ของ Windows ต้องอนุญาต Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del รองรับเฉพาะโฮสต์แบบบริการ Windows"
+
+msgid "Allow remote file access"
+msgstr "อนุญาตการเข้าถึงไฟล์ระยะไกล"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk เข้าถึง {folders} ไม่ได้ อนุญาตโฟลเดอร์เหล่านี้ในการตั้งค่าระบบ → ความเป็นส่วนตัวและความปลอดภัย → ไฟล์และโฟลเดอร์ การเข้าถึงเทอร์มินัลยังเปิดอยู่ การเรียกดูไฟล์และคำสั่งใช้ได้เฉพาะตำแหน่งที่คุณอนุญาต การเข้าถึงดิสก์เต็มรูปแบบเป็นตัวเลือกสำหรับตำแหน่งที่ได้รับการป้องกันอื่น และคุณต้องเปิดเองในการตั้งค่าระบบ"
+
+msgid "Files & Folders settings"
+msgstr "การตั้งค่าไฟล์และโฟลเดอร์"
+
+msgid "Later"
+msgstr "ภายหลัง"
+
+msgid "Full Disk Access settings"
+msgstr "การตั้งค่าการเข้าถึงดิสก์เต็มรูปแบบ"
+
+msgid "Permission needed for file transfer"
+msgstr "ต้องได้รับสิทธิ์สำหรับการถ่ายโอนไฟล์"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk ส่งและรับไฟล์ผ่านโฟลเดอร์ดาวน์โหลดของคุณ (Downloads/AirDesk) อนุญาตโฟลเดอร์ดาวน์โหลดให้ AirDesk ในการตั้งค่าระบบ → ความเป็นส่วนตัวและความปลอดภัย → ไฟล์และโฟลเดอร์"
+
+msgid "Open settings"
+msgstr "เปิดการตั้งค่า"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "รายงานรหัสนี้ ขั้นตอนที่ล้มเหลว และสาเหตุโดยละเอียด"
+
+msgid "Check your sign-in details and sign in again."
+msgstr "ตรวจสอบรายละเอียดการลงชื่อเข้าใช้แล้วลงชื่อเข้าใช้อีกครั้ง"
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "ตรวจสอบการตั้งค่าการเข้าถึง ระดับ และการอนุมัติของโฮสต์กับเจ้าของ"
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "ตรวจสอบการตอบกลับของ API และการเชื่อมต่อกับเซิร์ฟเวอร์ AirDesk แล้วลองอีกครั้ง"
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "รีเฟรชรายการคอมพิวเตอร์และตรวจสอบว่าโฮสต์ออนไลน์และกำลังแชร์"
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "ขอให้เจ้าของโฮสต์ตรวจสอบคำขอเชื่อมต่อแล้วลองอีกครั้ง"
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "ลองอีกครั้งขณะเจ้าของโฮสต์พร้อมอนุมัติคำขอ"
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "บันทึกสาเหตุการตอบกลับและตรวจสอบว่าเวอร์ชันแอปและเซิร์ฟเวอร์เข้ากันได้"
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "เปิดลิงก์ยืนยันในอีเมลบนคอมพิวเตอร์เครื่องนี้โดยใช้เครือข่ายเดิม แล้วลงชื่อเข้าใช้อีกครั้ง ลิงก์ใช้ได้ 15 นาที"
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "ไม่สามารถส่งอีเมลยืนยันได้ รอสักครู่แล้วลงชื่อเข้าใช้อีกครั้ง"
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "ลงชื่อเข้าใช้อีกครั้งบนคอมพิวเตอร์เครื่องนี้เพื่อเชื่อมต่อกับคอมพิวเตอร์อื่น การเชื่อมต่อขาเข้ายังใช้งานได้"
+
+msgid "Your login has expired. Please sign in again."
+msgstr "การเข้าสู่ระบบของคุณหมดอายุ โปรดลงชื่อเข้าใช้อีกครั้ง"
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "ตรวจสอบวันที่และเวลาของคอมพิวเตอร์เครื่องนี้ ซิงค์นาฬิการะบบ แล้วลองอีกครั้ง"
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "ตรวจสอบการค้นหาใน LAN และผลการสังเกต STUN/NAT บนพีซีทั้งสองเครื่อง ความล้มเหลวของ STUN เพียงอย่างเดียวไม่ได้พิสูจน์ว่า UDP ถูกบล็อก"
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "ตรวจสอบโฮสต์ เส้นทาง และกฎไฟร์วอลล์ UDP ของแอปบนพีซีทั้งสองเครื่อง"
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "การพยายามเชื่อมต่อ UDP โดยตรงหมดเวลาหลังการเจาะ (punch probe) ลองอีกครั้งและเปรียบเทียบบันทึกการเชื่อมต่อและการตั้งค่าเครือข่ายของทั้งสองอุปกรณ์ การหมดเวลาไม่ได้ระบุสาเหตุหรืออุปกรณ์ที่เป็นต้นเหตุ"
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "ตรวจสอบบันทึก handshake และข้อมูลประจำตัวของทั้งสองฝั่ง แล้วลองอีกครั้ง"
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "ตรวจสอบตัวตนของโฮสต์และการอนุญาตเซสชัน อย่าข้ามการตรวจสอบใบรับรอง"
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "ตรวจสอบว่าโพรเซสใดในเครื่องใช้พอร์ต UDP ที่ร้องขออยู่ แล้วลองอีกครั้งด้วยพอร์ตที่ว่าง"
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "ตรวจสอบว่าโฮสต์หยุดทำงานหรือเครือข่ายฝั่งใดเปลี่ยน แล้วเชื่อมต่อใหม่"
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "การอนุญาตเซสชันระยะไกลหมดอายุหรือถูกเพิกถอน เชื่อมต่อใหม่เพื่อยืนยันการเข้าถึงอีกครั้ง"
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "ตรวจสอบไดรเวอร์ GPU และแบ็กเอนด์ตัวเรนเดอร์ของไคลเอนต์ตามสาเหตุโดยละเอียด"
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "ตรวจสอบรันไทม์ตัวแปลงสัญญาณและการรองรับ GPU ของไคลเอนต์ ลองใช้ตัวแปลงสัญญาณและรูปแบบพิกเซลที่รองรับ"
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "บนโฮสต์ ให้ตรวจสอบจอที่เลือก สิทธิ์จับภาพหน้าจอ และแบ็กเอนด์การจับภาพ"
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "ตรวจสอบรันไทม์ตัวเข้ารหัสและไดรเวอร์ของโฮสต์ ลองอีกครั้งด้วยความละเอียด ตัวแปลงสัญญาณ และการตั้งค่า HDR ที่รองรับ"
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "ตรวจสอบไดรเวอร์ VDD ของโฮสต์ โครงสร้างการแสดงผล และการตอบรับ ADD/SELECT"
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "เปรียบเทียบตัวนับการจับภาพ/เข้ารหัส/ส่งของโฮสต์กับตัวนับการรับของไคลเอนต์"
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "ตรวจสอบการสูญหายของแพ็กเก็ต การประกอบเฟรม และตัวนับเฟรมล้าสมัยบนไคลเอนต์"
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "เปรียบเทียบตัวนับเฟรมที่ประกอบและถอดรหัส แล้วตรวจดูข้อผิดพลาดของตัวถอดรหัส"
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "ตรวจสอบตัวนับเฟรมที่เรนเดอร์ หน้าต่างไคลเอนต์ และข้อผิดพลาดการแสดงผลของ GPU"
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "ตรวจสอบการเลือกอุปกรณ์เสียง สิทธิ์ และข้อผิดพลาดการจับเสียง/เล่นเสียง"
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "ตรวจสอบสิทธิ์การป้อนข้อมูลและตัวช่วยป้อนข้อมูลแบบโต้ตอบของโฮสต์"
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "ตรวจสอบไดรเวอร์ ViGEmBus ของโฮสต์และผลการเชื่อมต่อคอนโทรลเลอร์เสมือน"
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "ให้สิทธิ์ที่ระบุในสาเหตุในการตั้งค่าระบบปฏิบัติการ แล้วลองอีกครั้ง"
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "ตรวจสอบว่าไฟล์โปรแกรมที่ติดตั้งและไฟล์รันไทม์มีครบ"
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "รวบรวมบันทึกของโพรเซสลูกและรายงานการขัดข้อง ขั้นตอนสุดท้ายเป็นเพียงข้อสังเกต"
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "ตรวจดูขั้นตอนสุดท้ายและตัวนับของขั้นตอนนั้น ตรวจสอบโพรเซสลูกก่อนลองอีกครั้ง"
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "ตรวจสอบค่าการตั้งค่า การรองรับของอุปกรณ์ และการตอบรับจากโฮสต์"
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "ตรวจสอบพื้นที่จัดเก็บและการเข้าถึงไดเรกทอรีสถานะของ AirDesk"
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "ตรวจสอบบันทึกบริการ/โพรเซสของโฮสต์และส่วนประกอบเริ่มต้นที่ล้มเหลว"
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "ไม่ได้รายงานขั้นตอน"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "การเปิดหน้าต่างระยะไกล"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "การยืนยันการลงชื่อเข้าใช้"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "การค้นหาโฮสต์"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "การค้นหาเส้นทางเครือข่าย"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "การอนุญาตเซสชันจากเซิร์ฟเวอร์"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "การอนุมัติจากโฮสต์"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "การยืนยันตัวตนของโฮสต์"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "การเชื่อมต่อ UDP โดยตรง / handshake ที่ปลอดภัย"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "การเริ่มต้นหน้าต่างระยะไกล"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "การเริ่มต้นตัวถอดรหัสวิดีโอ"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "การเริ่มต้นเสียง"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "การเริ่มต้นการป้อนข้อมูล"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "การเลือกจอเสมือน"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "แพ็กเก็ตวิดีโอแรก"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "การประกอบเฟรมวิดีโอ"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "เฟรมแรกที่ถอดรหัส"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "การแสดงเฟรมแรก"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "การสตรีม"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "การส่งบันทึกต้องใช้ที่อยู่ API แบบ HTTPS ตรวจสอบการกำหนดค่าเซิร์ฟเวอร์"
+
+msgid "Check your sign-in and try again."
+msgstr "ตรวจสอบการลงชื่อเข้าใช้แล้วลองอีกครั้ง"
+
+msgid "Too many reports. Please try again later."
+msgstr "รายงานมากเกินไป โปรดลองอีกครั้งภายหลัง"
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "ไฟล์อัปโหลดใหญ่เกินไป ปิดกล่องโต้ตอบนี้แล้วเตรียมรายงานใหม่"
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "เซิร์ฟเวอร์ตรวจสอบรายงานหรือเวอร์ชันความยินยอมนี้ไม่ได้ อัปเดตแอปแล้วลองอีกครั้ง"
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "เซิร์ฟเวอร์นี้ไม่รองรับการส่งบันทึก ลองอีกครั้งภายหลัง"
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "ไม่สามารถยืนยันการส่งถึงได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง รายงานอาจส่งถึงแล้ว"
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "ไม่พบบันทึกของแอป ทำให้ปัญหาเกิดซ้ำแล้วเปิดกล่องโต้ตอบนี้อีกครั้ง"
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "ไม่สามารถเตรียมบันทึกได้ ปิดกล่องโต้ตอบนี้แล้วลองอีกครั้ง"
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "ไม่สามารถเปิดเบราว์เซอร์ได้ ไปที่ {url}"
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "คำอธิบายต้องไม่เกิน 1,000 ไบต์แบบ UTF-8"
+
+msgid "Logs exceed the upload limit."
+msgstr "บันทึกเกินขีดจำกัดการอัปโหลด"
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "ไม่สามารถบันทึกข้อมูลสนับสนุนได้\n\nย้ายไฟล์แบบพกพาไปยังโฟลเดอร์ปกติที่เขียนได้ เช่น เดสก์ท็อป แล้วเรียกใช้อีกครั้ง หากยังมีปัญหา โปรดแจ้งรหัสออกด้านล่างแก่ฝ่ายสนับสนุน"
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support กำลังทำงานจากโฟลเดอร์นี้อยู่แล้ว\n\nกลับไปยังหน้าต่างที่เปิดอยู่ หากต้องการเริ่มใหม่ ให้ออกจากโปรแกรมเดิมจากหน้าต่างนั้นก่อนเรียกใช้อีกครั้ง"
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support พบข้อผิดพลาดที่ไม่คาดคิด\n\nปิดหน้าต่างนี้แล้วเรียกใช้ AirDesk Support อีกครั้ง หากยังมีปัญหา โปรดแจ้งรหัสออกด้านล่างแก่ฝ่ายสนับสนุน"
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support เริ่มทำงานไม่ได้\n\nปิดหน้าต่างนี้ ดาวน์โหลดไฟล์แบบพกพาอีกครั้งจากเว็บไซต์ทางการ แล้วเรียกใช้ หากยังมีปัญหา โปรดแจ้งรหัสออกด้านล่างแก่ฝ่ายสนับสนุน"
+
+msgid "Exit code: {code}"
+msgstr "รหัสออก: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "การเชื่อมต่อกับโฮสต์สิ้นสุดแล้ว"
+
+msgid "Product feature approval is turned off."
+msgstr "การอนุมัติฟีเจอร์ของผลิตภัณฑ์ปิดอยู่"
+
+msgid "Ad · {sponsor}"
+msgstr "โฆษณา · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "ดูข้อมูลเพิ่มเติม  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · โฆษณา"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "ป้อนหมายเลข AirDesk 9 หลัก"
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "ไม่พบหมายเลขนี้ หรือคุณไม่มีสิทธิ์เชื่อมต่อ"
+
+msgid "Computer not found."
+msgstr "ไม่พบคอมพิวเตอร์"
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "โฮสต์ส่งวิดีโอที่อัตราเฟรมนี้ไม่ได้ คงอัตราเฟรมปัจจุบัน"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "โฮสต์ส่งวิดีโอที่อัตราเฟรมที่ร้องขอไม่ได้ ใช้อัตราเฟรมที่ต่ำกว่า"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "อัตราเฟรมนี้ต้องให้ผู้ชมทุกคนเป็น Pro คงอัตราเฟรมปัจจุบัน"
+
+msgid "Allow AirDesk"
+msgstr "อนุญาต AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "ลาก AirDesk ลงในรายการ"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "วางไอคอนบนรายการแอปในการตั้งค่าระบบ แล้วเปิดสวิตช์"
+
+msgid "More options"
+msgstr "ตัวเลือกเพิ่มเติม"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "อัตโนมัติจะเลือกตัวแปลงสัญญาณที่ทั้งสองอุปกรณ์รองรับด้วยฮาร์ดแวร์ ตามลำดับ HEVC, AV1 แล้วจึง H.264"
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "ปิด: อัตรารีเฟรชของจอต้องเป็นอย่างน้อย 2x ของ FPS สตรีม"
+
+msgid "Off: video is larger than 1080p"
+msgstr "ปิด: วิดีโอใหญ่กว่า 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "ปิด: ต้องใช้วิดีโอ SDR 8 บิต"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "ปิด: FPS ของสตรีมต้องอยู่ที่ 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "ปิด: ไม่มีนาฬิกาจอแสดงผล"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "พีซีระยะไกลกำลังสลับไปยังเดสก์ท็อปของผู้ใช้ที่ลงชื่อเข้าใช้ กำลังเชื่อมต่อใหม่..."
+
+msgid "Up to 4× stream FPS"
+msgstr "สูงสุด 4× ของ FPS สตรีม"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K หรือต่ำกว่า · SDR 8 บิต"
+
+msgid "Off: video is larger than 4K"
+msgstr "ปิด: วิดีโอใหญ่กว่า 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "ใช้ LS1 จนกว่าไดรเวอร์จะยอมรับ"
+
+msgid "Not allowed on this computer:"
+msgstr "ไม่อนุญาตบนคอมพิวเตอร์เครื่องนี้:"
+
+msgid "keyboard and mouse"
+msgstr "แป้นพิมพ์และเมาส์"
+
+msgid "audio"
+msgstr "เสียง"
+
+msgid "clipboard"
+msgstr "คลิปบอร์ด"
+
+msgid "file transfer"
+msgstr "การถ่ายโอนไฟล์"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "ลบบางรายการไม่ได้ รีเฟรชเพื่อดูรายการที่เหลือ"
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "ลบรายการนี้ไม่ได้ อาจเปิดอยู่ในโปรแกรมอื่น"
+
+msgid "This folder has too many items for this action."
+msgstr "โฟลเดอร์นี้มีรายการมากเกินไปสำหรับการดำเนินการนี้"
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "อัปเดต AirDesk บนโฮสต์เพื่อใช้การดำเนินการนี้"
+
+msgid "This file is not text and cannot be edited."
+msgstr "ไฟล์นี้ไม่ใช่ข้อความและแก้ไขไม่ได้"
+
+msgid "This file's text encoding is not supported."
+msgstr "ไม่รองรับการเข้ารหัสข้อความของไฟล์นี้"
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "แก้ไขไฟล์ที่ใหญ่กว่า 64 MiB ไม่ได้"
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "อักขระบางตัวบันทึกด้วยการเข้ารหัสของไฟล์นี้ไม่ได้"
+
+msgid "Choose a file."
+msgstr "เลือกไฟล์"
+
+msgid "Deleting…"
+msgstr "กำลังลบ…"
+
+msgid "Deleted"
+msgstr "ลบแล้ว"
+
+msgid "Deleted {count} items"
+msgstr "ลบแล้ว {count} รายการ"
+
+msgid "Duplicating…"
+msgstr "กำลังทำสำเนา…"
+
+msgid "Duplicated as {name}"
+msgstr "ทำสำเนาเป็น {name} แล้ว"
+
+msgid "Opening…"
+msgstr "กำลังเปิด…"
+
+msgid "Saving…"
+msgstr "กำลังบันทึก…"
+
+msgid "Saved"
+msgstr "บันทึกแล้ว"
+
+msgid "Another file operation is running."
+msgstr "กำลังดำเนินการกับไฟล์อื่นอยู่"
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "บรรทัด {line}/{lines}, คอลัมน์ {column}"
+
+msgid "The cut buffer is empty"
+msgstr "บัฟเฟอร์ที่ตัดไว้ว่างเปล่า"
+
+msgid "Nothing to undo"
+msgstr "ไม่มีอะไรให้เลิกทำ"
+
+msgid "Nothing to redo"
+msgstr "ไม่มีอะไรให้ทำซ้ำ"
+
+msgid "Not found"
+msgstr "ไม่พบ"
+
+msgid "Replaced {count} occurrences"
+msgstr "แทนที่แล้ว {count} ตำแหน่ง"
+
+msgid "Enter a line number"
+msgstr "ป้อนหมายเลขบรรทัด"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "วางไฟล์บนบานคอมพิวเตอร์ระยะไกลเพื่อส่ง"
+
+msgid "Remote computer"
+msgstr "คอมพิวเตอร์ระยะไกล"
+
+msgid "This computer"
+msgstr "คอมพิวเตอร์เครื่องนี้"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "สิทธิ์ผู้ดูแลระบบถูกปฏิเสธ การตั้งค่าการปลุกไม่เปลี่ยนแปลง"
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows ยังใช้การตั้งค่าการปลุกอยู่ ตรวจสอบอีกครั้งในอีกสักครู่"
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "ไม่สามารถเปลี่ยนการตั้งค่าการปลุกได้ ลองอีกครั้งหรือเปิดใช้ในตัวจัดการอุปกรณ์"
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "สิทธิ์ผู้ดูแลระบบถูกปฏิเสธ บริการไม่เปลี่ยนแปลง"
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "สิทธิ์ถูกปฏิเสธ การเริ่มเมื่อเข้าสู่ระบบไม่เปลี่ยนแปลง"
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "ไม่สามารถติดตั้งบริการ AirDesk ได้ ลองอีกครั้งหรือติดตั้ง AirDesk ใหม่"
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "ไม่สามารถลบบริการ AirDesk ได้ ลองอีกครั้ง"
+
+msgid "Could not change start on login."
+msgstr "ไม่สามารถเปลี่ยนการเริ่มเมื่อเข้าสู่ระบบได้"
+
+msgid "AirDesk service installed"
+msgstr "ติดตั้งบริการ AirDesk แล้ว"
+
+msgid "AirDesk service removed"
+msgstr "ลบบริการ AirDesk แล้ว"
+
+msgid "Start on login turned on"
+msgstr "เปิดการเริ่มเมื่อเข้าสู่ระบบแล้ว"
+
+msgid "Start on login turned off"
+msgstr "ปิดการเริ่มเมื่อเข้าสู่ระบบแล้ว"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "สิทธิ์ผู้ดูแลระบบของ Windows ถูกปฏิเสธ จึงไม่ได้ติดตั้งอัปเดต AirDesk จะไม่ถามอีกจนกว่าคุณจะเลือกลองอีกครั้งหรือเริ่ม AirDesk ใหม่"
+
+msgid "This computer is already online."
+msgstr "คอมพิวเตอร์เครื่องนี้ออนไลน์อยู่แล้ว"
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "ส่งคำขอปลุกไปยังอุปกรณ์ AirDesk แล้ว ตรวจสอบสถานะคอมพิวเตอร์หลังเริ่มทำงาน"
+
+msgid "Last device activity"
+msgstr "กิจกรรมล่าสุดของอุปกรณ์"
+
+msgid "Remote boot"
+msgstr "การเปิดเครื่องระยะไกล"
+
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+msgid "{ext} file"
+msgstr "ไฟล์ {ext}"
+
+msgid "{count} items"
+msgstr "{count} รายการ"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ไฟล์ และ {folders} โฟลเดอร์ ขนาดรวม: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "คอมพิวเตอร์ระยะไกลบล็อกการเข้าถึงโฟลเดอร์นี้ บน Mac ให้อนุญาต AirDesk ในการตั้งค่าระบบ → ความเป็นส่วนตัวและความปลอดภัย → ไฟล์และโฟลเดอร์ (หรือการเข้าถึงดิสก์เต็มรูปแบบ) บนคอมพิวเตอร์เครื่องนั้น"
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS บล็อกการเข้าถึงโฟลเดอร์นี้ อนุญาต AirDesk ในการตั้งค่าระบบ → ความเป็นส่วนตัวและความปลอดภัย → ไฟล์และโฟลเดอร์ (หรือการเข้าถึงดิสก์เต็มรูปแบบ) แล้วรีเฟรช"
+
+msgid "Access to this folder was denied on this computer."
+msgstr "ถูกปฏิเสธการเข้าถึงโฟลเดอร์นี้บนคอมพิวเตอร์เครื่องนี้"
+
+msgid "CCTV view"
+msgstr "มุมมองแบบ CCTV"
+
+msgid "Exit CCTV view"
+msgstr "ออกจากมุมมอง CCTV"
+
+msgid "{count} computers"
+msgstr "คอมพิวเตอร์ {count} เครื่อง"
+
+msgid "USB sharing service unavailable."
+msgstr "บริการแชร์ USB ใช้ไม่ได้"
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "ตรวจสอบตัวส่งออก USB/IP บนพีซีเครื่องนี้"
+
+msgid "No USB devices are shared on this PC."
+msgstr "ไม่มีอุปกรณ์ USB ที่แชร์บนพีซีเครื่องนี้"
+
+msgid "Share a device, then search again."
+msgstr "แชร์อุปกรณ์ แล้วค้นหาอีกครั้ง"
+
+msgid "Shared on this PC"
+msgstr "แชร์บนพีซีเครื่องนี้"
+
+msgid "Shared on the remote PC"
+msgstr "แชร์บนพีซีระยะไกล"
+
+msgid "Send to remote"
+msgstr "ส่งไปยังระยะไกล"
+
+msgid "Use on this PC"
+msgstr "ใช้บนพีซีเครื่องนี้"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "การรับ USB ระยะไกลใช้ไม่ได้"
+
+msgid "Searching the remote PC…"
+msgstr "กำลังค้นหาบนพีซีระยะไกล…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "การแชร์ USB ระยะไกลใช้ไม่ได้"
+
+msgid "Search to check the remote PC."
+msgstr "ค้นหาเพื่อตรวจสอบพีซีระยะไกล"
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "ไม่มีอุปกรณ์ USB ที่แชร์บนพีซีระยะไกล"
+
+msgid "Other USB devices on this PC"
+msgstr "อุปกรณ์ USB อื่นบนพีซีเครื่องนี้"
+
+msgid "This PC"
+msgstr "พีซีเครื่องนี้"
+
+msgid "Remote PC"
+msgstr "พีซีระยะไกล"
+
+msgid "Searching this PC…"
+msgstr "กำลังค้นหาบนพีซีเครื่องนี้…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "อุปกรณ์ USB อื่นบนพีซีระยะไกล"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "ปลดล็อกเดสก์ท็อป Windows บนพีซีระยะไกล"
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB ระยะไกลต้องมีสิทธิ์การป้อนข้อมูลและถ่ายโอนไฟล์"
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "พีซีระยะไกลไม่รองรับการค้นหาอุปกรณ์ USB"
+
+msgid "Remote USB search timed out."
+msgstr "หมดเวลาค้นหา USB ระยะไกล"
+
+msgid "Remote USB search failed."
+msgstr "ค้นหา USB ระยะไกลล้มเหลว"
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "อุปกรณ์ที่เชื่อมต่อต้องใช้ AirDesk เวอร์ชันใหม่กว่าบนพีซีระยะไกล"
+
+msgid "Share a device locally to send it."
+msgstr "แชร์อุปกรณ์ในเครื่องเพื่อส่ง"
+
+msgid "{count} more USB devices"
+msgstr "อุปกรณ์ USB อีก {count} รายการ"
+
+msgid "USB devices"
+msgstr "อุปกรณ์ USB"
+
+msgid "USB device"
+msgstr "อุปกรณ์ USB"
+
+msgid "Refresh"
+msgstr "รีเฟรช"
+
+msgid "Forwarding"
+msgstr "กำลังส่งต่อ"
+
+msgid "Release device"
+msgstr "ปล่อยอุปกรณ์"
+
+msgid "This PC → Remote PC"
+msgstr "พีซีเครื่องนี้ → พีซีระยะไกล"
+
+msgid "Remote PC → This PC"
+msgstr "พีซีระยะไกล → พีซีเครื่องนี้"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "รีเฟรชเพื่อตรวจสอบอุปกรณ์ USB บนพีซีเครื่องนี้"
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "รีเฟรชเพื่อตรวจสอบอุปกรณ์ USB บนพีซีระยะไกล"
+
+msgid "Share a device, then refresh."
+msgstr "แชร์อุปกรณ์ แล้วรีเฟรช"
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "หากไม่มี ให้ติดตั้ง USB/IP บนพีซีเครื่องนี้"
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "หากไม่มี ให้ติดตั้ง USB/IP บนพีซีระยะไกล"
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "การตั้งค่า → การโฮสต์ → ติดตั้ง USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "บนพีซีเครื่องนี้ ให้ตรวจสอบ USB/IP ในการตั้งค่า → การโฮสต์ เพื่อเปิดใช้การแชร์ชั่วคราว"
+
+msgid "The receiving PC needs USB/IP."
+msgstr "พีซีฝั่งรับต้องมี USB/IP"
+
+msgid "Share and send"
+msgstr "แชร์และส่ง"
+
+msgid "Not shared"
+msgstr "ไม่ได้แชร์"
+
+msgid "Preparing USB device…"
+msgstr "กำลังเตรียมอุปกรณ์ USB…"
+
+msgid "Reconnect this session"
+msgstr "เชื่อมต่อเซสชันนี้ใหม่"
+
+msgid "Reconnecting"
+msgstr "กำลังเชื่อมต่อใหม่"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "ขอให้เจ้าของแชร์บนพีซีระยะไกล"
+
+msgid "USB permissions required."
+msgstr "ต้องมีสิทธิ์ USB"
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "การป้อนข้อมูล แป้นพิมพ์ เมาส์ และการถ่ายโอนไฟล์"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Send as mic"
+msgstr "ส่งเป็นไมโครโฟน"
+
+msgid "The whole USB device moves."
+msgstr "อุปกรณ์ USB ทั้งตัวจะถูกย้าย"
+
+msgid "Sets the remote default input."
+msgstr "ตั้งเป็นอินพุตเริ่มต้นฝั่งระยะไกล"
+
+msgid "USB microphone connected as the remote default input."
+msgstr "เชื่อมต่อไมโครโฟน USB เป็นอินพุตเริ่มต้นฝั่งระยะไกลแล้ว"
+
+msgid "Share microphone"
+msgstr "แชร์ไมโครโฟน"
+
+msgid "Stop sharing microphone"
+msgstr "หยุดแชร์ไมโครโฟน"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "กำลังแชร์ไมโครโฟนนี้กับพีซีระยะไกล"
+
+msgid "Microphone sharing stopped."
+msgstr "หยุดแชร์ไมโครโฟนแล้ว"
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "ตรวจสอบการรับไมโครโฟนบนโฮสต์ Windows ต้องใช้ AirDesk USB/IP"
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "อัปเดต AirDesk บนโฮสต์เพื่อแชร์ไมโครโฟนของคุณ"
+
+msgid "Microphone sharing requires audio permission."
+msgstr "การแชร์ไมโครโฟนต้องมีสิทธิ์เสียง"
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "ตรวจสอบไมโครโฟนและสิทธิ์ความเป็นส่วนตัวของไมโครโฟน"
+
+msgid "Checking the remote microphone…"
+msgstr "กำลังตรวจสอบไมโครโฟนระยะไกล…"
+
+msgid "Host microphone unavailable"
+msgstr "ใช้ไมโครโฟนของโฮสต์ไม่ได้"
+
+msgid "Host microphone ready"
+msgstr "ไมโครโฟนของโฮสต์พร้อมแล้ว"
+
+msgid "USB audio"
+msgstr "เสียง USB"
+
+msgid "USB/IP setup required"
+msgstr "ต้องตั้งค่า USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "เลือกอุปกรณ์เพื่อตั้งค่า USB/IP บนพีซีเครื่องนี้"
+
+msgid "Set up USB/IP and share this device?"
+msgstr "ตั้งค่า USB/IP และแชร์อุปกรณ์นี้หรือไม่"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk จะเปิดการตั้งค่า USB/IP โดยมีการอนุมัติจากผู้ดูแลระบบ แล้วแชร์อุปกรณ์นี้ การตั้งค่าอาจเริ่มฮับ USB ใหม่และเปลี่ยนบริการแชร์ให้เริ่มตามความต้องการ"
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "ฟังก์ชันเสียงทั้งหมดจะย้ายไปด้วยกัน หากไม่ได้เลือกไมโครโฟนโดยอัตโนมัติ ให้เลือกใน เสียง → อินพุต บนพีซีระยะไกล"
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "การแชร์ USB จะสิ้นสุดเมื่อเซสชันนี้ตัดการเชื่อมต่อ อุปกรณ์จะใช้ในเครื่องไม่ได้ขณะใช้งานจากระยะไกล"
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "เชื่อมต่อเสียง USB แล้ว เลือกไมโครโฟนใน เสียง → อินพุต บนพีซีระยะไกล"
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk ไม่สามารถยืนยัน usbipd-win 5.3.0 ได้ ตรวจสอบเวอร์ชัน ลายเซ็น และโฟลเดอร์ติดตั้ง"
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "เริ่ม Windows ใหม่เพื่อตั้งค่า USB/IP ให้เสร็จ"
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control บล็อกการตั้งค่า USB/IP ติดต่อผู้ดูแลระบบ"
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "ตั้งค่า USB/IP ไม่สำเร็จ ตรวจสอบ USB/IP ในการตั้งค่า → การโฮสต์"
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "การแชร์ USB ชั่วคราวยังปิดอยู่ ปิดการเชื่อมต่อ USB/IP อื่น แล้วตรวจสอบการตั้งค่าบริการและไฟร์วอลล์"
+
+msgid "Device"
+msgstr "อุปกรณ์"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "อุปกรณ์นี้จะยังแชร์อยู่หลังเซสชันสิ้นสุด คอมพิวเตอร์อื่นที่เข้าถึงบริการ USB/IP ได้อาจเข้าถึงอุปกรณ์ได้ด้วย อุปกรณ์จะใช้ในเครื่องไม่ได้ขณะใช้งานจากระยะไกล"
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "หากต้องการหยุดแชร์ ให้ตรวจสอบ bus ID ด้วย usbipd list แล้วเรียกใช้คำสั่งนี้ในฐานะผู้ดูแลระบบ:"
+
+msgid "USB sharing was cancelled."
+msgstr "ยกเลิกการแชร์ USB แล้ว"
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "อุปกรณ์ USB เปลี่ยนแปลง รีเฟรชรายการแล้วลองอีกครั้ง"
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "การแชร์ USB ล้มเหลว ตรวจสอบบริการ USB/IP แล้วรีเฟรชรายการ"
+
+msgid "This USB device is already in use"
+msgstr "อุปกรณ์ USB นี้ถูกใช้อยู่แล้ว"
+
+msgid "The host USB connection limit was reached"
+msgstr "ถึงขีดจำกัดการเชื่อมต่อ USB ของโฮสต์แล้ว"
+
+msgid "This USB session is already open"
+msgstr "เซสชัน USB นี้เปิดอยู่แล้ว"
+
+msgid "The USB device check timed out"
+msgstr "หมดเวลาตรวจสอบอุปกรณ์ USB"
+
+msgid "USB/IP device check could not start"
+msgstr "ไม่สามารถเริ่มตรวจสอบอุปกรณ์ USB/IP ได้"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "ตรวจสอบ USB/IP บนพีซีฝั่งรับแล้วรีเฟรชรายการ"
+
+msgid "USB device connection stopped"
+msgstr "การเชื่อมต่ออุปกรณ์ USB หยุดแล้ว"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "ไม่สามารถเชื่อมต่ออุปกรณ์ USB ใหม่ได้ รีเฟรชรายการแล้วลองอีกครั้ง"
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · คำขอแชร์ USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "ตรวจสอบคำขอในหน้าต่างหลักของ AirDesk"
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · ต้องตั้งค่าไมโครโฟน"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "ติดตั้งไดรเวอร์ USB/IP จากหน้าต่างหลักของ AirDesk เพื่อรับเสียงไมโครโฟน"
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · ไม่มีไดรเวอร์รับ USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "เปิดหน้าต่างหลักของ AirDesk แล้วติดตั้งไดรเวอร์เพื่อรับอุปกรณ์ USB"
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · การแชร์ USB"
+
+msgid "The USB share request was not approved."
+msgstr "คำขอแชร์ USB ไม่ได้รับอนุมัติ"
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "ไม่สามารถเชื่อมต่ออุปกรณ์ USB ระยะไกลได้ ตรวจสอบเมนู USB ใน AirDesk"
+
+msgid "USB device connection requested"
+msgstr "มีคำขอเชื่อมต่ออุปกรณ์ USB"
+
+msgid "USB device disconnected"
+msgstr "ตัดการเชื่อมต่ออุปกรณ์ USB แล้ว"
+
+msgid "USB device connected"
+msgstr "เชื่อมต่ออุปกรณ์ USB แล้ว"
+
+msgid "USB device connection timed out"
+msgstr "หมดเวลาเชื่อมต่ออุปกรณ์ USB"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "ตัดการเชื่อมต่ออุปกรณ์ USB ที่มีอยู่เพื่อเชื่อมต่ออีกเครื่อง"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "ค้นหาอีกครั้ง อุปกรณ์ USB นี้ไม่ได้แชร์ภายใต้ ID นั้นแล้ว"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP ต้องเป็นสมาชิก Pro และเปิดสิทธิ์แป้นพิมพ์ เมาส์ และการถ่ายโอนไฟล์"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "การส่งออก USB/IP ต้องใช้เดสก์ท็อป Windows ที่ใช้งานอยู่"
+
+msgid "USB/IP export is no longer available"
+msgstr "การส่งออก USB/IP ใช้ไม่ได้แล้ว"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP ยังไม่พร้อม"
+
+msgid "This USB device is already connected or connecting"
+msgstr "อุปกรณ์ USB นี้เชื่อมต่อหรือกำลังเชื่อมต่ออยู่แล้ว"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "รอให้อุปกรณ์ USB ก่อนหน้าตัดการเชื่อมต่อให้เสร็จ"
+
+msgid "Administrator permission was declined."
+msgstr "สิทธิ์ผู้ดูแลระบบถูกปฏิเสธ"
+
+msgid "Unable to identify the receiving PC."
+msgstr "ไม่สามารถระบุพีซีฝั่งรับได้"
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "การแชร์อาจยังเปิดอยู่ ตรวจสอบรายการอุปกรณ์ USB"
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "ยกเลิกการส่งต่อแล้ว ตรวจสอบว่าการแชร์ USB ยังเปิดอยู่หรือไม่"
+
+msgid "Remote volume"
+msgstr "ระดับเสียงระยะไกล"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "เลื่อนขึ้น"
+
+msgid "Scroll down"
+msgstr "เลื่อนลง"
+
+msgid "Menu"
+msgstr "เมนู"
+
+msgid "Show"
+msgstr "แสดง"
+
+msgid "Absolute mouse mode"
+msgstr "โหมดเมาส์แบบสัมบูรณ์"
+
+msgid "Automatic"
+msgstr "อัตโนมัติ"
+
+msgid "Exit fullscreen"
+msgstr "ออกจากเต็มหน้าจอ"
+
+msgid "Hide log"
+msgstr "ซ่อนบันทึก"
+
+msgid "Hide toolbar"
+msgstr "ซ่อนแถบเครื่องมือ"
+
+msgid "Keyboard and navigation"
+msgstr "แป้นพิมพ์และการนำทาง"
+
+msgid "Next"
+msgstr "ถัดไป"
+
+msgid "Previous"
+msgstr "ก่อนหน้า"
+
+msgid "Recent apps"
+msgstr "แอปล่าสุด"
+
+msgid "Refresh Android screen"
+msgstr "รีเฟรชหน้าจอ Android"
+
+msgid "Show all windows"
+msgstr "แสดงหน้าต่างทั้งหมด"
+
+msgid "Source size"
+msgstr "ขนาดต้นฉบับ"
+
+msgid "Stream resolution"
+msgstr "ความละเอียดสตรีม"
+
+msgid "Host video total"
+msgstr "วิดีโอโฮสต์รวม"
+
+msgid "Host capture"
+msgstr "การจับภาพของโฮสต์"
+
+msgid "Host encode"
+msgstr "การเข้ารหัสของโฮสต์"
+
+msgid "Host video frame time"
+msgstr "เวลาเฟรมวิดีโอของโฮสต์"
+
+msgid "Client video total"
+msgstr "วิดีโอไคลเอนต์รวม"
+
+msgid "Client decode"
+msgstr "การถอดรหัสของไคลเอนต์"
+
+msgid "Client video frame time"
+msgstr "เวลาเฟรมวิดีโอของไคลเอนต์"
+
+msgid "Network latency"
+msgstr "เวลาแฝงเครือข่าย"
+
+msgid "Host audio total"
+msgstr "เสียงโฮสต์รวม"
+
+msgid "Host audio encode"
+msgstr "การเข้ารหัสเสียงของโฮสต์"
+
+msgid "Host audio frame time"
+msgstr "เวลาเฟรมเสียงของโฮสต์"
+
+msgid "Client audio total"
+msgstr "เสียงไคลเอนต์รวม"
+
+msgid "Client audio decode"
+msgstr "การถอดรหัสเสียงของไคลเอนต์"
+
+msgid "Client audio frame time"
+msgstr "เวลาเฟรมเสียงของไคลเอนต์"
+
+msgid "AirDesk packet metrics"
+msgstr "ตัวชี้วัดแพ็กเก็ตของ AirDesk"
+
+msgid "Request PDF printing"
+msgstr "ขอพิมพ์ PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "เลือก PDF ที่จะพิมพ์บน {host}"
+
+msgid "Send to remote printer"
+msgstr "ส่งไปยังเครื่องพิมพ์ระยะไกล"
+
+msgid "PDF documents"
+msgstr "เอกสาร PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF ไม่ถูกต้องหรือมีการเปลี่ยนแปลง เลือก PDF ในเครื่องขนาดไม่เกิน 256 MiB"
+
+msgid "A PDF print job is already in progress."
+msgstr "กำลังมีงานพิมพ์ PDF อยู่"
+
+msgid "Could not open the PDF chooser."
+msgstr "ไม่สามารถเปิดตัวเลือก PDF ได้"
+
+msgid "PDF print request queued."
+msgstr "เข้าคิวคำขอพิมพ์ PDF แล้ว"
+
+msgid "PDF print request failed."
+msgstr "คำขอพิมพ์ PDF ล้มเหลว"
+
+msgid "Remote printing is unavailable for this session."
+msgstr "การพิมพ์ระยะไกลใช้ไม่ได้สำหรับเซสชันนี้"
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF ระยะไกล"
+
+msgid "PDF submitted to the host print portal."
+msgstr "ส่ง PDF ไปยังพอร์ทัลการพิมพ์ของโฮสต์แล้ว"
+
+msgid "Printing was cancelled on the host."
+msgstr "การพิมพ์ถูกยกเลิกบนโฮสต์"
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "ยังไม่ยืนยันการส่งพิมพ์ PDF ตรวจสอบคิวพิมพ์ของโฮสต์ก่อนลองอีกครั้ง"
+
+msgid "PDF handed to the host print handler."
+msgstr "ส่ง PDF ให้ตัวจัดการการพิมพ์ของโฮสต์แล้ว"
+
+msgid "No PDF was selected."
+msgstr "ไม่ได้เลือก PDF"
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "บันทึก PDF บนโฮสต์แล้ว แต่ยังไม่เริ่มพิมพ์"
+
+msgid "Screenshot saved: {filename}"
+msgstr "บันทึกภาพหน้าจอแล้ว: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "บันทึกภาพหน้าจอล้มเหลว: จับเฟรมปัจจุบันไม่ได้"
+
+msgid "Could not save the screenshot."
+msgstr "ไม่สามารถบันทึกภาพหน้าจอได้"
+
+msgid "Could not verify the saved screenshot."
+msgstr "ไม่สามารถตรวจสอบภาพหน้าจอที่บันทึกได้"
+
+msgid "Could not save the screenshot details."
+msgstr "ไม่สามารถบันทึกรายละเอียดภาพหน้าจอได้"
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "ไม่สามารถคัดลอกภาพหน้าจอไปยังคลิปบอร์ดได้"
+
+msgid "Screenshot copied to clipboard"
+msgstr "คัดลอกภาพหน้าจอไปยังคลิปบอร์ดแล้ว"
+
+msgid "Could not open the captures folder."
+msgstr "ไม่สามารถเปิดโฟลเดอร์ภาพที่จับได้"
+
+msgid "Captures folder opened"
+msgstr "เปิดโฟลเดอร์ภาพที่จับแล้ว"
+
+msgid "Recording started: {folder}"
+msgstr "เริ่มบันทึกแล้ว: {folder}"
+
+msgid "Recording stopped"
+msgstr "หยุดบันทึกแล้ว"
+
+msgid "Recording disabled by host policy"
+msgstr "นโยบายโฮสต์ปิดใช้การบันทึก"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "หยุดบันทึก: เกินงบพื้นที่ดิสก์"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "หยุดบันทึก: บันทึกเฟรมไม่ได้"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "หยุดบันทึก: เขียนไฟล์วิดีโอไม่ได้"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "การป้อนข้อมูลระยะไกลใช้ไม่ได้ ตรวจสอบสิทธิ์ของบัญชีนี้ในการเข้าถึง /dev/uinput AirDesk จะลองใหม่ทุก 5 วินาที"
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "การป้อนข้อมูลระยะไกลใช้ไม่ได้ ตรวจสอบว่าโหลดโมดูล uinput แล้ว AirDesk จะลองใหม่ทุก 5 วินาที"
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "การป้อนข้อมูลระยะไกลใช้ไม่ได้ ตรวจสอบการเข้าถึงจอ X11 AirDesk จะลองใหม่ทุก 5 วินาที"
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "การป้อนข้อมูลระยะไกลใช้ไม่ได้ AirDesk จะลองใหม่ทุก 5 วินาที"
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "วิธีป้อนข้อมูลระยะไกลนี้ใช้ไม่ได้ ตรวจสอบการตั้งค่าอินพุตและบิลด์ที่ติดตั้ง"
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "ไม่สามารถส่งรายการที่ลากวางได้: เลือกได้สูงสุด 256 ไฟล์ที่มีเส้นทางถูกต้อง"
+
+msgid "Unable to read the dropped file path."
+msgstr "ไม่สามารถอ่านเส้นทางของไฟล์ที่วางได้"
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "ภาพรวมจอภาพต้องใช้เซสชันเดสก์ท็อป Pro ที่เชื่อมต่ออยู่"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "โฮสต์ยังไม่ได้ยืนยันความสามารถภาพรวมจอภาพ"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "ไม่ทราบขนาดแหล่งภาพของภาพรวมจอภาพ"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "รอให้ภาพรวมจอภาพก่อนหน้าคืนค่าสตรีม"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "รอให้การเปลี่ยนจอปัจจุบันเสร็จก่อนเปิดภาพรวมจอภาพ"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "หมดเวลาคืนค่าสตรีมของภาพรวมจอภาพ คงการตั้งค่าที่บันทึกไว้"
+
+msgid "Monitor overview source request timed out"
+msgstr "หมดเวลาขอแหล่งภาพของภาพรวมจอภาพ"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "คืนค่าสตรีมของภาพรวมจอภาพไม่สำเร็จ: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "ภาพรวมจอภาพคืนค่าสตรีมไม่ได้ คงการตั้งค่าที่บันทึกไว้"
+
+msgid "Monitor overview window is not ready"
+msgstr "หน้าต่างภาพรวมจอภาพยังไม่พร้อม"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "รอเฟรมวิดีโอแรกก่อนเปิดภาพรวมจอภาพ"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "ไม่สามารถเริ่มต้นอินพุตของภาพรวมจอภาพได้"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "สตรีมภาพรวมจอภาพล้มเหลว: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "ภาพรวมจอภาพกำลังรอให้โฮสต์คืนค่าสตรีม"
+
+msgid "No video"
+msgstr "ไม่มีวิดีโอ"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "การแชร์หน้าจอไม่ได้รับอนุมัติ ตัดการเชื่อมต่อเซสชันระยะไกลทั้งหมด แล้วเชื่อมต่อใหม่และอนุญาตการแชร์บนคอมพิวเตอร์เครื่องนี้"
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "การแชร์หน้าจอสิ้นสุดแล้ว ตัดการเชื่อมต่อเซสชันระยะไกลทั้งหมดแล้วเชื่อมต่อใหม่เพื่อขอแชร์อีกครั้ง"
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "หมดเวลาคำขอแชร์หน้าจอ ตัดการเชื่อมต่อเซสชันระยะไกลทั้งหมดแล้วเชื่อมต่อใหม่เพื่อลองอีกครั้ง"
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "การแชร์หน้าต่างใช้ไม่ได้ ตรวจสอบว่าเดสก์ท็อปรองรับการแชร์หน้าต่างเดียว"
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "การแชร์หน้าจอใช้ไม่ได้ ตรวจสอบบริการแชร์เดสก์ท็อป แล้วตัดการเชื่อมต่อเซสชันระยะไกลทั้งหมดและเชื่อมต่อใหม่"
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "บันทึกไว้ใน Downloads/AirDesk แล้ว คลิปบอร์ดไม่เปลี่ยนแปลง"
+
+msgid "Client GPU display"
+msgstr "การแสดงผล GPU ของไคลเอนต์"
+
+msgid "Current / limit"
+msgstr "ปัจจุบัน / ขีดจำกัด"
+
+msgid "Pending data"
+msgstr "ข้อมูลที่รอส่ง"
+
+msgid "In flight"
+msgstr "กำลังส่งอยู่"
+
+msgid "Packet loss"
+msgstr "การสูญหายของแพ็กเก็ต"
+
+msgid "Sent / received"
+msgstr "ส่ง / รับ"
+
+msgid "Save logs here"
+msgstr "บันทึกข้อมูลบันทึกที่นี่"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "ไม่สามารถบันทึกข้อมูลบันทึกได้ เลือกโฟลเดอร์ส่วนตัวที่คุณเป็นเจ้าของ"
+
+msgid "A PDF arrived from the remote computer."
+msgstr "มี PDF ส่งมาจากคอมพิวเตอร์ระยะไกล"
+
+msgid "Print on this computer…"
+msgstr "พิมพ์บนคอมพิวเตอร์เครื่องนี้…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "ส่ง PDF ไปยังพอร์ทัลการพิมพ์ในเครื่องแล้ว"
+
+msgid "Local printing was cancelled."
+msgstr "ยกเลิกการพิมพ์ในเครื่องแล้ว"
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ยังไม่ยืนยันการส่งพิมพ์ ตรวจสอบคิวพิมพ์ในเครื่องก่อนลองอีกครั้ง"
+
+msgid "USB forwarding unavailable"
+msgstr "การส่งต่อ USB ใช้ไม่ได้"
+
+msgid "USB list unavailable"
+msgstr "รายการ USB ใช้ไม่ได้"
+
+msgid "No local USB devices"
+msgstr "ไม่มีอุปกรณ์ USB ในเครื่อง"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "การตั้งค่า → USB/IP → ติดตั้ง USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "บนพีซีเครื่องนี้ ให้เปิดการตั้งค่า → USB/IP เพื่อเปิดใช้การแชร์ชั่วคราว"
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "ตั้งค่า USB/IP ไม่สำเร็จ ตรวจสอบสถานะในการตั้งค่า → USB/IP"
+
+msgid "Could not confirm delivery"
+msgstr "ไม่สามารถยืนยันการส่งถึงได้"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "ตรวจสอบ Downloads/AirDesk บนพีซีระยะไกลก่อนส่งอีกครั้ง"
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "จอ"
+
+msgid "Screen"
+msgstr "หน้าจอ"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "หน้า"
+
+msgid "Front"
+msgstr "หน้า"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "หลัง"
+
+msgid "Rear"
+msgstr "หลัง"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "กลับ"
+
+msgid "Refresh video"
+msgstr "รีเฟรชวิดีโอ"
+
+msgid "View only"
+msgstr "ดูอย่างเดียว"
+
+msgid "Select a text field before typing."
+msgstr "เลือกช่องข้อความก่อนพิมพ์"
+
+msgid "Text is sent when committed on your Mac."
+msgstr "ข้อความจะถูกส่งเมื่อยืนยันบน Mac ของคุณ"
+
+msgid "Two-way transfer limit"
+msgstr "ขีดจำกัดการถ่ายโอนสองทาง"
+
+msgid "File transfer limit"
+msgstr "ขีดจำกัดการถ่ายโอนไฟล์"
+
+msgid "Remote printing for this session"
+msgstr "การพิมพ์ระยะไกลสำหรับเซสชันนี้"
+
+msgid "Allow automatic local printing"
+msgstr "อนุญาตการพิมพ์ในเครื่องอัตโนมัติ"
+
+msgid "Video source"
+msgstr "แหล่งวิดีโอ"
+
+msgid "Front camera"
+msgstr "กล้องหน้า"
+
+msgid "Rear camera"
+msgstr "กล้องหลัง"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "การป้อนข้อมูลระยะไกลหยุดชั่วคราว กลับไปที่เดสก์ท็อป Windows บนโฮสต์"
+
+msgid "The Windows desktop is active again."
+msgstr "เดสก์ท็อป Windows กลับมาใช้งานได้แล้ว"
+
+msgid "The stream resolution change got no response."
+msgstr "คำขอเปลี่ยนความละเอียดของสตรีมไม่มีการตอบกลับ"
+
+msgid "Could not change the stream resolution."
+msgstr "ไม่สามารถเปลี่ยนความละเอียดของสตรีมได้"
+
+msgid "Gamepad mouse mode is on"
+msgstr "เปิดโหมดเมาส์ด้วยเกมแพดแล้ว"
+
+msgid "Gamepad mouse mode is off"
+msgstr "ปิดโหมดเมาส์ด้วยเกมแพดแล้ว"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "ไม่สามารถสลับวิดีโอได้ ตรวจสอบสิทธิ์และความพร้อมใช้งานของกล้องโทรศัพท์"
+
+msgid "Reboot PC"
+msgstr "รีบูตพีซี"
+
+msgid "Restart remote PC"
+msgstr "รีสตาร์ทพีซีระยะไกล"
+
+msgid "Running tasks will be closed."
+msgstr "งานที่กำลังทำอยู่จะถูกปิด"
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "เวลาการใช้งานยังคงนับต่อขณะรีสตาร์ท"
+
+msgid "Restart and reconnect"
+msgstr "รีสตาร์ทและเชื่อมต่อใหม่"
+
+msgid "Re:PC remote screen"
+msgstr "หน้าจอระยะไกล Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "อนุญาตให้ผู้ใช้ระยะไกลเรียกใช้คำสั่งของผู้ดูแลระบบในเซสชันนี้หรือไม่"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "คลิก อนุญาต บนพีซีเครื่องนี้ หรือกด F8 บนแป้นพิมพ์ของเครื่อง Windows จะขอการอนุมัติจากผู้ดูแลระบบ"
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "หากยังล้มเหลว เครือข่ายใดเครือข่ายหนึ่งอาจไม่อนุญาตการเชื่อมต่อโดยตรง ให้ลองเครือข่ายอื่น เช่น ฮอตสปอตจากโทรศัพท์ หรือเปิด IPv6 หรือ UPnP บนเราเตอร์"

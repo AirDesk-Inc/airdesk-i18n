@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Đang xác nhận đầu ra"
+
+msgid "10-bit applied"
+msgstr "Đã áp dụng 10-bit"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Cập nhật ứng dụng máy chủ để dùng 10-bit."
+
+msgid "Checking both devices"
+msgstr "Đang kiểm tra cả hai thiết bị"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Chọn HEVC · 4:2:0 · SDR trước."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Thiết bị này không giải mã/xuất được 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Máy chủ không mã hóa được 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit không khả dụng trên kết nối này."
+
+msgid "10-bit not applied · select to retry."
+msgstr "Chưa áp dụng 10-bit · chọn để thử lại."
+
+msgid "Current output: 8-bit"
+msgstr "Đầu ra hiện tại: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Đang chờ đầu ra video"
+
+msgid "Active"
+msgstr "Đang hoạt động"
+
+msgid "Waiting"
+msgstr "Đang chờ"
+
+msgid "Experimental"
+msgstr "Thử nghiệm"
+
+msgid "Upscaling"
+msgstr "Nâng cấp độ phân giải"
+
+msgid "Only when window > video size"
+msgstr "Chỉ khi cửa sổ > kích thước video"
+
+msgid "Frame interpolation"
+msgstr "Nội suy khung hình"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Tần số quét màn hình phải cao hơn FPS luồng"
+
+msgid "Up to 2× stream FPS"
+msgstr "Tối đa 2× FPS luồng"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Cần nguồn 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Chờ khi màn hình gần như tĩnh"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p trở xuống · SDR 8-bit"
+
+msgid "May add display latency."
+msgstr "Có thể tăng độ trễ hiển thị."
+
+msgid "Color format"
+msgstr "Định dạng màu"
+
+msgid "Unavailable"
+msgstr "Không khả dụng"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 cần cả hai máy hỗ trợ phần cứng."
+
+msgid "Color depth"
+msgstr "Độ sâu màu"
+
+msgid "8-bit color"
+msgstr "Màu 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Màu 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Màn hình này không dùng được định dạng màu bạn ưu tiên. Đã chuyển sang 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Màn hình này đang truyền ở 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Không thể chuyển sang màn hình này ở 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Không thể chuyển sang màn hình này."
+
+msgid "Pending"
+msgstr "Đang chờ"
+
+msgid "Applied"
+msgstr "Đã áp dụng"
+
+msgid "Requested"
+msgstr "Đã yêu cầu"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Cả hai thiết bị · chỉ HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Chọn 8-bit trước khi đổi codec hoặc 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Nhận tệp bảng nhớ tạm"
+
+msgid "Connected team members"
+msgstr "Thành viên nhóm đang kết nối"
+
+msgid "This connection has no team context"
+msgstr "Kết nối này không có ngữ cảnh nhóm"
+
+msgid "No other team members are connected"
+msgstr "Không có thành viên nhóm khác đang kết nối"
+
+msgid " · Overview"
+msgstr " · Tổng quan"
+
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Auto"
+msgstr "Tự động"
+
+msgid "Fit"
+msgstr "Vừa khít"
+
+msgid "Fit to view"
+msgstr "Vừa khung xem"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Close overview"
+msgstr "Đóng tổng quan"
+
+msgid "Display"
+msgstr "Màn hình"
+
+msgid " · Waiting"
+msgstr " · Đang chờ"
+
+msgid " · View only"
+msgstr " · Chỉ xem"
+
+msgid " · Active"
+msgstr " · Đang hoạt động"
+
+msgid "Focus  ↗"
+msgstr "Tập trung  ↗"
+
+msgid "Mute remote audio"
+msgstr "Tắt tiếng âm thanh từ xa"
+
+msgid "Unmute remote audio"
+msgstr "Bật tiếng âm thanh từ xa"
+
+msgid "Hide stats"
+msgstr "Ẩn thống kê"
+
+msgid "Native resolution"
+msgstr "Độ phân giải gốc"
+
+msgid "Resolution"
+msgstr "Độ phân giải"
+
+msgid "Frame rate"
+msgstr "Tốc độ khung hình"
+
+msgid "Displays"
+msgstr "Màn hình"
+
+msgid " online"
+msgstr " trực tuyến"
+
+msgid "Switch here · new window on the right"
+msgstr "Chuyển tại đây · cửa sổ mới bên phải"
+
+msgid "Select a display in this window."
+msgstr "Chọn màn hình trong cửa sổ này."
+
+msgid "Monitor overview"
+msgstr "Tổng quan màn hình"
+
+msgid "Add virtual display"
+msgstr "Thêm màn hình ảo"
+
+msgid "Add only"
+msgstr "Chỉ thêm"
+
+msgid "Add VDD in new window"
+msgstr "Thêm VDD trong cửa sổ mới"
+
+msgid "New window"
+msgstr "Cửa sổ mới"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Chọn ID màn hình ảo do kết nối này thêm."
+
+msgid "Remove virtual display"
+msgstr "Xóa màn hình ảo"
+
+msgid "Refresh displays"
+msgstr "Làm mới màn hình"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Cửa sổ màn hình bổ sung có trong Pro."
+
+msgid "Organization & contract"
+msgstr "Tổ chức và hợp đồng"
+
+msgid "Devices & team"
+msgstr "Thiết bị và nhóm"
+
+msgid "My account"
+msgstr "Tài khoản của tôi"
+
+msgid "Find USB devices"
+msgstr "Tìm thiết bị USB"
+
+msgid "Exported on this PC"
+msgstr "Đã xuất trên PC này"
+
+msgid "Not available yet"
+msgstr "Chưa khả dụng"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "Connecting"
+msgstr "Đang kết nối"
+
+msgid "Connect"
+msgstr "Kết nối"
+
+msgid "Disconnect USB device"
+msgstr "Ngắt thiết bị USB"
+
+msgid "Organization"
+msgstr "Tổ chức"
+
+msgid "My computers"
+msgstr "Máy tính của tôi"
+
+msgid "Team computers · members · roles"
+msgstr "Máy tính nhóm · thành viên · vai trò"
+
+msgid "Seats · plan · billing"
+msgstr "Số ghế · gói · thanh toán"
+
+msgid "Plan & billing"
+msgstr "Gói và thanh toán"
+
+msgid "Available with Pro"
+msgstr "Có trong Pro"
+
+msgid "Multiple display windows"
+msgstr "Nhiều cửa sổ màn hình"
+
+msgid "4:4:4 color"
+msgstr "Màu 4:4:4"
+
+msgid "Screen recording"
+msgstr "Ghi màn hình"
+
+msgid "Explore Pro"
+msgstr "Khám phá Pro"
+
+msgid "Available with Teams"
+msgstr "Có trong Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · quản lý nhóm"
+
+msgid "Contract support"
+msgstr "Hỗ trợ theo hợp đồng"
+
+msgid "Deployment & support"
+msgstr "Triển khai và hỗ trợ"
+
+msgid "Support is subject to your contract."
+msgstr "Hỗ trợ tùy theo hợp đồng của bạn."
+
+msgid "Send shortcut"
+msgstr "Gửi phím tắt"
+
+msgid "Task Manager"
+msgstr "Trình quản lý tác vụ"
+
+msgid "More tools"
+msgstr "Công cụ khác"
+
+msgid "Show log"
+msgstr "Hiện nhật ký"
+
+msgid "Open captures folder"
+msgstr "Mở thư mục ảnh chụp/bản ghi"
+
+msgid "Video codec"
+msgstr "Codec video"
+
+msgid "Statistics fields"
+msgstr "Mục thống kê"
+
+msgid "On"
+msgstr "Bật"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "Quick settings"
+msgstr "Cài đặt nhanh"
+
+msgid "2× interpolated"
+msgstr "Nội suy 2×"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Native sends the display's original pixels."
+msgstr "Chế độ gốc gửi số pixel nguyên bản của màn hình."
+
+msgid "Bitrate limit"
+msgstr "Giới hạn tốc độ bit"
+
+msgid "Clipboard transfer rate"
+msgstr "Tốc độ truyền bảng nhớ tạm"
+
+msgid "Video quality"
+msgstr "Chất lượng video"
+
+msgid "Bitrate"
+msgstr "Tốc độ bit"
+
+msgid "Input & audio"
+msgstr "Đầu vào và âm thanh"
+
+msgid "Mouse mode"
+msgstr "Chế độ chuột"
+
+msgid "Absolute"
+msgstr "Tuyệt đối"
+
+msgid "Relative"
+msgstr "Tương đối"
+
+msgid "Muted"
+msgstr "Đã tắt tiếng"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Privacy mode"
+msgstr "Chế độ riêng tư"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Ẩn màn hình máy chủ · cho phép đầu vào tại máy"
+
+msgid "Hide host screen · block local input"
+msgstr "Ẩn màn hình máy chủ · chặn đầu vào tại máy"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Mở khóa tại máy: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Chia sẻ tệp qua bảng nhớ tạm"
+
+msgid "Send clipboard files"
+msgstr "Gửi tệp trong bảng nhớ tạm"
+
+msgid "File transfer list"
+msgstr "Danh sách truyền tệp"
+
+msgid "File transfer rate"
+msgstr "Tốc độ truyền tệp"
+
+msgid "Capture & statistics"
+msgstr "Chụp và thống kê"
+
+msgid "Stop recording"
+msgstr "Dừng ghi"
+
+msgid "Record screen"
+msgstr "Ghi màn hình"
+
+msgid "Copy screen"
+msgstr "Sao chép màn hình"
+
+msgid "Capture screen"
+msgstr "Chụp màn hình"
+
+msgid "Hide statistics"
+msgstr "Ẩn thống kê"
+
+msgid "Show statistics"
+msgstr "Hiện thống kê"
+
+msgid "More tools · statistics fields"
+msgstr "Công cụ khác · mục thống kê"
+
+msgid "Fullscreen"
+msgstr "Toàn màn hình"
+
+msgid "Disconnect"
+msgstr "Ngắt kết nối"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Tắt"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Cần thành viên Pro cho độ phân giải trên 1080p, tốc độ khung hình trên 60 FPS và 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Không thể mở trình duyệt. Thử lại nút kiểm tra bảo mật."
+
+msgid "Could not open browser. URL: "
+msgstr "Không thể mở trình duyệt. URL: "
+
+msgid "Connected computer"
+msgstr "Máy tính đang kết nối"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Trình khám phá tệp"
+
+msgid "Remote automation"
+msgstr "Tự động hóa từ xa"
+
+msgid "Remote tools"
+msgstr "Công cụ từ xa"
+
+msgid "Default display"
+msgstr "Màn hình mặc định"
+
+msgid "Display "
+msgstr "Màn hình "
+
+msgid " · Connected"
+msgstr " · Đã kết nối"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Đang chờ dịch vụ máy chủ Windows đăng ký máy tính này."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Không thể lưu cài đặt chia sẻ của máy tính này."
+
+msgid "Could not save debug mode."
+msgstr "Không thể lưu chế độ gỡ lỗi."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Không thể lưu ngôn ngữ ứng dụng. Vui lòng thử lại."
+
+msgid "Auto (account)"
+msgstr "Tự động (tài khoản)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Phím tắt máy chủ không khả dụng. Dùng Dừng chia sẻ để kết thúc kết nối từ xa đến."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Phím tắt máy chủ không khả dụng. Thử tổ hợp phím khác hoặc kiểm tra quyền hệ thống."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Không thể bắt đầu ghi nhận phím tắt. Vui lòng thử lại."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Đang có lượt truyền tệp. Thử lại khi hoàn tất."
+
+msgid "Failed stage: "
+msgstr "Giai đoạn thất bại: "
+
+msgid "Reason: "
+msgstr "Lý do: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Tiến trình không báo lý do chi tiết."
+
+msgid "Next step: "
+msgstr "Bước tiếp theo: "
+
+msgid "Error code: "
+msgstr "Mã lỗi: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Máy tính này đang ở chế độ chỉ làm máy chủ sau 30 ngày không dùng kết nối từ xa đi. Đăng nhập lại tại đây để kết nối đến máy tính khác. Kết nối đến vẫn khả dụng."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Không thể mở thư mục ghi hình: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Cài đặt từ xa không hợp lệ"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Không thể gửi thay đổi cài đặt đến một số cửa sổ từ xa"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Cài đặt cửa sổ từ xa khớp: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Cài đặt cửa sổ từ xa bị từ chối: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Không thể xác nhận tốc độ bit cửa sổ từ xa đã áp dụng: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Máy chủ đã áp dụng giới hạn tốc độ bit khác: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Đang xác nhận cài đặt cửa sổ từ xa: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Cài đặt cửa sổ từ xa khớp: {counts} — các cửa sổ chưa khớp đang chờ, bị từ chối hoặc cần kết nối lại. Mỗi thanh công cụ hiển thị giá trị hiện tại của nó"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Kết nối hai màn hình có trong gói Pro trở lên"
+
+msgid "Could not read network adapters."
+msgstr "Không thể đọc card mạng."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Cần quyền quản trị viên. Thử Cho phép lại."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Khởi động từ xa sẵn sàng · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Có thể cần bật Wake on LAN / đánh thức qua PCIe trong BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Đã gửi liên kết cài đặt đến email tài khoản của bạn."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Không thể gửi liên kết cài đặt. Thử lại sau."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Không thể lưu lựa chọn. Chưa bật báo cáo. Vui lòng thử lại."
+
+msgid "Could not open browser: {url}"
+msgstr "Không thể mở trình duyệt: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Cho phép AirDesk dùng Trợ năng trong Cài đặt macOS để dùng phím tắt máy chủ."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Phím tắt máy chủ macOS hỗ trợ phím chức năng F1 đến F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Không thể đăng ký phím tắt máy chủ. Kiểm tra quyền hệ điều hành và thử lại."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Phím tắt này đã được dùng. Chọn tổ hợp phím khác."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Hệ điều hành dành riêng phím tắt này. Chọn tổ hợp phím khác."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Không thể lưu cài đặt phím tắt. Vui lòng thử lại."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Kèm Ctrl, Alt hoặc Meta với phím."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Không thể áp dụng phím tắt này. Chọn tổ hợp phím khác."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Việc dọn màn hình trước đang bị kẹt. Tạm thời không mở được kết nối màn hình mới; phiên đầu vào và terminal vẫn dùng được."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Không thể hoàn tất thao tác. Kiểm tra kết nối và quyền hệ thống, rồi thử lại."
+
+msgid "Authenticated user"
+msgstr "Người dùng đã xác thực"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Kết nối từ xa"
+
+msgid "AirDesk remote access has started."
+msgstr "Truy cập từ xa AirDesk đã bắt đầu."
+
+msgid "A remote connection has started."
+msgstr "Một kết nối từ xa đã bắt đầu."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Nhấn {shortcut} trên PC này để kết thúc mọi kết nối từ xa."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Máy tính: {computer}\nNgười dùng: {account}"
+
+msgid "Dismiss"
+msgstr "Đóng"
+
+msgid "Restart"
+msgstr "Khởi động lại"
+
+msgid "Start when the computer starts"
+msgstr "Khởi chạy khi máy tính khởi động"
+
+msgid "Quit"
+msgstr "Thoát"
+
+msgid "Turn off host service"
+msgstr "Tắt dịch vụ máy chủ"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Máy chủ đang chạy"
+
+msgid "Choose up to 16 files per send."
+msgstr "Chọn tối đa 16 tệp mỗi lần gửi."
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Dùng tên hợp lệ không chứa / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Hãy mở một thư mục trước."
+
+msgid "There is nothing to send here."
+msgstr "Không có gì để gửi ở đây."
+
+msgid "Created"
+msgstr "Đã tạo"
+
+msgid "Renamed"
+msgstr "Đã đổi tên"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Không thể tải vị trí này. Kiểm tra đường dẫn và quyền máy chủ."
+
+msgid "Preparing files…"
+msgstr "Đang chuẩn bị tệp…"
+
+msgid "Preparing download…"
+msgstr "Đang chuẩn bị tải xuống…"
+
+msgid "Downloading…"
+msgstr "Đang tải xuống…"
+
+msgid "File sent"
+msgstr "Đã gửi tệp"
+
+msgid "Transfer skipped"
+msgstr "Đã bỏ qua khi truyền"
+
+msgid "The source and destination are the same item."
+msgstr "Nguồn và đích là cùng một mục."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Siêu dữ liệu thư mục vượt 16 MiB. Gửi từng nhóm nhỏ hơn."
+
+msgid "There is not enough free space at the destination."
+msgstr "Đích không đủ dung lượng trống."
+
+msgid "Available space unknown"
+msgstr "Không rõ dung lượng trống"
+
+msgid "free"
+msgstr "trống"
+
+msgid "Download complete"
+msgstr "Tải xuống hoàn tất"
+
+msgid "Cancelling…"
+msgstr "Đang hủy…"
+
+msgid "Transfer cancelled"
+msgstr "Đã hủy truyền"
+
+msgid "Connection ended"
+msgstr "Kết nối đã kết thúc"
+
+msgid "Folder"
+msgstr "Thư mục"
+
+msgid "File"
+msgstr "Tệp"
+
+msgid "Quick access"
+msgstr "Truy cập nhanh"
+
+msgid "Use a shorter file name filter."
+msgstr "Dùng bộ lọc tên tệp ngắn hơn."
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "Desktop"
+msgstr "Màn hình nền"
+
+msgid "Documents"
+msgstr "Tài liệu"
+
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgid "Pictures"
+msgstr "Ảnh"
+
+msgid "Music"
+msgstr "Nhạc"
+
+msgid "Videos"
+msgstr "Video"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Đã có tệp cùng tên. Chọn tên khác."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Không truy cập được tệp. Kiểm tra quyền máy chủ và mở lại phiên."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Truy cập thư mục này bị từ chối. Cho phép truy cập tệp trên máy chủ rồi thử lại."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Tệp nguồn đã thay đổi trong khi truyền. Gửi lại."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Cập nhật AirDesk trên cả hai thiết bị để xác minh truyền tệp."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Xác minh tệp thất bại. Đích không bị thay thế; hãy thử lại."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Không thể đọc tệp để xác minh. Kiểm tra quyền truy cập và thử lại."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Máy chủ không xác nhận truy cập tệp. Cập nhật cả hai máy và kiểm tra quyền máy chủ."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Không hỗ trợ liên kết tượng trưng. Chọn thư mục gốc."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Truyền tệp thất bại. Kiểm tra vị trí, quyền và dung lượng trống."
+
+msgid "Original preserved at: {detail}"
+msgstr "Bản gốc được giữ tại: {detail}"
+
+msgid "Sending {name}"
+msgstr "Đang gửi {name}"
+
+msgid "Attention"
+msgstr "Chú ý"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Đầu vào vượt 16 KiB và chưa được gửi."
+
+msgid "Closing"
+msgstr "Đang đóng"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Không thể khởi tạo cửa sổ terminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Đầu vào chưa được xếp hàng. Đóng và mở lại phiên."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Không thể gửi kích thước terminal. Đóng và mở lại phiên."
+
+msgid "Unable to send terminal response."
+msgstr "Không thể gửi phản hồi terminal."
+
+msgid "Unable to process terminal output."
+msgstr "Không thể xử lý đầu ra terminal."
+
+msgid "Too many terminal responses."
+msgstr "Quá nhiều phản hồi terminal."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Bật Terminal từ xa trong cài đặt máy chủ."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Kết nối này không được phép truy cập terminal từ xa."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Terminal từ xa đã bị tắt trên máy chủ. Kiểm tra cài đặt của máy chủ."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminal máy chủ đã kết thúc. Đóng và mở lại cửa sổ này."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Đầu vào có thể chỉ được gửi một phần. Kiểm tra đầu ra và mở lại phiên; đừng tự ý gửi lại lệnh."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Lỗi terminal. Đóng và mở lại phiên."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Đã mất đầu ra terminal. Đóng và mở lại phiên."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Không xác nhận được việc đổi cỡ terminal."
+
+msgid "Connection ended."
+msgstr "Kết nối đã kết thúc."
+
+msgid "Terminal closed."
+msgstr "Đã đóng terminal."
+
+msgid "Terminal communication error."
+msgstr "Lỗi giao tiếp terminal."
+
+msgid "Terminal connection was lost."
+msgstr "Mất kết nối terminal."
+
+msgid "Switch windows"
+msgstr "Chuyển cửa sổ"
+
+msgid "Privacy"
+msgstr "Riêng tư"
+
+msgid "Two-way file transfer rate"
+msgstr "Tốc độ truyền tệp hai chiều"
+
+msgid "Toolbar command"
+msgstr "Lệnh thanh công cụ"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Không thể xác nhận trạng thái lớp che riêng tư. Thử tắt lại."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Riêng tư bật: màn hình máy chủ bị ẩn. Cho phép đầu vào tại máy"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Riêng tư tắt: đã khôi phục màn hình máy chủ"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Riêng tư bật: màn hình và đầu vào tại máy chủ được bảo vệ"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Riêng tư tắt: đã khôi phục màn hình và đầu vào máy chủ"
+
+msgid "{action} applied"
+msgstr "Đã áp dụng {action}"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: đã gửi yêu cầu đến dịch vụ Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Chế độ riêng tư đang được kết nối từ xa khác dùng hoặc đang được giải phóng"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: lệnh trước vẫn đang được xử lý. Thử lại sau ít phút"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Chế độ riêng tư có trong tài khoản Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: máy chủ không hỗ trợ trong môi trường hiện tại"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del thất bại: kiểm tra AirdeskService trên máy chủ và chính sách software SAS của Windows cho phép Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: áp dụng trên máy chủ thất bại (kiểm tra nhật ký máy chủ)"
+
+msgid "Privacy mode is on"
+msgstr "Chế độ riêng tư đang bật"
+
+msgid "Privacy mode is off"
+msgstr "Chế độ riêng tư đang tắt"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: không thể gửi lệnh"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: đang chờ máy chủ"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: máy chủ không phản hồi. Kiểm tra bản cập nhật/kết nối máy chủ (chưa xác nhận đã áp dụng)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Không thể áp dụng chế độ hiển thị đã lưu; mở màn hình ở chế độ hiện tại"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Đổi chế độ hiển thị máy chủ thất bại: kiểm tra độ phân giải và tần số quét được hỗ trợ"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Trên đường Internet, luồng là {fps} FPS, hiển thị ở 240 FPS với nội suy 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS chỉ có trên kết nối mạng cục bộ (LAN); đang truyền ở {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Màn hình này chạy ở {hz} Hz; đang truyền ở {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Chuyển màn hình không có phản hồi nên đã hủy đổi độ phân giải. Vui lòng chọn lại"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Chọn màu 8-bit và đợi xác nhận trước khi đổi codec, 4:4:4 hoặc bộ giải mã."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Bộ giải mã phần mềm không khả dụng với trình kết xuất này"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Thay đổi trình kết xuất áp dụng sau khi kết nối lại"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Thay đổi trình kết xuất {renderer} áp dụng sau khi kết nối lại"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Mã hóa phần cứng không khả dụng nên đã chuyển sang CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Không thể kích hoạt màn hình ảo. Chọn Thêm màn hình trong Cài đặt > Màn hình."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Máy tính từ xa chưa cài AirDeskVDD. Đang hiển thị màn hình bằng thu hình GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD trên máy tính từ xa không khả dụng. Đang hiển thị màn hình bằng thu hình GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Máy tính từ xa chưa cài AirDeskVDD"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Máy tính từ xa không hỗ trợ màn hình ảo"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Không thể thay đổi màn hình ảo trên máy tính từ xa"
+
+msgid "Relative mouse mode"
+msgstr "Chế độ chuột tương đối"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: chuyển sang chế độ tuyệt đối"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (không khả dụng)"
+
+msgid "Custom {size}"
+msgstr "Tùy chỉnh {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Tự động"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Display {index}"
+msgstr "Màn hình {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Đang gửi bảng nhớ tạm... {percent}%"
+
+msgid "No video signal"
+msgstr "Không có tín hiệu video"
+
+msgid "Unlimited"
+msgstr "Không giới hạn"
+
+msgid "Connecting..."
+msgstr "Đang kết nối..."
+
+msgid "Host blocked this screen"
+msgstr "Máy chủ đã chặn màn hình này"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Đường thu hiện tại không hỗ trợ riêng tư tại máy"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Đang giải phóng chế độ riêng tư. Thử lại sau ít phút"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Áp dụng riêng tư hết thời gian chờ hoặc đã bị hủy"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Tên tệp không được hỗ trợ: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Không thể tạo mã định danh truyền"
+
+msgid "File transfer encryption is not supported"
+msgstr "Không hỗ trợ mã hóa truyền tệp"
+
+msgid "SHA-256 initialization failed"
+msgstr "Khởi tạo SHA-256 thất bại"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 không được hỗ trợ"
+
+msgid "SHA-256 calculation failed"
+msgstr "Tính SHA-256 thất bại"
+
+msgid "Not a valid absolute file path"
+msgstr "Không phải đường dẫn tệp tuyệt đối hợp lệ"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Không thể truyền liên kết tượng trưng và thư mục liên kết"
+
+msgid "Could not read the file"
+msgstr "Không thể đọc tệp"
+
+msgid "The file changed during the transfer"
+msgstr "Tệp đã thay đổi trong khi truyền"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Cùng lượt truyền đang diễn ra trên kết nối khác"
+
+msgid "The file list is too large or empty"
+msgstr "Danh sách tệp quá lớn hoặc trống"
+
+msgid "Invalid file size"
+msgstr "Kích thước tệp không hợp lệ"
+
+msgid "The file is too large"
+msgstr "Tệp quá lớn"
+
+msgid "Invalid file information"
+msgstr "Thông tin tệp không hợp lệ"
+
+msgid "The total file size is too large"
+msgstr "Tổng kích thước tệp quá lớn"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Tên tệp trùng, hoặc chỉ khác nhau chữ hoa thường"
+
+msgid "Invalid folder structure"
+msgstr "Cấu trúc thư mục không hợp lệ"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Kết nối đã đóng hoặc không được phép truyền tệp"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Đã hủy truyền tệp. Gửi lại để tiếp tục"
+
+msgid "Could not create a file transfer packet"
+msgstr "Không thể tạo gói truyền tệp"
+
+msgid "No file transfer path is available"
+msgstr "Không có đường truyền tệp"
+
+msgid "The file transfer path is not responding"
+msgstr "Đường truyền tệp không phản hồi"
+
+msgid "File reception cancelled"
+msgstr "Đã hủy nhận tệp"
+
+msgid "The other PC could not save the file"
+msgstr "PC kia không thể lưu tệp"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Đã ngừng chờ PC kia xác nhận đã nhận. Gửi lại để tiếp tục"
+
+msgid "Could not save the received file to disk"
+msgstr "Không thể lưu tệp đã nhận vào đĩa"
+
+msgid "The file list is nested too deeply"
+msgstr "Danh sách tệp lồng quá sâu"
+
+msgid "Invalid recovery identifier"
+msgstr "Mã định danh khôi phục không hợp lệ"
+
+msgid "The saved transfer information does not match"
+msgstr "Thông tin truyền đã lưu không khớp"
+
+msgid "Could not save the resume information"
+msgstr "Không thể lưu thông tin tiếp tục"
+
+msgid "Invalid partial file"
+msgstr "Tệp dở dang không hợp lệ"
+
+msgid "Invalid file index"
+msgstr "Chỉ số tệp không hợp lệ"
+
+msgid "The file receive position does not match"
+msgstr "Vị trí nhận tệp không khớp"
+
+msgid "Could not open the partial file"
+msgstr "Không thể mở tệp dở dang"
+
+msgid "Could not save the received file"
+msgstr "Không thể lưu tệp đã nhận"
+
+msgid "Could not save an empty file"
+msgstr "Không thể lưu tệp trống"
+
+msgid "The file did not arrive completely"
+msgstr "Tệp không đến đầy đủ"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Xác minh tệp thất bại. Gửi lại để khôi phục"
+
+msgid "The file list has not been verified yet"
+msgstr "Danh sách tệp chưa được xác minh"
+
+msgid "Some files are incomplete"
+msgstr "Một số tệp chưa hoàn chỉnh"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "PC này đã có tệp trùng tên sau khi chuẩn hóa"
+
+msgid "Could not create the received folder"
+msgstr "Không thể tạo thư mục nhận"
+
+msgid "Could not publish the received file"
+msgstr "Không thể xuất bản tệp đã nhận"
+
+msgid "Could not deliver the received files"
+msgstr "Không thể chuyển giao tệp đã nhận"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Không thể đưa tệp đã nhận vào bảng nhớ tạm"
+
+msgid "Another file transfer is in progress"
+msgstr "Đang có lượt truyền tệp khác"
+
+msgid "The file list size or order is invalid"
+msgstr "Kích thước hoặc thứ tự danh sách tệp không hợp lệ"
+
+msgid "Duplicate file list"
+msgstr "Danh sách tệp trùng"
+
+msgid "Invalid restart request"
+msgstr "Yêu cầu bắt đầu lại không hợp lệ"
+
+msgid "Could not reset the partial file"
+msgstr "Không thể đặt lại tệp dở dang"
+
+msgid "Invalid save confirmation position"
+msgstr "Vị trí xác nhận lưu không hợp lệ"
+
+msgid "Unsupported file transfer request"
+msgstr "Yêu cầu truyền tệp không được hỗ trợ"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Hàng đợi nhận tệp đã đầy. Gửi lại để tiếp tục"
+
+msgid "Could not save the recovery identifier"
+msgstr "Không thể lưu mã định danh khôi phục"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Mã định danh khôi phục đã lưu không hợp lệ"
+
+msgid "A file transfer is already in progress"
+msgstr "Đang có lượt truyền tệp"
+
+msgid "The file list is too large"
+msgstr "Danh sách tệp quá lớn"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Chỉ truyền được tệp và thư mục thông thường"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Truyền được tối đa 10.000 tệp và thư mục"
+
+msgid "The source folder path changed"
+msgstr "Đường dẫn thư mục nguồn đã thay đổi"
+
+msgid "Unsupported source name"
+msgstr "Tên nguồn không được hỗ trợ"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC kia báo vị trí tiếp tục không hợp lệ"
+
+msgid "Could not open the file to send"
+msgstr "Không thể mở tệp cần gửi"
+
+msgid "Invalid save confirmation response"
+msgstr "Phản hồi xác nhận lưu không hợp lệ"
+
+msgid "File transfer cancelled"
+msgstr "Đã hủy truyền tệp"
+
+msgid "Invalid file save confirmation response"
+msgstr "Phản hồi xác nhận lưu tệp không hợp lệ"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Cập nhật ứng dụng trên cả hai PC lên phiên bản mới nhất để truyền thư mục"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Hơn 10 tệp. Nên nén thành ZIP trước khi gửi. Đã chọn: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Đã lưu {count} tệp/thư mục · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Đang gửi tệp…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Đã gửi tệp. Máy phiên bản cũ có thể không xác nhận đã lưu · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Không có lượt truyền nào bắt đầu. Kiểm tra tệp đã được sao chép trên máy chủ."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Không tìm thấy tệp. Sao chép tệp trên máy chủ rồi thử lại."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Không thể đọc bảng nhớ tạm của máy chủ. Sao chép lại tệp rồi thử lại."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Máy chủ không thể truy cập tệp đã sao chép. Kiểm tra quyền tệp."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Chọn tối đa 256 tệp hoặc thư mục mỗi lần truyền."
+
+msgid "Sign in on the host and try again."
+msgstr "Đăng nhập trên máy chủ rồi thử lại."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Máy chủ không thể bắt đầu truyền tệp. Thử lại."
+
+msgid "Requested clipboard files from the host"
+msgstr "Đã yêu cầu tệp trong bảng nhớ tạm từ máy chủ"
+
+msgid "Could not request clipboard files"
+msgstr "Không thể yêu cầu tệp trong bảng nhớ tạm"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Chỉ có thể gửi bảng nhớ tạm đến PC từ xa đang kết nối"
+
+msgid "The file transfer connection was closed"
+msgstr "Kết nối truyền tệp đã đóng"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC kia không hỗ trợ truyền thư mục. Chọn Gửi dưới dạng ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Đã nhận tệp. Sẵn sàng dán"
+
+msgid "Verifying received files…"
+msgstr "Đang xác minh tệp đã nhận…"
+
+msgid "Receiving files…"
+msgstr "Đang nhận tệp…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Đang xác nhận lưu trên PC từ xa… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Mở thư mục"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ghi màn hình yêu cầu Pro trở lên"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Hết thời gian kiểm tra kết nối riêng tư"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Chế độ riêng tư đã bị tắt tại máy"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Không thể áp dụng lớp che màn hình. Lỗi Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Không thể xác nhận đã gỡ lớp che màn hình"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Không thể xác nhận đã gỡ lớp che màn hình: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Chế độ riêng tư khả dụng khi chia sẻ qua dịch vụ Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Hệ điều hành máy chủ này không hỗ trợ riêng tư màn hình tại máy"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Kết nối riêng tư đã hết hạn nên đã gỡ lớp che"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Đã tắt riêng tư vì không thể loại lớp che khỏi hình thu"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Không có màn hình nào để che"
+
+msgid "Could not create the screen cover window"
+msgstr "Không thể tạo cửa sổ che màn hình"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Phiên đăng nhập đã đổi nên đã gỡ lớp che"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Cấu hình màn hình đã đổi nên đã gỡ lớp che"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Chế độ riêng tư AirDesk\nChỉ ẩn màn hình · vẫn cho phép đầu vào bàn phím và chuột\nĐể tắt: tắt chế độ riêng tư trên thanh công cụ từ xa"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del chỉ khả dụng trên máy chủ do AirdeskService sở hữu"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: chính sách software SAS của Windows phải cho phép Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del chỉ được hỗ trợ trên máy chủ dịch vụ Windows"
+
+msgid "Allow remote file access"
+msgstr "Cho phép truy cập tệp từ xa"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk không thể truy cập: {folders}. Cho phép các thư mục này trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Tệp & Thư mục. Truy cập terminal vẫn bật; duyệt tệp và lệnh chỉ dùng được vị trí bạn cho phép. Toàn quyền truy cập ổ đĩa là tùy chọn cho vị trí được bảo vệ khác, bạn phải tự bật trong Cài đặt hệ thống."
+
+msgid "Files & Folders settings"
+msgstr "Cài đặt Tệp & Thư mục"
+
+msgid "Later"
+msgstr "Để sau"
+
+msgid "Full Disk Access settings"
+msgstr "Cài đặt Toàn quyền truy cập ổ đĩa"
+
+msgid "Permission needed for file transfer"
+msgstr "Cần quyền để truyền tệp"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk gửi và nhận tệp qua thư mục Tải về (Downloads/AirDesk). Cho phép AirDesk truy cập Tải về trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Tệp & Thư mục."
+
+msgid "Open settings"
+msgstr "Mở cài đặt"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Hãy báo mã này, giai đoạn thất bại và lý do chi tiết."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Kiểm tra thông tin đăng nhập và đăng nhập lại."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Kiểm tra quyền truy cập, cấp và cài đặt chấp thuận của máy chủ với chủ sở hữu."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Kiểm tra phản hồi API và kết nối đến máy chủ AirDesk, rồi thử lại."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Làm mới danh sách máy tính và kiểm tra máy chủ trực tuyến, đang chia sẻ."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Nhờ chủ máy chủ kiểm tra yêu cầu kết nối rồi thử lại."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Thử lại khi chủ máy chủ có mặt để chấp thuận yêu cầu."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Ghi lại lý do phản hồi và kiểm tra phiên bản ứng dụng, máy chủ tương thích."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Mở liên kết xác minh trong email trên máy tính này, cùng mạng đó, rồi đăng nhập lại. Liên kết có hiệu lực 15 phút."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Không thể gửi email xác minh. Đợi một lát rồi đăng nhập lại."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Đăng nhập lại trên máy tính này để kết nối đến máy khác. Kết nối đến vẫn khả dụng."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Đăng nhập đã hết hạn. Vui lòng đăng nhập lại."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Kiểm tra ngày giờ của máy tính này, đồng bộ đồng hồ hệ thống rồi thử lại."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Kiểm tra tìm trong LAN và quan sát STUN/NAT trên cả hai PC. Chỉ STUN thất bại chưa chứng minh UDP bị chặn."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Kiểm tra quy tắc tường lửa UDP của máy chủ, đường đi và riêng ứng dụng trên cả hai PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Lần thử kết nối UDP trực tiếp hết thời gian sau các gói punch thăm dò. Thử lại và so sánh nhật ký kết nối, cài đặt mạng của cả hai thiết bị. Việc hết thời gian không xác định nguyên nhân hay thiết bị gây ra."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Kiểm tra nhật ký bắt tay và định danh của cả hai bên, rồi thử lại."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Xác minh định danh máy chủ và ủy quyền phiên. Đừng bỏ qua xác minh chứng chỉ."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Kiểm tra tiến trình cục bộ nào đang chiếm cổng UDP yêu cầu rồi thử lại với cổng trống."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Kiểm tra máy chủ có dừng hoặc mạng của một trong hai bên đổi, rồi kết nối lại."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Ủy quyền phiên từ xa đã hết hạn hoặc bị thu hồi. Kết nối lại để xác minh quyền truy cập."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Kiểm tra trình điều khiển GPU máy khách và backend kết xuất trong lý do chi tiết."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Kiểm tra runtime codec và hỗ trợ GPU của máy khách; thử codec và định dạng pixel được hỗ trợ."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Trên máy chủ, kiểm tra màn hình đã chọn, quyền thu màn hình và backend thu hình."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Kiểm tra runtime và trình điều khiển bộ mã hóa của máy chủ; thử lại với độ phân giải, codec và cài đặt HDR được hỗ trợ."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Kiểm tra trình điều khiển VDD máy chủ, cấu trúc màn hình và xác nhận ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "So sánh bộ đếm thu/mã hóa/gửi của máy chủ với bộ đếm nhận của máy khách."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Kiểm tra bộ đếm mất gói, ghép khung và khung cũ trên máy khách."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "So sánh bộ đếm khung đã ghép và đã giải mã, và xem lỗi bộ giải mã."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Kiểm tra bộ đếm khung đã kết xuất, cửa sổ máy khách và lỗi hiển thị GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Kiểm tra lựa chọn thiết bị âm thanh, quyền và lỗi thu/phát."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Kiểm tra quyền đầu vào và trình hỗ trợ đầu vào tương tác trên máy chủ."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Kiểm tra trình điều khiển ViGEmBus trên máy chủ và kết quả kết nối bộ điều khiển ảo."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Cấp quyền được nêu trong lý do ở cài đặt hệ điều hành, rồi thử lại."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Kiểm tra tệp thực thi đã cài và các tệp runtime còn đầy đủ."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Thu thập nhật ký tiến trình con và báo cáo sự cố; giai đoạn cuối chỉ là quan sát."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Xem giai đoạn cuối và các bộ đếm; kiểm tra tiến trình con trước khi thử lại."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Kiểm tra giá trị cài đặt, hỗ trợ của thiết bị và xác nhận của máy chủ."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Kiểm tra dung lượng lưu trữ và quyền truy cập thư mục trạng thái AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Kiểm tra nhật ký dịch vụ/tiến trình máy chủ và thành phần khởi động thất bại."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Không báo giai đoạn"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Mở cửa sổ từ xa"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Xác minh đăng nhập"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Tra cứu máy chủ"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Dò đường mạng"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Ủy quyền phiên với máy chủ"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Chấp thuận của máy chủ"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Xác minh định danh máy chủ"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Kết nối UDP trực tiếp / bắt tay bảo mật"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Khởi tạo cửa sổ từ xa"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Khởi tạo bộ giải mã video"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Khởi tạo âm thanh"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Khởi tạo đầu vào"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Chọn màn hình ảo"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Gói video đầu tiên"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Ghép lại khung video"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Khung đầu tiên được giải mã"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Hiển thị khung đầu tiên"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Đang phát trực tuyến"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Gửi nhật ký cần địa chỉ API HTTPS. Kiểm tra cấu hình máy chủ."
+
+msgid "Check your sign-in and try again."
+msgstr "Kiểm tra đăng nhập và thử lại."
+
+msgid "Too many reports. Please try again later."
+msgstr "Quá nhiều báo cáo. Vui lòng thử lại sau."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Nội dung tải lên quá lớn. Đóng hộp thoại này và chuẩn bị báo cáo mới."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Máy chủ không thể xác thực báo cáo hoặc phiên bản chấp thuận này. Cập nhật ứng dụng và thử lại."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Máy chủ này không nhận nhật ký. Thử lại sau."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Không thể xác nhận đã gửi đến. Kiểm tra kết nối và thử lại. Báo cáo có thể đã đến rồi."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Không tìm thấy nhật ký ứng dụng. Tái hiện sự cố rồi mở lại hộp thoại này."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Không thể chuẩn bị nhật ký. Đóng hộp thoại này và thử lại."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Không thể mở trình duyệt. Truy cập {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Giữ mô tả trong 1.000 byte UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Nhật ký vượt giới hạn tải lên."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Không thể lưu dữ liệu hỗ trợ.\n\nChuyển tệp portable đến thư mục ghi được bình thường, như Màn hình nền, rồi chạy lại. Nếu vẫn bị, hãy gửi mã thoát bên dưới cho bộ phận hỗ trợ."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support đã đang chạy từ thư mục này.\n\nQuay lại cửa sổ đang mở. Để khởi động lại, hãy thoát chương trình hiện tại từ cửa sổ đó trước khi chạy lại."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support gặp lỗi không mong muốn.\n\nĐóng cửa sổ này và chạy lại AirDesk Support. Nếu vẫn bị, hãy gửi mã thoát bên dưới cho bộ phận hỗ trợ."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Không thể khởi động AirDesk Support.\n\nĐóng cửa sổ này, tải lại tệp portable từ trang web chính thức rồi chạy. Nếu vẫn bị, hãy gửi mã thoát bên dưới cho bộ phận hỗ trợ."
+
+msgid "Exit code: {code}"
+msgstr "Mã thoát: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Kết nối đến máy chủ đã kết thúc"
+
+msgid "Product feature approval is turned off."
+msgstr "Chấp thuận tính năng sản phẩm đang tắt."
+
+msgid "Ad · {sponsor}"
+msgstr "Quảng cáo · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Tìm hiểu thêm  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Quảng cáo"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Nhập số AirDesk 9 chữ số."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Không tìm thấy số này hoặc bạn không có quyền kết nối."
+
+msgid "Computer not found."
+msgstr "Không tìm thấy máy tính."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Máy chủ không gửi được video ở tốc độ khung hình này; giữ tốc độ hiện tại"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Máy chủ không gửi được video ở tốc độ khung hình yêu cầu; dùng tốc độ thấp hơn"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Tốc độ khung hình này yêu cầu mọi người xem đều có Pro; giữ tốc độ hiện tại"
+
+msgid "Allow AirDesk"
+msgstr "Cho phép AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Kéo AirDesk vào danh sách"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Thả biểu tượng vào danh sách ứng dụng trong Cài đặt hệ thống, rồi bật công tắc của nó."
+
+msgid "More options"
+msgstr "Tùy chọn khác"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Tự động chọn codec cả hai thiết bị đều hỗ trợ bằng phần cứng: HEVC, rồi AV1, rồi H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Tự động"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Tắt: tần số quét màn hình phải ít nhất gấp 2x FPS luồng"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Tắt: video lớn hơn 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Tắt: cần video SDR 8-bit"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Tắt: FPS luồng phải từ 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Tắt: không có đồng hồ hiển thị"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC từ xa đang chuyển sang màn hình đã đăng nhập. Đang kết nối lại..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Tối đa 4× FPS luồng"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K trở xuống · SDR 8-bit"
+
+msgid "Off: video is larger than 4K"
+msgstr "Tắt: video lớn hơn 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Dùng LS1 cho đến khi trình điều khiển chấp nhận"
+
+msgid "Not allowed on this computer:"
+msgstr "Không được phép trên máy tính này:"
+
+msgid "keyboard and mouse"
+msgstr "bàn phím và chuột"
+
+msgid "audio"
+msgstr "âm thanh"
+
+msgid "clipboard"
+msgstr "bảng nhớ tạm"
+
+msgid "file transfer"
+msgstr "truyền tệp"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Không thể xóa một số mục. Làm mới để xem còn lại gì."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Không thể xóa mục. Có thể đang mở trong chương trình khác."
+
+msgid "This folder has too many items for this action."
+msgstr "Thư mục này có quá nhiều mục cho thao tác này."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Cập nhật AirDesk trên máy chủ để dùng thao tác này."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Tệp này không phải văn bản nên không sửa được."
+
+msgid "This file's text encoding is not supported."
+msgstr "Không hỗ trợ mã hóa văn bản của tệp này."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Không sửa được tệp lớn hơn 64 MiB."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Một số ký tự không lưu được bằng mã hóa của tệp này."
+
+msgid "Choose a file."
+msgstr "Chọn một tệp."
+
+msgid "Deleting…"
+msgstr "Đang xóa…"
+
+msgid "Deleted"
+msgstr "Đã xóa"
+
+msgid "Deleted {count} items"
+msgstr "Đã xóa {count} mục"
+
+msgid "Duplicating…"
+msgstr "Đang nhân bản…"
+
+msgid "Duplicated as {name}"
+msgstr "Đã nhân bản thành {name}"
+
+msgid "Opening…"
+msgstr "Đang mở…"
+
+msgid "Saving…"
+msgstr "Đang lưu…"
+
+msgid "Saved"
+msgstr "Đã lưu"
+
+msgid "Another file operation is running."
+msgstr "Đang chạy thao tác tệp khác."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Dòng {line}/{lines}, cột {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Bộ đệm cắt trống"
+
+msgid "Nothing to undo"
+msgstr "Không có gì để hoàn tác"
+
+msgid "Nothing to redo"
+msgstr "Không có gì để làm lại"
+
+msgid "Not found"
+msgstr "Không tìm thấy"
+
+msgid "Replaced {count} occurrences"
+msgstr "Đã thay {count} chỗ"
+
+msgid "Enter a line number"
+msgstr "Nhập số dòng"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Thả tệp vào khung máy tính từ xa để gửi."
+
+msgid "Remote computer"
+msgstr "Máy tính từ xa"
+
+msgid "This computer"
+msgstr "Máy tính này"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Đã từ chối quyền quản trị viên. Cài đặt đánh thức không đổi."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows vẫn đang áp dụng cài đặt đánh thức. Kiểm tra lại sau ít phút."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Không thể đổi cài đặt đánh thức. Thử lại hoặc bật trong Trình quản lý thiết bị."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Đã từ chối quyền quản trị viên. Dịch vụ không đổi."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Đã từ chối cấp quyền. Khởi chạy khi đăng nhập không đổi."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Không thể cài dịch vụ AirDesk. Thử lại hoặc cài lại AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Không thể gỡ dịch vụ AirDesk. Thử lại."
+
+msgid "Could not change start on login."
+msgstr "Không thể đổi khởi chạy khi đăng nhập."
+
+msgid "AirDesk service installed"
+msgstr "Đã cài dịch vụ AirDesk"
+
+msgid "AirDesk service removed"
+msgstr "Đã gỡ dịch vụ AirDesk"
+
+msgid "Start on login turned on"
+msgstr "Đã bật khởi chạy khi đăng nhập"
+
+msgid "Start on login turned off"
+msgstr "Đã tắt khởi chạy khi đăng nhập"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Đã từ chối quyền quản trị viên Windows nên bản cập nhật chưa được cài. AirDesk sẽ không hỏi lại cho đến khi bạn chọn Thử lại hoặc khởi động lại AirDesk."
+
+msgid "This computer is already online."
+msgstr "Máy tính này đã trực tuyến."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Đã chuyển yêu cầu đánh thức đến một thiết bị AirDesk. Kiểm tra trạng thái máy tính sau khi nó khởi động."
+
+msgid "Last device activity"
+msgstr "Hoạt động gần nhất của thiết bị"
+
+msgid "Remote boot"
+msgstr "Khởi động từ xa"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "{ext} file"
+msgstr "Tệp {ext}"
+
+msgid "{count} items"
+msgstr "{count} mục"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} tệp và {folders} thư mục. Tổng kích thước: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Máy tính từ xa đã chặn truy cập thư mục này. Trên Mac, cho phép AirDesk trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Tệp & Thư mục (hoặc Toàn quyền truy cập ổ đĩa) trên máy đó."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS đã chặn truy cập thư mục này. Cho phép AirDesk trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Tệp & Thư mục (hoặc Toàn quyền truy cập ổ đĩa), rồi làm mới."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Truy cập thư mục này bị từ chối trên máy tính này."
+
+msgid "CCTV view"
+msgstr "Chế độ xem kiểu CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Thoát chế độ CCTV"
+
+msgid "{count} computers"
+msgstr "{count} máy tính"
+
+msgid "USB sharing service unavailable."
+msgstr "Dịch vụ chia sẻ USB không khả dụng."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Kiểm tra trình xuất USB/IP trên PC này."
+
+msgid "No USB devices are shared on this PC."
+msgstr "PC này không chia sẻ thiết bị USB nào."
+
+msgid "Share a device, then search again."
+msgstr "Hãy chia sẻ một thiết bị rồi tìm lại."
+
+msgid "Shared on this PC"
+msgstr "Đã chia sẻ trên PC này"
+
+msgid "Shared on the remote PC"
+msgstr "Đã chia sẻ trên PC từ xa"
+
+msgid "Send to remote"
+msgstr "Gửi đến máy từ xa"
+
+msgid "Use on this PC"
+msgstr "Dùng trên PC này"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Không nhận được USB từ xa."
+
+msgid "Searching the remote PC…"
+msgstr "Đang tìm trên PC từ xa…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Chia sẻ USB từ xa không khả dụng."
+
+msgid "Search to check the remote PC."
+msgstr "Tìm để kiểm tra PC từ xa."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "PC từ xa không chia sẻ thiết bị USB nào."
+
+msgid "Other USB devices on this PC"
+msgstr "Thiết bị USB khác trên PC này"
+
+msgid "This PC"
+msgstr "PC này"
+
+msgid "Remote PC"
+msgstr "PC từ xa"
+
+msgid "Searching this PC…"
+msgstr "Đang tìm trên PC này…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Thiết bị USB khác trên PC từ xa"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Hãy mở khóa màn hình Windows trên PC từ xa."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB từ xa cần quyền đầu vào và truyền tệp."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC từ xa không hỗ trợ dò tìm thiết bị USB."
+
+msgid "Remote USB search timed out."
+msgstr "Tìm USB từ xa hết thời gian chờ."
+
+msgid "Remote USB search failed."
+msgstr "Tìm USB từ xa thất bại."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Thiết bị đã kết nối cần AirDesk mới hơn trên PC từ xa."
+
+msgid "Share a device locally to send it."
+msgstr "Chia sẻ thiết bị tại máy để gửi."
+
+msgid "{count} more USB devices"
+msgstr "Thêm {count} thiết bị USB"
+
+msgid "USB devices"
+msgstr "Thiết bị USB"
+
+msgid "USB device"
+msgstr "Thiết bị USB"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+msgid "Forwarding"
+msgstr "Đang chuyển tiếp"
+
+msgid "Release device"
+msgstr "Nhả thiết bị"
+
+msgid "This PC → Remote PC"
+msgstr "PC này → PC từ xa"
+
+msgid "Remote PC → This PC"
+msgstr "PC từ xa → PC này"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Làm mới để kiểm tra thiết bị USB trên PC này."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Làm mới để kiểm tra thiết bị USB trên PC từ xa."
+
+msgid "Share a device, then refresh."
+msgstr "Chia sẻ thiết bị rồi làm mới."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Nếu thiếu, hãy cài USB/IP trên PC này."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Nếu thiếu, hãy cài USB/IP trên PC từ xa."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Cài đặt → Làm máy chủ → Cài USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Trên PC này, kiểm tra USB/IP trong Cài đặt → Làm máy chủ để bật chia sẻ tạm thời."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC nhận cần USB/IP."
+
+msgid "Share and send"
+msgstr "Chia sẻ và gửi"
+
+msgid "Not shared"
+msgstr "Chưa chia sẻ"
+
+msgid "Preparing USB device…"
+msgstr "Đang chuẩn bị thiết bị USB…"
+
+msgid "Reconnect this session"
+msgstr "Kết nối lại phiên này"
+
+msgid "Reconnecting"
+msgstr "Đang kết nối lại"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Nhờ chủ máy chia sẻ trên PC từ xa."
+
+msgid "USB permissions required."
+msgstr "Cần quyền USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Đầu vào, bàn phím, chuột và truyền tệp"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Send as mic"
+msgstr "Gửi làm micrô"
+
+msgid "The whole USB device moves."
+msgstr "Toàn bộ thiết bị USB được chuyển đi."
+
+msgid "Sets the remote default input."
+msgstr "Đặt làm đầu vào mặc định ở máy từ xa."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Đã kết nối micrô USB làm đầu vào mặc định ở máy từ xa."
+
+msgid "Share microphone"
+msgstr "Chia sẻ micrô"
+
+msgid "Stop sharing microphone"
+msgstr "Dừng chia sẻ micrô"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Đang chia sẻ micrô này với PC từ xa."
+
+msgid "Microphone sharing stopped."
+msgstr "Đã dừng chia sẻ micrô."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Kiểm tra việc nhận micrô trên máy chủ. Windows cần AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Cập nhật AirDesk trên máy chủ để chia sẻ micrô."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Chia sẻ micrô cần quyền âm thanh."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Kiểm tra micrô và quyền riêng tư của nó."
+
+msgid "Checking the remote microphone…"
+msgstr "Đang kiểm tra micrô từ xa…"
+
+msgid "Host microphone unavailable"
+msgstr "Micrô máy chủ không khả dụng"
+
+msgid "Host microphone ready"
+msgstr "Micrô máy chủ đã sẵn sàng"
+
+msgid "USB audio"
+msgstr "Âm thanh USB"
+
+msgid "USB/IP setup required"
+msgstr "Cần thiết lập USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Chọn thiết bị để thiết lập USB/IP trên PC này."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Thiết lập USB/IP và chia sẻ thiết bị này?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk sẽ mở thiết lập USB/IP với chấp thuận của quản trị viên, rồi chia sẻ thiết bị này. Việc thiết lập có thể khởi động lại hub USB và chuyển dịch vụ chia sẻ sang khởi động theo yêu cầu."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Mọi chức năng âm thanh chuyển cùng nhau. Nếu micrô không tự được chọn, hãy chọn trong Sound → Input trên PC từ xa."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Chia sẻ USB kết thúc khi phiên này ngắt. Thiết bị không dùng được tại máy khi đang được dùng từ xa."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Đã kết nối âm thanh USB. Chọn micrô trong Sound → Input trên PC từ xa."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk không thể xác minh usbipd-win 5.3.0. Kiểm tra phiên bản, chữ ký và thư mục cài đặt."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Khởi động lại Windows để hoàn tất thiết lập USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control đã chặn thiết lập USB/IP. Liên hệ quản trị viên."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Thiết lập USB/IP thất bại. Kiểm tra USB/IP trong Cài đặt → Làm máy chủ."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Chia sẻ USB tạm thời vẫn tắt. Đóng kết nối USB/IP khác và kiểm tra cài đặt dịch vụ, tường lửa."
+
+msgid "Device"
+msgstr "Thiết bị"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Thiết bị này sẽ vẫn được chia sẻ sau khi phiên kết thúc. Máy tính khác truy cập được dịch vụ USB/IP cũng có thể truy cập nó. Thiết bị không dùng được tại máy khi đang được dùng từ xa."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Để dừng chia sẻ, xác minh bus ID bằng usbipd list và chạy lệnh này với quyền quản trị viên:"
+
+msgid "USB sharing was cancelled."
+msgstr "Đã hủy chia sẻ USB."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Thiết bị USB đã thay đổi. Làm mới danh sách và thử lại."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Chia sẻ USB thất bại. Kiểm tra dịch vụ USB/IP và làm mới danh sách."
+
+msgid "This USB device is already in use"
+msgstr "Thiết bị USB này đang được dùng"
+
+msgid "The host USB connection limit was reached"
+msgstr "Đã đạt giới hạn kết nối USB của máy chủ"
+
+msgid "This USB session is already open"
+msgstr "Phiên USB này đã được mở"
+
+msgid "The USB device check timed out"
+msgstr "Kiểm tra thiết bị USB hết thời gian chờ"
+
+msgid "USB/IP device check could not start"
+msgstr "Không thể bắt đầu kiểm tra thiết bị USB/IP"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Kiểm tra USB/IP trên PC nhận và làm mới danh sách."
+
+msgid "USB device connection stopped"
+msgstr "Kết nối thiết bị USB đã dừng"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Không thể kết nối lại thiết bị USB. Làm mới danh sách và thử lại."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Yêu cầu chia sẻ USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Xem yêu cầu trong cửa sổ chính của AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Cần thiết lập micrô"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Cài trình điều khiển USB/IP từ cửa sổ chính AirDesk để nhận âm thanh micrô."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Thiếu trình điều khiển nhận USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Mở cửa sổ chính AirDesk và cài trình điều khiển để nhận thiết bị USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Chia sẻ USB"
+
+msgid "The USB share request was not approved."
+msgstr "Yêu cầu chia sẻ USB không được chấp thuận."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Không thể kết nối thiết bị USB từ xa. Kiểm tra menu USB trong AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Đã yêu cầu kết nối thiết bị USB"
+
+msgid "USB device disconnected"
+msgstr "Đã ngắt thiết bị USB"
+
+msgid "USB device connected"
+msgstr "Đã kết nối thiết bị USB"
+
+msgid "USB device connection timed out"
+msgstr "Kết nối thiết bị USB hết thời gian chờ"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Ngắt một thiết bị USB hiện có để kết nối thiết bị khác"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Tìm lại; thiết bị USB này không còn được chia sẻ theo ID đó"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP yêu cầu thành viên Pro và đã bật quyền bàn phím, chuột và truyền tệp"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Xuất USB/IP cần màn hình Windows đang hoạt động"
+
+msgid "USB/IP export is no longer available"
+msgstr "Xuất USB/IP không còn khả dụng"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP chưa sẵn sàng"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Thiết bị USB này đã hoặc đang được kết nối"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Đợi thiết bị USB trước đó ngắt xong"
+
+msgid "Administrator permission was declined."
+msgstr "Đã từ chối quyền quản trị viên."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Không thể nhận diện PC nhận."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Chia sẻ có thể vẫn đang bật. Kiểm tra danh sách thiết bị USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Đã hủy chuyển tiếp. Kiểm tra chia sẻ USB còn bật không."
+
+msgid "Remote volume"
+msgstr "Âm lượng từ xa"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Cuộn lên"
+
+msgid "Scroll down"
+msgstr "Cuộn xuống"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "Absolute mouse mode"
+msgstr "Chế độ chuột tuyệt đối"
+
+msgid "Automatic"
+msgstr "Tự động"
+
+msgid "Exit fullscreen"
+msgstr "Thoát toàn màn hình"
+
+msgid "Hide log"
+msgstr "Ẩn nhật ký"
+
+msgid "Hide toolbar"
+msgstr "Ẩn thanh công cụ"
+
+msgid "Keyboard and navigation"
+msgstr "Bàn phím và điều hướng"
+
+msgid "Next"
+msgstr "Tiếp"
+
+msgid "Previous"
+msgstr "Trước"
+
+msgid "Recent apps"
+msgstr "Ứng dụng gần đây"
+
+msgid "Refresh Android screen"
+msgstr "Làm mới màn hình Android"
+
+msgid "Show all windows"
+msgstr "Hiện mọi cửa sổ"
+
+msgid "Source size"
+msgstr "Kích thước nguồn"
+
+msgid "Stream resolution"
+msgstr "Độ phân giải luồng"
+
+msgid "Host video total"
+msgstr "Tổng video máy chủ"
+
+msgid "Host capture"
+msgstr "Thu hình máy chủ"
+
+msgid "Host encode"
+msgstr "Mã hóa máy chủ"
+
+msgid "Host video frame time"
+msgstr "Thời gian khung video máy chủ"
+
+msgid "Client video total"
+msgstr "Tổng video máy khách"
+
+msgid "Client decode"
+msgstr "Giải mã máy khách"
+
+msgid "Client video frame time"
+msgstr "Thời gian khung video máy khách"
+
+msgid "Network latency"
+msgstr "Độ trễ mạng"
+
+msgid "Host audio total"
+msgstr "Tổng âm thanh máy chủ"
+
+msgid "Host audio encode"
+msgstr "Mã hóa âm thanh máy chủ"
+
+msgid "Host audio frame time"
+msgstr "Thời gian khung âm thanh máy chủ"
+
+msgid "Client audio total"
+msgstr "Tổng âm thanh máy khách"
+
+msgid "Client audio decode"
+msgstr "Giải mã âm thanh máy khách"
+
+msgid "Client audio frame time"
+msgstr "Thời gian khung âm thanh máy khách"
+
+msgid "AirDesk packet metrics"
+msgstr "Số liệu gói AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Yêu cầu in PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Chọn PDF để in trên {host}"
+
+msgid "Send to remote printer"
+msgstr "Gửi đến máy in từ xa"
+
+msgid "PDF documents"
+msgstr "Tài liệu PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF không hợp lệ hoặc đã thay đổi. Chọn PDF cục bộ tối đa 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Đang có lệnh in PDF."
+
+msgid "Could not open the PDF chooser."
+msgstr "Không thể mở trình chọn PDF."
+
+msgid "PDF print request queued."
+msgstr "Yêu cầu in PDF đã xếp hàng."
+
+msgid "PDF print request failed."
+msgstr "Yêu cầu in PDF thất bại."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Phiên này không in từ xa được."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF từ xa"
+
+msgid "PDF submitted to the host print portal."
+msgstr "Đã gửi PDF đến cổng in của máy chủ."
+
+msgid "Printing was cancelled on the host."
+msgstr "Lệnh in đã bị hủy trên máy chủ."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Chưa xác nhận gửi in PDF. Kiểm tra hàng đợi in của máy chủ trước khi thử lại."
+
+msgid "PDF handed to the host print handler."
+msgstr "Đã giao PDF cho trình xử lý in của máy chủ."
+
+msgid "No PDF was selected."
+msgstr "Chưa chọn PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "Đã lưu PDF trên máy chủ. Chưa bắt đầu in."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Đã lưu ảnh chụp: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Chụp màn hình thất bại: không thể chụp khung hình hiện tại"
+
+msgid "Could not save the screenshot."
+msgstr "Không thể lưu ảnh chụp màn hình."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Không thể xác minh ảnh chụp đã lưu."
+
+msgid "Could not save the screenshot details."
+msgstr "Không thể lưu chi tiết ảnh chụp."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Không thể sao chép ảnh chụp vào bảng nhớ tạm."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Đã sao chép ảnh chụp vào bảng nhớ tạm"
+
+msgid "Could not open the captures folder."
+msgstr "Không thể mở thư mục ảnh chụp/bản ghi."
+
+msgid "Captures folder opened"
+msgstr "Đã mở thư mục ảnh chụp/bản ghi"
+
+msgid "Recording started: {folder}"
+msgstr "Đã bắt đầu ghi: {folder}"
+
+msgid "Recording stopped"
+msgstr "Đã dừng ghi"
+
+msgid "Recording disabled by host policy"
+msgstr "Chính sách máy chủ tắt ghi hình"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Đã dừng ghi: vượt hạn mức đĩa"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Đã dừng ghi: không thể lưu khung hình"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Đã dừng ghi: không thể ghi tệp video"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Đầu vào từ xa không khả dụng. Kiểm tra quyền của tài khoản này với /dev/uinput. AirDesk thử lại mỗi 5 giây."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Đầu vào từ xa không khả dụng. Kiểm tra mô-đun uinput đã nạp. AirDesk thử lại mỗi 5 giây."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Đầu vào từ xa không khả dụng. Kiểm tra quyền truy cập màn hình X11. AirDesk thử lại mỗi 5 giây."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Đầu vào từ xa không khả dụng. AirDesk thử lại mỗi 5 giây."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Phương thức đầu vào từ xa này không khả dụng. Kiểm tra cài đặt đầu vào và bản dựng đã cài."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Không thể gửi nội dung thả vào: chọn tối đa 256 tệp có đường dẫn hợp lệ."
+
+msgid "Unable to read the dropped file path."
+msgstr "Không thể đọc đường dẫn tệp đã thả."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "cần phiên máy tính Pro đang kết nối để xem tổng quan màn hình"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "máy chủ chưa xác nhận khả năng xem tổng quan màn hình"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Không có kích thước nguồn cho tổng quan màn hình"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Đợi tổng quan màn hình trước khôi phục xong luồng"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Đợi đổi màn hình hiện tại xong rồi mới mở tổng quan"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Khôi phục luồng tổng quan màn hình hết thời gian; cài đặt đã lưu được giữ nguyên"
+
+msgid "Monitor overview source request timed out"
+msgstr "Yêu cầu nguồn tổng quan màn hình hết thời gian chờ"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Khôi phục luồng tổng quan màn hình thất bại: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Tổng quan màn hình không thể khôi phục luồng; cài đặt đã lưu được giữ nguyên"
+
+msgid "Monitor overview window is not ready"
+msgstr "Cửa sổ tổng quan màn hình chưa sẵn sàng"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Đợi khung hình video đầu tiên rồi mới mở tổng quan"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Không thể khởi tạo đầu vào cho tổng quan màn hình"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Luồng tổng quan màn hình thất bại: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Tổng quan màn hình đang chờ máy chủ khôi phục luồng"
+
+msgid "No video"
+msgstr "Không có video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Chia sẻ màn hình không được chấp thuận. Ngắt mọi phiên từ xa, rồi kết nối lại và cho phép chia sẻ trên máy tính này."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Chia sẻ màn hình đã kết thúc. Ngắt mọi phiên từ xa và kết nối lại để yêu cầu chia sẻ lần nữa."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Yêu cầu chia sẻ màn hình hết thời gian. Ngắt mọi phiên từ xa và kết nối lại để thử lại."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Không chia sẻ được cửa sổ. Kiểm tra môi trường máy tính có hỗ trợ chia sẻ một cửa sổ."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Không chia sẻ được màn hình. Kiểm tra dịch vụ chia sẻ máy tính, rồi ngắt mọi phiên từ xa và kết nối lại."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Đã lưu vào Downloads/AirDesk. Bảng nhớ tạm không đổi."
+
+msgid "Client GPU display"
+msgstr "Hiển thị GPU máy khách"
+
+msgid "Current / limit"
+msgstr "Hiện tại / giới hạn"
+
+msgid "Pending data"
+msgstr "Dữ liệu đang chờ"
+
+msgid "In flight"
+msgstr "Đang truyền"
+
+msgid "Packet loss"
+msgstr "Mất gói"
+
+msgid "Sent / received"
+msgstr "Đã gửi / đã nhận"
+
+msgid "Save logs here"
+msgstr "Lưu nhật ký tại đây"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Không thể lưu nhật ký. Chọn thư mục riêng tư do bạn sở hữu."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Có PDF gửi từ máy tính từ xa."
+
+msgid "Print on this computer…"
+msgstr "In trên máy tính này…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "Đã gửi PDF đến cổng in cục bộ."
+
+msgid "Local printing was cancelled."
+msgstr "Đã hủy in tại máy."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Chưa xác nhận gửi in. Kiểm tra hàng đợi in cục bộ trước khi thử lại."
+
+msgid "USB forwarding unavailable"
+msgstr "Không chuyển tiếp được USB"
+
+msgid "USB list unavailable"
+msgstr "Không có danh sách USB"
+
+msgid "No local USB devices"
+msgstr "Không có thiết bị USB cục bộ"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Cài đặt → USB/IP → Cài USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Trên PC này, mở Cài đặt → USB/IP để bật chia sẻ tạm thời."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Thiết lập USB/IP thất bại. Kiểm tra trạng thái trong Cài đặt → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Không thể xác nhận đã chuyển đến"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Kiểm tra Downloads/AirDesk trên PC từ xa trước khi gửi lại."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "MH"
+
+msgid "Screen"
+msgstr "Màn hình"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "T"
+
+msgid "Front"
+msgstr "Trước"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "S"
+
+msgid "Rear"
+msgstr "Sau"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Refresh video"
+msgstr "Làm mới video"
+
+msgid "View only"
+msgstr "Chỉ xem"
+
+msgid "Select a text field before typing."
+msgstr "Chọn ô văn bản trước khi gõ."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Văn bản được gửi khi bạn chốt nhập trên Mac."
+
+msgid "Two-way transfer limit"
+msgstr "Giới hạn truyền hai chiều"
+
+msgid "File transfer limit"
+msgstr "Giới hạn truyền tệp"
+
+msgid "Remote printing for this session"
+msgstr "In từ xa cho phiên này"
+
+msgid "Allow automatic local printing"
+msgstr "Cho phép tự động in tại máy"
+
+msgid "Video source"
+msgstr "Nguồn video"
+
+msgid "Front camera"
+msgstr "Camera trước"
+
+msgid "Rear camera"
+msgstr "Camera sau"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Đầu vào từ xa đang tạm dừng. Hãy quay lại màn hình nền Windows trên máy chủ."
+
+msgid "The Windows desktop is active again."
+msgstr "Màn hình nền Windows đã hoạt động trở lại."
+
+msgid "The stream resolution change got no response."
+msgstr "Yêu cầu đổi độ phân giải luồng không nhận được phản hồi."
+
+msgid "Could not change the stream resolution."
+msgstr "Không thể đổi độ phân giải luồng."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Chế độ chuột bằng tay cầm đang bật"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Chế độ chuột bằng tay cầm đang tắt"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Không thể chuyển video. Hãy kiểm tra quyền máy ảnh và khả năng sử dụng của điện thoại."
+
+msgid "Reboot PC"
+msgstr "Khởi động lại PC"
+
+msgid "Restart remote PC"
+msgstr "Khởi động lại PC từ xa"
+
+msgid "Running tasks will be closed."
+msgstr "Các tác vụ đang chạy sẽ bị đóng."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Thời gian sử dụng vẫn được tính trong khi khởi động lại."
+
+msgid "Restart and reconnect"
+msgstr "Khởi động lại và kết nối lại"
+
+msgid "Re:PC remote screen"
+msgstr "Màn hình từ xa Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Cho phép người dùng từ xa chạy lệnh quản trị viên trong phiên này?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Nhấp Cho phép trên PC này hoặc nhấn F8 trên bàn phím của máy. Windows sẽ yêu cầu quản trị viên phê duyệt."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Nếu vẫn thất bại, một trong các mạng có thể không cho phép kết nối trực tiếp: hãy thử mạng khác như điểm phát sóng điện thoại, hoặc bật IPv6 hay UPnP trên bộ định tuyến."

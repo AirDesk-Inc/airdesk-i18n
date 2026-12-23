@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Väljundi kinnitamine"
+
+msgid "10-bit applied"
+msgstr "10-bit on rakendatud"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10-biti kasutamiseks uuendage hosti rakendust."
+
+msgid "Checking both devices"
+msgstr "Mõlema seadme kontrollimine"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Esmalt valige HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "See seade ei suuda 10-bitti dekodeerida/väljastada"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Host ei suuda 10-bitti kodeerida"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit pole selles ühenduses saadaval."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bitti ei rakendatud · valige uuesti proovimiseks."
+
+msgid "Current output: 8-bit"
+msgstr "Praegune väljund: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Videoväljundi ootamine"
+
+msgid "Active"
+msgstr "Aktiivne"
+
+msgid "Waiting"
+msgstr "Ootamine"
+
+msgid "Experimental"
+msgstr "Katseline"
+
+msgid "Upscaling"
+msgstr "Skaala suurendamine"
+
+msgid "Only when window > video size"
+msgstr "Ainult kui aken > video suurus"
+
+msgid "Frame interpolation"
+msgstr "Kaadrite interpoleerimine"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Ekraani värskendus peab ületama voo FPS-i"
+
+msgid "Up to 2× stream FPS"
+msgstr "Kuni 2× voo FPS"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Vajab vähemalt 30 FPS allikat"
+
+msgid "Waits on a mostly static screen"
+msgstr "Ootab peamiselt staatilise ekraani puhul"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "Kuni 1080p · 8-bitine SDR"
+
+msgid "May add display latency."
+msgstr "Võib lisada kuvalatentsust."
+
+msgid "Color format"
+msgstr "Värvivorming"
+
+msgid "Unavailable"
+msgstr "Pole saadaval"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 nõuab mõlemal poolel riistvaralist tuge."
+
+msgid "Color depth"
+msgstr "Värvisügavus"
+
+msgid "8-bit color"
+msgstr "8-bitine värv"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bitine värv (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "See ekraan ei saanud teie eelistatud värvivormingut kasutada. Lülituti 8-bit 4:2:0 peale."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "See ekraan edastab 8-bit 4:2:0 vormingus."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Sellele ekraanile ei õnnestunud 8-bit 4:2:0 vormingus lülituda."
+
+msgid "Could not switch to this display."
+msgstr "Sellele ekraanile ei õnnestunud lülituda."
+
+msgid "Pending"
+msgstr "Ootel"
+
+msgid "Applied"
+msgstr "Rakendatud"
+
+msgid "Requested"
+msgstr "Taotletud"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Mõlemad seadmed · ainult HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Enne koodeki või 4:4:4 muutmist valige 8-bit."
+
+msgid "Receive clipboard files"
+msgstr "Võta vastu lõikelaua faile"
+
+msgid "Connected team members"
+msgstr "Ühendatud meeskonnaliikmed"
+
+msgid "This connection has no team context"
+msgstr "Sellel ühendusel pole meeskonnakonteksti"
+
+msgid "No other team members are connected"
+msgstr "Teisi meeskonnaliikmeid pole ühendatud"
+
+msgid " · Overview"
+msgstr " · Ülevaade"
+
+msgid "Back"
+msgstr "Tagasi"
+
+msgid "Auto"
+msgstr "Automaatne"
+
+msgid "Fit"
+msgstr "Sobita"
+
+msgid "Fit to view"
+msgstr "Mahuta vaatesse"
+
+msgid "Close"
+msgstr "Sule"
+
+msgid "Close overview"
+msgstr "Sulge ülevaade"
+
+msgid "Display"
+msgstr "Ekraan"
+
+msgid " · Waiting"
+msgstr " · Ootel"
+
+msgid " · View only"
+msgstr " · Ainult vaatamine"
+
+msgid " · Active"
+msgstr " · Aktiivne"
+
+msgid "Focus  ↗"
+msgstr "Fookus  ↗"
+
+msgid "Mute remote audio"
+msgstr "Vaigista kaugheli"
+
+msgid "Unmute remote audio"
+msgstr "Tühista kaugheli vaigistamine"
+
+msgid "Hide stats"
+msgstr "Peida statistika"
+
+msgid "Native resolution"
+msgstr "Omane eraldusvõime"
+
+msgid "Resolution"
+msgstr "Eraldusvõime"
+
+msgid "Frame rate"
+msgstr "Kaadrisagedus"
+
+msgid "Displays"
+msgstr "Ekraanid"
+
+msgid " online"
+msgstr " võrgus"
+
+msgid "Switch here · new window on the right"
+msgstr "Lülitu siin · uus aken paremal"
+
+msgid "Select a display in this window."
+msgstr "Valige selles aknas ekraan."
+
+msgid "Monitor overview"
+msgstr "Monitoride ülevaade"
+
+msgid "Add virtual display"
+msgstr "Lisa virtuaalekraan"
+
+msgid "Add only"
+msgstr "Ainult lisa"
+
+msgid "Add VDD in new window"
+msgstr "Lisa VDD uues aknas"
+
+msgid "New window"
+msgstr "Uus aken"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Valige selle ühendusega lisatud virtuaalekraani ID."
+
+msgid "Remove virtual display"
+msgstr "Eemalda virtuaalekraan"
+
+msgid "Refresh displays"
+msgstr "Värskenda ekraane"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Täiendavad ekraaniaknad on saadaval Pro paketiga."
+
+msgid "Organization & contract"
+msgstr "Organisatsioon ja leping"
+
+msgid "Devices & team"
+msgstr "Seadmed ja meeskond"
+
+msgid "My account"
+msgstr "Minu konto"
+
+msgid "Find USB devices"
+msgstr "Otsi USB-seadmeid"
+
+msgid "Exported on this PC"
+msgstr "Selles arvutis eksporditud"
+
+msgid "Not available yet"
+msgstr "Pole veel saadaval"
+
+msgid "Connected"
+msgstr "Ühendatud"
+
+msgid "Connecting"
+msgstr "Ühendamine"
+
+msgid "Connect"
+msgstr "Ühenda"
+
+msgid "Disconnect USB device"
+msgstr "Lahuta USB-seade"
+
+msgid "Organization"
+msgstr "Organisatsioon"
+
+msgid "My computers"
+msgstr "Minu arvutid"
+
+msgid "Team computers · members · roles"
+msgstr "Meeskonna arvutid · liikmed · rollid"
+
+msgid "Seats · plan · billing"
+msgstr "Kohad · pakett · arveldus"
+
+msgid "Plan & billing"
+msgstr "Pakett ja arveldus"
+
+msgid "Available with Pro"
+msgstr "Saadaval Pro paketiga"
+
+msgid "Multiple display windows"
+msgstr "Mitu ekraaniakent"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 värv"
+
+msgid "Screen recording"
+msgstr "Ekraanisalvestus"
+
+msgid "Explore Pro"
+msgstr "Tutvu Pro võimalustega"
+
+msgid "Available with Teams"
+msgstr "Saadaval Teams-paketiga"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · meeskonnahaldus"
+
+msgid "Contract support"
+msgstr "Lepinguline tugi"
+
+msgid "Deployment & support"
+msgstr "Juurutamine ja tugi"
+
+msgid "Support is subject to your contract."
+msgstr "Tugi sõltub teie lepingust."
+
+msgid "Send shortcut"
+msgstr "Saada otsetee"
+
+msgid "Task Manager"
+msgstr "Tegumihaldur"
+
+msgid "More tools"
+msgstr "Veel tööriistu"
+
+msgid "Show log"
+msgstr "Kuva logi"
+
+msgid "Open captures folder"
+msgstr "Ava jäädvustuste kaust"
+
+msgid "Video codec"
+msgstr "Videokoodek"
+
+msgid "Statistics fields"
+msgstr "Statistikaväljad"
+
+msgid "On"
+msgstr "Sees"
+
+msgid "Off"
+msgstr "Väljas"
+
+msgid "Quick settings"
+msgstr "Kiirseaded"
+
+msgid "2× interpolated"
+msgstr "2× interpoleeritud"
+
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgid "Native sends the display's original pixels."
+msgstr "Omane edastab ekraani algsed pikslid."
+
+msgid "Bitrate limit"
+msgstr "Bitikiiruse piirang"
+
+msgid "Clipboard transfer rate"
+msgstr "Lõikelaua edastuskiirus"
+
+msgid "Video quality"
+msgstr "Video kvaliteet"
+
+msgid "Bitrate"
+msgstr "Bitikiirus"
+
+msgid "Input & audio"
+msgstr "Sisend ja heli"
+
+msgid "Mouse mode"
+msgstr "Hiirerežiim"
+
+msgid "Absolute"
+msgstr "Absoluutne"
+
+msgid "Relative"
+msgstr "Suhteline"
+
+msgid "Muted"
+msgstr "Vaigistatud"
+
+msgid "Open"
+msgstr "Ava"
+
+msgid "Privacy mode"
+msgstr "Privaatsusrežiim"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Peida hosti ekraan · kohalik sisend lubatud"
+
+msgid "Hide host screen · block local input"
+msgstr "Peida hosti ekraan · blokeeri kohalik sisend"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Kohalik vabastamine: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Lõikelaua failide jagamine"
+
+msgid "Send clipboard files"
+msgstr "Saada lõikelaua failid"
+
+msgid "File transfer list"
+msgstr "Failiedastuste loend"
+
+msgid "File transfer rate"
+msgstr "Failiedastuse kiirus"
+
+msgid "Capture & statistics"
+msgstr "Jäädvustamine ja statistika"
+
+msgid "Stop recording"
+msgstr "Peata salvestamine"
+
+msgid "Record screen"
+msgstr "Salvesta ekraan"
+
+msgid "Copy screen"
+msgstr "Kopeeri ekraan"
+
+msgid "Capture screen"
+msgstr "Jäädvusta ekraan"
+
+msgid "Hide statistics"
+msgstr "Peida statistika"
+
+msgid "Show statistics"
+msgstr "Kuva statistika"
+
+msgid "More tools · statistics fields"
+msgstr "Veel tööriistu · statistikaväljad"
+
+msgid "Fullscreen"
+msgstr "Täisekraan"
+
+msgid "Disconnect"
+msgstr "Katkesta ühendus"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Väljas"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Üle 1080p eraldusvõime, üle 60 FPS kaadrisageduse ja 4:4:4 jaoks on vaja Pro liikmesust"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Brauserit ei õnnestunud avada. Proovige turvakontrolli nuppu uuesti."
+
+msgid "Could not open browser. URL: "
+msgstr "Brauserit ei õnnestunud avada. URL: "
+
+msgid "Connected computer"
+msgstr "Ühendatud arvuti"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Failihaldur"
+
+msgid "Remote automation"
+msgstr "Kaugautomatiseerimine"
+
+msgid "Remote tools"
+msgstr "Kaugtööriistad"
+
+msgid "Default display"
+msgstr "Vaikeekraan"
+
+msgid "Display "
+msgstr "Ekraan "
+
+msgid " · Connected"
+msgstr " · Ühendatud"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Oodatakse, kuni Windowsi hosti teenus registreerib selle arvuti."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Selle arvuti jagamisseadet ei õnnestunud salvestada."
+
+msgid "Could not save debug mode."
+msgstr "Silumisrežiimi ei õnnestunud salvestada."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Rakenduse keelt ei õnnestunud salvestada. Proovige uuesti."
+
+msgid "Auto (account)"
+msgstr "Automaatne (konto)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Hosti otseteed pole saadaval. Sissetulevate kaugühenduste lõpetamiseks kasutage „Lõpeta jagamine“."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Hosti otseteed pole saadaval. Proovige muud klahvikombinatsiooni või kontrollige süsteemi lube."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Otsetee salvestamist ei õnnestunud alustada. Proovige uuesti."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Failiedastus on juba pooleli. Proovige uuesti, kui see on lõppenud."
+
+msgid "Failed stage: "
+msgstr "Ebaõnnestunud etapp: "
+
+msgid "Reason: "
+msgstr "Põhjus: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Protsess ei teatanud täpsemat põhjust."
+
+msgid "Next step: "
+msgstr "Järgmine samm: "
+
+msgid "Error code: "
+msgstr "Veakood: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "See arvuti on ainult hosti režiimis, sest väljuvat kaugkasutust pole olnud 30 päeva. Teiste arvutitega ühendumiseks logige siin uuesti sisse. Sissetulevad ühendused jäävad saadavaks."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Salvestiste kausta ei õnnestunud avada: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Kaugseaded on kehtetud"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Seadete muudatust ei õnnestunud mõnesse kaugaknasse saata"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Kaugakna seaded klapivad: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Kaugakna seaded lükati tagasi: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Ei õnnestunud kinnitada, kas kaugakna bitikiirus rakendati: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Host rakendas teistsuguse bitikiiruse piirangu: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Kaugakna seadete kinnitamine: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Kaugakna seaded klapivad: {counts} — klappimata aknad on ootel, tagasi lükatud või vajavad taasühendamist. Iga tööriistariba näitab oma praeguseid väärtusi"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Kahe monitori ühendused on saadaval Pro või kõrgema paketiga"
+
+msgid "Could not read network adapters."
+msgstr "Võrguadaptereid ei õnnestunud lugeda."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Vajalik on administraatori luba. Proovige uuesti lubada."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Kaugkäivitus on valmis · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Võimalik, et Wake on LAN / PCIe äratus tuleb lubada ka BIOS-is/UEFI-s."
+
+msgid "Install link sent to your account email."
+msgstr "Installilink saadeti teie konto e-postile."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Installilinki ei õnnestunud saata. Proovige hiljem uuesti."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Teie valikut ei õnnestunud salvestada. Aruandlust ei lubatud. Proovige uuesti."
+
+msgid "Could not open browser: {url}"
+msgstr "Brauserit ei õnnestunud avada: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Hosti otseteede kasutamiseks lubage macOS-i seadetes AirDeskile hõlbustuse juurdepääs."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS-i hosti otseteed toetavad funktsiooniklahve F1 kuni F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Hosti otseteid ei õnnestunud registreerida. Kontrollige operatsioonisüsteemi lube ja proovige uuesti."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "See otsetee on juba kasutusel. Valige muu klahvikombinatsioon."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Operatsioonisüsteem reserveerib selle otsetee. Valige muu klahvikombinatsioon."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Otsetee seadeid ei õnnestunud salvestada. Proovige uuesti."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Lisage klahvile Ctrl, Alt või Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Seda otseteed ei õnnestunud rakendada. Valige muu klahvikombinatsioon."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Eelmise ekraani puhastamine on takerdunud. Uued ekraaniühendused pole ajutiselt saadaval; sisendi- ja terminaliseansid jäävad saadavaks."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Toimingut ei õnnestunud lõpule viia. Kontrollige ühendust ja süsteemi lube ning proovige uuesti."
+
+msgid "Authenticated user"
+msgstr "Autenditud kasutaja"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Kaugühendus"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDeski kaugjuurdepääs on alanud."
+
+msgid "A remote connection has started."
+msgstr "Kaugühendus on alanud."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Kõigi kaugühenduste lõpetamiseks vajutage selles arvutis {shortcut}."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Arvuti: {computer}\nKasutaja: {account}"
+
+msgid "Dismiss"
+msgstr "Sulge"
+
+msgid "Restart"
+msgstr "Taaskäivita"
+
+msgid "Start when the computer starts"
+msgstr "Käivita arvuti käivitumisel"
+
+msgid "Quit"
+msgstr "Välju"
+
+msgid "Turn off host service"
+msgstr "Lülita hosti teenus välja"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — host töötab"
+
+msgid "Choose up to 16 files per send."
+msgstr "Valige ühe saatmise kohta kuni 16 faili."
+
+msgid "Loading…"
+msgstr "Laadimine…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Kasutage kehtivat nime ilma märkideta / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Esmalt avage kaust."
+
+msgid "There is nothing to send here."
+msgstr "Siin pole midagi saata."
+
+msgid "Created"
+msgstr "Loodud"
+
+msgid "Renamed"
+msgstr "Ümber nimetatud"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Seda asukohta ei õnnestunud laadida. Kontrollige teed ja hosti õigusi."
+
+msgid "Preparing files…"
+msgstr "Failide ettevalmistamine…"
+
+msgid "Preparing download…"
+msgstr "Allalaadimise ettevalmistamine…"
+
+msgid "Downloading…"
+msgstr "Allalaadimine…"
+
+msgid "File sent"
+msgstr "Fail on saadetud"
+
+msgid "Transfer skipped"
+msgstr "Edastus jäeti vahele"
+
+msgid "The source and destination are the same item."
+msgstr "Lähte- ja sihtüksus on sama."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Kausta metaandmed ületavad 16 MiB. Saatke väiksemate rühmadena."
+
+msgid "There is not enough free space at the destination."
+msgstr "Sihtkohas pole piisavalt vaba ruumi."
+
+msgid "Available space unknown"
+msgstr "Vaba ruum pole teada"
+
+msgid "free"
+msgstr "vaba"
+
+msgid "Download complete"
+msgstr "Allalaadimine on lõpule viidud"
+
+msgid "Cancelling…"
+msgstr "Tühistamine…"
+
+msgid "Transfer cancelled"
+msgstr "Edastus on tühistatud"
+
+msgid "Connection ended"
+msgstr "Ühendus lõppes"
+
+msgid "Folder"
+msgstr "Kaust"
+
+msgid "File"
+msgstr "Fail"
+
+msgid "Quick access"
+msgstr "Kiirpääs"
+
+msgid "Use a shorter file name filter."
+msgstr "Kasutage lühemat failinime filtrit."
+
+msgid "Home"
+msgstr "Avaleht"
+
+msgid "Desktop"
+msgstr "Töölaud"
+
+msgid "Documents"
+msgstr "Dokumendid"
+
+msgid "Downloads"
+msgstr "Allalaadimised"
+
+msgid "Pictures"
+msgstr "Pildid"
+
+msgid "Music"
+msgstr "Muusika"
+
+msgid "Videos"
+msgstr "Videod"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Selle nimega fail on juba olemas. Valige muu nimi."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Failijuurdepääs pole saadaval. Kontrollige hosti õigusi ja avage seanss uuesti."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Juurdepääs sellele kaustale keelati. Lubage hostis failijuurdepääs ja proovige uuesti."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Lähtefail muutus edastuse ajal. Saatke see uuesti."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Failiedastuste kontrollimiseks uuendage AirDesk mõlemas seadmes."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Faili kontroll ebaõnnestus. Sihtkohta ei asendatud; proovige uuesti."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Faili ei õnnestunud kontrollimiseks lugeda. Kontrollige juurdepääsu ja proovige uuesti."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Host ei kinnitanud failijuurdepääsu. Uuendage mõlemat arvutit ja kontrollige hosti õigusi."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Sümbollinke ei toetata. Valige algne kaust."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Failiedastus ebaõnnestus. Kontrollige asukohta, õigusi ja vaba ruumi."
+
+msgid "Original preserved at: {detail}"
+msgstr "Originaal on säilitatud asukohas: {detail}"
+
+msgid "Sending {name}"
+msgstr "Saatmine: {name}"
+
+msgid "Attention"
+msgstr "Tähelepanu"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Sisend ületab 16 KiB ja seda ei saadetud."
+
+msgid "Closing"
+msgstr "Sulgemine"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Terminali akent ei õnnestunud lähtestada."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Sisendit ei pandud järjekorda. Sulgege seanss ja avage uuesti."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Terminali suurust ei õnnestunud saata. Sulgege seanss ja avage uuesti."
+
+msgid "Unable to send terminal response."
+msgstr "Terminali vastust ei õnnestunud saata."
+
+msgid "Unable to process terminal output."
+msgstr "Terminali väljundit ei õnnestunud töödelda."
+
+msgid "Too many terminal responses."
+msgstr "Liiga palju terminali vastuseid."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Lubage hosti seadetes kaugterminal."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Sellel ühendusel pole lubatud kaugterminali kasutada."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Kaugterminali kasutamine keelati hostis. Kontrollige selle seadeid."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Hosti terminal lõppes. Sulgege see aken ja avage uuesti."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Sisend võib olla osaliselt kohale jõudnud. Kontrollige väljundit ja avage seanss uuesti; ärge saatke käsku pimesi uuesti."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminali viga. Sulgege seanss ja avage uuesti."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminali väljund läks kaotsi. Sulgege seanss ja avage uuesti."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Terminali suuruse muutmist ei õnnestunud kinnitada."
+
+msgid "Connection ended."
+msgstr "Ühendus lõppes."
+
+msgid "Terminal closed."
+msgstr "Terminal on suletud."
+
+msgid "Terminal communication error."
+msgstr "Terminali sideviga."
+
+msgid "Terminal connection was lost."
+msgstr "Terminali ühendus katkes."
+
+msgid "Switch windows"
+msgstr "Vaheta aknaid"
+
+msgid "Privacy"
+msgstr "Privaatsus"
+
+msgid "Two-way file transfer rate"
+msgstr "Kahesuunaline failiedastuse kiirus"
+
+msgid "Toolbar command"
+msgstr "Tööriistariba käsk"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Privaatsusekraani katte olekut ei õnnestunud kinnitada. Proovige see uuesti välja lülitada."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privaatsus sees: hosti ekraan on peidetud. Kohalik sisend on lubatud"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privaatsus väljas: hosti ekraan on taastatud"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privaatsus sees: hosti ekraan ja kohalik sisend on kaitstud"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privaatsus väljas: hosti ekraan ja sisend on taastatud"
+
+msgid "{action} applied"
+msgstr "{action} rakendatud"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: päring saadeti Windowsi teenusele"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Privaatsusrežiimi kasutab teine kaugühendus või seda vabastatakse"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: eelmist käsku alles töödeldakse. Proovige peagi uuesti"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Privaatsusrežiim on saadaval Pro kontoga"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: host ei toeta seda praeguses keskkonnas"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ebaõnnestus: kontrollige hosti AirdeskService'it ja Windowsi tarkvaralise SAS-i poliitikat, mis lubab teenuseid"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: rakendamine hostis ebaõnnestus (kontrollige hosti logi)"
+
+msgid "Privacy mode is on"
+msgstr "Privaatsusrežiim on sees"
+
+msgid "Privacy mode is off"
+msgstr "Privaatsusrežiim on väljas"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: käsu saatmine ebaõnnestus"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: hosti ootamine"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: host ei vasta. Kontrollige hosti värskendust/ühendust (rakendamine pole kinnitatud)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Salvestatud ekraanirežiimi ei õnnestunud rakendada; ekraan avatakse praeguses režiimis"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Hosti ekraanirežiimi muutmine ebaõnnestus: kontrollige toetatud eraldusvõimeid ja värskendussagedusi"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Internetiühenduse puhul on voog {fps} FPS, mida kuvatakse 2x interpoleerimisega 240 FPS-il."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS on saadaval ainult kohtvõrgu (LAN) ühendusega; edastatakse {fps} FPS-iga."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "See ekraan töötab {hz} Hz juures; edastatakse {fps} FPS-iga."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ekraani vahetamisele ei vastatud, seega eraldusvõime muutmine tühistati. Valige see uuesti"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Enne koodeki, 4:4:4 või dekoodri muutmist valige 8-bitine värv ja oodake kinnitust."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Tarkvaraline dekooder pole selle renderdajaga saadaval"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Renderdaja muudatused rakenduvad pärast taasühendamist"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Renderdaja {renderer} muudatus rakendub pärast taasühendamist"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Riistvaraline kodeerimine pole saadaval, seega lülituti CPU-kodeerimisele."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Virtuaalekraani ei õnnestunud aktiveerida. Valige „Seaded > Ekraanid“ all „Lisa ekraan“."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD pole kaugarvutisse paigaldatud. Selle ekraani näidatakse GDI-salvestusega."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Kaugarvuti AirDeskVDD pole saadaval. Selle ekraani näidatakse GDI-salvestusega."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD pole kaugarvutisse paigaldatud"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Kaugarvuti ei toeta virtuaalekraane"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Kaugarvuti virtuaalekraani ei õnnestunud muuta"
+
+msgid "Relative mouse mode"
+msgstr "Suhtelise hiire režiim"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: lülitu absoluutrežiimile"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (pole saadaval)"
+
+msgid "Custom {size}"
+msgstr "Kohandatud {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automaatne"
+
+msgid "Default"
+msgstr "Vaikimisi"
+
+msgid "Display {index}"
+msgstr "Ekraan {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Lõikelaua saatmine... {percent}%"
+
+msgid "No video signal"
+msgstr "Videosignaali pole"
+
+msgid "Unlimited"
+msgstr "Piiramatu"
+
+msgid "Connecting..."
+msgstr "Ühendamine..."
+
+msgid "Host blocked this screen"
+msgstr "Host blokeeris selle ekraani"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Praegune salvestustee ei toeta kohalikku privaatsust"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Privaatsusrežiimi vabastatakse. Proovige peagi uuesti"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Privaatsuse rakendamine aegus või tühistati"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Toetamata failinimi: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Edastuse tunnust ei õnnestunud luua"
+
+msgid "File transfer encryption is not supported"
+msgstr "Failiedastuse krüptimist ei toetata"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 lähtestamine ebaõnnestus"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 pole toetatud"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 arvutamine ebaõnnestus"
+
+msgid "Not a valid absolute file path"
+msgstr "Kehtetu absoluutne failitee"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Sümbollinke ja lingitud kaustu ei saa edastada"
+
+msgid "Could not read the file"
+msgstr "Faili ei õnnestunud lugeda"
+
+msgid "The file changed during the transfer"
+msgstr "Fail muutus edastuse ajal"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Sama edastus on pooleli teises ühenduses"
+
+msgid "The file list is too large or empty"
+msgstr "Failide loend on liiga suur või tühi"
+
+msgid "Invalid file size"
+msgstr "Kehtetu faili suurus"
+
+msgid "The file is too large"
+msgstr "Fail on liiga suur"
+
+msgid "Invalid file information"
+msgstr "Kehtetu failiteave"
+
+msgid "The total file size is too large"
+msgstr "Failide kogusuurus on liiga suur"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Korduvad failinimed või ainult suur-/väiketähtede poolest erinevad nimed"
+
+msgid "Invalid folder structure"
+msgstr "Kehtetu kaustastruktuur"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Ühendus suleti või failiedastus pole lubatud"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Failiedastus tühistati. Jätkamiseks saatke uuesti"
+
+msgid "Could not create a file transfer packet"
+msgstr "Failiedastuse paketti ei õnnestunud luua"
+
+msgid "No file transfer path is available"
+msgstr "Failiedastuse teed pole saadaval"
+
+msgid "The file transfer path is not responding"
+msgstr "Failiedastuse tee ei vasta"
+
+msgid "File reception cancelled"
+msgstr "Failide vastuvõtt tühistati"
+
+msgid "The other PC could not save the file"
+msgstr "Teisel arvutil ei õnnestunud faili salvestada"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Teise arvuti vastuvõtukinnituse ootamine lõpetati. Jätkamiseks saatke uuesti"
+
+msgid "Could not save the received file to disk"
+msgstr "Vastuvõetud faili ei õnnestunud kettale salvestada"
+
+msgid "The file list is nested too deeply"
+msgstr "Failide loend on liiga sügavalt pesastatud"
+
+msgid "Invalid recovery identifier"
+msgstr "Kehtetu taastamise tunnus"
+
+msgid "The saved transfer information does not match"
+msgstr "Salvestatud edastusteave ei klapi"
+
+msgid "Could not save the resume information"
+msgstr "Jätkamisteavet ei õnnestunud salvestada"
+
+msgid "Invalid partial file"
+msgstr "Kehtetu osaline fail"
+
+msgid "Invalid file index"
+msgstr "Kehtetu faili indeks"
+
+msgid "The file receive position does not match"
+msgstr "Faili vastuvõtu asukoht ei klapi"
+
+msgid "Could not open the partial file"
+msgstr "Osalist faili ei õnnestunud avada"
+
+msgid "Could not save the received file"
+msgstr "Vastuvõetud faili ei õnnestunud salvestada"
+
+msgid "Could not save an empty file"
+msgstr "Tühja faili ei õnnestunud salvestada"
+
+msgid "The file did not arrive completely"
+msgstr "Fail ei saabunud täielikult"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Faili kontroll ebaõnnestus. Taastamiseks saatke uuesti"
+
+msgid "The file list has not been verified yet"
+msgstr "Failide loendit pole veel kontrollitud"
+
+msgid "Some files are incomplete"
+msgstr "Mõned failid on poolikud"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Selles arvutis on juba fail, mis lahendub samaks nimeks"
+
+msgid "Could not create the received folder"
+msgstr "Vastuvõetud kausta ei õnnestunud luua"
+
+msgid "Could not publish the received file"
+msgstr "Vastuvõetud faili ei õnnestunud avaldada"
+
+msgid "Could not deliver the received files"
+msgstr "Vastuvõetud faile ei õnnestunud edastada"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Vastuvõetud faile ei õnnestunud lõikelauale panna"
+
+msgid "Another file transfer is in progress"
+msgstr "Pooleli on teine failiedastus"
+
+msgid "The file list size or order is invalid"
+msgstr "Failide loendi suurus või järjekord on kehtetu"
+
+msgid "Duplicate file list"
+msgstr "Korduv failide loend"
+
+msgid "Invalid restart request"
+msgstr "Kehtetu taaskäivituspäring"
+
+msgid "Could not reset the partial file"
+msgstr "Osalist faili ei õnnestunud lähtestada"
+
+msgid "Invalid save confirmation position"
+msgstr "Kehtetu salvestuskinnituse asukoht"
+
+msgid "Unsupported file transfer request"
+msgstr "Toetamata failiedastuspäring"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Failide vastuvõtu järjekord on täis. Jätkamiseks saatke uuesti"
+
+msgid "Could not save the recovery identifier"
+msgstr "Taastamise tunnust ei õnnestunud salvestada"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Salvestatud taastamise tunnus on kehtetu"
+
+msgid "A file transfer is already in progress"
+msgstr "Failiedastus on juba pooleli"
+
+msgid "The file list is too large"
+msgstr "Failide loend on liiga suur"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Edastada saab ainult tavalisi faile ja kaustu"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Edastada saab kuni 10 000 faili ja kausta"
+
+msgid "The source folder path changed"
+msgstr "Lähtekausta tee muutus"
+
+msgid "Unsupported source name"
+msgstr "Toetamata lähtenimi"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Teine arvuti teatas kehtetu jätkamisasukoha"
+
+msgid "Could not open the file to send"
+msgstr "Saadetavat faili ei õnnestunud avada"
+
+msgid "Invalid save confirmation response"
+msgstr "Kehtetu vastus salvestuse kinnitamisel"
+
+msgid "File transfer cancelled"
+msgstr "Failiedastus tühistati"
+
+msgid "Invalid file save confirmation response"
+msgstr "Kehtetu vastus faili salvestamise kinnitamisel"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Kaustade edastamiseks uuendage mõlema arvuti rakendus uusimale versioonile"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Rohkem kui 10 faili. Enne saatmist on soovitatav need ZIP-failiks pakkida. Valitud: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Salvestatud {count} faili/kausta · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Failide saatmine…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Failid on saadetud. Vanemad versioonid ei pruugi salvestamist kinnitada · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Failiedastust ei alustatud. Kontrollige, et failid on hostis kopeeritud."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Faile ei leitud. Kopeerige failid hostis ja proovige uuesti."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Hosti lõikelauda ei õnnestunud lugeda. Kopeerige failid uuesti ja proovige uuesti."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Host ei pääsenud kopeeritud failidele juurde. Kontrollige failiõigusi."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Valige ühe edastuse kohta kuni 256 faili või kausta."
+
+msgid "Sign in on the host and try again."
+msgstr "Logige hostis sisse ja proovige uuesti."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Host ei saanud failiedastust alustada. Proovige uuesti."
+
+msgid "Requested clipboard files from the host"
+msgstr "Hostilt küsiti lõikelaua faile"
+
+msgid "Could not request clipboard files"
+msgstr "Lõikelaua faile ei õnnestunud küsida"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Lõikelauda saab saata ainult ühendatud kaugarvutisse"
+
+msgid "The file transfer connection was closed"
+msgstr "Failiedastuse ühendus suleti"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Teine arvuti ei toeta kaustade edastamist. Valige „Saada ZIP-ina“."
+
+msgid "Files received. Ready to paste"
+msgstr "Failid on vastu võetud. Kleepimiseks valmis"
+
+msgid "Verifying received files…"
+msgstr "Vastuvõetud failide kontrollimine…"
+
+msgid "Receiving files…"
+msgstr "Failide vastuvõtmine…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Salvestamise kinnitamine kaugarvutis… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Ava kaust"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ekraanisalvestuseks on vaja Pro või kõrgemat paketti"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Privaatsusühenduse kontrollimine aegus"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Privaatsusrežiim lülitati kohapeal välja"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Privaatsusekraani katet ei õnnestunud rakendada. Windowsi viga: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Privaatsusekraani katte eemaldamist ei õnnestunud kinnitada"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Privaatsusekraani katte eemaldamist ei õnnestunud kinnitada: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Privaatsusrežiim on saadaval Windowsi teenuse kaudu jagamisel"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "See hosti operatsioonisüsteem ei toeta kohalikku ekraaniprivaatsust"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Privaatsusühendus aegus, seega ekraanikate eemaldati"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Privaatsusrežiim lülitati välja, sest ekraanikatet ei saanud salvestusest välja jätta"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ekraanikatte jaoks pole monitori saadaval"
+
+msgid "Could not create the screen cover window"
+msgstr "Ekraanikatte akent ei õnnestunud luua"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Sisselogimisseanss muutus, seega ekraanikate eemaldati"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Monitoride seadistus muutus, seega ekraanikate eemaldati"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDeski privaatsusrežiim\nAinult ekraan on peidetud · klaviatuuri ja hiire sisend on lubatud\nVäljalülitamiseks: lülitage kaugtööriistaribal privaatsusrežiim välja"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del on saadaval ainult hostides, mis kuuluvad AirdeskService'ile"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windowsi tarkvaralise SAS-i poliitika peab lubama teenuseid"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del on toetatud ainult Windowsi teenusega hostides"
+
+msgid "Allow remote file access"
+msgstr "Luba kaugjuurdepääs failidele"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk ei pääsenud juurde: {folders}. Lubage need kaustad jaotises „Süsteemiseaded → Privaatsus ja turvalisus → Failid ja kaustad“. Terminali juurdepääs jääb lubatuks; failide sirvimine ja käsud saavad kasutada ainult lubatud asukohti. Täielik kettajuurdepääs on muude kaitstud asukohtade jaoks valikuline ja selle peate süsteemiseadetes ise lubama."
+
+msgid "Files & Folders settings"
+msgstr "Failide ja kaustade seaded"
+
+msgid "Later"
+msgstr "Hiljem"
+
+msgid "Full Disk Access settings"
+msgstr "Täieliku kettajuurdepääsu seaded"
+
+msgid "Permission needed for file transfer"
+msgstr "Failiedastuseks on vaja luba"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk saadab ja võtab faile vastu teie allalaadimiste kausta kaudu (Downloads/AirDesk). Lubage AirDeskile allalaadimised jaotises „Süsteemiseaded → Privaatsus ja turvalisus → Failid ja kaustad“."
+
+msgid "Open settings"
+msgstr "Ava seaded"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Teatage see kood, ebaõnnestunud etapp ja üksikasjalik põhjus."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Kontrollige sisselogimisandmeid ja logige uuesti sisse."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Kontrollige hosti omanikuga üle hosti juurdepääsu-, taseme- ja kinnitusseaded."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Kontrollige API vastust ja ühendust AirDeski serveriga ning proovige uuesti."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Värskendage arvutiloendit ja kontrollige, et host on võrgus ja jagab."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Paluge hosti omanikul ühendustaotlus üle vaadata ja proovige uuesti."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Proovige uuesti, kui hosti omanik saab taotluse kinnitada."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Märkige vastuse põhjus üles ja kontrollige, et rakenduse ja serveri versioonid on ühilduvad."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Avage selles arvutis sama võrgu kaudu e-kirjas olev kinnituslink ja logige seejärel uuesti sisse. Link kehtib 15 minutit."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Kinnituskirja ei õnnestunud saata. Oodake veidi ja logige uuesti sisse."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Teiste arvutitega ühendumiseks logige selles arvutis uuesti sisse. Sissetulevad ühendused jäävad saadavaks."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Teie sisselogimine on aegunud. Logige uuesti sisse."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Kontrollige selle arvuti kuupäeva ja kellaaega, sünkroonige süsteemikell ja proovige uuesti."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Kontrollige mõlemas arvutis LAN-i tuvastust ja STUN/NAT-i vaatlusi. Ainult STUN-i tõrge ei tõenda, et UDP on blokeeritud."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Kontrollige mõlemas arvutis hosti, marsruuti ja rakenduse UDP tulemüüri reegleid."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Otsese UDP-ühenduse katse aegus pärast läbimurdesonde. Proovige uuesti ja võrrelge mõlema seadme ühenduslogisid ja võrguseadeid. Aegumine ei näita põhjust ega vastutavat seadet."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Kontrollige mõlema poole käepigistuse ja identiteedi logisid ja proovige uuesti."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Kontrollige hosti identiteeti ja seansi volitust. Ärge sertifikaadi kontrollist mööda hiilige."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Kontrollige, milline kohalik protsess soovitud UDP-porti kasutab, ja proovige vaba pordiga uuesti."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Kontrollige, kas host peatus või kumbki võrk muutus, ja ühenduge uuesti."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Kaugseansi volitus aegus või tühistati. Juurdepääsu uuesti kinnitamiseks ühenduge uuesti."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Kontrollige üksikasjalikus põhjuses kliendi GPU draiverit ja renderdaja taustamootorit."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Kontrollige kliendi koodeki käituskeskkonda ja GPU tuge; proovige toetatud koodekit ja pikslivormingut."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Kontrollige hostis valitud ekraani, ekraanisalvestuse luba ja salvestuse taustamootorit."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Kontrollige hosti koodri käituskeskkonda ja draiverit; proovige toetatud eraldusvõime, koodeki ja HDR-i seadetega uuesti."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Kontrollige hosti VDD draiverit, ekraanide topoloogiat ja ADD/SELECT kinnitust."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Võrrelge hosti salvestus-, kodeerimis- ja saatmisloendureid kliendi vastuvõtuloenduritega."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Kontrollige kliendis paketikadu, kaadrite koostamise ja aegunud kaadrite loendureid."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Võrrelge koostatud ja dekodeeritud kaadrite loendureid ning uurige dekoodri viga."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Kontrollige renderdatud kaadrite loendureid, kliendi akent ja GPU esitlusvigu."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Kontrollige heliseadme valikut, lube ja salvestus-/taasesitusviga."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Kontrollige sisendilube ja hosti interaktiivset sisendiabilist."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Kontrollige hosti ViGEmBusi draiverit ja virtuaalse kontrolleri ühendamise tulemust."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Andke OS-i seadetes põhjuses nimetatud luba ja proovige uuesti."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Kontrollige, et paigaldatud käivitusfail ja käitusfailid on olemas."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Koguge alamprotsessi logi ja krahhiaruanne; viimane etapp on vaid tähelepanek."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Uurige viimast etappi ja selle loendureid; kontrollige alamprotsessi enne uuesti proovimist."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Kontrollige seadistuse väärtust, seadme tuge ja hosti kinnitust."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Kontrollige salvestusruumi ja juurdepääsu AirDeski olekukaustale."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Kontrollige hosti teenuse/protsessi logi ja ebaõnnestunud käivituskomponenti."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Etappi ei teatatud"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Kaugakna käivitamine"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Sisselogimise kinnitamine"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Hosti otsimine"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Võrgumarsruudi tuvastamine"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Serveri seansivolitus"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Hosti kinnitus"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Hosti identiteedi kontroll"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Otsene UDP-ühendus / turvaline käepigistus"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Kaugakna lähtestamine"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Videodekoodri lähtestamine"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Heli lähtestamine"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Sisendi lähtestamine"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtuaalekraani valik"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Esimene videopakett"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Videokaadri taaskoostamine"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Esimene dekodeeritud kaader"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Esimese kaadri kuvamine"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Voogesitus"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Logide saatmiseks on vaja HTTPS API aadressi. Kontrollige serveri seadistust."
+
+msgid "Check your sign-in and try again."
+msgstr "Kontrollige sisselogimist ja proovige uuesti."
+
+msgid "Too many reports. Please try again later."
+msgstr "Liiga palju teateid. Proovige hiljem uuesti."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Üleslaadimine on liiga suur. Sulgege see dialoog ja koostage uus aruanne."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Server ei saanud seda aruannet ega nõusoleku versiooni valideerida. Uuendage rakendust ja proovige uuesti."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Logide saatmine pole selles serveris saadaval. Proovige hiljem uuesti."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Kohaletoimetamist ei õnnestunud kinnitada. Kontrollige ühendust ja proovige uuesti. Aruanne võib olla juba kohale jõudnud."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Rakenduselogisid ei leitud. Taasesitage probleem ja avage see dialoog uuesti."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Logisid ei õnnestunud ette valmistada. Sulgege see dialoog ja proovige uuesti."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Brauserit ei õnnestunud avada. Külastage aadressi {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Hoidke kirjeldus 1000 UTF-8 baidi piires."
+
+msgid "Logs exceed the upload limit."
+msgstr "Logid ületavad üleslaadimise piirangu."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Toeandmeid ei õnnestunud salvestada.\n\nTeisaldage kaasaskantav fail tavalisse kirjutatavasse kausta, näiteks töölauale, ja käivitage uuesti. Kui probleem püsib, andke toele allolev väljumiskood."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDeski tugi juba töötab sellest kaustast.\n\nNaaske selle avatud akna juurde. Taaskäivitamiseks sulgege enne uuesti käivitamist sellest aknast olemasolev programm."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDeski toes tekkis ootamatu tõrge.\n\nSulgege see aken ja käivitage AirDeski tugi uuesti. Kui probleem püsib, andke toele allolev väljumiskood."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDeski tuge ei õnnestunud käivitada.\n\nSulgege see aken, laadige kaasaskantav fail ametlikult veebisaidilt uuesti alla ja käivitage see. Kui probleem püsib, andke toele allolev väljumiskood."
+
+msgid "Exit code: {code}"
+msgstr "Väljumiskood: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Ühendus hostiga lõppes"
+
+msgid "Product feature approval is turned off."
+msgstr "Toote funktsiooni kinnitamine on välja lülitatud."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklaam · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Lisateave  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklaam"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Sisestage 9-kohaline AirDeski number."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numbrit ei leitud või teil pole õigust ühenduda."
+
+msgid "Computer not found."
+msgstr "Arvutit ei leitud."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Host ei saa selle kaadrisagedusega videot saata; säilitatakse praegune kaadrisagedus"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Host ei saa soovitud kaadrisagedusega videot saata; kasutatakse madalamat kaadrisagedust"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "See kaadrisagedus nõuab igalt vaatajalt Pro paketti; säilitatakse praegune kaadrisagedus"
+
+msgid "Allow AirDesk"
+msgstr "Lubage AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Lohistage AirDesk loendisse"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Laske ikoon süsteemiseadetes rakenduste loendisse ja lülitage selle lüliti sisse."
+
+msgid "More options"
+msgstr "Rohkem valikuid"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Automaatne valib koodeki, mida mõlemad seadmed riistvaraliselt toetavad: HEVC, seejärel AV1, seejärel H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automaatne"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Väljas: ekraani värskendus peab olema vähemalt 2x voo FPS"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Väljas: video on suurem kui 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Väljas: vajab 8-bitist SDR-videot"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Väljas: voo FPS peab olema 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "Väljas: ekraani takt pole saadaval"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Kaugarvuti lülitub sisselogitud töölauale. Taasühendamine..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Kuni 4× voo FPS"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "Kuni 4K · 8-bitine SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Väljas: video on suurem kui 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Kasutab LS1, kuni draiver selle vastu võtab"
+
+msgid "Not allowed on this computer:"
+msgstr "Selles arvutis pole lubatud:"
+
+msgid "keyboard and mouse"
+msgstr "klaviatuur ja hiir"
+
+msgid "audio"
+msgstr "heli"
+
+msgid "clipboard"
+msgstr "lõikelaud"
+
+msgid "file transfer"
+msgstr "failiedastus"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Mõnda üksust ei õnnestunud kustutada. Allesjäänute nägemiseks värskendage."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Üksust ei õnnestunud kustutada. See võib olla avatud muus programmis."
+
+msgid "This folder has too many items for this action."
+msgstr "Selles kaustas on selle toimingu jaoks liiga palju üksusi."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Selle toimingu kasutamiseks uuendage hostis AirDesk."
+
+msgid "This file is not text and cannot be edited."
+msgstr "See fail pole tekstifail ja seda ei saa muuta."
+
+msgid "This file's text encoding is not supported."
+msgstr "Selle faili tekstikodeeringut ei toetata."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Üle 64 MiB faile ei saa muuta."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Mõnda märki ei saa selle faili kodeeringus salvestada."
+
+msgid "Choose a file."
+msgstr "Valige fail."
+
+msgid "Deleting…"
+msgstr "Kustutamine…"
+
+msgid "Deleted"
+msgstr "Kustutatud"
+
+msgid "Deleted {count} items"
+msgstr "Kustutatud {count} üksust"
+
+msgid "Duplicating…"
+msgstr "Dubleerimine…"
+
+msgid "Duplicated as {name}"
+msgstr "Dubleeritud nimega {name}"
+
+msgid "Opening…"
+msgstr "Avamine…"
+
+msgid "Saving…"
+msgstr "Salvestamine…"
+
+msgid "Saved"
+msgstr "Salvestatud"
+
+msgid "Another file operation is running."
+msgstr "Käimas on muu failitoiming."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Rida {line}/{lines}, veerg {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Lõikepuhver on tühi"
+
+msgid "Nothing to undo"
+msgstr "Pole midagi tagasi võtta"
+
+msgid "Nothing to redo"
+msgstr "Pole midagi uuesti teha"
+
+msgid "Not found"
+msgstr "Ei leitud"
+
+msgid "Replaced {count} occurrences"
+msgstr "Asendati {count} esinemist"
+
+msgid "Enter a line number"
+msgstr "Sisestage reanumber"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Failide saatmiseks lohistage need kaugarvuti paanile."
+
+msgid "Remote computer"
+msgstr "Kaugarvuti"
+
+msgid "This computer"
+msgstr "See arvuti"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administraatori luba keelduti. Äratusseadeid ei muudetud."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows alles rakendab äratusseadeid. Kontrollige veidi aja pärast uuesti."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Äratusseadeid ei õnnestunud muuta. Proovige uuesti või lubage need seadmehalduris."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administraatori luba keelduti. Teenust ei muudetud."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Luba keelduti. Sisselogimisel käivitamist ei muudetud."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDeski teenust ei õnnestunud paigaldada. Proovige uuesti või paigaldage AirDesk uuesti."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDeski teenust ei õnnestunud eemaldada. Proovige uuesti."
+
+msgid "Could not change start on login."
+msgstr "Sisselogimisel käivitamist ei õnnestunud muuta."
+
+msgid "AirDesk service installed"
+msgstr "AirDeski teenus on paigaldatud"
+
+msgid "AirDesk service removed"
+msgstr "AirDeski teenus on eemaldatud"
+
+msgid "Start on login turned on"
+msgstr "Sisselogimisel käivitamine on sisse lülitatud"
+
+msgid "Start on login turned off"
+msgstr "Sisselogimisel käivitamine on välja lülitatud"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windowsi administraatori luba keelduti, seega värskendust ei paigaldatud. AirDesk ei küsi uuesti enne, kui valite „Proovi uuesti“ või taaskäivitate AirDeski."
+
+msgid "This computer is already online."
+msgstr "See arvuti on juba võrgus."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Äratuspäring edastati AirDeski seadmele. Pärast käivitumist kontrollige arvuti olekut."
+
+msgid "Last device activity"
+msgstr "Seadme viimane tegevus"
+
+msgid "Remote boot"
+msgstr "Kaugkäivitus"
+
+msgid "Unknown"
+msgstr "Teadmata"
+
+msgid "{ext} file"
+msgstr "{ext}-fail"
+
+msgid "{count} items"
+msgstr "{count} üksust"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} faili ja {folders} kausta. Kogusuurus: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Kaugarvuti blokeeris juurdepääsu sellele kaustale. Macis lubage selles arvutis AirDesk jaotises „Süsteemiseaded → Privaatsus ja turvalisus → Failid ja kaustad“ (või täielik kettajuurdepääs)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS blokeeris juurdepääsu sellele kaustale. Lubage AirDesk jaotises „Süsteemiseaded → Privaatsus ja turvalisus → Failid ja kaustad“ (või täielik kettajuurdepääs) ja värskendage seejärel."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Juurdepääs sellele kaustale on selles arvutis keelatud."
+
+msgid "CCTV view"
+msgstr "Valvekaamera vaade"
+
+msgid "Exit CCTV view"
+msgstr "Välju valvekaamera vaatest"
+
+msgid "{count} computers"
+msgstr "{count} arvutit"
+
+msgid "USB sharing service unavailable."
+msgstr "USB jagamise teenus pole saadaval."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Kontrollige selle arvuti USB/IP eksportijat."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Selles arvutis pole USB-seadmeid jagatud."
+
+msgid "Share a device, then search again."
+msgstr "Jagage seade ja otsige seejärel uuesti."
+
+msgid "Shared on this PC"
+msgstr "Jagatud selles arvutis"
+
+msgid "Shared on the remote PC"
+msgstr "Jagatud kaugarvutis"
+
+msgid "Send to remote"
+msgstr "Saada kaugarvutisse"
+
+msgid "Use on this PC"
+msgstr "Kasuta selles arvutis"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Kaug-USB vastuvõtt pole saadaval."
+
+msgid "Searching the remote PC…"
+msgstr "Kaugarvutis otsimine…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Kaug-USB jagamine pole saadaval."
+
+msgid "Search to check the remote PC."
+msgstr "Kaugarvuti kontrollimiseks otsige."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Kaugarvutis pole USB-seadmeid jagatud."
+
+msgid "Other USB devices on this PC"
+msgstr "Muud USB-seadmed selles arvutis"
+
+msgid "This PC"
+msgstr "See arvuti"
+
+msgid "Remote PC"
+msgstr "Kaugarvuti"
+
+msgid "Searching this PC…"
+msgstr "Selles arvutis otsimine…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Muud USB-seadmed kaugarvutis"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Avage kaugarvutis Windowsi töölaua lukustus."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Kaug-USB nõuab sisendi ja failiedastuse õigusi."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Kaugarvuti ei toeta USB-seadmete tuvastamist."
+
+msgid "Remote USB search timed out."
+msgstr "Kaug-USB otsing aegus."
+
+msgid "Remote USB search failed."
+msgstr "Kaug-USB otsing ebaõnnestus."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Ühendatud seadmed nõuavad kaugarvutis uuemat AirDeski."
+
+msgid "Share a device locally to send it."
+msgstr "Saatmiseks jagage seade kohalikult."
+
+msgid "{count} more USB devices"
+msgstr "Veel {count} USB-seadet"
+
+msgid "USB devices"
+msgstr "USB-seadmed"
+
+msgid "USB device"
+msgstr "USB-seade"
+
+msgid "Refresh"
+msgstr "Värskenda"
+
+msgid "Forwarding"
+msgstr "Edastamine"
+
+msgid "Release device"
+msgstr "Vabasta seade"
+
+msgid "This PC → Remote PC"
+msgstr "See arvuti → kaugarvuti"
+
+msgid "Remote PC → This PC"
+msgstr "Kaugarvuti → see arvuti"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Selle arvuti USB-seadmete kontrollimiseks värskendage."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Kaugarvuti USB-seadmete kontrollimiseks värskendage."
+
+msgid "Share a device, then refresh."
+msgstr "Jagage seade ja seejärel värskendage."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Kui see puudub, paigaldage sellesse arvutisse USB/IP."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Kui see puudub, paigaldage kaugarvutisse USB/IP."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Seaded → Hostimine → Paigalda USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Ajutise jagamise lubamiseks kontrollige selles arvutis jaotises „Seaded → Hostimine“ USB/IP-d."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Vastuvõttev arvuti vajab USB/IP-d."
+
+msgid "Share and send"
+msgstr "Jaga ja saada"
+
+msgid "Not shared"
+msgstr "Pole jagatud"
+
+msgid "Preparing USB device…"
+msgstr "USB-seadme ettevalmistamine…"
+
+msgid "Reconnect this session"
+msgstr "Ühenda see seanss uuesti"
+
+msgid "Reconnecting"
+msgstr "Taasühendamine"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Paluge omanikul kaugarvutis jagada."
+
+msgid "USB permissions required."
+msgstr "Vajalikud on USB load."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Sisend, klaviatuur, hiir ja failiedastus"
+
+msgid "Cancel"
+msgstr "Tühista"
+
+msgid "Send as mic"
+msgstr "Saada mikrofonina"
+
+msgid "The whole USB device moves."
+msgstr "Kogu USB-seade liigub üle."
+
+msgid "Sets the remote default input."
+msgstr "Määrab kaugarvuti vaikesisendi."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB-mikrofon on ühendatud kaugarvuti vaikesisendina."
+
+msgid "Share microphone"
+msgstr "Jaga mikrofoni"
+
+msgid "Stop sharing microphone"
+msgstr "Lõpeta mikrofoni jagamine"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Seda mikrofoni jagatakse kaugarvutiga."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofoni jagamine peatati."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Kontrollige hostis mikrofoni vastuvõttu. Windows vajab AirDesk USB/IP-d."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Mikrofoni jagamiseks uuendage hostis AirDesk."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofoni jagamine nõuab heliluba."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Kontrollige mikrofoni ja selle privaatsuslube."
+
+msgid "Checking the remote microphone…"
+msgstr "Kaugmikrofoni kontrollimine…"
+
+msgid "Host microphone unavailable"
+msgstr "Hosti mikrofon pole saadaval"
+
+msgid "Host microphone ready"
+msgstr "Hosti mikrofon on valmis"
+
+msgid "USB audio"
+msgstr "USB-heli"
+
+msgid "USB/IP setup required"
+msgstr "Vajalik on USB/IP seadistamine"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Selles arvutis USB/IP seadistamiseks valige seade."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Kas seadistada USB/IP ja jagada seda seadet?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk avab administraatori kinnitusel USB/IP seadistuse ja jagab seejärel seda seadet. Seadistamine võib taaskäivitada USB-jaoturid ja lülitada jagamisteenuse nõudmisel käivituvaks."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Kõik helifunktsioonid liiguvad koos. Kui mikrofoni automaatselt ei valita, valige see kaugarvutis jaotises „Heli → Sisend“."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB jagamine lõpeb, kui see seanss katkeb. Kaugkasutuse ajal pole seade kohapeal saadaval."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB-heli on ühendatud. Valige mikrofon kaugarvutis jaotises „Heli → Sisend“."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk ei saanud usbipd-win 5.3.0 kontrollida. Kontrollige selle versiooni, allkirja ja paigalduskausta."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP seadistamise lõpetamiseks taaskäivitage Windows."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windowsi App Control blokeeris USB/IP seadistamise. Võtke ühendust administraatoriga."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP seadistamine ebaõnnestus. Kontrollige USB/IP-d jaotises „Seaded → Hostimine“."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Ajutine USB-jagamine on endiselt väljas. Sulgege muud USB/IP ühendused ning kontrollige teenuse ja tulemüüri seadeid."
+
+msgid "Device"
+msgstr "Seade"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "See seade jääb pärast seansi lõppu jagatuks. Sellele võivad juurde pääseda ka teised arvutid, mis jõuavad USB/IP teenuseni. Kaugkasutuse ajal pole seade kohapeal saadaval."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Jagamise lõpetamiseks kontrollige siini ID käsuga usbipd list ja käivitage see käsk administraatorina:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB jagamine tühistati."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB-seade muutus. Värskendage loendit ja proovige uuesti."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB jagamine ebaõnnestus. Kontrollige USB/IP teenust ja värskendage loendit."
+
+msgid "This USB device is already in use"
+msgstr "See USB-seade on juba kasutusel"
+
+msgid "The host USB connection limit was reached"
+msgstr "Hosti USB-ühenduste piirang on täis"
+
+msgid "This USB session is already open"
+msgstr "See USB-seanss on juba avatud"
+
+msgid "The USB device check timed out"
+msgstr "USB-seadme kontroll aegus"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP seadme kontrolli ei õnnestunud alustada"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Kontrollige vastuvõtvas arvutis USB/IP-d ja värskendage loendit."
+
+msgid "USB device connection stopped"
+msgstr "USB-seadme ühendus peatus"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB-seadet ei õnnestunud uuesti ühendada. Värskendage loendit ja proovige uuesti."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB jagamise taotlus"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Vaadake taotlus üle AirDeski põhiaknas."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Vajalik on mikrofoni seadistamine"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Mikrofoniheli vastuvõtmiseks paigaldage USB/IP draiver AirDeski põhiaknast."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP vastuvõtudraiver puudub"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB-seadmete vastuvõtmiseks avage AirDeski põhiaken ja paigaldage draiver."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB jagamine"
+
+msgid "The USB share request was not approved."
+msgstr "USB jagamise taotlust ei kinnitatud."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Kaug-USB-seadet ei õnnestunud ühendada. Kontrollige AirDeski USB-menüüd."
+
+msgid "USB device connection requested"
+msgstr "Taotleti USB-seadme ühendamist"
+
+msgid "USB device disconnected"
+msgstr "USB-seade on lahutatud"
+
+msgid "USB device connected"
+msgstr "USB-seade on ühendatud"
+
+msgid "USB device connection timed out"
+msgstr "USB-seadme ühendamine aegus"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Muu seadme ühendamiseks lahutage mõni olemasolev USB-seade"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Otsige uuesti; see USB-seade pole selle ID all enam jagatud"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP nõuab Pro liikmesust ning lubatud klaviatuuri, hiire ja failiedastuse õigusi"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP eksport nõuab aktiivset Windowsi töölauda"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP eksport pole enam saadaval"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP pole valmis"
+
+msgid "This USB device is already connected or connecting"
+msgstr "See USB-seade on juba ühendatud või ühendamisel"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Oodake, kuni eelmise USB-seadme lahutamine lõpeb"
+
+msgid "Administrator permission was declined."
+msgstr "Administraatori luba keelduti."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Vastuvõtvat arvutit ei õnnestunud tuvastada."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Jagamine võib endiselt lubatud olla. Kontrollige USB-seadmete loendit."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Edastamine tühistati. Kontrollige, kas USB jagamine on endiselt lubatud."
+
+msgid "Remote volume"
+msgstr "Kaugheli helitugevus"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Keri üles"
+
+msgid "Scroll down"
+msgstr "Keri alla"
+
+msgid "Menu"
+msgstr "Menüü"
+
+msgid "Show"
+msgstr "Kuva"
+
+msgid "Absolute mouse mode"
+msgstr "Absoluutse hiire režiim"
+
+msgid "Automatic"
+msgstr "Automaatne"
+
+msgid "Exit fullscreen"
+msgstr "Välju täisekraanilt"
+
+msgid "Hide log"
+msgstr "Peida logi"
+
+msgid "Hide toolbar"
+msgstr "Peida tööriistariba"
+
+msgid "Keyboard and navigation"
+msgstr "Klaviatuur ja navigeerimine"
+
+msgid "Next"
+msgstr "Järgmine"
+
+msgid "Previous"
+msgstr "Eelmine"
+
+msgid "Recent apps"
+msgstr "Hiljutised rakendused"
+
+msgid "Refresh Android screen"
+msgstr "Värskenda Androidi ekraani"
+
+msgid "Show all windows"
+msgstr "Näita kõiki aknaid"
+
+msgid "Source size"
+msgstr "Allika suurus"
+
+msgid "Stream resolution"
+msgstr "Voo eraldusvõime"
+
+msgid "Host video total"
+msgstr "Hosti video kokku"
+
+msgid "Host capture"
+msgstr "Hosti salvestamine"
+
+msgid "Host encode"
+msgstr "Hosti kodeerimine"
+
+msgid "Host video frame time"
+msgstr "Hosti videokaadri aeg"
+
+msgid "Client video total"
+msgstr "Kliendi video kokku"
+
+msgid "Client decode"
+msgstr "Kliendi dekodeerimine"
+
+msgid "Client video frame time"
+msgstr "Kliendi videokaadri aeg"
+
+msgid "Network latency"
+msgstr "Võrgu latentsus"
+
+msgid "Host audio total"
+msgstr "Hosti heli kokku"
+
+msgid "Host audio encode"
+msgstr "Hosti heli kodeerimine"
+
+msgid "Host audio frame time"
+msgstr "Hosti helikaadri aeg"
+
+msgid "Client audio total"
+msgstr "Kliendi heli kokku"
+
+msgid "Client audio decode"
+msgstr "Kliendi heli dekodeerimine"
+
+msgid "Client audio frame time"
+msgstr "Kliendi helikaadri aeg"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDeski paketimõõdikud"
+
+msgid "Request PDF printing"
+msgstr "Taotle PDF-i printimist"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Valige PDF, mida printida hostis {host}"
+
+msgid "Send to remote printer"
+msgstr "Saada kaugprinterisse"
+
+msgid "PDF documents"
+msgstr "PDF-dokumendid"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Sobimatu või muutunud PDF. Valige kuni 256 MiB kohalik PDF."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF-i prinditöö on juba pooleli."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF-i valijat ei õnnestunud avada."
+
+msgid "PDF print request queued."
+msgstr "PDF-i printimistaotlus on järjekorras."
+
+msgid "PDF print request failed."
+msgstr "PDF-i printimistaotlus ebaõnnestus."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Kaugprintimine pole selle seansi jaoks saadaval."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — kaug-PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF saadeti hosti prindiportaali."
+
+msgid "Printing was cancelled on the host."
+msgstr "Printimine tühistati hostis."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF-i printimisele saatmine on kinnitamata. Enne uuesti proovimist kontrollige hosti prindijärjekorda."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF anti hosti prinditöötlejale."
+
+msgid "No PDF was selected."
+msgstr "PDF-i ei valitud."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF salvestati hostis. Printimist ei alustatud."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Kuvatõmmis on salvestatud: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Kuvatõmmis ebaõnnestus: praegust kaadrit ei õnnestunud jäädvustada"
+
+msgid "Could not save the screenshot."
+msgstr "Kuvatõmmist ei õnnestunud salvestada."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Salvestatud kuvatõmmist ei õnnestunud kontrollida."
+
+msgid "Could not save the screenshot details."
+msgstr "Kuvatõmmise üksikasju ei õnnestunud salvestada."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Kuvatõmmist ei õnnestunud lõikelauale kopeerida."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Kuvatõmmis on lõikelauale kopeeritud"
+
+msgid "Could not open the captures folder."
+msgstr "Jäädvustuste kausta ei õnnestunud avada."
+
+msgid "Captures folder opened"
+msgstr "Jäädvustuste kaust on avatud"
+
+msgid "Recording started: {folder}"
+msgstr "Salvestamine algas: {folder}"
+
+msgid "Recording stopped"
+msgstr "Salvestamine peatati"
+
+msgid "Recording disabled by host policy"
+msgstr "Hosti reegel keelab salvestamise"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Salvestamine peatus: kettamaht ületati"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Salvestamine peatus: kaadrit ei õnnestunud salvestada"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Salvestamine peatus: videofaili ei õnnestunud kirjutada"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Kaugsisend pole saadaval. Kontrollige selle konto juurdepääsu failile /dev/uinput. AirDesk proovib iga 5 sekundi järel uuesti."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Kaugsisend pole saadaval. Kontrollige, et uinput-moodul on laaditud. AirDesk proovib iga 5 sekundi järel uuesti."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Kaugsisend pole saadaval. Kontrollige juurdepääsu X11 ekraanile. AirDesk proovib iga 5 sekundi järel uuesti."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Kaugsisend pole saadaval. AirDesk proovib iga 5 sekundi järel uuesti."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "See kaugsisendi meetod pole saadaval. Kontrollige sisendiseadeid ja paigaldatud järku."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Lohistatud faile ei saa saata: valige kuni 256 kehtiva teega faili."
+
+msgid "Unable to read the dropped file path."
+msgstr "Lohistatud faili teed ei õnnestunud lugeda."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitoride ülevaateks on vaja ühendatud Pro töölauaseanssi"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "host pole monitoride ülevaate võimalusi kinnitanud"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitoride ülevaate allika suurus pole saadaval"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Oodake, kuni eelmine monitoride ülevaade oma voo taastab"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Enne monitoride ülevaate avamist oodake praeguse ekraani vahetuse lõppu"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Monitoride ülevaate voo taastamine aegus; salvestatud seaded säilitati"
+
+msgid "Monitor overview source request timed out"
+msgstr "Monitoride ülevaate allika päring aegus"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Monitoride ülevaate voo taastamine ebaõnnestus: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitoride ülevaade ei saanud voogu taastada; salvestatud seaded säilitati"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitoride ülevaate aken pole valmis"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Enne monitoride ülevaate avamist oodake esimest videokaadrit"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Monitoride ülevaate sisendit ei õnnestunud lähtestada"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitoride ülevaate voog ebaõnnestus: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitoride ülevaade ootab, kuni host voo taastab"
+
+msgid "No video"
+msgstr "Video puudub"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ekraani jagamist ei kinnitatud. Lahutage kõik kaugseansid, ühenduge uuesti ja lubage selles arvutis jagamine."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ekraani jagamine lõppes. Jagamise uuesti taotlemiseks lahutage kõik kaugseansid ja ühenduge uuesti."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Ekraani jagamise taotlus aegus. Lahutage kõik kaugseansid ja ühenduge uuesti."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Akna jagamine pole saadaval. Kontrollige, et teie töölaud toetab ühe akna jagamist."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ekraani jagamine pole saadaval. Kontrollige töölaua jagamisteenust, lahutage kõik kaugseansid ja ühenduge uuesti."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Salvestatud kausta Downloads/AirDesk. Lõikelauda ei muudetud."
+
+msgid "Client GPU display"
+msgstr "Kliendi GPU kuvamine"
+
+msgid "Current / limit"
+msgstr "Praegune / piirang"
+
+msgid "Pending data"
+msgstr "Ootel andmed"
+
+msgid "In flight"
+msgstr "Teel"
+
+msgid "Packet loss"
+msgstr "Paketikadu"
+
+msgid "Sent / received"
+msgstr "Saadetud / vastu võetud"
+
+msgid "Save logs here"
+msgstr "Salvesta logid siia"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Logisid ei õnnestunud salvestada. Valige teie omanduses olev privaatne kaust."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Kaugarvutist saabus PDF."
+
+msgid "Print on this computer…"
+msgstr "Prindi selles arvutis…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF saadeti kohalikku prindiportaali."
+
+msgid "Local printing was cancelled."
+msgstr "Kohalik printimine tühistati."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Printimisele saatmine on kinnitamata. Enne uuesti proovimist kontrollige kohalikku prindijärjekorda."
+
+msgid "USB forwarding unavailable"
+msgstr "USB edastamine pole saadaval"
+
+msgid "USB list unavailable"
+msgstr "USB loend pole saadaval"
+
+msgid "No local USB devices"
+msgstr "Kohalikke USB-seadmeid pole"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Seaded → USB/IP → Paigalda USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Ajutise jagamise lubamiseks avage selles arvutis „Seaded → USB/IP“."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP seadistamine ebaõnnestus. Kontrollige olekut jaotises „Seaded → USB/IP“."
+
+msgid "Could not confirm delivery"
+msgstr "Kohaletoimetamist ei õnnestunud kinnitada"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Enne uuesti saatmist kontrollige kaugarvuti kausta Downloads/AirDesk."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekraan"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "E"
+
+msgid "Front"
+msgstr "Esikaamera"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "T"
+
+msgid "Rear"
+msgstr "Tagakaamera"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Tagasi"
+
+msgid "Refresh video"
+msgstr "Värskenda videot"
+
+msgid "View only"
+msgstr "Ainult vaatamine"
+
+msgid "Select a text field before typing."
+msgstr "Enne tippimist valige tekstiväli."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Tekst saadetakse, kui see on Macis kinnitatud."
+
+msgid "Two-way transfer limit"
+msgstr "Kahesuunalise edastuse piirang"
+
+msgid "File transfer limit"
+msgstr "Failiedastuse piirang"
+
+msgid "Remote printing for this session"
+msgstr "Kaugprintimine selle seansi jaoks"
+
+msgid "Allow automatic local printing"
+msgstr "Luba automaatne kohalik printimine"
+
+msgid "Video source"
+msgstr "Videoallikas"
+
+msgid "Front camera"
+msgstr "Esikaamera"
+
+msgid "Rear camera"
+msgstr "Tagakaamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Kaugsisend on peatatud. Naaske hostis Windowsi töölauale."
+
+msgid "The Windows desktop is active again."
+msgstr "Windowsi töölaud on taas aktiivne."
+
+msgid "The stream resolution change got no response."
+msgstr "Voo eraldusvõime muutmisele ei tulnud vastust."
+
+msgid "Could not change the stream resolution."
+msgstr "Voo eraldusvõimet ei õnnestunud muuta."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Mängupuldi hiirerežiim on sees"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Mängupuldi hiirerežiim on väljas"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Videot ei õnnestunud vahetada. Kontrollige telefoni kaamera luba ja saadavust."
+
+msgid "Reboot PC"
+msgstr "Taaskäivita arvuti"
+
+msgid "Restart remote PC"
+msgstr "Taaskäivita kaugarvuti"
+
+msgid "Running tasks will be closed."
+msgstr "Töötavad toimingud suletakse."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Kasutusaja arvestus jätkub taaskäivitamise ajal."
+
+msgid "Restart and reconnect"
+msgstr "Taaskäivita ja ühenda uuesti"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC kaugekraan"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Kas lubada kaugkasutajal selles seansis käitada administraatori käske?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Klõpsake selles arvutis „Luba“ või vajutage selle klaviatuuril F8. Windows küsib administraatori kinnitust."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Kui see ikka ei õnnestu, võib üks võrkudest mitte lubada otseühendusi: proovige teist võrku, näiteks telefoni kuumkohta, või lülitage ruuteris sisse IPv6 või UPnP."

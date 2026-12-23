@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: bs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Potvrđivanje izlaza"
+
+msgid "10-bit applied"
+msgstr "10-bit primijenjen"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Ažurirajte aplikaciju hosta da biste koristili 10-bit."
+
+msgid "Checking both devices"
+msgstr "Provjera oba uređaja"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Prvo odaberite HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Ovaj uređaj ne može dekodirati/prikazati 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Host ne može kodirati 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit nije dostupan na ovoj vezi."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit nije primijenjen · odaberite za ponovni pokušaj."
+
+msgid "Current output: 8-bit"
+msgstr "Trenutni izlaz: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Čekanje video izlaza"
+
+msgid "Active"
+msgstr "Aktivno"
+
+msgid "Waiting"
+msgstr "Čekanje"
+
+msgid "Experimental"
+msgstr "Eksperimentalno"
+
+msgid "Upscaling"
+msgstr "Povećanje rezolucije"
+
+msgid "Only when window > video size"
+msgstr "Samo kada je prozor veći od videa"
+
+msgid "Frame interpolation"
+msgstr "Interpolacija kadrova"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Osvježavanje ekrana mora biti veće od FPS prijenosa"
+
+msgid "Up to 2× stream FPS"
+msgstr "Do 2× FPS prijenosa"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Potreban izvor od 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Čeka na uglavnom statičnom ekranu"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ili niže · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Može povećati latenciju prikaza."
+
+msgid "Color format"
+msgstr "Format boja"
+
+msgid "Unavailable"
+msgstr "Nedostupno"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 zahtijeva hardversku podršku na obje strane."
+
+msgid "Color depth"
+msgstr "Dubina boje"
+
+msgid "8-bit color"
+msgstr "8-bitne boje"
+
+msgid "10-bit color (SDR)"
+msgstr "10-bitne boje (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Ovaj ekran nije mogao koristiti željeni format boja. Prebačeno na 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Ovaj ekran se prenosi u 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Nije moguće prebaciti na ovaj ekran u 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Nije moguće prebaciti na ovaj ekran."
+
+msgid "Pending"
+msgstr "Na čekanju"
+
+msgid "Applied"
+msgstr "Primijenjeno"
+
+msgid "Requested"
+msgstr "Zatraženo"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Oba uređaja · samo HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Odaberite 8-bit prije promjene kodeka ili 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Primi datoteke iz međuspremnika"
+
+msgid "Connected team members"
+msgstr "Povezani članovi tima"
+
+msgid "This connection has no team context"
+msgstr "Ova veza nema kontekst tima"
+
+msgid "No other team members are connected"
+msgstr "Nema drugih povezanih članova tima"
+
+msgid " · Overview"
+msgstr " · Pregled"
+
+msgid "Back"
+msgstr "Nazad"
+
+msgid "Auto"
+msgstr "Automatski"
+
+msgid "Fit"
+msgstr "Prilagodi"
+
+msgid "Fit to view"
+msgstr "Prilagodi prikazu"
+
+msgid "Close"
+msgstr "Zatvori"
+
+msgid "Close overview"
+msgstr "Zatvori pregled"
+
+msgid "Display"
+msgstr "Ekran"
+
+msgid " · Waiting"
+msgstr " · Čekanje"
+
+msgid " · View only"
+msgstr " · Samo pregled"
+
+msgid " · Active"
+msgstr " · Aktivno"
+
+msgid "Focus  ↗"
+msgstr "Fokusiraj  ↗"
+
+msgid "Mute remote audio"
+msgstr "Utišaj udaljeni zvuk"
+
+msgid "Unmute remote audio"
+msgstr "Uključi udaljeni zvuk"
+
+msgid "Hide stats"
+msgstr "Sakrij statistiku"
+
+msgid "Native resolution"
+msgstr "Izvorna rezolucija"
+
+msgid "Resolution"
+msgstr "Rezolucija"
+
+msgid "Frame rate"
+msgstr "Broj kadrova"
+
+msgid "Displays"
+msgstr "Ekrani"
+
+msgid " online"
+msgstr " na mreži"
+
+msgid "Switch here · new window on the right"
+msgstr "Prebaci ovdje · novi prozor desno"
+
+msgid "Select a display in this window."
+msgstr "Odaberite ekran u ovom prozoru."
+
+msgid "Monitor overview"
+msgstr "Pregled monitora"
+
+msgid "Add virtual display"
+msgstr "Dodaj virtuelni ekran"
+
+msgid "Add only"
+msgstr "Samo dodaj"
+
+msgid "Add VDD in new window"
+msgstr "Dodaj VDD u novom prozoru"
+
+msgid "New window"
+msgstr "Novi prozor"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Odaberite ID virtuelnog ekrana koji je dodala ova veza."
+
+msgid "Remove virtual display"
+msgstr "Ukloni virtuelni ekran"
+
+msgid "Refresh displays"
+msgstr "Osvježi ekrane"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Dodatni prozori ekrana dostupni su uz Pro."
+
+msgid "Organization & contract"
+msgstr "Organizacija i ugovor"
+
+msgid "Devices & team"
+msgstr "Uređaji i tim"
+
+msgid "My account"
+msgstr "Moj račun"
+
+msgid "Find USB devices"
+msgstr "Pronađi USB uređaje"
+
+msgid "Exported on this PC"
+msgstr "Izvezeno na ovom računaru"
+
+msgid "Not available yet"
+msgstr "Još nije dostupno"
+
+msgid "Connected"
+msgstr "Povezano"
+
+msgid "Connecting"
+msgstr "Povezivanje"
+
+msgid "Connect"
+msgstr "Poveži"
+
+msgid "Disconnect USB device"
+msgstr "Odspoji USB uređaj"
+
+msgid "Organization"
+msgstr "Organizacija"
+
+msgid "My computers"
+msgstr "Moji računari"
+
+msgid "Team computers · members · roles"
+msgstr "Računari tima · članovi · uloge"
+
+msgid "Seats · plan · billing"
+msgstr "Mjesta · plan · naplata"
+
+msgid "Plan & billing"
+msgstr "Plan i naplata"
+
+msgid "Available with Pro"
+msgstr "Dostupno uz Pro"
+
+msgid "Multiple display windows"
+msgstr "Više prozora ekrana"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 boje"
+
+msgid "Screen recording"
+msgstr "Snimanje ekrana"
+
+msgid "Explore Pro"
+msgstr "Istraži Pro"
+
+msgid "Available with Teams"
+msgstr "Dostupno uz Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · upravljanje timom"
+
+msgid "Contract support"
+msgstr "Ugovorna podrška"
+
+msgid "Deployment & support"
+msgstr "Implementacija i podrška"
+
+msgid "Support is subject to your contract."
+msgstr "Podrška zavisi od vašeg ugovora."
+
+msgid "Send shortcut"
+msgstr "Pošalji prečicu"
+
+msgid "Task Manager"
+msgstr "Upravitelj zadataka"
+
+msgid "More tools"
+msgstr "Više alata"
+
+msgid "Show log"
+msgstr "Prikaži dnevnik"
+
+msgid "Open captures folder"
+msgstr "Otvori mapu snimaka"
+
+msgid "Video codec"
+msgstr "Video kodek"
+
+msgid "Statistics fields"
+msgstr "Polja statistike"
+
+msgid "On"
+msgstr "Uključeno"
+
+msgid "Off"
+msgstr "Isključeno"
+
+msgid "Quick settings"
+msgstr "Brze postavke"
+
+msgid "2× interpolated"
+msgstr "2× interpolirano"
+
+msgid "Custom"
+msgstr "Prilagođeno"
+
+msgid "Native sends the display's original pixels."
+msgstr "Izvorno šalje originalne piksele ekrana."
+
+msgid "Bitrate limit"
+msgstr "Ograničenje bitratea"
+
+msgid "Clipboard transfer rate"
+msgstr "Brzina prijenosa međuspremnika"
+
+msgid "Video quality"
+msgstr "Kvalitet videa"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Input & audio"
+msgstr "Unos i zvuk"
+
+msgid "Mouse mode"
+msgstr "Način rada miša"
+
+msgid "Absolute"
+msgstr "Apsolutno"
+
+msgid "Relative"
+msgstr "Relativno"
+
+msgid "Muted"
+msgstr "Utišano"
+
+msgid "Open"
+msgstr "Otvori"
+
+msgid "Privacy mode"
+msgstr "Način privatnosti"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Sakrij ekran hosta · lokalni unos dozvoljen"
+
+msgid "Hide host screen · block local input"
+msgstr "Sakrij ekran hosta · blokiraj lokalni unos"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Lokalno otključavanje: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Dijeljenje datoteka iz međuspremnika"
+
+msgid "Send clipboard files"
+msgstr "Pošalji datoteke iz međuspremnika"
+
+msgid "File transfer list"
+msgstr "Lista prijenosa datoteka"
+
+msgid "File transfer rate"
+msgstr "Brzina prijenosa datoteka"
+
+msgid "Capture & statistics"
+msgstr "Snimanje i statistika"
+
+msgid "Stop recording"
+msgstr "Zaustavi snimanje"
+
+msgid "Record screen"
+msgstr "Snimaj ekran"
+
+msgid "Copy screen"
+msgstr "Kopiraj ekran"
+
+msgid "Capture screen"
+msgstr "Snimi ekran"
+
+msgid "Hide statistics"
+msgstr "Sakrij statistiku"
+
+msgid "Show statistics"
+msgstr "Prikaži statistiku"
+
+msgid "More tools · statistics fields"
+msgstr "Više alata · polja statistike"
+
+msgid "Fullscreen"
+msgstr "Cijeli ekran"
+
+msgid "Disconnect"
+msgstr "Prekini vezu"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Isključeno"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Pro članstvo potrebno je za rezolucije iznad 1080p, broj kadrova iznad 60 FPS i 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Nije moguće otvoriti preglednik. Ponovo pokušajte s tipkom za sigurnosnu provjeru."
+
+msgid "Could not open browser. URL: "
+msgstr "Nije moguće otvoriti preglednik. URL: "
+
+msgid "Connected computer"
+msgstr "Povezani računar"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Istraživač datoteka"
+
+msgid "Remote automation"
+msgstr "Udaljena automatizacija"
+
+msgid "Remote tools"
+msgstr "Udaljeni alati"
+
+msgid "Default display"
+msgstr "Zadani ekran"
+
+msgid "Display "
+msgstr "Ekran "
+
+msgid " · Connected"
+msgstr " · Povezano"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Čekanje da Windows usluga hosta registruje ovaj računar."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Nije moguće sačuvati postavku dijeljenja ovog računara."
+
+msgid "Could not save debug mode."
+msgstr "Nije moguće sačuvati način za otklanjanje grešaka."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Nije moguće sačuvati jezik aplikacije. Pokušajte ponovo."
+
+msgid "Auto (account)"
+msgstr "Automatski (račun)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Prečice hosta nisu dostupne. Upotrijebite Zaustavi dijeljenje da prekinete dolazne udaljene veze."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Prečice hosta nisu dostupne. Pokušajte s drugom kombinacijom tipki ili provjerite sistemske dozvole."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Nije moguće pokrenuti snimanje prečice. Pokušajte ponovo."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Prijenos datoteke je već u toku. Pokušajte ponovo kada završi."
+
+msgid "Failed stage: "
+msgstr "Neuspjela faza: "
+
+msgid "Reason: "
+msgstr "Razlog: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Proces nije prijavio detaljan razlog."
+
+msgid "Next step: "
+msgstr "Sljedeći korak: "
+
+msgid "Error code: "
+msgstr "Kôd greške: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Ovaj računar je u načinu samo za host nakon 30 dana bez odlaznog udaljenog korištenja. Ponovo se prijavite ovdje da biste se povezali s drugim računarima. Dolazne veze ostaju dostupne."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Nije moguće otvoriti mapu snimaka: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Udaljene postavke nisu ispravne"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Nije moguće poslati promjenu postavki nekim udaljenim prozorima"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Postavke udaljenih prozora se podudaraju: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Postavke udaljenih prozora su odbijene: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Nije moguće potvrditi je li bitrate udaljenog prozora primijenjen: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Host je primijenio drugo ograničenje bitratea: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Potvrđivanje postavki udaljenih prozora: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Postavke udaljenih prozora se podudaraju: {counts} — neusklađeni prozori čekaju, odbijeni su ili se moraju ponovo povezati. Svaka traka s alatima prikazuje svoje trenutne vrijednosti"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Veze s dva monitora dostupne su uz Pro ili više planove"
+
+msgid "Could not read network adapters."
+msgstr "Nije moguće pročitati mrežne adaptere."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Potrebna je administratorska dozvola. Ponovo pokušajte Dozvoli."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Udaljeno pokretanje spremno · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Možda je u BIOS/UEFI potrebno omogućiti i Wake on LAN / PCIe buđenje."
+
+msgid "Install link sent to your account email."
+msgstr "Link za instalaciju poslan je na e-poštu vašeg računa."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Nije moguće poslati link za instalaciju. Pokušajte ponovo kasnije."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Nije moguće sačuvati vaš izbor. Izvještavanje nije omogućeno. Pokušajte ponovo."
+
+msgid "Could not open browser: {url}"
+msgstr "Nije moguće otvoriti preglednik: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Dozvolite AirDesku pristup Pristupačnosti u macOS Postavkama da biste koristili prečice hosta."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS prečice hosta podržavaju funkcijske tipke F1 do F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Nije moguće registrovati prečice hosta. Provjerite dozvole operativnog sistema i pokušajte ponovo."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Ova prečica je već zauzeta. Odaberite drugu kombinaciju tipki."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Operativni sistem rezerviše ovu prečicu. Odaberite drugu kombinaciju tipki."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Nije moguće sačuvati postavke prečica. Pokušajte ponovo."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Uz tipku uključite Ctrl, Alt ili Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Nije moguće primijeniti ovu prečicu. Odaberite drugu kombinaciju tipki."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Čišćenje prethodnog ekrana je zastalo. Nove veze s ekranom privremeno nisu dostupne; unos i sesije terminala ostaju dostupni."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Radnju nije bilo moguće dovršiti. Provjerite vezu i sistemske dozvole, a zatim pokušajte ponovo."
+
+msgid "Authenticated user"
+msgstr "Autentificirani korisnik"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Udaljena veza"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk udaljeni pristup je pokrenut."
+
+msgid "A remote connection has started."
+msgstr "Udaljena veza je pokrenuta."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Pritisnite {shortcut} na ovom računaru da prekinete sve udaljene veze."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Računar: {computer}\nKorisnik: {account}"
+
+msgid "Dismiss"
+msgstr "Odbaci"
+
+msgid "Restart"
+msgstr "Ponovo pokreni"
+
+msgid "Start when the computer starts"
+msgstr "Pokreni pri pokretanju računara"
+
+msgid "Quit"
+msgstr "Zatvori"
+
+msgid "Turn off host service"
+msgstr "Isključi uslugu hosta"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — host radi"
+
+msgid "Choose up to 16 files per send."
+msgstr "Odaberite do 16 datoteka po slanju."
+
+msgid "Loading…"
+msgstr "Učitavanje…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Koristite ispravno ime bez / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Prvo otvorite mapu."
+
+msgid "There is nothing to send here."
+msgstr "Ovdje nema ničega za slanje."
+
+msgid "Created"
+msgstr "Kreirano"
+
+msgid "Renamed"
+msgstr "Preimenovano"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Nije moguće učitati ovu lokaciju. Provjerite putanju i dozvole hosta."
+
+msgid "Preparing files…"
+msgstr "Priprema datoteka…"
+
+msgid "Preparing download…"
+msgstr "Priprema preuzimanja…"
+
+msgid "Downloading…"
+msgstr "Preuzimanje…"
+
+msgid "File sent"
+msgstr "Datoteka je poslana"
+
+msgid "Transfer skipped"
+msgstr "Prijenos je preskočen"
+
+msgid "The source and destination are the same item."
+msgstr "Izvor i odredište su ista stavka."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metapodaci mape prelaze 16 MiB. Šaljite manje grupe."
+
+msgid "There is not enough free space at the destination."
+msgstr "Na odredištu nema dovoljno slobodnog prostora."
+
+msgid "Available space unknown"
+msgstr "Slobodan prostor nepoznat"
+
+msgid "free"
+msgstr "slobodno"
+
+msgid "Download complete"
+msgstr "Preuzimanje je završeno"
+
+msgid "Cancelling…"
+msgstr "Otkazivanje…"
+
+msgid "Transfer cancelled"
+msgstr "Prijenos je otkazan"
+
+msgid "Connection ended"
+msgstr "Veza je završena"
+
+msgid "Folder"
+msgstr "Mapa"
+
+msgid "File"
+msgstr "Datoteka"
+
+msgid "Quick access"
+msgstr "Brzi pristup"
+
+msgid "Use a shorter file name filter."
+msgstr "Koristite kraći filter naziva datoteke."
+
+msgid "Home"
+msgstr "Početna"
+
+msgid "Desktop"
+msgstr "Radna površina"
+
+msgid "Documents"
+msgstr "Dokumenti"
+
+msgid "Downloads"
+msgstr "Preuzimanja"
+
+msgid "Pictures"
+msgstr "Slike"
+
+msgid "Music"
+msgstr "Muzika"
+
+msgid "Videos"
+msgstr "Video zapisi"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Datoteka s ovim imenom već postoji. Odaberite drugo ime."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Pristup datotekama nije dostupan. Provjerite dozvole hosta i ponovo otvorite sesiju."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Pristup ovoj mapi je odbijen. Dozvolite pristup datotekama na hostu, a zatim pokušajte ponovo."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Izvor se promijenio tokom prijenosa. Pošaljite ga ponovo."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Ažurirajte AirDesk na oba uređaja da biste provjeravali prijenose datoteka."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Provjera datoteke nije uspjela. Odredište nije zamijenjeno; pokušajte ponovo."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Nije moguće pročitati datoteku radi provjere. Provjerite pristup i pokušajte ponovo."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Host nije potvrdio pristup datotekama. Ažurirajte oba računara i provjerite dozvole hosta."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Simboličke veze nisu podržane. Odaberite izvornu mapu."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Prijenos datoteke nije uspio. Provjerite lokaciju, dozvole i slobodan prostor."
+
+msgid "Original preserved at: {detail}"
+msgstr "Original je sačuvan na: {detail}"
+
+msgid "Sending {name}"
+msgstr "Slanje {name}"
+
+msgid "Attention"
+msgstr "Pažnja"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Unos prelazi 16 KiB i nije poslan."
+
+msgid "Closing"
+msgstr "Zatvaranje"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Nije moguće inicijalizirati prozor terminala."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Unos nije stavljen u red. Zatvorite i ponovo otvorite sesiju."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Nije moguće poslati veličinu terminala. Zatvorite i ponovo otvorite sesiju."
+
+msgid "Unable to send terminal response."
+msgstr "Nije moguće poslati odgovor terminala."
+
+msgid "Unable to process terminal output."
+msgstr "Nije moguće obraditi izlaz terminala."
+
+msgid "Too many terminal responses."
+msgstr "Previše odgovora terminala."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Omogućite Udaljeni terminal u postavkama hosta."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Ova veza nema dozvolu za pristup udaljenom terminalu."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Korištenje udaljenog terminala onemogućeno je na hostu. Provjerite njegove postavke."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminal hosta je završio. Zatvorite i ponovo otvorite ovaj prozor."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Unos je možda djelimično isporučen. Provjerite izlaz i ponovo otvorite sesiju; nemojte naslijepo ponovo slati naredbu."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Greška terminala. Zatvorite i ponovo otvorite sesiju."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Izlaz terminala je izgubljen. Zatvorite i ponovo otvorite sesiju."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Promjenu veličine terminala nije bilo moguće potvrditi."
+
+msgid "Connection ended."
+msgstr "Veza je završena."
+
+msgid "Terminal closed."
+msgstr "Terminal je zatvoren."
+
+msgid "Terminal communication error."
+msgstr "Greška u komunikaciji s terminalom."
+
+msgid "Terminal connection was lost."
+msgstr "Veza s terminalom je izgubljena."
+
+msgid "Switch windows"
+msgstr "Prebaci prozore"
+
+msgid "Privacy"
+msgstr "Privatnost"
+
+msgid "Two-way file transfer rate"
+msgstr "Brzina dvosmjernog prijenosa datoteka"
+
+msgid "Toolbar command"
+msgstr "Naredba trake s alatima"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Nije moguće potvrditi stanje prekrivača za privatnost ekrana. Pokušajte ga ponovo isključiti."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privatnost uključena: ekran hosta je skriven. Lokalni unos je dozvoljen"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privatnost isključena: ekran hosta je vraćen"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privatnost uključena: ekran hosta i lokalni unos su zaštićeni"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privatnost isključena: ekran hosta i unos su vraćeni"
+
+msgid "{action} applied"
+msgstr "{action} primijenjeno"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: zahtjev je poslan Windows usluzi"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Privatnost koristi druga udaljena veza ili se upravo oslobađa"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: prethodna naredba se još obrađuje. Pokušajte ponovo uskoro"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Način privatnosti dostupan je uz Pro račun"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: host to ne podržava u trenutnom okruženju"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del nije uspio: provjerite AirdeskService na hostu i Windows pravilo za softverski SAS koje dozvoljava usluge"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: primjena na hostu nije uspjela (provjerite dnevnik hosta)"
+
+msgid "Privacy mode is on"
+msgstr "Način privatnosti je uključen"
+
+msgid "Privacy mode is off"
+msgstr "Način privatnosti je isključen"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: slanje naredbe nije uspjelo"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: čekanje hosta"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: nema odgovora od hosta. Provjerite ažuriranje/vezu hosta (primjena nije potvrđena)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Nije moguće primijeniti sačuvani način prikaza; ekran se otvara u trenutnom načinu"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Promjena načina prikaza na hostu nije uspjela: provjerite podržane rezolucije i frekvencije osvježavanja"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Na internetskoj ruti prijenos je {fps} FPS, a prikazuje se pri 240 FPS uz 2x interpolaciju."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS dostupno je samo na vezi lokalne mreže (LAN); prijenos je pri {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Ovaj ekran radi na {hz} Hz; prijenos je pri {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Promjena ekrana nije dobila odgovor, pa je promjena rezolucije otkazana. Ponovo je odaberite"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Odaberite 8-bitne boje i sačekajte potvrdu prije promjene kodeka, 4:4:4 ili dekodera."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Softverski dekoder nije dostupan s ovim sistemom za iscrtavanje"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Promjene sistema za iscrtavanje primjenjuju se nakon ponovnog povezivanja"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Promjena sistema za iscrtavanje {renderer} primjenjuje se nakon ponovnog povezivanja"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Hardversko kodiranje nije dostupno, pa je kodiranje prebačeno na CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Nije moguće aktivirati virtuelni ekran. Odaberite Dodaj ekran u Postavke > Ekrani."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD nije instaliran na udaljenom računaru. Njegov ekran prikazuje se pomoću GDI snimanja."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD na udaljenom računaru nije dostupan. Njegov ekran prikazuje se pomoću GDI snimanja."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD nije instaliran na udaljenom računaru"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Udaljeni računar ne podržava virtuelne ekrane"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Nije moguće promijeniti virtuelni ekran na udaljenom računaru"
+
+msgid "Relative mouse mode"
+msgstr "Način relativnog miša"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: prebaci na apsolutni način"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (nedostupno)"
+
+msgid "Custom {size}"
+msgstr "Prilagođeno {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automatski"
+
+msgid "Default"
+msgstr "Zadano"
+
+msgid "Display {index}"
+msgstr "Ekran {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Slanje međuspremnika... {percent}%"
+
+msgid "No video signal"
+msgstr "Nema video signala"
+
+msgid "Unlimited"
+msgstr "Neograničeno"
+
+msgid "Connecting..."
+msgstr "Povezivanje..."
+
+msgid "Host blocked this screen"
+msgstr "Host je blokirao ovaj ekran"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Trenutna putanja snimanja ne podržava lokalnu privatnost"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Privatnost se oslobađa. Pokušajte ponovo uskoro"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Primjena privatnosti je istekla ili je otkazana"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nepodržan naziv datoteke: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Nije moguće kreirati identifikator prijenosa"
+
+msgid "File transfer encryption is not supported"
+msgstr "Šifriranje prijenosa datoteka nije podržano"
+
+msgid "SHA-256 initialization failed"
+msgstr "Inicijalizacija SHA-256 nije uspjela"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 nije podržan"
+
+msgid "SHA-256 calculation failed"
+msgstr "Izračunavanje SHA-256 nije uspjelo"
+
+msgid "Not a valid absolute file path"
+msgstr "Nije ispravna apsolutna putanja datoteke"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Simboličke veze i povezane mape ne mogu se prenositi"
+
+msgid "Could not read the file"
+msgstr "Nije moguće pročitati datoteku"
+
+msgid "The file changed during the transfer"
+msgstr "Datoteka se promijenila tokom prijenosa"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Isti prijenos je u toku na drugoj vezi"
+
+msgid "The file list is too large or empty"
+msgstr "Lista datoteka je prevelika ili prazna"
+
+msgid "Invalid file size"
+msgstr "Neispravna veličina datoteke"
+
+msgid "The file is too large"
+msgstr "Datoteka je prevelika"
+
+msgid "Invalid file information"
+msgstr "Neispravne informacije o datoteci"
+
+msgid "The total file size is too large"
+msgstr "Ukupna veličina datoteka je prevelika"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Duplirani nazivi datoteka ili nazivi koji se razlikuju samo po velikim i malim slovima"
+
+msgid "Invalid folder structure"
+msgstr "Neispravna struktura mapa"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Veza je zatvorena ili prijenos datoteka nije dozvoljen"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Prijenos datoteka je otkazan. Pošaljite ponovo da nastavite"
+
+msgid "Could not create a file transfer packet"
+msgstr "Nije moguće kreirati paket za prijenos datoteke"
+
+msgid "No file transfer path is available"
+msgstr "Nema dostupne putanje za prijenos datoteka"
+
+msgid "The file transfer path is not responding"
+msgstr "Putanja za prijenos datoteka ne odgovara"
+
+msgid "File reception cancelled"
+msgstr "Prijem datoteke je otkazan"
+
+msgid "The other PC could not save the file"
+msgstr "Drugi računar nije mogao sačuvati datoteku"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Prestalo se čekati da drugi računar potvrdi prijem. Pošaljite ponovo da nastavite"
+
+msgid "Could not save the received file to disk"
+msgstr "Nije moguće sačuvati primljenu datoteku na disk"
+
+msgid "The file list is nested too deeply"
+msgstr "Lista datoteka je previše duboko ugniježđena"
+
+msgid "Invalid recovery identifier"
+msgstr "Neispravan identifikator oporavka"
+
+msgid "The saved transfer information does not match"
+msgstr "Sačuvane informacije o prijenosu se ne podudaraju"
+
+msgid "Could not save the resume information"
+msgstr "Nije moguće sačuvati informacije za nastavak"
+
+msgid "Invalid partial file"
+msgstr "Neispravna djelimična datoteka"
+
+msgid "Invalid file index"
+msgstr "Neispravan indeks datoteke"
+
+msgid "The file receive position does not match"
+msgstr "Pozicija prijema datoteke se ne podudara"
+
+msgid "Could not open the partial file"
+msgstr "Nije moguće otvoriti djelimičnu datoteku"
+
+msgid "Could not save the received file"
+msgstr "Nije moguće sačuvati primljenu datoteku"
+
+msgid "Could not save an empty file"
+msgstr "Nije moguće sačuvati praznu datoteku"
+
+msgid "The file did not arrive completely"
+msgstr "Datoteka nije u potpunosti stigla"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Provjera datoteke nije uspjela. Pošaljite ponovo da je oporavite"
+
+msgid "The file list has not been verified yet"
+msgstr "Lista datoteka još nije provjerena"
+
+msgid "Some files are incomplete"
+msgstr "Neke datoteke su nepotpune"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Datoteka koja se svodi na isti naziv već postoji na ovom računaru"
+
+msgid "Could not create the received folder"
+msgstr "Nije moguće kreirati mapu za primljene datoteke"
+
+msgid "Could not publish the received file"
+msgstr "Nije moguće objaviti primljenu datoteku"
+
+msgid "Could not deliver the received files"
+msgstr "Nije moguće isporučiti primljene datoteke"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Nije moguće staviti primljene datoteke u međuspremnik"
+
+msgid "Another file transfer is in progress"
+msgstr "U toku je drugi prijenos datoteka"
+
+msgid "The file list size or order is invalid"
+msgstr "Veličina ili redoslijed liste datoteka nisu ispravni"
+
+msgid "Duplicate file list"
+msgstr "Duplirana lista datoteka"
+
+msgid "Invalid restart request"
+msgstr "Neispravan zahtjev za ponovno pokretanje"
+
+msgid "Could not reset the partial file"
+msgstr "Nije moguće poništiti djelimičnu datoteku"
+
+msgid "Invalid save confirmation position"
+msgstr "Neispravna pozicija potvrde spremanja"
+
+msgid "Unsupported file transfer request"
+msgstr "Nepodržan zahtjev za prijenos datoteke"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Red za prijem datoteka je pun. Pošaljite ponovo da nastavite"
+
+msgid "Could not save the recovery identifier"
+msgstr "Nije moguće sačuvati identifikator oporavka"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Sačuvani identifikator oporavka nije ispravan"
+
+msgid "A file transfer is already in progress"
+msgstr "Prijenos datoteke je već u toku"
+
+msgid "The file list is too large"
+msgstr "Lista datoteka je prevelika"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Mogu se prenositi samo obične datoteke i mape"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Može se prenijeti najviše 10.000 datoteka i mapa"
+
+msgid "The source folder path changed"
+msgstr "Putanja izvorne mape se promijenila"
+
+msgid "Unsupported source name"
+msgstr "Nepodržan naziv izvora"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Drugi računar je prijavio neispravnu poziciju nastavka"
+
+msgid "Could not open the file to send"
+msgstr "Nije moguće otvoriti datoteku za slanje"
+
+msgid "Invalid save confirmation response"
+msgstr "Neispravan odgovor o potvrdi spremanja"
+
+msgid "File transfer cancelled"
+msgstr "Prijenos datoteke je otkazan"
+
+msgid "Invalid file save confirmation response"
+msgstr "Neispravan odgovor o potvrdi spremanja datoteke"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Ažurirajte aplikaciju na oba računara na najnoviju verziju da biste prenosili mape"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Više od 10 datoteka. Preporučuje se da ih prije slanja sažmete u ZIP. Odabrano: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Sačuvano datoteka/mapa: {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Slanje datoteka…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Datoteke su poslane. Starije verzije na drugoj strani možda neće potvrditi spremanje · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Prijenos datoteka nije počeo. Provjerite da li su datoteke kopirane na hostu."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Nisu pronađene datoteke. Kopirajte datoteke na hostu i pokušajte ponovo."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Nije moguće pročitati međuspremnik hosta. Ponovo kopirajte datoteke i pokušajte ponovo."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Host nije mogao pristupiti kopiranim datotekama. Provjerite dozvole za datoteke."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Odaberite najviše 256 datoteka ili mapa po prijenosu."
+
+msgid "Sign in on the host and try again."
+msgstr "Prijavite se na hostu i pokušajte ponovo."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Host nije mogao pokrenuti prijenos datoteka. Pokušajte ponovo."
+
+msgid "Requested clipboard files from the host"
+msgstr "Zatražene datoteke iz međuspremnika od hosta"
+
+msgid "Could not request clipboard files"
+msgstr "Nije moguće zatražiti datoteke iz međuspremnika"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Međuspremnik se može poslati samo povezanom udaljenom računaru"
+
+msgid "The file transfer connection was closed"
+msgstr "Veza za prijenos datoteka je zatvorena"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Drugi računar ne podržava prijenos mapa. Odaberite Pošalji kao ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Datoteke su primljene. Spremne za lijepljenje"
+
+msgid "Verifying received files…"
+msgstr "Provjera primljenih datoteka…"
+
+msgid "Receiving files…"
+msgstr "Primanje datoteka…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Potvrđivanje spremanja na udaljenom računaru… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Otvori mapu"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Snimanje ekrana zahtijeva Pro ili više"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Isteklo je vrijeme za provjeru veze privatnosti"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Način privatnosti isključen je lokalno"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Nije moguće primijeniti prekrivač za privatnost. Windows greška: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Nije moguće potvrditi da je prekrivač za privatnost uklonjen"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Nije moguće potvrditi da je prekrivač za privatnost uklonjen: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Način privatnosti dostupan je kada se dijeli putem Windows usluge"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Operativni sistem ovog hosta ne podržava lokalnu privatnost ekrana"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Veza privatnosti je istekla, pa je prekrivač uklonjen"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Privatnost je isključena jer prekrivač nije bilo moguće isključiti iz snimanja"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Nema dostupnog monitora za prekrivač"
+
+msgid "Could not create the screen cover window"
+msgstr "Nije moguće kreirati prozor prekrivača"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Sesija prijave se promijenila, pa je prekrivač uklonjen"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Konfiguracija monitora se promijenila, pa je prekrivač uklonjen"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk način privatnosti\nEkran je samo skriven · unos tastaturom i mišem je dozvoljen\nZa isključivanje: isključite način privatnosti na udaljenoj traci s alatima"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del dostupan je samo na hostovima kojima upravlja AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows pravilo za softverski SAS mora dozvoljavati usluge"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del je podržan samo na Windows hostovima s uslugom"
+
+msgid "Allow remote file access"
+msgstr "Dozvoli udaljeni pristup datotekama"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk nije mogao pristupiti: {folders}. Dozvolite ove mape u Postavke sistema → Privatnost i sigurnost → Datoteke i mape. Pristup terminalu ostaje omogućen; pregledanje datoteka i naredbe mogu koristiti samo lokacije koje dozvolite. Puni pristup disku je neobavezan za druge zaštićene lokacije i morate ga sami omogućiti u Postavkama sistema."
+
+msgid "Files & Folders settings"
+msgstr "Postavke za Datoteke i mape"
+
+msgid "Later"
+msgstr "Kasnije"
+
+msgid "Full Disk Access settings"
+msgstr "Postavke za Puni pristup disku"
+
+msgid "Permission needed for file transfer"
+msgstr "Potrebna je dozvola za prijenos datoteka"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk šalje i prima datoteke preko vaše mape Preuzimanja (Downloads/AirDesk). Dozvolite Preuzimanja za AirDesk u Postavke sistema → Privatnost i sigurnost → Datoteke i mape."
+
+msgid "Open settings"
+msgstr "Otvori postavke"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Prijavite ovaj kôd, neuspjelu fazu i detaljan razlog."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Provjerite podatke za prijavu i ponovo se prijavite."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Provjerite pristup, nivo i postavke odobrenja hosta s njegovim vlasnikom."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Provjerite API odgovor i povezanost s AirDesk serverom, a zatim pokušajte ponovo."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Osvježite listu računara i provjerite je li host na mreži i da li dijeli."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Zamolite vlasnika hosta da provjeri zahtjev za povezivanje i pokušajte ponovo."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Pokušajte ponovo dok je vlasnik hosta dostupan da odobri zahtjev."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Zabilježite razlog odgovora i provjerite jesu li verzije aplikacije i servera kompatibilne."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Otvorite link za potvrdu iz e-pošte na ovom računaru na istoj mreži, a zatim se ponovo prijavite. Link važi 15 minuta."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "E-poruku za potvrdu nije bilo moguće poslati. Sačekajte trenutak i ponovo se prijavite."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Ponovo se prijavite na ovom računaru da biste se povezali s drugim računarima. Dolazne veze ostaju dostupne."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Vaša prijava je istekla. Prijavite se ponovo."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Provjerite datum i vrijeme na ovom računaru, sinhronizujte sistemski sat i pokušajte ponovo."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Provjerite LAN otkrivanje i STUN/NAT zapažanja na oba računara. Sam STUN neuspjeh ne dokazuje da je UDP blokiran."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Provjerite host, rutu i pravila zaštitnog zida za UDP specifična za aplikaciju na oba računara."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Pokušaj direktne UDP veze istekao je nakon punch probi. Pokušajte ponovo i uporedite dnevnike veze i mrežne postavke oba uređaja. Istek vremena ne otkriva uzrok ni odgovorni uređaj."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Provjerite dnevnike rukovanja i identiteta na obje strane, a zatim pokušajte ponovo."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Provjerite identitet hosta i ovlaštenje sesije. Nemojte zaobilaziti provjeru certifikata."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Provjerite koji lokalni proces koristi traženi UDP port i pokušajte ponovo s dostupnim portom."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Provjerite je li host zaustavljen ili se neka mreža promijenila, a zatim se ponovo povežite."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Odobrenje udaljene sesije je isteklo ili je opozvano. Ponovo se povežite da biste ponovo potvrdili pristup."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Provjerite GPU upravljački program klijenta i sistem za iscrtavanje u detaljnom razlogu."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Provjerite okruženje kodeka klijenta i podršku GPU-a; pokušajte s podržanim kodekom i formatom piksela."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Na hostu provjerite odabrani ekran, dozvolu za snimanje ekrana i sistem za snimanje."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Provjerite okruženje i upravljački program kodera hosta; pokušajte ponovo s podržanom rezolucijom, kodekom i HDR postavkama."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Provjerite VDD upravljački program hosta, raspored ekrana i potvrdu za ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Uporedite brojače snimanja/kodiranja/slanja na hostu s brojačima prijema na klijentu."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Provjerite gubitak paketa, sastavljanje kadrova i brojače zastarjelih kadrova na klijentu."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Uporedite brojače sastavljenih i dekodiranih kadrova i pregledajte grešku dekodera."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Provjerite brojače iscrtanih kadrova, prozor klijenta i greške GPU prikaza."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Provjerite odabir audio uređaja, dozvole i grešku snimanja/reprodukcije."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Provjerite dozvole za unos i interaktivni pomoćnik za unos na hostu."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Provjerite ViGEmBus upravljački program hosta i rezultat povezivanja virtuelnog kontrolera."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Odobrite dozvolu navedenu u razlogu u postavkama operativnog sistema, a zatim pokušajte ponovo."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Provjerite jesu li instalirana izvršna datoteka i datoteke okruženja dostupne."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Prikupite dnevnik podređenog procesa i izvještaj o padu; posljednja faza samo je zapažanje."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Pregledajte posljednju fazu i njene brojače; prije ponovnog pokušaja provjerite podređeni proces."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Provjerite vrijednost postavke, podršku uređaja i potvrdu hosta."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Provjerite prostor za pohranu i pristup direktoriju stanja AirDeska."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Provjerite dnevnik usluge/procesa hosta i komponentu koja se nije pokrenula."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Faza nije prijavljena"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Pokretanje udaljenog prozora"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Provjera prijave"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Traženje hosta"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Otkrivanje mrežne rute"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Odobrenje sesije na serveru"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Odobrenje hosta"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Provjera identiteta hosta"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Direktna UDP veza / sigurno rukovanje"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Inicijalizacija udaljenog prozora"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Inicijalizacija video dekodera"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Inicijalizacija zvuka"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Inicijalizacija unosa"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Odabir virtuelnog ekrana"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Prvi video paket"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Ponovno sastavljanje video kadra"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Prvi dekodirani kadar"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Prikaz prvog kadra"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Prijenos"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Za slanje dnevnika potrebna je HTTPS API adresa. Provjerite konfiguraciju servera."
+
+msgid "Check your sign-in and try again."
+msgstr "Provjerite prijavu i pokušajte ponovo."
+
+msgid "Too many reports. Please try again later."
+msgstr "Previše izvještaja. Pokušajte ponovo kasnije."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Otpremanje je preveliko. Zatvorite ovaj dijalog i pripremite novi izvještaj."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Server nije mogao potvrditi ovaj izvještaj ili verziju saglasnosti. Ažurirajte aplikaciju i pokušajte ponovo."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Slanje dnevnika nije dostupno na ovom serveru. Pokušajte ponovo kasnije."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Nije moguće potvrditi isporuku. Provjerite vezu i pokušajte ponovo. Izvještaj je možda već stigao."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Nisu pronađeni dnevnici aplikacije. Ponovite problem i ponovo otvorite ovaj dijalog."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Nije moguće pripremiti dnevnike. Zatvorite ovaj dijalog i pokušajte ponovo."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Nije moguće otvoriti preglednik. Posjetite {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Opis neka bude unutar 1.000 UTF-8 bajtova."
+
+msgid "Logs exceed the upload limit."
+msgstr "Dnevnici premašuju ograničenje otpremanja."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Podatke za podršku nije bilo moguće sačuvati.\n\nPremjestite prijenosnu datoteku u uobičajenu mapu u koju se može pisati, npr. na Radnu površinu, i ponovo je pokrenite. Ako se problem nastavi, podršci dostavite izlazni kôd ispod."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support već radi iz ove mape.\n\nVratite se u njegov otvoreni prozor. Za ponovno pokretanje izađite iz postojećeg programa iz tog prozora prije nego što ga ponovo pokrenete."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support je naišao na neočekivanu grešku.\n\nZatvorite ovaj prozor i ponovo pokrenite AirDesk Support. Ako se problem nastavi, podršci dostavite izlazni kôd ispod."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support nije se mogao pokrenuti.\n\nZatvorite ovaj prozor, ponovo preuzmite prijenosnu datoteku sa službene web stranice i pokrenite je. Ako se problem nastavi, podršci dostavite izlazni kôd ispod."
+
+msgid "Exit code: {code}"
+msgstr "Izlazni kôd: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Veza s hostom je završena"
+
+msgid "Product feature approval is turned off."
+msgstr "Odobrenje funkcija proizvoda je isključeno."
+
+msgid "Ad · {sponsor}"
+msgstr "Oglas · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Saznajte više  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Oglas"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Unesite 9-cifreni AirDesk broj."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Broj nije pronađen ili nemate dozvolu za povezivanje."
+
+msgid "Computer not found."
+msgstr "Računar nije pronađen."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Host ne može slati video pri ovom broju kadrova; zadržava se trenutni broj kadrova"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Host ne može slati video pri traženom broju kadrova; koristi se niži broj kadrova"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Ovaj broj kadrova zahtijeva Pro za svakog gledaoca; zadržava se trenutni broj kadrova"
+
+msgid "Allow AirDesk"
+msgstr "Dozvoli AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Prevucite AirDesk na listu"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Ispustite ikonu na listu aplikacija u Postavkama sistema, a zatim uključite njen prekidač."
+
+msgid "More options"
+msgstr "Više opcija"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Automatski način bira kodek koji oba uređaja hardverski podržavaju: HEVC, zatim AV1, pa H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automatski"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Isklj.: osvježavanje ekrana mora biti najmanje 2x FPS prijenosa"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Isklj.: video je veći od 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Isklj.: potreban je 8-bitni SDR video"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Isklj.: FPS prijenosa mora biti 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Isklj.: sat ekrana nije dostupan"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Udaljeni računar prelazi na prijavljenu radnu površinu. Ponovno povezivanje..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Do 4× FPS prijenosa"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ili niže · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Isklj.: video je veći od 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Koristi LS1 dok ga upravljački program ne prihvati"
+
+msgid "Not allowed on this computer:"
+msgstr "Nije dozvoljeno na ovom računaru:"
+
+msgid "keyboard and mouse"
+msgstr "tastatura i miš"
+
+msgid "audio"
+msgstr "zvuk"
+
+msgid "clipboard"
+msgstr "međuspremnik"
+
+msgid "file transfer"
+msgstr "prijenos datoteka"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Neke stavke nije bilo moguće izbrisati. Osvježite da vidite šta je preostalo."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Stavku nije bilo moguće izbrisati. Možda je otvorena u drugom programu."
+
+msgid "This folder has too many items for this action."
+msgstr "Ova mapa ima previše stavki za ovu radnju."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Ažurirajte AirDesk na hostu da biste koristili ovu radnju."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Ova datoteka nije tekst i ne može se uređivati."
+
+msgid "This file's text encoding is not supported."
+msgstr "Kodiranje teksta ove datoteke nije podržano."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Datoteke veće od 64 MiB ne mogu se uređivati."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Neki znakovi ne mogu se sačuvati u kodiranju ove datoteke."
+
+msgid "Choose a file."
+msgstr "Odaberite datoteku."
+
+msgid "Deleting…"
+msgstr "Brisanje…"
+
+msgid "Deleted"
+msgstr "Izbrisano"
+
+msgid "Deleted {count} items"
+msgstr "Izbrisano stavki: {count}"
+
+msgid "Duplicating…"
+msgstr "Dupliciranje…"
+
+msgid "Duplicated as {name}"
+msgstr "Duplicirano kao {name}"
+
+msgid "Opening…"
+msgstr "Otvaranje…"
+
+msgid "Saving…"
+msgstr "Spremanje…"
+
+msgid "Saved"
+msgstr "Sačuvano"
+
+msgid "Another file operation is running."
+msgstr "U toku je druga operacija nad datotekama."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Red {line}/{lines}, kolona {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Međuspremnik rezanja je prazan"
+
+msgid "Nothing to undo"
+msgstr "Nema šta poništiti"
+
+msgid "Nothing to redo"
+msgstr "Nema šta ponoviti"
+
+msgid "Not found"
+msgstr "Nije pronađeno"
+
+msgid "Replaced {count} occurrences"
+msgstr "Zamijenjeno pojavljivanja: {count}"
+
+msgid "Enter a line number"
+msgstr "Unesite broj reda"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Ispustite datoteke na okno udaljenog računara da ih pošaljete."
+
+msgid "Remote computer"
+msgstr "Udaljeni računar"
+
+msgid "This computer"
+msgstr "Ovaj računar"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administratorska dozvola je odbijena. Postavke buđenja nisu promijenjene."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows još primjenjuje postavke buđenja. Provjerite ponovo za trenutak."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Nije moguće promijeniti postavke buđenja. Pokušajte ponovo ili ih omogućite u Upravitelju uređaja."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administratorska dozvola je odbijena. Usluga nije promijenjena."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Dozvola je odbijena. Pokretanje pri prijavi nije promijenjeno."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Nije moguće instalirati AirDesk uslugu. Pokušajte ponovo ili ponovo instalirajte AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Nije moguće ukloniti AirDesk uslugu. Pokušajte ponovo."
+
+msgid "Could not change start on login."
+msgstr "Nije moguće promijeniti pokretanje pri prijavi."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk usluga je instalirana"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk usluga je uklonjena"
+
+msgid "Start on login turned on"
+msgstr "Pokretanje pri prijavi je uključeno"
+
+msgid "Start on login turned off"
+msgstr "Pokretanje pri prijavi je isključeno"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administratorska dozvola je odbijena, pa ažuriranje nije instalirano. AirDesk neće ponovo pitati dok ne odaberete Pokušaj ponovo ili ponovo pokrenete AirDesk."
+
+msgid "This computer is already online."
+msgstr "Ovaj računar je već na mreži."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Zahtjev za buđenje isporučen je AirDesk uređaju. Provjerite status računara nakon što se pokrene."
+
+msgid "Last device activity"
+msgstr "Posljednja aktivnost uređaja"
+
+msgid "Remote boot"
+msgstr "Udaljeno pokretanje"
+
+msgid "Unknown"
+msgstr "Nepoznato"
+
+msgid "{ext} file"
+msgstr "{ext} datoteka"
+
+msgid "{count} items"
+msgstr "Stavki: {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Datoteka: {files}, mapa: {folders}. Ukupna veličina: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Udaljeni računar je blokirao pristup ovoj mapi. Na Macu dozvolite AirDesk u Postavke sistema → Privatnost i sigurnost → Datoteke i mape (ili Puni pristup disku) na tom računaru."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS je blokirao pristup ovoj mapi. Dozvolite AirDesk u Postavke sistema → Privatnost i sigurnost → Datoteke i mape (ili Puni pristup disku), a zatim osvježite."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Pristup ovoj mapi na ovom računaru je odbijen."
+
+msgid "CCTV view"
+msgstr "CCTV prikaz"
+
+msgid "Exit CCTV view"
+msgstr "Izađi iz CCTV prikaza"
+
+msgid "{count} computers"
+msgstr "Računara: {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "Usluga dijeljenja USB-a nije dostupna."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Provjerite USB/IP izvoznik na ovom računaru."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Na ovom računaru nije podijeljen nijedan USB uređaj."
+
+msgid "Share a device, then search again."
+msgstr "Podijelite uređaj, a zatim ponovo pretražite."
+
+msgid "Shared on this PC"
+msgstr "Podijeljeno na ovom računaru"
+
+msgid "Shared on the remote PC"
+msgstr "Podijeljeno na udaljenom računaru"
+
+msgid "Send to remote"
+msgstr "Pošalji na udaljeni"
+
+msgid "Use on this PC"
+msgstr "Koristi na ovom računaru"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Prijem udaljenog USB-a nije dostupan."
+
+msgid "Searching the remote PC…"
+msgstr "Pretraživanje udaljenog računara…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Dijeljenje udaljenog USB-a nije dostupno."
+
+msgid "Search to check the remote PC."
+msgstr "Pretražite da provjerite udaljeni računar."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Na udaljenom računaru nije podijeljen nijedan USB uređaj."
+
+msgid "Other USB devices on this PC"
+msgstr "Ostali USB uređaji na ovom računaru"
+
+msgid "This PC"
+msgstr "Ovaj računar"
+
+msgid "Remote PC"
+msgstr "Udaljeni računar"
+
+msgid "Searching this PC…"
+msgstr "Pretraživanje ovog računara…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Ostali USB uređaji na udaljenom računaru"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Otključajte Windows radnu površinu na udaljenom računaru."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Udaljeni USB zahtijeva dozvole za unos i prijenos datoteka."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Udaljeni računar ne podržava otkrivanje USB uređaja."
+
+msgid "Remote USB search timed out."
+msgstr "Vrijeme za pretragu udaljenog USB-a je isteklo."
+
+msgid "Remote USB search failed."
+msgstr "Pretraga udaljenog USB-a nije uspjela."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Povezani uređaji zahtijevaju noviji AirDesk na udaljenom računaru."
+
+msgid "Share a device locally to send it."
+msgstr "Podijelite uređaj lokalno da biste ga poslali."
+
+msgid "{count} more USB devices"
+msgstr "Još USB uređaja: {count}"
+
+msgid "USB devices"
+msgstr "USB uređaji"
+
+msgid "USB device"
+msgstr "USB uređaj"
+
+msgid "Refresh"
+msgstr "Osvježi"
+
+msgid "Forwarding"
+msgstr "Prosljeđivanje"
+
+msgid "Release device"
+msgstr "Oslobodi uređaj"
+
+msgid "This PC → Remote PC"
+msgstr "Ovaj računar → Udaljeni računar"
+
+msgid "Remote PC → This PC"
+msgstr "Udaljeni računar → Ovaj računar"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Osvježite da provjerite USB uređaje na ovom računaru."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Osvježite da provjerite USB uređaje na udaljenom računaru."
+
+msgid "Share a device, then refresh."
+msgstr "Podijelite uređaj, a zatim osvježite."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Ako nedostaje, instalirajte USB/IP na ovom računaru."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Ako nedostaje, instalirajte USB/IP na udaljenom računaru."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Postavke → Hosting → Instaliraj USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Na ovom računaru provjerite USB/IP u Postavke → Hosting da biste omogućili privremeno dijeljenje."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Računaru primaocu potreban je USB/IP."
+
+msgid "Share and send"
+msgstr "Podijeli i pošalji"
+
+msgid "Not shared"
+msgstr "Nije podijeljeno"
+
+msgid "Preparing USB device…"
+msgstr "Priprema USB uređaja…"
+
+msgid "Reconnect this session"
+msgstr "Ponovo povežite ovu sesiju"
+
+msgid "Reconnecting"
+msgstr "Ponovno povezivanje"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Zamolite vlasnika da podijeli na udaljenom računaru."
+
+msgid "USB permissions required."
+msgstr "Potrebne su USB dozvole."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Unos, tastatura, miš i prijenos datoteka"
+
+msgid "Cancel"
+msgstr "Otkaži"
+
+msgid "Send as mic"
+msgstr "Pošalji kao mikrofon"
+
+msgid "The whole USB device moves."
+msgstr "Premješta se cijeli USB uređaj."
+
+msgid "Sets the remote default input."
+msgstr "Postavlja zadani udaljeni ulaz."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofon povezan je kao zadani udaljeni ulaz."
+
+msgid "Share microphone"
+msgstr "Podijeli mikrofon"
+
+msgid "Stop sharing microphone"
+msgstr "Zaustavi dijeljenje mikrofona"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Ovaj mikrofon dijeli se s udaljenim računarom."
+
+msgid "Microphone sharing stopped."
+msgstr "Dijeljenje mikrofona je zaustavljeno."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Provjerite prijem mikrofona na hostu. Na Windowsu je potreban AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Ažurirajte AirDesk na hostu da biste dijelili mikrofon."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Dijeljenje mikrofona zahtijeva dozvolu za zvuk."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Provjerite mikrofon i njegove dozvole za privatnost."
+
+msgid "Checking the remote microphone…"
+msgstr "Provjera udaljenog mikrofona…"
+
+msgid "Host microphone unavailable"
+msgstr "Mikrofon hosta nije dostupan"
+
+msgid "Host microphone ready"
+msgstr "Mikrofon hosta je spreman"
+
+msgid "USB audio"
+msgstr "USB audio"
+
+msgid "USB/IP setup required"
+msgstr "Potrebno USB/IP podešavanje"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Odaberite uređaj da podesite USB/IP na ovom računaru."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Podesiti USB/IP i podijeliti ovaj uređaj?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk će otvoriti USB/IP podešavanje uz administratorsko odobrenje, a zatim podijeliti ovaj uređaj. Podešavanje može ponovo pokrenuti USB čvorišta i prebaciti uslugu dijeljenja na pokretanje na zahtjev."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Sve audio funkcije premještaju se zajedno. Ako mikrofon nije automatski odabran, odaberite ga u Zvuk → Ulaz na udaljenom računaru."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB dijeljenje završava kada se ova sesija prekine. Uređaj nije lokalno dostupan dok se koristi na daljinu."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB audio je povezan. Odaberite mikrofon u Zvuk → Ulaz na udaljenom računaru."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk nije mogao provjeriti usbipd-win 5.3.0. Provjerite njegovu verziju, potpis i mapu instalacije."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Ponovo pokrenite Windows da dovršite USB/IP podešavanje."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control je blokirao USB/IP podešavanje. Obratite se administratoru."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP podešavanje nije uspjelo. Provjerite USB/IP u Postavke → Hosting."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Privremeno USB dijeljenje je i dalje isključeno. Zatvorite druge USB/IP veze i provjerite postavke usluge i zaštitnog zida."
+
+msgid "Device"
+msgstr "Uređaj"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Ovaj uređaj ostat će podijeljen nakon završetka sesije. Mogu mu pristupiti i drugi računari koji mogu dosegnuti USB/IP uslugu. Uređaj nije lokalno dostupan dok se koristi na daljinu."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Da zaustavite dijeljenje, provjerite ID sabirnice pomoću usbipd list i pokrenite ovu naredbu kao administrator:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB dijeljenje je otkazano."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB uređaj se promijenio. Osvježite listu i pokušajte ponovo."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB dijeljenje nije uspjelo. Provjerite USB/IP uslugu i osvježite listu."
+
+msgid "This USB device is already in use"
+msgstr "Ovaj USB uređaj već se koristi"
+
+msgid "The host USB connection limit was reached"
+msgstr "Dostignut je limit USB veza hosta"
+
+msgid "This USB session is already open"
+msgstr "Ova USB sesija je već otvorena"
+
+msgid "The USB device check timed out"
+msgstr "Vrijeme za provjeru USB uređaja je isteklo"
+
+msgid "USB/IP device check could not start"
+msgstr "Nije moguće pokrenuti provjeru USB/IP uređaja"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Provjerite USB/IP na računaru primaocu i osvježite listu."
+
+msgid "USB device connection stopped"
+msgstr "Veza s USB uređajem je zaustavljena"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Nije moguće ponovo povezati USB uređaj. Osvježite listu i pokušajte ponovo."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Zahtjev za dijeljenje USB-a"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Pregledajte zahtjev u glavnom prozoru AirDeska."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Potrebno podešavanje mikrofona"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Instalirajte USB/IP upravljački program iz glavnog prozora AirDeska da biste primali zvuk mikrofona."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Nedostaje USB/IP prijemni upravljački program"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Otvorite glavni prozor AirDeska i instalirajte upravljački program da biste primali USB uređaje."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Dijeljenje USB-a"
+
+msgid "The USB share request was not approved."
+msgstr "Zahtjev za dijeljenje USB-a nije odobren."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Nije moguće povezati udaljeni USB uređaj. Provjerite USB meni u AirDesku."
+
+msgid "USB device connection requested"
+msgstr "Zatraženo povezivanje USB uređaja"
+
+msgid "USB device disconnected"
+msgstr "USB uređaj je odspojen"
+
+msgid "USB device connected"
+msgstr "USB uređaj je povezan"
+
+msgid "USB device connection timed out"
+msgstr "Vrijeme za povezivanje USB uređaja je isteklo"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Odspojite postojeći USB uređaj da biste povezali drugi"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Ponovo pretražite; ovaj USB uređaj više nije podijeljen pod tim ID-om"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP zahtijeva Pro članstvo i omogućene dozvole za tastaturu, miš i prijenos datoteka"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP izvoz zahtijeva aktivnu Windows radnu površinu"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP izvoz više nije dostupan"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP nije spreman"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Ovaj USB uređaj već je povezan ili se povezuje"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Sačekajte da se prethodni USB uređaj do kraja odspoji"
+
+msgid "Administrator permission was declined."
+msgstr "Administratorska dozvola je odbijena."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Nije moguće identificirati računar primaoca."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Dijeljenje je možda i dalje omogućeno. Provjerite listu USB uređaja."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Prosljeđivanje je otkazano. Provjerite je li USB dijeljenje i dalje omogućeno."
+
+msgid "Remote volume"
+msgstr "Jačina udaljenog zvuka"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Klizaj gore"
+
+msgid "Scroll down"
+msgstr "Klizaj dolje"
+
+msgid "Menu"
+msgstr "Meni"
+
+msgid "Show"
+msgstr "Prikaži"
+
+msgid "Absolute mouse mode"
+msgstr "Način apsolutnog miša"
+
+msgid "Automatic"
+msgstr "Automatski"
+
+msgid "Exit fullscreen"
+msgstr "Izađi iz cijelog ekrana"
+
+msgid "Hide log"
+msgstr "Sakrij dnevnik"
+
+msgid "Hide toolbar"
+msgstr "Sakrij traku s alatima"
+
+msgid "Keyboard and navigation"
+msgstr "Tastatura i navigacija"
+
+msgid "Next"
+msgstr "Dalje"
+
+msgid "Previous"
+msgstr "Prethodno"
+
+msgid "Recent apps"
+msgstr "Nedavne aplikacije"
+
+msgid "Refresh Android screen"
+msgstr "Osvježi Android ekran"
+
+msgid "Show all windows"
+msgstr "Prikaži sve prozore"
+
+msgid "Source size"
+msgstr "Izvorna veličina"
+
+msgid "Stream resolution"
+msgstr "Rezolucija prijenosa"
+
+msgid "Host video total"
+msgstr "Video hosta ukupno"
+
+msgid "Host capture"
+msgstr "Snimanje na hostu"
+
+msgid "Host encode"
+msgstr "Kodiranje na hostu"
+
+msgid "Host video frame time"
+msgstr "Vrijeme video kadra hosta"
+
+msgid "Client video total"
+msgstr "Video klijenta ukupno"
+
+msgid "Client decode"
+msgstr "Dekodiranje na klijentu"
+
+msgid "Client video frame time"
+msgstr "Vrijeme video kadra klijenta"
+
+msgid "Network latency"
+msgstr "Mrežna latencija"
+
+msgid "Host audio total"
+msgstr "Zvuk hosta ukupno"
+
+msgid "Host audio encode"
+msgstr "Kodiranje zvuka na hostu"
+
+msgid "Host audio frame time"
+msgstr "Vrijeme audio kadra hosta"
+
+msgid "Client audio total"
+msgstr "Zvuk klijenta ukupno"
+
+msgid "Client audio decode"
+msgstr "Dekodiranje zvuka na klijentu"
+
+msgid "Client audio frame time"
+msgstr "Vrijeme audio kadra klijenta"
+
+msgid "AirDesk packet metrics"
+msgstr "Metrike AirDesk paketa"
+
+msgid "Request PDF printing"
+msgstr "Zatraži PDF štampanje"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Odaberite PDF za štampanje na {host}"
+
+msgid "Send to remote printer"
+msgstr "Pošalji na udaljeni štampač"
+
+msgid "PDF documents"
+msgstr "PDF dokumenti"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Neispravan ili izmijenjen PDF. Odaberite lokalni PDF do 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF zadatak štampanja je već u toku."
+
+msgid "Could not open the PDF chooser."
+msgstr "Nije moguće otvoriti birač PDF-a."
+
+msgid "PDF print request queued."
+msgstr "Zahtjev za PDF štampanje je u redu."
+
+msgid "PDF print request failed."
+msgstr "Zahtjev za PDF štampanje nije uspio."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Udaljeno štampanje nije dostupno za ovu sesiju."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — udaljeni PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF je predan portalu za štampanje na hostu."
+
+msgid "Printing was cancelled on the host."
+msgstr "Štampanje je otkazano na hostu."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Predaja PDF-a na štampanje nije potvrđena. Provjerite red štampanja na hostu prije ponovnog pokušaja."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF je predan rukovatelju štampanja na hostu."
+
+msgid "No PDF was selected."
+msgstr "Nije odabran PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF je sačuvan na hostu. Štampanje nije počelo."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Snimak ekrana je sačuvan: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Snimak ekrana nije uspio: nije moguće snimiti trenutni kadar"
+
+msgid "Could not save the screenshot."
+msgstr "Nije moguće sačuvati snimak ekrana."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Nije moguće provjeriti sačuvani snimak ekrana."
+
+msgid "Could not save the screenshot details."
+msgstr "Nije moguće sačuvati detalje snimka ekrana."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Nije moguće kopirati snimak ekrana u međuspremnik."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Snimak ekrana je kopiran u međuspremnik"
+
+msgid "Could not open the captures folder."
+msgstr "Nije moguće otvoriti mapu snimaka."
+
+msgid "Captures folder opened"
+msgstr "Mapa snimaka je otvorena"
+
+msgid "Recording started: {folder}"
+msgstr "Snimanje je počelo: {folder}"
+
+msgid "Recording stopped"
+msgstr "Snimanje je zaustavljeno"
+
+msgid "Recording disabled by host policy"
+msgstr "Snimanje je onemogućeno pravilima hosta"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Snimanje zaustavljeno: prekoračen prostor na disku"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Snimanje zaustavljeno: nije moguće sačuvati kadar"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Snimanje zaustavljeno: nije moguće zapisati video datoteku"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Udaljeni unos nije dostupan. Provjerite pristup ovog računa uređaju /dev/uinput. AirDesk pokušava ponovo svakih 5 sekundi."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Udaljeni unos nije dostupan. Provjerite je li modul uinput učitan. AirDesk pokušava ponovo svakih 5 sekundi."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Udaljeni unos nije dostupan. Provjerite pristup X11 ekranu. AirDesk pokušava ponovo svakih 5 sekundi."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Udaljeni unos nije dostupan. AirDesk pokušava ponovo svakih 5 sekundi."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Ovaj način udaljenog unosa nije dostupan. Provjerite postavke unosa i instaliranu verziju."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Nije moguće poslati ovo ispuštanje: odaberite do 256 datoteka s ispravnim putanjama."
+
+msgid "Unable to read the dropped file path."
+msgstr "Nije moguće pročitati putanju ispuštene datoteke."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "za pregled monitora potrebna je povezana Pro sesija na desktopu"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "host nije potvrdio mogućnosti pregleda monitora"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Izvorna veličina za pregled monitora nije dostupna"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Sačekajte da prethodni pregled monitora vrati svoj prijenos"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Sačekajte trenutnu promjenu ekrana prije otvaranja pregleda monitora"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Vrijeme za vraćanje prijenosa pregleda monitora je isteklo; sačuvane postavke su očuvane"
+
+msgid "Monitor overview source request timed out"
+msgstr "Vrijeme zahtjeva za izvor pregleda monitora je isteklo"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Vraćanje prijenosa pregleda monitora nije uspjelo: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Pregled monitora nije mogao vratiti prijenos; sačuvane postavke su očuvane"
+
+msgid "Monitor overview window is not ready"
+msgstr "Prozor pregleda monitora nije spreman"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Sačekajte prvi video kadar prije otvaranja pregleda monitora"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Nije moguće inicijalizirati unos za pregled monitora"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Prijenos pregleda monitora nije uspio: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Pregled monitora čeka da host vrati prijenos"
+
+msgid "No video"
+msgstr "Nema videa"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Dijeljenje ekrana nije odobreno. Prekinite sve udaljene sesije, zatim se ponovo povežite i dozvolite dijeljenje na ovom računaru."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Dijeljenje ekrana je završeno. Prekinite sve udaljene sesije i ponovo se povežite da biste ponovo zatražili dijeljenje."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Zahtjev za dijeljenje ekrana je istekao. Prekinite sve udaljene sesije i ponovo se povežite da pokušate ponovo."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Dijeljenje prozora nije dostupno. Provjerite podržava li vaša radna površina dijeljenje jednog prozora."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Dijeljenje ekrana nije dostupno. Provjerite uslugu dijeljenja radne površine, zatim prekinite sve udaljene sesije i ponovo se povežite."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Sačuvano u Downloads/AirDesk. Međuspremnik nije promijenjen."
+
+msgid "Client GPU display"
+msgstr "GPU prikaz klijenta"
+
+msgid "Current / limit"
+msgstr "Trenutno / ograničenje"
+
+msgid "Pending data"
+msgstr "Podaci na čekanju"
+
+msgid "In flight"
+msgstr "U prijenosu"
+
+msgid "Packet loss"
+msgstr "Gubitak paketa"
+
+msgid "Sent / received"
+msgstr "Poslano / primljeno"
+
+msgid "Save logs here"
+msgstr "Sačuvaj dnevnike ovdje"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Nije moguće sačuvati dnevnike. Odaberite privatnu mapu čiji ste vlasnik."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF je stigao s udaljenog računara."
+
+msgid "Print on this computer…"
+msgstr "Štampaj na ovom računaru…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF je predan lokalnom portalu za štampanje."
+
+msgid "Local printing was cancelled."
+msgstr "Lokalno štampanje je otkazano."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Predaja na štampanje nije potvrđena. Provjerite lokalni red štampanja prije ponovnog pokušaja."
+
+msgid "USB forwarding unavailable"
+msgstr "USB prosljeđivanje nije dostupno"
+
+msgid "USB list unavailable"
+msgstr "Lista USB uređaja nije dostupna"
+
+msgid "No local USB devices"
+msgstr "Nema lokalnih USB uređaja"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Postavke → USB/IP → Instaliraj USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Na ovom računaru otvorite Postavke → USB/IP da biste omogućili privremeno dijeljenje."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP podešavanje nije uspjelo. Provjerite status u Postavke → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Nije moguće potvrditi isporuku"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Provjerite Downloads/AirDesk na udaljenom računaru prije ponovnog slanja."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "P"
+
+msgid "Front"
+msgstr "Prednja"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "S"
+
+msgid "Rear"
+msgstr "Stražnja"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Nazad"
+
+msgid "Refresh video"
+msgstr "Osvježi video"
+
+msgid "View only"
+msgstr "Samo pregled"
+
+msgid "Select a text field before typing."
+msgstr "Prije kucanja odaberite tekstualno polje."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Tekst se šalje kada ga potvrdite na Macu."
+
+msgid "Two-way transfer limit"
+msgstr "Ograničenje dvosmjernog prijenosa"
+
+msgid "File transfer limit"
+msgstr "Ograničenje prijenosa datoteka"
+
+msgid "Remote printing for this session"
+msgstr "Udaljeno štampanje za ovu sesiju"
+
+msgid "Allow automatic local printing"
+msgstr "Dozvoli automatsko lokalno štampanje"
+
+msgid "Video source"
+msgstr "Izvor videa"
+
+msgid "Front camera"
+msgstr "Prednja kamera"
+
+msgid "Rear camera"
+msgstr "Stražnja kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Udaljeni unos je pauziran. Vratite se na Windows radnu površinu na hostu."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows radna površina ponovo je aktivna."
+
+msgid "The stream resolution change got no response."
+msgstr "Promjena rezolucije prijenosa nije dobila odgovor."
+
+msgid "Could not change the stream resolution."
+msgstr "Nije moguće promijeniti rezoluciju prijenosa."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Način miša na gamepadu je uključen"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Način miša na gamepadu je isključen"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Nije moguće prebaciti video. Provjerite dozvolu i dostupnost kamere telefona."
+
+msgid "Reboot PC"
+msgstr "Ponovo pokreni računar"
+
+msgid "Restart remote PC"
+msgstr "Ponovo pokreni udaljeni računar"
+
+msgid "Running tasks will be closed."
+msgstr "Pokrenuti zadaci bit će zatvoreni."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Vrijeme korištenja nastavlja se računati tokom ponovnog pokretanja."
+
+msgid "Restart and reconnect"
+msgstr "Ponovo pokreni i ponovo se poveži"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC udaljeni ekran"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Dozvoliti udaljenom korisniku da izvršava administratorske naredbe u ovoj sesiji?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Kliknite Dozvoli na ovom računaru ili pritisnite F8 na njegovoj tastaturi. Windows će zatražiti administratorsko odobrenje."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Ako i dalje ne uspijeva, jedna od mreža možda ne dozvoljava direktne veze: pokušajte s drugom mrežom, npr. pristupnom tačkom telefona, ili uključite IPv6 ili UPnP na ruteru."

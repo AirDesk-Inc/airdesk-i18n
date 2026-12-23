@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Po konfirmohet dalja"
+
+msgid "10-bit applied"
+msgstr "10-bit u zbatua"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Përditësoni aplikacionin e hostit për të përdorur 10-bit."
+
+msgid "Checking both devices"
+msgstr "Po kontrollohen të dy pajisjet"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Së pari zgjidhni HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Kjo pajisje nuk mund të dekodojë/nxjerrë 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Hosti nuk mund të kodojë 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit nuk është i disponueshëm në këtë lidhje."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit nuk u zbatua · zgjidhni për të riprovuar."
+
+msgid "Current output: 8-bit"
+msgstr "Dalja aktuale: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Po pritet dalja e videos"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Waiting"
+msgstr "Në pritje"
+
+msgid "Experimental"
+msgstr "Eksperimentale"
+
+msgid "Upscaling"
+msgstr "Rritja e rezolucionit"
+
+msgid "Only when window > video size"
+msgstr "Vetëm kur dritarja > madhësia e videos"
+
+msgid "Frame interpolation"
+msgstr "Interpolimi i kuadrove"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Rifreskimi i ekranit duhet ta kalojë FPS-në e transmetimit"
+
+msgid "Up to 2× stream FPS"
+msgstr "Deri në 2× FPS-në e transmetimit"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Kërkon burim me 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Pret në një ekran kryesisht statik"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p ose më pak · SDR 8-bit"
+
+msgid "May add display latency."
+msgstr "Mund të shtojë vonesë shfaqjeje."
+
+msgid "Color format"
+msgstr "Formati i ngjyrave"
+
+msgid "Unavailable"
+msgstr "Nuk është e disponueshme"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 kërkon mbështetje harduerike në të dy anët."
+
+msgid "Color depth"
+msgstr "Thellësia e ngjyrave"
+
+msgid "8-bit color"
+msgstr "Ngjyra 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Ngjyra 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Ky ekran nuk mund ta përdorte formatin tuaj të preferuar të ngjyrave. U kalua te 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Ky ekran po transmetohet në 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Nuk mund të kalohej te ky ekran në 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Nuk mund të kalohej te ky ekran."
+
+msgid "Pending"
+msgstr "Në pritje"
+
+msgid "Applied"
+msgstr "U zbatua"
+
+msgid "Requested"
+msgstr "U kërkua"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Të dy pajisjet · Vetëm HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Zgjidhni 8-bit para se të ndryshoni kodekun ose 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Merr skedarët e kujtesës së fragmenteve"
+
+msgid "Connected team members"
+msgstr "Anëtarët e lidhur të ekipit"
+
+msgid "This connection has no team context"
+msgstr "Kjo lidhje nuk ka kontekst ekipi"
+
+msgid "No other team members are connected"
+msgstr "Nuk ka anëtarë të tjerë të ekipit të lidhur"
+
+msgid " · Overview"
+msgstr " · Përmbledhje"
+
+msgid "Back"
+msgstr "Mbrapa"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Përshtat"
+
+msgid "Fit to view"
+msgstr "Përshtat me pamjen"
+
+msgid "Close"
+msgstr "Mbyll"
+
+msgid "Close overview"
+msgstr "Mbyll përmbledhjen"
+
+msgid "Display"
+msgstr "Ekrani"
+
+msgid " · Waiting"
+msgstr " · Në pritje"
+
+msgid " · View only"
+msgstr " · Vetëm shikim"
+
+msgid " · Active"
+msgstr " · Aktiv"
+
+msgid "Focus  ↗"
+msgstr "Fokus  ↗"
+
+msgid "Mute remote audio"
+msgstr "Hesht audion në distancë"
+
+msgid "Unmute remote audio"
+msgstr "Aktivizo zërin në distancë"
+
+msgid "Hide stats"
+msgstr "Fshih statistikat"
+
+msgid "Native resolution"
+msgstr "Rezolucioni origjinal"
+
+msgid "Resolution"
+msgstr "Rezolucioni"
+
+msgid "Frame rate"
+msgstr "Shpejtësia e kuadrove"
+
+msgid "Displays"
+msgstr "Ekranet"
+
+msgid " online"
+msgstr " në linjë"
+
+msgid "Switch here · new window on the right"
+msgstr "Kalo këtu · dritare e re në të djathtë"
+
+msgid "Select a display in this window."
+msgstr "Zgjidhni një ekran në këtë dritare."
+
+msgid "Monitor overview"
+msgstr "Përmbledhja e monitorëve"
+
+msgid "Add virtual display"
+msgstr "Shto ekran virtual"
+
+msgid "Add only"
+msgstr "Vetëm shto"
+
+msgid "Add VDD in new window"
+msgstr "Shto VDD në dritare të re"
+
+msgid "New window"
+msgstr "Dritare e re"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Zgjidhni ID-në e një ekrani virtual të shtuar nga kjo lidhje."
+
+msgid "Remove virtual display"
+msgstr "Hiq ekranin virtual"
+
+msgid "Refresh displays"
+msgstr "Rifresko ekranet"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Dritaret shtesë të ekranit janë të disponueshme me Pro."
+
+msgid "Organization & contract"
+msgstr "Organizata dhe kontrata"
+
+msgid "Devices & team"
+msgstr "Pajisjet dhe ekipi"
+
+msgid "My account"
+msgstr "Llogaria ime"
+
+msgid "Find USB devices"
+msgstr "Gjej pajisje USB"
+
+msgid "Exported on this PC"
+msgstr "Eksportuar në këtë PC"
+
+msgid "Not available yet"
+msgstr "Ende e padisponueshme"
+
+msgid "Connected"
+msgstr "I lidhur"
+
+msgid "Connecting"
+msgstr "Po lidhet"
+
+msgid "Connect"
+msgstr "Lidhu"
+
+msgid "Disconnect USB device"
+msgstr "Shkëput pajisjen USB"
+
+msgid "Organization"
+msgstr "Organizata"
+
+msgid "My computers"
+msgstr "Kompjuterët e mi"
+
+msgid "Team computers · members · roles"
+msgstr "Kompjuterët e ekipit · anëtarët · rolet"
+
+msgid "Seats · plan · billing"
+msgstr "Vendet · plani · faturimi"
+
+msgid "Plan & billing"
+msgstr "Plani dhe faturimi"
+
+msgid "Available with Pro"
+msgstr "E disponueshme me Pro"
+
+msgid "Multiple display windows"
+msgstr "Shumë dritare ekrani"
+
+msgid "4:4:4 color"
+msgstr "Ngjyra 4:4:4"
+
+msgid "Screen recording"
+msgstr "Regjistrimi i ekranit"
+
+msgid "Explore Pro"
+msgstr "Eksploro Pro"
+
+msgid "Available with Teams"
+msgstr "E disponueshme me Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · menaxhimi i ekipit"
+
+msgid "Contract support"
+msgstr "Mbështetja sipas kontratës"
+
+msgid "Deployment & support"
+msgstr "Vendosja dhe mbështetja"
+
+msgid "Support is subject to your contract."
+msgstr "Mbështetja i nënshtrohet kontratës suaj."
+
+msgid "Send shortcut"
+msgstr "Dërgo shkurtore"
+
+msgid "Task Manager"
+msgstr "Menaxheri i detyrave"
+
+msgid "More tools"
+msgstr "Më shumë vegla"
+
+msgid "Show log"
+msgstr "Shfaq regjistrin"
+
+msgid "Open captures folder"
+msgstr "Hap dosjen e kapjeve"
+
+msgid "Video codec"
+msgstr "Kodeku i videos"
+
+msgid "Statistics fields"
+msgstr "Fushat e statistikave"
+
+msgid "On"
+msgstr "Aktiv"
+
+msgid "Off"
+msgstr "Joaktiv"
+
+msgid "Quick settings"
+msgstr "Cilësimet e shpejta"
+
+msgid "2× interpolated"
+msgstr "2× i interpoluar"
+
+msgid "Custom"
+msgstr "Personalizuar"
+
+msgid "Native sends the display's original pixels."
+msgstr "Origjinali dërgon pikselët origjinalë të ekranit."
+
+msgid "Bitrate limit"
+msgstr "Kufiri i bitrate"
+
+msgid "Clipboard transfer rate"
+msgstr "Shpejtësia e transferimit të kujtesës së fragmenteve"
+
+msgid "Video quality"
+msgstr "Cilësia e videos"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Input & audio"
+msgstr "Hyrja dhe audioja"
+
+msgid "Mouse mode"
+msgstr "Modaliteti i miut"
+
+msgid "Absolute"
+msgstr "Absolut"
+
+msgid "Relative"
+msgstr "Relativ"
+
+msgid "Muted"
+msgstr "I heshtur"
+
+msgid "Open"
+msgstr "Hap"
+
+msgid "Privacy mode"
+msgstr "Modaliteti i privatësisë"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Fshih ekranin e hostit · hyrja lokale e lejuar"
+
+msgid "Hide host screen · block local input"
+msgstr "Fshih ekranin e hostit · blloko hyrjen lokale"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Lëshimi lokal: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Ndarja e skedarëve të kujtesës së fragmenteve"
+
+msgid "Send clipboard files"
+msgstr "Dërgo skedarët e kujtesës së fragmenteve"
+
+msgid "File transfer list"
+msgstr "Lista e transferimit të skedarëve"
+
+msgid "File transfer rate"
+msgstr "Shpejtësia e transferimit të skedarëve"
+
+msgid "Capture & statistics"
+msgstr "Kapja dhe statistikat"
+
+msgid "Stop recording"
+msgstr "Ndalo regjistrimin"
+
+msgid "Record screen"
+msgstr "Regjistro ekranin"
+
+msgid "Copy screen"
+msgstr "Kopjo ekranin"
+
+msgid "Capture screen"
+msgstr "Kap ekranin"
+
+msgid "Hide statistics"
+msgstr "Fshih statistikat"
+
+msgid "Show statistics"
+msgstr "Shfaq statistikat"
+
+msgid "More tools · statistics fields"
+msgstr "Më shumë vegla · fushat e statistikave"
+
+msgid "Fullscreen"
+msgstr "Ekran i plotë"
+
+msgid "Disconnect"
+msgstr "Shkëputu"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Joaktiv"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Kërkohet anëtarësim Pro për rezolucione mbi 1080p, shpejtësi kuadrosh mbi 60 FPS dhe 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Shfletuesi nuk mund të hapej. Provoni përsëri butonin e kontrollit të sigurisë."
+
+msgid "Could not open browser. URL: "
+msgstr "Shfletuesi nuk mund të hapej. URL: "
+
+msgid "Connected computer"
+msgstr "Kompjuteri i lidhur"
+
+msgid "Terminal"
+msgstr "Terminali"
+
+msgid "File explorer"
+msgstr "Eksploruesi i skedarëve"
+
+msgid "Remote automation"
+msgstr "Automatizim në distancë"
+
+msgid "Remote tools"
+msgstr "Veglat në distancë"
+
+msgid "Default display"
+msgstr "Ekrani i parazgjedhur"
+
+msgid "Display "
+msgstr "Ekrani "
+
+msgid " · Connected"
+msgstr " · I lidhur"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Po pritet që shërbimi i hostit të Windows ta regjistrojë këtë kompjuter."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Cilësimi i ndarjes së këtij kompjuteri nuk mund të ruhej."
+
+msgid "Could not save debug mode."
+msgstr "Modaliteti i korrigjimit të gabimeve nuk mund të ruhej."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Gjuha e aplikacionit nuk mund të ruhej. Provoni përsëri."
+
+msgid "Auto (account)"
+msgstr "Auto (llogaria)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Shkurtoret e hostit nuk janë të disponueshme. Përdorni Ndalo ndarjen për t'u dhënë fund lidhjeve hyrëse në distancë."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Shkurtoret e hostit nuk janë të disponueshme. Provoni një kombinim tjetër tastesh ose kontrolloni lejet e sistemit."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Regjistrimi i shkurtores nuk mund të nisej. Provoni përsëri."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Një transferim skedarësh është tashmë në vazhdim. Provoni përsëri kur të përfundojë."
+
+msgid "Failed stage: "
+msgstr "Faza e dështuar: "
+
+msgid "Reason: "
+msgstr "Arsyeja: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Procesi nuk raportoi një arsye të detajuar."
+
+msgid "Next step: "
+msgstr "Hapi tjetër: "
+
+msgid "Error code: "
+msgstr "Kodi i gabimit: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Ky kompjuter është në modalitetin vetëm host pas 30 ditësh pa përdorim dalës në distancë. Identifikohuni përsëri këtu për t'u lidhur me kompjuterë të tjerë. Lidhjet hyrëse mbeten të disponueshme."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Dosja e regjistrimeve nuk mund të hapej: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Cilësimet në distancë janë të pavlefshme"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Ndryshimi i cilësimit nuk mund të dërgohej te disa dritare në distancë"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Cilësimet e dritareve në distancë përputhen: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Cilësimet e dritareve në distancë u refuzuan: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Nuk mund të konfirmohej nëse u zbatua bitrate i dritares në distancë: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Hosti zbatoi një kufi tjetër bitrate: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Po konfirmohen cilësimet e dritareve në distancë: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Cilësimet e dritareve në distancë përputhen: {counts} — dritaret që nuk përputhen janë në pritje, të refuzuara ose duhet të rilidhen. Çdo shirit veglash tregon vlerat e veta aktuale"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Lidhjet me dy monitorë janë të disponueshme me planet Pro ose më lart"
+
+msgid "Could not read network adapters."
+msgstr "Përshtatësit e rrjetit nuk mund të lexoheshin."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Kërkohet leje administratori. Provoni përsëri Lejo."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Ndezja në distancë gati · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / zgjimi PCIe mund të duhet të aktivizohet edhe në BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Lidhja e instalimit u dërgua te email-i i llogarisë suaj."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Lidhja e instalimit nuk mund të dërgohej. Provoni përsëri më vonë."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Zgjedhja juaj nuk mund të ruhej. Raportimi nuk u aktivizua. Provoni përsëri."
+
+msgid "Could not open browser: {url}"
+msgstr "Shfletuesi nuk mund të hapej: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Lejoni qasjen e Qasshmërisë për AirDesk te cilësimet e macOS për të përdorur shkurtoret e hostit."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Shkurtoret e hostit në macOS mbështesin tastet e funksioneve F1 deri F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Shkurtoret e hostit nuk mund të regjistroheshin. Kontrolloni lejet e sistemit operativ dhe provoni përsëri."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Kjo shkurtore është tashmë në përdorim. Zgjidhni një kombinim tjetër tastesh."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Sistemi operativ e rezervon këtë shkurtore. Zgjidhni një kombinim tjetër tastesh."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Cilësimet e shkurtoreve nuk mund të ruheshin. Provoni përsëri."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Përfshini Ctrl, Alt ose Meta bashkë me tastin."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Kjo shkurtore nuk mund të zbatohej. Zgjidhni një kombinim tjetër tastesh."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Pastrimi i ekranit të mëparshëm ka ngecur. Lidhjet e reja të ekranit janë përkohësisht të padisponueshme; hyrja dhe seancat e terminalit mbeten të disponueshme."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Veprimi nuk mund të përfundohej. Kontrolloni lidhjen dhe lejet e sistemit, pastaj provoni përsëri."
+
+msgid "Authenticated user"
+msgstr "Përdorues i vërtetuar"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Lidhje në distancë"
+
+msgid "AirDesk remote access has started."
+msgstr "Qasja në distancë e AirDesk filloi."
+
+msgid "A remote connection has started."
+msgstr "Filloi një lidhje në distancë."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Shtypni {shortcut} në këtë PC për t'u dhënë fund të gjitha lidhjeve në distancë."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kompjuteri: {computer}\nPërdoruesi: {account}"
+
+msgid "Dismiss"
+msgstr "Hiqe"
+
+msgid "Restart"
+msgstr "Rinise"
+
+msgid "Start when the computer starts"
+msgstr "Nis kur ndizet kompjuteri"
+
+msgid "Quit"
+msgstr "Mbylle"
+
+msgid "Turn off host service"
+msgstr "Çaktivizo shërbimin e hostit"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Hosti në punë"
+
+msgid "Choose up to 16 files per send."
+msgstr "Zgjidhni deri në 16 skedarë për dërgim."
+
+msgid "Loading…"
+msgstr "Po ngarkohet…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Përdorni një emër të vlefshëm pa / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Së pari hapni një dosje."
+
+msgid "There is nothing to send here."
+msgstr "Nuk ka asgjë për të dërguar këtu."
+
+msgid "Created"
+msgstr "U krijua"
+
+msgid "Renamed"
+msgstr "U riemërtua"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Kjo vendndodhje nuk mund të ngarkohej. Kontrolloni shtegun dhe lejet e hostit."
+
+msgid "Preparing files…"
+msgstr "Po përgatiten skedarët…"
+
+msgid "Preparing download…"
+msgstr "Po përgatitet shkarkimi…"
+
+msgid "Downloading…"
+msgstr "Po shkarkohet…"
+
+msgid "File sent"
+msgstr "Skedari u dërgua"
+
+msgid "Transfer skipped"
+msgstr "Transferimi u kapërcye"
+
+msgid "The source and destination are the same item."
+msgstr "Burimi dhe destinacioni janë i njëjti element."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metadatat e dosjes e kalojnë 16 MiB. Dërgoni grupe më të vogla."
+
+msgid "There is not enough free space at the destination."
+msgstr "Nuk ka hapësirë të lirë të mjaftueshme në destinacion."
+
+msgid "Available space unknown"
+msgstr "Hapësira e disponueshme e panjohur"
+
+msgid "free"
+msgstr "të lira"
+
+msgid "Download complete"
+msgstr "Shkarkimi përfundoi"
+
+msgid "Cancelling…"
+msgstr "Po anulohet…"
+
+msgid "Transfer cancelled"
+msgstr "Transferimi u anulua"
+
+msgid "Connection ended"
+msgstr "Lidhja përfundoi"
+
+msgid "Folder"
+msgstr "Dosja"
+
+msgid "File"
+msgstr "Skedari"
+
+msgid "Quick access"
+msgstr "Qasje e shpejtë"
+
+msgid "Use a shorter file name filter."
+msgstr "Përdorni një filtër emri skedari më të shkurtër."
+
+msgid "Home"
+msgstr "Kreu"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Documents"
+msgstr "Dokumentet"
+
+msgid "Downloads"
+msgstr "Shkarkimet"
+
+msgid "Pictures"
+msgstr "Fotografitë"
+
+msgid "Music"
+msgstr "Muzika"
+
+msgid "Videos"
+msgstr "Videot"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Ekziston tashmë një skedar me këtë emër. Zgjidhni një emër tjetër."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Qasja te skedarët nuk është e disponueshme. Kontrolloni lejet e hostit dhe rihapni seancën."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Qasja te kjo dosje u refuzua. Lejoni qasjen te skedarët në host, pastaj provoni përsëri."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Burimi ndryshoi gjatë transferimit. Dërgojeni përsëri."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Përditësoni AirDesk në të dy pajisjet për të verifikuar transferimet e skedarëve."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Verifikimi i skedarit dështoi. Destinacioni nuk u zëvendësua; provoni përsëri."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Skedari nuk mund të lexohej për verifikim. Kontrolloni qasjen dhe provoni përsëri."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Hosti nuk e konfirmoi qasjen te skedarët. Përditësoni të dy kompjuterët dhe kontrolloni lejet e hostit."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Lidhjet simbolike nuk mbështeten. Zgjidhni dosjen origjinale."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Transferimi i skedarëve dështoi. Kontrolloni vendndodhjen, lejet dhe hapësirën e disponueshme."
+
+msgid "Original preserved at: {detail}"
+msgstr "Origjinali u ruajt te: {detail}"
+
+msgid "Sending {name}"
+msgstr "Po dërgohet {name}"
+
+msgid "Attention"
+msgstr "Vëmendje"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Hyrja e kalon 16 KiB dhe nuk u dërgua."
+
+msgid "Closing"
+msgstr "Po mbyllet"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Dritarja e terminalit nuk mund të inicializohej."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Hyrja nuk u vu në radhë. Mbylleni dhe rihapni seancën."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Madhësia e terminalit nuk mund të dërgohej. Mbylleni dhe rihapni seancën."
+
+msgid "Unable to send terminal response."
+msgstr "Përgjigjja e terminalit nuk mund të dërgohej."
+
+msgid "Unable to process terminal output."
+msgstr "Dalja e terminalit nuk mund të përpunohej."
+
+msgid "Too many terminal responses."
+msgstr "Shumë përgjigje nga terminali."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Aktivizoni Terminalin në distancë te cilësimet e hostit."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Kjo lidhje nuk ka leje të hyjë te terminali në distancë."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Përdorimi i terminalit në distancë u çaktivizua te hosti. Kontrolloni cilësimet e tij."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminali i hostit përfundoi. Mbylleni dhe rihapni këtë dritare."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Hyrja mund të jetë dorëzuar pjesërisht. Kontrolloni daljen dhe rihapni seancën; mos e ridërgoni komandën verbërisht."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Gabim terminali. Mbylleni dhe rihapni seancën."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Dalja e terminalit humbi. Mbylleni dhe rihapni seancën."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Ndryshimi i madhësisë së terminalit nuk mund të konfirmohej."
+
+msgid "Connection ended."
+msgstr "Lidhja përfundoi."
+
+msgid "Terminal closed."
+msgstr "Terminali u mbyll."
+
+msgid "Terminal communication error."
+msgstr "Gabim komunikimi me terminalin."
+
+msgid "Terminal connection was lost."
+msgstr "Lidhja me terminalin humbi."
+
+msgid "Switch windows"
+msgstr "Ndërro dritaret"
+
+msgid "Privacy"
+msgstr "Privatësia"
+
+msgid "Two-way file transfer rate"
+msgstr "Shpejtësia e transferimit dykahësh të skedarëve"
+
+msgid "Toolbar command"
+msgstr "Komanda e shiritit të veglave"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Gjendja e mbulesës së ekranit për privatësi nuk mund të konfirmohej. Provoni ta çaktivizoni përsëri."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privatësia aktive: ekrani i hostit është fshehur. Hyrja lokale lejohet"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privatësia joaktive: ekrani i hostit u rikthye"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privatësia aktive: ekrani i hostit dhe hyrja lokale janë të mbrojtura"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privatësia joaktive: ekrani dhe hyrja e hostit u rikthyen"
+
+msgid "{action} applied"
+msgstr "{action} u zbatua"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: kërkesa iu dërgua shërbimit të Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Privatësia po përdoret nga një lidhje tjetër në distancë ose po lirohet"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: komanda e mëparshme po përpunohet ende. Provoni përsëri pas pak"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Modaliteti i privatësisë është i disponueshëm me llogari Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: hosti nuk e mbështet këtë në mjedisin e tij aktual"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del dështoi: kontrolloni AirdeskService në host dhe politikën SAS të softuerit të Windows që lejon Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: zbatimi në host dështoi (kontrolloni regjistrin e hostit)"
+
+msgid "Privacy mode is on"
+msgstr "Modaliteti i privatësisë është aktiv"
+
+msgid "Privacy mode is off"
+msgstr "Modaliteti i privatësisë është joaktiv"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: dërgimi i komandës dështoi"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: po pritet hosti"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: nuk ka përgjigje nga hosti. Kontrolloni përditësimin/lidhjen e hostit (nuk u konfirmua si e zbatuar)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Modaliteti i ruajtur i ekranit nuk mund të zbatohej; ekrani po hapet në modalitetin e vet aktual"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Ndryshimi i modalitetit të ekranit të hostit dështoi: kontrolloni rezolucionet dhe shpejtësitë e rifreskimit që mbështeten"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Në një rrugë interneti transmetimi është {fps} FPS, i shfaqur me 240 FPS me interpolim 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS është e disponueshme vetëm në lidhje rrjeti lokal (LAN); po transmetohet me {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Ky ekran punon me {hz} Hz; po transmetohet me {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Ndërrimi i ekranit nuk mori përgjigje, ndaj ndryshimi i rezolucionit u anulua. Zgjidheni përsëri"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Zgjidhni ngjyrën 8-bit dhe prisni konfirmimin para se të ndryshoni kodekun, 4:4:4 ose dekoduesin."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Dekoduesi me softuer nuk është i disponueshëm me këtë renderues"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Ndryshimet e renderuesit zbatohen pas rilidhjes"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Ndryshimi i renderuesit {renderer} zbatohet pas rilidhjes"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Kodimi harduerik nuk është i disponueshëm, ndaj kodimi kaloi te CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Ekrani virtual nuk mund të aktivizohej. Zgjidhni Shto ekran te Cilësimet > Ekranet."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD nuk është i instaluar në kompjuterin në distancë. Ekrani i tij po shfaqet me regjistrim GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD në kompjuterin në distancë nuk është i disponueshëm. Ekrani i tij po shfaqet me regjistrim GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD nuk është i instaluar në kompjuterin në distancë"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Kompjuteri në distancë nuk mbështet ekrane virtuale"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Ekrani virtual në kompjuterin në distancë nuk mund të ndryshohej"
+
+msgid "Relative mouse mode"
+msgstr "Modaliteti i miut relativ"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: kalo te modaliteti absolut"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (i padisponueshëm)"
+
+msgid "Custom {size}"
+msgstr "Personalizuar {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Parazgjedhje"
+
+msgid "Display {index}"
+msgstr "Ekrani {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Po dërgohet kujtesa e fragmenteve... {percent}%"
+
+msgid "No video signal"
+msgstr "Nuk ka sinjal video"
+
+msgid "Unlimited"
+msgstr "Pa kufi"
+
+msgid "Connecting..."
+msgstr "Po lidhet..."
+
+msgid "Host blocked this screen"
+msgstr "Hosti e bllokoi këtë ekran"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Rruga aktuale e regjistrimit nuk mbështet privatësinë lokale"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Privatësia po lirohet. Provoni përsëri pas pak"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Zbatimi i privatësisë skadoi ose u anulua"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Emër skedari i pambështetur: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Nuk mund të krijohej identifikuesi i transferimit"
+
+msgid "File transfer encryption is not supported"
+msgstr "Enkriptimi i transferimit të skedarëve nuk mbështetet"
+
+msgid "SHA-256 initialization failed"
+msgstr "Inicializimi i SHA-256 dështoi"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 nuk mbështetet"
+
+msgid "SHA-256 calculation failed"
+msgstr "Llogaritja e SHA-256 dështoi"
+
+msgid "Not a valid absolute file path"
+msgstr "Nuk është shteg absolut i vlefshëm skedari"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Lidhjet simbolike dhe dosjet e lidhura nuk mund të transferohen"
+
+msgid "Could not read the file"
+msgstr "Skedari nuk mund të lexohej"
+
+msgid "The file changed during the transfer"
+msgstr "Skedari ndryshoi gjatë transferimit"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "I njëjti transferim është në vazhdim në një lidhje tjetër"
+
+msgid "The file list is too large or empty"
+msgstr "Lista e skedarëve është shumë e madhe ose bosh"
+
+msgid "Invalid file size"
+msgstr "Madhësi skedari e pavlefshme"
+
+msgid "The file is too large"
+msgstr "Skedari është shumë i madh"
+
+msgid "Invalid file information"
+msgstr "Informacion i pavlefshëm skedari"
+
+msgid "The total file size is too large"
+msgstr "Madhësia totale e skedarëve është shumë e madhe"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Emra skedarësh të dyfishtë, ose emra që ndryshojnë vetëm në shkronja të mëdha/vogla"
+
+msgid "Invalid folder structure"
+msgstr "Strukturë e pavlefshme dosjesh"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Lidhja u mbyll ose transferimi i skedarëve nuk lejohet"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Transferimi i skedarëve u anulua. Dërgojini përsëri për të vazhduar"
+
+msgid "Could not create a file transfer packet"
+msgstr "Nuk mund të krijohej një paketë transferimi skedarësh"
+
+msgid "No file transfer path is available"
+msgstr "Nuk ka rrugë të disponueshme për transferimin e skedarëve"
+
+msgid "The file transfer path is not responding"
+msgstr "Rruga e transferimit të skedarëve nuk po përgjigjet"
+
+msgid "File reception cancelled"
+msgstr "Marrja e skedarëve u anulua"
+
+msgid "The other PC could not save the file"
+msgstr "PC-ja tjetër nuk mund ta ruante skedarin"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "U ndal pritja për konfirmimin e marrjes nga PC-ja tjetër. Dërgojini përsëri për të vazhduar"
+
+msgid "Could not save the received file to disk"
+msgstr "Skedari i marrë nuk mund të ruhej në disk"
+
+msgid "The file list is nested too deeply"
+msgstr "Lista e skedarëve ka shumë nivele"
+
+msgid "Invalid recovery identifier"
+msgstr "Identifikues i pavlefshëm rikuperimi"
+
+msgid "The saved transfer information does not match"
+msgstr "Informacioni i ruajtur i transferimit nuk përputhet"
+
+msgid "Could not save the resume information"
+msgstr "Informacioni për vazhdim nuk mund të ruhej"
+
+msgid "Invalid partial file"
+msgstr "Skedar i pjesshëm i pavlefshëm"
+
+msgid "Invalid file index"
+msgstr "Indeks i pavlefshëm skedari"
+
+msgid "The file receive position does not match"
+msgstr "Pozicioni i marrjes së skedarit nuk përputhet"
+
+msgid "Could not open the partial file"
+msgstr "Skedari i pjesshëm nuk mund të hapej"
+
+msgid "Could not save the received file"
+msgstr "Skedari i marrë nuk mund të ruhej"
+
+msgid "Could not save an empty file"
+msgstr "Nuk mund të ruhej një skedar bosh"
+
+msgid "The file did not arrive completely"
+msgstr "Skedari nuk mbërriti i plotë"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Verifikimi i skedarit dështoi. Dërgojeni përsëri për ta rikuperuar"
+
+msgid "The file list has not been verified yet"
+msgstr "Lista e skedarëve nuk është verifikuar ende"
+
+msgid "Some files are incomplete"
+msgstr "Disa skedarë janë të paplotë"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Në këtë PC ekziston tashmë një skedar që rezulton me të njëjtin emër"
+
+msgid "Could not create the received folder"
+msgstr "Nuk mund të krijohej dosja e marrë"
+
+msgid "Could not publish the received file"
+msgstr "Skedari i marrë nuk mund të publikohej"
+
+msgid "Could not deliver the received files"
+msgstr "Skedarët e marrë nuk mund të dorëzoheshin"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Skedarët e marrë nuk mund të vendoseshin në kujtesën e fragmenteve"
+
+msgid "Another file transfer is in progress"
+msgstr "Një transferim tjetër skedarësh është në vazhdim"
+
+msgid "The file list size or order is invalid"
+msgstr "Madhësia ose renditja e listës së skedarëve është e pavlefshme"
+
+msgid "Duplicate file list"
+msgstr "Listë skedarësh e dyfishtë"
+
+msgid "Invalid restart request"
+msgstr "Kërkesë e pavlefshme për rinisje"
+
+msgid "Could not reset the partial file"
+msgstr "Skedari i pjesshëm nuk mund të rivendosej"
+
+msgid "Invalid save confirmation position"
+msgstr "Pozicion i pavlefshëm i konfirmimit të ruajtjes"
+
+msgid "Unsupported file transfer request"
+msgstr "Kërkesë e pambështetur për transferim skedarësh"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Radha e marrjes së skedarëve është plot. Dërgojini përsëri për të vazhduar"
+
+msgid "Could not save the recovery identifier"
+msgstr "Identifikuesi i rikuperimit nuk mund të ruhej"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Identifikuesi i ruajtur i rikuperimit është i pavlefshëm"
+
+msgid "A file transfer is already in progress"
+msgstr "Një transferim skedarësh është tashmë në vazhdim"
+
+msgid "The file list is too large"
+msgstr "Lista e skedarëve është shumë e madhe"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Mund të transferohen vetëm skedarë dhe dosje të zakonshme"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Mund të transferohen deri në 10,000 skedarë dhe dosje"
+
+msgid "The source folder path changed"
+msgstr "Shtegu i dosjes burimore ndryshoi"
+
+msgid "Unsupported source name"
+msgstr "Emër burimi i pambështetur"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC-ja tjetër raportoi një pozicion të pavlefshëm për vazhdim"
+
+msgid "Could not open the file to send"
+msgstr "Skedari për dërgim nuk mund të hapej"
+
+msgid "Invalid save confirmation response"
+msgstr "Përgjigje e pavlefshme për konfirmimin e ruajtjes"
+
+msgid "File transfer cancelled"
+msgstr "Transferimi i skedarëve u anulua"
+
+msgid "Invalid file save confirmation response"
+msgstr "Përgjigje e pavlefshme për konfirmimin e ruajtjes së skedarit"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Përditësoni aplikacionin në të dy PC-të te versioni më i fundit për të transferuar dosje"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Më shumë se 10 skedarë. Rekomandohet t'i kompresoni në ZIP para dërgimit. Të zgjedhur: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "U ruajtën {count} skedarë/dosje · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Po dërgohen skedarët…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Skedarët u dërguan. Pajisjet e vjetra mund të mos e konfirmojnë ruajtjen · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Nuk filloi asnjë transferim skedarësh. Kontrolloni që skedarët të jenë kopjuar te hosti."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Nuk u gjetën skedarë. Kopjoni skedarët te hosti dhe provoni përsëri."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Kujtesa e fragmenteve e hostit nuk mund të lexohej. Kopjoni skedarët përsëri dhe riprovoni."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Hosti nuk mund të hynte te skedarët e kopjuar. Kontrolloni lejet e skedarëve."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Zgjidhni maksimumi 256 skedarë ose dosje për transferim."
+
+msgid "Sign in on the host and try again."
+msgstr "Identifikohuni te hosti dhe provoni përsëri."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Hosti nuk mund ta niste transferimin e skedarëve. Provoni përsëri."
+
+msgid "Requested clipboard files from the host"
+msgstr "U kërkuan skedarët e kujtesës së fragmenteve nga hosti"
+
+msgid "Could not request clipboard files"
+msgstr "Skedarët e kujtesës së fragmenteve nuk mund të kërkoheshin"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Kujtesa e fragmenteve mund të dërgohet vetëm te një PC në distancë e lidhur"
+
+msgid "The file transfer connection was closed"
+msgstr "Lidhja e transferimit të skedarëve u mbyll"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC-ja tjetër nuk mbështet transferime dosjesh. Zgjidhni Dërgo si ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Skedarët u morën. Gati për ngjitje"
+
+msgid "Verifying received files…"
+msgstr "Po verifikohen skedarët e marrë…"
+
+msgid "Receiving files…"
+msgstr "Po merren skedarët…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Po konfirmohet ruajtja në PC-në në distancë… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Hap dosjen"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Regjistrimi i ekranit kërkon Pro ose më lart"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Koha skadoi gjatë kontrollit të lidhjes së privatësisë"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Modaliteti i privatësisë u çaktivizua lokalisht"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Mbulesa e ekranit për privatësi nuk mund të zbatohej. Gabimi i Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Nuk mund të konfirmohej që mbulesa e ekranit për privatësi u hoq"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Nuk mund të konfirmohej që mbulesa e ekranit për privatësi u hoq: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Modaliteti i privatësisë është i disponueshëm kur ndani përmes shërbimit të Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Ky sistem operativ i hostit nuk mbështet privatësinë lokale të ekranit"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Lidhja e privatësisë skadoi, ndaj mbulesa e ekranit u hoq"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Privatësia u çaktivizua sepse mbulesa e ekranit nuk mund të përjashtohej nga regjistrimi"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Nuk ka monitor të disponueshëm për mbulesën e ekranit"
+
+msgid "Could not create the screen cover window"
+msgstr "Dritarja e mbulesës së ekranit nuk mund të krijohej"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Seanca e identifikimit ndryshoi, ndaj mbulesa e ekranit u hoq"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Konfigurimi i monitorëve ndryshoi, ndaj mbulesa e ekranit u hoq"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Modaliteti i privatësisë i AirDesk\nFshihet vetëm ekrani · hyrja nga tastiera dhe miu lejohet\nPër ta çaktivizuar: fikni modalitetin e privatësisë te shiriti i veglave në distancë"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del është i disponueshëm vetëm në hostet që zotërohen nga AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: politika SAS e softuerit të Windows duhet të lejojë Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del mbështetet vetëm në hostet me shërbimin e Windows"
+
+msgid "Allow remote file access"
+msgstr "Lejo qasjen në distancë te skedarët"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk nuk mund të hynte te: {folders}. Lejojini këto dosje te System Settings → Privacy & Security → Files & Folders. Qasja me terminal mbetet aktive; shfletimi i skedarëve dhe komandat mund të përdorin vetëm vendndodhjet që lejoni. Full Disk Access është opsional për vendndodhje të tjera të mbrojtura dhe duhet ta aktivizoni ju te System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Cilësimet e Files & Folders"
+
+msgid "Later"
+msgstr "Më vonë"
+
+msgid "Full Disk Access settings"
+msgstr "Cilësimet e Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Nevojitet leje për transferimin e skedarëve"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk dërgon dhe merr skedarë përmes dosjes suaj Downloads (Downloads/AirDesk). Lejoni Downloads për AirDesk te System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Hap cilësimet"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Raportoni këtë kod, fazën e dështuar dhe arsyen e detajuar."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Kontrolloni të dhënat e identifikimit dhe identifikohuni përsëri."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Kontrolloni me pronarin qasjen, nivelin dhe cilësimet e miratimit të hostit."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Kontrolloni përgjigjen e API-së dhe lidhjen me serverin AirDesk, pastaj riprovoni."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Rifreskoni listën e kompjuterëve dhe kontrolloni që hosti të jetë në linjë dhe po ndahet."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Kërkojini pronarit të hostit të kontrollojë kërkesën për lidhje dhe riprovoni."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Riprovoni kur pronari i hostit të jetë i gatshëm ta miratojë kërkesën."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Shënoni arsyen e përgjigjes dhe kontrolloni që versionet e aplikacionit dhe serverit të jenë të përputhshme."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Hapni lidhjen e verifikimit në email në këtë kompjuter duke përdorur të njëjtin rrjet, pastaj identifikohuni përsëri. Lidhja vlen për 15 minuta."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Email-i i verifikimit nuk mund të dërgohej. Prisni pak dhe identifikohuni përsëri."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Identifikohuni përsëri në këtë kompjuter për t'u lidhur me kompjuterë të tjerë. Lidhjet hyrëse mbeten të disponueshme."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Identifikimi juaj skadoi. Identifikohuni përsëri."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Kontrolloni datën dhe orën e këtij kompjuteri, sinkronizoni orën e sistemit, pastaj provoni përsëri."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Kontrolloni zbulimin në LAN dhe vëzhgimet STUN/NAT në të dy PC-të. Vetëm një dështim STUN nuk provon se UDP është i bllokuar."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Kontrolloni hostin, rrugën dhe rregullat UDP të murit mbrojtës për aplikacionin në të dy PC-të."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Përpjekja për lidhje të drejtpërdrejtë UDP skadoi pas sondave punch. Riprovoni dhe krahasoni regjistrat e lidhjes dhe cilësimet e rrjetit të të dy pajisjeve. Skadimi nuk tregon shkakun ose pajisjen përgjegjëse."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Kontrolloni regjistrat e handshake-ut dhe identitetit të të dy anëve, pastaj riprovoni."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Verifikoni identitetin e hostit dhe autorizimin e seancës. Mos e anashkaloni verifikimin e certifikatës."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Kontrolloni cili proces lokal e zotëron portën e kërkuar UDP dhe riprovoni me një portë të lirë."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Kontrolloni nëse hosti u ndal ose ndryshoi ndonjëri rrjet, pastaj rilidhuni."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Autorizimi i seancës në distancë skadoi ose u revokua. Rilidhuni për ta verifikuar qasjen përsëri."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Kontrolloni drajverin e GPU-së së klientit dhe backend-in e renderuesit në arsyen e detajuar."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Kontrolloni mjedisin e ekzekutimit të kodekëve të klientit dhe mbështetjen e GPU-së; provoni një kodek dhe format piksel të mbështetur."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Te hosti, kontrolloni ekranin e zgjedhur, lejen e regjistrimit të ekranit dhe backend-in e regjistrimit."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Kontrolloni mjedisin e ekzekutimit dhe drajverin e koduesit të hostit; riprovoni me rezolucion, kodek dhe cilësime HDR të mbështetura."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Kontrolloni drajverin VDD të hostit, topologjinë e ekraneve dhe konfirmimin ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Krahasoni numëruesit e regjistrimit/kodimit/dërgimit të hostit me numëruesit e marrjes së klientit."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Kontrolloni te klienti humbjen e paketave, montimin e kuadrove dhe numëruesit e kuadrove të vjetruara."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Krahasoni numëruesit e kuadrove të montuara dhe të dekoduara dhe shqyrtoni gabimin e dekoduesit."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Kontrolloni numëruesit e kuadrove të renderuara, dritaren e klientit dhe gabimet e shfaqjes me GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Kontrolloni zgjedhjen e pajisjes audio, lejet dhe gabimin e regjistrimit/riprodhimit."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Kontrolloni lejet e hyrjes dhe ndihmësin ndërveprues të hyrjes te hosti."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Kontrolloni drajverin ViGEmBus të hostit dhe rezultatin e lidhjes së kontrolluesit virtual."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Jepni te cilësimet e sistemit operativ lejen e përmendur në arsye, pastaj riprovoni."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Kontrolloni që skedari i ekzekutueshëm i instaluar dhe skedarët e mjedisit të ekzekutimit të jenë të disponueshëm."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Mblidhni regjistrin e procesit fëmijë dhe raportin e rrëzimit; faza e fundit është vetëm një vëzhgim."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Shqyrtoni fazën e fundit dhe numëruesit e saj; kontrolloni procesin fëmijë para se të riprovoni."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Kontrolloni vlerën e cilësimit, mbështetjen e pajisjes dhe konfirmimin e hostit."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Kontrolloni hapësirën e memories dhe qasjen te dosja e gjendjes së AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Kontrolloni regjistrin e shërbimit/procesit të hostit dhe komponentin që dështoi gjatë nisjes."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Faza nuk u raportua"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Hapja e dritares në distancë"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Verifikimi i identifikimit"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Kërkimi i hostit"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Zbulimi i rrugës së rrjetit"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Autorizimi i seancës nga serveri"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Miratimi i hostit"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Verifikimi i identitetit të hostit"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Lidhja e drejtpërdrejtë UDP / handshake i sigurt"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Inicializimi i dritares në distancë"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Inicializimi i dekoduesit të videos"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Inicializimi i audios"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Inicializimi i hyrjes"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Zgjedhja e ekranit virtual"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Paketa e parë e videos"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Rimontimi i kuadrit të videos"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Kuadri i parë i dekoduar"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Shfaqja e kuadrit të parë"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Transmetimi"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Dërgimi i regjistrave kërkon një adresë API HTTPS. Kontrolloni konfigurimin e serverit."
+
+msgid "Check your sign-in and try again."
+msgstr "Kontrolloni identifikimin tuaj dhe provoni përsëri."
+
+msgid "Too many reports. Please try again later."
+msgstr "Shumë raportime. Provoni përsëri më vonë."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Ngarkimi është shumë i madh. Mbylleni këtë dialog dhe përgatitni një raport të ri."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Serveri nuk mund ta validonte këtë raport ose versionin e pëlqimit. Përditësoni aplikacionin dhe riprovoni."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Dërgimi i regjistrave nuk është i disponueshëm në këtë server. Provoni përsëri më vonë."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Dorëzimi nuk mund të konfirmohej. Kontrolloni lidhjen dhe riprovoni. Raporti mund të ketë mbërritur tashmë."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Nuk u gjetën regjistra të aplikacionit. Riprodhoni problemin dhe rihapeni këtë dialog."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Regjistrat nuk mund të përgatiteshin. Mbylleni këtë dialog dhe provoni përsëri."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Shfletuesi nuk mund të hapej. Vizitoni {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Mbajeni përshkrimin brenda 1,000 bajteve UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Regjistrat e kalojnë kufirin e ngarkimit."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Të dhënat e mbështetjes nuk mund të ruheshin.\n\nZhvendoseni skedarin portativ te një dosje normale ku mund të shkruhet, si Desktop, dhe ekzekutojeni përsëri. Nëse problemi vazhdon, jepini mbështetjes kodin e daljes më poshtë."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support po punon tashmë nga kjo dosje.\n\nKthehuni te dritarja e tij e hapur. Për ta rinisur, mbylleni programin ekzistues nga ajo dritare para se ta ekzekutoni përsëri."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support hasi një gabim të papritur.\n\nMbylleni këtë dritare dhe ekzekutoni përsëri AirDesk Support. Nëse problemi vazhdon, jepini mbështetjes kodin e daljes më poshtë."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support nuk mund të nisej.\n\nMbylleni këtë dritare, shkarkojeni përsëri skedarin portativ nga sajti zyrtar dhe ekzekutojeni. Nëse problemi vazhdon, jepini mbështetjes kodin e daljes më poshtë."
+
+msgid "Exit code: {code}"
+msgstr "Kodi i daljes: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Lidhja me hostin përfundoi"
+
+msgid "Product feature approval is turned off."
+msgstr "Miratimi i veçorisë së produktit është i çaktivizuar."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklamë · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Mëso më shumë  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklamë"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Futni numrin 9-shifror të AirDesk."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numri nuk u gjet ose nuk keni leje për t'u lidhur."
+
+msgid "Computer not found."
+msgstr "Kompjuteri nuk u gjet."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Hosti nuk mund të dërgojë video me këtë shpejtësi kuadrosh; po ruhet shpejtësia aktuale e kuadrove"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Hosti nuk mund të dërgojë video me shpejtësinë e kërkuar të kuadrove; po përdoret një shpejtësi më e ulët"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Kjo shpejtësi kuadrosh kërkon Pro për çdo shikues; po ruhet shpejtësia aktuale e kuadrove"
+
+msgid "Allow AirDesk"
+msgstr "Lejo AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Tërhiqeni AirDesk te lista"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Lëshojeni ikonën te lista e aplikacioneve te System Settings, pastaj aktivizoni çelësin e tij."
+
+msgid "More options"
+msgstr "Më shumë opsione"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto zgjedh një kodek që të dyja pajisjet e mbështesin me harduer: HEVC, pastaj AV1, pastaj H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Joaktiv: rifreskimi i ekranit duhet të jetë të paktën 2x FPS-ja e transmetimit"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Joaktiv: videoja është më e madhe se 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Joaktiv: kërkon video SDR 8-bit"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Joaktiv: FPS-ja e transmetimit duhet të jetë 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Joaktiv: ora e ekranit nuk është e disponueshme"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC-ja në distancë po kalon te desktopi i përdoruesit të identifikuar. Po rilidhet..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Deri në 4× FPS-në e transmetimit"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K ose më pak · SDR 8-bit"
+
+msgid "Off: video is larger than 4K"
+msgstr "Joaktiv: videoja është më e madhe se 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Përdor LS1 derisa drajveri ta pranojë"
+
+msgid "Not allowed on this computer:"
+msgstr "Nuk lejohet në këtë kompjuter:"
+
+msgid "keyboard and mouse"
+msgstr "tastiera dhe miu"
+
+msgid "audio"
+msgstr "audioja"
+
+msgid "clipboard"
+msgstr "kujtesa e fragmenteve"
+
+msgid "file transfer"
+msgstr "transferimi i skedarëve"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Disa elemente nuk mund të fshiheshin. Rifreskoni për të parë çfarë mbetet."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Elementi nuk mund të fshihej. Mund të jetë i hapur në një program tjetër."
+
+msgid "This folder has too many items for this action."
+msgstr "Kjo dosje ka shumë elemente për këtë veprim."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Përditësoni AirDesk te hosti për të përdorur këtë veprim."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Ky skedar nuk është tekst dhe nuk mund të ndryshohet."
+
+msgid "This file's text encoding is not supported."
+msgstr "Kodimi i tekstit të këtij skedari nuk mbështetet."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Skedarët më të mëdhenj se 64 MiB nuk mund të ndryshohen."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Disa karaktere nuk mund të ruhen me kodimin e këtij skedari."
+
+msgid "Choose a file."
+msgstr "Zgjidhni një skedar."
+
+msgid "Deleting…"
+msgstr "Po fshihet…"
+
+msgid "Deleted"
+msgstr "U fshi"
+
+msgid "Deleted {count} items"
+msgstr "U fshinë {count} elemente"
+
+msgid "Duplicating…"
+msgstr "Po dyfishohet…"
+
+msgid "Duplicated as {name}"
+msgstr "U dyfishua si {name}"
+
+msgid "Opening…"
+msgstr "Po hapet…"
+
+msgid "Saving…"
+msgstr "Po ruhet…"
+
+msgid "Saved"
+msgstr "U ruajt"
+
+msgid "Another file operation is running."
+msgstr "Një veprim tjetër me skedarë është në vazhdim."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Rreshti {line}/{lines}, kolona {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Buferi i prerjes është bosh"
+
+msgid "Nothing to undo"
+msgstr "Nuk ka asgjë për të zhbërë"
+
+msgid "Nothing to redo"
+msgstr "Nuk ka asgjë për të ribërë"
+
+msgid "Not found"
+msgstr "Nuk u gjet"
+
+msgid "Replaced {count} occurrences"
+msgstr "U zëvendësuan {count} shfaqje"
+
+msgid "Enter a line number"
+msgstr "Futni numrin e rreshtit"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Lëshoni skedarë te paneli i kompjuterit në distancë për t'i dërguar."
+
+msgid "Remote computer"
+msgstr "Kompjuteri në distancë"
+
+msgid "This computer"
+msgstr "Ky kompjuter"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Leja e administratorit u refuzua. Cilësimet e zgjimit nuk u ndryshuan."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows po i zbaton ende cilësimet e zgjimit. Kontrolloni përsëri pas pak."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Cilësimet e zgjimit nuk mund të ndryshoheshin. Provoni përsëri ose aktivizojini te Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Leja e administratorit u refuzua. Shërbimi nuk u ndryshua."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Leja u refuzua. Nisja gjatë identifikimit nuk u ndryshua."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Shërbimi AirDesk nuk mund të instalohej. Provoni përsëri ose riinstaloni AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Shërbimi AirDesk nuk mund të hiqej. Provoni përsëri."
+
+msgid "Could not change start on login."
+msgstr "Nisja gjatë identifikimit nuk mund të ndryshohej."
+
+msgid "AirDesk service installed"
+msgstr "Shërbimi AirDesk u instalua"
+
+msgid "AirDesk service removed"
+msgstr "Shërbimi AirDesk u hoq"
+
+msgid "Start on login turned on"
+msgstr "Nisja gjatë identifikimit u aktivizua"
+
+msgid "Start on login turned off"
+msgstr "Nisja gjatë identifikimit u çaktivizua"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Leja e administratorit të Windows u refuzua, ndaj përditësimi nuk u instalua. AirDesk nuk do të pyesë përsëri derisa të zgjidhni Provo përsëri ose ta rinisni AirDesk."
+
+msgid "This computer is already online."
+msgstr "Ky kompjuter është tashmë në linjë."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Kërkesa e zgjimit iu dorëzua një pajisjeje AirDesk. Kontrolloni gjendjen e kompjuterit pasi të ndizet."
+
+msgid "Last device activity"
+msgstr "Aktiviteti i fundit i pajisjes"
+
+msgid "Remote boot"
+msgstr "Ndezja në distancë"
+
+msgid "Unknown"
+msgstr "E panjohur"
+
+msgid "{ext} file"
+msgstr "Skedar {ext}"
+
+msgid "{count} items"
+msgstr "{count} elemente"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} skedarë dhe {folders} dosje. Madhësia totale: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Kompjuteri në distancë e bllokoi qasjen te kjo dosje. Në një Mac, lejoni AirDesk te System Settings → Privacy & Security → Files & Folders (ose Full Disk Access) në atë kompjuter."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS e bllokoi qasjen te kjo dosje. Lejoni AirDesk te System Settings → Privacy & Security → Files & Folders (ose Full Disk Access), pastaj rifreskoni."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Qasja te kjo dosje u refuzua në këtë kompjuter."
+
+msgid "CCTV view"
+msgstr "Pamja CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Dil nga pamja CCTV"
+
+msgid "{count} computers"
+msgstr "{count} kompjuterë"
+
+msgid "USB sharing service unavailable."
+msgstr "Shërbimi i ndarjes USB nuk është i disponueshëm."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Kontrolloni eksportuesin USB/IP në këtë PC."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Nuk ka pajisje USB të ndara në këtë PC."
+
+msgid "Share a device, then search again."
+msgstr "Ndani një pajisje, pastaj kërkoni përsëri."
+
+msgid "Shared on this PC"
+msgstr "Ndarë në këtë PC"
+
+msgid "Shared on the remote PC"
+msgstr "Ndarë në PC-në në distancë"
+
+msgid "Send to remote"
+msgstr "Dërgo te PC-ja në distancë"
+
+msgid "Use on this PC"
+msgstr "Përdor në këtë PC"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Marrja e USB nga distanca nuk është e disponueshme."
+
+msgid "Searching the remote PC…"
+msgstr "Po kërkohet në PC-në në distancë…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Ndarja e USB në distancë nuk është e disponueshme."
+
+msgid "Search to check the remote PC."
+msgstr "Kërkoni për të kontrolluar PC-në në distancë."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Nuk ka pajisje USB të ndara në PC-në në distancë."
+
+msgid "Other USB devices on this PC"
+msgstr "Pajisje të tjera USB në këtë PC"
+
+msgid "This PC"
+msgstr "Kjo PC"
+
+msgid "Remote PC"
+msgstr "PC në distancë"
+
+msgid "Searching this PC…"
+msgstr "Po kërkohet në këtë PC…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Pajisje të tjera USB në PC-në në distancë"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Shkyçni desktopin e Windows në PC-në në distancë."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB në distancë kërkon leje për hyrjen dhe transferimin e skedarëve."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC-ja në distancë nuk mbështet zbulimin e pajisjeve USB."
+
+msgid "Remote USB search timed out."
+msgstr "Kërkimi i USB në distancë skadoi."
+
+msgid "Remote USB search failed."
+msgstr "Kërkimi i USB në distancë dështoi."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Pajisjet e lidhura kërkojnë një version më të ri të AirDesk në PC-në në distancë."
+
+msgid "Share a device locally to send it."
+msgstr "Ndani lokalisht një pajisje për ta dërguar."
+
+msgid "{count} more USB devices"
+msgstr "Edhe {count} pajisje USB"
+
+msgid "USB devices"
+msgstr "Pajisjet USB"
+
+msgid "USB device"
+msgstr "Pajisja USB"
+
+msgid "Refresh"
+msgstr "Rifresko"
+
+msgid "Forwarding"
+msgstr "Po përcillet"
+
+msgid "Release device"
+msgstr "Lëshoje pajisjen"
+
+msgid "This PC → Remote PC"
+msgstr "Kjo PC → PC-ja në distancë"
+
+msgid "Remote PC → This PC"
+msgstr "PC-ja në distancë → Kjo PC"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Rifreskoni për të kontrolluar pajisjet USB në këtë PC."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Rifreskoni për të kontrolluar pajisjet USB në PC-në në distancë."
+
+msgid "Share a device, then refresh."
+msgstr "Ndani një pajisje, pastaj rifreskoni."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Nëse mungon, instaloni USB/IP në këtë PC."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Nëse mungon, instaloni USB/IP në PC-në në distancë."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Cilësimet → Hostimi → Instalo USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Në këtë PC, kontrolloni USB/IP te Cilësimet → Hostimi për të aktivizuar ndarjen e përkohshme."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC-ja marrëse ka nevojë për USB/IP."
+
+msgid "Share and send"
+msgstr "Ndaj dhe dërgo"
+
+msgid "Not shared"
+msgstr "E pandarë"
+
+msgid "Preparing USB device…"
+msgstr "Po përgatitet pajisja USB…"
+
+msgid "Reconnect this session"
+msgstr "Rilidheni këtë seancë"
+
+msgid "Reconnecting"
+msgstr "Po rilidhet"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Kërkojini pronarit ta ndajë në PC-në në distancë."
+
+msgid "USB permissions required."
+msgstr "Kërkohen leje USB."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Hyrja, tastiera, miu dhe transferimi i skedarëve"
+
+msgid "Cancel"
+msgstr "Anulo"
+
+msgid "Send as mic"
+msgstr "Dërgo si mikrofon"
+
+msgid "The whole USB device moves."
+msgstr "Zhvendoset e gjithë pajisja USB."
+
+msgid "Sets the remote default input."
+msgstr "Cakton hyrjen e parazgjedhur në distancë."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Mikrofoni USB u lidh si hyrja e parazgjedhur në distancë."
+
+msgid "Share microphone"
+msgstr "Ndaj mikrofonin"
+
+msgid "Stop sharing microphone"
+msgstr "Ndalo ndarjen e mikrofonit"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Ky mikrofon po ndahet me PC-në në distancë."
+
+msgid "Microphone sharing stopped."
+msgstr "Ndarja e mikrofonit u ndal."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Kontrolloni marrjen e mikrofonit te hosti. Windows ka nevojë për AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Përditësoni AirDesk te hosti për të ndarë mikrofonin tuaj."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Ndarja e mikrofonit kërkon leje për audion."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Kontrolloni mikrofonin dhe lejet e tij të privatësisë."
+
+msgid "Checking the remote microphone…"
+msgstr "Po kontrollohet mikrofoni në distancë…"
+
+msgid "Host microphone unavailable"
+msgstr "Mikrofoni i hostit nuk është i disponueshëm"
+
+msgid "Host microphone ready"
+msgstr "Mikrofoni i hostit është gati"
+
+msgid "USB audio"
+msgstr "Audio USB"
+
+msgid "USB/IP setup required"
+msgstr "Kërkohet konfigurimi i USB/IP"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Zgjidhni një pajisje për të konfiguruar USB/IP në këtë PC."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Të konfigurohet USB/IP dhe të ndahet kjo pajisje?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk do të hapë konfigurimin e USB/IP me miratimin e administratorit, pastaj do ta ndajë këtë pajisje. Konfigurimi mund të rinisë nyjet USB dhe ta kalojë shërbimin e ndarjes në nisje sipas kërkesës."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Të gjitha funksionet audio zhvendosen bashkë. Nëse mikrofoni nuk zgjidhet automatikisht, zgjidheni te Sound → Input në PC-në në distancë."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Ndarja USB përfundon kur kjo seancë shkëputet. Pajisja nuk është e disponueshme lokalisht ndërsa përdoret në distancë."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Audioja USB u lidh. Zgjidhni mikrofonin te Sound → Input në PC-në në distancë."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk nuk mund ta verifikonte usbipd-win 5.3.0. Kontrolloni versionin, nënshkrimin dhe dosjen e instalimit."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Rinisni Windows për të përfunduar konfigurimin USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control e bllokoi konfigurimin USB/IP. Kontaktoni administratorin."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Konfigurimi USB/IP dështoi. Kontrolloni USB/IP te Cilësimet → Hostimi."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Ndarja e përkohshme USB është ende joaktive. Mbyllni lidhjet e tjera USB/IP dhe kontrolloni cilësimet e shërbimit dhe të murit mbrojtës."
+
+msgid "Device"
+msgstr "Pajisja"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Kjo pajisje do të mbetet e ndarë pas përfundimit të seancës. Kompjuterë të tjerë që arrijnë shërbimin USB/IP mund ta përdorin gjithashtu. Pajisja nuk është e disponueshme lokalisht ndërsa përdoret në distancë."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Për të ndalur ndarjen, verifikoni ID-në e busit me usbipd list dhe ekzekutojeni këtë komandë si administrator:"
+
+msgid "USB sharing was cancelled."
+msgstr "Ndarja USB u anulua."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Pajisja USB ndryshoi. Rifreskoni listën dhe provoni përsëri."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Ndarja USB dështoi. Kontrolloni shërbimin USB/IP dhe rifreskoni listën."
+
+msgid "This USB device is already in use"
+msgstr "Kjo pajisje USB është tashmë në përdorim"
+
+msgid "The host USB connection limit was reached"
+msgstr "U arrit kufiri i lidhjeve USB të hostit"
+
+msgid "This USB session is already open"
+msgstr "Kjo seancë USB është tashmë e hapur"
+
+msgid "The USB device check timed out"
+msgstr "Kontrolli i pajisjes USB skadoi"
+
+msgid "USB/IP device check could not start"
+msgstr "Kontrolli i pajisjes USB/IP nuk mund të nisej"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Kontrolloni USB/IP në PC-në marrëse dhe rifreskoni listën."
+
+msgid "USB device connection stopped"
+msgstr "Lidhja e pajisjes USB u ndal"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Pajisja USB nuk mund të rilidhej. Rifreskoni listën dhe provoni përsëri."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Kërkesë për ndarje USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Rishikojeni kërkesën te dritarja kryesore e AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Kërkohet konfigurimi i mikrofonit"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Instaloni drajverin USB/IP nga dritarja kryesore e AirDesk për të marrë audio nga mikrofoni."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Mungon drajveri marrës USB/IP"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Hapni dritaren kryesore të AirDesk dhe instaloni drajverin për të marrë pajisje USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Ndarja USB"
+
+msgid "The USB share request was not approved."
+msgstr "Kërkesa për ndarje USB nuk u miratua."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Pajisja USB në distancë nuk mund të lidhej. Kontrolloni menynë USB te AirDesk."
+
+msgid "USB device connection requested"
+msgstr "U kërkua lidhja e një pajisjeje USB"
+
+msgid "USB device disconnected"
+msgstr "Pajisja USB u shkëput"
+
+msgid "USB device connected"
+msgstr "Pajisja USB u lidh"
+
+msgid "USB device connection timed out"
+msgstr "Lidhja e pajisjes USB skadoi"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Shkëputni një pajisje USB ekzistuese për të lidhur një tjetër"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Kërkoni përsëri; kjo pajisje USB nuk ndahet më me atë ID"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP kërkon anëtarësim Pro dhe lejet e aktivizuara për tastierën, miun dhe transferimin e skedarëve"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Eksportimi USB/IP kërkon desktopin aktiv të Windows"
+
+msgid "USB/IP export is no longer available"
+msgstr "Eksportimi USB/IP nuk është më i disponueshëm"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP nuk është gati"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Kjo pajisje USB është tashmë e lidhur ose po lidhet"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Prisni që pajisja e mëparshme USB të përfundojë shkëputjen"
+
+msgid "Administrator permission was declined."
+msgstr "Leja e administratorit u refuzua."
+
+msgid "Unable to identify the receiving PC."
+msgstr "PC-ja marrëse nuk mund të identifikohej."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Ndarja mund të jetë ende aktive. Kontrolloni listën e pajisjeve USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Përcjellja u anulua. Kontrolloni nëse ndarja USB është ende aktive."
+
+msgid "Remote volume"
+msgstr "Volumi në distancë"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Lëviz lart"
+
+msgid "Scroll down"
+msgstr "Lëviz poshtë"
+
+msgid "Menu"
+msgstr "Menyja"
+
+msgid "Show"
+msgstr "Shfaq"
+
+msgid "Absolute mouse mode"
+msgstr "Modaliteti i miut absolut"
+
+msgid "Automatic"
+msgstr "Automatike"
+
+msgid "Exit fullscreen"
+msgstr "Dil nga ekrani i plotë"
+
+msgid "Hide log"
+msgstr "Fshih regjistrin"
+
+msgid "Hide toolbar"
+msgstr "Fshih shiritin e veglave"
+
+msgid "Keyboard and navigation"
+msgstr "Tastiera dhe navigimi"
+
+msgid "Next"
+msgstr "Tjetri"
+
+msgid "Previous"
+msgstr "I mëparshmi"
+
+msgid "Recent apps"
+msgstr "Aplikacionet e fundit"
+
+msgid "Refresh Android screen"
+msgstr "Rifresko ekranin e Android"
+
+msgid "Show all windows"
+msgstr "Shfaq të gjitha dritaret"
+
+msgid "Source size"
+msgstr "Madhësia e burimit"
+
+msgid "Stream resolution"
+msgstr "Rezolucioni i transmetimit"
+
+msgid "Host video total"
+msgstr "Totali i videos së hostit"
+
+msgid "Host capture"
+msgstr "Regjistrimi i hostit"
+
+msgid "Host encode"
+msgstr "Kodimi i hostit"
+
+msgid "Host video frame time"
+msgstr "Koha e kuadrit video të hostit"
+
+msgid "Client video total"
+msgstr "Totali i videos së klientit"
+
+msgid "Client decode"
+msgstr "Dekodimi i klientit"
+
+msgid "Client video frame time"
+msgstr "Koha e kuadrit video të klientit"
+
+msgid "Network latency"
+msgstr "Vonesa e rrjetit"
+
+msgid "Host audio total"
+msgstr "Totali i audios së hostit"
+
+msgid "Host audio encode"
+msgstr "Kodimi i audios së hostit"
+
+msgid "Host audio frame time"
+msgstr "Koha e kuadrit audio të hostit"
+
+msgid "Client audio total"
+msgstr "Totali i audios së klientit"
+
+msgid "Client audio decode"
+msgstr "Dekodimi i audios së klientit"
+
+msgid "Client audio frame time"
+msgstr "Koha e kuadrit audio të klientit"
+
+msgid "AirDesk packet metrics"
+msgstr "Matjet e paketave të AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Kërko printim PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Zgjidhni një PDF për ta printuar në {host}"
+
+msgid "Send to remote printer"
+msgstr "Dërgo te printeri në distancë"
+
+msgid "PDF documents"
+msgstr "Dokumente PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF e pavlefshme ose e ndryshuar. Zgjidhni një PDF lokale deri në 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Një punë printimi PDF është tashmë në vazhdim."
+
+msgid "Could not open the PDF chooser."
+msgstr "Zgjedhësi i PDF nuk mund të hapej."
+
+msgid "PDF print request queued."
+msgstr "Kërkesa për printim PDF u vu në radhë."
+
+msgid "PDF print request failed."
+msgstr "Kërkesa për printim PDF dështoi."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Printimi në distancë nuk është i disponueshëm për këtë seancë."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF në distancë"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF iu dërgua portalit të printimit të hostit."
+
+msgid "Printing was cancelled on the host."
+msgstr "Printimi u anulua te hosti."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Dërgimi i PDF për printim i pakonfirmuar. Kontrolloni radhën e printimit të hostit para se të riprovoni."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF iu dorëzua trajtuesit të printimit të hostit."
+
+msgid "No PDF was selected."
+msgstr "Nuk u zgjodh asnjë PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF u ruajt te hosti. Printimi nuk filloi."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Pamja e ekranit u ruajt: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Pamja e ekranit dështoi: kuadri aktual nuk mund të kapej"
+
+msgid "Could not save the screenshot."
+msgstr "Pamja e ekranit nuk mund të ruhej."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Pamja e ruajtur e ekranit nuk mund të verifikohej."
+
+msgid "Could not save the screenshot details."
+msgstr "Detajet e pamjes së ekranit nuk mund të ruheshin."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Pamja e ekranit nuk mund të kopjohej në kujtesën e fragmenteve."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Pamja e ekranit u kopjua në kujtesën e fragmenteve"
+
+msgid "Could not open the captures folder."
+msgstr "Dosja e kapjeve nuk mund të hapej."
+
+msgid "Captures folder opened"
+msgstr "Dosja e kapjeve u hap"
+
+msgid "Recording started: {folder}"
+msgstr "Regjistrimi filloi: {folder}"
+
+msgid "Recording stopped"
+msgstr "Regjistrimi u ndal"
+
+msgid "Recording disabled by host policy"
+msgstr "Regjistrimi u çaktivizua nga politika e hostit"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Regjistrimi u ndal: u tejkalua buxheti i diskut"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Regjistrimi u ndal: një kuadër nuk mund të ruhej"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Regjistrimi u ndal: skedari i videos nuk mund të shkruhej"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Hyrja në distancë nuk është e disponueshme. Kontrolloni qasjen e kësaj llogarie te /dev/uinput. AirDesk riprovon çdo 5 sekonda."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Hyrja në distancë nuk është e disponueshme. Kontrolloni që moduli uinput të jetë i ngarkuar. AirDesk riprovon çdo 5 sekonda."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Hyrja në distancë nuk është e disponueshme. Kontrolloni qasjen te ekrani X11. AirDesk riprovon çdo 5 sekonda."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Hyrja në distancë nuk është e disponueshme. AirDesk riprovon çdo 5 sekonda."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Kjo metodë e hyrjes në distancë nuk është e disponueshme. Kontrolloni cilësimet e hyrjes dhe versionin e instaluar."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Kjo lëshim nuk mund të dërgohet: zgjidhni deri në 256 skedarë me shtigje të vlefshme."
+
+msgid "Unable to read the dropped file path."
+msgstr "Shtegu i skedarit të lëshuar nuk mund të lexohej."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "kërkohet një seancë e lidhur desktopi Pro për përmbledhjen e monitorëve"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "hosti nuk i ka konfirmuar aftësitë për përmbledhjen e monitorëve"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Madhësia e burimit për përmbledhjen e monitorëve nuk është e disponueshme"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Prisni që përmbledhja e mëparshme e monitorëve të rikthejë transmetimin e saj"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Prisni të përfundojë ndryshimi aktual i ekranit para se të hapni përmbledhjen e monitorëve"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Rikthimi i transmetimit të përmbledhjes së monitorëve skadoi; cilësimet e ruajtura u ruajtën"
+
+msgid "Monitor overview source request timed out"
+msgstr "Kërkesa për burimin e përmbledhjes së monitorëve skadoi"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Rikthimi i transmetimit të përmbledhjes së monitorëve dështoi: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Përmbledhja e monitorëve nuk mund ta rikthente transmetimin; cilësimet e ruajtura u ruajtën"
+
+msgid "Monitor overview window is not ready"
+msgstr "Dritarja e përmbledhjes së monitorëve nuk është gati"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Prisni kuadrin e parë të videos para se të hapni përmbledhjen e monitorëve"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Hyrja e përmbledhjes së monitorëve nuk mund të inicializohej"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Transmetimi i përmbledhjes së monitorëve dështoi: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Përmbledhja e monitorëve po pret që hosti të rikthejë transmetimin"
+
+msgid "No video"
+msgstr "Pa video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ndarja e ekranit nuk u miratua. Shkëputni të gjitha seancat në distancë, pastaj rilidhuni dhe lejoni ndarjen në këtë kompjuter."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ndarja e ekranit përfundoi. Shkëputni të gjitha seancat në distancë dhe rilidhuni për ta kërkuar ndarjen përsëri."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Kërkesa për ndarje ekrani skadoi. Shkëputni të gjitha seancat në distancë dhe rilidhuni për të provuar përsëri."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Ndarja e dritares nuk është e disponueshme. Kontrolloni që desktopi juaj të mbështesë ndarjen e një dritareje të vetme."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ndarja e ekranit nuk është e disponueshme. Kontrolloni shërbimin e ndarjes së desktopit, pastaj shkëputni të gjitha seancat në distancë dhe rilidhuni."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "U ruajt te Downloads/AirDesk. Kujtesa e fragmenteve nuk ndryshoi."
+
+msgid "Client GPU display"
+msgstr "Shfaqja me GPU e klientit"
+
+msgid "Current / limit"
+msgstr "Aktuale / kufiri"
+
+msgid "Pending data"
+msgstr "Të dhëna në pritje"
+
+msgid "In flight"
+msgstr "Në transit"
+
+msgid "Packet loss"
+msgstr "Humbja e paketave"
+
+msgid "Sent / received"
+msgstr "Dërguar / marrë"
+
+msgid "Save logs here"
+msgstr "Ruaji regjistrat këtu"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Regjistrat nuk mund të ruheshin. Zgjidhni një dosje private që e zotëroni."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Mbërriti një PDF nga kompjuteri në distancë."
+
+msgid "Print on this computer…"
+msgstr "Printo në këtë kompjuter…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF iu dërgua portalit lokal të printimit."
+
+msgid "Local printing was cancelled."
+msgstr "Printimi lokal u anulua."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Dërgimi për printim i pakonfirmuar. Kontrolloni radhën lokale të printimit para se të riprovoni."
+
+msgid "USB forwarding unavailable"
+msgstr "Përcjellja USB nuk është e disponueshme"
+
+msgid "USB list unavailable"
+msgstr "Lista USB nuk është e disponueshme"
+
+msgid "No local USB devices"
+msgstr "Nuk ka pajisje USB lokale"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Cilësimet → USB/IP → Instalo USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Në këtë PC, hapni Cilësimet → USB/IP për të aktivizuar ndarjen e përkohshme."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Konfigurimi USB/IP dështoi. Kontrolloni gjendjen te Cilësimet → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Dorëzimi nuk mund të konfirmohej"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Kontrolloni Downloads/AirDesk në PC-në në distancë para se ta dërgoni përsëri."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekrani"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "P"
+
+msgid "Front"
+msgstr "Përpara"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Pr"
+
+msgid "Rear"
+msgstr "Prapa"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Mbrapa"
+
+msgid "Refresh video"
+msgstr "Rifresko videon"
+
+msgid "View only"
+msgstr "Vetëm shikim"
+
+msgid "Select a text field before typing."
+msgstr "Zgjidhni një fushë teksti para se të shkruani."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Teksti dërgohet kur konfirmohet në Mac-un tuaj."
+
+msgid "Two-way transfer limit"
+msgstr "Kufiri i transferimit dykahësh"
+
+msgid "File transfer limit"
+msgstr "Kufiri i transferimit të skedarëve"
+
+msgid "Remote printing for this session"
+msgstr "Printim në distancë për këtë seancë"
+
+msgid "Allow automatic local printing"
+msgstr "Lejo printimin lokal automatik"
+
+msgid "Video source"
+msgstr "Burimi i videos"
+
+msgid "Front camera"
+msgstr "Kamera e përparme"
+
+msgid "Rear camera"
+msgstr "Kamera e pasme"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Hyrja në distancë është në pauzë. Kthehuni te desktopi i Windows në host."
+
+msgid "The Windows desktop is active again."
+msgstr "Desktopi i Windows është përsëri aktiv."
+
+msgid "The stream resolution change got no response."
+msgstr "Ndryshimi i rezolucionit të transmetimit nuk mori përgjigje."
+
+msgid "Could not change the stream resolution."
+msgstr "Rezolucioni i transmetimit nuk mund të ndryshohej."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Modaliteti i miut me gamepad është aktiv"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Modaliteti i miut me gamepad është joaktiv"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Videoja nuk mund të ndërrohej. Kontrolloni lejen dhe disponueshmërinë e kamerës së telefonit."
+
+msgid "Reboot PC"
+msgstr "Rinis PC-në"
+
+msgid "Restart remote PC"
+msgstr "Rinis PC-në në distancë"
+
+msgid "Running tasks will be closed."
+msgstr "Detyrat në punë do të mbyllen."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Koha e përdorimit vazhdon të numërohet gjatë rinisjes."
+
+msgid "Restart and reconnect"
+msgstr "Rinis dhe rilidhu"
+
+msgid "Re:PC remote screen"
+msgstr "Ekrani në distancë Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Të lejohet përdoruesi në distancë të ekzekutojë komanda administratori për këtë seancë?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Klikoni Lejo në këtë PC ose shtypni F8 në tastierën e saj. Windows do të kërkojë miratimin e administratorit."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Nëse vazhdon të dështojë, njëri nga rrjetet mund të mos lejojë lidhje të drejtpërdrejta: provoni një rrjet tjetër si hotspot-in e telefonit, ose aktivizoni IPv6 ose UPnP te ruteri."

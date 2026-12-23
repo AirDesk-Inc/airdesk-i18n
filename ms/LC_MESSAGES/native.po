@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Mengesahkan output"
+
+msgid "10-bit applied"
+msgstr "10-bit digunakan"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Kemas kini apl hos untuk menggunakan 10-bit."
+
+msgid "Checking both devices"
+msgstr "Menyemak kedua-dua peranti"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Pilih HEVC · 4:2:0 · SDR dahulu."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Peranti ini tidak dapat menyahkod/mengeluarkan 10-bit"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Hos tidak dapat mengekod 10-bit"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10-bit tidak tersedia pada sambungan ini."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10-bit tidak digunakan · pilih untuk cuba lagi."
+
+msgid "Current output: 8-bit"
+msgstr "Output semasa: 8-bit"
+
+msgid "Waiting for video output"
+msgstr "Menunggu output video"
+
+msgid "Active"
+msgstr "Aktif"
+
+msgid "Waiting"
+msgstr "Menunggu"
+
+msgid "Experimental"
+msgstr "Eksperimen"
+
+msgid "Upscaling"
+msgstr "Penskalaan naik"
+
+msgid "Only when window > video size"
+msgstr "Hanya apabila tetingkap > saiz video"
+
+msgid "Frame interpolation"
+msgstr "Interpolasi bingkai"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Segar semula paparan mesti melebihi FPS strim"
+
+msgid "Up to 2× stream FPS"
+msgstr "Sehingga 2× FPS strim"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Memerlukan sumber 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Menunggu pada skrin yang kebanyakannya statik"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p atau lebih rendah · 8-bit SDR"
+
+msgid "May add display latency."
+msgstr "Mungkin menambah kependaman paparan."
+
+msgid "Color format"
+msgstr "Format warna"
+
+msgid "Unavailable"
+msgstr "Tidak tersedia"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 memerlukan sokongan perkakasan pada kedua-dua pihak."
+
+msgid "Color depth"
+msgstr "Kedalaman warna"
+
+msgid "8-bit color"
+msgstr "Warna 8-bit"
+
+msgid "10-bit color (SDR)"
+msgstr "Warna 10-bit (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Paparan ini tidak dapat menggunakan format warna pilihan anda. Ditukar kepada 8-bit 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Paparan ini distrim dalam 8-bit 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Tidak dapat bertukar ke paparan ini dalam 8-bit 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Tidak dapat bertukar ke paparan ini."
+
+msgid "Pending"
+msgstr "Belum selesai"
+
+msgid "Applied"
+msgstr "Digunakan"
+
+msgid "Requested"
+msgstr "Diminta"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Kedua-dua peranti · HEVC 4:2:0 SDR sahaja"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Pilih 8-bit sebelum menukar kodek atau 4:4:4."
+
+msgid "Receive clipboard files"
+msgstr "Terima fail papan keratan"
+
+msgid "Connected team members"
+msgstr "Ahli pasukan yang tersambung"
+
+msgid "This connection has no team context"
+msgstr "Sambungan ini tiada konteks pasukan"
+
+msgid "No other team members are connected"
+msgstr "Tiada ahli pasukan lain tersambung"
+
+msgid " · Overview"
+msgstr " · Gambaran keseluruhan"
+
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fit"
+msgstr "Muat"
+
+msgid "Fit to view"
+msgstr "Muatkan pada paparan"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Close overview"
+msgstr "Tutup gambaran keseluruhan"
+
+msgid "Display"
+msgstr "Paparan"
+
+msgid " · Waiting"
+msgstr " · Menunggu"
+
+msgid " · View only"
+msgstr " · Lihat sahaja"
+
+msgid " · Active"
+msgstr " · Aktif"
+
+msgid "Focus  ↗"
+msgstr "Fokus  ↗"
+
+msgid "Mute remote audio"
+msgstr "Redam audio jauh"
+
+msgid "Unmute remote audio"
+msgstr "Nyahredam audio jauh"
+
+msgid "Hide stats"
+msgstr "Sembunyikan statistik"
+
+msgid "Native resolution"
+msgstr "Resolusi asli"
+
+msgid "Resolution"
+msgstr "Resolusi"
+
+msgid "Frame rate"
+msgstr "Kadar bingkai"
+
+msgid "Displays"
+msgstr "Paparan"
+
+msgid " online"
+msgstr " dalam talian"
+
+msgid "Switch here · new window on the right"
+msgstr "Tukar di sini · tetingkap baharu di kanan"
+
+msgid "Select a display in this window."
+msgstr "Pilih paparan dalam tetingkap ini."
+
+msgid "Monitor overview"
+msgstr "Gambaran keseluruhan monitor"
+
+msgid "Add virtual display"
+msgstr "Tambah paparan maya"
+
+msgid "Add only"
+msgstr "Tambah sahaja"
+
+msgid "Add VDD in new window"
+msgstr "Tambah VDD dalam tetingkap baharu"
+
+msgid "New window"
+msgstr "Tetingkap baharu"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Pilih ID paparan maya yang ditambah oleh sambungan ini."
+
+msgid "Remove virtual display"
+msgstr "Buang paparan maya"
+
+msgid "Refresh displays"
+msgstr "Segar semula paparan"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Tetingkap paparan tambahan tersedia dengan Pro."
+
+msgid "Organization & contract"
+msgstr "Organisasi & kontrak"
+
+msgid "Devices & team"
+msgstr "Peranti & pasukan"
+
+msgid "My account"
+msgstr "Akaun saya"
+
+msgid "Find USB devices"
+msgstr "Cari peranti USB"
+
+msgid "Exported on this PC"
+msgstr "Dieksport pada PC ini"
+
+msgid "Not available yet"
+msgstr "Belum tersedia"
+
+msgid "Connected"
+msgstr "Tersambung"
+
+msgid "Connecting"
+msgstr "Menyambung"
+
+msgid "Connect"
+msgstr "Sambung"
+
+msgid "Disconnect USB device"
+msgstr "Putuskan sambungan peranti USB"
+
+msgid "Organization"
+msgstr "Organisasi"
+
+msgid "My computers"
+msgstr "Komputer saya"
+
+msgid "Team computers · members · roles"
+msgstr "Komputer pasukan · ahli · peranan"
+
+msgid "Seats · plan · billing"
+msgstr "Tempat · pelan · pengebilan"
+
+msgid "Plan & billing"
+msgstr "Pelan & pengebilan"
+
+msgid "Available with Pro"
+msgstr "Tersedia dengan Pro"
+
+msgid "Multiple display windows"
+msgstr "Berbilang tetingkap paparan"
+
+msgid "4:4:4 color"
+msgstr "Warna 4:4:4"
+
+msgid "Screen recording"
+msgstr "Rakaman skrin"
+
+msgid "Explore Pro"
+msgstr "Terokai Pro"
+
+msgid "Available with Teams"
+msgstr "Tersedia dengan Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · pengurusan pasukan"
+
+msgid "Contract support"
+msgstr "Sokongan kontrak"
+
+msgid "Deployment & support"
+msgstr "Pelaksanaan & sokongan"
+
+msgid "Support is subject to your contract."
+msgstr "Sokongan tertakluk pada kontrak anda."
+
+msgid "Send shortcut"
+msgstr "Hantar pintasan"
+
+msgid "Task Manager"
+msgstr "Task Manager"
+
+msgid "More tools"
+msgstr "Lagi alat"
+
+msgid "Show log"
+msgstr "Tunjukkan log"
+
+msgid "Open captures folder"
+msgstr "Buka folder tangkapan"
+
+msgid "Video codec"
+msgstr "Kodek video"
+
+msgid "Statistics fields"
+msgstr "Medan statistik"
+
+msgid "On"
+msgstr "Hidup"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Quick settings"
+msgstr "Tetapan pantas"
+
+msgid "2× interpolated"
+msgstr "Diinterpolasi 2×"
+
+msgid "Custom"
+msgstr "Tersuai"
+
+msgid "Native sends the display's original pixels."
+msgstr "Asli menghantar piksel asal paparan."
+
+msgid "Bitrate limit"
+msgstr "Had kadar bit"
+
+msgid "Clipboard transfer rate"
+msgstr "Kadar pemindahan papan keratan"
+
+msgid "Video quality"
+msgstr "Kualiti video"
+
+msgid "Bitrate"
+msgstr "Kadar bit"
+
+msgid "Input & audio"
+msgstr "Input & audio"
+
+msgid "Mouse mode"
+msgstr "Mod tetikus"
+
+msgid "Absolute"
+msgstr "Mutlak"
+
+msgid "Relative"
+msgstr "Relatif"
+
+msgid "Muted"
+msgstr "Diredam"
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Privacy mode"
+msgstr "Mod privasi"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Sembunyikan skrin hos · input setempat dibenarkan"
+
+msgid "Hide host screen · block local input"
+msgstr "Sembunyikan skrin hos · sekat input setempat"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Pelepasan setempat: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Perkongsian fail papan keratan"
+
+msgid "Send clipboard files"
+msgstr "Hantar fail papan keratan"
+
+msgid "File transfer list"
+msgstr "Senarai pemindahan fail"
+
+msgid "File transfer rate"
+msgstr "Kadar pemindahan fail"
+
+msgid "Capture & statistics"
+msgstr "Tangkapan & statistik"
+
+msgid "Stop recording"
+msgstr "Henti rakaman"
+
+msgid "Record screen"
+msgstr "Rakam skrin"
+
+msgid "Copy screen"
+msgstr "Salin skrin"
+
+msgid "Capture screen"
+msgstr "Tangkap skrin"
+
+msgid "Hide statistics"
+msgstr "Sembunyikan statistik"
+
+msgid "Show statistics"
+msgstr "Tunjukkan statistik"
+
+msgid "More tools · statistics fields"
+msgstr "Lagi alat · medan statistik"
+
+msgid "Fullscreen"
+msgstr "Skrin penuh"
+
+msgid "Disconnect"
+msgstr "Putuskan sambungan"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Mati"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Keahlian Pro diperlukan untuk resolusi melebihi 1080p, kadar bingkai melebihi 60 FPS dan 4:4:4"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Tidak dapat membuka pelayar. Cuba butang pemeriksaan keselamatan semula."
+
+msgid "Could not open browser. URL: "
+msgstr "Tidak dapat membuka pelayar. URL: "
+
+msgid "Connected computer"
+msgstr "Komputer yang tersambung"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Penjelajah fail"
+
+msgid "Remote automation"
+msgstr "Automasi jauh"
+
+msgid "Remote tools"
+msgstr "Alat jauh"
+
+msgid "Default display"
+msgstr "Paparan lalai"
+
+msgid "Display "
+msgstr "Paparan "
+
+msgid " · Connected"
+msgstr " · Tersambung"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Menunggu perkhidmatan hos Windows mendaftarkan komputer ini."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Tidak dapat menyimpan tetapan perkongsian komputer ini."
+
+msgid "Could not save debug mode."
+msgstr "Tidak dapat menyimpan mod nyahpepijat."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Tidak dapat menyimpan bahasa apl. Sila cuba lagi."
+
+msgid "Auto (account)"
+msgstr "Auto (akaun)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Pintasan hos tidak tersedia. Gunakan Henti berkongsi untuk menamatkan sambungan jauh masuk."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Pintasan hos tidak tersedia. Cuba gabungan kekunci lain atau semak kebenaran sistem."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Tidak dapat memulakan tangkapan pintasan. Sila cuba lagi."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Pemindahan fail sudah sedang berjalan. Cuba lagi apabila ia selesai."
+
+msgid "Failed stage: "
+msgstr "Peringkat gagal: "
+
+msgid "Reason: "
+msgstr "Sebab: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Proses tidak melaporkan sebab terperinci."
+
+msgid "Next step: "
+msgstr "Langkah seterusnya: "
+
+msgid "Error code: "
+msgstr "Kod ralat: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Komputer ini dalam mod hos sahaja selepas 30 hari tanpa penggunaan jauh keluar. Log masuk semula di sini untuk menyambung ke komputer lain. Sambungan masuk kekal tersedia."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Tidak dapat membuka folder rakaman: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Tetapan jauh tidak sah"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Tidak dapat menghantar perubahan tetapan ke sesetengah tetingkap jauh"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Tetapan tetingkap jauh sepadan: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Tetapan tetingkap jauh ditolak: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Tidak dapat mengesahkan sama ada kadar bit tetingkap jauh digunakan: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Hos menggunakan had kadar bit yang berbeza: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Mengesahkan tetapan tetingkap jauh: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Tetapan tetingkap jauh sepadan: {counts} — tetingkap yang tidak sepadan sedang menunggu, ditolak atau perlu disambung semula. Setiap bar alat menunjukkan nilai semasanya"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Sambungan dwimonitor tersedia dengan pelan Pro atau lebih tinggi"
+
+msgid "Could not read network adapters."
+msgstr "Tidak dapat membaca penyesuai rangkaian."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Kebenaran pentadbir diperlukan. Cuba Benarkan sekali lagi."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "But jauh sedia · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Wake on LAN / bangun PCIe mungkin juga perlu didayakan dalam BIOS/UEFI."
+
+msgid "Install link sent to your account email."
+msgstr "Pautan pemasangan dihantar ke e-mel akaun anda."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Tidak dapat menghantar pautan pemasangan. Cuba lagi kemudian."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Tidak dapat menyimpan pilihan anda. Pelaporan tidak didayakan. Sila cuba lagi."
+
+msgid "Could not open browser: {url}"
+msgstr "Tidak dapat membuka pelayar: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Benarkan akses Kebolehcapaian AirDesk dalam Tetapan macOS untuk menggunakan pintasan hos."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "Pintasan hos macOS menyokong kekunci fungsi F1 hingga F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Tidak dapat mendaftarkan pintasan hos. Semak kebenaran sistem pengendalian dan cuba lagi."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Pintasan ini sudah digunakan. Pilih gabungan kekunci lain."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Sistem pengendalian mengkhaskan pintasan ini. Pilih gabungan kekunci lain."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Tidak dapat menyimpan tetapan pintasan. Sila cuba lagi."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Sertakan Ctrl, Alt atau Meta bersama kekunci."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Tidak dapat menggunakan pintasan ini. Pilih gabungan kekunci lain."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Pembersihan skrin sebelumnya tersekat. Sambungan skrin baharu tidak tersedia buat sementara waktu; sesi input dan terminal kekal tersedia."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Tindakan tidak dapat diselesaikan. Semak sambungan dan kebenaran sistem, kemudian cuba lagi."
+
+msgid "Authenticated user"
+msgstr "Pengguna disahkan"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Sambungan jauh"
+
+msgid "AirDesk remote access has started."
+msgstr "Akses jauh AirDesk telah bermula."
+
+msgid "A remote connection has started."
+msgstr "Sambungan jauh telah bermula."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Tekan {shortcut} pada PC ini untuk menamatkan semua sambungan jauh."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Komputer: {computer}\nPengguna: {account}"
+
+msgid "Dismiss"
+msgstr "Ketepikan"
+
+msgid "Restart"
+msgstr "Mula semula"
+
+msgid "Start when the computer starts"
+msgstr "Mula apabila komputer dimulakan"
+
+msgid "Quit"
+msgstr "Keluar"
+
+msgid "Turn off host service"
+msgstr "Matikan perkhidmatan hos"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Hos berjalan"
+
+msgid "Choose up to 16 files per send."
+msgstr "Pilih sehingga 16 fail setiap penghantaran."
+
+msgid "Loading…"
+msgstr "Memuatkan…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Gunakan nama sah tanpa / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Buka folder dahulu."
+
+msgid "There is nothing to send here."
+msgstr "Tiada apa untuk dihantar di sini."
+
+msgid "Created"
+msgstr "Dicipta"
+
+msgid "Renamed"
+msgstr "Dinamakan semula"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Tidak dapat memuatkan lokasi ini. Semak laluan dan kebenaran hos."
+
+msgid "Preparing files…"
+msgstr "Menyediakan fail…"
+
+msgid "Preparing download…"
+msgstr "Menyediakan muat turun…"
+
+msgid "Downloading…"
+msgstr "Memuat turun…"
+
+msgid "File sent"
+msgstr "Fail dihantar"
+
+msgid "Transfer skipped"
+msgstr "Pemindahan dilangkau"
+
+msgid "The source and destination are the same item."
+msgstr "Sumber dan destinasi ialah item yang sama."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Metadata folder melebihi 16 MiB. Hantar dalam kumpulan lebih kecil."
+
+msgid "There is not enough free space at the destination."
+msgstr "Ruang kosong tidak mencukupi di destinasi."
+
+msgid "Available space unknown"
+msgstr "Ruang tersedia tidak diketahui"
+
+msgid "free"
+msgstr "kosong"
+
+msgid "Download complete"
+msgstr "Muat turun selesai"
+
+msgid "Cancelling…"
+msgstr "Membatalkan…"
+
+msgid "Transfer cancelled"
+msgstr "Pemindahan dibatalkan"
+
+msgid "Connection ended"
+msgstr "Sambungan tamat"
+
+msgid "Folder"
+msgstr "Folder"
+
+msgid "File"
+msgstr "Fail"
+
+msgid "Quick access"
+msgstr "Akses pantas"
+
+msgid "Use a shorter file name filter."
+msgstr "Gunakan penapis nama fail yang lebih pendek."
+
+msgid "Home"
+msgstr "Laman Utama"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Documents"
+msgstr "Dokumen"
+
+msgid "Downloads"
+msgstr "Muat turun"
+
+msgid "Pictures"
+msgstr "Gambar"
+
+msgid "Music"
+msgstr "Muzik"
+
+msgid "Videos"
+msgstr "Video"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Fail dengan nama ini sudah wujud. Pilih nama lain."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Akses fail tidak tersedia. Semak kebenaran hos dan buka semula sesi."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Akses ke folder ini ditolak. Benarkan akses fail pada hos, kemudian cuba lagi."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Sumber berubah semasa pemindahan. Hantar semula."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Kemas kini AirDesk pada kedua-dua peranti untuk mengesahkan pemindahan fail."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Pengesahan fail gagal. Destinasi tidak diganti; cuba lagi."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Tidak dapat membaca fail untuk pengesahan. Semak akses dan cuba lagi."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Hos tidak mengesahkan akses fail. Kemas kini kedua-dua komputer dan semak kebenaran hos."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Pautan simbolik tidak disokong. Pilih folder asal."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Pemindahan fail gagal. Semak lokasi, kebenaran dan ruang tersedia."
+
+msgid "Original preserved at: {detail}"
+msgstr "Asal dikekalkan di: {detail}"
+
+msgid "Sending {name}"
+msgstr "Menghantar {name}"
+
+msgid "Attention"
+msgstr "Perhatian"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Input melebihi 16 KiB dan tidak dihantar."
+
+msgid "Closing"
+msgstr "Menutup"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Tidak dapat memulakan tetingkap terminal."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Input tidak dimasukkan ke baris gilir. Tutup dan buka semula sesi."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Tidak dapat menghantar saiz terminal. Tutup dan buka semula sesi."
+
+msgid "Unable to send terminal response."
+msgstr "Tidak dapat menghantar respons terminal."
+
+msgid "Unable to process terminal output."
+msgstr "Tidak dapat memproses output terminal."
+
+msgid "Too many terminal responses."
+msgstr "Terlalu banyak respons terminal."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Dayakan Terminal jauh dalam tetapan hos."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Sambungan ini tidak dibenarkan mengakses terminal jauh."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Penggunaan terminal jauh dilumpuhkan pada hos. Semak tetapannya."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Terminal hos tamat. Tutup dan buka semula tetingkap ini."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Input mungkin dihantar sebahagiannya. Semak output dan buka semula sesi; jangan hantar semula arahan secara membuta tuli."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Ralat terminal. Tutup dan buka semula sesi."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Output terminal hilang. Tutup dan buka semula sesi."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Perubahan saiz terminal tidak dapat disahkan."
+
+msgid "Connection ended."
+msgstr "Sambungan tamat."
+
+msgid "Terminal closed."
+msgstr "Terminal ditutup."
+
+msgid "Terminal communication error."
+msgstr "Ralat komunikasi terminal."
+
+msgid "Terminal connection was lost."
+msgstr "Sambungan terminal terputus."
+
+msgid "Switch windows"
+msgstr "Tukar tetingkap"
+
+msgid "Privacy"
+msgstr "Privasi"
+
+msgid "Two-way file transfer rate"
+msgstr "Kadar pemindahan fail dua hala"
+
+msgid "Toolbar command"
+msgstr "Arahan bar alat"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Tidak dapat mengesahkan keadaan penutup skrin privasi. Cuba matikannya semula."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privasi hidup: skrin hos disembunyikan. Input setempat dibenarkan"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privasi mati: skrin hos dipulihkan"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privasi hidup: skrin hos dan input setempat dilindungi"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privasi mati: skrin dan input hos dipulihkan"
+
+msgid "{action} applied"
+msgstr "{action} digunakan"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: permintaan dihantar ke perkhidmatan Windows"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Privasi sedang digunakan oleh sambungan jauh lain atau sedang dilepaskan"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: arahan sebelumnya masih diproses. Cuba lagi sebentar lagi"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Mod privasi tersedia dengan akaun Pro"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: hos tidak menyokong ini dalam persekitaran semasanya"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del gagal: semak AirdeskService hos dan dasar software SAS Windows yang membenarkan Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: gagal digunakan pada hos (semak log hos)"
+
+msgid "Privacy mode is on"
+msgstr "Mod privasi hidup"
+
+msgid "Privacy mode is off"
+msgstr "Mod privasi mati"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: gagal menghantar arahan"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: menunggu hos"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: tiada respons daripada hos. Semak kemas kini/sambungan hos (belum disahkan digunakan)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Tidak dapat menggunakan mod paparan yang disimpan; membuka paparan dalam mod semasanya"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Perubahan mod paparan hos gagal: semak resolusi dan kadar segar semula yang disokong"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Pada laluan internet, strim ialah {fps} FPS, ditunjukkan pada 240 FPS dengan interpolasi 2x."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS hanya tersedia pada sambungan rangkaian setempat (LAN); menstrim pada {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Paparan ini berjalan pada {hz} Hz; menstrim pada {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Pertukaran paparan tidak mendapat respons, jadi perubahan resolusi dibatalkan. Sila pilih semula"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Pilih warna 8-bit dan tunggu pengesahan sebelum menukar kodek, 4:4:4 atau penyahkod."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Penyahkod perisian tidak tersedia dengan pemapar grafik ini"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Perubahan pemapar grafik digunakan selepas menyambung semula"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Perubahan pemapar grafik {renderer} digunakan selepas menyambung semula"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Pengekodan perkakasan tidak tersedia, jadi pengekodan bertukar kepada CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Tidak dapat mengaktifkan paparan maya. Pilih Tambah paparan di bawah Tetapan > Paparan."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD tidak dipasang pada komputer jauh. Menunjukkan skrinnya dengan tangkapan GDI."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD pada komputer jauh tidak tersedia. Menunjukkan skrinnya dengan tangkapan GDI."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD tidak dipasang pada komputer jauh"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Komputer jauh tidak menyokong paparan maya"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Tidak dapat mengubah paparan maya pada komputer jauh"
+
+msgid "Relative mouse mode"
+msgstr "Mod tetikus relatif"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: tukar ke mod mutlak"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (tidak tersedia)"
+
+msgid "Custom {size}"
+msgstr "Tersuai {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Default"
+msgstr "Lalai"
+
+msgid "Display {index}"
+msgstr "Paparan {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Menghantar papan keratan... {percent}%"
+
+msgid "No video signal"
+msgstr "Tiada isyarat video"
+
+msgid "Unlimited"
+msgstr "Tanpa had"
+
+msgid "Connecting..."
+msgstr "Menyambung..."
+
+msgid "Host blocked this screen"
+msgstr "Hos menyekat skrin ini"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Laluan tangkapan semasa tidak menyokong privasi setempat"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Privasi sedang dilepaskan. Cuba lagi sebentar lagi"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Penggunaan privasi tamat masa atau dibatalkan"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Nama fail tidak disokong: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Tidak dapat mencipta pengecam pemindahan"
+
+msgid "File transfer encryption is not supported"
+msgstr "Penyulitan pemindahan fail tidak disokong"
+
+msgid "SHA-256 initialization failed"
+msgstr "Pengawalan SHA-256 gagal"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 tidak disokong"
+
+msgid "SHA-256 calculation failed"
+msgstr "Pengiraan SHA-256 gagal"
+
+msgid "Not a valid absolute file path"
+msgstr "Bukan laluan fail mutlak yang sah"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Pautan simbolik dan folder terpaut tidak boleh dipindahkan"
+
+msgid "Could not read the file"
+msgstr "Tidak dapat membaca fail"
+
+msgid "The file changed during the transfer"
+msgstr "Fail berubah semasa pemindahan"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Pemindahan yang sama sedang berjalan pada sambungan lain"
+
+msgid "The file list is too large or empty"
+msgstr "Senarai fail terlalu besar atau kosong"
+
+msgid "Invalid file size"
+msgstr "Saiz fail tidak sah"
+
+msgid "The file is too large"
+msgstr "Fail terlalu besar"
+
+msgid "Invalid file information"
+msgstr "Maklumat fail tidak sah"
+
+msgid "The total file size is too large"
+msgstr "Jumlah saiz fail terlalu besar"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Nama fail pendua, atau nama yang berbeza hanya pada huruf besar/kecil"
+
+msgid "Invalid folder structure"
+msgstr "Struktur folder tidak sah"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Sambungan ditutup atau pemindahan fail tidak dibenarkan"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Pemindahan fail dibatalkan. Hantar semula untuk menyambung"
+
+msgid "Could not create a file transfer packet"
+msgstr "Tidak dapat mencipta paket pemindahan fail"
+
+msgid "No file transfer path is available"
+msgstr "Tiada laluan pemindahan fail tersedia"
+
+msgid "The file transfer path is not responding"
+msgstr "Laluan pemindahan fail tidak bertindak balas"
+
+msgid "File reception cancelled"
+msgstr "Penerimaan fail dibatalkan"
+
+msgid "The other PC could not save the file"
+msgstr "PC yang satu lagi tidak dapat menyimpan fail"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Berhenti menunggu PC yang satu lagi mengesahkan penerimaan. Hantar semula untuk menyambung"
+
+msgid "Could not save the received file to disk"
+msgstr "Tidak dapat menyimpan fail diterima ke cakera"
+
+msgid "The file list is nested too deeply"
+msgstr "Senarai fail bersarang terlalu dalam"
+
+msgid "Invalid recovery identifier"
+msgstr "Pengecam pemulihan tidak sah"
+
+msgid "The saved transfer information does not match"
+msgstr "Maklumat pemindahan yang disimpan tidak sepadan"
+
+msgid "Could not save the resume information"
+msgstr "Tidak dapat menyimpan maklumat sambung semula"
+
+msgid "Invalid partial file"
+msgstr "Fail separa tidak sah"
+
+msgid "Invalid file index"
+msgstr "Indeks fail tidak sah"
+
+msgid "The file receive position does not match"
+msgstr "Kedudukan penerimaan fail tidak sepadan"
+
+msgid "Could not open the partial file"
+msgstr "Tidak dapat membuka fail separa"
+
+msgid "Could not save the received file"
+msgstr "Tidak dapat menyimpan fail diterima"
+
+msgid "Could not save an empty file"
+msgstr "Tidak dapat menyimpan fail kosong"
+
+msgid "The file did not arrive completely"
+msgstr "Fail tidak tiba sepenuhnya"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Pengesahan fail gagal. Hantar semula untuk memulihkan"
+
+msgid "The file list has not been verified yet"
+msgstr "Senarai fail belum disahkan"
+
+msgid "Some files are incomplete"
+msgstr "Sesetengah fail tidak lengkap"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Fail yang berakhir dengan nama yang sama sudah wujud pada PC ini"
+
+msgid "Could not create the received folder"
+msgstr "Tidak dapat mencipta folder diterima"
+
+msgid "Could not publish the received file"
+msgstr "Tidak dapat menerbitkan fail diterima"
+
+msgid "Could not deliver the received files"
+msgstr "Tidak dapat menyampaikan fail diterima"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Tidak dapat meletakkan fail diterima pada papan keratan"
+
+msgid "Another file transfer is in progress"
+msgstr "Pemindahan fail lain sedang berjalan"
+
+msgid "The file list size or order is invalid"
+msgstr "Saiz atau susunan senarai fail tidak sah"
+
+msgid "Duplicate file list"
+msgstr "Senarai fail pendua"
+
+msgid "Invalid restart request"
+msgstr "Permintaan mula semula tidak sah"
+
+msgid "Could not reset the partial file"
+msgstr "Tidak dapat menetapkan semula fail separa"
+
+msgid "Invalid save confirmation position"
+msgstr "Kedudukan pengesahan simpanan tidak sah"
+
+msgid "Unsupported file transfer request"
+msgstr "Permintaan pemindahan fail tidak disokong"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Baris gilir penerimaan fail penuh. Hantar semula untuk menyambung"
+
+msgid "Could not save the recovery identifier"
+msgstr "Tidak dapat menyimpan pengecam pemulihan"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Pengecam pemulihan yang disimpan tidak sah"
+
+msgid "A file transfer is already in progress"
+msgstr "Pemindahan fail sudah sedang berjalan"
+
+msgid "The file list is too large"
+msgstr "Senarai fail terlalu besar"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Hanya fail dan folder biasa boleh dipindahkan"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Sehingga 10,000 fail dan folder boleh dipindahkan"
+
+msgid "The source folder path changed"
+msgstr "Laluan folder sumber berubah"
+
+msgid "Unsupported source name"
+msgstr "Nama sumber tidak disokong"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "PC yang satu lagi melaporkan kedudukan sambung semula yang tidak sah"
+
+msgid "Could not open the file to send"
+msgstr "Tidak dapat membuka fail untuk dihantar"
+
+msgid "Invalid save confirmation response"
+msgstr "Respons pengesahan simpanan tidak sah"
+
+msgid "File transfer cancelled"
+msgstr "Pemindahan fail dibatalkan"
+
+msgid "Invalid file save confirmation response"
+msgstr "Respons pengesahan simpanan fail tidak sah"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Kemas kini apl pada kedua-dua PC ke versi terkini untuk memindahkan folder"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Lebih daripada 10 fail. Disyorkan memampatkannya menjadi ZIP sebelum menghantar. Dipilih: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} fail/folder disimpan · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Menghantar fail…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Fail dihantar. Rakan sebaya lama mungkin tidak mengesahkan simpanan · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Tiada pemindahan fail bermula. Semak bahawa fail disalin pada hos."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Tiada fail ditemui. Salin fail pada hos dan cuba lagi."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Tidak dapat membaca papan keratan hos. Salin fail semula dan cuba lagi."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Hos tidak dapat mengakses fail yang disalin. Semak kebenaran fail."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Pilih paling banyak 256 fail atau folder setiap pemindahan."
+
+msgid "Sign in on the host and try again."
+msgstr "Log masuk pada hos dan cuba lagi."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Hos tidak dapat memulakan pemindahan fail. Cuba lagi."
+
+msgid "Requested clipboard files from the host"
+msgstr "Fail papan keratan diminta daripada hos"
+
+msgid "Could not request clipboard files"
+msgstr "Tidak dapat meminta fail papan keratan"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Papan keratan hanya boleh dihantar ke PC jauh yang tersambung"
+
+msgid "The file transfer connection was closed"
+msgstr "Sambungan pemindahan fail ditutup"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "PC yang satu lagi tidak menyokong pemindahan folder. Pilih Hantar sebagai ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Fail diterima. Sedia untuk ditampal"
+
+msgid "Verifying received files…"
+msgstr "Mengesahkan fail diterima…"
+
+msgid "Receiving files…"
+msgstr "Menerima fail…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Mengesahkan simpanan pada PC jauh… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Buka folder"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Rakaman skrin memerlukan Pro atau lebih tinggi"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Tamat masa menyemak sambungan privasi"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Mod privasi dimatikan secara setempat"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Tidak dapat menggunakan penutup skrin privasi. Ralat Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Tidak dapat mengesahkan bahawa penutup skrin privasi telah dibuang"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Tidak dapat mengesahkan bahawa penutup skrin privasi telah dibuang: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Mod privasi tersedia apabila berkongsi melalui perkhidmatan Windows"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Sistem pengendalian hos ini tidak menyokong privasi skrin setempat"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Sambungan privasi tamat tempoh, jadi penutup skrin dibuang"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Privasi dimatikan kerana penutup skrin tidak dapat dikecualikan daripada tangkapan"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Tiada monitor tersedia untuk penutup skrin"
+
+msgid "Could not create the screen cover window"
+msgstr "Tidak dapat mencipta tetingkap penutup skrin"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Sesi log masuk berubah, jadi penutup skrin dibuang"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Konfigurasi monitor berubah, jadi penutup skrin dibuang"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "Mod privasi AirDesk\nSkrin disembunyikan sahaja · input papan kekunci dan tetikus dibenarkan\nUntuk mematikan: matikan mod privasi dalam bar alat jauh"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del hanya tersedia pada hos milik AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Dasar software SAS Windows mesti membenarkan Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del hanya disokong pada hos perkhidmatan Windows"
+
+msgid "Allow remote file access"
+msgstr "Benarkan akses fail jauh"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk tidak dapat mengakses: {folders}. Benarkan folder ini dalam System Settings → Privacy & Security → Files & Folders. Akses terminal kekal didayakan; penyemakan imbas fail dan arahan hanya boleh menggunakan lokasi yang anda benarkan. Full Disk Access adalah pilihan untuk lokasi terlindung lain dan mesti didayakan oleh anda dalam System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Tetapan Files & Folders"
+
+msgid "Later"
+msgstr "Nanti"
+
+msgid "Full Disk Access settings"
+msgstr "Tetapan Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "Kebenaran diperlukan untuk pemindahan fail"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk menghantar dan menerima fail melalui folder Downloads anda (Downloads/AirDesk). Benarkan Downloads untuk AirDesk dalam System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Buka tetapan"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Laporkan kod ini, peringkat yang gagal dan sebab terperinci."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Semak butiran log masuk anda dan log masuk semula."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Semak tetapan akses, peringkat dan kelulusan hos dengan pemiliknya."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Semak respons API dan sambungan ke pelayan AirDesk, kemudian cuba lagi."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Segar semula senarai komputer dan semak bahawa hos dalam talian dan berkongsi."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Minta pemilik hos menyemak permintaan sambungan dan cuba lagi."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Cuba lagi semasa pemilik hos tersedia untuk meluluskan permintaan."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Rekodkan sebab respons dan semak bahawa versi apl dan pelayan serasi."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Buka pautan pengesahan e-mel pada komputer ini menggunakan rangkaian yang sama, kemudian log masuk semula. Pautan sah selama 15 minit."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "E-mel pengesahan tidak dapat dihantar. Tunggu sebentar dan log masuk semula."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Log masuk semula pada komputer ini untuk menyambung ke komputer lain. Sambungan masuk kekal tersedia."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Log masuk anda telah tamat tempoh. Sila log masuk semula."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Semak tarikh dan masa komputer ini, segerakkan jam sistem, kemudian cuba lagi."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Semak penemuan LAN dan pemerhatian STUN/NAT pada kedua-dua PC. Kegagalan STUN sahaja tidak membuktikan UDP disekat."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Semak peraturan tembok api hos, laluan dan UDP khusus apl pada kedua-dua PC."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Percubaan sambungan UDP terus tamat masa selepas siasatan punch. Cuba lagi dan bandingkan log sambungan serta tetapan rangkaian kedua-dua peranti. Tamat masa itu tidak mengenal pasti puncanya atau peranti yang bertanggungjawab."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Semak log jabat tangan dan identiti kedua-dua pihak, kemudian cuba lagi."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Sahkan identiti hos dan kebenaran sesi. Jangan pintas pengesahan sijil."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Semak proses setempat yang memiliki port UDP yang diminta dan cuba lagi dengan port yang tersedia."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Semak sama ada hos berhenti atau salah satu rangkaian berubah, kemudian sambung semula."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Kebenaran sesi jauh telah tamat tempoh atau dibatalkan. Sambung semula untuk mengesahkan akses semula."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Semak pemacu GPU klien dan bahagian belakang pemapar grafik dalam sebab terperinci."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Semak masa jalan kodek klien dan sokongan GPU; cuba kodek dan format piksel yang disokong."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Pada hos, semak paparan dipilih, kebenaran tangkapan skrin dan bahagian belakang tangkapan."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Semak masa jalan dan pemacu pengekod hos; cuba lagi dengan resolusi, kodek dan tetapan HDR yang disokong."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Semak pemacu VDD hos, topologi paparan dan pengakuan ADD/SELECT."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Bandingkan pembilang tangkapan/kod/hantar hos dengan pembilang terima klien."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Semak pembilang kehilangan paket, pemasangan bingkai dan bingkai lapuk pada klien."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Bandingkan pembilang bingkai dipasang dan dinyahkod serta periksa ralat penyahkod."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Semak pembilang bingkai dipapar, tetingkap klien dan ralat pemaparan GPU."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Semak pemilihan peranti audio, kebenaran dan ralat tangkapan/main balik."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Semak kebenaran input dan pembantu input interaktif hos."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Semak pemacu ViGEmBus hos dan hasil sambungan pengawal maya."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Berikan kebenaran yang dinamakan dalam sebab itu dalam tetapan OS, kemudian cuba lagi."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Semak bahawa fail boleh laku dan fail masa jalan yang dipasang tersedia."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Kumpulkan log proses anak dan laporan ranap; peringkat terakhir hanyalah pemerhatian."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Periksa peringkat terakhir dan pembilangnya; semak proses anak sebelum mencuba lagi."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Semak nilai tetapan, sokongan peranti dan pengakuan hos."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Semak ruang storan dan akses ke direktori keadaan AirDesk."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Semak log perkhidmatan/proses hos dan komponen permulaan yang gagal."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Peringkat tidak dilaporkan"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Pelancaran tetingkap jauh"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Pengesahan log masuk"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Carian hos"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Penemuan laluan rangkaian"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Kebenaran sesi pelayan"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Kelulusan hos"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Pengesahan identiti hos"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Sambungan UDP terus / jabat tangan selamat"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Pemulaan tetingkap jauh"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Pemulaan penyahkod video"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Pemulaan audio"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Pemulaan input"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Pemilihan paparan maya"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Paket video pertama"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Pemasangan semula bingkai video"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Bingkai dinyahkod pertama"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Pemaparan bingkai pertama"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Penstriman"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Penghantaran log memerlukan alamat API HTTPS. Semak konfigurasi pelayan."
+
+msgid "Check your sign-in and try again."
+msgstr "Semak log masuk anda dan cuba lagi."
+
+msgid "Too many reports. Please try again later."
+msgstr "Terlalu banyak laporan. Sila cuba lagi kemudian."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Muat naik terlalu besar. Tutup dialog ini dan sediakan laporan baharu."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Pelayan tidak dapat mengesahkan laporan atau versi persetujuan ini. Kemas kini apl dan cuba lagi."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Penghantaran log tidak tersedia pada pelayan ini. Cuba lagi kemudian."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Tidak dapat mengesahkan penghantaran. Semak sambungan anda dan cuba lagi. Laporan mungkin sudah diterima."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Tiada log apl ditemui. Hasilkan semula isu dan buka semula dialog ini."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Tidak dapat menyediakan log. Tutup dialog ini dan cuba lagi."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Tidak dapat membuka pelayar. Lawati {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Pastikan keterangan dalam 1,000 bait UTF-8."
+
+msgid "Logs exceed the upload limit."
+msgstr "Log melebihi had muat naik."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Data sokongan tidak dapat disimpan.\n\nAlihkan fail mudah alih ke folder biasa yang boleh ditulis, seperti Desktop, dan jalankannya semula. Jika masalah berterusan, berikan kod keluar di bawah kepada pihak sokongan."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support sudah berjalan dari folder ini.\n\nKembali ke tetingkapnya yang terbuka. Untuk memulakan semula, keluar daripada program sedia ada dari tetingkap itu sebelum menjalankannya semula."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support menghadapi ralat yang tidak dijangka.\n\nTutup tetingkap ini dan jalankan AirDesk Support semula. Jika masalah berterusan, berikan kod keluar di bawah kepada pihak sokongan."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support tidak dapat dimulakan.\n\nTutup tetingkap ini, muat turun semula fail mudah alih daripada laman web rasmi dan jalankannya. Jika masalah berterusan, berikan kod keluar di bawah kepada pihak sokongan."
+
+msgid "Exit code: {code}"
+msgstr "Kod keluar: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Sambungan ke hos telah tamat"
+
+msgid "Product feature approval is turned off."
+msgstr "Kelulusan ciri produk dimatikan."
+
+msgid "Ad · {sponsor}"
+msgstr "Iklan · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Ketahui lebih lanjut  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Iklan"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Masukkan nombor AirDesk 9 digit."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Nombor tidak ditemui atau anda tidak mempunyai kebenaran untuk menyambung."
+
+msgid "Computer not found."
+msgstr "Komputer tidak ditemui."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Hos tidak dapat menghantar video pada kadar bingkai ini; mengekalkan kadar bingkai semasa"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Hos tidak dapat menghantar video pada kadar bingkai yang diminta; menggunakan kadar bingkai lebih rendah"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Kadar bingkai ini memerlukan Pro untuk setiap pemapar; mengekalkan kadar bingkai semasa"
+
+msgid "Allow AirDesk"
+msgstr "Benarkan AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Seret AirDesk ke dalam senarai"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Lepaskan ikon pada senarai apl dalam System Settings, kemudian hidupkan suisnya."
+
+msgid "More options"
+msgstr "Lagi pilihan"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Auto memilih kodek yang disokong oleh kedua-dua peranti secara perkakasan: HEVC, kemudian AV1, kemudian H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Mati: segar semula paparan mesti sekurang-kurangnya 2x FPS strim"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Mati: video lebih besar daripada 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Mati: memerlukan video SDR 8-bit"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Mati: FPS strim mesti 30-120"
+
+msgid "Off: display clock unavailable"
+msgstr "Mati: jam paparan tidak tersedia"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "PC jauh sedang bertukar ke desktop yang dilog masuk. Menyambung semula..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Sehingga 4× FPS strim"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K atau lebih rendah · 8-bit SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Mati: video lebih besar daripada 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Menggunakan LS1 sehingga pemacu menerimanya"
+
+msgid "Not allowed on this computer:"
+msgstr "Tidak dibenarkan pada komputer ini:"
+
+msgid "keyboard and mouse"
+msgstr "papan kekunci dan tetikus"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "clipboard"
+msgstr "papan keratan"
+
+msgid "file transfer"
+msgstr "pemindahan fail"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Sesetengah item tidak dapat dipadam. Segar semula untuk melihat apa yang tinggal."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Item tidak dapat dipadam. Ia mungkin dibuka dalam program lain."
+
+msgid "This folder has too many items for this action."
+msgstr "Folder ini mempunyai terlalu banyak item untuk tindakan ini."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Kemas kini AirDesk pada hos untuk menggunakan tindakan ini."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Fail ini bukan teks dan tidak boleh diedit."
+
+msgid "This file's text encoding is not supported."
+msgstr "Pengekodan teks fail ini tidak disokong."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Fail lebih besar daripada 64 MiB tidak boleh diedit."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Sesetengah aksara tidak dapat disimpan dalam pengekodan fail ini."
+
+msgid "Choose a file."
+msgstr "Pilih fail."
+
+msgid "Deleting…"
+msgstr "Memadam…"
+
+msgid "Deleted"
+msgstr "Dipadam"
+
+msgid "Deleted {count} items"
+msgstr "{count} item dipadam"
+
+msgid "Duplicating…"
+msgstr "Menduplikasi…"
+
+msgid "Duplicated as {name}"
+msgstr "Diduplikasi sebagai {name}"
+
+msgid "Opening…"
+msgstr "Membuka…"
+
+msgid "Saving…"
+msgstr "Menyimpan…"
+
+msgid "Saved"
+msgstr "Disimpan"
+
+msgid "Another file operation is running."
+msgstr "Operasi fail lain sedang berjalan."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Baris {line}/{lines}, lajur {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Penimbal potong kosong"
+
+msgid "Nothing to undo"
+msgstr "Tiada apa untuk dibuat asal"
+
+msgid "Nothing to redo"
+msgstr "Tiada apa untuk dibuat semula"
+
+msgid "Not found"
+msgstr "Tidak ditemui"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} kejadian diganti"
+
+msgid "Enter a line number"
+msgstr "Masukkan nombor baris"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Lepaskan fail pada anak tetingkap komputer jauh untuk menghantarnya."
+
+msgid "Remote computer"
+msgstr "Komputer jauh"
+
+msgid "This computer"
+msgstr "Komputer ini"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Kebenaran pentadbir ditolak. Tetapan bangun tidak diubah."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows masih menggunakan tetapan bangun. Semak semula sebentar lagi."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Tidak dapat mengubah tetapan bangun. Cuba lagi atau dayakannya dalam Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Kebenaran pentadbir ditolak. Perkhidmatan tidak diubah."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Kebenaran ditolak. Mula semasa log masuk tidak diubah."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Tidak dapat memasang perkhidmatan AirDesk. Cuba lagi atau pasang semula AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Tidak dapat membuang perkhidmatan AirDesk. Cuba lagi."
+
+msgid "Could not change start on login."
+msgstr "Tidak dapat mengubah mula semasa log masuk."
+
+msgid "AirDesk service installed"
+msgstr "Perkhidmatan AirDesk dipasang"
+
+msgid "AirDesk service removed"
+msgstr "Perkhidmatan AirDesk dibuang"
+
+msgid "Start on login turned on"
+msgstr "Mula semasa log masuk dihidupkan"
+
+msgid "Start on login turned off"
+msgstr "Mula semasa log masuk dimatikan"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Kebenaran pentadbir Windows ditolak, jadi kemas kini tidak dipasang. AirDesk tidak akan bertanya lagi sehingga anda memilih Cuba lagi atau memulakan semula AirDesk."
+
+msgid "This computer is already online."
+msgstr "Komputer ini sudah dalam talian."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Permintaan bangun dihantar ke peranti AirDesk. Semak status komputer selepas ia dimulakan."
+
+msgid "Last device activity"
+msgstr "Aktiviti peranti terakhir"
+
+msgid "Remote boot"
+msgstr "But jauh"
+
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+msgid "{ext} file"
+msgstr "Fail {ext}"
+
+msgid "{count} items"
+msgstr "{count} item"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} fail dan {folders} folder. Jumlah saiz: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Komputer jauh menyekat akses ke folder ini. Pada Mac, benarkan AirDesk dalam System Settings → Privacy & Security → Files & Folders (atau Full Disk Access) pada komputer itu."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS menyekat akses ke folder ini. Benarkan AirDesk dalam System Settings → Privacy & Security → Files & Folders (atau Full Disk Access), kemudian segar semula."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Akses ke folder ini ditolak pada komputer ini."
+
+msgid "CCTV view"
+msgstr "Paparan CCTV"
+
+msgid "Exit CCTV view"
+msgstr "Keluar paparan CCTV"
+
+msgid "{count} computers"
+msgstr "{count} komputer"
+
+msgid "USB sharing service unavailable."
+msgstr "Perkhidmatan perkongsian USB tidak tersedia."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Semak pengeksport USB/IP pada PC ini."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Tiada peranti USB dikongsi pada PC ini."
+
+msgid "Share a device, then search again."
+msgstr "Kongsi peranti, kemudian cari semula."
+
+msgid "Shared on this PC"
+msgstr "Dikongsi pada PC ini"
+
+msgid "Shared on the remote PC"
+msgstr "Dikongsi pada PC jauh"
+
+msgid "Send to remote"
+msgstr "Hantar ke jauh"
+
+msgid "Use on this PC"
+msgstr "Guna pada PC ini"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Penerimaan USB jauh tidak tersedia."
+
+msgid "Searching the remote PC…"
+msgstr "Mencari PC jauh…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Perkongsian USB jauh tidak tersedia."
+
+msgid "Search to check the remote PC."
+msgstr "Cari untuk menyemak PC jauh."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Tiada peranti USB dikongsi pada PC jauh."
+
+msgid "Other USB devices on this PC"
+msgstr "Peranti USB lain pada PC ini"
+
+msgid "This PC"
+msgstr "PC ini"
+
+msgid "Remote PC"
+msgstr "PC Jauh"
+
+msgid "Searching this PC…"
+msgstr "Mencari PC ini…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Peranti USB lain pada PC jauh"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Buka kunci desktop Windows pada PC jauh."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB jauh memerlukan kebenaran input dan pemindahan fail."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "PC jauh tidak menyokong penemuan peranti USB."
+
+msgid "Remote USB search timed out."
+msgstr "Carian USB jauh tamat masa."
+
+msgid "Remote USB search failed."
+msgstr "Carian USB jauh gagal."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Peranti tersambung memerlukan AirDesk yang lebih baharu pada PC jauh."
+
+msgid "Share a device locally to send it."
+msgstr "Kongsi peranti secara setempat untuk menghantarnya."
+
+msgid "{count} more USB devices"
+msgstr "{count} lagi peranti USB"
+
+msgid "USB devices"
+msgstr "Peranti USB"
+
+msgid "USB device"
+msgstr "Peranti USB"
+
+msgid "Refresh"
+msgstr "Segar semula"
+
+msgid "Forwarding"
+msgstr "Memajukan"
+
+msgid "Release device"
+msgstr "Lepaskan peranti"
+
+msgid "This PC → Remote PC"
+msgstr "PC ini → PC Jauh"
+
+msgid "Remote PC → This PC"
+msgstr "PC Jauh → PC ini"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Segar semula untuk menyemak peranti USB pada PC ini."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Segar semula untuk menyemak peranti USB pada PC jauh."
+
+msgid "Share a device, then refresh."
+msgstr "Kongsi peranti, kemudian segar semula."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Jika tiada, pasang USB/IP pada PC ini."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Jika tiada, pasang USB/IP pada PC jauh."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Tetapan → Pengehosan → Pasang USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Pada PC ini, semak USB/IP dalam Tetapan → Pengehosan untuk mendayakan perkongsian sementara."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "PC penerima memerlukan USB/IP."
+
+msgid "Share and send"
+msgstr "Kongsi dan hantar"
+
+msgid "Not shared"
+msgstr "Tidak dikongsi"
+
+msgid "Preparing USB device…"
+msgstr "Menyediakan peranti USB…"
+
+msgid "Reconnect this session"
+msgstr "Sambung semula sesi ini"
+
+msgid "Reconnecting"
+msgstr "Menyambung semula"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Minta pemilik berkongsi pada PC jauh."
+
+msgid "USB permissions required."
+msgstr "Kebenaran USB diperlukan."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Input, papan kekunci, tetikus dan pemindahan fail"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Send as mic"
+msgstr "Hantar sebagai mikrofon"
+
+msgid "The whole USB device moves."
+msgstr "Seluruh peranti USB berpindah."
+
+msgid "Sets the remote default input."
+msgstr "Menetapkan input lalai jauh."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "Mikrofon USB disambungkan sebagai input lalai jauh."
+
+msgid "Share microphone"
+msgstr "Kongsi mikrofon"
+
+msgid "Stop sharing microphone"
+msgstr "Henti berkongsi mikrofon"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Berkongsi mikrofon ini dengan PC jauh."
+
+msgid "Microphone sharing stopped."
+msgstr "Perkongsian mikrofon dihentikan."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Semak penerimaan mikrofon pada hos. Windows memerlukan AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Kemas kini AirDesk pada hos untuk berkongsi mikrofon anda."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Perkongsian mikrofon memerlukan kebenaran audio."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Semak mikrofon anda dan kebenaran privasinya."
+
+msgid "Checking the remote microphone…"
+msgstr "Menyemak mikrofon jauh…"
+
+msgid "Host microphone unavailable"
+msgstr "Mikrofon hos tidak tersedia"
+
+msgid "Host microphone ready"
+msgstr "Mikrofon hos sedia"
+
+msgid "USB audio"
+msgstr "Audio USB"
+
+msgid "USB/IP setup required"
+msgstr "Persediaan USB/IP diperlukan"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Pilih peranti untuk menyediakan USB/IP pada PC ini."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Sediakan USB/IP dan kongsi peranti ini?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk akan membuka persediaan USB/IP dengan kelulusan pentadbir, kemudian berkongsi peranti ini. Persediaan mungkin memulakan semula hab USB dan menukar perkhidmatan perkongsian supaya bermula atas permintaan."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Semua fungsi audio berpindah bersama. Jika mikrofon tidak dipilih secara automatik, pilihnya dalam Sound → Input pada PC jauh."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Perkongsian USB tamat apabila sesi ini diputuskan. Peranti tidak tersedia secara setempat semasa digunakan dari jauh."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "Audio USB tersambung. Pilih mikrofon dalam Sound → Input pada PC jauh."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk tidak dapat mengesahkan usbipd-win 5.3.0. Semak versi, tandatangan dan folder pemasangannya."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Mulakan semula Windows untuk menyelesaikan persediaan USB/IP."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control menyekat persediaan USB/IP. Hubungi pentadbir anda."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "Persediaan USB/IP gagal. Semak USB/IP dalam Tetapan → Pengehosan."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Perkongsian USB sementara masih dimatikan. Tutup sambungan USB/IP lain dan semak tetapan perkhidmatan serta tembok api."
+
+msgid "Device"
+msgstr "Peranti"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Peranti ini akan kekal dikongsi selepas sesi tamat. Komputer lain yang boleh mencapai perkhidmatan USB/IP juga mungkin mengaksesnya. Peranti tidak tersedia secara setempat semasa digunakan dari jauh."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Untuk berhenti berkongsi, sahkan ID bas dengan usbipd list dan jalankan arahan ini sebagai pentadbir:"
+
+msgid "USB sharing was cancelled."
+msgstr "Perkongsian USB dibatalkan."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "Peranti USB berubah. Segar semula senarai dan cuba lagi."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "Perkongsian USB gagal. Semak perkhidmatan USB/IP dan segar semula senarai."
+
+msgid "This USB device is already in use"
+msgstr "Peranti USB ini sudah digunakan"
+
+msgid "The host USB connection limit was reached"
+msgstr "Had sambungan USB hos telah dicapai"
+
+msgid "This USB session is already open"
+msgstr "Sesi USB ini sudah terbuka"
+
+msgid "The USB device check timed out"
+msgstr "Pemeriksaan peranti USB tamat masa"
+
+msgid "USB/IP device check could not start"
+msgstr "Pemeriksaan peranti USB/IP tidak dapat dimulakan"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Semak USB/IP pada PC penerima dan segar semula senarai."
+
+msgid "USB device connection stopped"
+msgstr "Sambungan peranti USB dihentikan"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Tidak dapat menyambung semula peranti USB. Segar semula senarai dan cuba lagi."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · Permintaan perkongsian USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Semak permintaan dalam tetingkap utama AirDesk."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Persediaan mikrofon diperlukan"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Pasang pemacu USB/IP dari tetingkap utama AirDesk untuk menerima audio mikrofon."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Pemacu penerimaan USB/IP tiada"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Buka tetingkap utama AirDesk dan pasang pemacu untuk menerima peranti USB."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · Perkongsian USB"
+
+msgid "The USB share request was not approved."
+msgstr "Permintaan perkongsian USB tidak diluluskan."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Tidak dapat menyambungkan peranti USB jauh. Semak menu USB dalam AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Sambungan peranti USB diminta"
+
+msgid "USB device disconnected"
+msgstr "Peranti USB diputuskan"
+
+msgid "USB device connected"
+msgstr "Peranti USB disambungkan"
+
+msgid "USB device connection timed out"
+msgstr "Sambungan peranti USB tamat masa"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Putuskan peranti USB sedia ada untuk menyambungkan yang lain"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Cari semula; peranti USB ini tidak lagi dikongsi di bawah ID itu"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP memerlukan keahlian Pro dan kebenaran papan kekunci, tetikus serta pemindahan fail yang didayakan"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "Eksport USB/IP memerlukan desktop Windows yang aktif"
+
+msgid "USB/IP export is no longer available"
+msgstr "Eksport USB/IP tidak lagi tersedia"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP belum sedia"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Peranti USB ini sudah tersambung atau sedang menyambung"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Tunggu peranti USB sebelumnya selesai diputuskan"
+
+msgid "Administrator permission was declined."
+msgstr "Kebenaran pentadbir ditolak."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Tidak dapat mengenal pasti PC penerima."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Perkongsian mungkin masih didayakan. Semak senarai peranti USB."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Pemajuan dibatalkan. Semak sama ada perkongsian USB masih didayakan."
+
+msgid "Remote volume"
+msgstr "Kelantangan jauh"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Tatal ke atas"
+
+msgid "Scroll down"
+msgstr "Tatal ke bawah"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Show"
+msgstr "Tunjukkan"
+
+msgid "Absolute mouse mode"
+msgstr "Mod tetikus mutlak"
+
+msgid "Automatic"
+msgstr "Automatik"
+
+msgid "Exit fullscreen"
+msgstr "Keluar skrin penuh"
+
+msgid "Hide log"
+msgstr "Sembunyikan log"
+
+msgid "Hide toolbar"
+msgstr "Sembunyikan bar alat"
+
+msgid "Keyboard and navigation"
+msgstr "Papan kekunci dan navigasi"
+
+msgid "Next"
+msgstr "Seterusnya"
+
+msgid "Previous"
+msgstr "Sebelumnya"
+
+msgid "Recent apps"
+msgstr "Apl terkini"
+
+msgid "Refresh Android screen"
+msgstr "Segar semula skrin Android"
+
+msgid "Show all windows"
+msgstr "Tunjukkan semua tetingkap"
+
+msgid "Source size"
+msgstr "Saiz sumber"
+
+msgid "Stream resolution"
+msgstr "Resolusi strim"
+
+msgid "Host video total"
+msgstr "Jumlah video hos"
+
+msgid "Host capture"
+msgstr "Tangkapan hos"
+
+msgid "Host encode"
+msgstr "Pengekodan hos"
+
+msgid "Host video frame time"
+msgstr "Masa bingkai video hos"
+
+msgid "Client video total"
+msgstr "Jumlah video klien"
+
+msgid "Client decode"
+msgstr "Penyahkodan klien"
+
+msgid "Client video frame time"
+msgstr "Masa bingkai video klien"
+
+msgid "Network latency"
+msgstr "Kependaman rangkaian"
+
+msgid "Host audio total"
+msgstr "Jumlah audio hos"
+
+msgid "Host audio encode"
+msgstr "Pengekodan audio hos"
+
+msgid "Host audio frame time"
+msgstr "Masa bingkai audio hos"
+
+msgid "Client audio total"
+msgstr "Jumlah audio klien"
+
+msgid "Client audio decode"
+msgstr "Penyahkodan audio klien"
+
+msgid "Client audio frame time"
+msgstr "Masa bingkai audio klien"
+
+msgid "AirDesk packet metrics"
+msgstr "Metrik paket AirDesk"
+
+msgid "Request PDF printing"
+msgstr "Minta pencetakan PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Pilih PDF untuk dicetak pada {host}"
+
+msgid "Send to remote printer"
+msgstr "Hantar ke pencetak jauh"
+
+msgid "PDF documents"
+msgstr "Dokumen PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF tidak sah atau telah berubah. Pilih PDF setempat sehingga 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "Kerja cetak PDF sudah sedang berjalan."
+
+msgid "Could not open the PDF chooser."
+msgstr "Tidak dapat membuka pemilih PDF."
+
+msgid "PDF print request queued."
+msgstr "Permintaan cetak PDF dalam baris gilir."
+
+msgid "PDF print request failed."
+msgstr "Permintaan cetak PDF gagal."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Pencetakan jauh tidak tersedia untuk sesi ini."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF Jauh"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF dihantar ke portal cetak hos."
+
+msgid "Printing was cancelled on the host."
+msgstr "Pencetakan dibatalkan pada hos."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "Penghantaran cetak PDF belum disahkan. Semak baris cetak hos sebelum mencuba lagi."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF diserahkan kepada pengendali cetak hos."
+
+msgid "No PDF was selected."
+msgstr "Tiada PDF dipilih."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF disimpan pada hos. Pencetakan tidak bermula."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Tangkapan skrin disimpan: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Tangkapan skrin gagal: tidak dapat menangkap bingkai semasa"
+
+msgid "Could not save the screenshot."
+msgstr "Tidak dapat menyimpan tangkapan skrin."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Tidak dapat mengesahkan tangkapan skrin yang disimpan."
+
+msgid "Could not save the screenshot details."
+msgstr "Tidak dapat menyimpan butiran tangkapan skrin."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Tidak dapat menyalin tangkapan skrin ke papan keratan."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Tangkapan skrin disalin ke papan keratan"
+
+msgid "Could not open the captures folder."
+msgstr "Tidak dapat membuka folder tangkapan."
+
+msgid "Captures folder opened"
+msgstr "Folder tangkapan dibuka"
+
+msgid "Recording started: {folder}"
+msgstr "Rakaman dimulakan: {folder}"
+
+msgid "Recording stopped"
+msgstr "Rakaman dihentikan"
+
+msgid "Recording disabled by host policy"
+msgstr "Rakaman dilumpuhkan oleh dasar hos"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Rakaman dihentikan: peruntukan cakera dilampaui"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Rakaman dihentikan: tidak dapat menyimpan bingkai"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Rakaman dihentikan: tidak dapat menulis fail video"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Input jauh tidak tersedia. Semak akses akaun ini ke /dev/uinput. AirDesk mencuba lagi setiap 5 saat."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Input jauh tidak tersedia. Semak bahawa modul uinput dimuatkan. AirDesk mencuba lagi setiap 5 saat."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Input jauh tidak tersedia. Semak akses ke paparan X11. AirDesk mencuba lagi setiap 5 saat."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Input jauh tidak tersedia. AirDesk mencuba lagi setiap 5 saat."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Kaedah input jauh ini tidak tersedia. Semak tetapan input dan binaan yang dipasang."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Tidak dapat menghantar lepasan ini: pilih sehingga 256 fail dengan laluan yang sah."
+
+msgid "Unable to read the dropped file path."
+msgstr "Tidak dapat membaca laluan fail yang dilepaskan."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "sesi desktop Pro yang tersambung diperlukan untuk gambaran keseluruhan monitor"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "hos belum mengesahkan keupayaan gambaran keseluruhan monitor"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Saiz sumber gambaran keseluruhan monitor tidak tersedia"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Tunggu gambaran keseluruhan monitor sebelumnya memulihkan strimnya"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Tunggu perubahan paparan semasa sebelum membuka gambaran keseluruhan monitor"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Pemulihan strim gambaran keseluruhan monitor tamat masa; tetapan yang disimpan dikekalkan"
+
+msgid "Monitor overview source request timed out"
+msgstr "Permintaan sumber gambaran keseluruhan monitor tamat masa"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Pemulihan strim gambaran keseluruhan monitor gagal: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Gambaran keseluruhan monitor tidak dapat memulihkan strim; tetapan yang disimpan dikekalkan"
+
+msgid "Monitor overview window is not ready"
+msgstr "Tetingkap gambaran keseluruhan monitor belum sedia"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Tunggu bingkai video pertama sebelum membuka gambaran keseluruhan monitor"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Input gambaran keseluruhan monitor tidak dapat dimulakan"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Strim gambaran keseluruhan monitor gagal: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Gambaran keseluruhan monitor menunggu hos memulihkan strim"
+
+msgid "No video"
+msgstr "Tiada video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Perkongsian skrin tidak diluluskan. Putuskan semua sesi jauh, kemudian sambung semula dan benarkan perkongsian pada komputer ini."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Perkongsian skrin tamat. Putuskan semua sesi jauh dan sambung semula untuk meminta perkongsian lagi."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Permintaan perkongsian skrin tamat masa. Putuskan semua sesi jauh dan sambung semula untuk mencuba lagi."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Perkongsian tetingkap tidak tersedia. Semak bahawa desktop anda menyokong perkongsian satu tetingkap."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Perkongsian skrin tidak tersedia. Semak perkhidmatan perkongsian desktop, kemudian putuskan semua sesi jauh dan sambung semula."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Disimpan ke Downloads/AirDesk. Papan keratan tidak berubah."
+
+msgid "Client GPU display"
+msgstr "Paparan GPU klien"
+
+msgid "Current / limit"
+msgstr "Semasa / had"
+
+msgid "Pending data"
+msgstr "Data menunggu"
+
+msgid "In flight"
+msgstr "Dalam penghantaran"
+
+msgid "Packet loss"
+msgstr "Kehilangan paket"
+
+msgid "Sent / received"
+msgstr "Dihantar / diterima"
+
+msgid "Save logs here"
+msgstr "Simpan log di sini"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Tidak dapat menyimpan log. Pilih folder peribadi yang anda miliki."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "PDF telah tiba dari komputer jauh."
+
+msgid "Print on this computer…"
+msgstr "Cetak pada komputer ini…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF dihantar ke portal cetak setempat."
+
+msgid "Local printing was cancelled."
+msgstr "Pencetakan setempat dibatalkan."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Penghantaran cetak belum disahkan. Semak baris cetak setempat sebelum mencuba lagi."
+
+msgid "USB forwarding unavailable"
+msgstr "Pemajuan USB tidak tersedia"
+
+msgid "USB list unavailable"
+msgstr "Senarai USB tidak tersedia"
+
+msgid "No local USB devices"
+msgstr "Tiada peranti USB setempat"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Tetapan → USB/IP → Pasang USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Pada PC ini, buka Tetapan → USB/IP untuk mendayakan perkongsian sementara."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "Persediaan USB/IP gagal. Semak status dalam Tetapan → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Tidak dapat mengesahkan penghantaran"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Semak Downloads/AirDesk pada PC jauh sebelum menghantar semula."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Skrin"
+
+msgid "Screen"
+msgstr "Skrin"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "D"
+
+msgid "Front"
+msgstr "Depan"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "B"
+
+msgid "Rear"
+msgstr "Belakang"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Refresh video"
+msgstr "Segar semula video"
+
+msgid "View only"
+msgstr "Lihat sahaja"
+
+msgid "Select a text field before typing."
+msgstr "Pilih medan teks sebelum menaip."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Teks dihantar apabila disahkan pada Mac anda."
+
+msgid "Two-way transfer limit"
+msgstr "Had pemindahan dua hala"
+
+msgid "File transfer limit"
+msgstr "Had pemindahan fail"
+
+msgid "Remote printing for this session"
+msgstr "Pencetakan jauh untuk sesi ini"
+
+msgid "Allow automatic local printing"
+msgstr "Benarkan pencetakan setempat automatik"
+
+msgid "Video source"
+msgstr "Sumber video"
+
+msgid "Front camera"
+msgstr "Kamera depan"
+
+msgid "Rear camera"
+msgstr "Kamera belakang"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Input jauh dijeda. Kembali ke desktop Windows pada hos."
+
+msgid "The Windows desktop is active again."
+msgstr "Desktop Windows aktif semula."
+
+msgid "The stream resolution change got no response."
+msgstr "Perubahan resolusi strim tidak mendapat respons."
+
+msgid "Could not change the stream resolution."
+msgstr "Tidak dapat menukar resolusi strim."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Mod tetikus alat kawalan permainan dihidupkan"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Mod tetikus alat kawalan permainan dimatikan"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Tidak dapat menukar video. Semak kebenaran dan ketersediaan kamera telefon."
+
+msgid "Reboot PC"
+msgstr "But semula PC"
+
+msgid "Restart remote PC"
+msgstr "Mulakan semula PC jauh"
+
+msgid "Running tasks will be closed."
+msgstr "Tugasan yang sedang berjalan akan ditutup."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Masa penggunaan terus dikira semasa dimulakan semula."
+
+msgid "Restart and reconnect"
+msgstr "Mulakan semula dan sambung semula"
+
+msgid "Re:PC remote screen"
+msgstr "Skrin jauh Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Benarkan pengguna jauh menjalankan arahan pentadbir untuk sesi ini?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Klik Benarkan pada PC ini atau tekan F8 pada papan kekuncinya. Windows akan meminta kelulusan pentadbir."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Jika ia terus gagal, salah satu rangkaian mungkin tidak membenarkan sambungan terus: cuba rangkaian lain seperti hotspot telefon, atau hidupkan IPv6 atau UPnP pada penghala."

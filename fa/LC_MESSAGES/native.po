@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "در حال تأیید اعمال"
+
+msgid "10-bit applied"
+msgstr "10 بیتی اعمال شد"
+
+msgid "Update the host app to use 10-bit."
+msgstr "برای استفاده از 10 بیت، برنامه میزبان را به‌روزرسانی کنید."
+
+msgid "Checking both devices"
+msgstr "در حال بررسی هر دو دستگاه"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "ابتدا HEVC · 4:2:0 · SDR را انتخاب کنید."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "این دستگاه نمی‌تواند 10 بیت را رمزگشایی/خروجی کند"
+
+msgid "Host cannot encode 10-bit"
+msgstr "میزبان نمی‌تواند 10 بیت رمزگذاری کند"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "10 بیت در این اتصال در دسترس نیست."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 بیت اعمال نشد · برای تلاش دوباره انتخاب کنید."
+
+msgid "Current output: 8-bit"
+msgstr "خروجی فعلی: 8 بیتی"
+
+msgid "Waiting for video output"
+msgstr "در انتظار خروجی ویدیو"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Waiting"
+msgstr "در انتظار"
+
+msgid "Experimental"
+msgstr "آزمایشی"
+
+msgid "Upscaling"
+msgstr "ارتقای وضوح"
+
+msgid "Only when window > video size"
+msgstr "فقط وقتی پنجره از اندازه ویدیو بزرگ‌تر است"
+
+msgid "Frame interpolation"
+msgstr "درون‌یابی فریم"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "نرخ نوسازی نمایشگر باید از FPS پخش بیشتر باشد"
+
+msgid "Up to 2× stream FPS"
+msgstr "تا ۲ برابر FPS پخش"
+
+msgid "Needs a 30+ FPS source"
+msgstr "به منبع 30 FPS یا بیشتر نیاز دارد"
+
+msgid "Waits on a mostly static screen"
+msgstr "در صفحه عمدتاً ثابت صبر می‌کند"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p یا کمتر · SDR هشت‌بیتی"
+
+msgid "May add display latency."
+msgstr "ممکن است تأخیر نمایش اضافه کند."
+
+msgid "Color format"
+msgstr "قالب رنگ"
+
+msgid "Unavailable"
+msgstr "در دسترس نیست"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 به پشتیبانی سخت‌افزاری در هر دو طرف نیاز دارد."
+
+msgid "Color depth"
+msgstr "عمق رنگ"
+
+msgid "8-bit color"
+msgstr "رنگ 8 بیتی"
+
+msgid "10-bit color (SDR)"
+msgstr "رنگ 10 بیتی (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "این نمایشگر نتوانست قالب رنگ دلخواه شما را استفاده کند. به 8 بیتی 4:2:0 تغییر کرد."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "این نمایشگر با 8 بیتی 4:2:0 پخش می‌شود."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "رفتن به این نمایشگر با 8 بیتی 4:2:0 ممکن نشد."
+
+msgid "Could not switch to this display."
+msgstr "رفتن به این نمایشگر ممکن نشد."
+
+msgid "Pending"
+msgstr "در انتظار"
+
+msgid "Applied"
+msgstr "اعمال شد"
+
+msgid "Requested"
+msgstr "درخواست شد"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "هر دو دستگاه · فقط HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "پیش از تغییر کدک یا 4:4:4، حالت 8 بیتی را انتخاب کنید."
+
+msgid "Receive clipboard files"
+msgstr "دریافت فایل‌های کلیپ‌بورد"
+
+msgid "Connected team members"
+msgstr "اعضای تیم متصل"
+
+msgid "This connection has no team context"
+msgstr "این اتصال زمینه تیمی ندارد"
+
+msgid "No other team members are connected"
+msgstr "عضو دیگری از تیم متصل نیست"
+
+msgid " · Overview"
+msgstr " · نمای کلی"
+
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "Auto"
+msgstr "خودکار"
+
+msgid "Fit"
+msgstr "متناسب"
+
+msgid "Fit to view"
+msgstr "متناسب با نما"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Close overview"
+msgstr "بستن نمای کلی"
+
+msgid "Display"
+msgstr "نمایشگر"
+
+msgid " · Waiting"
+msgstr " · در انتظار"
+
+msgid " · View only"
+msgstr " · فقط مشاهده"
+
+msgid " · Active"
+msgstr " · فعال"
+
+msgid "Focus  ↗"
+msgstr "نمای تکی  ↗"
+
+msgid "Mute remote audio"
+msgstr "بی‌صدا کردن صدای راه دور"
+
+msgid "Unmute remote audio"
+msgstr "روشن کردن صدای راه دور"
+
+msgid "Hide stats"
+msgstr "پنهان کردن آمار"
+
+msgid "Native resolution"
+msgstr "وضوح بومی"
+
+msgid "Resolution"
+msgstr "وضوح"
+
+msgid "Frame rate"
+msgstr "نرخ فریم"
+
+msgid "Displays"
+msgstr "نمایشگرها"
+
+msgid " online"
+msgstr " آنلاین"
+
+msgid "Switch here · new window on the right"
+msgstr "رفتن اینجا · پنجره جدید در راست"
+
+msgid "Select a display in this window."
+msgstr "در این پنجره یک نمایشگر انتخاب کنید."
+
+msgid "Monitor overview"
+msgstr "نمای کلی نمایشگرها"
+
+msgid "Add virtual display"
+msgstr "افزودن نمایشگر مجازی"
+
+msgid "Add only"
+msgstr "فقط افزودن"
+
+msgid "Add VDD in new window"
+msgstr "افزودن VDD در پنجره جدید"
+
+msgid "New window"
+msgstr "پنجره جدید"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "شناسه نمایشگر مجازی افزوده‌شده توسط این اتصال را انتخاب کنید."
+
+msgid "Remove virtual display"
+msgstr "حذف نمایشگر مجازی"
+
+msgid "Refresh displays"
+msgstr "تازه‌سازی نمایشگرها"
+
+msgid "Extra display windows are available with Pro."
+msgstr "پنجره‌های نمایشگر اضافی در Pro در دسترس‌اند."
+
+msgid "Organization & contract"
+msgstr "سازمان و قرارداد"
+
+msgid "Devices & team"
+msgstr "دستگاه‌ها و تیم"
+
+msgid "My account"
+msgstr "حساب من"
+
+msgid "Find USB devices"
+msgstr "یافتن دستگاه‌های USB"
+
+msgid "Exported on this PC"
+msgstr "برون‌سپاری‌شده از این رایانه"
+
+msgid "Not available yet"
+msgstr "هنوز در دسترس نیست"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Connecting"
+msgstr "در حال اتصال"
+
+msgid "Connect"
+msgstr "اتصال"
+
+msgid "Disconnect USB device"
+msgstr "قطع دستگاه USB"
+
+msgid "Organization"
+msgstr "فضای کار سازمان"
+
+msgid "My computers"
+msgstr "رایانه‌های من"
+
+msgid "Team computers · members · roles"
+msgstr "رایانه‌های تیم · اعضا · نقش‌ها"
+
+msgid "Seats · plan · billing"
+msgstr "صندلی‌ها · طرح · صورتحساب"
+
+msgid "Plan & billing"
+msgstr "طرح و صورتحساب"
+
+msgid "Available with Pro"
+msgstr "در Pro در دسترس است"
+
+msgid "Multiple display windows"
+msgstr "چند پنجره نمایشگر"
+
+msgid "4:4:4 color"
+msgstr "رنگ 4:4:4"
+
+msgid "Screen recording"
+msgstr "ضبط صفحه"
+
+msgid "Explore Pro"
+msgstr "آشنایی با Pro"
+
+msgid "Available with Teams"
+msgstr "در Teams در دسترس است"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · مدیریت تیم"
+
+msgid "Contract support"
+msgstr "پشتیبانی قراردادی"
+
+msgid "Deployment & support"
+msgstr "استقرار و پشتیبانی"
+
+msgid "Support is subject to your contract."
+msgstr "پشتیبانی تابع قرارداد شماست."
+
+msgid "Send shortcut"
+msgstr "ارسال میانبر"
+
+msgid "Task Manager"
+msgstr "مدیر وظایف"
+
+msgid "More tools"
+msgstr "ابزارهای بیشتر"
+
+msgid "Show log"
+msgstr "نمایش گزارش"
+
+msgid "Open captures folder"
+msgstr "باز کردن پوشه ضبط‌ها"
+
+msgid "Video codec"
+msgstr "کدک ویدیو"
+
+msgid "Statistics fields"
+msgstr "موارد آمار"
+
+msgid "On"
+msgstr "روشن"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "Quick settings"
+msgstr "تنظیمات سریع"
+
+msgid "2× interpolated"
+msgstr "درون‌یابی 2×"
+
+msgid "Custom"
+msgstr "سفارشی"
+
+msgid "Native sends the display's original pixels."
+msgstr "حالت بومی پیکسل‌های اصلی نمایشگر را می‌فرستد."
+
+msgid "Bitrate limit"
+msgstr "سقف نرخ بیت"
+
+msgid "Clipboard transfer rate"
+msgstr "سرعت انتقال کلیپ‌بورد"
+
+msgid "Video quality"
+msgstr "کیفیت تصویر"
+
+msgid "Bitrate"
+msgstr "نرخ بیت"
+
+msgid "Input & audio"
+msgstr "ورودی و صدا"
+
+msgid "Mouse mode"
+msgstr "حالت ماوس"
+
+msgid "Absolute"
+msgstr "مطلق"
+
+msgid "Relative"
+msgstr "نسبی"
+
+msgid "Muted"
+msgstr "بی‌صدا"
+
+msgid "Open"
+msgstr "باز کردن"
+
+msgid "Privacy mode"
+msgstr "حالت حریم خصوصی"
+
+msgid "Hide host screen · local input allowed"
+msgstr "پنهان کردن صفحه میزبان · ورودی محلی مجاز"
+
+msgid "Hide host screen · block local input"
+msgstr "پنهان کردن صفحه میزبان · مسدود کردن ورودی محلی"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "رهاسازی محلی: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "اشتراک فایل کلیپ‌بورد"
+
+msgid "Send clipboard files"
+msgstr "ارسال فایل‌های کلیپ‌بورد"
+
+msgid "File transfer list"
+msgstr "فهرست انتقال فایل"
+
+msgid "File transfer rate"
+msgstr "سرعت انتقال فایل"
+
+msgid "Capture & statistics"
+msgstr "تصویربرداری و آمار"
+
+msgid "Stop recording"
+msgstr "توقف ضبط"
+
+msgid "Record screen"
+msgstr "ضبط صفحه"
+
+msgid "Copy screen"
+msgstr "کپی صفحه"
+
+msgid "Capture screen"
+msgstr "گرفتن تصویر صفحه"
+
+msgid "Hide statistics"
+msgstr "پنهان کردن آمار"
+
+msgid "Show statistics"
+msgstr "نمایش آمار"
+
+msgid "More tools · statistics fields"
+msgstr "ابزارهای بیشتر · موارد آمار"
+
+msgid "Fullscreen"
+msgstr "تمام‌صفحه"
+
+msgid "Disconnect"
+msgstr "قطع اتصال"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "خاموش"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "برای وضوح بالاتر از 1080p، نرخ فریم بالاتر از 60 FPS و 4:4:4 عضویت Pro لازم است"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "مرورگر باز نشد. دکمه بررسی امنیتی را دوباره امتحان کنید."
+
+msgid "Could not open browser. URL: "
+msgstr "مرورگر باز نشد. URL: "
+
+msgid "Connected computer"
+msgstr "رایانه متصل"
+
+msgid "Terminal"
+msgstr "ترمینال"
+
+msgid "File explorer"
+msgstr "مرورگر فایل"
+
+msgid "Remote automation"
+msgstr "خودکارسازی راه دور"
+
+msgid "Remote tools"
+msgstr "ابزارهای راه دور"
+
+msgid "Default display"
+msgstr "نمایشگر پیش‌فرض"
+
+msgid "Display "
+msgstr "نمایشگر "
+
+msgid " · Connected"
+msgstr " · متصل"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "در انتظار ثبت این رایانه توسط سرویس میزبان Windows."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "تنظیم اشتراک این رایانه ذخیره نشد."
+
+msgid "Could not save debug mode."
+msgstr "حالت اشکال‌زدایی ذخیره نشد."
+
+msgid "Could not save the app language. Please try again."
+msgstr "زبان برنامه ذخیره نشد. دوباره امتحان کنید."
+
+msgid "Auto (account)"
+msgstr "خودکار (حساب)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "میانبرهای میزبان در دسترس نیستند. برای پایان دادن به اتصال‌های راه دور ورودی از «توقف اشتراک‌گذاری» استفاده کنید."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "میانبرهای میزبان در دسترس نیستند. ترکیب کلید دیگری امتحان کنید یا مجوزهای سیستم را بررسی کنید."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "دریافت میانبر آغاز نشد. دوباره امتحان کنید."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "یک انتقال فایل از قبل در حال انجام است. پس از پایان آن دوباره امتحان کنید."
+
+msgid "Failed stage: "
+msgstr "مرحله ناموفق: "
+
+msgid "Reason: "
+msgstr "دلیل: "
+
+msgid "The process did not report a detailed reason."
+msgstr "پردازه دلیل دقیقی گزارش نکرد."
+
+msgid "Next step: "
+msgstr "گام بعدی: "
+
+msgid "Error code: "
+msgstr "کد خطا: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "این رایانه پس از ۳۰ روز بدون استفاده خروجی از راه دور، در حالت فقط میزبان است. برای اتصال به رایانه‌های دیگر، اینجا دوباره وارد شوید. اتصال‌های ورودی همچنان در دسترس‌اند."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "پوشه ضبط‌ها باز نشد: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "تنظیمات راه دور نامعتبر است"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "تغییر تنظیمات به برخی پنجره‌های راه دور ارسال نشد"
+
+msgid "Remote window settings match: {counts}"
+msgstr "تنظیمات پنجره‌های راه دور مطابقت دارد: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "تنظیمات پنجره‌های راه دور رد شد: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "اعمال نرخ بیت پنجره‌های راه دور تأیید نشد: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "میزبان سقف نرخ بیت دیگری اعمال کرد: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "در حال تأیید تنظیمات پنجره‌های راه دور: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "تنظیمات پنجره‌های راه دور مطابقت دارد: {counts} — پنجره‌های نامطابق در انتظارند، رد شده‌اند یا باید دوباره متصل شوند. هر نوار ابزار مقادیر فعلی خود را نشان می‌دهد"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "اتصال دو نمایشگر در طرح‌های Pro یا بالاتر در دسترس است"
+
+msgid "Could not read network adapters."
+msgstr "آداپتورهای شبکه خوانده نشدند."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "مجوز مدیر سیستم لازم است. «اجازه دادن» را دوباره امتحان کنید."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "راه‌اندازی از راه دور آماده است · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "شاید لازم باشد Wake on LAN / بیدارسازی PCIe در BIOS/UEFI هم فعال شود."
+
+msgid "Install link sent to your account email."
+msgstr "پیوند نصب به ایمیل حساب شما ارسال شد."
+
+msgid "Could not send the install link. Try again later."
+msgstr "پیوند نصب ارسال نشد. بعداً دوباره امتحان کنید."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "انتخاب شما ذخیره نشد. گزارش‌دهی فعال نشد. دوباره امتحان کنید."
+
+msgid "Could not open browser: {url}"
+msgstr "مرورگر باز نشد: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "برای استفاده از میانبرهای میزبان، در تنظیمات macOS به AirDesk دسترسی Accessibility بدهید."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "میانبرهای میزبان در macOS از کلیدهای تابعی F1 تا F20 پشتیبانی می‌کنند."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "میانبرهای میزبان ثبت نشدند. مجوزهای سیستم‌عامل را بررسی و دوباره امتحان کنید."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "این میانبر در حال استفاده است. ترکیب کلید دیگری انتخاب کنید."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "سیستم‌عامل این میانبر را رزرو کرده است. ترکیب کلید دیگری انتخاب کنید."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "تنظیمات میانبر ذخیره نشد. دوباره امتحان کنید."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "همراه کلید، Ctrl، ‏Alt یا Meta را هم بگنجانید."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "این میانبر اعمال نشد. ترکیب کلید دیگری انتخاب کنید."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "پاک‌سازی صفحه قبلی گیر کرده است. اتصال‌های صفحه جدید موقتاً در دسترس نیستند؛ نشست‌های ورودی و ترمینال همچنان در دسترس‌اند."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "این کار انجام نشد. اتصال و مجوزهای سیستم را بررسی و دوباره امتحان کنید."
+
+msgid "Authenticated user"
+msgstr "کاربر احراز هویت‌شده"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · اتصال راه دور"
+
+msgid "AirDesk remote access has started."
+msgstr "دسترسی راه دور AirDesk آغاز شد."
+
+msgid "A remote connection has started."
+msgstr "یک اتصال راه دور آغاز شد."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "برای پایان دادن به همه اتصال‌های راه دور، در این رایانه {shortcut} را فشار دهید."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "رایانه: {computer}\nکاربر: {account}"
+
+msgid "Dismiss"
+msgstr "بستن"
+
+msgid "Restart"
+msgstr "راه‌اندازی دوباره"
+
+msgid "Start when the computer starts"
+msgstr "شروع هنگام روشن شدن رایانه"
+
+msgid "Quit"
+msgstr "خروج"
+
+msgid "Turn off host service"
+msgstr "خاموش کردن سرویس میزبان"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — میزبان در حال اجرا"
+
+msgid "Choose up to 16 files per send."
+msgstr "در هر ارسال حداکثر ۱۶ فایل انتخاب کنید."
+
+msgid "Loading…"
+msgstr "در حال بارگذاری…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "نام معتبری بدون / \\ : * ? \" < > | استفاده کنید"
+
+msgid "Open a folder first."
+msgstr "ابتدا یک پوشه باز کنید."
+
+msgid "There is nothing to send here."
+msgstr "اینجا چیزی برای ارسال نیست."
+
+msgid "Created"
+msgstr "ایجاد شد"
+
+msgid "Renamed"
+msgstr "نام تغییر کرد"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "این مکان بارگذاری نشد. مسیر و مجوزهای میزبان را بررسی کنید."
+
+msgid "Preparing files…"
+msgstr "در حال آماده‌سازی فایل‌ها…"
+
+msgid "Preparing download…"
+msgstr "در حال آماده‌سازی دانلود…"
+
+msgid "Downloading…"
+msgstr "در حال دانلود…"
+
+msgid "File sent"
+msgstr "فایل ارسال شد"
+
+msgid "Transfer skipped"
+msgstr "از مورد هم‌نام رد شد"
+
+msgid "The source and destination are the same item."
+msgstr "مبدأ و مقصد یک مورد هستند."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "فراداده پوشه از 16 MiB بیشتر است. گروه‌های کوچک‌تر بفرستید."
+
+msgid "There is not enough free space at the destination."
+msgstr "فضای خالی کافی در مقصد نیست."
+
+msgid "Available space unknown"
+msgstr "فضای در دسترس نامشخص است"
+
+msgid "free"
+msgstr "خالی"
+
+msgid "Download complete"
+msgstr "دانلود کامل شد"
+
+msgid "Cancelling…"
+msgstr "در حال لغو…"
+
+msgid "Transfer cancelled"
+msgstr "انتقال لغو شد"
+
+msgid "Connection ended"
+msgstr "اتصال پایان یافت"
+
+msgid "Folder"
+msgstr "پوشه"
+
+msgid "File"
+msgstr "فایل"
+
+msgid "Quick access"
+msgstr "دسترسی سریع"
+
+msgid "Use a shorter file name filter."
+msgstr "فیلتر نام فایل کوتاه‌تری استفاده کنید."
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "Desktop"
+msgstr "دسکتاپ"
+
+msgid "Documents"
+msgstr "اسناد"
+
+msgid "Downloads"
+msgstr "دانلودها"
+
+msgid "Pictures"
+msgstr "تصاویر"
+
+msgid "Music"
+msgstr "موسیقی"
+
+msgid "Videos"
+msgstr "ویدیوها"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "فایلی با این نام وجود دارد. نام دیگری انتخاب کنید."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "دسترسی به فایل در دسترس نیست. مجوزهای میزبان را بررسی و نشست را دوباره باز کنید."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "دسترسی به این پوشه رد شد. دسترسی فایل را در میزبان مجاز کنید و دوباره امتحان کنید."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "منبع هنگام انتقال تغییر کرد. دوباره ارسال کنید."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "برای تأیید انتقال فایل، AirDesk را در هر دو دستگاه به‌روزرسانی کنید."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "تأیید فایل ناموفق بود. مقصد جایگزین نشد؛ دوباره امتحان کنید."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "فایل برای تأیید خوانده نشد. دسترسی را بررسی کنید و دوباره امتحان کنید."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "میزبان دسترسی فایل را تأیید نکرد. هر دو رایانه را به‌روزرسانی و مجوزهای میزبان را بررسی کنید."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "پیوندهای نمادین پشتیبانی نمی‌شوند. پوشه اصلی را انتخاب کنید."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "انتقال فایل ناموفق بود. مکان، مجوزها و فضای خالی را بررسی کنید."
+
+msgid "Original preserved at: {detail}"
+msgstr "اصل در این مسیر حفظ شد: {detail}"
+
+msgid "Sending {name}"
+msgstr "در حال ارسال {name}"
+
+msgid "Attention"
+msgstr "توجه"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "ورودی از 16 KiB بیشتر است و ارسال نشد."
+
+msgid "Closing"
+msgstr "در حال بستن"
+
+msgid "Unable to initialize the terminal window."
+msgstr "پنجره ترمینال مقداردهی اولیه نشد."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "ورودی در صف قرار نگرفت. نشست را ببندید و دوباره باز کنید."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "اندازه ترمینال ارسال نشد. نشست را ببندید و دوباره باز کنید."
+
+msgid "Unable to send terminal response."
+msgstr "پاسخ ترمینال ارسال نشد."
+
+msgid "Unable to process terminal output."
+msgstr "خروجی ترمینال پردازش نشد."
+
+msgid "Too many terminal responses."
+msgstr "پاسخ‌های ترمینال بیش از حد است."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "ترمینال راه دور را در تنظیمات میزبان فعال کنید."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "این اتصال اجازه دسترسی به ترمینال راه دور را ندارد."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "استفاده از ترمینال راه دور در میزبان غیرفعال شده است. تنظیمات آن را بررسی کنید."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "ترمینال میزبان پایان یافت. این پنجره را ببندید و دوباره باز کنید."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "ممکن است ورودی ناقص تحویل شده باشد. خروجی را بررسی و نشست را دوباره باز کنید؛ فرمان را بی‌محابا دوباره نفرستید."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "خطای ترمینال. نشست را ببندید و دوباره باز کنید."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "خروجی ترمینال از دست رفت. نشست را ببندید و دوباره باز کنید."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "تغییر اندازه ترمینال تأیید نشد."
+
+msgid "Connection ended."
+msgstr "اتصال پایان یافت."
+
+msgid "Terminal closed."
+msgstr "ترمینال بسته شد."
+
+msgid "Terminal communication error."
+msgstr "خطای ارتباط ترمینال."
+
+msgid "Terminal connection was lost."
+msgstr "اتصال ترمینال قطع شد."
+
+msgid "Switch windows"
+msgstr "تغییر پنجره"
+
+msgid "Privacy"
+msgstr "حریم خصوصی"
+
+msgid "Two-way file transfer rate"
+msgstr "سرعت انتقال فایل دوطرفه"
+
+msgid "Toolbar command"
+msgstr "فرمان نوار ابزار"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "وضعیت پوشش صفحه خصوصی تأیید نشد. دوباره خاموش کردن آن را امتحان کنید."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "حریم خصوصی روشن: صفحه میزبان پنهان است. ورودی محلی مجاز است"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "حریم خصوصی خاموش: صفحه میزبان بازیابی شد"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "حریم خصوصی روشن: صفحه میزبان و ورودی محلی محافظت می‌شوند"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "حریم خصوصی خاموش: صفحه و ورودی میزبان بازیابی شدند"
+
+msgid "{action} applied"
+msgstr "{action} اعمال شد"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: درخواست به سرویس Windows ارسال شد"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "حریم خصوصی توسط اتصال راه دور دیگری در حال استفاده یا رهاسازی است"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: فرمان قبلی هنوز در حال پردازش است. کمی بعد دوباره امتحان کنید"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "حالت حریم خصوصی با حساب Pro در دسترس است"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: میزبان در محیط فعلی خود از آن پشتیبانی نمی‌کند"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del ناموفق: AirdeskService میزبان و سیاست Windows software SAS که Services را مجاز می‌کند بررسی کنید"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: اعمال در میزبان ناموفق بود (گزارش میزبان را بررسی کنید)"
+
+msgid "Privacy mode is on"
+msgstr "حالت حریم خصوصی روشن است"
+
+msgid "Privacy mode is off"
+msgstr "حالت حریم خصوصی خاموش است"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: ارسال فرمان ناموفق بود"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: در انتظار میزبان"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: پاسخی از میزبان نیامد. به‌روزرسانی/اتصال میزبان را بررسی کنید (اعمال آن تأیید نشده)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "حالت نمایش ذخیره‌شده اعمال نشد؛ نمایشگر با حالت فعلی باز می‌شود"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "تغییر حالت نمایش میزبان ناموفق بود: وضوح‌ها و نرخ‌های نوسازی پشتیبانی‌شده را بررسی کنید"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "در مسیر اینترنتی، پخش {fps} FPS است که با درون‌یابی 2x به‌صورت 240 FPS نشان داده می‌شود."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS فقط در اتصال شبکه محلی (LAN) در دسترس است؛ پخش با {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "این نمایشگر با {hz} Hz کار می‌کند؛ پخش با {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "تغییر نمایشگر پاسخی نداد، بنابراین تغییر وضوح لغو شد. دوباره آن را انتخاب کنید"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "پیش از تغییر کدک، 4:4:4 یا رمزگشا، رنگ 8 بیتی را انتخاب کرده و منتظر تأیید بمانید."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "رمزگشای نرم‌افزاری با این موتور رندر در دسترس نیست"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "تغییرات موتور رندر پس از اتصال دوباره اعمال می‌شوند"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "تغییر موتور رندر {renderer} پس از اتصال دوباره اعمال می‌شود"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "رمزگذاری سخت‌افزاری در دسترس نیست، بنابراین رمزگذاری به CPU منتقل شد."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "نمایشگر مجازی فعال نشد. در «تنظیمات > نمایشگرها»، «افزودن نمایشگر» را انتخاب کنید."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "AirDeskVDD در رایانه راه دور نصب نیست. صفحه آن با ضبط GDI نشان داده می‌شود."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD در رایانه راه دور در دسترس نیست. صفحه آن با ضبط GDI نشان داده می‌شود."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "AirDeskVDD در رایانه راه دور نصب نیست"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "رایانه راه دور از نمایشگر مجازی پشتیبانی نمی‌کند"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "تغییر نمایشگر مجازی در رایانه راه دور ممکن نشد"
+
+msgid "Relative mouse mode"
+msgstr "حالت ماوس نسبی"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: رفتن به حالت مطلق"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (در دسترس نیست)"
+
+msgid "Custom {size}"
+msgstr "سفارشی {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "خودکار"
+
+msgid "Default"
+msgstr "پیش‌فرض"
+
+msgid "Display {index}"
+msgstr "نمایشگر {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "در حال ارسال کلیپ‌بورد... {percent}%"
+
+msgid "No video signal"
+msgstr "سیگنال ویدیو وجود ندارد"
+
+msgid "Unlimited"
+msgstr "نامحدود"
+
+msgid "Connecting..."
+msgstr "در حال اتصال..."
+
+msgid "Host blocked this screen"
+msgstr "میزبان این صفحه را مسدود کرده است"
+
+msgid "The current capture path does not support local privacy"
+msgstr "مسیر ضبط فعلی از حریم خصوصی محلی پشتیبانی نمی‌کند"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "حریم خصوصی در حال رهاسازی است. کمی بعد دوباره امتحان کنید"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "مهلت اعمال حریم خصوصی تمام شد یا لغو شد"
+
+msgid "Unsupported file name: {detail}"
+msgstr "نام فایل پشتیبانی نمی‌شود: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "شناسه انتقال ایجاد نشد"
+
+msgid "File transfer encryption is not supported"
+msgstr "رمزنگاری انتقال فایل پشتیبانی نمی‌شود"
+
+msgid "SHA-256 initialization failed"
+msgstr "مقداردهی اولیه SHA-256 ناموفق بود"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 پشتیبانی نمی‌شود"
+
+msgid "SHA-256 calculation failed"
+msgstr "محاسبه SHA-256 ناموفق بود"
+
+msgid "Not a valid absolute file path"
+msgstr "مسیر مطلق فایل معتبر نیست"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "پیوندهای نمادین و پوشه‌های پیوندی قابل انتقال نیستند"
+
+msgid "Could not read the file"
+msgstr "فایل خوانده نشد"
+
+msgid "The file changed during the transfer"
+msgstr "فایل هنگام انتقال تغییر کرد"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "همین انتقال در اتصال دیگری در حال انجام است"
+
+msgid "The file list is too large or empty"
+msgstr "فهرست فایل خیلی بزرگ یا خالی است"
+
+msgid "Invalid file size"
+msgstr "اندازه فایل نامعتبر است"
+
+msgid "The file is too large"
+msgstr "فایل خیلی بزرگ است"
+
+msgid "Invalid file information"
+msgstr "اطلاعات فایل نامعتبر است"
+
+msgid "The total file size is too large"
+msgstr "اندازه کل فایل‌ها خیلی بزرگ است"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "نام‌های فایل تکراری یا نام‌هایی که فقط در بزرگی و کوچکی حروف فرق دارند"
+
+msgid "Invalid folder structure"
+msgstr "ساختار پوشه نامعتبر است"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "اتصال بسته شد یا انتقال فایل مجاز نیست"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "انتقال فایل لغو شد. برای ادامه دوباره ارسال کنید"
+
+msgid "Could not create a file transfer packet"
+msgstr "بسته انتقال فایل ایجاد نشد"
+
+msgid "No file transfer path is available"
+msgstr "مسیر انتقال فایلی در دسترس نیست"
+
+msgid "The file transfer path is not responding"
+msgstr "مسیر انتقال فایل پاسخ نمی‌دهد"
+
+msgid "File reception cancelled"
+msgstr "دریافت فایل لغو شد"
+
+msgid "The other PC could not save the file"
+msgstr "رایانه دیگر نتوانست فایل را ذخیره کند"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "انتظار برای تأیید دریافت توسط رایانه دیگر متوقف شد. برای ادامه دوباره ارسال کنید"
+
+msgid "Could not save the received file to disk"
+msgstr "فایل دریافتی روی دیسک ذخیره نشد"
+
+msgid "The file list is nested too deeply"
+msgstr "تودرتویی فهرست فایل بیش از حد است"
+
+msgid "Invalid recovery identifier"
+msgstr "شناسه بازیابی نامعتبر است"
+
+msgid "The saved transfer information does not match"
+msgstr "اطلاعات ذخیره‌شده انتقال مطابقت ندارد"
+
+msgid "Could not save the resume information"
+msgstr "اطلاعات ادامه انتقال ذخیره نشد"
+
+msgid "Invalid partial file"
+msgstr "فایل ناقص نامعتبر است"
+
+msgid "Invalid file index"
+msgstr "نمایه فایل نامعتبر است"
+
+msgid "The file receive position does not match"
+msgstr "موقعیت دریافت فایل مطابقت ندارد"
+
+msgid "Could not open the partial file"
+msgstr "فایل ناقص باز نشد"
+
+msgid "Could not save the received file"
+msgstr "فایل دریافتی ذخیره نشد"
+
+msgid "Could not save an empty file"
+msgstr "فایل خالی ذخیره نشد"
+
+msgid "The file did not arrive completely"
+msgstr "فایل کامل نرسید"
+
+msgid "File verification failed. Send again to recover"
+msgstr "تأیید فایل ناموفق بود. برای بازیابی دوباره ارسال کنید"
+
+msgid "The file list has not been verified yet"
+msgstr "فهرست فایل هنوز تأیید نشده است"
+
+msgid "Some files are incomplete"
+msgstr "برخی فایل‌ها ناقص‌اند"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "فایلی که به همین نام منتهی می‌شود از قبل در این رایانه وجود دارد"
+
+msgid "Could not create the received folder"
+msgstr "پوشه دریافت ایجاد نشد"
+
+msgid "Could not publish the received file"
+msgstr "فایل دریافتی منتشر نشد"
+
+msgid "Could not deliver the received files"
+msgstr "فایل‌های دریافتی تحویل داده نشدند"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "فایل‌های دریافتی در کلیپ‌بورد قرار نگرفتند"
+
+msgid "Another file transfer is in progress"
+msgstr "انتقال فایل دیگری در حال انجام است"
+
+msgid "The file list size or order is invalid"
+msgstr "اندازه یا ترتیب فهرست فایل نامعتبر است"
+
+msgid "Duplicate file list"
+msgstr "فهرست فایل تکراری است"
+
+msgid "Invalid restart request"
+msgstr "درخواست شروع دوباره نامعتبر است"
+
+msgid "Could not reset the partial file"
+msgstr "فایل ناقص بازنشانی نشد"
+
+msgid "Invalid save confirmation position"
+msgstr "موقعیت تأیید ذخیره نامعتبر است"
+
+msgid "Unsupported file transfer request"
+msgstr "درخواست انتقال فایل پشتیبانی نمی‌شود"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "صف دریافت فایل پر است. برای ادامه دوباره ارسال کنید"
+
+msgid "Could not save the recovery identifier"
+msgstr "شناسه بازیابی ذخیره نشد"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "شناسه بازیابی ذخیره‌شده نامعتبر است"
+
+msgid "A file transfer is already in progress"
+msgstr "یک انتقال فایل از قبل در حال انجام است"
+
+msgid "The file list is too large"
+msgstr "فهرست فایل خیلی بزرگ است"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "فقط فایل‌ها و پوشه‌های معمولی قابل انتقال‌اند"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "حداکثر 10,000 فایل و پوشه قابل انتقال است"
+
+msgid "The source folder path changed"
+msgstr "مسیر پوشه مبدأ تغییر کرد"
+
+msgid "Unsupported source name"
+msgstr "نام مبدأ پشتیبانی نمی‌شود"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "رایانه دیگر موقعیت ازسرگیری نامعتبری گزارش داد"
+
+msgid "Could not open the file to send"
+msgstr "فایل ارسالی باز نشد"
+
+msgid "Invalid save confirmation response"
+msgstr "پاسخ تأیید ذخیره نامعتبر است"
+
+msgid "File transfer cancelled"
+msgstr "انتقال فایل لغو شد"
+
+msgid "Invalid file save confirmation response"
+msgstr "پاسخ تأیید ذخیره فایل نامعتبر است"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "برای انتقال پوشه، برنامه را در هر دو رایانه به آخرین نسخه به‌روزرسانی کنید"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "بیش از ۱۰ فایل است. توصیه می‌شود پیش از ارسال آن‌ها را ZIP کنید. انتخاب‌شده: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} فایل/پوشه ذخیره شد · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "در حال ارسال فایل‌ها…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "فایل‌ها ارسال شدند. ممکن است طرف‌های قدیمی ذخیره را تأیید نکنند · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "هیچ انتقال فایلی آغاز نشد. بررسی کنید فایل‌ها در میزبان کپی شده باشند."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "فایلی یافت نشد. فایل‌ها را در میزبان کپی کنید و دوباره امتحان کنید."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "کلیپ‌بورد میزبان خوانده نشد. فایل‌ها را دوباره کپی و امتحان کنید."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "میزبان به فایل‌های کپی‌شده دسترسی نداشت. مجوزهای فایل را بررسی کنید."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "در هر انتقال حداکثر ۲۵۶ فایل یا پوشه انتخاب کنید."
+
+msgid "Sign in on the host and try again."
+msgstr "در میزبان وارد شوید و دوباره امتحان کنید."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "میزبان نتوانست انتقال فایل را آغاز کند. دوباره امتحان کنید."
+
+msgid "Requested clipboard files from the host"
+msgstr "فایل‌های کلیپ‌بورد از میزبان درخواست شد"
+
+msgid "Could not request clipboard files"
+msgstr "درخواست فایل‌های کلیپ‌بورد ممکن نشد"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "کلیپ‌بورد فقط به رایانه راه دور متصل قابل ارسال است"
+
+msgid "The file transfer connection was closed"
+msgstr "اتصال انتقال فایل بسته شد"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "رایانه دیگر از انتقال پوشه پشتیبانی نمی‌کند. «ارسال به‌صورت ZIP» را انتخاب کنید."
+
+msgid "Files received. Ready to paste"
+msgstr "فایل‌ها دریافت شدند. آماده جای‌گذاری"
+
+msgid "Verifying received files…"
+msgstr "در حال تأیید فایل‌های دریافتی…"
+
+msgid "Receiving files…"
+msgstr "در حال دریافت فایل‌ها…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "در حال تأیید ذخیره در رایانه راه دور… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "باز کردن پوشه"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "ضبط صفحه به Pro یا بالاتر نیاز دارد"
+
+msgid "Timed out checking the privacy connection"
+msgstr "مهلت بررسی اتصال حریم خصوصی تمام شد"
+
+msgid "Privacy mode was turned off locally"
+msgstr "حالت حریم خصوصی به‌صورت محلی خاموش شد"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "پوشش صفحه خصوصی اعمال نشد. خطای Windows: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "حذف پوشش صفحه خصوصی تأیید نشد"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "حذف پوشش صفحه خصوصی تأیید نشد: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "حالت حریم خصوصی هنگام اشتراک از طریق سرویس Windows در دسترس است"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "سیستم‌عامل این میزبان از حریم خصوصی صفحه محلی پشتیبانی نمی‌کند"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "اتصال حریم خصوصی منقضی شد، بنابراین پوشش صفحه برداشته شد"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "حریم خصوصی خاموش شد چون پوشش صفحه از ضبط کنار گذاشته نشد"
+
+msgid "No monitor is available for the screen cover"
+msgstr "نمایشگری برای پوشش صفحه در دسترس نیست"
+
+msgid "Could not create the screen cover window"
+msgstr "پنجره پوشش صفحه ایجاد نشد"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "نشست ورود تغییر کرد، بنابراین پوشش صفحه برداشته شد"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "پیکربندی نمایشگر تغییر کرد، بنابراین پوشش صفحه برداشته شد"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "حالت حریم خصوصی AirDesk\nفقط صفحه پنهان است · ورودی صفحه‌کلید و ماوس مجاز است\nبرای خاموش کردن: حالت حریم خصوصی را در نوار ابزار راه دور خاموش کنید"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del فقط در میزبان‌های تحت مالکیت AirdeskService در دسترس است"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: سیاست Windows software SAS باید Services را مجاز کند"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del فقط در میزبان‌های سرویس Windows پشتیبانی می‌شود"
+
+msgid "Allow remote file access"
+msgstr "اجازه دسترسی راه دور به فایل"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk نتوانست به این‌ها دسترسی پیدا کند: {folders}. این پوشه‌ها را در System Settings → Privacy & Security → Files & Folders مجاز کنید. دسترسی ترمینال فعال می‌ماند؛ مرور فایل و فرمان‌ها فقط می‌توانند از مکان‌های مجاز استفاده کنند. Full Disk Access برای سایر مکان‌های محافظت‌شده اختیاری است و باید خودتان در System Settings فعال کنید."
+
+msgid "Files & Folders settings"
+msgstr "تنظیمات Files & Folders"
+
+msgid "Later"
+msgstr "بعداً"
+
+msgid "Full Disk Access settings"
+msgstr "تنظیمات Full Disk Access"
+
+msgid "Permission needed for file transfer"
+msgstr "برای انتقال فایل مجوز لازم است"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk فایل‌ها را از طریق پوشه دانلودهای شما (Downloads/AirDesk) ارسال و دریافت می‌کند. در System Settings → Privacy & Security → Files & Folders به AirDesk اجازه دسترسی به Downloads بدهید."
+
+msgid "Open settings"
+msgstr "باز کردن تنظیمات"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "این کد، مرحله ناموفق و دلیل دقیق را گزارش کنید."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "اطلاعات ورود خود را بررسی و دوباره وارد شوید."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "تنظیمات دسترسی، سطح و تأیید میزبان را با مالک آن بررسی کنید."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "پاسخ API و اتصال به سرور AirDesk را بررسی و دوباره امتحان کنید."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "فهرست رایانه‌ها را تازه‌سازی کنید و بررسی کنید که میزبان آنلاین و در حال اشتراک‌گذاری باشد."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "از مالک میزبان بخواهید درخواست اتصال را بررسی کند و دوباره امتحان کنید."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "وقتی مالک میزبان برای تأیید درخواست در دسترس است دوباره امتحان کنید."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "دلیل پاسخ را ثبت کنید و سازگاری نسخه‌های برنامه و سرور را بررسی کنید."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "پیوند تأیید ایمیل را در همین رایانه و با همان شبکه باز کنید و سپس دوباره وارد شوید. پیوند ۱۵ دقیقه معتبر است."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "ایمیل تأیید ارسال نشد. کمی صبر کنید و دوباره وارد شوید."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "برای اتصال به رایانه‌های دیگر، دوباره در این رایانه وارد شوید. اتصال‌های ورودی همچنان در دسترس‌اند."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "ورود شما منقضی شده است. دوباره وارد شوید."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "تاریخ و ساعت این رایانه را بررسی و ساعت سیستم را همگام کنید، سپس دوباره امتحان کنید."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "کشف LAN و مشاهدات STUN/NAT را در هر دو رایانه بررسی کنید. شکست STUN به‌تنهایی ثابت نمی‌کند که UDP مسدود است."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "قوانین دیوار آتش UDP میزبان، مسیر و برنامه را در هر دو رایانه بررسی کنید."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "تلاش برای اتصال مستقیم UDP پس از punch probeها به مهلت رسید. دوباره امتحان کنید و گزارش‌های اتصال و تنظیمات شبکه هر دو دستگاه را مقایسه کنید. این مهلت علت یا دستگاه مقصر را مشخص نمی‌کند."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "گزارش‌های handshake و هویت هر دو طرف را بررسی و دوباره امتحان کنید."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "هویت میزبان و مجوز نشست را تأیید کنید. تأیید گواهی را دور نزنید."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "بررسی کنید کدام پردازه محلی درگاه UDP درخواستی را در اختیار دارد و با درگاه آزاد دوباره امتحان کنید."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "بررسی کنید که میزبان متوقف نشده یا شبکه هیچ‌یک از طرف‌ها تغییر نکرده باشد، سپس دوباره متصل شوید."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "مجوز نشست راه دور منقضی یا لغو شده است. برای تأیید دوباره دسترسی، مجدداً متصل شوید."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "درایور GPU کلاینت و بک‌اند رندر را در دلیل دقیق بررسی کنید."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "محیط اجرای کدک و پشتیبانی GPU کلاینت را بررسی کنید؛ کدک و قالب پیکسل پشتیبانی‌شده را امتحان کنید."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "در میزبان، نمایشگر انتخابی، مجوز ضبط صفحه و بک‌اند ضبط را بررسی کنید."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "محیط اجرا و درایور رمزگذار میزبان را بررسی کنید؛ با وضوح، کدک و تنظیمات HDR پشتیبانی‌شده دوباره امتحان کنید."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "درایور VDD میزبان، چیدمان نمایشگرها و تأیید دریافت ADD/SELECT را بررسی کنید."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "شمارنده‌های ضبط/رمزگذاری/ارسال میزبان را با شمارنده‌های دریافت کلاینت مقایسه کنید."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "اتلاف بسته، سرهم‌بندی فریم و شمارنده فریم‌های قدیمی را در کلاینت بررسی کنید."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "شمارنده فریم‌های سرهم‌شده و رمزگشایی‌شده را مقایسه و خطای رمزگشا را بررسی کنید."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "شمارنده فریم‌های رندرشده، پنجره کلاینت و خطاهای نمایش GPU را بررسی کنید."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "انتخاب دستگاه صدا، مجوزها و خطای ضبط/پخش را بررسی کنید."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "مجوزهای ورودی و کمک‌کننده ورودی تعاملی میزبان را بررسی کنید."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "درایور ViGEmBus میزبان و نتیجه اتصال کنترلر مجازی را بررسی کنید."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "مجوز نام‌برده‌شده در دلیل را در تنظیمات سیستم‌عامل بدهید و دوباره امتحان کنید."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "بررسی کنید که فایل اجرایی نصب‌شده و فایل‌های اجرایی لازم موجود باشند."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "گزارش پردازه فرزند و گزارش خرابی را گردآوری کنید؛ آخرین مرحله تنها یک مشاهده است."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "آخرین مرحله و شمارنده‌های آن را بررسی کنید؛ پیش از تلاش دوباره پردازه فرزند را بررسی کنید."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "مقدار تنظیم، پشتیبانی دستگاه و تأیید میزبان را بررسی کنید."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "فضای ذخیره‌سازی و دسترسی به پوشه وضعیت AirDesk را بررسی کنید."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "گزارش سرویس/پردازه میزبان و جزء راه‌اندازی ناموفق را بررسی کنید."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "مرحله گزارش نشده"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "راه‌اندازی پنجره راه دور"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "تأیید ورود"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "جستجوی میزبان"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "کشف مسیر شبکه"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "مجوزدهی نشست توسط سرور"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "تأیید میزبان"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "تأیید هویت میزبان"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "اتصال مستقیم UDP / دست‌دهی امن"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "مقداردهی پنجره راه دور"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "مقداردهی رمزگشای ویدیو"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "مقداردهی صدا"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "مقداردهی ورودی"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "انتخاب نمایشگر مجازی"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "نخستین بسته ویدیو"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "سرهم‌بندی دوباره فریم ویدیو"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "نخستین فریم رمزگشایی‌شده"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "نمایش نخستین فریم"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "پخش جریانی"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "ارسال گزارش‌ها به نشانی API از نوع HTTPS نیاز دارد. پیکربندی سرور را بررسی کنید."
+
+msgid "Check your sign-in and try again."
+msgstr "وضعیت ورود خود را بررسی و دوباره امتحان کنید."
+
+msgid "Too many reports. Please try again later."
+msgstr "گزارش‌ها بیش از حد است. بعداً دوباره امتحان کنید."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "حجم بارگذاری بیش از حد است. این پنجره را ببندید و گزارش جدیدی آماده کنید."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "سرور نتوانست این گزارش یا نسخه رضایت را اعتبارسنجی کند. برنامه را به‌روزرسانی و دوباره امتحان کنید."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "ارسال گزارش در این سرور در دسترس نیست. بعداً دوباره امتحان کنید."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "تحویل تأیید نشد. اتصال را بررسی و دوباره امتحان کنید. شاید گزارش قبلاً رسیده باشد."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "گزارش برنامه‌ای یافت نشد. مشکل را بازتولید و این پنجره را دوباره باز کنید."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "گزارش‌ها آماده نشدند. این پنجره را ببندید و دوباره امتحان کنید."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "مرورگر باز نشد. به {url} بروید."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "توضیح را در حد 1,000 بایت UTF-8 نگه دارید."
+
+msgid "Logs exceed the upload limit."
+msgstr "حجم گزارش‌ها از سقف بارگذاری بیشتر است."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "داده‌های پشتیبانی ذخیره نشد.\n\nفایل قابل‌حمل را به پوشه‌ای عادی و قابل‌نوشتن، مانند Desktop، منتقل و دوباره اجرا کنید. اگر مشکل ادامه داشت، کد خروج زیر را به پشتیبانی بدهید."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support از قبل از این پوشه در حال اجراست.\n\nبه پنجره باز آن برگردید. برای اجرای دوباره، ابتدا از همان پنجره از برنامه موجود خارج شوید."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support با خطای غیرمنتظره‌ای مواجه شد.\n\nاین پنجره را ببندید و AirDesk Support را دوباره اجرا کنید. اگر مشکل ادامه داشت، کد خروج زیر را به پشتیبانی بدهید."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support راه‌اندازی نشد.\n\nاین پنجره را ببندید، فایل قابل‌حمل را دوباره از وب‌سایت رسمی دانلود و اجرا کنید. اگر مشکل ادامه داشت، کد خروج زیر را به پشتیبانی بدهید."
+
+msgid "Exit code: {code}"
+msgstr "کد خروج: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "اتصال به میزبان پایان یافته است"
+
+msgid "Product feature approval is turned off."
+msgstr "تأیید ویژگی محصول خاموش است."
+
+msgid "Ad · {sponsor}"
+msgstr "تبلیغ · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "بیشتر بدانید  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · تبلیغ"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "شماره ۹ رقمی AirDesk را وارد کنید."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "شماره پیدا نشد یا اجازه اتصال ندارید."
+
+msgid "Computer not found."
+msgstr "رایانه یافت نشد."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "میزبان نمی‌تواند با این نرخ فریم ویدیو بفرستد؛ نرخ فریم فعلی حفظ شد"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "میزبان نمی‌تواند با نرخ فریم درخواستی ویدیو بفرستد؛ از نرخ فریم پایین‌تر استفاده می‌شود"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "این نرخ فریم برای هر بیننده به Pro نیاز دارد؛ نرخ فریم فعلی حفظ شد"
+
+msgid "Allow AirDesk"
+msgstr "اجازه دادن به AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk را به فهرست بکشید"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "نماد را روی فهرست برنامه‌ها در System Settings رها و سپس کلید آن را روشن کنید."
+
+msgid "More options"
+msgstr "گزینه‌های بیشتر"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "حالت خودکار کدکی را که هر دو دستگاه به‌صورت سخت‌افزاری پشتیبانی می‌کنند انتخاب می‌کند: HEVC، سپس AV1، سپس H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "خودکار"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "خاموش: نرخ نوسازی نمایشگر باید دست‌کم ۲ برابر FPS پخش باشد"
+
+msgid "Off: video is larger than 1080p"
+msgstr "خاموش: ویدیو بزرگ‌تر از 1080p است"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "خاموش: ویدیوی SDR هشت‌بیتی لازم است"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "خاموش: FPS پخش باید 30-120 باشد"
+
+msgid "Off: display clock unavailable"
+msgstr "خاموش: ساعت نمایشگر در دسترس نیست"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "رایانه راه دور در حال رفتن به دسکتاپ کاربر واردشده است. در حال اتصال دوباره..."
+
+msgid "Up to 4× stream FPS"
+msgstr "تا ۴ برابر FPS پخش"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K یا کمتر · SDR هشت‌بیتی"
+
+msgid "Off: video is larger than 4K"
+msgstr "خاموش: ویدیو بزرگ‌تر از 4K است"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "تا وقتی درایور بپذیرد از LS1 استفاده می‌شود"
+
+msgid "Not allowed on this computer:"
+msgstr "در این رایانه مجاز نیست:"
+
+msgid "keyboard and mouse"
+msgstr "صفحه‌کلید و ماوس"
+
+msgid "audio"
+msgstr "صدا"
+
+msgid "clipboard"
+msgstr "کلیپ‌بورد"
+
+msgid "file transfer"
+msgstr "انتقال فایل"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "برخی موارد حذف نشدند. برای دیدن آنچه مانده تازه‌سازی کنید."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "مورد حذف نشد. شاید در برنامه دیگری باز باشد."
+
+msgid "This folder has too many items for this action."
+msgstr "این پوشه برای این کار موارد بسیار زیادی دارد."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "برای استفاده از این کار، AirDesk را در میزبان به‌روزرسانی کنید."
+
+msgid "This file is not text and cannot be edited."
+msgstr "این فایل متنی نیست و قابل ویرایش نیست."
+
+msgid "This file's text encoding is not supported."
+msgstr "رمزگذاری متن این فایل پشتیبانی نمی‌شود."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "فایل‌های بزرگ‌تر از 64 MiB قابل ویرایش نیستند."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "برخی نویسه‌ها در رمزگذاری این فایل قابل ذخیره نیستند."
+
+msgid "Choose a file."
+msgstr "یک فایل انتخاب کنید."
+
+msgid "Deleting…"
+msgstr "در حال حذف…"
+
+msgid "Deleted"
+msgstr "حذف شد"
+
+msgid "Deleted {count} items"
+msgstr "{count} مورد حذف شد"
+
+msgid "Duplicating…"
+msgstr "در حال تکثیر…"
+
+msgid "Duplicated as {name}"
+msgstr "با نام {name} تکثیر شد"
+
+msgid "Opening…"
+msgstr "در حال باز کردن…"
+
+msgid "Saving…"
+msgstr "در حال ذخیره…"
+
+msgid "Saved"
+msgstr "ذخیره شد"
+
+msgid "Another file operation is running."
+msgstr "عملیات فایل دیگری در حال اجراست."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "سطر {line}/{lines}، ستون {column}"
+
+msgid "The cut buffer is empty"
+msgstr "بافر برش خالی است"
+
+msgid "Nothing to undo"
+msgstr "چیزی برای واگرد نیست"
+
+msgid "Nothing to redo"
+msgstr "چیزی برای انجام دوباره نیست"
+
+msgid "Not found"
+msgstr "یافت نشد"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} مورد جایگزین شد"
+
+msgid "Enter a line number"
+msgstr "شماره سطر را وارد کنید"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "برای ارسال، فایل‌ها را روی قاب رایانه راه دور رها کنید."
+
+msgid "Remote computer"
+msgstr "رایانه راه دور"
+
+msgid "This computer"
+msgstr "این رایانه"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "مجوز مدیر سیستم رد شد. تنظیمات بیدارسازی تغییر نکرد."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows هنوز در حال اعمال تنظیمات بیدارسازی است. کمی بعد دوباره بررسی کنید."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "تنظیمات بیدارسازی تغییر نکرد. دوباره امتحان کنید یا آن را در Device Manager فعال کنید."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "مجوز مدیر سیستم رد شد. سرویس تغییر نکرد."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "مجوز رد شد. شروع هنگام ورود تغییر نکرد."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "سرویس AirDesk نصب نشد. دوباره امتحان کنید یا AirDesk را دوباره نصب کنید."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "سرویس AirDesk حذف نشد. دوباره امتحان کنید."
+
+msgid "Could not change start on login."
+msgstr "تغییر شروع هنگام ورود ممکن نشد."
+
+msgid "AirDesk service installed"
+msgstr "سرویس AirDesk نصب شد"
+
+msgid "AirDesk service removed"
+msgstr "سرویس AirDesk حذف شد"
+
+msgid "Start on login turned on"
+msgstr "شروع هنگام ورود روشن شد"
+
+msgid "Start on login turned off"
+msgstr "شروع هنگام ورود خاموش شد"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "مجوز مدیر سیستم Windows رد شد و به‌روزرسانی نصب نشد. AirDesk تا وقتی «تلاش دوباره» را انتخاب نکنید یا برنامه را دوباره راه‌اندازی نکنید، دوباره نمی‌پرسد."
+
+msgid "This computer is already online."
+msgstr "این رایانه از قبل آنلاین است."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "درخواست بیدارسازی به یک دستگاه AirDesk تحویل شد. پس از روشن شدن رایانه وضعیت آن را بررسی کنید."
+
+msgid "Last device activity"
+msgstr "آخرین فعالیت دستگاه"
+
+msgid "Remote boot"
+msgstr "راه‌اندازی از راه دور"
+
+msgid "Unknown"
+msgstr "نامشخص"
+
+msgid "{ext} file"
+msgstr "فایل {ext}"
+
+msgid "{count} items"
+msgstr "{count} مورد"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} فایل و {folders} پوشه. اندازه کل: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "رایانه راه دور دسترسی به این پوشه را مسدود کرد. در Mac، در System Settings → Privacy & Security → Files & Folders (یا Full Disk Access) همان رایانه به AirDesk اجازه دهید."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS دسترسی به این پوشه را مسدود کرد. در System Settings → Privacy & Security → Files & Folders (یا Full Disk Access) به AirDesk اجازه دهید، سپس تازه‌سازی کنید."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "دسترسی به این پوشه در این رایانه رد شد."
+
+msgid "CCTV view"
+msgstr "نمای دوربین مداربسته"
+
+msgid "Exit CCTV view"
+msgstr "خروج از نمای دوربین مداربسته"
+
+msgid "{count} computers"
+msgstr "{count} رایانه"
+
+msgid "USB sharing service unavailable."
+msgstr "سرویس اشتراک USB در دسترس نیست."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "برون‌سپار USB/IP را در این رایانه بررسی کنید."
+
+msgid "No USB devices are shared on this PC."
+msgstr "هیچ دستگاه USB در این رایانه به اشتراک گذاشته نشده است."
+
+msgid "Share a device, then search again."
+msgstr "یک دستگاه به اشتراک بگذارید و دوباره جستجو کنید."
+
+msgid "Shared on this PC"
+msgstr "اشتراک‌شده در این رایانه"
+
+msgid "Shared on the remote PC"
+msgstr "اشتراک‌شده در رایانه راه دور"
+
+msgid "Send to remote"
+msgstr "ارسال به راه دور"
+
+msgid "Use on this PC"
+msgstr "استفاده در این رایانه"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "دریافت USB راه دور در دسترس نیست."
+
+msgid "Searching the remote PC…"
+msgstr "در حال جستجوی رایانه راه دور…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "اشتراک USB راه دور در دسترس نیست."
+
+msgid "Search to check the remote PC."
+msgstr "برای بررسی رایانه راه دور جستجو کنید."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "هیچ دستگاه USB در رایانه راه دور به اشتراک گذاشته نشده است."
+
+msgid "Other USB devices on this PC"
+msgstr "سایر دستگاه‌های USB این رایانه"
+
+msgid "This PC"
+msgstr "این رایانه"
+
+msgid "Remote PC"
+msgstr "رایانه راه دور"
+
+msgid "Searching this PC…"
+msgstr "در حال جستجوی این رایانه…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "سایر دستگاه‌های USB رایانه راه دور"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "قفل دسکتاپ Windows را در رایانه راه دور باز کنید."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "USB راه دور به مجوزهای ورودی و انتقال فایل نیاز دارد."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "رایانه راه دور از کشف دستگاه USB پشتیبانی نمی‌کند."
+
+msgid "Remote USB search timed out."
+msgstr "مهلت جستجوی USB راه دور تمام شد."
+
+msgid "Remote USB search failed."
+msgstr "جستجوی USB راه دور ناموفق بود."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "برای دستگاه‌های متصل، نسخه جدیدتری از AirDesk در رایانه راه دور لازم است."
+
+msgid "Share a device locally to send it."
+msgstr "برای ارسال، یک دستگاه را به‌صورت محلی به اشتراک بگذارید."
+
+msgid "{count} more USB devices"
+msgstr "{count} دستگاه USB دیگر"
+
+msgid "USB devices"
+msgstr "دستگاه‌های USB"
+
+msgid "USB device"
+msgstr "دستگاه USB"
+
+msgid "Refresh"
+msgstr "تازه‌سازی"
+
+msgid "Forwarding"
+msgstr "در حال هدایت"
+
+msgid "Release device"
+msgstr "رها کردن دستگاه"
+
+msgid "This PC → Remote PC"
+msgstr "این رایانه → رایانه راه دور"
+
+msgid "Remote PC → This PC"
+msgstr "رایانه راه دور → این رایانه"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "برای بررسی دستگاه‌های USB این رایانه تازه‌سازی کنید."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "برای بررسی دستگاه‌های USB رایانه راه دور تازه‌سازی کنید."
+
+msgid "Share a device, then refresh."
+msgstr "یک دستگاه به اشتراک بگذارید و تازه‌سازی کنید."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "اگر نیست، USB/IP را در این رایانه نصب کنید."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "اگر نیست، USB/IP را در رایانه راه دور نصب کنید."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "تنظیمات ← میزبانی ← نصب USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "در این رایانه برای فعال‌سازی اشتراک موقت، USB/IP را در «تنظیمات ← میزبانی» بررسی کنید."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "رایانه گیرنده به USB/IP نیاز دارد."
+
+msgid "Share and send"
+msgstr "اشتراک و ارسال"
+
+msgid "Not shared"
+msgstr "اشتراک نشده"
+
+msgid "Preparing USB device…"
+msgstr "در حال آماده‌سازی دستگاه USB…"
+
+msgid "Reconnect this session"
+msgstr "این نشست را دوباره متصل کنید"
+
+msgid "Reconnecting"
+msgstr "در حال اتصال دوباره"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "از مالک بخواهید در رایانه راه دور اشتراک بگذارد."
+
+msgid "USB permissions required."
+msgstr "مجوزهای USB لازم است."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "ورودی، صفحه‌کلید، ماوس و انتقال فایل"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Send as mic"
+msgstr "ارسال به‌عنوان میکروفون"
+
+msgid "The whole USB device moves."
+msgstr "کل دستگاه USB منتقل می‌شود."
+
+msgid "Sets the remote default input."
+msgstr "ورودی پیش‌فرض رایانه راه دور را تنظیم می‌کند."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "میکروفون USB به‌عنوان ورودی پیش‌فرض راه دور متصل شد."
+
+msgid "Share microphone"
+msgstr "اشتراک میکروفون"
+
+msgid "Stop sharing microphone"
+msgstr "توقف اشتراک میکروفون"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "این میکروفون با رایانه راه دور به اشتراک گذاشته می‌شود."
+
+msgid "Microphone sharing stopped."
+msgstr "اشتراک میکروفون متوقف شد."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "دریافت میکروفون را روی میزبان بررسی کنید. Windows به AirDesk USB/IP نیاز دارد."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "برای اشتراک میکروفون، AirDesk را در میزبان به‌روزرسانی کنید."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "اشتراک میکروفون به مجوز صدا نیاز دارد."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "میکروفون و مجوزهای حریم خصوصی آن را بررسی کنید."
+
+msgid "Checking the remote microphone…"
+msgstr "در حال بررسی میکروفون راه دور…"
+
+msgid "Host microphone unavailable"
+msgstr "میکروفون میزبان در دسترس نیست"
+
+msgid "Host microphone ready"
+msgstr "میکروفون میزبان آماده است"
+
+msgid "USB audio"
+msgstr "صدای USB"
+
+msgid "USB/IP setup required"
+msgstr "راه‌اندازی USB/IP لازم است"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "برای راه‌اندازی USB/IP در این رایانه یک دستگاه انتخاب کنید."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP راه‌اندازی و این دستگاه به اشتراک گذاشته شود؟"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk راه‌اندازی USB/IP را با تأیید مدیر سیستم باز می‌کند و سپس این دستگاه را به اشتراک می‌گذارد. راه‌اندازی ممکن است هاب‌های USB را دوباره راه‌اندازی کند و سرویس اشتراک را به حالت شروع در صورت نیاز ببرد."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "همه عملکردهای صوتی با هم منتقل می‌شوند. اگر میکروفون خودکار انتخاب نشد، آن را در «Sound → Input» رایانه راه دور انتخاب کنید."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "اشتراک USB با قطع این نشست پایان می‌یابد. دستگاه هنگام استفاده از راه دور به‌صورت محلی در دسترس نیست."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "صدای USB متصل شد. میکروفون را در «Sound → Input» رایانه راه دور انتخاب کنید."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk نتوانست usbipd-win 5.3.0 را تأیید کند. نسخه، امضا و پوشه نصب آن را بررسی کنید."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "برای تکمیل راه‌اندازی USB/IP، Windows را دوباره راه‌اندازی کنید."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control راه‌اندازی USB/IP را مسدود کرد. با مدیر سیستم تماس بگیرید."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "راه‌اندازی USB/IP ناموفق بود. USB/IP را در «تنظیمات ← میزبانی» بررسی کنید."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "اشتراک موقت USB هنوز خاموش است. سایر اتصال‌های USB/IP را ببندید و تنظیمات سرویس و دیوار آتش را بررسی کنید."
+
+msgid "Device"
+msgstr "دستگاه"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "این دستگاه پس از پایان نشست همچنان به اشتراک می‌ماند. سایر رایانه‌هایی که به سرویس USB/IP دسترسی دارند نیز ممکن است به آن دست یابند. دستگاه هنگام استفاده از راه دور به‌صورت محلی در دسترس نیست."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "برای توقف اشتراک، شناسه گذرگاه را با usbipd list تأیید و این فرمان را با دسترسی مدیر سیستم اجرا کنید:"
+
+msgid "USB sharing was cancelled."
+msgstr "اشتراک USB لغو شد."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "دستگاه USB تغییر کرد. فهرست را تازه‌سازی و دوباره امتحان کنید."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "اشتراک USB ناموفق بود. سرویس USB/IP را بررسی و فهرست را تازه‌سازی کنید."
+
+msgid "This USB device is already in use"
+msgstr "این دستگاه USB از قبل در حال استفاده است"
+
+msgid "The host USB connection limit was reached"
+msgstr "به سقف اتصال USB میزبان رسیده‌اید"
+
+msgid "This USB session is already open"
+msgstr "این نشست USB از قبل باز است"
+
+msgid "The USB device check timed out"
+msgstr "مهلت بررسی دستگاه USB تمام شد"
+
+msgid "USB/IP device check could not start"
+msgstr "بررسی دستگاه USB/IP آغاز نشد"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "USB/IP را در رایانه گیرنده بررسی و فهرست را تازه‌سازی کنید."
+
+msgid "USB device connection stopped"
+msgstr "اتصال دستگاه USB متوقف شد"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "دستگاه USB دوباره متصل نشد. فهرست را تازه‌سازی و دوباره امتحان کنید."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · درخواست اشتراک USB"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "درخواست را در پنجره اصلی AirDesk بررسی کنید."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · راه‌اندازی میکروفون لازم است"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "برای دریافت صدای میکروفون، درایور USB/IP را از پنجره اصلی AirDesk نصب کنید."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · درایور دریافت USB/IP موجود نیست"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "پنجره اصلی AirDesk را باز و درایور را برای دریافت دستگاه‌های USB نصب کنید."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · اشتراک USB"
+
+msgid "The USB share request was not approved."
+msgstr "درخواست اشتراک USB تأیید نشد."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "دستگاه USB راه دور متصل نشد. منوی USB را در AirDesk بررسی کنید."
+
+msgid "USB device connection requested"
+msgstr "اتصال دستگاه USB درخواست شد"
+
+msgid "USB device disconnected"
+msgstr "دستگاه USB قطع شد"
+
+msgid "USB device connected"
+msgstr "دستگاه USB متصل شد"
+
+msgid "USB device connection timed out"
+msgstr "مهلت اتصال دستگاه USB تمام شد"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "برای اتصال دستگاه دیگر، یک دستگاه USB موجود را قطع کنید"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "دوباره جستجو کنید؛ این دستگاه USB دیگر با آن شناسه به اشتراک نیست"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP به عضویت Pro و مجوزهای فعال صفحه‌کلید، ماوس و انتقال فایل نیاز دارد"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "برون‌سپاری USB/IP به دسکتاپ فعال Windows نیاز دارد"
+
+msgid "USB/IP export is no longer available"
+msgstr "برون‌سپاری USB/IP دیگر در دسترس نیست"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP آماده نیست"
+
+msgid "This USB device is already connected or connecting"
+msgstr "این دستگاه USB از قبل متصل است یا در حال اتصال است"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "منتظر بمانید قطع دستگاه USB قبلی تمام شود"
+
+msgid "Administrator permission was declined."
+msgstr "مجوز مدیر سیستم رد شد."
+
+msgid "Unable to identify the receiving PC."
+msgstr "رایانه گیرنده شناسایی نشد."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "ممکن است اشتراک همچنان فعال باشد. فهرست دستگاه‌های USB را بررسی کنید."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "هدایت لغو شد. بررسی کنید که آیا اشتراک USB هنوز فعال است."
+
+msgid "Remote volume"
+msgstr "بلندی صدای راه دور"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "پیمایش به بالا"
+
+msgid "Scroll down"
+msgstr "پیمایش به پایین"
+
+msgid "Menu"
+msgstr "منو"
+
+msgid "Show"
+msgstr "نمایش"
+
+msgid "Absolute mouse mode"
+msgstr "حالت ماوس مطلق"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Exit fullscreen"
+msgstr "خروج از تمام‌صفحه"
+
+msgid "Hide log"
+msgstr "پنهان کردن گزارش"
+
+msgid "Hide toolbar"
+msgstr "پنهان کردن نوار ابزار"
+
+msgid "Keyboard and navigation"
+msgstr "صفحه‌کلید و پیمایش"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Recent apps"
+msgstr "برنامه‌های اخیر"
+
+msgid "Refresh Android screen"
+msgstr "تازه‌سازی صفحه Android"
+
+msgid "Show all windows"
+msgstr "نمایش همه پنجره‌ها"
+
+msgid "Source size"
+msgstr "اندازه منبع"
+
+msgid "Stream resolution"
+msgstr "وضوح پخش"
+
+msgid "Host video total"
+msgstr "کل ویدیوی میزبان"
+
+msgid "Host capture"
+msgstr "ضبط میزبان"
+
+msgid "Host encode"
+msgstr "رمزگذاری میزبان"
+
+msgid "Host video frame time"
+msgstr "زمان فریم ویدیوی میزبان"
+
+msgid "Client video total"
+msgstr "کل ویدیوی کلاینت"
+
+msgid "Client decode"
+msgstr "رمزگشایی کلاینت"
+
+msgid "Client video frame time"
+msgstr "زمان فریم ویدیوی کلاینت"
+
+msgid "Network latency"
+msgstr "تأخیر شبکه"
+
+msgid "Host audio total"
+msgstr "کل صدای میزبان"
+
+msgid "Host audio encode"
+msgstr "رمزگذاری صدای میزبان"
+
+msgid "Host audio frame time"
+msgstr "زمان فریم صدای میزبان"
+
+msgid "Client audio total"
+msgstr "کل صدای کلاینت"
+
+msgid "Client audio decode"
+msgstr "رمزگشایی صدای کلاینت"
+
+msgid "Client audio frame time"
+msgstr "زمان فریم صدای کلاینت"
+
+msgid "AirDesk packet metrics"
+msgstr "سنجه‌های بسته AirDesk"
+
+msgid "Request PDF printing"
+msgstr "درخواست چاپ PDF"
+
+msgid "Select a PDF to print on {host}"
+msgstr "یک PDF برای چاپ در {host} انتخاب کنید"
+
+msgid "Send to remote printer"
+msgstr "ارسال به چاپگر راه دور"
+
+msgid "PDF documents"
+msgstr "اسناد PDF"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF نامعتبر است یا تغییر کرده است. یک PDF محلی تا 256 MiB انتخاب کنید."
+
+msgid "A PDF print job is already in progress."
+msgstr "یک کار چاپ PDF از قبل در حال انجام است."
+
+msgid "Could not open the PDF chooser."
+msgstr "انتخابگر PDF باز نشد."
+
+msgid "PDF print request queued."
+msgstr "درخواست چاپ PDF در صف قرار گرفت."
+
+msgid "PDF print request failed."
+msgstr "درخواست چاپ PDF ناموفق بود."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "چاپ از راه دور برای این نشست در دسترس نیست."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — PDF راه دور"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF به درگاه چاپ میزبان ارسال شد."
+
+msgid "Printing was cancelled on the host."
+msgstr "چاپ در میزبان لغو شد."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "ارسال چاپ PDF تأیید نشد. پیش از تلاش دوباره، صف چاپ میزبان را بررسی کنید."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF به پردازشگر چاپ میزبان تحویل شد."
+
+msgid "No PDF was selected."
+msgstr "PDF‌ای انتخاب نشد."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF در میزبان ذخیره شد. چاپ آغاز نشد."
+
+msgid "Screenshot saved: {filename}"
+msgstr "تصویر صفحه ذخیره شد: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "گرفتن تصویر ناموفق بود: فریم فعلی دریافت نشد"
+
+msgid "Could not save the screenshot."
+msgstr "تصویر صفحه ذخیره نشد."
+
+msgid "Could not verify the saved screenshot."
+msgstr "تصویر ذخیره‌شده تأیید نشد."
+
+msgid "Could not save the screenshot details."
+msgstr "جزئیات تصویر صفحه ذخیره نشد."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "تصویر صفحه در کلیپ‌بورد کپی نشد."
+
+msgid "Screenshot copied to clipboard"
+msgstr "تصویر صفحه در کلیپ‌بورد کپی شد"
+
+msgid "Could not open the captures folder."
+msgstr "پوشه ضبط‌ها باز نشد."
+
+msgid "Captures folder opened"
+msgstr "پوشه ضبط‌ها باز شد"
+
+msgid "Recording started: {folder}"
+msgstr "ضبط آغاز شد: {folder}"
+
+msgid "Recording stopped"
+msgstr "ضبط متوقف شد"
+
+msgid "Recording disabled by host policy"
+msgstr "ضبط توسط سیاست میزبان غیرفعال است"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "ضبط متوقف شد: بودجه دیسک تمام شد"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "ضبط متوقف شد: فریم ذخیره نشد"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "ضبط متوقف شد: فایل ویدیو نوشته نشد"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "ورودی راه دور در دسترس نیست. دسترسی این حساب به /dev/uinput را بررسی کنید. AirDesk هر ۵ ثانیه دوباره تلاش می‌کند."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "ورودی راه دور در دسترس نیست. بررسی کنید که ماژول uinput بارگذاری شده باشد. AirDesk هر ۵ ثانیه دوباره تلاش می‌کند."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "ورودی راه دور در دسترس نیست. دسترسی به نمایشگر X11 را بررسی کنید. AirDesk هر ۵ ثانیه دوباره تلاش می‌کند."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "ورودی راه دور در دسترس نیست. AirDesk هر ۵ ثانیه دوباره تلاش می‌کند."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "این روش ورودی راه دور در دسترس نیست. تنظیمات ورودی و نسخه نصب‌شده را بررسی کنید."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "این رهاسازی ارسال نشد: حداکثر ۲۵۶ فایل با مسیر معتبر انتخاب کنید."
+
+msgid "Unable to read the dropped file path."
+msgstr "مسیر فایل رهاشده خوانده نشد."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "برای نمای کلی نمایشگرها، نشست دسکتاپ Pro متصل لازم است"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "میزبان قابلیت نمای کلی نمایشگرها را تأیید نکرده است"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "اندازه منبع نمای کلی نمایشگرها در دسترس نیست"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "منتظر بمانید تا نمای کلی قبلی پخش خود را بازیابی کند"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "پیش از باز کردن نمای کلی، منتظر تغییر نمایشگر فعلی بمانید"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "مهلت بازیابی پخش نمای کلی تمام شد؛ تنظیمات ذخیره‌شده حفظ شد"
+
+msgid "Monitor overview source request timed out"
+msgstr "مهلت درخواست منبع نمای کلی تمام شد"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "بازیابی پخش نمای کلی ناموفق بود: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "نمای کلی نتوانست پخش را بازیابی کند؛ تنظیمات ذخیره‌شده حفظ شد"
+
+msgid "Monitor overview window is not ready"
+msgstr "پنجره نمای کلی آماده نیست"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "پیش از باز کردن نمای کلی، منتظر نخستین فریم ویدیو بمانید"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "ورودی نمای کلی مقداردهی نشد"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "پخش نمای کلی ناموفق بود: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "نمای کلی در انتظار است تا میزبان پخش را بازیابی کند"
+
+msgid "No video"
+msgstr "بدون ویدیو"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "اشتراک صفحه تأیید نشد. همه نشست‌های راه دور را قطع کنید، سپس دوباره متصل شوید و اشتراک را در این رایانه مجاز کنید."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "اشتراک صفحه پایان یافت. برای درخواست دوباره، همه نشست‌های راه دور را قطع و دوباره متصل شوید."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "مهلت درخواست اشتراک صفحه تمام شد. همه نشست‌های راه دور را قطع و دوباره متصل شوید."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "اشتراک پنجره در دسترس نیست. بررسی کنید که دسکتاپ شما از اشتراک یک پنجره پشتیبانی کند."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "اشتراک صفحه در دسترس نیست. سرویس اشتراک دسکتاپ را بررسی کنید، سپس همه نشست‌های راه دور را قطع و دوباره متصل شوید."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "در Downloads/AirDesk ذخیره شد. کلیپ‌بورد تغییر نکرد."
+
+msgid "Client GPU display"
+msgstr "نمایشگر GPU کلاینت"
+
+msgid "Current / limit"
+msgstr "فعلی / سقف"
+
+msgid "Pending data"
+msgstr "داده در انتظار"
+
+msgid "In flight"
+msgstr "در حال ارسال"
+
+msgid "Packet loss"
+msgstr "اتلاف بسته"
+
+msgid "Sent / received"
+msgstr "ارسالی / دریافتی"
+
+msgid "Save logs here"
+msgstr "ذخیره گزارش‌ها اینجا"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "گزارش‌ها ذخیره نشدند. یک پوشه خصوصی متعلق به خودتان انتخاب کنید."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "یک PDF از رایانه راه دور رسید."
+
+msgid "Print on this computer…"
+msgstr "چاپ در این رایانه…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF به درگاه چاپ محلی ارسال شد."
+
+msgid "Local printing was cancelled."
+msgstr "چاپ محلی لغو شد."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "ارسال چاپ تأیید نشد. پیش از تلاش دوباره، صف چاپ محلی را بررسی کنید."
+
+msgid "USB forwarding unavailable"
+msgstr "هدایت USB در دسترس نیست"
+
+msgid "USB list unavailable"
+msgstr "فهرست USB در دسترس نیست"
+
+msgid "No local USB devices"
+msgstr "دستگاه USB محلی وجود ندارد"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "تنظیمات ← USB/IP ← نصب USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "در این رایانه «تنظیمات ← USB/IP» را برای فعال‌سازی اشتراک موقت باز کنید."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "راه‌اندازی USB/IP ناموفق بود. وضعیت را در «تنظیمات ← USB/IP» بررسی کنید."
+
+msgid "Could not confirm delivery"
+msgstr "تحویل تأیید نشد"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "پیش از ارسال دوباره، Downloads/AirDesk در رایانه راه دور را بررسی کنید."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "صفحه"
+
+msgid "Screen"
+msgstr "صفحه"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "جلو"
+
+msgid "Front"
+msgstr "جلو"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "عقب"
+
+msgid "Rear"
+msgstr "عقب"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "Refresh video"
+msgstr "تازه‌سازی ویدیو"
+
+msgid "View only"
+msgstr "فقط مشاهده"
+
+msgid "Select a text field before typing."
+msgstr "پیش از تایپ یک فیلد متنی انتخاب کنید."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "متن هنگام تأیید در Mac شما ارسال می‌شود."
+
+msgid "Two-way transfer limit"
+msgstr "سقف انتقال دوطرفه"
+
+msgid "File transfer limit"
+msgstr "سقف انتقال فایل"
+
+msgid "Remote printing for this session"
+msgstr "چاپ از راه دور برای این نشست"
+
+msgid "Allow automatic local printing"
+msgstr "اجازه چاپ محلی خودکار"
+
+msgid "Video source"
+msgstr "منبع ویدیو"
+
+msgid "Front camera"
+msgstr "دوربین جلو"
+
+msgid "Rear camera"
+msgstr "دوربین پشت"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "ورودی از راه دور متوقف شده است. در میزبان به دسکتاپ Windows برگردید."
+
+msgid "The Windows desktop is active again."
+msgstr "دسکتاپ Windows دوباره فعال است."
+
+msgid "The stream resolution change got no response."
+msgstr "درخواست تغییر وضوح پخش پاسخی نگرفت."
+
+msgid "Could not change the stream resolution."
+msgstr "تغییر وضوح پخش ممکن نشد."
+
+msgid "Gamepad mouse mode is on"
+msgstr "حالت ماوس گیم‌پد روشن است"
+
+msgid "Gamepad mouse mode is off"
+msgstr "حالت ماوس گیم‌پد خاموش است"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "تغییر ویدیو ممکن نشد. مجوز و دسترس‌بودن دوربین تلفن را بررسی کنید."
+
+msgid "Reboot PC"
+msgstr "راه‌اندازی مجدد PC"
+
+msgid "Restart remote PC"
+msgstr "راه‌اندازی مجدد PC راه دور"
+
+msgid "Running tasks will be closed."
+msgstr "کارهای در حال اجرا بسته می‌شوند."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "در هنگام راه‌اندازی مجدد نیز زمان استفاده محاسبه می‌شود."
+
+msgid "Restart and reconnect"
+msgstr "راه‌اندازی مجدد و اتصال دوباره"
+
+msgid "Re:PC remote screen"
+msgstr "صفحه راه دور Re:PC"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "به کاربر راه دور اجازه می‌دهید در این نشست فرمان‌های مدیر سیستم اجرا کند؟"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "روی این PC «اجازه دادن» را کلیک کنید یا F8 صفحه‌کلید آن را فشار دهید. Windows تأیید مدیر سیستم را درخواست می‌کند."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "اگر پیوسته ناموفق بود، ممکن است یکی از شبکه‌ها اتصال مستقیم را مجاز نداند: شبکه دیگری مانند نقطه اتصال تلفن را امتحان کنید یا IPv6 یا UPnP را در روتر روشن کنید."

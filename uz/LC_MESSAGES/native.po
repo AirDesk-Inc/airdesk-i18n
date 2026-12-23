@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Chiqish tasdiqlanmoqda"
+
+msgid "10-bit applied"
+msgstr "10 bit qoʻllandi"
+
+msgid "Update the host app to use 10-bit."
+msgstr "10 bitdan foydalanish uchun host ilovasini yangilang."
+
+msgid "Checking both devices"
+msgstr "Ikkala qurilma tekshirilmoqda"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Avval HEVC · 4:2:0 · SDR ni tanlang."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Bu qurilma 10 bitni dekodlay/chiqara olmaydi"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Host 10 bitni kodlay olmaydi"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Bu ulanishda 10 bit mavjud emas."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bit qoʻllanmadi · qayta urinish uchun tanlang."
+
+msgid "Current output: 8-bit"
+msgstr "Joriy chiqish: 8 bit"
+
+msgid "Waiting for video output"
+msgstr "Video chiqishi kutilmoqda"
+
+msgid "Active"
+msgstr "Faol"
+
+msgid "Waiting"
+msgstr "Kutilmoqda"
+
+msgid "Experimental"
+msgstr "Tajribaviy"
+
+msgid "Upscaling"
+msgstr "Masshtabni oshirish"
+
+msgid "Only when window > video size"
+msgstr "Faqat oyna > video oʻlchami boʻlganda"
+
+msgid "Frame interpolation"
+msgstr "Kadr interpolyatsiyasi"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Displey yangilanishi strim FPS dan yuqori boʻlishi kerak"
+
+msgid "Up to 2× stream FPS"
+msgstr "Strim FPS dan koʻpi bilan 2× gacha"
+
+msgid "Needs a 30+ FPS source"
+msgstr "30+ FPS manba kerak"
+
+msgid "Waits on a mostly static screen"
+msgstr "Deyarli statik ekranda kutadi"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p yoki past · 8 bitli SDR"
+
+msgid "May add display latency."
+msgstr "Koʻrsatish kechikishini oshirishi mumkin."
+
+msgid "Color format"
+msgstr "Rang formati"
+
+msgid "Unavailable"
+msgstr "Mavjud emas"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 uchun ikkala tomonda apparat qoʻllab-quvvatlashi kerak."
+
+msgid "Color depth"
+msgstr "Rang chuqurligi"
+
+msgid "8-bit color"
+msgstr "8 bitli rang"
+
+msgid "10-bit color (SDR)"
+msgstr "10 bitli rang (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Bu displey tanlagan rang formatingizdan foydalana olmadi. 8 bitli 4:2:0 ga oʻtildi."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Bu displey 8 bitli 4:2:0 da uzatilmoqda."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Bu displeyga 8 bitli 4:2:0 da oʻtib boʻlmadi."
+
+msgid "Could not switch to this display."
+msgstr "Bu displeyga oʻtib boʻlmadi."
+
+msgid "Pending"
+msgstr "Kutilmoqda"
+
+msgid "Applied"
+msgstr "Qoʻllandi"
+
+msgid "Requested"
+msgstr "Soʻralgan"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Ikkala qurilma · faqat HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Kodek yoki 4:4:4 ni oʻzgartirishdan oldin 8 bitni tanlang."
+
+msgid "Receive clipboard files"
+msgstr "Buferdagi fayllarni qabul qilish"
+
+msgid "Connected team members"
+msgstr "Ulangan jamoa aʼzolari"
+
+msgid "This connection has no team context"
+msgstr "Bu ulanishda jamoa konteksti yoʻq"
+
+msgid "No other team members are connected"
+msgstr "Boshqa jamoa aʼzolari ulanmagan"
+
+msgid " · Overview"
+msgstr " · Umumiy koʻrinish"
+
+msgid "Back"
+msgstr "Orqaga"
+
+msgid "Auto"
+msgstr "Avto"
+
+msgid "Fit"
+msgstr "Moslash"
+
+msgid "Fit to view"
+msgstr "Koʻrinishga moslash"
+
+msgid "Close"
+msgstr "Yopish"
+
+msgid "Close overview"
+msgstr "Umumiy koʻrinishni yopish"
+
+msgid "Display"
+msgstr "Displey"
+
+msgid " · Waiting"
+msgstr " · Kutilmoqda"
+
+msgid " · View only"
+msgstr " · Faqat koʻrish"
+
+msgid " · Active"
+msgstr " · Faol"
+
+msgid "Focus  ↗"
+msgstr "Alohida koʻrish  ↗"
+
+msgid "Mute remote audio"
+msgstr "Masofaviy ovozni oʻchirish"
+
+msgid "Unmute remote audio"
+msgstr "Masofaviy ovozni yoqish"
+
+msgid "Hide stats"
+msgstr "Statistikani yashirish"
+
+msgid "Native resolution"
+msgstr "Asl aniqlik"
+
+msgid "Resolution"
+msgstr "Aniqlik (ruxsat)"
+
+msgid "Frame rate"
+msgstr "Kadr chastotasi"
+
+msgid "Displays"
+msgstr "Displeylar"
+
+msgid " online"
+msgstr " ta onlayn"
+
+msgid "Switch here · new window on the right"
+msgstr "Shu yerda almashtirish · yangi oyna oʻngda"
+
+msgid "Select a display in this window."
+msgstr "Bu oynada displeyni tanlang."
+
+msgid "Monitor overview"
+msgstr "Monitorlar umumiy koʻrinishi"
+
+msgid "Add virtual display"
+msgstr "Virtual displey qoʻshish"
+
+msgid "Add only"
+msgstr "Faqat qoʻshish"
+
+msgid "Add VDD in new window"
+msgstr "VDD ni yangi oynada qoʻshish"
+
+msgid "New window"
+msgstr "Yangi oyna"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Shu ulanish qoʻshgan virtual displeyning ID raqamini tanlang."
+
+msgid "Remove virtual display"
+msgstr "Virtual displeyni olib tashlash"
+
+msgid "Refresh displays"
+msgstr "Displeylarni yangilash"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Qoʻshimcha displey oynalari Pro da mavjud."
+
+msgid "Organization & contract"
+msgstr "Tashkilot va shartnoma"
+
+msgid "Devices & team"
+msgstr "Qurilmalar va jamoa"
+
+msgid "My account"
+msgstr "Mening hisobim"
+
+msgid "Find USB devices"
+msgstr "USB qurilmalarni topish"
+
+msgid "Exported on this PC"
+msgstr "Shu kompyuterda eksport qilingan"
+
+msgid "Not available yet"
+msgstr "Hali mavjud emas"
+
+msgid "Connected"
+msgstr "Ulandi"
+
+msgid "Connecting"
+msgstr "Ulanmoqda"
+
+msgid "Connect"
+msgstr "Ulanish"
+
+msgid "Disconnect USB device"
+msgstr "USB qurilmani uzish"
+
+msgid "Organization"
+msgstr "Tashkilot"
+
+msgid "My computers"
+msgstr "Mening kompyuterlarim"
+
+msgid "Team computers · members · roles"
+msgstr "Jamoa kompyuterlari · aʼzolar · rollar"
+
+msgid "Seats · plan · billing"
+msgstr "Oʻrinlar · tarif · toʻlov"
+
+msgid "Plan & billing"
+msgstr "Tarif va toʻlov"
+
+msgid "Available with Pro"
+msgstr "Pro bilan mavjud"
+
+msgid "Multiple display windows"
+msgstr "Bir nechta displey oynasi"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 rang"
+
+msgid "Screen recording"
+msgstr "Ekranni yozib olish"
+
+msgid "Explore Pro"
+msgstr "Pro bilan tanishish"
+
+msgid "Available with Teams"
+msgstr "Teams bilan mavjud"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · jamoani boshqarish"
+
+msgid "Contract support"
+msgstr "Shartnoma boʻyicha yordam"
+
+msgid "Deployment & support"
+msgstr "Joriy etish va qoʻllab-quvvatlash"
+
+msgid "Support is subject to your contract."
+msgstr "Qoʻllab-quvvatlash shartnomangizga bogʻliq."
+
+msgid "Send shortcut"
+msgstr "Tezkor tugmani yuborish"
+
+msgid "Task Manager"
+msgstr "Vazifalar dispetcheri"
+
+msgid "More tools"
+msgstr "Boshqa vositalar"
+
+msgid "Show log"
+msgstr "Logni koʻrsatish"
+
+msgid "Open captures folder"
+msgstr "Yozuvlar jildini ochish"
+
+msgid "Video codec"
+msgstr "Video kodek"
+
+msgid "Statistics fields"
+msgstr "Statistika maydonlari"
+
+msgid "On"
+msgstr "Yoqiq"
+
+msgid "Off"
+msgstr "Oʻchiq"
+
+msgid "Quick settings"
+msgstr "Tezkor sozlamalar"
+
+msgid "2× interpolated"
+msgstr "2× interpolyatsiya"
+
+msgid "Custom"
+msgstr "Maxsus"
+
+msgid "Native sends the display's original pixels."
+msgstr "Asl rejim displeyning asl piksellarini yuboradi."
+
+msgid "Bitrate limit"
+msgstr "Bitreyt chegarasi"
+
+msgid "Clipboard transfer rate"
+msgstr "Bufer uzatish tezligi"
+
+msgid "Video quality"
+msgstr "Video sifati"
+
+msgid "Bitrate"
+msgstr "Bitreyt"
+
+msgid "Input & audio"
+msgstr "Kiritish va audio"
+
+msgid "Mouse mode"
+msgstr "Sichqoncha rejimi"
+
+msgid "Absolute"
+msgstr "Mutlaq"
+
+msgid "Relative"
+msgstr "Nisbiy"
+
+msgid "Muted"
+msgstr "Ovozi oʻchiq"
+
+msgid "Open"
+msgstr "Ochish"
+
+msgid "Privacy mode"
+msgstr "Maxfiylik rejimi"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Host ekranini yashirish · mahalliy kiritishga ruxsat"
+
+msgid "Hide host screen · block local input"
+msgstr "Host ekranini yashirish · mahalliy kiritishni bloklash"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Mahalliy chiqish: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Buferdagi fayllarni ulashish"
+
+msgid "Send clipboard files"
+msgstr "Buferdagi fayllarni yuborish"
+
+msgid "File transfer list"
+msgstr "Fayl uzatish roʻyxati"
+
+msgid "File transfer rate"
+msgstr "Fayl uzatish tezligi"
+
+msgid "Capture & statistics"
+msgstr "Suratga olish va statistika"
+
+msgid "Stop recording"
+msgstr "Yozishni toʻxtatish"
+
+msgid "Record screen"
+msgstr "Ekranni yozib olish"
+
+msgid "Copy screen"
+msgstr "Ekrandan nusxa olish"
+
+msgid "Capture screen"
+msgstr "Ekranni suratga olish"
+
+msgid "Hide statistics"
+msgstr "Statistikani yashirish"
+
+msgid "Show statistics"
+msgstr "Statistikani koʻrsatish"
+
+msgid "More tools · statistics fields"
+msgstr "Boshqa vositalar · statistika maydonlari"
+
+msgid "Fullscreen"
+msgstr "Toʻliq ekran"
+
+msgid "Disconnect"
+msgstr "Uzish"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Oʻchiq"
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "{count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "1080p dan yuqori aniqlik, 60 FPS dan yuqori kadr chastotasi va 4:4:4 uchun Pro aʼzolik kerak"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Brauzerni ochib boʻlmadi. Xavfsizlik tekshiruvi tugmasini qayta bosing."
+
+msgid "Could not open browser. URL: "
+msgstr "Brauzerni ochib boʻlmadi. URL: "
+
+msgid "Connected computer"
+msgstr "Ulangan kompyuter"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "File explorer"
+msgstr "Fayl boshqaruvchisi"
+
+msgid "Remote automation"
+msgstr "Masofaviy avtomatlashtirish"
+
+msgid "Remote tools"
+msgstr "Masofaviy vositalar"
+
+msgid "Default display"
+msgstr "Standart displey"
+
+msgid "Display "
+msgstr "Displey "
+
+msgid " · Connected"
+msgstr " · Ulangan"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Windows host xizmati bu kompyuterni roʻyxatga olishi kutilmoqda."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Bu kompyuterning ulashish sozlamasini saqlab boʻlmadi."
+
+msgid "Could not save debug mode."
+msgstr "Nosozliklarni aniqlash rejimini saqlab boʻlmadi."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Ilova tilini saqlab boʻlmadi. Qayta urinib koʻring."
+
+msgid "Auto (account)"
+msgstr "Avto (hisob)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Host tezkor tugmalari mavjud emas. Kiruvchi masofaviy ulanishlarni tugatish uchun “Ulashishni toʻxtatish”dan foydalaning."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Host tezkor tugmalari mavjud emas. Boshqa tugmalar birikmasini sinab koʻring yoki tizim ruxsatlarini tekshiring."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Tezkor tugmani qayd qilishni boshlab boʻlmadi. Qayta urinib koʻring."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Fayl uzatish allaqachon bajarilmoqda. U tugagach qayta urining."
+
+msgid "Failed stage: "
+msgstr "Muvaffaqiyatsiz bosqich: "
+
+msgid "Reason: "
+msgstr "Sabab: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Jarayon batafsil sabab bermadi."
+
+msgid "Next step: "
+msgstr "Keyingi qadam: "
+
+msgid "Error code: "
+msgstr "Xato kodi: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "30 kun davomida chiquvchi masofaviy foydalanish boʻlmagani uchun bu kompyuter faqat host rejimida. Boshqa kompyuterlarga ulanish uchun shu yerda qayta kiring. Kiruvchi ulanishlar mavjud boʻlib qoladi."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Yozuvlar jildini ochib boʻlmadi: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Masofaviy sozlamalar yaroqsiz"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Sozlama oʻzgarishini ayrim masofaviy oynalarga yuborib boʻlmadi"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Masofaviy oyna sozlamalari mos: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Masofaviy oyna sozlamalari rad etildi: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Masofaviy oyna bitreyti qoʻllanganini tasdiqlab boʻlmadi: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Host boshqa bitreyt chegarasini qoʻlladi: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Masofaviy oyna sozlamalari tasdiqlanmoqda: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Masofaviy oyna sozlamalari mos: {counts} — mos kelmagan oynalar kutmoqda, rad etilgan yoki qayta ulanishi kerak. Har bir asboblar paneli joriy qiymatlarini koʻrsatadi"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Ikki monitorli ulanishlar Pro yoki undan yuqori tariflarda mavjud"
+
+msgid "Could not read network adapters."
+msgstr "Tarmoq adapterlarini oʻqib boʻlmadi."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Administrator ruxsati kerak. “Ruxsat berish”ni qayta bosing."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Masofadan yoqish tayyor · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "BIOS/UEFI da Wake on LAN / PCIe uygʻotishni ham yoqish kerak boʻlishi mumkin."
+
+msgid "Install link sent to your account email."
+msgstr "Oʻrnatish havolasi hisobingiz emailiga yuborildi."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Oʻrnatish havolasini yuborib boʻlmadi. Keyinroq qayta urinib koʻring."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Tanlovingizni saqlab boʻlmadi. Hisobot yuborish yoqilmadi. Qayta urinib koʻring."
+
+msgid "Could not open browser: {url}"
+msgstr "Brauzerni ochib boʻlmadi: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Host tezkor tugmalaridan foydalanish uchun macOS Sozlamalarida AirDesk ga Maxsus imkoniyatlar ruxsatini bering."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS host tezkor tugmalari F1 dan F20 gacha funksiya tugmalarini qoʻllab-quvvatlaydi."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Host tezkor tugmalarini roʻyxatga olib boʻlmadi. Operatsion tizim ruxsatlarini tekshirib, qayta urining."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Bu tezkor tugma allaqachon band. Boshqa tugmalar birikmasini tanlang."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Operatsion tizim bu tezkor tugmani band qilgan. Boshqa tugmalar birikmasini tanlang."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Tezkor tugma sozlamalarini saqlab boʻlmadi. Qayta urinib koʻring."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Tugma bilan birga Ctrl, Alt yoki Meta ni qoʻshing."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Bu tezkor tugmani qoʻllab boʻlmadi. Boshqa tugmalar birikmasini tanlang."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Oldingi ekranni tozalash toʻxtab qoldi. Yangi ekran ulanishlari vaqtincha mavjud emas; kiritish va terminal seanslari ishlashda davom etadi."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Amalni bajarib boʻlmadi. Ulanish va tizim ruxsatlarini tekshirib, qayta urining."
+
+msgid "Authenticated user"
+msgstr "Autentifikatsiyadan oʻtgan foydalanuvchi"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Masofaviy ulanish"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk masofaviy kirish boshlandi."
+
+msgid "A remote connection has started."
+msgstr "Masofaviy ulanish boshlandi."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Barcha masofaviy ulanishlarni tugatish uchun shu kompyuterda {shortcut} ni bosing."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Kompyuter: {computer}\nFoydalanuvchi: {account}"
+
+msgid "Dismiss"
+msgstr "Yopish"
+
+msgid "Restart"
+msgstr "Qayta ishga tushirish"
+
+msgid "Start when the computer starts"
+msgstr "Kompyuter yonganda ishga tushirish"
+
+msgid "Quit"
+msgstr "Chiqish"
+
+msgid "Turn off host service"
+msgstr "Host xizmatini oʻchirish"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — Host ishlamoqda"
+
+msgid "Choose up to 16 files per send."
+msgstr "Har bir yuborishda koʻpi bilan 16 ta fayl tanlang."
+
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "/ \\ : * ? \" < > | belgilarisiz yaroqli nom ishlating"
+
+msgid "Open a folder first."
+msgstr "Avval jildni oching."
+
+msgid "There is nothing to send here."
+msgstr "Bu yerda yuboradigan hech narsa yoʻq."
+
+msgid "Created"
+msgstr "Yaratildi"
+
+msgid "Renamed"
+msgstr "Nomi oʻzgartirildi"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Bu joylashuvni yuklab boʻlmadi. Yoʻl va host ruxsatlarini tekshiring."
+
+msgid "Preparing files…"
+msgstr "Fayllar tayyorlanmoqda…"
+
+msgid "Preparing download…"
+msgstr "Yuklab olish tayyorlanmoqda…"
+
+msgid "Downloading…"
+msgstr "Yuklab olinmoqda…"
+
+msgid "File sent"
+msgstr "Fayl yuborildi"
+
+msgid "Transfer skipped"
+msgstr "Uzatish oʻtkazib yuborildi"
+
+msgid "The source and destination are the same item."
+msgstr "Manba va maqsad bir xil element."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Jild metamaʼlumoti 16 MiB dan oshdi. Kichikroq guruhlarda yuboring."
+
+msgid "There is not enough free space at the destination."
+msgstr "Maqsad joyda boʻsh joy yetarli emas."
+
+msgid "Available space unknown"
+msgstr "Boʻsh joy nomaʼlum"
+
+msgid "free"
+msgstr "boʻsh"
+
+msgid "Download complete"
+msgstr "Yuklab olish tugallandi"
+
+msgid "Cancelling…"
+msgstr "Bekor qilinmoqda…"
+
+msgid "Transfer cancelled"
+msgstr "Uzatish bekor qilindi"
+
+msgid "Connection ended"
+msgstr "Ulanish tugadi"
+
+msgid "Folder"
+msgstr "Jild"
+
+msgid "File"
+msgstr "Fayl"
+
+msgid "Quick access"
+msgstr "Tezkor kirish"
+
+msgid "Use a shorter file name filter."
+msgstr "Fayl nomi uchun qisqaroq filtr ishlating."
+
+msgid "Home"
+msgstr "Bosh sahifa"
+
+msgid "Desktop"
+msgstr "Ish stoli"
+
+msgid "Documents"
+msgstr "Hujjatlar"
+
+msgid "Downloads"
+msgstr "Yuklanmalar"
+
+msgid "Pictures"
+msgstr "Rasmlar"
+
+msgid "Music"
+msgstr "Musiqa"
+
+msgid "Videos"
+msgstr "Videolar"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Bunday nomli fayl allaqachon bor. Boshqa nom tanlang."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Fayllarga kirib boʻlmaydi. Host ruxsatlarini tekshirib, seansni qayta oching."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Bu jildga kirish rad etildi. Hostda fayllarga kirishga ruxsat bering, soʻng qayta urining."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Uzatish vaqtida manba oʻzgardi. Uni qayta yuboring."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Fayl uzatishni tekshirish uchun ikkala qurilmada AirDesk ni yangilang."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Faylni tekshirish muvaffaqiyatsiz tugadi. Maqsad fayl almashtirilmadi; qayta urining."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Tekshirish uchun faylni oʻqib boʻlmadi. Kirish huquqini tekshirib, qayta urining."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Host fayllarga kirishni tasdiqlamadi. Ikkala kompyuterni yangilab, host ruxsatlarini tekshiring."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Ramziy havolalar qoʻllab-quvvatlanmaydi. Asl jildni tanlang."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Faylni uzatib boʻlmadi. Joylashuv, ruxsatlar va boʻsh joyni tekshiring."
+
+msgid "Original preserved at: {detail}"
+msgstr "Asli saqlandi: {detail}"
+
+msgid "Sending {name}"
+msgstr "{name} yuborilmoqda"
+
+msgid "Attention"
+msgstr "Diqqat"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Kiritish 16 KiB dan oshdi va yuborilmadi."
+
+msgid "Closing"
+msgstr "Yopilmoqda"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Terminal oynasini ishga tushirib boʻlmadi."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Kiritish navbatga qoʻyilmadi. Seansni yopib, qayta oching."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Terminal oʻlchamini yuborib boʻlmadi. Seansni yopib, qayta oching."
+
+msgid "Unable to send terminal response."
+msgstr "Terminal javobini yuborib boʻlmadi."
+
+msgid "Unable to process terminal output."
+msgstr "Terminal chiqishini qayta ishlab boʻlmadi."
+
+msgid "Too many terminal responses."
+msgstr "Terminal javoblari juda koʻp."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Host sozlamalarida Masofaviy terminalni yoqing."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Bu ulanishga masofaviy terminalga kirishga ruxsat yoʻq."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Hostda masofaviy terminaldan foydalanish oʻchirilgan. Uning sozlamalarini tekshiring."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Host terminali tugadi. Bu oynani yopib, qayta oching."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Kiritish qisman yetib borgan boʻlishi mumkin. Chiqishni tekshirib, seansni qayta oching; buyruqni koʻr-koʻrona qayta yubormang."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Terminal xatosi. Seansni yopib, qayta oching."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Terminal chiqishi yoʻqoldi. Seansni yopib, qayta oching."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Terminal oʻlchamini oʻzgartirishni tasdiqlab boʻlmadi."
+
+msgid "Connection ended."
+msgstr "Ulanish tugadi."
+
+msgid "Terminal closed."
+msgstr "Terminal yopildi."
+
+msgid "Terminal communication error."
+msgstr "Terminal aloqasi xatosi."
+
+msgid "Terminal connection was lost."
+msgstr "Terminal ulanishi uzildi."
+
+msgid "Switch windows"
+msgstr "Oynalarni almashtirish"
+
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+msgid "Two-way file transfer rate"
+msgstr "Ikki tomonlama fayl uzatish tezligi"
+
+msgid "Toolbar command"
+msgstr "Asboblar paneli buyrugʻi"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Maxfiylik ekrani qoplamasi holatini tasdiqlab boʻlmadi. Uni qayta oʻchirib koʻring."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Maxfiylik yoqilgan: host ekrani yashirin. Mahalliy kiritishga ruxsat berilgan"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Maxfiylik oʻchirilgan: host ekrani tiklandi"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Maxfiylik yoqilgan: host ekrani va mahalliy kiritish himoyalangan"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Maxfiylik oʻchirilgan: host ekrani va kiritish tiklandi"
+
+msgid "{action} applied"
+msgstr "{action} qoʻllandi"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: soʻrov Windows xizmatiga yuborildi"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Maxfiylikni boshqa masofaviy ulanish ishlatmoqda yoki u boʻshatilmoqda"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: oldingi buyruq hali qayta ishlanmoqda. Birozdan keyin urining"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Maxfiylik rejimi Pro hisobida mavjud"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: host joriy muhitida buni qoʻllab-quvvatlamaydi"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del bajarilmadi: host AirdeskService va Services ga ruxsat beruvchi Windows dasturiy SAS siyosatini tekshiring"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: hostda qoʻllab boʻlmadi (host logini tekshiring)"
+
+msgid "Privacy mode is on"
+msgstr "Maxfiylik rejimi yoqilgan"
+
+msgid "Privacy mode is off"
+msgstr "Maxfiylik rejimi oʻchirilgan"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: buyruqni yuborib boʻlmadi"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: host kutilmoqda"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: hostdan javob yoʻq. Host yangilanishi/ulanishini tekshiring (qoʻllangani tasdiqlanmagan)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Saqlangan displey rejimini qoʻllab boʻlmadi; displey joriy rejimida ochilmoqda"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Host displey rejimini oʻzgartirib boʻlmadi: qoʻllab-quvvatlanadigan aniqlik va yangilanish chastotalarini tekshiring"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Internet yoʻlida strim {fps} FPS boʻlib, 2x interpolyatsiya bilan 240 FPS da koʻrsatiladi."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS faqat mahalliy tarmoq (LAN) ulanishida mavjud; {fps} FPS da uzatilmoqda."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Bu displey {hz} Hz da ishlaydi; {fps} FPS da uzatilmoqda."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Displeyni almashtirishga javob kelmadi, shuning uchun aniqlikni oʻzgartirish bekor qilindi. Uni qayta tanlang"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Kodek, 4:4:4 yoki dekoderni oʻzgartirishdan oldin 8 bitli rangni tanlab, tasdigʻini kuting."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Bu renderlagich bilan dasturiy dekoder mavjud emas"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Renderlagich oʻzgarishlari qayta ulangandan keyin qoʻllanadi"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "{renderer} renderlagichiga oʻzgarish qayta ulangandan keyin qoʻllanadi"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Apparat kodlash mavjud emas, shuning uchun kodlash CPU ga oʻtkazildi."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Virtual displeyni faollashtirib boʻlmadi. Sozlamalar > Displeylar boʻlimida “Displey qoʻshish”ni tanlang."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Masofaviy kompyuterda AirDeskVDD oʻrnatilmagan. Uning ekrani GDI yozib olish bilan koʻrsatilmoqda."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "Masofaviy kompyuterdagi AirDeskVDD mavjud emas. Uning ekrani GDI yozib olish bilan koʻrsatilmoqda."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Masofaviy kompyuterda AirDeskVDD oʻrnatilmagan"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Masofaviy kompyuter virtual displeylarni qoʻllab-quvvatlamaydi"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Masofaviy kompyuterdagi virtual displeyni oʻzgartirib boʻlmadi"
+
+msgid "Relative mouse mode"
+msgstr "Nisbiy sichqoncha rejimi"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: mutlaq rejimga oʻtish"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (mavjud emas)"
+
+msgid "Custom {size}"
+msgstr "Maxsus {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Avto"
+
+msgid "Default"
+msgstr "Standart"
+
+msgid "Display {index}"
+msgstr "Displey {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Bufer yuborilmoqda... {percent}%"
+
+msgid "No video signal"
+msgstr "Video signal yoʻq"
+
+msgid "Unlimited"
+msgstr "Cheklanmagan"
+
+msgid "Connecting..."
+msgstr "Ulanmoqda..."
+
+msgid "Host blocked this screen"
+msgstr "Host bu ekranni blokladi"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Joriy yozib olish yoʻli mahalliy maxfiylikni qoʻllab-quvvatlamaydi"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Maxfiylik boʻshatilmoqda. Birozdan keyin urining"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Maxfiylikni qoʻllash vaqti tugadi yoki bekor qilindi"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Qoʻllab-quvvatlanmaydigan fayl nomi: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Uzatish identifikatorini yaratib boʻlmadi"
+
+msgid "File transfer encryption is not supported"
+msgstr "Fayl uzatishni shifrlash qoʻllab-quvvatlanmaydi"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 ni ishga tushirib boʻlmadi"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 qoʻllab-quvvatlanmaydi"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 hisoblab boʻlmadi"
+
+msgid "Not a valid absolute file path"
+msgstr "Yaroqli mutlaq fayl yoʻli emas"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Ramziy havolalar va bogʻlangan jildlarni uzatib boʻlmaydi"
+
+msgid "Could not read the file"
+msgstr "Faylni oʻqib boʻlmadi"
+
+msgid "The file changed during the transfer"
+msgstr "Fayl uzatish vaqtida oʻzgardi"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Shu uzatish boshqa ulanishda bajarilmoqda"
+
+msgid "The file list is too large or empty"
+msgstr "Fayllar roʻyxati juda katta yoki boʻsh"
+
+msgid "Invalid file size"
+msgstr "Yaroqsiz fayl hajmi"
+
+msgid "The file is too large"
+msgstr "Fayl juda katta"
+
+msgid "Invalid file information"
+msgstr "Yaroqsiz fayl maʼlumoti"
+
+msgid "The total file size is too large"
+msgstr "Fayllarning umumiy hajmi juda katta"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Takroriy fayl nomlari yoki faqat harf kattaligi bilan farq qiluvchi nomlar"
+
+msgid "Invalid folder structure"
+msgstr "Yaroqsiz jild tuzilmasi"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Ulanish yopildi yoki fayl uzatishga ruxsat yoʻq"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Fayl uzatish bekor qilindi. Davom ettirish uchun qayta yuboring"
+
+msgid "Could not create a file transfer packet"
+msgstr "Fayl uzatish paketini yaratib boʻlmadi"
+
+msgid "No file transfer path is available"
+msgstr "Fayl uzatish yoʻli mavjud emas"
+
+msgid "The file transfer path is not responding"
+msgstr "Fayl uzatish yoʻli javob bermayapti"
+
+msgid "File reception cancelled"
+msgstr "Faylni qabul qilish bekor qilindi"
+
+msgid "The other PC could not save the file"
+msgstr "Narigi kompyuter faylni saqlay olmadi"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Narigi kompyuterning qabul tasdigʻini kutish toʻxtatildi. Davom ettirish uchun qayta yuboring"
+
+msgid "Could not save the received file to disk"
+msgstr "Qabul qilingan faylni diskka saqlab boʻlmadi"
+
+msgid "The file list is nested too deeply"
+msgstr "Fayllar roʻyxati juda chuqur joylashgan"
+
+msgid "Invalid recovery identifier"
+msgstr "Yaroqsiz tiklash identifikatori"
+
+msgid "The saved transfer information does not match"
+msgstr "Saqlangan uzatish maʼlumoti mos kelmaydi"
+
+msgid "Could not save the resume information"
+msgstr "Davom ettirish maʼlumotini saqlab boʻlmadi"
+
+msgid "Invalid partial file"
+msgstr "Yaroqsiz qisman fayl"
+
+msgid "Invalid file index"
+msgstr "Yaroqsiz fayl indeksi"
+
+msgid "The file receive position does not match"
+msgstr "Faylni qabul qilish oʻrni mos kelmaydi"
+
+msgid "Could not open the partial file"
+msgstr "Qisman faylni ochib boʻlmadi"
+
+msgid "Could not save the received file"
+msgstr "Qabul qilingan faylni saqlab boʻlmadi"
+
+msgid "Could not save an empty file"
+msgstr "Boʻsh faylni saqlab boʻlmadi"
+
+msgid "The file did not arrive completely"
+msgstr "Fayl toʻliq yetib kelmadi"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Faylni tekshirib boʻlmadi. Tiklash uchun qayta yuboring"
+
+msgid "The file list has not been verified yet"
+msgstr "Fayllar roʻyxati hali tekshirilmagan"
+
+msgid "Some files are incomplete"
+msgstr "Ayrim fayllar toʻliq emas"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Bu kompyuterda xuddi shu nomga toʻgʻri keladigan fayl allaqachon mavjud"
+
+msgid "Could not create the received folder"
+msgstr "Qabul qilinganlar jildini yaratib boʻlmadi"
+
+msgid "Could not publish the received file"
+msgstr "Qabul qilingan faylni joylab boʻlmadi"
+
+msgid "Could not deliver the received files"
+msgstr "Qabul qilingan fayllarni yetkazib boʻlmadi"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Qabul qilingan fayllarni buferga qoʻyib boʻlmadi"
+
+msgid "Another file transfer is in progress"
+msgstr "Boshqa fayl uzatish bajarilmoqda"
+
+msgid "The file list size or order is invalid"
+msgstr "Fayllar roʻyxati hajmi yoki tartibi yaroqsiz"
+
+msgid "Duplicate file list"
+msgstr "Takroriy fayllar roʻyxati"
+
+msgid "Invalid restart request"
+msgstr "Yaroqsiz qayta boshlash soʻrovi"
+
+msgid "Could not reset the partial file"
+msgstr "Qisman faylni tiklab boʻlmadi"
+
+msgid "Invalid save confirmation position"
+msgstr "Yaroqsiz saqlash tasdigʻi oʻrni"
+
+msgid "Unsupported file transfer request"
+msgstr "Qoʻllab-quvvatlanmaydigan fayl uzatish soʻrovi"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Faylni qabul qilish navbati toʻla. Davom ettirish uchun qayta yuboring"
+
+msgid "Could not save the recovery identifier"
+msgstr "Tiklash identifikatorini saqlab boʻlmadi"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Saqlangan tiklash identifikatori yaroqsiz"
+
+msgid "A file transfer is already in progress"
+msgstr "Fayl uzatish allaqachon bajarilmoqda"
+
+msgid "The file list is too large"
+msgstr "Fayllar roʻyxati juda katta"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Faqat oddiy fayllar va jildlarni uzatish mumkin"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Koʻpi bilan 10 000 ta fayl va jildni uzatish mumkin"
+
+msgid "The source folder path changed"
+msgstr "Manba jild yoʻli oʻzgardi"
+
+msgid "Unsupported source name"
+msgstr "Qoʻllab-quvvatlanmaydigan manba nomi"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Narigi kompyuter yaroqsiz davom ettirish oʻrni haqida xabar berdi"
+
+msgid "Could not open the file to send"
+msgstr "Yuboriladigan faylni ochib boʻlmadi"
+
+msgid "Invalid save confirmation response"
+msgstr "Yaroqsiz saqlash tasdigʻi javobi"
+
+msgid "File transfer cancelled"
+msgstr "Fayl uzatish bekor qilindi"
+
+msgid "Invalid file save confirmation response"
+msgstr "Faylni saqlash tasdigʻi javobi yaroqsiz"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Jildlarni uzatish uchun ikkala kompyuterda ilovani soʻnggi versiyaga yangilang"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "10 tadan koʻp fayl. Yuborishdan oldin ularni ZIP ga siqish tavsiya etiladi. Tanlangan: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "{count} ta fayl/jild saqlandi · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Fayllar yuborilmoqda…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Fayllar yuborildi. Eski versiyalar saqlanganini tasdiqlamasligi mumkin · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Fayl uzatish boshlanmadi. Hostda fayllar nusxalanganini tekshiring."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Fayllar topilmadi. Hostda fayllardan nusxa olib, qayta urining."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Host buferini oʻqib boʻlmadi. Fayllardan qayta nusxa olib, urinib koʻring."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Host nusxalangan fayllarga kira olmadi. Fayl ruxsatlarini tekshiring."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Har bir uzatishda koʻpi bilan 256 ta fayl yoki jild tanlang."
+
+msgid "Sign in on the host and try again."
+msgstr "Hostda hisobga kirib, qayta urining."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Host fayl uzatishni boshlay olmadi. Qayta urinib koʻring."
+
+msgid "Requested clipboard files from the host"
+msgstr "Hostdan buferdagi fayllar soʻraldi"
+
+msgid "Could not request clipboard files"
+msgstr "Buferdagi fayllarni soʻrab boʻlmadi"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Buferni faqat ulangan masofaviy kompyuterga yuborish mumkin"
+
+msgid "The file transfer connection was closed"
+msgstr "Fayl uzatish ulanishi yopildi"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Narigi kompyuter jild uzatishni qoʻllab-quvvatlamaydi. “ZIP sifatida yuborish”ni tanlang."
+
+msgid "Files received. Ready to paste"
+msgstr "Fayllar qabul qilindi. Qoʻyishga tayyor"
+
+msgid "Verifying received files…"
+msgstr "Qabul qilingan fayllar tekshirilmoqda…"
+
+msgid "Receiving files…"
+msgstr "Fayllar qabul qilinmoqda…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Masofaviy kompyuterda saqlanishi tasdiqlanmoqda… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Jildni ochish"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ekranni yozib olish uchun Pro yoki undan yuqori tarif kerak"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Maxfiylik ulanishini tekshirish vaqti tugadi"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Maxfiylik rejimi mahalliy ravishda oʻchirildi"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Maxfiylik ekrani qoplamasini qoʻllab boʻlmadi. Windows xatosi: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Maxfiylik ekrani qoplamasi olib tashlanganini tasdiqlab boʻlmadi"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Maxfiylik ekrani qoplamasi olib tashlanganini tasdiqlab boʻlmadi: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Maxfiylik rejimi Windows xizmati orqali ulashishda mavjud"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Bu host operatsion tizimi mahalliy ekran maxfiyligini qoʻllab-quvvatlamaydi"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Maxfiylik ulanishi muddati tugadi, shuning uchun ekran qoplamasi olib tashlandi"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Ekran qoplamasini yozib olishdan chiqarib boʻlmagani uchun maxfiylik oʻchirildi"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ekran qoplamasi uchun monitor mavjud emas"
+
+msgid "Could not create the screen cover window"
+msgstr "Ekran qoplamasi oynasini yaratib boʻlmadi"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Kirish seansi oʻzgardi, shuning uchun ekran qoplamasi olib tashlandi"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Monitor sozlamasi oʻzgardi, shuning uchun ekran qoplamasi olib tashlandi"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk maxfiylik rejimi\nFaqat ekran yashirilgan · klaviatura va sichqoncha kiritishiga ruxsat\nOʻchirish uchun: masofaviy asboblar panelida maxfiylik rejimini oʻchiring"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del faqat AirdeskService egaligidagi hostlarda mavjud"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows dasturiy SAS siyosati Services ga ruxsat berishi kerak"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del faqat Windows xizmatli hostlarda qoʻllab-quvvatlanadi"
+
+msgid "Allow remote file access"
+msgstr "Masofaviy fayllarga kirishga ruxsat berish"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk quyidagilarga kira olmadi: {folders}. Bu jildlarga Tizim sozlamalari → Maxfiylik va xavfsizlik → Fayllar va jildlar boʻlimida ruxsat bering. Terminalga kirish yoqilganicha qoladi; fayllarni koʻrish va buyruqlar faqat siz ruxsat bergan joylardan foydalana oladi. Boshqa himoyalangan joylar uchun Diskka toʻliq kirish ixtiyoriy va uni Tizim sozlamalarida oʻzingiz yoqishingiz kerak."
+
+msgid "Files & Folders settings"
+msgstr "Fayllar va jildlar sozlamalari"
+
+msgid "Later"
+msgstr "Keyinroq"
+
+msgid "Full Disk Access settings"
+msgstr "Diskka toʻliq kirish sozlamalari"
+
+msgid "Permission needed for file transfer"
+msgstr "Fayl uzatish uchun ruxsat kerak"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk fayllarni Yuklanmalar jildingiz (Downloads/AirDesk) orqali yuboradi va qabul qiladi. Tizim sozlamalari → Maxfiylik va xavfsizlik → Fayllar va jildlar boʻlimida AirDesk ga Yuklanmalar ruxsatini bering."
+
+msgid "Open settings"
+msgstr "Sozlamalarni ochish"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Bu kod, muvaffaqiyatsiz bosqich va batafsil sababni xabar qiling."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Kirish maʼlumotlaringizni tekshirib, qayta kiring."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Hostning kirish, daraja va tasdiqlash sozlamalarini egasi bilan tekshiring."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "API javobi va AirDesk serveriga ulanishni tekshirib, qayta urining."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Kompyuterlar roʻyxatini yangilab, host onlayn va ulashilayotganini tekshiring."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Host egasidan ulanish soʻrovini tekshirishni soʻrab, qayta urining."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Host egasi soʻrovni tasdiqlashga tayyor boʻlganda qayta urining."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Javob sababini qayd qiling va ilova hamda server versiyalari mosligini tekshiring."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Email tasdiqlash havolasini shu kompyuterda, oʻsha tarmoqdan oching, soʻng qayta kiring. Havola 15 daqiqa amal qiladi."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Tasdiqlash emailini yuborib boʻlmadi. Biroz kutib, qayta kiring."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Boshqa kompyuterlarga ulanish uchun shu kompyuterda qayta kiring. Kiruvchi ulanishlar mavjud boʻlib qoladi."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Kirish muddati tugadi. Qayta kiring."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Bu kompyuterning sanasi va vaqtini tekshiring, tizim soatini sinxronlang, soʻng qayta urining."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Ikkala kompyuterda LAN qidiruvi va STUN/NAT kuzatuvlarini tekshiring. Faqat STUN xatosi UDP bloklanganini isbotlamaydi."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Ikkala kompyuterda host, marshrut va ilovaga xos UDP fayrvol qoidalarini tekshiring."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Punch sinovlaridan keyin toʻgʻridan-toʻgʻri UDP ulanish urinishi vaqti tugadi. Qayta urining va ikkala qurilmaning ulanish loglari hamda tarmoq sozlamalarini solishtiring. Vaqt tugashi uning sababi yoki aybdor qurilmani koʻrsatmaydi."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Ikkala tomonning handshake va identifikatsiya loglarini tekshirib, qayta urining."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Host shaxsi va seans avtorizatsiyasini tekshiring. Sertifikat tekshiruvini chetlab oʻtmang."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Soʻralgan UDP portni qaysi mahalliy jarayon band qilganini tekshiring va boʻsh port bilan qayta urining."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Host toʻxtaganmi yoki tarmoqlardan biri oʻzgarganmi tekshiring, soʻng qayta ulaning."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Masofaviy seans avtorizatsiyasi muddati tugadi yoki bekor qilindi. Kirishni qayta tasdiqlash uchun qayta ulaning."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Batafsil sababda mijoz GPU drayveri va renderlagich usulini tekshiring."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Mijoz kodek muhiti va GPU qoʻllab-quvvatlashini tekshiring; qoʻllab-quvvatlanadigan kodek va piksel formatini sinab koʻring."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Hostda tanlangan displey, ekranni yozib olish ruxsati va yozib olish usulini tekshiring."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Host kodlagich muhiti va drayverini tekshiring; qoʻllab-quvvatlanadigan aniqlik, kodek va HDR sozlamalari bilan qayta urining."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Host VDD drayveri, displeylar tuzilishi va ADD/SELECT tasdigʻini tekshiring."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Host yozib olish/kodlash/yuborish hisoblagichlarini mijoz qabul hisoblagichlari bilan solishtiring."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Mijozda paket yoʻqotilishi, kadr yigʻish va eskirgan kadr hisoblagichlarini tekshiring."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Yigʻilgan va dekodlangan kadr hisoblagichlarini solishtirib, dekoder xatosini koʻring."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Chizilgan kadr hisoblagichlari, mijoz oynasi va GPU koʻrsatish xatolarini tekshiring."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Audio qurilma tanlovi, ruxsatlar va yozib olish/ijro xatosini tekshiring."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Kiritish ruxsatlari va hostning interaktiv kiritish yordamchisini tekshiring."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Host ViGEmBus drayveri va virtual kontroller ulanishi natijasini tekshiring."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Sababda koʻrsatilgan ruxsatni OT sozlamalarida bering, soʻng qayta urining."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Oʻrnatilgan bajariluvchi fayl va ish fayllari mavjudligini tekshiring."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Quyi jarayon logi va xato hisobotini yigʻing; oxirgi bosqich faqat kuzatuvdir."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Oxirgi bosqich va uning hisoblagichlarini koʻrib chiqing; qayta urinishdan oldin quyi jarayonni tekshiring."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Sozlama qiymati, qurilma qoʻllab-quvvatlashi va host tasdigʻini tekshiring."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Xotira joyi va AirDesk holat jildiga kirishni tekshiring."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Host xizmati/jarayoni logi va ishga tushmagan komponentni tekshiring."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Bosqich xabar qilinmagan"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Masofaviy oynani ishga tushirish"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Kirishni tekshirish"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Hostni qidirish"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Tarmoq marshrutini aniqlash"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Server seansini avtorizatsiyalash"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Host tasdigʻi"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Host shaxsini tekshirish"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Toʻgʻridan-toʻgʻri UDP ulanishi / xavfsiz handshake"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Masofaviy oynani ishga tayyorlash"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Video dekoderni ishga tayyorlash"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Audioni ishga tayyorlash"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Kiritishni ishga tayyorlash"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtual displeyni tanlash"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Birinchi video paket"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Video kadrni qayta yigʻish"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Birinchi dekodlangan kadr"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Birinchi kadrni koʻrsatish"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Striming"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Loglarni yuborish uchun HTTPS API manzili kerak. Server sozlamasini tekshiring."
+
+msgid "Check your sign-in and try again."
+msgstr "Kirishingizni tekshirib, qayta urining."
+
+msgid "Too many reports. Please try again later."
+msgstr "Hisobotlar juda koʻp. Keyinroq qayta urinib koʻring."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Yuklanayotgan hajm juda katta. Bu oynani yopib, yangi hisobot tayyorlang."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Server bu hisobot yoki rozilik versiyasini tekshira olmadi. Ilovani yangilab, qayta urining."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Bu serverda log yuborish mavjud emas. Keyinroq qayta urinib koʻring."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Yetkazilganini tasdiqlab boʻlmadi. Ulanishni tekshirib, qayta urining. Hisobot allaqachon yetib borgan boʻlishi mumkin."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Ilova loglari topilmadi. Muammoni takrorlab, bu oynani qayta oching."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Loglarni tayyorlab boʻlmadi. Bu oynani yopib, qayta urining."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Brauzerni ochib boʻlmadi. {url} manziliga kiring."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Tavsifni 1 000 UTF-8 baytdan oshirmang."
+
+msgid "Logs exceed the upload limit."
+msgstr "Loglar yuklash chegarasidan oshib ketdi."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Yordam maʼlumotlarini saqlab boʻlmadi.\n\nPortativ faylni Ish stoli kabi yozish mumkin boʻlgan oddiy jildga koʻchirib, qayta ishga tushiring. Muammo davom etsa, quyidagi chiqish kodini qoʻllab-quvvatlash xizmatiga bering."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk Support bu jilddan allaqachon ishlayapti.\n\nUning ochiq oynasiga qayting. Qayta ishga tushirish uchun avval oʻsha oynadan mavjud dasturdan chiqing."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support kutilmagan xatoga duch keldi.\n\nBu oynani yopib, AirDesk Support ni qayta ishga tushiring. Muammo davom etsa, quyidagi chiqish kodini qoʻllab-quvvatlash xizmatiga bering."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "AirDesk Support ishga tushmadi.\n\nBu oynani yopib, portativ faylni rasmiy veb-saytdan qayta yuklab oling va ishga tushiring. Muammo davom etsa, quyidagi chiqish kodini qoʻllab-quvvatlash xizmatiga bering."
+
+msgid "Exit code: {code}"
+msgstr "Chiqish kodi: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Host bilan ulanish tugadi"
+
+msgid "Product feature approval is turned off."
+msgstr "Mahsulot funksiyasini tasdiqlash oʻchirilgan."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklama · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Batafsil  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklama"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "9 xonali AirDesk raqamini kiriting."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Raqam topilmadi yoki ulanishga ruxsatingiz yoʻq."
+
+msgid "Computer not found."
+msgstr "Kompyuter topilmadi."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Host videoni bu kadr chastotasida yubora olmaydi; joriy kadr chastotasi saqlanadi"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Host videoni soʻralgan kadr chastotasida yubora olmaydi; pastroq kadr chastotasi ishlatiladi"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Bu kadr chastotasi har bir kuzatuvchida Pro talab qiladi; joriy kadr chastotasi saqlanadi"
+
+msgid "Allow AirDesk"
+msgstr "AirDesk ga ruxsat berish"
+
+msgid "Drag AirDesk into the list"
+msgstr "AirDesk ni roʻyxatga torting"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Belgini Tizim sozlamalaridagi ilovalar roʻyxatiga tashlang, soʻng uning kalitini yoqing."
+
+msgid "More options"
+msgstr "Boshqa parametrlar"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Avto rejim ikkala qurilma apparat darajasida qoʻllab-quvvatlaydigan kodekni tanlaydi: avval HEVC, keyin AV1, soʻng H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Avto"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Oʻchiq: displey yangilanishi strim FPS dan kamida 2x yuqori boʻlishi kerak"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Oʻchiq: video 1080p dan katta"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Oʻchiq: 8 bitli SDR video kerak"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Oʻchiq: strim FPS 30–120 boʻlishi kerak"
+
+msgid "Off: display clock unavailable"
+msgstr "Oʻchiq: displey soati mavjud emas"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Masofaviy kompyuter kirilgan ish stoliga oʻtmoqda. Qayta ulanmoqda..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Strim FPS dan koʻpi bilan 4× gacha"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K yoki past · 8 bitli SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Oʻchiq: video 4K dan katta"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Drayver qabul qilguncha LS1 dan foydalanadi"
+
+msgid "Not allowed on this computer:"
+msgstr "Bu kompyuterda ruxsat etilmagan:"
+
+msgid "keyboard and mouse"
+msgstr "klaviatura va sichqoncha"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "clipboard"
+msgstr "bufer"
+
+msgid "file transfer"
+msgstr "fayl uzatish"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Ayrim elementlarni oʻchirib boʻlmadi. Qolganlarini koʻrish uchun yangilang."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Elementni oʻchirib boʻlmadi. U boshqa dasturda ochiq boʻlishi mumkin."
+
+msgid "This folder has too many items for this action."
+msgstr "Bu jildda bu amal uchun elementlar juda koʻp."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Bu amaldan foydalanish uchun hostda AirDesk ni yangilang."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Bu matn fayli emas va uni tahrirlab boʻlmaydi."
+
+msgid "This file's text encoding is not supported."
+msgstr "Bu faylning matn kodlashi qoʻllab-quvvatlanmaydi."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "64 MiB dan katta fayllarni tahrirlab boʻlmaydi."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Ayrim belgilarni bu fayl kodlashida saqlab boʻlmaydi."
+
+msgid "Choose a file."
+msgstr "Fayl tanlang."
+
+msgid "Deleting…"
+msgstr "Oʻchirilmoqda…"
+
+msgid "Deleted"
+msgstr "Oʻchirildi"
+
+msgid "Deleted {count} items"
+msgstr "{count} ta element oʻchirildi"
+
+msgid "Duplicating…"
+msgstr "Takrorlanmoqda…"
+
+msgid "Duplicated as {name}"
+msgstr "{name} nomi bilan takrorlandi"
+
+msgid "Opening…"
+msgstr "Ochilmoqda…"
+
+msgid "Saving…"
+msgstr "Saqlanmoqda…"
+
+msgid "Saved"
+msgstr "Saqlandi"
+
+msgid "Another file operation is running."
+msgstr "Boshqa fayl amali bajarilmoqda."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "{line}/{lines}-qator, {column}-ustun"
+
+msgid "The cut buffer is empty"
+msgstr "Qirqish buferi boʻsh"
+
+msgid "Nothing to undo"
+msgstr "Bekor qilinadigan hech narsa yoʻq"
+
+msgid "Nothing to redo"
+msgstr "Qaytariladigan hech narsa yoʻq"
+
+msgid "Not found"
+msgstr "Topilmadi"
+
+msgid "Replaced {count} occurrences"
+msgstr "{count} ta oʻrin almashtirildi"
+
+msgid "Enter a line number"
+msgstr "Qator raqamini kiriting"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Fayllarni yuborish uchun masofaviy kompyuter paneliga tashlang."
+
+msgid "Remote computer"
+msgstr "Masofaviy kompyuter"
+
+msgid "This computer"
+msgstr "Shu kompyuter"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administrator ruxsati rad etildi. Uygʻotish sozlamalari oʻzgartirilmadi."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows hali uygʻotish sozlamalarini qoʻllamoqda. Birozdan keyin qayta tekshiring."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Uygʻotish sozlamalarini oʻzgartirib boʻlmadi. Qayta urining yoki ularni Qurilmalar dispetcherida yoqing."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administrator ruxsati rad etildi. Xizmat oʻzgartirilmadi."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Ruxsat rad etildi. Kirishda ishga tushirish oʻzgartirilmadi."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "AirDesk xizmatini oʻrnatib boʻlmadi. Qayta urining yoki AirDesk ni qayta oʻrnating."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "AirDesk xizmatini olib tashlab boʻlmadi. Qayta urinib koʻring."
+
+msgid "Could not change start on login."
+msgstr "Kirishda ishga tushirishni oʻzgartirib boʻlmadi."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk xizmati oʻrnatildi"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk xizmati olib tashlandi"
+
+msgid "Start on login turned on"
+msgstr "Kirishda ishga tushirish yoqildi"
+
+msgid "Start on login turned off"
+msgstr "Kirishda ishga tushirish oʻchirildi"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administrator ruxsati rad etildi, shuning uchun yangilanish oʻrnatilmadi. “Qayta urinish”ni tanlamaguningizcha yoki AirDesk ni qayta ishga tushirmaguningizcha AirDesk boshqa soʻramaydi."
+
+msgid "This computer is already online."
+msgstr "Bu kompyuter allaqachon onlayn."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Uygʻotish soʻrovi AirDesk qurilmasiga yetkazildi. Kompyuter yongach, holatini tekshiring."
+
+msgid "Last device activity"
+msgstr "Qurilmaning oxirgi faolligi"
+
+msgid "Remote boot"
+msgstr "Masofadan yoqish"
+
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+msgid "{ext} file"
+msgstr "{ext} fayl"
+
+msgid "{count} items"
+msgstr "{count} ta element"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "{files} ta fayl va {folders} ta jild. Umumiy hajm: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Masofaviy kompyuter bu jildga kirishni blokladi. Mac da oʻsha kompyuterda Tizim sozlamalari → Maxfiylik va xavfsizlik → Fayllar va jildlar (yoki Diskka toʻliq kirish) boʻlimida AirDesk ga ruxsat bering."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS bu jildga kirishni blokladi. Tizim sozlamalari → Maxfiylik va xavfsizlik → Fayllar va jildlar (yoki Diskka toʻliq kirish) boʻlimida AirDesk ga ruxsat bering, soʻng yangilang."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Bu kompyuterda ushbu jildga kirish rad etildi."
+
+msgid "CCTV view"
+msgstr "CCTV koʻrinishi"
+
+msgid "Exit CCTV view"
+msgstr "CCTV koʻrinishidan chiqish"
+
+msgid "{count} computers"
+msgstr "{count} ta kompyuter"
+
+msgid "USB sharing service unavailable."
+msgstr "USB ulashish xizmati mavjud emas."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Shu kompyuterdagi USB/IP eksport qilgichni tekshiring."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Shu kompyuterda ulashilgan USB qurilmalar yoʻq."
+
+msgid "Share a device, then search again."
+msgstr "Qurilmani ulashib, qayta qidiring."
+
+msgid "Shared on this PC"
+msgstr "Shu kompyuterda ulashilgan"
+
+msgid "Shared on the remote PC"
+msgstr "Masofaviy kompyuterda ulashilgan"
+
+msgid "Send to remote"
+msgstr "Masofaga yuborish"
+
+msgid "Use on this PC"
+msgstr "Shu kompyuterda ishlatish"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Masofaviy USB qabul qilish mavjud emas."
+
+msgid "Searching the remote PC…"
+msgstr "Masofaviy kompyuter qidirilmoqda…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Masofaviy USB ulashish mavjud emas."
+
+msgid "Search to check the remote PC."
+msgstr "Masofaviy kompyuterni tekshirish uchun qidiring."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Masofaviy kompyuterda ulashilgan USB qurilmalar yoʻq."
+
+msgid "Other USB devices on this PC"
+msgstr "Shu kompyuterdagi boshqa USB qurilmalar"
+
+msgid "This PC"
+msgstr "Shu kompyuter"
+
+msgid "Remote PC"
+msgstr "Masofaviy kompyuter"
+
+msgid "Searching this PC…"
+msgstr "Shu kompyuter qidirilmoqda…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Masofaviy kompyuterdagi boshqa USB qurilmalar"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Masofaviy kompyuterda Windows ish stoli qulfini oching."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Masofaviy USB kiritish va fayl uzatish ruxsatlarini talab qiladi."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Masofaviy kompyuter USB qurilmalarni aniqlashni qoʻllab-quvvatlamaydi."
+
+msgid "Remote USB search timed out."
+msgstr "Masofaviy USB qidiruvi vaqti tugadi."
+
+msgid "Remote USB search failed."
+msgstr "Masofaviy USB qidiruvi muvaffaqiyatsiz tugadi."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Ulangan qurilmalar uchun masofaviy kompyuterda yangiroq AirDesk kerak."
+
+msgid "Share a device locally to send it."
+msgstr "Yuborish uchun qurilmani mahalliy ulashing."
+
+msgid "{count} more USB devices"
+msgstr "Yana {count} ta USB qurilma"
+
+msgid "USB devices"
+msgstr "USB qurilmalar"
+
+msgid "USB device"
+msgstr "USB qurilma"
+
+msgid "Refresh"
+msgstr "Yangilash"
+
+msgid "Forwarding"
+msgstr "Yoʻnaltirilmoqda"
+
+msgid "Release device"
+msgstr "Qurilmani boʻshatish"
+
+msgid "This PC → Remote PC"
+msgstr "Shu kompyuter → Masofaviy kompyuter"
+
+msgid "Remote PC → This PC"
+msgstr "Masofaviy kompyuter → Shu kompyuter"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Shu kompyuterdagi USB qurilmalarni tekshirish uchun yangilang."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Masofaviy kompyuterdagi USB qurilmalarni tekshirish uchun yangilang."
+
+msgid "Share a device, then refresh."
+msgstr "Qurilmani ulashib, yangilang."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Boʻlmasa, shu kompyuterga USB/IP ni oʻrnating."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Boʻlmasa, masofaviy kompyuterga USB/IP ni oʻrnating."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Sozlamalar → Hosting → USB/IP ni oʻrnatish"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Vaqtinchalik ulashishni yoqish uchun shu kompyuterda Sozlamalar → Hosting boʻlimida USB/IP ni tekshiring."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Qabul qiluvchi kompyuterga USB/IP kerak."
+
+msgid "Share and send"
+msgstr "Ulashib yuborish"
+
+msgid "Not shared"
+msgstr "Ulashilmagan"
+
+msgid "Preparing USB device…"
+msgstr "USB qurilma tayyorlanmoqda…"
+
+msgid "Reconnect this session"
+msgstr "Bu seansni qayta ulang"
+
+msgid "Reconnecting"
+msgstr "Qayta ulanmoqda"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Egasidan masofaviy kompyuterda ulashishni soʻrang."
+
+msgid "USB permissions required."
+msgstr "USB ruxsatlari kerak."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Kiritish, klaviatura, sichqoncha va fayl uzatish"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "Send as mic"
+msgstr "Mikrofon sifatida yuborish"
+
+msgid "The whole USB device moves."
+msgstr "Butun USB qurilma koʻchiriladi."
+
+msgid "Sets the remote default input."
+msgstr "Masofaviy standart kirishni belgilaydi."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofon masofaviy standart kirish sifatida ulandi."
+
+msgid "Share microphone"
+msgstr "Mikrofonni ulashish"
+
+msgid "Stop sharing microphone"
+msgstr "Mikrofon ulashishni toʻxtatish"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Bu mikrofon masofaviy kompyuter bilan ulashilmoqda."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofon ulashish toʻxtatildi."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Hostda mikrofon qabulini tekshiring. Windows uchun AirDesk USB/IP kerak."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Mikrofoningizni ulashish uchun hostda AirDesk ni yangilang."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofonni ulashish audio ruxsatini talab qiladi."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Mikrofoningiz va uning maxfiylik ruxsatlarini tekshiring."
+
+msgid "Checking the remote microphone…"
+msgstr "Masofaviy mikrofon tekshirilmoqda…"
+
+msgid "Host microphone unavailable"
+msgstr "Host mikrofoni mavjud emas"
+
+msgid "Host microphone ready"
+msgstr "Host mikrofoni tayyor"
+
+msgid "USB audio"
+msgstr "USB audio"
+
+msgid "USB/IP setup required"
+msgstr "USB/IP sozlashi kerak"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Shu kompyuterda USB/IP ni sozlash uchun qurilmani tanlang."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "USB/IP sozlanib, bu qurilma ulashilsinmi?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk administrator tasdigʻi bilan USB/IP sozlashini ochadi, soʻng bu qurilmani ulashadi. Sozlash USB hablarni qayta ishga tushirishi va ulashish xizmatini talab boʻyicha ishga tushadigan qilishi mumkin."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Barcha audio funksiyalari birga koʻchadi. Mikrofon avtomatik tanlanmasa, masofaviy kompyuterda Ovoz → Kirish boʻlimida tanlang."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "Bu seans uzilganda USB ulashish tugaydi. Masofadan ishlatilayotganda qurilma mahalliy ravishda mavjud boʻlmaydi."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB audio ulandi. Mikrofonni masofaviy kompyuterda Ovoz → Kirish boʻlimida tanlang."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk usbipd-win 5.3.0 ni tekshira olmadi. Uning versiyasi, imzosi va oʻrnatish jildini tekshiring."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "USB/IP sozlashini yakunlash uchun Windows ni qayta ishga tushiring."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control USB/IP sozlashini blokladi. Administratoringizga murojaat qiling."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP sozlashi muvaffaqiyatsiz tugadi. Sozlamalar → Hosting boʻlimida USB/IP ni tekshiring."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Vaqtinchalik USB ulashish hamon oʻchiq. Boshqa USB/IP ulanishlarini yoping hamda xizmat va fayrvol sozlamalarini tekshiring."
+
+msgid "Device"
+msgstr "Qurilma"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Bu qurilma seans tugagandan keyin ham ulashilgan boʻlib qoladi. USB/IP xizmatiga ulana oladigan boshqa kompyuterlar ham unga kirishi mumkin. Masofadan ishlatilayotganda qurilma mahalliy ravishda mavjud boʻlmaydi."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Ulashishni toʻxtatish uchun bus ID ni usbipd list bilan tekshirib, quyidagi buyruqni administrator sifatida bajaring:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB ulashish bekor qilindi."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB qurilma oʻzgardi. Roʻyxatni yangilab, qayta urining."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB ulashib boʻlmadi. USB/IP xizmatini tekshirib, roʻyxatni yangilang."
+
+msgid "This USB device is already in use"
+msgstr "Bu USB qurilma allaqachon band"
+
+msgid "The host USB connection limit was reached"
+msgstr "Host USB ulanishlar chegarasiga yetildi"
+
+msgid "This USB session is already open"
+msgstr "Bu USB seans allaqachon ochiq"
+
+msgid "The USB device check timed out"
+msgstr "USB qurilmani tekshirish vaqti tugadi"
+
+msgid "USB/IP device check could not start"
+msgstr "USB/IP qurilma tekshiruvini boshlab boʻlmadi"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Qabul qiluvchi kompyuterda USB/IP ni tekshirib, roʻyxatni yangilang."
+
+msgid "USB device connection stopped"
+msgstr "USB qurilma ulanishi toʻxtadi"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "USB qurilmani qayta ulab boʻlmadi. Roʻyxatni yangilab, qayta urining."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB ulashish soʻrovi"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Soʻrovni AirDesk asosiy oynasida koʻrib chiqing."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Mikrofonni sozlash kerak"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Mikrofon audiosini qabul qilish uchun AirDesk asosiy oynasidan USB/IP drayverini oʻrnating."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · USB/IP qabul drayveri yoʻq"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "USB qurilmalarni qabul qilish uchun AirDesk asosiy oynasini ochib, drayverni oʻrnating."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB ulashish"
+
+msgid "The USB share request was not approved."
+msgstr "USB ulashish soʻrovi tasdiqlanmadi."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Masofaviy USB qurilmani ulab boʻlmadi. AirDesk dagi USB menyusini tekshiring."
+
+msgid "USB device connection requested"
+msgstr "USB qurilmani ulash soʻraldi"
+
+msgid "USB device disconnected"
+msgstr "USB qurilma uzildi"
+
+msgid "USB device connected"
+msgstr "USB qurilma ulandi"
+
+msgid "USB device connection timed out"
+msgstr "USB qurilmani ulash vaqti tugadi"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Boshqasini ulash uchun mavjud USB qurilmani uzing"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Qayta qidiring; bu USB qurilma endi shu ID ostida ulashilmagan"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP Pro aʼzolik hamda yoqilgan klaviatura, sichqoncha va fayl uzatish ruxsatlarini talab qiladi"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP eksporti faol Windows ish stolini talab qiladi"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP eksporti endi mavjud emas"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP tayyor emas"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Bu USB qurilma allaqachon ulangan yoki ulanmoqda"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Oldingi USB qurilma uzilishi tugashini kuting"
+
+msgid "Administrator permission was declined."
+msgstr "Administrator ruxsati rad etildi."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Qabul qiluvchi kompyuterni aniqlab boʻlmadi."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Ulashish hali ham yoqiq boʻlishi mumkin. USB qurilmalar roʻyxatini tekshiring."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Yoʻnaltirish bekor qilindi. USB ulashish hali yoqiqligini tekshiring."
+
+msgid "Remote volume"
+msgstr "Masofaviy ovoz balandligi"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Yuqoriga aylantirish"
+
+msgid "Scroll down"
+msgstr "Pastga aylantirish"
+
+msgid "Menu"
+msgstr "Menyu"
+
+msgid "Show"
+msgstr "Koʻrsatish"
+
+msgid "Absolute mouse mode"
+msgstr "Mutlaq sichqoncha rejimi"
+
+msgid "Automatic"
+msgstr "Avtomatik"
+
+msgid "Exit fullscreen"
+msgstr "Toʻliq ekrandan chiqish"
+
+msgid "Hide log"
+msgstr "Logni yashirish"
+
+msgid "Hide toolbar"
+msgstr "Asboblar panelini yashirish"
+
+msgid "Keyboard and navigation"
+msgstr "Klaviatura va navigatsiya"
+
+msgid "Next"
+msgstr "Keyingi"
+
+msgid "Previous"
+msgstr "Oldingi"
+
+msgid "Recent apps"
+msgstr "Soʻnggi ilovalar"
+
+msgid "Refresh Android screen"
+msgstr "Android ekranini yangilash"
+
+msgid "Show all windows"
+msgstr "Barcha oynalarni koʻrsatish"
+
+msgid "Source size"
+msgstr "Manba oʻlchami"
+
+msgid "Stream resolution"
+msgstr "Strim aniqligi"
+
+msgid "Host video total"
+msgstr "Host video jami"
+
+msgid "Host capture"
+msgstr "Host yozib olishi"
+
+msgid "Host encode"
+msgstr "Host kodlashi"
+
+msgid "Host video frame time"
+msgstr "Host video kadr vaqti"
+
+msgid "Client video total"
+msgstr "Mijoz video jami"
+
+msgid "Client decode"
+msgstr "Mijoz dekodlashi"
+
+msgid "Client video frame time"
+msgstr "Mijoz video kadr vaqti"
+
+msgid "Network latency"
+msgstr "Tarmoq kechikishi"
+
+msgid "Host audio total"
+msgstr "Host audio jami"
+
+msgid "Host audio encode"
+msgstr "Host audio kodlashi"
+
+msgid "Host audio frame time"
+msgstr "Host audio kadr vaqti"
+
+msgid "Client audio total"
+msgstr "Mijoz audio jami"
+
+msgid "Client audio decode"
+msgstr "Mijoz audio dekodlashi"
+
+msgid "Client audio frame time"
+msgstr "Mijoz audio kadr vaqti"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk paket koʻrsatkichlari"
+
+msgid "Request PDF printing"
+msgstr "PDF chop etishni soʻrash"
+
+msgid "Select a PDF to print on {host}"
+msgstr "{host} da chop etiladigan PDF ni tanlang"
+
+msgid "Send to remote printer"
+msgstr "Masofaviy printerga yuborish"
+
+msgid "PDF documents"
+msgstr "PDF hujjatlar"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "PDF yaroqsiz yoki oʻzgargan. 256 MiB gacha mahalliy PDF tanlang."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF chop etish topshirigʻi allaqachon bajarilmoqda."
+
+msgid "Could not open the PDF chooser."
+msgstr "PDF tanlagichni ochib boʻlmadi."
+
+msgid "PDF print request queued."
+msgstr "PDF chop etish soʻrovi navbatga qoʻyildi."
+
+msgid "PDF print request failed."
+msgstr "PDF chop etish soʻrovi bajarilmadi."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Bu seans uchun masofadan chop etish mavjud emas."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — Masofaviy PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF host chop etish portaliga yuborildi."
+
+msgid "Printing was cancelled on the host."
+msgstr "Hostda chop etish bekor qilindi."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF chop etishga yuborilgani tasdiqlanmagan. Qayta urinishdan oldin host chop etish navbatini tekshiring."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF host chop etish ishlovchisiga topshirildi."
+
+msgid "No PDF was selected."
+msgstr "PDF tanlanmadi."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF hostda saqlandi. Chop etish boshlanmadi."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Skrinshot saqlandi: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Skrinshot olinmadi: joriy kadrni yozib olib boʻlmadi"
+
+msgid "Could not save the screenshot."
+msgstr "Skrinshotni saqlab boʻlmadi."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Saqlangan skrinshotni tekshirib boʻlmadi."
+
+msgid "Could not save the screenshot details."
+msgstr "Skrinshot tafsilotlarini saqlab boʻlmadi."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Skrinshotni buferga nusxalab boʻlmadi."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Skrinshot buferga nusxalandi"
+
+msgid "Could not open the captures folder."
+msgstr "Yozuvlar jildini ochib boʻlmadi."
+
+msgid "Captures folder opened"
+msgstr "Yozuvlar jildi ochildi"
+
+msgid "Recording started: {folder}"
+msgstr "Yozib olish boshlandi: {folder}"
+
+msgid "Recording stopped"
+msgstr "Yozib olish toʻxtatildi"
+
+msgid "Recording disabled by host policy"
+msgstr "Yozib olish host siyosati bilan oʻchirilgan"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Yozib olish toʻxtadi: disk byudjeti oshib ketdi"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Yozib olish toʻxtadi: kadrni saqlab boʻlmadi"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Yozib olish toʻxtadi: video faylni yozib boʻlmadi"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Masofaviy kiritish mavjud emas. Bu hisobning /dev/uinput ga kirishini tekshiring. AirDesk har 5 soniyada qayta urinadi."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Masofaviy kiritish mavjud emas. uinput moduli yuklanganini tekshiring. AirDesk har 5 soniyada qayta urinadi."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Masofaviy kiritish mavjud emas. X11 displeyiga kirishni tekshiring. AirDesk har 5 soniyada qayta urinadi."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Masofaviy kiritish mavjud emas. AirDesk har 5 soniyada qayta urinadi."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Bu masofaviy kiritish usuli mavjud emas. Kiritish sozlamalari va oʻrnatilgan yigʻilmani tekshiring."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Bu tashlanganni yuborib boʻlmadi: yoʻllari yaroqli 256 tagacha fayl tanlang."
+
+msgid "Unable to read the dropped file path."
+msgstr "Tashlangan fayl yoʻlini oʻqib boʻlmadi."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitorlar umumiy koʻrinishi uchun ulangan Pro kompyuter seansi kerak"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "host monitorlar umumiy koʻrinishi imkoniyatlarini tasdiqlamagan"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitorlar umumiy koʻrinishi manba oʻlchami mavjud emas"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Oldingi monitorlar umumiy koʻrinishi oʻz strimini tiklashini kuting"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Monitorlar umumiy koʻrinishini ochishdan oldin joriy displey oʻzgarishi tugashini kuting"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Monitorlar umumiy koʻrinishi strimini tiklash vaqti tugadi; saqlangan sozlamalar saqlab qolindi"
+
+msgid "Monitor overview source request timed out"
+msgstr "Monitorlar umumiy koʻrinishi manba soʻrovi vaqti tugadi"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Monitorlar umumiy koʻrinishi strimini tiklab boʻlmadi: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitorlar umumiy koʻrinishi strimni tiklay olmadi; saqlangan sozlamalar saqlab qolindi"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitorlar umumiy koʻrinishi oynasi tayyor emas"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Monitorlar umumiy koʻrinishini ochishdan oldin birinchi video kadrni kuting"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Monitorlar umumiy koʻrinishi kiritishini ishga tushirib boʻlmadi"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitorlar umumiy koʻrinishi strimi ishlamadi: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitorlar umumiy koʻrinishi host strimni tiklashini kutmoqda"
+
+msgid "No video"
+msgstr "Video yoʻq"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ekranni ulashish tasdiqlanmadi. Barcha masofaviy seanslarni uzing, soʻng qayta ulanib, bu kompyuterda ulashishga ruxsat bering."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ekranni ulashish tugadi. Ulashishni qayta soʻrash uchun barcha masofaviy seanslarni uzib, qayta ulaning."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Ekranni ulashish soʻrovi vaqti tugadi. Qayta urinish uchun barcha masofaviy seanslarni uzib, qayta ulaning."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Oynani ulashish mavjud emas. Ish stolingiz bitta oynani ulashishni qoʻllab-quvvatlashini tekshiring."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ekranni ulashish mavjud emas. Ish stolini ulashish xizmatini tekshiring, soʻng barcha masofaviy seanslarni uzib, qayta ulaning."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Downloads/AirDesk ga saqlandi. Bufer oʻzgarmadi."
+
+msgid "Client GPU display"
+msgstr "Mijoz GPU displeyi"
+
+msgid "Current / limit"
+msgstr "Joriy / chegara"
+
+msgid "Pending data"
+msgstr "Kutilayotgan maʼlumot"
+
+msgid "In flight"
+msgstr "Yoʻlda"
+
+msgid "Packet loss"
+msgstr "Paket yoʻqotilishi"
+
+msgid "Sent / received"
+msgstr "Yuborilgan / qabul qilingan"
+
+msgid "Save logs here"
+msgstr "Loglarni shu yerga saqlash"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Loglarni saqlab boʻlmadi. Oʻzingizga tegishli shaxsiy jildni tanlang."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "Masofaviy kompyuterdan PDF keldi."
+
+msgid "Print on this computer…"
+msgstr "Shu kompyuterda chop etish…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF mahalliy chop etish portaliga yuborildi."
+
+msgid "Local printing was cancelled."
+msgstr "Mahalliy chop etish bekor qilindi."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Chop etishga yuborilgani tasdiqlanmagan. Qayta urinishdan oldin mahalliy chop etish navbatini tekshiring."
+
+msgid "USB forwarding unavailable"
+msgstr "USB yoʻnaltirish mavjud emas"
+
+msgid "USB list unavailable"
+msgstr "USB roʻyxati mavjud emas"
+
+msgid "No local USB devices"
+msgstr "Mahalliy USB qurilmalar yoʻq"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Sozlamalar → USB/IP → USB/IP ni oʻrnatish"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Vaqtinchalik ulashishni yoqish uchun shu kompyuterda Sozlamalar → USB/IP ni oching."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP sozlashi muvaffaqiyatsiz tugadi. Sozlamalar → USB/IP boʻlimida holatni tekshiring."
+
+msgid "Could not confirm delivery"
+msgstr "Yetkazilganini tasdiqlab boʻlmadi"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Qayta yuborishdan oldin masofaviy kompyuterda Downloads/AirDesk ni tekshiring."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekran"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Old"
+
+msgid "Front"
+msgstr "Old"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Orq"
+
+msgid "Rear"
+msgstr "Orqa"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Orqaga"
+
+msgid "Refresh video"
+msgstr "Videoni yangilash"
+
+msgid "View only"
+msgstr "Faqat koʻrish"
+
+msgid "Select a text field before typing."
+msgstr "Yozishdan oldin matn maydonini tanlang."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Matn Mac ingizda tasdiqlanganda yuboriladi."
+
+msgid "Two-way transfer limit"
+msgstr "Ikki tomonlama uzatish chegarasi"
+
+msgid "File transfer limit"
+msgstr "Fayl uzatish chegarasi"
+
+msgid "Remote printing for this session"
+msgstr "Bu seans uchun masofaviy chop etish"
+
+msgid "Allow automatic local printing"
+msgstr "Avtomatik mahalliy chop etishga ruxsat berish"
+
+msgid "Video source"
+msgstr "Video manbasi"
+
+msgid "Front camera"
+msgstr "Old kamera"
+
+msgid "Rear camera"
+msgstr "Orqa kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Masofaviy kiritish toʻxtatib turilgan. Hostda Windows ish stoliga qayting."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows ish stoli yana faol."
+
+msgid "The stream resolution change got no response."
+msgstr "Strim aniqligini oʻzgartirishga javob boʻlmadi."
+
+msgid "Could not change the stream resolution."
+msgstr "Strim aniqligini oʻzgartirib boʻlmadi."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Geympad sichqoncha rejimi yoqilgan"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Geympad sichqoncha rejimi oʻchiq"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Videoni almashtirib boʻlmadi. Telefonning kamera ruxsati va mavjudligini tekshiring."
+
+msgid "Reboot PC"
+msgstr "Kompyuterni qayta yuklash"
+
+msgid "Restart remote PC"
+msgstr "Masofaviy kompyuterni qayta ishga tushirish"
+
+msgid "Running tasks will be closed."
+msgstr "Ishlayotgan vazifalar yopiladi."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Qayta ishga tushayotganda ham foydalanish vaqti hisoblanaveradi."
+
+msgid "Restart and reconnect"
+msgstr "Qayta ishga tushirib qayta ulanish"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC masofaviy ekrani"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Masofaviy foydalanuvchiga shu seansda administrator buyruqlarini bajarishga ruxsat berilsinmi?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Bu kompyuterda Ruxsat berish ni bosing yoki uning klaviaturasida F8 ni bosing. Windows administrator tasdigʻini soʻraydi."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Muvaffaqiyatsizlik davom etsa, tarmoqlardan biri toʻgʻridan-toʻgʻri ulanishga ruxsat bermasligi mumkin: telefon internet nuqtasi kabi boshqa tarmoqni sinang yoki routerda IPv6 yoki UPnP ni yoqing."

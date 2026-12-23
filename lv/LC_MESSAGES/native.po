@@ -1,0 +1,2651 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AirDesk native\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Confirming output"
+msgstr "Apstiprina izvadi"
+
+msgid "10-bit applied"
+msgstr "Lietots 10 bitu"
+
+msgid "Update the host app to use 10-bit."
+msgstr "Lai izmantotu 10 bitu, atjauniniet resursdatora lietotni."
+
+msgid "Checking both devices"
+msgstr "Pārbauda abas ierīces"
+
+msgid "Select HEVC · 4:2:0 · SDR first."
+msgstr "Vispirms atlasiet HEVC · 4:2:0 · SDR."
+
+msgid "This device cannot decode/output 10-bit"
+msgstr "Šī ierīce nevar dekodēt/izvadīt 10 bitu"
+
+msgid "Host cannot encode 10-bit"
+msgstr "Resursdators nevar kodēt 10 bitu"
+
+msgid "10-bit is unavailable on this connection."
+msgstr "Šajā savienojumā 10 bitu nav pieejams."
+
+msgid "10-bit not applied · select to retry."
+msgstr "10 bitu nav lietots · atlasiet, lai mēģinātu vēlreiz."
+
+msgid "Current output: 8-bit"
+msgstr "Pašreizējā izvade: 8 bitu"
+
+msgid "Waiting for video output"
+msgstr "Gaida video izvadi"
+
+msgid "Active"
+msgstr "Aktīvs"
+
+msgid "Waiting"
+msgstr "Gaida"
+
+msgid "Experimental"
+msgstr "Eksperimentāli"
+
+msgid "Upscaling"
+msgstr "Mērogošana uz augšu"
+
+msgid "Only when window > video size"
+msgstr "Tikai tad, ja logs > video izmērs"
+
+msgid "Frame interpolation"
+msgstr "Kadru interpolācija"
+
+msgid "Display refresh must exceed stream FPS"
+msgstr "Displeja atsvaidzei jāpārsniedz straumes FPS"
+
+msgid "Up to 2× stream FPS"
+msgstr "Līdz 2× no straumes FPS"
+
+msgid "Needs a 30+ FPS source"
+msgstr "Nepieciešams avots ar 30+ FPS"
+
+msgid "Waits on a mostly static screen"
+msgstr "Gaida, ja ekrāns ir gandrīz statisks"
+
+msgid "1080p or lower · 8-bit SDR"
+msgstr "1080p vai mazāk · 8 bitu SDR"
+
+msgid "May add display latency."
+msgstr "Var palielināt displeja latentumu."
+
+msgid "Color format"
+msgstr "Krāsu formāts"
+
+msgid "Unavailable"
+msgstr "Nav pieejams"
+
+msgid "4:4:4 needs hardware support on both peers."
+msgstr "4:4:4 nepieciešams aparatūras atbalsts abās pusēs."
+
+msgid "Color depth"
+msgstr "Krāsu dziļums"
+
+msgid "8-bit color"
+msgstr "8 bitu krāsa"
+
+msgid "10-bit color (SDR)"
+msgstr "10 bitu krāsa (SDR)"
+
+msgid "This display could not use your preferred color format. Switched to 8-bit 4:2:0."
+msgstr "Šis displejs nevarēja izmantot vēlamo krāsu formātu. Pārslēgts uz 8 bitu 4:2:0."
+
+msgid "This display is streaming in 8-bit 4:2:0."
+msgstr "Šis displejs straumē 8 bitu 4:2:0."
+
+msgid "Could not switch to this display in 8-bit 4:2:0."
+msgstr "Neizdevās pārslēgties uz šo displeju 8 bitu 4:2:0."
+
+msgid "Could not switch to this display."
+msgstr "Neizdevās pārslēgties uz šo displeju."
+
+msgid "Pending"
+msgstr "Gaida"
+
+msgid "Applied"
+msgstr "Lietots"
+
+msgid "Requested"
+msgstr "Pieprasīts"
+
+msgid "Both devices · HEVC 4:2:0 SDR only"
+msgstr "Abas ierīces · tikai HEVC 4:2:0 SDR"
+
+msgid "Choose 8-bit before changing codec or 4:4:4."
+msgstr "Pirms kodeka vai 4:4:4 maiņas izvēlieties 8 bitu."
+
+msgid "Receive clipboard files"
+msgstr "Saņemt starpliktuves failus"
+
+msgid "Connected team members"
+msgstr "Pievienotie komandas dalībnieki"
+
+msgid "This connection has no team context"
+msgstr "Šim savienojumam nav komandas konteksta"
+
+msgid "No other team members are connected"
+msgstr "Citi komandas dalībnieki nav pievienoti"
+
+msgid " · Overview"
+msgstr " · Pārskats"
+
+msgid "Back"
+msgstr "Atpakaļ"
+
+msgid "Auto"
+msgstr "Automātiski"
+
+msgid "Fit"
+msgstr "Ietilpināt"
+
+msgid "Fit to view"
+msgstr "Ietilpināt skatā"
+
+msgid "Close"
+msgstr "Aizvērt"
+
+msgid "Close overview"
+msgstr "Aizvērt pārskatu"
+
+msgid "Display"
+msgstr "Displejs"
+
+msgid " · Waiting"
+msgstr " · Gaida"
+
+msgid " · View only"
+msgstr " · Tikai skatīšana"
+
+msgid " · Active"
+msgstr " · Aktīvs"
+
+msgid "Focus  ↗"
+msgstr "Fokuss  ↗"
+
+msgid "Mute remote audio"
+msgstr "Izslēgt attālo audio"
+
+msgid "Unmute remote audio"
+msgstr "Ieslēgt attālo audio"
+
+msgid "Hide stats"
+msgstr "Paslēpt statistiku"
+
+msgid "Native resolution"
+msgstr "Sākotnējā izšķirtspēja"
+
+msgid "Resolution"
+msgstr "Izšķirtspēja"
+
+msgid "Frame rate"
+msgstr "Kadru ātrums"
+
+msgid "Displays"
+msgstr "Displeji"
+
+msgid " online"
+msgstr " tiešsaistē"
+
+msgid "Switch here · new window on the right"
+msgstr "Pārslēgt šeit · jauns logs pa labi"
+
+msgid "Select a display in this window."
+msgstr "Atlasiet displeju šajā logā."
+
+msgid "Monitor overview"
+msgstr "Monitoru pārskats"
+
+msgid "Add virtual display"
+msgstr "Pievienot virtuālo displeju"
+
+msgid "Add only"
+msgstr "Tikai pievienot"
+
+msgid "Add VDD in new window"
+msgstr "Pievienot VDD jaunā logā"
+
+msgid "New window"
+msgstr "Jauns logs"
+
+msgid "Select the ID of a virtual display added by this connection."
+msgstr "Atlasiet šī savienojuma pievienotā virtuālā displeja ID."
+
+msgid "Remove virtual display"
+msgstr "Noņemt virtuālo displeju"
+
+msgid "Refresh displays"
+msgstr "Atsvaidzināt displejus"
+
+msgid "Extra display windows are available with Pro."
+msgstr "Papildu displeja logi ir pieejami ar Pro."
+
+msgid "Organization & contract"
+msgstr "Organizācija un līgums"
+
+msgid "Devices & team"
+msgstr "Ierīces un komanda"
+
+msgid "My account"
+msgstr "Mans konts"
+
+msgid "Find USB devices"
+msgstr "Atrast USB ierīces"
+
+msgid "Exported on this PC"
+msgstr "Eksportēts šajā datorā"
+
+msgid "Not available yet"
+msgstr "Vēl nav pieejams"
+
+msgid "Connected"
+msgstr "Savienots"
+
+msgid "Connecting"
+msgstr "Savienojas"
+
+msgid "Connect"
+msgstr "Savienot"
+
+msgid "Disconnect USB device"
+msgstr "Atvienot USB ierīci"
+
+msgid "Organization"
+msgstr "Organizācija"
+
+msgid "My computers"
+msgstr "Mani datori"
+
+msgid "Team computers · members · roles"
+msgstr "Komandas datori · dalībnieki · lomas"
+
+msgid "Seats · plan · billing"
+msgstr "Vietas · plāns · norēķini"
+
+msgid "Plan & billing"
+msgstr "Plāns un norēķini"
+
+msgid "Available with Pro"
+msgstr "Pieejams ar Pro"
+
+msgid "Multiple display windows"
+msgstr "Vairāki displeja logi"
+
+msgid "4:4:4 color"
+msgstr "4:4:4 krāsa"
+
+msgid "Screen recording"
+msgstr "Ekrāna ierakstīšana"
+
+msgid "Explore Pro"
+msgstr "Iepazīt Pro"
+
+msgid "Available with Teams"
+msgstr "Pieejams ar Teams"
+
+msgid "USB/IP · team management"
+msgstr "USB/IP · komandas pārvaldība"
+
+msgid "Contract support"
+msgstr "Līguma atbalsts"
+
+msgid "Deployment & support"
+msgstr "Izvietošana un atbalsts"
+
+msgid "Support is subject to your contract."
+msgstr "Atbalsts atbilst jūsu līgumam."
+
+msgid "Send shortcut"
+msgstr "Sūtīt īsinājumu"
+
+msgid "Task Manager"
+msgstr "Uzdevumu pārvaldnieks"
+
+msgid "More tools"
+msgstr "Vairāk rīku"
+
+msgid "Show log"
+msgstr "Rādīt žurnālu"
+
+msgid "Open captures folder"
+msgstr "Atvērt tvērumu mapi"
+
+msgid "Video codec"
+msgstr "Video kodeks"
+
+msgid "Statistics fields"
+msgstr "Statistikas lauki"
+
+msgid "On"
+msgstr "Ieslēgts"
+
+msgid "Off"
+msgstr "Izslēgts"
+
+msgid "Quick settings"
+msgstr "Ātrie iestatījumi"
+
+msgid "2× interpolated"
+msgstr "2× interpolēts"
+
+msgid "Custom"
+msgstr "Pielāgots"
+
+msgid "Native sends the display's original pixels."
+msgstr "Sākotnējā izšķirtspēja sūta displeja oriģinālos pikseļus."
+
+msgid "Bitrate limit"
+msgstr "Bitu ātruma ierobežojums"
+
+msgid "Clipboard transfer rate"
+msgstr "Starpliktuves pārsūtīšanas ātrums"
+
+msgid "Video quality"
+msgstr "Video kvalitāte"
+
+msgid "Bitrate"
+msgstr "Bitu ātrums"
+
+msgid "Input & audio"
+msgstr "Ievade un audio"
+
+msgid "Mouse mode"
+msgstr "Peles režīms"
+
+msgid "Absolute"
+msgstr "Absolūts"
+
+msgid "Relative"
+msgstr "Relatīvs"
+
+msgid "Muted"
+msgstr "Skaņa izslēgta"
+
+msgid "Open"
+msgstr "Atvērt"
+
+msgid "Privacy mode"
+msgstr "Privātuma režīms"
+
+msgid "Hide host screen · local input allowed"
+msgstr "Slēpt resursdatora ekrānu · vietējā ievade atļauta"
+
+msgid "Hide host screen · block local input"
+msgstr "Slēpt resursdatora ekrānu · bloķēt vietējo ievadi"
+
+msgid "Local release: Ctrl + Alt + Shift + F12"
+msgstr "Vietējā atbrīvošana: Ctrl + Alt + Shift + F12"
+
+msgid "Clipboard file sharing"
+msgstr "Starpliktuves failu kopīgošana"
+
+msgid "Send clipboard files"
+msgstr "Sūtīt starpliktuves failus"
+
+msgid "File transfer list"
+msgstr "Failu pārsūtīšanas saraksts"
+
+msgid "File transfer rate"
+msgstr "Failu pārsūtīšanas ātrums"
+
+msgid "Capture & statistics"
+msgstr "Tveršana un statistika"
+
+msgid "Stop recording"
+msgstr "Pārtraukt ierakstīšanu"
+
+msgid "Record screen"
+msgstr "Ierakstīt ekrānu"
+
+msgid "Copy screen"
+msgstr "Kopēt ekrānu"
+
+msgid "Capture screen"
+msgstr "Tvert ekrānu"
+
+msgid "Hide statistics"
+msgstr "Paslēpt statistiku"
+
+msgid "Show statistics"
+msgstr "Rādīt statistiku"
+
+msgid "More tools · statistics fields"
+msgstr "Vairāk rīku · statistikas lauki"
+
+msgid "Fullscreen"
+msgstr "Pilnekrāna režīms"
+
+msgid "Disconnect"
+msgstr "Atvienot"
+
+msgctxt "effect state"
+msgid "Off"
+msgstr "Izsl."
+
+msgctxt "overview display count"
+msgid "{count}"
+msgstr "Displeji: {count}"
+
+msgid "Pro membership is required for resolutions above 1080p, frame rates above 60 FPS and 4:4:4"
+msgstr "Izšķirtspējai virs 1080p, kadru ātrumam virs 60 FPS un 4:4:4 nepieciešama Pro dalība"
+
+msgid "Could not open the browser. Try the security check button again."
+msgstr "Neizdevās atvērt pārlūku. Vēlreiz mēģiniet drošības pārbaudes pogu."
+
+msgid "Could not open browser. URL: "
+msgstr "Neizdevās atvērt pārlūku. URL: "
+
+msgid "Connected computer"
+msgstr "Pievienotais dators"
+
+msgid "Terminal"
+msgstr "Terminālis"
+
+msgid "File explorer"
+msgstr "Failu pārlūks"
+
+msgid "Remote automation"
+msgstr "Attālā automatizācija"
+
+msgid "Remote tools"
+msgstr "Attālie rīki"
+
+msgid "Default display"
+msgstr "Noklusējuma displejs"
+
+msgid "Display "
+msgstr "Displejs "
+
+msgid " · Connected"
+msgstr " · Savienots"
+
+msgid "Waiting for the Windows host service to register this computer."
+msgstr "Gaida, līdz Windows resursdatora pakalpojums reģistrēs šo datoru."
+
+msgid "Could not save this computer's sharing setting."
+msgstr "Neizdevās saglabāt šī datora kopīgošanas iestatījumu."
+
+msgid "Could not save debug mode."
+msgstr "Neizdevās saglabāt atkļūdošanas režīmu."
+
+msgid "Could not save the app language. Please try again."
+msgstr "Neizdevās saglabāt lietotnes valodu. Lūdzu, mēģiniet vēlreiz."
+
+msgid "Auto (account)"
+msgstr "Automātiski (konts)"
+
+msgid "Host shortcuts are unavailable. Use Stop sharing to end incoming remote connections."
+msgstr "Resursdatora īsinājumtaustiņi nav pieejami. Lai pārtrauktu ienākošos attālos savienojumus, izmantojiet “Pārtraukt kopīgošanu”."
+
+msgid "Host shortcuts are unavailable. Try another key combination or check system permissions."
+msgstr "Resursdatora īsinājumtaustiņi nav pieejami. Izmēģiniet citu taustiņu kombināciju vai pārbaudiet sistēmas atļaujas."
+
+msgid "Could not start shortcut capture. Please try again."
+msgstr "Neizdevās sākt īsinājuma tveršanu. Lūdzu, mēģiniet vēlreiz."
+
+msgid "A file transfer is already in progress. Try again when it finishes."
+msgstr "Failu pārsūtīšana jau notiek. Mēģiniet vēlreiz, kad tā būs pabeigta."
+
+msgid "Failed stage: "
+msgstr "Neizdevies posms: "
+
+msgid "Reason: "
+msgstr "Iemesls: "
+
+msgid "The process did not report a detailed reason."
+msgstr "Process nenorādīja detalizētu iemeslu."
+
+msgid "Next step: "
+msgstr "Nākamais solis: "
+
+msgid "Error code: "
+msgstr "Kļūdas kods: "
+
+msgid "This computer is in host-only mode after 30 days without outgoing remote use. Sign in again here to connect to other computers. Incoming connections remain available."
+msgstr "Tā kā 30 dienas nav veikti izejoši attālie savienojumi, šis dators ir tikai resursdatora režīmā. Pierakstieties šeit vēlreiz, lai izveidotu savienojumu ar citiem datoriem. Ienākošie savienojumi joprojām ir pieejami."
+
+msgid "Could not open the recordings folder: {detail}"
+msgstr "Neizdevās atvērt ierakstu mapi: {detail}"
+
+msgid "The remote settings are invalid"
+msgstr "Attālie iestatījumi nav derīgi"
+
+msgid "Could not send the settings change to some remote windows"
+msgstr "Neizdevās nosūtīt iestatījuma maiņu dažiem attālajiem logiem"
+
+msgid "Remote window settings match: {counts}"
+msgstr "Attālo logu iestatījumi sakrīt: {counts}"
+
+msgid "Remote window settings were rejected: {counts}"
+msgstr "Attālo logu iestatījumi noraidīti: {counts}"
+
+msgid "Could not confirm whether the remote window bitrate was applied: {counts}"
+msgstr "Neizdevās apstiprināt, vai attālā loga bitu ātrums lietots: {counts}"
+
+msgid "The host applied a different bitrate limit: {counts}"
+msgstr "Resursdators lietoja citu bitu ātruma ierobežojumu: {counts}"
+
+msgid "Confirming remote window settings: {counts}"
+msgstr "Apstiprina attālo logu iestatījumus: {counts}"
+
+msgid "Remote window settings match: {counts} — unmatched windows are waiting, rejected or need to reconnect. Each toolbar shows its current values"
+msgstr "Attālo logu iestatījumi sakrīt: {counts} — nesakrītošie logi gaida, ir noraidīti vai jāpievieno atkārtoti. Katra rīkjosla rāda pašreizējās vērtības"
+
+msgid "Double monitor connections are available with Pro or higher plans"
+msgstr "Divu monitoru savienojumi ir pieejami ar Pro vai augstāku plānu"
+
+msgid "Could not read network adapters."
+msgstr "Neizdevās nolasīt tīkla adapterus."
+
+msgid "Administrator permission is required. Try Allow again."
+msgstr "Nepieciešama administratora atļauja. Mēģiniet “Atļaut” vēlreiz."
+
+msgid "Remote boot ready · MAC {mac}"
+msgstr "Attālā palaišana gatava · MAC {mac}"
+
+msgid "Wake on LAN / PCIe wake may also need enabling in BIOS/UEFI."
+msgstr "Iespējams, BIOS/UEFI jāiespējo arī Wake on LAN / PCIe pamodināšana."
+
+msgid "Install link sent to your account email."
+msgstr "Instalēšanas saite nosūtīta uz jūsu konta e-pastu."
+
+msgid "Could not send the install link. Try again later."
+msgstr "Neizdevās nosūtīt instalēšanas saiti. Mēģiniet vēlāk vēlreiz."
+
+msgid "Could not save your choice. Reporting was not enabled. Please try again."
+msgstr "Neizdevās saglabāt jūsu izvēli. Ziņošana netika iespējota. Lūdzu, mēģiniet vēlreiz."
+
+msgid "Could not open browser: {url}"
+msgstr "Neizdevās atvērt pārlūku: {url}"
+
+msgid "Allow AirDesk Accessibility access in macOS Settings to use host shortcuts."
+msgstr "Lai izmantotu resursdatora īsinājumtaustiņus, macOS Settings atļaujiet AirDesk pieejamības piekļuvi."
+
+msgid "macOS host shortcuts support function keys F1 through F20."
+msgstr "macOS resursdatora īsinājumtaustiņi atbalsta funkciju taustiņus F1–F20."
+
+msgid "Could not register host shortcuts. Check operating system permissions and try again."
+msgstr "Neizdevās reģistrēt resursdatora īsinājumtaustiņus. Pārbaudiet operētājsistēmas atļaujas un mēģiniet vēlreiz."
+
+msgid "This shortcut is already in use. Choose another key combination."
+msgstr "Šis īsinājumtaustiņš jau tiek izmantots. Izvēlieties citu taustiņu kombināciju."
+
+msgid "The operating system reserves this shortcut. Choose another key combination."
+msgstr "Šo īsinājumtaustiņu rezervē operētājsistēma. Izvēlieties citu taustiņu kombināciju."
+
+msgid "Could not save the shortcut settings. Please try again."
+msgstr "Neizdevās saglabāt īsinājumtaustiņu iestatījumus. Lūdzu, mēģiniet vēlreiz."
+
+msgid "Include Ctrl, Alt or Meta with the key."
+msgstr "Kopā ar taustiņu iekļaujiet Ctrl, Alt vai Meta."
+
+msgid "Could not apply this shortcut. Choose another key combination."
+msgstr "Neizdevās lietot šo īsinājumtaustiņu. Izvēlieties citu taustiņu kombināciju."
+
+msgid "Previous screen cleanup is stalled. New screen connections are temporarily unavailable; input and terminal sessions remain available."
+msgstr "Iepriekšējā ekrāna tīrīšana ir iestrēgusi. Jauni ekrāna savienojumi īslaicīgi nav pieejami; ievades un termināļa sesijas joprojām ir pieejamas."
+
+msgid "The action could not be completed. Check the connection and system permissions, then try again."
+msgstr "Darbību neizdevās pabeigt. Pārbaudiet savienojumu un sistēmas atļaujas un mēģiniet vēlreiz."
+
+msgid "Authenticated user"
+msgstr "Autentificēts lietotājs"
+
+msgid "AirDesk · Remote connection"
+msgstr "AirDesk · Attālais savienojums"
+
+msgid "AirDesk remote access has started."
+msgstr "AirDesk attālā piekļuve ir sākta."
+
+msgid "A remote connection has started."
+msgstr "Attālais savienojums ir sākts."
+
+msgid "Press {shortcut} on this PC to end all remote connections."
+msgstr "Lai pārtrauktu visus attālos savienojumus, šajā datorā nospiediet {shortcut}."
+
+msgid "Computer: {computer}\nUser: {account}"
+msgstr "Dators: {computer}\nLietotājs: {account}"
+
+msgid "Dismiss"
+msgstr "Aizvērt"
+
+msgid "Restart"
+msgstr "Restartēt"
+
+msgid "Start when the computer starts"
+msgstr "Palaist, ieslēdzot datoru"
+
+msgid "Quit"
+msgstr "Iziet"
+
+msgid "Turn off host service"
+msgstr "Izslēgt resursdatora pakalpojumu"
+
+msgid "AirDesk — Host running"
+msgstr "AirDesk — resursdators darbojas"
+
+msgid "Choose up to 16 files per send."
+msgstr "Vienā sūtīšanas reizē izvēlieties līdz 16 failiem."
+
+msgid "Loading…"
+msgstr "Ielādē…"
+
+msgid "Use a valid name without / \\ : * ? \" < > |"
+msgstr "Izmantojiet derīgu nosaukumu bez / \\ : * ? \" < > |"
+
+msgid "Open a folder first."
+msgstr "Vispirms atveriet mapi."
+
+msgid "There is nothing to send here."
+msgstr "Šeit nav nekā sūtāma."
+
+msgid "Created"
+msgstr "Izveidots"
+
+msgid "Renamed"
+msgstr "Pārdēvēts"
+
+msgid "Could not load this location. Check the path and host permissions."
+msgstr "Neizdevās ielādēt šo vietu. Pārbaudiet ceļu un resursdatora atļaujas."
+
+msgid "Preparing files…"
+msgstr "Sagatavo failus…"
+
+msgid "Preparing download…"
+msgstr "Sagatavo lejupielādi…"
+
+msgid "Downloading…"
+msgstr "Lejupielādē…"
+
+msgid "File sent"
+msgstr "Fails nosūtīts"
+
+msgid "Transfer skipped"
+msgstr "Pārsūtīšana izlaista"
+
+msgid "The source and destination are the same item."
+msgstr "Avots un mērķis ir viens un tas pats vienums."
+
+msgid "Folder metadata exceeds 16 MiB. Send smaller groups."
+msgstr "Mapes metadati pārsniedz 16 MiB. Sūtiet mazākās grupās."
+
+msgid "There is not enough free space at the destination."
+msgstr "Mērķī nepietiek brīvas vietas."
+
+msgid "Available space unknown"
+msgstr "Brīvā vieta nav zināma"
+
+msgid "free"
+msgstr "brīvs"
+
+msgid "Download complete"
+msgstr "Lejupielāde pabeigta"
+
+msgid "Cancelling…"
+msgstr "Atceļ…"
+
+msgid "Transfer cancelled"
+msgstr "Pārsūtīšana atcelta"
+
+msgid "Connection ended"
+msgstr "Savienojums beidzies"
+
+msgid "Folder"
+msgstr "Mape"
+
+msgid "File"
+msgstr "Fails"
+
+msgid "Quick access"
+msgstr "Ātrā piekļuve"
+
+msgid "Use a shorter file name filter."
+msgstr "Izmantojiet īsāku faila nosaukuma filtru."
+
+msgid "Home"
+msgstr "Sākums"
+
+msgid "Desktop"
+msgstr "Darbvirsma"
+
+msgid "Documents"
+msgstr "Dokumenti"
+
+msgid "Downloads"
+msgstr "Lejupielādes"
+
+msgid "Pictures"
+msgstr "Attēli"
+
+msgid "Music"
+msgstr "Mūzika"
+
+msgid "Videos"
+msgstr "Video"
+
+msgid "A file with this name already exists. Choose another name."
+msgstr "Fails ar šādu nosaukumu jau pastāv. Izvēlieties citu nosaukumu."
+
+msgid "File access is unavailable. Check host permissions and reopen the session."
+msgstr "Piekļuve failiem nav pieejama. Pārbaudiet resursdatora atļaujas un atveriet sesiju no jauna."
+
+msgid "Access to this folder was denied. Allow file access on the host, then try again."
+msgstr "Piekļuve šai mapei tika liegta. Atļaujiet failu piekļuvi resursdatorā un mēģiniet vēlreiz."
+
+msgid "The source changed during transfer. Send it again."
+msgstr "Avots pārsūtīšanas laikā mainījās. Nosūtiet to vēlreiz."
+
+msgid "Update AirDesk on both devices to verify file transfers."
+msgstr "Lai pārbaudītu failu pārsūtīšanu, atjauniniet AirDesk abās ierīcēs."
+
+msgid "File verification failed. The destination was not replaced; try again."
+msgstr "Faila verifikācija neizdevās. Mērķa fails netika aizstāts; mēģiniet vēlreiz."
+
+msgid "Could not read the file for verification. Check access and try again."
+msgstr "Neizdevās nolasīt failu verifikācijai. Pārbaudiet piekļuvi un mēģiniet vēlreiz."
+
+msgid "The host did not confirm file access. Update both computers and check host permissions."
+msgstr "Resursdators neapstiprināja failu piekļuvi. Atjauniniet abus datorus un pārbaudiet resursdatora atļaujas."
+
+msgid "Symbolic links are not supported. Choose the original folder."
+msgstr "Simboliskās saites netiek atbalstītas. Izvēlieties sākotnējo mapi."
+
+msgid "File transfer failed. Check the location, permissions and available space."
+msgstr "Failu pārsūtīšana neizdevās. Pārbaudiet vietu, atļaujas un brīvo vietu."
+
+msgid "Original preserved at: {detail}"
+msgstr "Oriģināls saglabāts: {detail}"
+
+msgid "Sending {name}"
+msgstr "Sūta {name}"
+
+msgid "Attention"
+msgstr "Uzmanību"
+
+msgid "Input exceeds 16 KiB and was not sent."
+msgstr "Ievade pārsniedz 16 KiB un netika nosūtīta."
+
+msgid "Closing"
+msgstr "Aizver"
+
+msgid "Unable to initialize the terminal window."
+msgstr "Nevar inicializēt termināļa logu."
+
+msgid "Input was not queued. Close and reopen the session."
+msgstr "Ievade netika ierindota. Aizveriet un atveriet sesiju no jauna."
+
+msgid "Unable to send the terminal size. Close and reopen the session."
+msgstr "Nevar nosūtīt termināļa izmēru. Aizveriet un atveriet sesiju no jauna."
+
+msgid "Unable to send terminal response."
+msgstr "Nevar nosūtīt termināļa atbildi."
+
+msgid "Unable to process terminal output."
+msgstr "Nevar apstrādāt termināļa izvadi."
+
+msgid "Too many terminal responses."
+msgstr "Pārāk daudz termināļa atbilžu."
+
+msgid "Enable Remote terminal in the host settings."
+msgstr "Iespējojiet attālo termināli resursdatora iestatījumos."
+
+msgid "This connection is not permitted to access the remote terminal."
+msgstr "Šim savienojumam nav atļauts piekļūt attālajam terminālim."
+
+msgid "Remote terminal use was disabled on the host. Check its settings."
+msgstr "Resursdatorā atspējota attālā termināļa izmantošana. Pārbaudiet tā iestatījumus."
+
+msgid "The host terminal ended. Close and reopen this window."
+msgstr "Resursdatora terminālis beidza darbu. Aizveriet un atveriet šo logu no jauna."
+
+msgid "Input may have been partially delivered. Check the output and reopen the session; do not blindly resend the command."
+msgstr "Ievade, iespējams, piegādāta daļēji. Pārbaudiet izvadi un atveriet sesiju no jauna; nesūtiet komandu atkārtoti, to nepārbaudot."
+
+msgid "Terminal error. Close and reopen the session."
+msgstr "Termināļa kļūda. Aizveriet un atveriet sesiju no jauna."
+
+msgid "Terminal output was lost. Close and reopen the session."
+msgstr "Termināļa izvade tika zaudēta. Aizveriet un atveriet sesiju no jauna."
+
+msgid "Terminal resize could not be confirmed."
+msgstr "Termināļa izmēra maiņu neizdevās apstiprināt."
+
+msgid "Connection ended."
+msgstr "Savienojums beidzies."
+
+msgid "Terminal closed."
+msgstr "Terminālis aizvērts."
+
+msgid "Terminal communication error."
+msgstr "Termināļa sakaru kļūda."
+
+msgid "Terminal connection was lost."
+msgstr "Termināļa savienojums zuda."
+
+msgid "Switch windows"
+msgstr "Pārslēgt logus"
+
+msgid "Privacy"
+msgstr "Privātums"
+
+msgid "Two-way file transfer rate"
+msgstr "Divvirzienu failu pārsūtīšanas ātrums"
+
+msgid "Toolbar command"
+msgstr "Rīkjoslas komanda"
+
+msgid "Could not confirm the privacy screen cover state. Try turning it off again."
+msgstr "Neizdevās apstiprināt privātuma ekrāna pārklājuma stāvokli. Mēģiniet to izslēgt vēlreiz."
+
+msgid "Privacy on: the host screen is hidden. Local input is allowed"
+msgstr "Privātums ieslēgts: resursdatora ekrāns paslēpts. Vietējā ievade atļauta"
+
+msgid "Privacy off: the host screen is restored"
+msgstr "Privātums izslēgts: resursdatora ekrāns atjaunots"
+
+msgid "Privacy on: the host screen and local input are protected"
+msgstr "Privātums ieslēgts: resursdatora ekrāns un vietējā ievade ir aizsargāti"
+
+msgid "Privacy off: the host screen and input are restored"
+msgstr "Privātums izslēgts: resursdatora ekrāns un ievade atjaunoti"
+
+msgid "{action} applied"
+msgstr "{action}: lietots"
+
+msgid "{action}: request sent to the Windows service"
+msgstr "{action}: pieprasījums nosūtīts Windows pakalpojumam"
+
+msgid "Privacy is in use by another remote connection or is being released"
+msgstr "Privātumu izmanto cits attālais savienojums, vai tas tiek atbrīvots"
+
+msgid "{action}: the previous command is still being processed. Try again shortly"
+msgstr "{action}: iepriekšējā komanda vēl tiek apstrādāta. Mēģiniet pēc brīža"
+
+msgid "Privacy mode is available with a Pro account"
+msgstr "Privātuma režīms ir pieejams ar Pro kontu"
+
+msgid "{action}: the host does not support this in its current environment"
+msgstr "{action}: resursdators to neatbalsta pašreizējā vidē"
+
+msgid "Ctrl+Alt+Del failed: check the host AirdeskService and the Windows software SAS policy that allows Services"
+msgstr "Ctrl+Alt+Del neizdevās: pārbaudiet resursdatora AirdeskService un Windows programmatūras SAS politiku, kas atļauj Services"
+
+msgid "{action}: failed to apply on the host (check the host log)"
+msgstr "{action}: neizdevās lietot resursdatorā (pārbaudiet resursdatora žurnālu)"
+
+msgid "Privacy mode is on"
+msgstr "Privātuma režīms ir ieslēgts"
+
+msgid "Privacy mode is off"
+msgstr "Privātuma režīms ir izslēgts"
+
+msgid "{action}: failed to send the command"
+msgstr "{action}: neizdevās nosūtīt komandu"
+
+msgid "{action}: waiting for the host"
+msgstr "{action}: gaida resursdatoru"
+
+msgid "{action}: no response from the host. Check the host update/connection (not confirmed as applied)"
+msgstr "{action}: nav atbildes no resursdatora. Pārbaudiet resursdatora atjauninājumu/savienojumu (nav apstiprināts, ka lietots)"
+
+msgid "Could not apply the saved display mode; opening the display in its current mode"
+msgstr "Neizdevās lietot saglabāto displeja režīmu; displejs tiek atvērts pašreizējā režīmā"
+
+msgid "Host display mode change failed: check the supported resolutions and refresh rates"
+msgstr "Resursdatora displeja režīma maiņa neizdevās: pārbaudiet atbalstītās izšķirtspējas un atsvaidzes intensitātes"
+
+msgid "On an internet route the stream is {fps} FPS, shown at 240 FPS with 2x interpolation."
+msgstr "Interneta maršrutā straume ir {fps} FPS, rādīta ar 240 FPS, izmantojot 2x interpolāciju."
+
+msgid "240 FPS is available only on a local network (LAN) connection; streaming at {fps} FPS."
+msgstr "240 FPS ir pieejams tikai lokālā tīkla (LAN) savienojumā; straumē ar {fps} FPS."
+
+msgid "This display runs at {hz} Hz; streaming at {fps} FPS."
+msgstr "Šis displejs darbojas ar {hz} Hz; straumē ar {fps} FPS."
+
+msgid "The display switch got no response, so the resolution change was canceled. Please select it again"
+msgstr "Displeja pārslēgšana nesaņēma atbildi, tāpēc izšķirtspējas maiņa tika atcelta. Lūdzu, atlasiet to vēlreiz"
+
+msgid "Choose 8-bit color and wait for confirmation before changing codec, 4:4:4, or decoder."
+msgstr "Pirms kodeka, 4:4:4 vai dekodētāja maiņas izvēlieties 8 bitu krāsu un sagaidiet apstiprinājumu."
+
+msgid "The software decoder is not available with this renderer"
+msgstr "Programmatūras dekodētājs nav pieejams ar šo renderētāju"
+
+msgid "Renderer changes apply after reconnecting"
+msgstr "Renderētāja izmaiņas stājas spēkā pēc atkārtotas savienošanās"
+
+msgid "Renderer {renderer} change applies after reconnecting"
+msgstr "Renderētāja {renderer} maiņa stājas spēkā pēc atkārtotas savienošanās"
+
+msgid "Hardware encoding is unavailable, so encoding switched to the CPU."
+msgstr "Aparatūras kodēšana nav pieejama, tāpēc kodēšana pārslēgta uz CPU."
+
+msgid "Could not activate the virtual display. Select Add display under Settings > Displays."
+msgstr "Neizdevās aktivizēt virtuālo displeju. Sadaļā Iestatījumi > Displeji atlasiet “Pievienot displeju”."
+
+msgid "AirDeskVDD is not installed on the remote computer. Showing its screen with GDI capture."
+msgstr "Attālajā datorā nav instalēts AirDeskVDD. Tā ekrāns tiek rādīts ar GDI tveršanu."
+
+msgid "AirDeskVDD on the remote computer is unavailable. Showing its screen with GDI capture."
+msgstr "AirDeskVDD attālajā datorā nav pieejams. Tā ekrāns tiek rādīts ar GDI tveršanu."
+
+msgid "AirDeskVDD is not installed on the remote computer"
+msgstr "Attālajā datorā nav instalēts AirDeskVDD"
+
+msgid "The remote computer does not support virtual displays"
+msgstr "Attālais dators neatbalsta virtuālos displejus"
+
+msgid "Could not change the virtual display on the remote computer"
+msgstr "Neizdevās mainīt virtuālo displeju attālajā datorā"
+
+msgid "Relative mouse mode"
+msgstr "Relatīvās peles režīms"
+
+msgid "{shortcut}: switch to absolute mode"
+msgstr "{shortcut}: pārslēgt uz absolūto režīmu"
+
+msgid "{label} (unavailable)"
+msgstr "{label} (nav pieejams)"
+
+msgid "Custom {size}"
+msgstr "Pielāgots {size}"
+
+msgctxt "renderer backend"
+msgid "Auto"
+msgstr "Automātiski"
+
+msgid "Default"
+msgstr "Noklusējums"
+
+msgid "Display {index}"
+msgstr "Displejs {index}"
+
+msgid "Sending clipboard... {percent}%"
+msgstr "Sūta starpliktuvi... {percent}%"
+
+msgid "No video signal"
+msgstr "Nav video signāla"
+
+msgid "Unlimited"
+msgstr "Neierobežoti"
+
+msgid "Connecting..."
+msgstr "Savienojas..."
+
+msgid "Host blocked this screen"
+msgstr "Resursdators bloķēja šo ekrānu"
+
+msgid "The current capture path does not support local privacy"
+msgstr "Pašreizējais tveršanas ceļš neatbalsta vietējo privātumu"
+
+msgid "Privacy is being released. Try again shortly"
+msgstr "Privātums tiek atbrīvots. Mēģiniet pēc brīža"
+
+msgid "Privacy apply timed out or was canceled"
+msgstr "Privātuma lietošanai iestājās noildze, vai tā tika atcelta"
+
+msgid "Unsupported file name: {detail}"
+msgstr "Neatbalstīts faila nosaukums: {detail}"
+
+msgid "Could not create a transfer identifier"
+msgstr "Neizdevās izveidot pārsūtīšanas identifikatoru"
+
+msgid "File transfer encryption is not supported"
+msgstr "Failu pārsūtīšanas šifrēšana netiek atbalstīta"
+
+msgid "SHA-256 initialization failed"
+msgstr "SHA-256 inicializācija neizdevās"
+
+msgid "SHA-256 is not supported"
+msgstr "SHA-256 netiek atbalstīts"
+
+msgid "SHA-256 calculation failed"
+msgstr "SHA-256 aprēķins neizdevās"
+
+msgid "Not a valid absolute file path"
+msgstr "Nav derīgs absolūtais faila ceļš"
+
+msgid "Symbolic links and linked folders cannot be transferred"
+msgstr "Simboliskās saites un saistītās mapes nevar pārsūtīt"
+
+msgid "Could not read the file"
+msgstr "Neizdevās nolasīt failu"
+
+msgid "The file changed during the transfer"
+msgstr "Fails pārsūtīšanas laikā mainījās"
+
+msgid "The same transfer is in progress on another connection"
+msgstr "Tā pati pārsūtīšana notiek citā savienojumā"
+
+msgid "The file list is too large or empty"
+msgstr "Failu saraksts ir pārāk liels vai tukšs"
+
+msgid "Invalid file size"
+msgstr "Nederīgs faila lielums"
+
+msgid "The file is too large"
+msgstr "Fails ir pārāk liels"
+
+msgid "Invalid file information"
+msgstr "Nederīga faila informācija"
+
+msgid "The total file size is too large"
+msgstr "Kopējais failu lielums ir pārāk liels"
+
+msgid "Duplicate file names, or names that differ only in case"
+msgstr "Dublēti failu nosaukumi vai nosaukumi, kas atšķiras tikai ar burtu reģistru"
+
+msgid "Invalid folder structure"
+msgstr "Nederīga mapju struktūra"
+
+msgid "The connection was closed or file transfer is not permitted"
+msgstr "Savienojums tika aizvērts vai failu pārsūtīšana nav atļauta"
+
+msgid "File transfer cancelled. Send again to resume"
+msgstr "Failu pārsūtīšana atcelta. Nosūtiet vēlreiz, lai atsāktu"
+
+msgid "Could not create a file transfer packet"
+msgstr "Neizdevās izveidot failu pārsūtīšanas paketi"
+
+msgid "No file transfer path is available"
+msgstr "Nav pieejama failu pārsūtīšanas ceļa"
+
+msgid "The file transfer path is not responding"
+msgstr "Failu pārsūtīšanas ceļš neatbild"
+
+msgid "File reception cancelled"
+msgstr "Failu saņemšana atcelta"
+
+msgid "The other PC could not save the file"
+msgstr "Otrs dators nevarēja saglabāt failu"
+
+msgid "Stopped waiting for the other PC to confirm receipt. Send again to resume"
+msgstr "Pārtraukta gaidīšana uz otra datora saņemšanas apstiprinājumu. Nosūtiet vēlreiz, lai atsāktu"
+
+msgid "Could not save the received file to disk"
+msgstr "Neizdevās saglabāt saņemto failu diskā"
+
+msgid "The file list is nested too deeply"
+msgstr "Failu saraksta ligzdojums ir pārāk dziļš"
+
+msgid "Invalid recovery identifier"
+msgstr "Nederīgs atkopšanas identifikators"
+
+msgid "The saved transfer information does not match"
+msgstr "Saglabātā pārsūtīšanas informācija nesakrīt"
+
+msgid "Could not save the resume information"
+msgstr "Neizdevās saglabāt atsākšanas informāciju"
+
+msgid "Invalid partial file"
+msgstr "Nederīgs daļējais fails"
+
+msgid "Invalid file index"
+msgstr "Nederīgs faila indekss"
+
+msgid "The file receive position does not match"
+msgstr "Faila saņemšanas pozīcija nesakrīt"
+
+msgid "Could not open the partial file"
+msgstr "Neizdevās atvērt daļējo failu"
+
+msgid "Could not save the received file"
+msgstr "Neizdevās saglabāt saņemto failu"
+
+msgid "Could not save an empty file"
+msgstr "Neizdevās saglabāt tukšu failu"
+
+msgid "The file did not arrive completely"
+msgstr "Fails netika saņemts pilnībā"
+
+msgid "File verification failed. Send again to recover"
+msgstr "Faila verifikācija neizdevās. Nosūtiet vēlreiz, lai atkoptu"
+
+msgid "The file list has not been verified yet"
+msgstr "Failu saraksts vēl nav verificēts"
+
+msgid "Some files are incomplete"
+msgstr "Daži faili ir nepilnīgi"
+
+msgid "A file that resolves to the same name already exists on this PC"
+msgstr "Šajā datorā jau ir fails, kura nosaukums tiek atveidots tāpat"
+
+msgid "Could not create the received folder"
+msgstr "Neizdevās izveidot saņemto failu mapi"
+
+msgid "Could not publish the received file"
+msgstr "Neizdevās publicēt saņemto failu"
+
+msgid "Could not deliver the received files"
+msgstr "Neizdevās piegādāt saņemtos failus"
+
+msgid "Could not place the received files on the clipboard"
+msgstr "Neizdevās ievietot saņemtos failus starpliktuvē"
+
+msgid "Another file transfer is in progress"
+msgstr "Notiek cita failu pārsūtīšana"
+
+msgid "The file list size or order is invalid"
+msgstr "Failu saraksta lielums vai secība nav derīga"
+
+msgid "Duplicate file list"
+msgstr "Dublēts failu saraksts"
+
+msgid "Invalid restart request"
+msgstr "Nederīgs restartēšanas pieprasījums"
+
+msgid "Could not reset the partial file"
+msgstr "Neizdevās atiestatīt daļējo failu"
+
+msgid "Invalid save confirmation position"
+msgstr "Nederīga saglabāšanas apstiprinājuma pozīcija"
+
+msgid "Unsupported file transfer request"
+msgstr "Neatbalstīts failu pārsūtīšanas pieprasījums"
+
+msgid "The file receive queue is full. Send again to resume"
+msgstr "Failu saņemšanas rinda ir pilna. Nosūtiet vēlreiz, lai atsāktu"
+
+msgid "Could not save the recovery identifier"
+msgstr "Neizdevās saglabāt atkopšanas identifikatoru"
+
+msgid "The saved recovery identifier is invalid"
+msgstr "Saglabātais atkopšanas identifikators nav derīgs"
+
+msgid "A file transfer is already in progress"
+msgstr "Failu pārsūtīšana jau notiek"
+
+msgid "The file list is too large"
+msgstr "Failu saraksts ir pārāk liels"
+
+msgid "Only regular files and folders can be transferred"
+msgstr "Pārsūtīt var tikai parastus failus un mapes"
+
+msgid "Up to 10,000 files and folders can be transferred"
+msgstr "Var pārsūtīt līdz 10 000 failiem un mapēm"
+
+msgid "The source folder path changed"
+msgstr "Avota mapes ceļš mainījās"
+
+msgid "Unsupported source name"
+msgstr "Neatbalstīts avota nosaukums"
+
+msgid "The other PC reported an invalid resume position"
+msgstr "Otrs dators ziņoja par nederīgu atsākšanas pozīciju"
+
+msgid "Could not open the file to send"
+msgstr "Neizdevās atvērt sūtāmo failu"
+
+msgid "Invalid save confirmation response"
+msgstr "Nederīga saglabāšanas apstiprinājuma atbilde"
+
+msgid "File transfer cancelled"
+msgstr "Failu pārsūtīšana atcelta"
+
+msgid "Invalid file save confirmation response"
+msgstr "Nederīga faila saglabāšanas apstiprinājuma atbilde"
+
+msgid "Update the app on both PCs to the latest version to transfer folders"
+msgstr "Lai pārsūtītu mapes, abos datoros atjauniniet lietotni uz jaunāko versiju"
+
+msgid "More than 10 files. Compressing them into a ZIP before sending is recommended. Selected: {detail}"
+msgstr "Vairāk nekā 10 faili. Pirms sūtīšanas ieteicams tos saspiest ZIP failā. Atlasīti: {detail}"
+
+msgid "Saved {count} file(s)/folder(s) · Downloads/AirDesk"
+msgstr "Saglabāti faili/mapes: {count} · Downloads/AirDesk"
+
+msgid "Sending files…"
+msgstr "Sūta failus…"
+
+msgid "Files sent. Older peers may not confirm save · Downloads/AirDesk"
+msgstr "Faili nosūtīti. Vecākas versijas var neapstiprināt saglabāšanu · Downloads/AirDesk"
+
+msgid "No file transfer started. Check that files are copied on the host."
+msgstr "Failu pārsūtīšana netika sākta. Pārbaudiet, vai resursdatorā faili ir nokopēti."
+
+msgid "No files found. Copy the files on the host and try again."
+msgstr "Faili nav atrasti. Nokopējiet failus resursdatorā un mēģiniet vēlreiz."
+
+msgid "Could not read the host clipboard. Copy the files again and retry."
+msgstr "Neizdevās nolasīt resursdatora starpliktuvi. Vēlreiz nokopējiet failus un mēģiniet vēlreiz."
+
+msgid "The host could not access the copied files. Check file permissions."
+msgstr "Resursdators nevarēja piekļūt nokopētajiem failiem. Pārbaudiet failu atļaujas."
+
+msgid "Select at most 256 files or folders per transfer."
+msgstr "Vienā pārsūtīšanā atlasiet ne vairāk kā 256 failus vai mapes."
+
+msgid "Sign in on the host and try again."
+msgstr "Pierakstieties resursdatorā un mēģiniet vēlreiz."
+
+msgid "The host could not start the file transfer. Try again."
+msgstr "Resursdators nevarēja sākt failu pārsūtīšanu. Mēģiniet vēlreiz."
+
+msgid "Requested clipboard files from the host"
+msgstr "No resursdatora pieprasīti starpliktuves faili"
+
+msgid "Could not request clipboard files"
+msgstr "Neizdevās pieprasīt starpliktuves failus"
+
+msgid "The clipboard can only be sent to a connected remote PC"
+msgstr "Starpliktuvi var nosūtīt tikai uz pievienotu attālu datoru"
+
+msgid "The file transfer connection was closed"
+msgstr "Failu pārsūtīšanas savienojums tika aizvērts"
+
+msgid "The other PC does not support folder transfers. Choose Send as ZIP."
+msgstr "Otrs dators neatbalsta mapju pārsūtīšanu. Izvēlieties sūtīšanu kā ZIP."
+
+msgid "Files received. Ready to paste"
+msgstr "Faili saņemti. Var ielīmēt"
+
+msgid "Verifying received files…"
+msgstr "Pārbauda saņemtos failus…"
+
+msgid "Receiving files…"
+msgstr "Saņem failus…"
+
+msgid "Confirming save on remote PC… · Downloads/AirDesk"
+msgstr "Apstiprina saglabāšanu attālajā datorā… · Downloads/AirDesk"
+
+msgid "Open folder"
+msgstr "Atvērt mapi"
+
+msgid "Screen recording requires Pro or higher"
+msgstr "Ekrāna ierakstīšanai nepieciešams Pro vai augstāks plāns"
+
+msgid "Timed out checking the privacy connection"
+msgstr "Privātuma savienojuma pārbaudei iestājās noildze"
+
+msgid "Privacy mode was turned off locally"
+msgstr "Privātuma režīms tika izslēgts lokāli"
+
+msgid "Could not apply the privacy screen cover. Windows error: {detail}"
+msgstr "Neizdevās lietot privātuma ekrāna pārklājumu. Windows kļūda: {detail}"
+
+msgid "Could not confirm that the privacy screen cover was removed"
+msgstr "Neizdevās apstiprināt, ka privātuma ekrāna pārklājums noņemts"
+
+msgid "Could not confirm that the privacy screen cover was removed: {detail}"
+msgstr "Neizdevās apstiprināt, ka privātuma ekrāna pārklājums noņemts: {detail}"
+
+msgid "Privacy mode is available when sharing through the Windows service"
+msgstr "Privātuma režīms ir pieejams, kopīgojot ar Windows pakalpojumu"
+
+msgid "This host operating system does not support local screen privacy"
+msgstr "Šī resursdatora operētājsistēma neatbalsta vietējo ekrāna privātumu"
+
+msgid "The privacy connection expired, so the screen cover was removed"
+msgstr "Privātuma savienojuma derīgums beidzās, tāpēc ekrāna pārklājums noņemts"
+
+msgid "Privacy was turned off because the screen cover could not be excluded from capture"
+msgstr "Privātums tika izslēgts, jo ekrāna pārklājumu nevarēja izslēgt no tveršanas"
+
+msgid "No monitor is available for the screen cover"
+msgstr "Ekrāna pārklājumam nav pieejama monitora"
+
+msgid "Could not create the screen cover window"
+msgstr "Neizdevās izveidot ekrāna pārklājuma logu"
+
+msgid "The login session changed, so the screen cover was removed"
+msgstr "Mainījās pierakstīšanās sesija, tāpēc ekrāna pārklājums noņemts"
+
+msgid "The monitor configuration changed, so the screen cover was removed"
+msgstr "Mainījās monitoru konfigurācija, tāpēc ekrāna pārklājums noņemts"
+
+msgid "AirDesk privacy mode\nScreen hidden only · keyboard and mouse input allowed\nTo turn off: switch off privacy mode in the remote toolbar"
+msgstr "AirDesk privātuma režīms\nTikai ekrāns paslēpts · tastatūras un peles ievade atļauta\nLai izslēgtu: attālajā rīkjoslā izslēdziet privātuma režīmu"
+
+msgid "Ctrl+Alt+Del is only available on hosts owned by AirdeskService"
+msgstr "Ctrl+Alt+Del ir pieejams tikai resursdatoros, kurus pārvalda AirdeskService"
+
+msgid "Ctrl+Alt+Del: The Windows software SAS policy must allow Services"
+msgstr "Ctrl+Alt+Del: Windows programmatūras SAS politikai jāatļauj Services"
+
+msgid "Ctrl+Alt+Del is only supported on Windows service hosts"
+msgstr "Ctrl+Alt+Del tiek atbalstīts tikai Windows pakalpojuma resursdatoros"
+
+msgid "Allow remote file access"
+msgstr "Atļaut attālo failu piekļuvi"
+
+msgid "AirDesk could not access: {folders}. Allow these folders in System Settings → Privacy & Security → Files & Folders. Terminal access remains enabled; file browsing and commands can only use locations you allow. Full Disk Access is optional for other protected locations and must be enabled by you in System Settings."
+msgstr "AirDesk nevarēja piekļūt: {folders}. Atļaujiet šīs mapes sadaļā System Settings → Privacy & Security → Files & Folders. Termināļa piekļuve joprojām ir ieslēgta; failu pārlūkošana un komandas var izmantot tikai jūsu atļautās vietas. Full Disk Access ir neobligāts citām aizsargātām vietām, un tas jums pašam jāiespējo sadaļā System Settings."
+
+msgid "Files & Folders settings"
+msgstr "Files & Folders iestatījumi"
+
+msgid "Later"
+msgstr "Vēlāk"
+
+msgid "Full Disk Access settings"
+msgstr "Full Disk Access iestatījumi"
+
+msgid "Permission needed for file transfer"
+msgstr "Failu pārsūtīšanai nepieciešama atļauja"
+
+msgid "AirDesk sends and receives files through your Downloads folder (Downloads/AirDesk). Allow Downloads for AirDesk in System Settings → Privacy & Security → Files & Folders."
+msgstr "AirDesk sūta un saņem failus, izmantojot mapi Downloads (Downloads/AirDesk). Atļaujiet AirDesk piekļūt mapei Downloads sadaļā System Settings → Privacy & Security → Files & Folders."
+
+msgid "Open settings"
+msgstr "Atvērt iestatījumus"
+
+msgid "Report this code, the failed stage and the detailed reason."
+msgstr "Paziņojiet šo kodu, neizdevušos posmu un detalizēto iemeslu."
+
+msgid "Check your sign-in details and sign in again."
+msgstr "Pārbaudiet pierakstīšanās datus un pierakstieties vēlreiz."
+
+msgid "Check the host's access, tier and approval settings with its owner."
+msgstr "Pārbaudiet ar īpašnieku resursdatora piekļuves, līmeņa un apstiprinājumu iestatījumus."
+
+msgid "Check the API response and connectivity to the AirDesk server, then retry."
+msgstr "Pārbaudiet API atbildi un savienojumu ar AirDesk serveri un pēc tam mēģiniet vēlreiz."
+
+msgid "Refresh the computer list and check that the host is online and sharing."
+msgstr "Atsvaidziniet datoru sarakstu un pārbaudiet, vai resursdators ir tiešsaistē un kopīgo."
+
+msgid "Ask the host owner to check the connection request and retry."
+msgstr "Palūdziet resursdatora īpašnieku pārbaudīt savienojuma pieprasījumu un mēģiniet vēlreiz."
+
+msgid "Retry while the host owner is available to approve the request."
+msgstr "Mēģiniet vēlreiz, kamēr resursdatora īpašnieks var apstiprināt pieprasījumu."
+
+msgid "Record the response reason and check that app and server versions are compatible."
+msgstr "Pierakstiet atbildes iemeslu un pārbaudiet, vai lietotnes un servera versijas ir saderīgas."
+
+msgid "Open the email verification link on this computer using the same network, then sign in again. The link is valid for 15 minutes."
+msgstr "Šajā datorā, izmantojot to pašu tīklu, atveriet e-pastā saņemto verifikācijas saiti un pēc tam pierakstieties vēlreiz. Saite ir derīga 15 minūtes."
+
+msgid "The verification email could not be sent. Wait a moment and sign in again."
+msgstr "Verifikācijas e-pastu neizdevās nosūtīt. Brīdi uzgaidiet un pierakstieties vēlreiz."
+
+msgid "Sign in again on this computer to connect to other computers. Incoming connections remain available."
+msgstr "Pierakstieties šajā datorā vēlreiz, lai savienotos ar citiem datoriem. Ienākošie savienojumi joprojām ir pieejami."
+
+msgid "Your login has expired. Please sign in again."
+msgstr "Jūsu pierakstīšanās derīgums ir beidzies. Lūdzu, pierakstieties vēlreiz."
+
+msgid "Check this computer's date and time, sync the system clock, then try again."
+msgstr "Pārbaudiet šī datora datumu un laiku, sinhronizējiet sistēmas pulksteni un mēģiniet vēlreiz."
+
+msgid "Check LAN discovery and STUN/NAT observations on both PCs. A STUN failure alone does not prove UDP is blocked."
+msgstr "Abos datoros pārbaudiet LAN atklāšanu un STUN/NAT novērojumus. STUN kļūme vien nepierāda, ka UDP ir bloķēts."
+
+msgid "Check the host, route and app-specific UDP firewall rules on both PCs."
+msgstr "Abos datoros pārbaudiet resursdatora, maršruta un lietotnes UDP ugunsmūra kārtulas."
+
+msgid "The direct UDP connection attempt timed out after punch probes. Retry and compare both devices' connection logs and network settings. The timeout does not identify its cause or the device responsible."
+msgstr "Tiešā UDP savienojuma mēģinājumam pēc punch zondēm iestājās noildze. Mēģiniet vēlreiz un salīdziniet abu ierīču savienojuma žurnālus un tīkla iestatījumus. Noildze nenorāda cēloni vai atbildīgo ierīci."
+
+msgid "Check both peers' handshake and identity logs, then retry."
+msgstr "Pārbaudiet abu pušu rokasspiediena un identitātes žurnālus un mēģiniet vēlreiz."
+
+msgid "Verify the host identity and session authorization. Do not bypass certificate verification."
+msgstr "Verificējiet resursdatora identitāti un sesijas autorizāciju. Neapejiet sertifikāta verifikāciju."
+
+msgid "Check which local process owns the requested UDP port and retry with an available port."
+msgstr "Pārbaudiet, kurš vietējais process izmanto pieprasīto UDP portu, un mēģiniet vēlreiz ar brīvu portu."
+
+msgid "Check whether the host stopped or either network changed, then reconnect."
+msgstr "Pārbaudiet, vai resursdators ir apturēts vai mainījies kāds no tīkliem, un pēc tam savienojieties atkārtoti."
+
+msgid "The remote session authorization expired or was revoked. Reconnect to verify access again."
+msgstr "Attālās sesijas autorizācija ir beigusies vai atsaukta. Savienojieties atkārtoti, lai vēlreiz verificētu piekļuvi."
+
+msgid "Check the client GPU driver and renderer backend in the detailed reason."
+msgstr "Pārbaudiet detalizētajā iemeslā klienta GPU draiveri un renderētāja aizmugursistēmu."
+
+msgid "Check the client codec runtime and GPU support; try a supported codec and pixel format."
+msgstr "Pārbaudiet klienta kodeka izpildlaiku un GPU atbalstu; izmēģiniet atbalstītu kodeku un pikseļu formātu."
+
+msgid "On the host, check the selected display, screen-capture permission and capture backend."
+msgstr "Resursdatorā pārbaudiet atlasīto displeju, ekrāna tveršanas atļauju un tveršanas aizmugursistēmu."
+
+msgid "Check the host encoder runtime and driver; retry with supported resolution, codec and HDR settings."
+msgstr "Pārbaudiet resursdatora kodētāja izpildlaiku un draiveri; mēģiniet vēlreiz ar atbalstītu izšķirtspēju, kodeku un HDR iestatījumiem."
+
+msgid "Check the host VDD driver, display topology and ADD/SELECT acknowledgement."
+msgstr "Pārbaudiet resursdatora VDD draiveri, displeju topoloģiju un ADD/SELECT apstiprinājumu."
+
+msgid "Compare host capture/encode/send counters with client receive counters."
+msgstr "Salīdziniet resursdatora tveršanas/kodēšanas/sūtīšanas skaitītājus ar klienta saņemšanas skaitītājiem."
+
+msgid "Check packet loss, frame assembly and stale-frame counters on the client."
+msgstr "Klientā pārbaudiet pakešu zudumu, kadru salikšanas un novecojušo kadru skaitītājus."
+
+msgid "Compare assembled and decoded frame counters and inspect the decoder error."
+msgstr "Salīdziniet salikto un dekodēto kadru skaitītājus un pārbaudiet dekodētāja kļūdu."
+
+msgid "Check rendered-frame counters, the client window and GPU presentation errors."
+msgstr "Pārbaudiet renderēto kadru skaitītājus, klienta logu un GPU izvades kļūdas."
+
+msgid "Check audio device selection, permissions and the capture/playback error."
+msgstr "Pārbaudiet audio ierīces izvēli, atļaujas un tveršanas/atskaņošanas kļūdu."
+
+msgid "Check input permissions and the host interactive input helper."
+msgstr "Pārbaudiet ievades atļaujas un resursdatora interaktīvās ievades palīgprogrammu."
+
+msgid "Check the host ViGEmBus driver and virtual-controller connection result."
+msgstr "Pārbaudiet resursdatora ViGEmBus draiveri un virtuālā kontrollera savienojuma rezultātu."
+
+msgid "Grant the permission named in the reason in OS settings, then retry."
+msgstr "Piešķiriet iemeslā nosaukto atļauju OS iestatījumos un mēģiniet vēlreiz."
+
+msgid "Check that the installed executable and runtime files are available."
+msgstr "Pārbaudiet, vai ir pieejams instalētais izpildāmais fails un izpildlaika faili."
+
+msgid "Collect the child process log and crash report; the last stage is only an observation."
+msgstr "Savāciet bērnprocesa žurnālu un avārijas atskaiti; pēdējais posms ir tikai novērojums."
+
+msgid "Inspect the last stage and its counters; check the child process before retrying."
+msgstr "Pārbaudiet pēdējo posmu un tā skaitītājus; pirms atkārtošanas pārbaudiet bērnprocesu."
+
+msgid "Check the setting value, device support and host acknowledgement."
+msgstr "Pārbaudiet iestatījuma vērtību, ierīces atbalstu un resursdatora apstiprinājumu."
+
+msgid "Check storage space and access to the AirDesk state directory."
+msgstr "Pārbaudiet brīvo vietu krātuvē un piekļuvi AirDesk stāvokļa direktorijai."
+
+msgid "Check the host service/process log and the failed startup component."
+msgstr "Pārbaudiet resursdatora pakalpojuma/procesa žurnālu un komponentu, kuru neizdevās palaist."
+
+msgctxt "connection stage"
+msgid "Stage not reported"
+msgstr "Posms nav paziņots"
+
+msgctxt "connection stage"
+msgid "Remote window launch"
+msgstr "Attālā loga palaišana"
+
+msgctxt "connection stage"
+msgid "Sign-in verification"
+msgstr "Pierakstīšanās pārbaude"
+
+msgctxt "connection stage"
+msgid "Host lookup"
+msgstr "Resursdatora uzmeklēšana"
+
+msgctxt "connection stage"
+msgid "Network route discovery"
+msgstr "Tīkla maršruta noteikšana"
+
+msgctxt "connection stage"
+msgid "Server session authorization"
+msgstr "Servera sesijas autorizācija"
+
+msgctxt "connection stage"
+msgid "Host approval"
+msgstr "Resursdatora apstiprinājums"
+
+msgctxt "connection stage"
+msgid "Host identity verification"
+msgstr "Resursdatora identitātes verifikācija"
+
+msgctxt "connection stage"
+msgid "Direct UDP connection / secure handshake"
+msgstr "Tiešais UDP savienojums / drošais rokasspiediens"
+
+msgctxt "connection stage"
+msgid "Remote window initialization"
+msgstr "Attālā loga inicializācija"
+
+msgctxt "connection stage"
+msgid "Video decoder initialization"
+msgstr "Video dekodētāja inicializācija"
+
+msgctxt "connection stage"
+msgid "Audio initialization"
+msgstr "Audio inicializācija"
+
+msgctxt "connection stage"
+msgid "Input initialization"
+msgstr "Ievades inicializācija"
+
+msgctxt "connection stage"
+msgid "Virtual display selection"
+msgstr "Virtuālā displeja atlase"
+
+msgctxt "connection stage"
+msgid "First video packet"
+msgstr "Pirmā video pakete"
+
+msgctxt "connection stage"
+msgid "Video frame reassembly"
+msgstr "Video kadra salikšana"
+
+msgctxt "connection stage"
+msgid "First decoded frame"
+msgstr "Pirmais dekodētais kadrs"
+
+msgctxt "connection stage"
+msgid "First frame presentation"
+msgstr "Pirmā kadra rādīšana"
+
+msgctxt "connection stage"
+msgid "Streaming"
+msgstr "Straumēšana"
+
+msgid "Sending logs requires an HTTPS API address. Check the server configuration."
+msgstr "Žurnālu sūtīšanai nepieciešama HTTPS API adrese. Pārbaudiet servera konfigurāciju."
+
+msgid "Check your sign-in and try again."
+msgstr "Pārbaudiet pierakstīšanos un mēģiniet vēlreiz."
+
+msgid "Too many reports. Please try again later."
+msgstr "Pārāk daudz ziņojumu. Lūdzu, mēģiniet vēlāk."
+
+msgid "The upload is too large. Close this dialog and prepare a new report."
+msgstr "Augšupielāde ir pārāk liela. Aizveriet šo dialoglodziņu un sagatavojiet jaunu ziņojumu."
+
+msgid "The server could not validate this report or consent version. Update the app and retry."
+msgstr "Serveris nevarēja pārbaudīt šo ziņojumu vai piekrišanas versiju. Atjauniniet lietotni un mēģiniet vēlreiz."
+
+msgid "Log submission is unavailable on this server. Try again later."
+msgstr "Šajā serverī žurnālu iesniegšana nav pieejama. Mēģiniet vēlāk."
+
+msgid "Could not confirm delivery. Check your connection and retry. The report may already have arrived."
+msgstr "Neizdevās apstiprināt piegādi. Pārbaudiet savienojumu un mēģiniet vēlreiz. Iespējams, ziņojums jau ir saņemts."
+
+msgid "No app logs found. Reproduce the issue and reopen this dialog."
+msgstr "Lietotnes žurnāli nav atrasti. Atkārtojiet problēmu un atveriet šo dialoglodziņu vēlreiz."
+
+msgid "Could not prepare logs. Close this dialog and try again."
+msgstr "Neizdevās sagatavot žurnālus. Aizveriet šo dialoglodziņu un mēģiniet vēlreiz."
+
+msgctxt "privacy policy URL"
+msgid "https://airdesk.co.kr/en/privacy"
+msgstr "https://airdesk.co.kr/en/privacy"
+
+msgid "Could not open the browser. Visit {url}."
+msgstr "Neizdevās atvērt pārlūku. Apmeklējiet {url}."
+
+msgid "Keep the description within 1,000 UTF-8 bytes."
+msgstr "Aprakstam jāietilpst 1000 UTF-8 baitos."
+
+msgid "Logs exceed the upload limit."
+msgstr "Žurnāli pārsniedz augšupielādes ierobežojumu."
+
+msgid "Support data could not be saved.\n\nMove the portable file to a normal writable folder, such as Desktop, and run it again. If the problem continues, give support the exit code below."
+msgstr "Neizdevās saglabāt atbalsta datus.\n\nPārvietojiet portatīvo failu uz parastu rakstāmu mapi, piemēram, Desktop, un palaidiet vēlreiz. Ja problēma atkārtojas, norādiet atbalsta dienestam tālāk redzamo iziešanas kodu."
+
+msgid "AirDesk Support is already running from this folder.\n\nReturn to its open window. To restart, exit the existing program from that window before running it again."
+msgstr "AirDesk atbalsts jau darbojas no šīs mapes.\n\nAtgriezieties tā atvērtajā logā. Lai restartētu, šajā logā izejiet no esošās programmas un tikai tad palaidiet to vēlreiz."
+
+msgid "AirDesk Support encountered an unexpected error.\n\nClose this window and run AirDesk Support again. If the problem continues, give support the exit code below."
+msgstr "AirDesk atbalstā radās neparedzēta kļūda.\n\nAizveriet šo logu un vēlreiz palaidiet AirDesk atbalstu. Ja problēma atkārtojas, norādiet atbalsta dienestam tālāk redzamo iziešanas kodu."
+
+msgid "AirDesk Support could not start.\n\nClose this window, download the portable file again from the official website, and run it. If the problem continues, give support the exit code below."
+msgstr "Neizdevās palaist AirDesk atbalstu.\n\nAizveriet šo logu, vēlreiz lejupielādējiet portatīvo failu no oficiālās vietnes un palaidiet to. Ja problēma atkārtojas, norādiet atbalsta dienestam tālāk redzamo iziešanas kodu."
+
+msgid "Exit code: {code}"
+msgstr "Iziešanas kods: {code}"
+
+msgid "The connection to the host has ended"
+msgstr "Savienojums ar resursdatoru ir beidzies"
+
+msgid "Product feature approval is turned off."
+msgstr "Produkta funkciju apstiprināšana ir izslēgta."
+
+msgid "Ad · {sponsor}"
+msgstr "Reklāma · {sponsor}"
+
+msgid "Learn more  ↗"
+msgstr "Uzzināt vairāk  ↗"
+
+msgid "AirDesk · Ad"
+msgstr "AirDesk · Reklāma"
+
+msgid "Enter the 9-digit AirDesk number."
+msgstr "Ievadiet 9 ciparu AirDesk numuru."
+
+msgid "The number was not found or you do not have permission to connect."
+msgstr "Numurs netika atrasts, vai jums nav atļaujas savienoties."
+
+msgid "Computer not found."
+msgstr "Dators nav atrasts."
+
+msgid "The host cannot send video at this frame rate; keeping the current frame rate"
+msgstr "Resursdators nevar sūtīt video ar šādu kadru ātrumu; saglabā pašreizējo kadru ātrumu"
+
+msgid "The host cannot send video at the requested frame rate; using a lower frame rate"
+msgstr "Resursdators nevar sūtīt video ar pieprasīto kadru ātrumu; izmanto mazāku kadru ātrumu"
+
+msgid "This frame rate requires Pro for every viewer; keeping the current frame rate"
+msgstr "Šim kadru ātrumam katram skatītājam nepieciešams Pro; saglabā pašreizējo kadru ātrumu"
+
+msgid "Allow AirDesk"
+msgstr "Atļaut AirDesk"
+
+msgid "Drag AirDesk into the list"
+msgstr "Ievelciet AirDesk sarakstā"
+
+msgid "Drop the icon on the app list in System Settings, then turn its switch on."
+msgstr "Nometiet ikonu lietotņu sarakstā System Settings un pēc tam ieslēdziet tās slēdzi."
+
+msgid "More options"
+msgstr "Vairāk opciju"
+
+msgid "Auto picks a codec both devices support in hardware: HEVC, then AV1, then H.264."
+msgstr "Režīms “Automātiski” izvēlas kodeku, ko abas ierīces atbalsta aparatūrā: HEVC, tad AV1, tad H.264."
+
+msgctxt "video codec"
+msgid "Auto"
+msgstr "Automātiski"
+
+msgid "Off: display refresh must be at least 2x the stream FPS"
+msgstr "Izsl.: displeja atsvaidzei jābūt vismaz 2x lielākai par straumes FPS"
+
+msgid "Off: video is larger than 1080p"
+msgstr "Izsl.: video ir lielāks par 1080p"
+
+msgid "Off: needs 8-bit SDR video"
+msgstr "Izsl.: nepieciešams 8 bitu SDR video"
+
+msgid "Off: stream FPS must be 30-120"
+msgstr "Izsl.: straumes FPS jābūt 30–120"
+
+msgid "Off: display clock unavailable"
+msgstr "Izsl.: displeja pulkstenis nav pieejams"
+
+msgid "The remote PC is switching to the signed-in desktop. Reconnecting..."
+msgstr "Attālais dators pārslēdzas uz pierakstīto darbvirsmu. Atkārtoti savienojas..."
+
+msgid "Up to 4× stream FPS"
+msgstr "Līdz 4× no straumes FPS"
+
+msgid "4K or lower · 8-bit SDR"
+msgstr "4K vai mazāk · 8 bitu SDR"
+
+msgid "Off: video is larger than 4K"
+msgstr "Izsl.: video ir lielāks par 4K"
+
+msgid "Uses LS1 until the driver accepts it"
+msgstr "Izmanto LS1, līdz draiveris to pieņem"
+
+msgid "Not allowed on this computer:"
+msgstr "Šajā datorā nav atļauts:"
+
+msgid "keyboard and mouse"
+msgstr "tastatūra un pele"
+
+msgid "audio"
+msgstr "audio"
+
+msgid "clipboard"
+msgstr "starpliktuve"
+
+msgid "file transfer"
+msgstr "failu pārsūtīšana"
+
+msgid "Some items could not be deleted. Refresh to see what remains."
+msgstr "Dažus vienumus neizdevās dzēst. Atsvaidziniet, lai redzētu atlikušos."
+
+msgid "The item could not be deleted. It may be open in another program."
+msgstr "Vienumu neizdevās dzēst. Iespējams, tas ir atvērts citā programmā."
+
+msgid "This folder has too many items for this action."
+msgstr "Šajā mapē ir pārāk daudz vienumu šai darbībai."
+
+msgid "Update AirDesk on the host to use this action."
+msgstr "Lai veiktu šo darbību, atjauniniet AirDesk resursdatorā."
+
+msgid "This file is not text and cannot be edited."
+msgstr "Šis fails nav teksta fails, un to nevar rediģēt."
+
+msgid "This file's text encoding is not supported."
+msgstr "Šī faila teksta kodējums netiek atbalstīts."
+
+msgid "Files larger than 64 MiB cannot be edited."
+msgstr "Failus, kas lielāki par 64 MiB, nevar rediģēt."
+
+msgid "Some characters cannot be saved in this file's encoding."
+msgstr "Dažas rakstzīmes nevar saglabāt šī faila kodējumā."
+
+msgid "Choose a file."
+msgstr "Izvēlieties failu."
+
+msgid "Deleting…"
+msgstr "Dzēš…"
+
+msgid "Deleted"
+msgstr "Dzēsts"
+
+msgid "Deleted {count} items"
+msgstr "Dzēsti vienumi: {count}"
+
+msgid "Duplicating…"
+msgstr "Dublē…"
+
+msgid "Duplicated as {name}"
+msgstr "Dublēts ar nosaukumu {name}"
+
+msgid "Opening…"
+msgstr "Atver…"
+
+msgid "Saving…"
+msgstr "Saglabā…"
+
+msgid "Saved"
+msgstr "Saglabāts"
+
+msgid "Another file operation is running."
+msgstr "Notiek cita failu darbība."
+
+msgid "Line {line}/{lines}, column {column}"
+msgstr "Rinda {line}/{lines}, kolonna {column}"
+
+msgid "The cut buffer is empty"
+msgstr "Izgriešanas buferis ir tukšs"
+
+msgid "Nothing to undo"
+msgstr "Nav ko atsaukt"
+
+msgid "Nothing to redo"
+msgstr "Nav ko atcelt"
+
+msgid "Not found"
+msgstr "Nav atrasts"
+
+msgid "Replaced {count} occurrences"
+msgstr "Aizstāti gadījumi: {count}"
+
+msgid "Enter a line number"
+msgstr "Ievadiet rindas numuru"
+
+msgid "Drop files on the remote computer pane to send them."
+msgstr "Nometiet failus attālā datora rūtī, lai tos nosūtītu."
+
+msgid "Remote computer"
+msgstr "Attālais dators"
+
+msgid "This computer"
+msgstr "Šis dators"
+
+msgid "Administrator permission was declined. Wake settings were not changed."
+msgstr "Administratora atļauja tika noraidīta. Pamodināšanas iestatījumi netika mainīti."
+
+msgid "Windows is still applying the wake settings. Check again in a moment."
+msgstr "Windows vēl lieto pamodināšanas iestatījumus. Pārbaudiet pēc brīža."
+
+msgid "Could not change the wake settings. Try again or enable them in Device Manager."
+msgstr "Neizdevās mainīt pamodināšanas iestatījumus. Mēģiniet vēlreiz vai iespējojiet tos sadaļā Device Manager."
+
+msgid "Administrator permission was declined. The service was not changed."
+msgstr "Administratora atļauja tika noraidīta. Pakalpojums netika mainīts."
+
+msgid "Permission was declined. Start on login was not changed."
+msgstr "Atļauja tika noraidīta. Palaišana pēc pierakstīšanās netika mainīta."
+
+msgid "Could not install the AirDesk service. Try again or reinstall AirDesk."
+msgstr "Neizdevās instalēt AirDesk pakalpojumu. Mēģiniet vēlreiz vai pārinstalējiet AirDesk."
+
+msgid "Could not remove the AirDesk service. Try again."
+msgstr "Neizdevās noņemt AirDesk pakalpojumu. Mēģiniet vēlreiz."
+
+msgid "Could not change start on login."
+msgstr "Neizdevās mainīt palaišanu pēc pierakstīšanās."
+
+msgid "AirDesk service installed"
+msgstr "AirDesk pakalpojums instalēts"
+
+msgid "AirDesk service removed"
+msgstr "AirDesk pakalpojums noņemts"
+
+msgid "Start on login turned on"
+msgstr "Palaišana pēc pierakstīšanās ieslēgta"
+
+msgid "Start on login turned off"
+msgstr "Palaišana pēc pierakstīšanās izslēgta"
+
+msgid "Windows administrator permission was declined, so the update was not installed. AirDesk will not ask again until you choose Try again or restart AirDesk."
+msgstr "Windows administratora atļauja tika noraidīta, tāpēc atjauninājums netika instalēts. AirDesk vairs nevaicās, līdz izvēlēsieties “Mēģināt vēlreiz” vai restartēsiet AirDesk."
+
+msgid "This computer is already online."
+msgstr "Šis dators jau ir tiešsaistē."
+
+msgid "Wake request delivered to an AirDesk device. Check the computer's status after it starts."
+msgstr "Pamodināšanas pieprasījums piegādāts AirDesk ierīcei. Kad dators ir palaidies, pārbaudiet tā statusu."
+
+msgid "Last device activity"
+msgstr "Pēdējā ierīces aktivitāte"
+
+msgid "Remote boot"
+msgstr "Attālā palaišana"
+
+msgid "Unknown"
+msgstr "Nezināms"
+
+msgid "{ext} file"
+msgstr "{ext} fails"
+
+msgid "{count} items"
+msgstr "Vienumi: {count}"
+
+msgid "{files} files and {folders} folders. Total size: {size}"
+msgstr "Faili: {files}, mapes: {folders}. Kopējais lielums: {size}"
+
+msgid "The remote computer blocked access to this folder. On a Mac, allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access) on that computer."
+msgstr "Attālais dators bloķēja piekļuvi šai mapei. Mac datorā atļaujiet AirDesk sadaļā System Settings → Privacy & Security → Files & Folders (vai Full Disk Access)."
+
+msgid "macOS blocked access to this folder. Allow AirDesk in System Settings → Privacy & Security → Files & Folders (or Full Disk Access), then refresh."
+msgstr "macOS bloķēja piekļuvi šai mapei. Atļaujiet AirDesk sadaļā System Settings → Privacy & Security → Files & Folders (vai Full Disk Access) un pēc tam atsvaidziniet."
+
+msgid "Access to this folder was denied on this computer."
+msgstr "Šajā datorā piekļuve šai mapei tika liegta."
+
+msgid "CCTV view"
+msgstr "CCTV skats"
+
+msgid "Exit CCTV view"
+msgstr "Iziet no CCTV skata"
+
+msgid "{count} computers"
+msgstr "Datori: {count}"
+
+msgid "USB sharing service unavailable."
+msgstr "USB kopīgošanas pakalpojums nav pieejams."
+
+msgid "Check the USB/IP exporter on this PC."
+msgstr "Pārbaudiet USB/IP eksportētāju šajā datorā."
+
+msgid "No USB devices are shared on this PC."
+msgstr "Šajā datorā nav kopīgotu USB ierīču."
+
+msgid "Share a device, then search again."
+msgstr "Kopīgojiet ierīci un pēc tam meklējiet vēlreiz."
+
+msgid "Shared on this PC"
+msgstr "Kopīgotas šajā datorā"
+
+msgid "Shared on the remote PC"
+msgstr "Kopīgotas attālajā datorā"
+
+msgid "Send to remote"
+msgstr "Sūtīt uz attālo"
+
+msgid "Use on this PC"
+msgstr "Izmantot šajā datorā"
+
+msgid "Remote USB receiving is unavailable."
+msgstr "Attālā USB saņemšana nav pieejama."
+
+msgid "Searching the remote PC…"
+msgstr "Meklē attālajā datorā…"
+
+msgid "Remote USB sharing is unavailable."
+msgstr "Attālā USB kopīgošana nav pieejama."
+
+msgid "Search to check the remote PC."
+msgstr "Meklējiet, lai pārbaudītu attālo datoru."
+
+msgid "No USB devices are shared on the remote PC."
+msgstr "Attālajā datorā nav kopīgotu USB ierīču."
+
+msgid "Other USB devices on this PC"
+msgstr "Citas USB ierīces šajā datorā"
+
+msgid "This PC"
+msgstr "Šis dators"
+
+msgid "Remote PC"
+msgstr "Attālais dators"
+
+msgid "Searching this PC…"
+msgstr "Meklē šajā datorā…"
+
+msgid "Other USB devices on the remote PC"
+msgstr "Citas USB ierīces attālajā datorā"
+
+msgid "Unlock the Windows desktop on the remote PC."
+msgstr "Atbloķējiet Windows darbvirsmu attālajā datorā."
+
+msgid "Remote USB requires input and file transfer permissions."
+msgstr "Attālajam USB nepieciešamas ievades un failu pārsūtīšanas atļaujas."
+
+msgid "The remote PC does not support USB device discovery."
+msgstr "Attālais dators neatbalsta USB ierīču atklāšanu."
+
+msgid "Remote USB search timed out."
+msgstr "Attālo USB ierīču meklēšanai iestājās noildze."
+
+msgid "Remote USB search failed."
+msgstr "Attālo USB ierīču meklēšana neizdevās."
+
+msgid "Connected devices require a newer AirDesk on the remote PC."
+msgstr "Pievienotajām ierīcēm attālajā datorā nepieciešama jaunāka AirDesk versija."
+
+msgid "Share a device locally to send it."
+msgstr "Kopīgojiet ierīci lokāli, lai to nosūtītu."
+
+msgid "{count} more USB devices"
+msgstr "Vēl USB ierīces: {count}"
+
+msgid "USB devices"
+msgstr "USB ierīces"
+
+msgid "USB device"
+msgstr "USB ierīce"
+
+msgid "Refresh"
+msgstr "Atsvaidzināt"
+
+msgid "Forwarding"
+msgstr "Pāradresē"
+
+msgid "Release device"
+msgstr "Atbrīvot ierīci"
+
+msgid "This PC → Remote PC"
+msgstr "Šis dators → Attālais dators"
+
+msgid "Remote PC → This PC"
+msgstr "Attālais dators → Šis dators"
+
+msgid "Refresh to check USB devices on this PC."
+msgstr "Atsvaidziniet, lai pārbaudītu USB ierīces šajā datorā."
+
+msgid "Refresh to check USB devices on the remote PC."
+msgstr "Atsvaidziniet, lai pārbaudītu USB ierīces attālajā datorā."
+
+msgid "Share a device, then refresh."
+msgstr "Kopīgojiet ierīci un pēc tam atsvaidziniet."
+
+msgid "If missing, install USB/IP on this PC."
+msgstr "Ja trūkst, instalējiet USB/IP šajā datorā."
+
+msgid "If missing, install USB/IP on the remote PC."
+msgstr "Ja trūkst, instalējiet USB/IP attālajā datorā."
+
+msgid "Settings → Hosting → Install USB/IP"
+msgstr "Iestatījumi → Resursdatora darbība → Instalēt USB/IP"
+
+msgid "On this PC, check USB/IP in Settings → Hosting to enable temporary sharing."
+msgstr "Šajā datorā sadaļā Iestatījumi → Resursdatora darbība pārbaudiet USB/IP, lai iespējotu pagaidu kopīgošanu."
+
+msgid "The receiving PC needs USB/IP."
+msgstr "Saņēmējdatoram nepieciešams USB/IP."
+
+msgid "Share and send"
+msgstr "Kopīgot un sūtīt"
+
+msgid "Not shared"
+msgstr "Nav kopīgota"
+
+msgid "Preparing USB device…"
+msgstr "Sagatavo USB ierīci…"
+
+msgid "Reconnect this session"
+msgstr "Savienot šo sesiju no jauna"
+
+msgid "Reconnecting"
+msgstr "Atkārtoti savienojas"
+
+msgid "Ask the owner to share on the remote PC."
+msgstr "Palūdziet īpašnieku kopīgot to attālajā datorā."
+
+msgid "USB permissions required."
+msgstr "Nepieciešamas USB atļaujas."
+
+msgid "Input, keyboard, mouse and file transfer"
+msgstr "Ievade, tastatūra, pele un failu pārsūtīšana"
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+msgid "Send as mic"
+msgstr "Sūtīt kā mikrofonu"
+
+msgid "The whole USB device moves."
+msgstr "Tiek pārnesta visa USB ierīce."
+
+msgid "Sets the remote default input."
+msgstr "Iestata attālā datora noklusējuma ievadi."
+
+msgid "USB microphone connected as the remote default input."
+msgstr "USB mikrofons pievienots kā attālā datora noklusējuma ievade."
+
+msgid "Share microphone"
+msgstr "Kopīgot mikrofonu"
+
+msgid "Stop sharing microphone"
+msgstr "Pārtraukt mikrofona kopīgošanu"
+
+msgid "Sharing this microphone with the remote PC."
+msgstr "Šis mikrofons tiek kopīgots ar attālo datoru."
+
+msgid "Microphone sharing stopped."
+msgstr "Mikrofona kopīgošana pārtraukta."
+
+msgid "Check microphone receiving on the host. Windows needs AirDesk USB/IP."
+msgstr "Pārbaudiet mikrofona uztveršanu resursdatorā. Windows sistēmā nepieciešams AirDesk USB/IP."
+
+msgid "Update AirDesk on the host to share your microphone."
+msgstr "Lai kopīgotu mikrofonu, atjauniniet AirDesk resursdatorā."
+
+msgid "Microphone sharing requires audio permission."
+msgstr "Mikrofona kopīgošanai nepieciešama audio atļauja."
+
+msgid "Check your microphone and its privacy permissions."
+msgstr "Pārbaudiet mikrofonu un tā privātuma atļaujas."
+
+msgid "Checking the remote microphone…"
+msgstr "Pārbauda attālo mikrofonu…"
+
+msgid "Host microphone unavailable"
+msgstr "Resursdatora mikrofons nav pieejams"
+
+msgid "Host microphone ready"
+msgstr "Resursdatora mikrofons ir gatavs"
+
+msgid "USB audio"
+msgstr "USB audio"
+
+msgid "USB/IP setup required"
+msgstr "Nepieciešama USB/IP iestatīšana"
+
+msgid "Select a device to set up USB/IP on this PC."
+msgstr "Atlasiet ierīci, lai šajā datorā iestatītu USB/IP."
+
+msgid "Set up USB/IP and share this device?"
+msgstr "Vai iestatīt USB/IP un kopīgot šo ierīci?"
+
+msgid "AirDesk will open USB/IP setup with administrator approval, then share this device. Setup may restart USB hubs and switch the sharing service to start on demand."
+msgstr "AirDesk ar administratora apstiprinājumu atvērs USB/IP iestatīšanu un pēc tam kopīgos šo ierīci. Iestatīšana var restartēt USB centrmezglus un pārslēgt kopīgošanas pakalpojumu uz palaišanu pēc pieprasījuma."
+
+msgid "All audio functions move together. If the microphone isn't selected automatically, select it in Sound → Input on the remote PC."
+msgstr "Visas audio funkcijas pārvietojas kopā. Ja mikrofons netiek atlasīts automātiski, atlasiet to attālajā datorā sadaļā Sound → Input."
+
+msgid "USB sharing ends when this session disconnects. The device is unavailable locally while in use remotely."
+msgstr "USB kopīgošana beidzas, kad šī sesija tiek atvienota. Kamēr ierīci izmanto attāli, tā vietēji nav pieejama."
+
+msgid "USB audio connected. Select the microphone in Sound → Input on the remote PC."
+msgstr "USB audio pievienots. Attālajā datorā sadaļā Sound → Input atlasiet mikrofonu."
+
+msgid "AirDesk could not verify usbipd-win 5.3.0. Check its version, signature and installation folder."
+msgstr "AirDesk nevarēja verificēt usbipd-win 5.3.0. Pārbaudiet tā versiju, parakstu un instalācijas mapi."
+
+msgid "Restart Windows to finish USB/IP setup."
+msgstr "Lai pabeigtu USB/IP iestatīšanu, restartējiet Windows."
+
+msgid "Windows App Control blocked USB/IP setup. Contact your administrator."
+msgstr "Windows App Control bloķēja USB/IP iestatīšanu. Sazinieties ar administratoru."
+
+msgid "USB/IP setup failed. Check USB/IP in Settings → Hosting."
+msgstr "USB/IP iestatīšana neizdevās. Pārbaudiet USB/IP sadaļā Iestatījumi → Resursdatora darbība."
+
+msgid "Temporary USB sharing is still off. Close other USB/IP connections and check the service and firewall settings."
+msgstr "Pagaidu USB kopīgošana joprojām ir izslēgta. Aizveriet citus USB/IP savienojumus un pārbaudiet pakalpojuma un ugunsmūra iestatījumus."
+
+msgid "Device"
+msgstr "Ierīce"
+
+msgid "This device will stay shared after the session ends. Other computers that can reach the USB/IP service may also access it. The device is unavailable locally while in use remotely."
+msgstr "Šī ierīce paliks kopīgota pēc sesijas beigām. Tai var piekļūt arī citi datori, kas var sasniegt USB/IP pakalpojumu. Kamēr ierīci izmanto attāli, tā vietēji nav pieejama."
+
+msgid "To stop sharing, verify the bus ID with usbipd list and run this command as administrator:"
+msgstr "Lai pārtrauktu kopīgošanu, pārbaudiet kopnes ID ar usbipd list un izpildiet šo komandu kā administrators:"
+
+msgid "USB sharing was cancelled."
+msgstr "USB kopīgošana tika atcelta."
+
+msgid "The USB device changed. Refresh the list and try again."
+msgstr "USB ierīce ir mainījusies. Atsvaidziniet sarakstu un mēģiniet vēlreiz."
+
+msgid "USB sharing failed. Check the USB/IP service and refresh the list."
+msgstr "USB kopīgošana neizdevās. Pārbaudiet USB/IP pakalpojumu un atsvaidziniet sarakstu."
+
+msgid "This USB device is already in use"
+msgstr "Šī USB ierīce jau tiek izmantota"
+
+msgid "The host USB connection limit was reached"
+msgstr "Sasniegts resursdatora USB savienojumu limits"
+
+msgid "This USB session is already open"
+msgstr "Šī USB sesija jau ir atvērta"
+
+msgid "The USB device check timed out"
+msgstr "USB ierīces pārbaudei iestājās noildze"
+
+msgid "USB/IP device check could not start"
+msgstr "Neizdevās sākt USB/IP ierīces pārbaudi"
+
+msgid "Check USB/IP on the receiving PC and refresh the list."
+msgstr "Pārbaudiet USB/IP saņēmējdatorā un atsvaidziniet sarakstu."
+
+msgid "USB device connection stopped"
+msgstr "USB ierīces savienojums apturēts"
+
+msgid "Could not reconnect the USB device. Refresh the list and try again."
+msgstr "Neizdevās atkārtoti pievienot USB ierīci. Atsvaidziniet sarakstu un mēģiniet vēlreiz."
+
+msgid "AirDesk · USB sharing request"
+msgstr "AirDesk · USB kopīgošanas pieprasījums"
+
+msgid "Review the request in the AirDesk main window."
+msgstr "Pārskatiet pieprasījumu AirDesk galvenajā logā."
+
+msgid "AirDesk · Microphone setup required"
+msgstr "AirDesk · Nepieciešama mikrofona iestatīšana"
+
+msgid "Install the USB/IP driver from the AirDesk main window to receive microphone audio."
+msgstr "Lai uztvertu mikrofona audio, instalējiet USB/IP draiveri no AirDesk galvenā loga."
+
+msgid "AirDesk · USB/IP receive driver missing"
+msgstr "AirDesk · Trūkst USB/IP saņemšanas draivera"
+
+msgid "Open the AirDesk main window and install the driver to receive USB devices."
+msgstr "Atveriet AirDesk galveno logu un instalējiet draiveri, lai saņemtu USB ierīces."
+
+msgid "AirDesk · USB sharing"
+msgstr "AirDesk · USB kopīgošana"
+
+msgid "The USB share request was not approved."
+msgstr "USB kopīgošanas pieprasījums netika apstiprināts."
+
+msgid "Could not connect the remote USB device. Check the USB menu in AirDesk."
+msgstr "Neizdevās pievienot attālo USB ierīci. Pārbaudiet USB izvēlni AirDesk."
+
+msgid "USB device connection requested"
+msgstr "Pieprasīts USB ierīces savienojums"
+
+msgid "USB device disconnected"
+msgstr "USB ierīce atvienota"
+
+msgid "USB device connected"
+msgstr "USB ierīce pievienota"
+
+msgid "USB device connection timed out"
+msgstr "USB ierīces savienojumam iestājās noildze"
+
+msgid "Disconnect an existing USB device to connect another"
+msgstr "Atvienojiet esošu USB ierīci, lai pievienotu citu"
+
+msgid "Search again; this USB device is no longer shared under that ID"
+msgstr "Meklējiet vēlreiz; šī USB ierīce vairs netiek kopīgota ar šo ID"
+
+msgid "USB/IP requires Pro membership and enabled keyboard, mouse and file-transfer permissions"
+msgstr "USB/IP nepieciešama Pro dalība un iespējotas tastatūras, peles un failu pārsūtīšanas atļaujas"
+
+msgid "USB/IP export requires the active Windows desktop"
+msgstr "USB/IP eksportam nepieciešama aktīva Windows darbvirsma"
+
+msgid "USB/IP export is no longer available"
+msgstr "USB/IP eksports vairs nav pieejams"
+
+msgid "USB/IP is not ready"
+msgstr "USB/IP nav gatavs"
+
+msgid "This USB device is already connected or connecting"
+msgstr "Šī USB ierīce jau ir pievienota vai tiek pievienota"
+
+msgid "Wait for the previous USB device to finish disconnecting"
+msgstr "Uzgaidiet, līdz iepriekšējā USB ierīce tiek atvienota"
+
+msgid "Administrator permission was declined."
+msgstr "Administratora atļauja tika noraidīta."
+
+msgid "Unable to identify the receiving PC."
+msgstr "Nevar identificēt saņēmējdatoru."
+
+msgid "Sharing may still be enabled. Check the USB device list."
+msgstr "Kopīgošana, iespējams, joprojām ir ieslēgta. Pārbaudiet USB ierīču sarakstu."
+
+msgid "Forwarding cancelled. Check whether USB sharing is still enabled."
+msgstr "Pāradresācija atcelta. Pārbaudiet, vai USB kopīgošana joprojām ir ieslēgta."
+
+msgid "Remote volume"
+msgstr "Attālais skaļums"
+
+msgid "Downloads/AirDesk"
+msgstr "Downloads/AirDesk"
+
+msgid "Scroll up"
+msgstr "Ritināt augšup"
+
+msgid "Scroll down"
+msgstr "Ritināt lejup"
+
+msgid "Menu"
+msgstr "Izvēlne"
+
+msgid "Show"
+msgstr "Rādīt"
+
+msgid "Absolute mouse mode"
+msgstr "Absolūtās peles režīms"
+
+msgid "Automatic"
+msgstr "Automātiski"
+
+msgid "Exit fullscreen"
+msgstr "Iziet no pilnekrāna režīma"
+
+msgid "Hide log"
+msgstr "Paslēpt žurnālu"
+
+msgid "Hide toolbar"
+msgstr "Paslēpt rīkjoslu"
+
+msgid "Keyboard and navigation"
+msgstr "Tastatūra un navigācija"
+
+msgid "Next"
+msgstr "Nākamais"
+
+msgid "Previous"
+msgstr "Iepriekšējais"
+
+msgid "Recent apps"
+msgstr "Nesenās lietotnes"
+
+msgid "Refresh Android screen"
+msgstr "Atsvaidzināt Android ekrānu"
+
+msgid "Show all windows"
+msgstr "Rādīt visus logus"
+
+msgid "Source size"
+msgstr "Avota lielums"
+
+msgid "Stream resolution"
+msgstr "Straumes izšķirtspēja"
+
+msgid "Host video total"
+msgstr "Resursdatora video kopā"
+
+msgid "Host capture"
+msgstr "Resursdatora tveršana"
+
+msgid "Host encode"
+msgstr "Resursdatora kodēšana"
+
+msgid "Host video frame time"
+msgstr "Resursdatora video kadra laiks"
+
+msgid "Client video total"
+msgstr "Klienta video kopā"
+
+msgid "Client decode"
+msgstr "Klienta dekodēšana"
+
+msgid "Client video frame time"
+msgstr "Klienta video kadra laiks"
+
+msgid "Network latency"
+msgstr "Tīkla latentums"
+
+msgid "Host audio total"
+msgstr "Resursdatora audio kopā"
+
+msgid "Host audio encode"
+msgstr "Resursdatora audio kodēšana"
+
+msgid "Host audio frame time"
+msgstr "Resursdatora audio kadra laiks"
+
+msgid "Client audio total"
+msgstr "Klienta audio kopā"
+
+msgid "Client audio decode"
+msgstr "Klienta audio dekodēšana"
+
+msgid "Client audio frame time"
+msgstr "Klienta audio kadra laiks"
+
+msgid "AirDesk packet metrics"
+msgstr "AirDesk pakešu metrika"
+
+msgid "Request PDF printing"
+msgstr "Pieprasīt PDF drukāšanu"
+
+msgid "Select a PDF to print on {host}"
+msgstr "Atlasiet PDF, ko drukāt datorā {host}"
+
+msgid "Send to remote printer"
+msgstr "Sūtīt uz attālo printeri"
+
+msgid "PDF documents"
+msgstr "PDF dokumenti"
+
+msgid "Invalid or changed PDF. Select a local PDF up to 256 MiB."
+msgstr "Nederīgs vai mainīts PDF. Atlasiet vietēju PDF, ne lielāku par 256 MiB."
+
+msgid "A PDF print job is already in progress."
+msgstr "PDF drukas darbs jau notiek."
+
+msgid "Could not open the PDF chooser."
+msgstr "Neizdevās atvērt PDF atlasītāju."
+
+msgid "PDF print request queued."
+msgstr "PDF drukas pieprasījums ierindots."
+
+msgid "PDF print request failed."
+msgstr "PDF drukas pieprasījums neizdevās."
+
+msgid "Remote printing is unavailable for this session."
+msgstr "Šajā sesijā attālā drukāšana nav pieejama."
+
+msgid "AirDesk — Remote PDF"
+msgstr "AirDesk — attālais PDF"
+
+msgid "PDF submitted to the host print portal."
+msgstr "PDF iesniegts resursdatora drukas portālā."
+
+msgid "Printing was cancelled on the host."
+msgstr "Drukāšana tika atcelta resursdatorā."
+
+msgid "PDF print submission unconfirmed. Check the host print queue before retrying."
+msgstr "PDF drukas iesniegšana nav apstiprināta. Pirms atkārtošanas pārbaudiet resursdatora drukas rindu."
+
+msgid "PDF handed to the host print handler."
+msgstr "PDF nodots resursdatora drukas apstrādātājam."
+
+msgid "No PDF was selected."
+msgstr "Nav atlasīts neviens PDF."
+
+msgid "PDF saved on the host. Printing did not start."
+msgstr "PDF saglabāts resursdatorā. Drukāšana netika sākta."
+
+msgid "Screenshot saved: {filename}"
+msgstr "Ekrānuzņēmums saglabāts: {filename}"
+
+msgid "Screenshot failed: could not capture the current frame"
+msgstr "Ekrānuzņēmums neizdevās: neizdevās tvert pašreizējo kadru"
+
+msgid "Could not save the screenshot."
+msgstr "Neizdevās saglabāt ekrānuzņēmumu."
+
+msgid "Could not verify the saved screenshot."
+msgstr "Neizdevās pārbaudīt saglabāto ekrānuzņēmumu."
+
+msgid "Could not save the screenshot details."
+msgstr "Neizdevās saglabāt ekrānuzņēmuma informāciju."
+
+msgid "Could not copy the screenshot to the clipboard."
+msgstr "Neizdevās nokopēt ekrānuzņēmumu starpliktuvē."
+
+msgid "Screenshot copied to clipboard"
+msgstr "Ekrānuzņēmums nokopēts starpliktuvē"
+
+msgid "Could not open the captures folder."
+msgstr "Neizdevās atvērt tvērumu mapi."
+
+msgid "Captures folder opened"
+msgstr "Tvērumu mape atvērta"
+
+msgid "Recording started: {folder}"
+msgstr "Ierakstīšana sākta: {folder}"
+
+msgid "Recording stopped"
+msgstr "Ierakstīšana apturēta"
+
+msgid "Recording disabled by host policy"
+msgstr "Ierakstīšanu atspējojusi resursdatora politika"
+
+msgid "Recording stopped: disk budget exceeded"
+msgstr "Ierakstīšana apturēta: pārsniegts diska vietas limits"
+
+msgid "Recording stopped: could not save a frame"
+msgstr "Ierakstīšana apturēta: neizdevās saglabāt kadru"
+
+msgid "Recording stopped: could not write the video file"
+msgstr "Ierakstīšana apturēta: neizdevās ierakstīt video failu"
+
+msgid "Remote input is unavailable. Check this account’s access to /dev/uinput. AirDesk retries every 5 seconds."
+msgstr "Attālā ievade nav pieejama. Pārbaudiet šī konta piekļuvi /dev/uinput. AirDesk mēģina vēlreiz ik pēc 5 sekundēm."
+
+msgid "Remote input is unavailable. Check that the uinput module is loaded. AirDesk retries every 5 seconds."
+msgstr "Attālā ievade nav pieejama. Pārbaudiet, vai uinput modulis ir ielādēts. AirDesk mēģina vēlreiz ik pēc 5 sekundēm."
+
+msgid "Remote input is unavailable. Check access to the X11 display. AirDesk retries every 5 seconds."
+msgstr "Attālā ievade nav pieejama. Pārbaudiet piekļuvi X11 displejam. AirDesk mēģina vēlreiz ik pēc 5 sekundēm."
+
+msgid "Remote input is unavailable. AirDesk retries every 5 seconds."
+msgstr "Attālā ievade nav pieejama. AirDesk mēģina vēlreiz ik pēc 5 sekundēm."
+
+msgid "This remote input method is unavailable. Check the input settings and the installed build."
+msgstr "Šī attālās ievades metode nav pieejama. Pārbaudiet ievades iestatījumus un instalēto būvējumu."
+
+msgid "Unable to send this drop: select up to 256 files with valid paths."
+msgstr "Šo nomešanu nevar nosūtīt: atlasiet līdz 256 failiem ar derīgiem ceļiem."
+
+msgid "Unable to read the dropped file path."
+msgstr "Nevar nolasīt nomestā faila ceļu."
+
+msgid "a connected Pro desktop session is required for monitor overview"
+msgstr "monitoru pārskatam nepieciešama savienota Pro darbvirsmas sesija"
+
+msgid "the host has not confirmed monitor overview capabilities"
+msgstr "resursdators nav apstiprinājis monitoru pārskata iespējas"
+
+msgid "Monitor overview source size is unavailable"
+msgstr "Monitoru pārskata avota izmērs nav pieejams"
+
+msgid "Wait for the previous monitor overview to restore its stream"
+msgstr "Uzgaidiet, līdz iepriekšējais monitoru pārskats atjauno savu straumi"
+
+msgid "Wait for the current display change before opening monitor overview"
+msgstr "Pirms monitoru pārskata atvēršanas sagaidiet pašreizējo displeja maiņu"
+
+msgid "Monitor overview stream restoration timed out; saved settings were preserved"
+msgstr "Monitoru pārskata straumes atjaunošanai iestājās noildze; saglabātie iestatījumi paturēti"
+
+msgid "Monitor overview source request timed out"
+msgstr "Monitoru pārskata avota pieprasījumam iestājās noildze"
+
+msgid "Monitor overview stream restoration failed: {detail}"
+msgstr "Monitoru pārskata straumes atjaunošana neizdevās: {detail}"
+
+msgid "Monitor overview could not restore the stream; saved settings were preserved"
+msgstr "Monitoru pārskats nevarēja atjaunot straumi; saglabātie iestatījumi paturēti"
+
+msgid "Monitor overview window is not ready"
+msgstr "Monitoru pārskata logs nav gatavs"
+
+msgid "Wait for the first video frame before opening monitor overview"
+msgstr "Pirms monitoru pārskata atvēršanas sagaidiet pirmo video kadru"
+
+msgid "Monitor overview input could not be initialized"
+msgstr "Neizdevās inicializēt monitoru pārskata ievadi"
+
+msgid "Monitor overview stream failed: {detail}"
+msgstr "Monitoru pārskata straume neizdevās: {detail}"
+
+msgid "Monitor overview is waiting for the host to restore the stream"
+msgstr "Monitoru pārskats gaida, līdz resursdators atjauno straumi"
+
+msgid "No video"
+msgstr "Nav video"
+
+msgid "Screen sharing was not approved. Disconnect all remote sessions, then reconnect and allow sharing on this computer."
+msgstr "Ekrāna kopīgošana netika apstiprināta. Atvienojiet visas attālās sesijas, pēc tam savienojieties vēlreiz un atļaujiet kopīgošanu šajā datorā."
+
+msgid "Screen sharing ended. Disconnect all remote sessions and reconnect to request sharing again."
+msgstr "Ekrāna kopīgošana beidzās. Atvienojiet visas attālās sesijas un savienojieties vēlreiz, lai atkārtoti pieprasītu kopīgošanu."
+
+msgid "The screen sharing request timed out. Disconnect all remote sessions and reconnect to try again."
+msgstr "Ekrāna kopīgošanas pieprasījumam iestājās noildze. Atvienojiet visas attālās sesijas un savienojieties vēlreiz."
+
+msgid "Window sharing is unavailable. Check that your desktop supports sharing a single window."
+msgstr "Loga kopīgošana nav pieejama. Pārbaudiet, vai jūsu darbvirsma atbalsta viena loga kopīgošanu."
+
+msgid "Screen sharing is unavailable. Check the desktop sharing service, then disconnect all remote sessions and reconnect."
+msgstr "Ekrāna kopīgošana nav pieejama. Pārbaudiet darbvirsmas kopīgošanas pakalpojumu, pēc tam atvienojiet visas attālās sesijas un savienojieties vēlreiz."
+
+msgid "Saved to Downloads/AirDesk. Clipboard unchanged."
+msgstr "Saglabāts mapē Downloads/AirDesk. Starpliktuve nav mainīta."
+
+msgid "Client GPU display"
+msgstr "Klienta GPU izvade"
+
+msgid "Current / limit"
+msgstr "Pašreizējais / ierobežojums"
+
+msgid "Pending data"
+msgstr "Gaidošie dati"
+
+msgid "In flight"
+msgstr "Pārsūtīšanā"
+
+msgid "Packet loss"
+msgstr "Pakešu zudums"
+
+msgid "Sent / received"
+msgstr "Nosūtīts / saņemts"
+
+msgid "Save logs here"
+msgstr "Saglabāt žurnālus šeit"
+
+msgid "Could not save logs. Choose a private folder you own."
+msgstr "Neizdevās saglabāt žurnālus. Izvēlieties privātu mapi, kas pieder jums."
+
+msgid "A PDF arrived from the remote computer."
+msgstr "No attālā datora saņemts PDF."
+
+msgid "Print on this computer…"
+msgstr "Drukāt šajā datorā…"
+
+msgid "PDF submitted to the local print portal."
+msgstr "PDF iesniegts vietējā drukas portālā."
+
+msgid "Local printing was cancelled."
+msgstr "Vietējā drukāšana tika atcelta."
+
+msgid "Print submission unconfirmed. Check the local print queue before retrying."
+msgstr "Drukas iesniegšana nav apstiprināta. Pirms atkārtošanas pārbaudiet vietējo drukas rindu."
+
+msgid "USB forwarding unavailable"
+msgstr "USB pāradresācija nav pieejama"
+
+msgid "USB list unavailable"
+msgstr "USB saraksts nav pieejams"
+
+msgid "No local USB devices"
+msgstr "Nav vietēju USB ierīču"
+
+msgid "Settings → USB/IP → Install USB/IP"
+msgstr "Iestatījumi → USB/IP → Instalēt USB/IP"
+
+msgid "On this PC, open Settings → USB/IP to enable temporary sharing."
+msgstr "Šajā datorā atveriet Iestatījumi → USB/IP, lai iespējotu pagaidu kopīgošanu."
+
+msgid "USB/IP setup failed. Check the status in Settings → USB/IP."
+msgstr "USB/IP iestatīšana neizdevās. Pārbaudiet statusu sadaļā Iestatījumi → USB/IP."
+
+msgid "Could not confirm delivery"
+msgstr "Neizdevās apstiprināt piegādi"
+
+msgid "Check Downloads/AirDesk on the remote PC before sending again."
+msgstr "Pirms sūtīšanas vēlreiz pārbaudiet mapi Downloads/AirDesk attālajā datorā."
+
+msgctxt "narrow button"
+msgid "Scr"
+msgstr "Ekr"
+
+msgid "Screen"
+msgstr "Ekrāns"
+
+msgctxt "narrow button"
+msgid "F"
+msgstr "Pr"
+
+msgid "Front"
+msgstr "Priekšējā"
+
+msgctxt "narrow button"
+msgid "R"
+msgstr "Az"
+
+msgid "Rear"
+msgstr "Aizmugurējā"
+
+msgctxt "Android navigation"
+msgid "Back"
+msgstr "Atpakaļ"
+
+msgid "Refresh video"
+msgstr "Atsvaidzināt video"
+
+msgid "View only"
+msgstr "Tikai skatīšana"
+
+msgid "Select a text field before typing."
+msgstr "Pirms rakstīšanas atlasiet teksta lauku."
+
+msgid "Text is sent when committed on your Mac."
+msgstr "Teksts tiek nosūtīts, kad to apstiprināt Mac datorā."
+
+msgid "Two-way transfer limit"
+msgstr "Divvirzienu pārsūtīšanas limits"
+
+msgid "File transfer limit"
+msgstr "Failu pārsūtīšanas limits"
+
+msgid "Remote printing for this session"
+msgstr "Attālā drukāšana šai sesijai"
+
+msgid "Allow automatic local printing"
+msgstr "Atļaut automātisku vietējo drukāšanu"
+
+msgid "Video source"
+msgstr "Video avots"
+
+msgid "Front camera"
+msgstr "Priekšējā kamera"
+
+msgid "Rear camera"
+msgstr "Aizmugurējā kamera"
+
+msgid "Remote input is paused. Return to the Windows desktop on the host."
+msgstr "Attālā ievade ir apturēta. Resursdatorā atgriezieties Windows darbvirsmā."
+
+msgid "The Windows desktop is active again."
+msgstr "Windows darbvirsma atkal ir aktīva."
+
+msgid "The stream resolution change got no response."
+msgstr "Straumes izšķirtspējas maiņai netika saņemta atbilde."
+
+msgid "Could not change the stream resolution."
+msgstr "Neizdevās mainīt straumes izšķirtspēju."
+
+msgid "Gamepad mouse mode is on"
+msgstr "Spēļu kontroliera peles režīms ir ieslēgts"
+
+msgid "Gamepad mouse mode is off"
+msgstr "Spēļu kontroliera peles režīms ir izslēgts"
+
+msgid "Could not switch video. Check the phone's camera permission and availability."
+msgstr "Neizdevās pārslēgt video. Pārbaudiet tālruņa kameras atļauju un pieejamību."
+
+msgid "Reboot PC"
+msgstr "Restartēt datoru"
+
+msgid "Restart remote PC"
+msgstr "Restartēt attālo datoru"
+
+msgid "Running tasks will be closed."
+msgstr "Darbojošies uzdevumi tiks aizvērti."
+
+msgid "Usage time keeps counting while it restarts."
+msgstr "Restartēšanas laikā lietošanas laiks turpina skaitīties."
+
+msgid "Restart and reconnect"
+msgstr "Restartēt un atjaunot savienojumu"
+
+msgid "Re:PC remote screen"
+msgstr "Re:PC attālais ekrāns"
+
+msgid "Allow the remote user to run administrator commands for this session?"
+msgstr "Vai atļaut attālajam lietotājam šajā sesijā izpildīt administratora komandas?"
+
+msgid "Click Allow on this PC or press F8 on its keyboard. Windows will ask for administrator approval."
+msgstr "Šajā datorā noklikšķiniet uz “Atļaut” vai nospiediet F8 tā tastatūrā. Windows prasīs administratora apstiprinājumu."
+
+msgid "If it keeps failing, one of the networks may not allow direct connections: try another network such as a phone hotspot, or turn on IPv6 or UPnP on the router."
+msgstr "Ja joprojām neizdodas, iespējams, viens no tīkliem neatļauj tiešus savienojumus: izmēģiniet citu tīklu, piemēram, tālruņa tīklāju, vai maršrutētājā ieslēdziet IPv6 vai UPnP."
